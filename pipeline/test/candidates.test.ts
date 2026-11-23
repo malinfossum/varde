@@ -128,3 +128,35 @@ describe("withCost", () => {
 		expect(withCost(phone, "free")).toBe(phone)
 	})
 })
+
+describe("unitCandidates: the page heading as the name", () => {
+	const heading = (value: string): ExtractedCandidate => ({
+		field: "name",
+		value,
+		evidence: { kind: "quote", quotes: [value] },
+		origin: "unitPage",
+	})
+	const unit = {
+		orgNumber: "999999991",
+		name: "EKSEMPEL TURLAG",
+		orgForm: "FLI",
+		register: "enheter" as const,
+	}
+	const nameOf = (value: string, over: Partial<UnitGroup>) =>
+		unitCandidates({ ...base, group: group(page([heading(value)]), over) }).chosen.find(
+			(c) => c.candidate.field === "name"
+		)?.candidate.value
+
+	it("keeps a heading that names the Brreg unit", () => {
+		expect(nameOf("Eksempel turlag", { unit, matchName: unit.name })).toBe("Eksempel turlag")
+	})
+
+	// Ruled 23.11.2026: a homepage's top heading is often a news item naming a person.
+	it("drops a heading that does not name the Brreg unit", () => {
+		expect(nameOf("Pris til Kari Nordmann", { unit, matchName: unit.name })).toBeUndefined()
+	})
+
+	it("keeps the heading of a unit no register knows", () => {
+		expect(nameOf("Pris til Kari Nordmann", {})).toBe("Pris til Kari Nordmann")
+	})
+})

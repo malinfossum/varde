@@ -114,6 +114,18 @@ export function withCost(p: Proposal, cost: Cost | undefined): Proposal {
 	}
 }
 
+// A homepage's top heading is often a news item, and it can name a person (ruled 23.11.2026). For
+// a Brreg unit the heading is the name only when it names that unit; otherwise the unit keeps its
+// Brreg name, the way include.ts already names it.
+function headlineName(g: UnitGroup, c: ExtractedCandidate): boolean {
+	return (
+		c.field === "name" &&
+		g.unit !== undefined &&
+		typeof c.value === "string" &&
+		!namesMatch(c.value, g.unit.name)
+	)
+}
+
 // One proposal per field for the unit, and every candidate the agreement gate compares it with.
 export function unitCandidates(input: CandidateInput): { chosen: Proposal[]; peers: Candidate[] } {
 	const proposals: Proposal[] = []
@@ -121,6 +133,7 @@ export function unitCandidates(input: CandidateInput): { chosen: Proposal[]; pee
 	const firstFetch = g.pages[0]?.fetchedAt ?? "1970-01-01T00:00:00Z"
 	for (const page of g.pages) {
 		for (const c of page.candidates) {
+			if (headlineName(g, c)) continue
 			const verdict = shared(input, page, c)
 			if (verdict === "skip") continue
 			const sharers = input.sharers.get(page.finalUrl)?.length ?? 1
