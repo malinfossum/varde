@@ -160,3 +160,31 @@ describe("unitCandidates: the page heading as the name", () => {
 		expect(nameOf("Pris til Kari Nordmann", {})).toBe("Pris til Kari Nordmann")
 	})
 })
+
+describe("unitCandidates: a Nav office page's heading", () => {
+	// Ruled 23.11.2026: Brreg names a Nav office by region and street, so its own page's heading
+	// never matches the register name, and a nav.no office page holds no news.
+	it("keeps the heading as the name though it does not name the Brreg unit", () => {
+		const url = "https://www.nav.no/kontor/nav-eksempel"
+		const p: ExtractedPage = {
+			...page([
+				{
+					field: "name",
+					value: "Nav Eksempel",
+					evidence: { kind: "quote", quotes: ["Nav Eksempel"] },
+					origin: "unitPage",
+				},
+			]),
+			url,
+			finalUrl: url,
+		}
+		const unit = {
+			orgNumber: "999999992",
+			name: "NAV INNLANDET EKSEMPELVEGEN 4",
+			orgForm: "BEDR",
+			register: "underenheter" as const,
+		}
+		const { chosen } = unitCandidates({ ...base, group: group(p, { unit, matchName: unit.name }) })
+		expect(chosen.find((c) => c.candidate.field === "name")?.candidate.value).toBe("Nav Eksempel")
+	})
+})

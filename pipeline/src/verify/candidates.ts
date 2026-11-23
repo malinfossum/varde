@@ -3,6 +3,7 @@ import { lavterskel } from "../gates/lavterskel.ts"
 import type { Candidate } from "../gates/types.ts"
 import { namesMatch } from "../recall/match.ts"
 import { brregRecordUrl } from "../registers/brreg.ts"
+import { isNavOfficeUrl } from "../registers/nav.ts"
 import { NKLM_PAGE, type NklmRow, nklmRecordId } from "../registers/nklm.ts"
 import { type Cost, FIELD_NAMES, type FieldName } from "../schema/common.ts"
 import type { ExtractedCandidate, ExtractedPage } from "../schema/extraction.ts"
@@ -116,11 +117,13 @@ export function withCost(p: Proposal, cost: Cost | undefined): Proposal {
 
 // A homepage's top heading is often a news item, and it can name a person (ruled 23.11.2026). For
 // a Brreg unit the heading is the name only when it names that unit; otherwise the unit keeps its
-// Brreg name, the way include.ts already names it.
-function headlineName(g: UnitGroup, c: ExtractedCandidate): boolean {
+// Brreg name, the way include.ts already names it. A Nav office page is the exception: Brreg
+// names the office by region and street, and the page holds no news.
+function headlineName(g: UnitGroup, page: ExtractedPage, c: ExtractedCandidate): boolean {
 	return (
 		c.field === "name" &&
 		g.unit !== undefined &&
+		!isNavOfficeUrl(page.finalUrl) &&
 		typeof c.value === "string" &&
 		!namesMatch(c.value, g.unit.name)
 	)
@@ -133,7 +136,7 @@ export function unitCandidates(input: CandidateInput): { chosen: Proposal[]; pee
 	const firstFetch = g.pages[0]?.fetchedAt ?? "1970-01-01T00:00:00Z"
 	for (const page of g.pages) {
 		for (const c of page.candidates) {
-			if (headlineName(g, c)) continue
+			if (headlineName(g, page, c)) continue
 			const verdict = shared(input, page, c)
 			if (verdict === "skip") continue
 			const sharers = input.sharers.get(page.finalUrl)?.length ?? 1
