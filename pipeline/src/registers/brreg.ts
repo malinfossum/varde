@@ -68,7 +68,8 @@ function formatAddress(a: z.infer<typeof Address> | undefined): string | undefin
 
 // Person data stops here. A sole proprietorship (ENK) is a person, so it is dropped before
 // anything is stored, and only counted. Closed and malformed units are dropped the same way.
-// An address with a "c/o" or "v/" line names a person, so formatAddress gives the unit none.
+// An address with a care mark ("c/o", "v/", "co", "att", see isCareOfAddress) names a person, so
+// formatAddress gives the unit none.
 export function parseBrregPage(
 	json: unknown,
 	register: BrregRegister

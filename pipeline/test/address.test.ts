@@ -142,12 +142,33 @@ describe("isCareOfAddress", () => {
 		}
 	})
 
+	it("knows the other care marks Brreg holds: co, att and a lower-case ved before a name", () => {
+		for (const address of [
+			"co/ Kari Nordmann, Storgata 1, 2609 LILLEHAMMER",
+			"CO/Kari Nordmann, Storgata 1, 2609 LILLEHAMMER",
+			"co / Kari Nordmann, Storgata 1, 2609 LILLEHAMMER",
+			"Co Kari Nordmann, Storgata 1",
+			"Storgata 1, co/ Kari Nordmann, 2609 LILLEHAMMER",
+			"Att: Kari Nordmann, Storgata 1, 2609 LILLEHAMMER",
+			"Att.Kari-Nordmann Hansen, Storgata 1, 2609 LILLEHAMMER",
+			"att. Kari Nordmann, Storgata 1",
+			"Storgata 1 ved Kari Nordmann, 2609 LILLEHAMMER",
+		]) {
+			expect(isCareOfAddress(address), address).toBe(true)
+		}
+	})
+
 	it("leaves an address of the unit's own alone", () => {
 		for (const address of [
 			"Storgata 1, 2609 LILLEHAMMER",
 			"Eksempel A/S, Storgata 1, 2609 LILLEHAMMER",
 			"Storelv/Lilleelv 1, 2609 LILLEHAMMER",
 			"Disc/ostebua 1, 2609 LILLEHAMMER",
+			"Hansen & Co AS, Storgata 1, 2609 LILLEHAMMER",
+			"Coop Storgata 1, 2609 LILLEHAMMER",
+			"Attveit 2, 2609 LILLEHAMMER",
+			"Ved Kanalen 2, 2609 LILLEHAMMER",
+			"Huset ved sjøen 3, 2609 LILLEHAMMER",
 		]) {
 			expect(isCareOfAddress(address), address).toBe(false)
 		}
