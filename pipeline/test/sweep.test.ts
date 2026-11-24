@@ -96,10 +96,30 @@ describe("sweepLocks", () => {
 		expect(sweepLocks([LOCK], ["Eksempelby"])).toEqual([
 			line("email", "quote", "Nordmann"),
 			line("name", "quote", "Helsestasjon"),
+			line("name", "value", "Eksempel"),
 			line("name", "value", "Helsestasjon"),
 			line("phone", "quote", "Kari"),
 			line("phone", "quote", "Nordmann"),
 		])
+	})
+
+	it("lists the word that opens a value, so a one-word name shows, and not one that opens a quote", () => {
+		const lock = LockFile.parse({
+			...LOCK,
+			units: [
+				{
+					...LOCK.units[0],
+					fields: {
+						openingHours: acceptedField({
+							value: "Kari",
+							sourceUrl: URL,
+							evidence: { kind: "quote", quotes: ["Kari"] },
+						}),
+					},
+				},
+			],
+		})
+		expect(sweepLocks([lock], ["Eksempelby"])).toEqual([line("openingHours", "value", "Kari")])
 	})
 
 	it("lists a kommune name when it does not know the place", () => {
@@ -111,10 +131,11 @@ describe("sweepLocks", () => {
 			[
 				`3405 ${ID} email quote: Nordmann`,
 				`3405 ${ID} name quote: Helsestasjon`,
+				`3405 ${ID} name value: Eksempel`,
 				`3405 ${ID} name value: Helsestasjon`,
 				`3405 ${ID} phone quote: Kari`,
 				`3405 ${ID} phone quote: Nordmann`,
-				"5 words to read.",
+				"6 words to read.",
 			].join("\n")
 		)
 	})
@@ -140,7 +161,7 @@ describe("runSweep", () => {
 		expect(files(root)).toEqual(before)
 		expect(out.split("\n")[0]).toBe(SWEEP_HEADER)
 		expect(out).not.toContain("Eksempelby")
-		expect(out.endsWith("5 words to read.")).toBe(true)
+		expect(out.endsWith("6 words to read.")).toBe(true)
 	})
 
 	it("reads places from discover's files when the cache has them, before the curated files", () => {
@@ -162,7 +183,7 @@ describe("runSweep", () => {
 		expect(sweepPlaces(root, cache)).toEqual(["Eksempelby", "Prøveby", "Testby"])
 		const out = runSweep(root, cache, ["3405"])
 		expect(out).not.toContain("Eksempelby")
-		expect(out.endsWith("5 words to read.")).toBe(true)
+		expect(out.endsWith("6 words to read.")).toBe(true)
 	})
 
 	it("says so when it has no place names", () => {

@@ -2,7 +2,7 @@ import { join } from "node:path"
 import { DiscoverError } from "../discover/discover.ts"
 import { readDiscovery } from "../discover/files.ts"
 import { readJsonDir } from "../io/files.ts"
-import { selects } from "../pilot/list.ts"
+import { CLAUDEBOT_BLOCKED, selects } from "../pilot/list.ts"
 import { FIELD_NAMES } from "../schema/common.ts"
 import { CuratedFile } from "../schema/curated.ts"
 import { evidenceQuotes, type LockFile } from "../schema/lock.ts"
@@ -10,7 +10,9 @@ import { isKnownWord, midSentenceWords } from "../text/names.ts"
 import { readAllLocks } from "./load.ts"
 import { compareText } from "./sample.ts"
 
-export const SWEEP_HEADER = "Read this list yourself. Do not paste it into an AI session."
+// Lines for a kommune that allows ClaudeBot may be read in an AI session. Lines for the seven that
+// block it never go into one, so I read those myself.
+export const SWEEP_HEADER = `Lines for ${CLAUDEBOT_BLOCKED.join(", ")} (they block ClaudeBot): read them yourself and never paste them into an AI session.`
 
 export type SweepLine = {
 	kommune: string
@@ -20,8 +22,16 @@ export type SweepLine = {
 	word: string
 }
 
+// The capitalised word a value opens with, if any. A value is short, so a one-word name, or the
+// first word of a name, would otherwise never be listed.
+function openingWord(text: string): string[] {
+	const word = /^\s*(\p{Lu}[\p{L}\p{M}]*(?:[-\u2010\u2011][\p{L}\p{M}]+)*)/u.exec(text)?.[1]
+	return word === undefined ? [] : [word]
+}
+
 // Every capitalised word left in a field's value, role and quotes that does not open a sentence
-// and is not a word Varde knows, once per kommune, unit, field, place and word. A dropped field
+// and is not a word Varde knows, once per kommune, unit, field, place and word. A value's own
+// first word is listed too, since a value is often a name by itself. A dropped field
 // holds no text. The "[navn]" marker is lower case, so it is never a word here, and the word
 // after it still counts as mid-sentence.
 export function sweepLocks(locks: readonly LockFile[], places: readonly string[]): SweepLine[] {
@@ -47,7 +57,11 @@ export function sweepLocks(locks: readonly LockFile[], places: readonly string[]
 				for (const q of f.evidence === undefined ? [] : evidenceQuotes(f.evidence))
 					texts.push(["quote", q])
 				for (const [where, text] of texts) {
-					for (const word of midSentenceWords(text)) {
+					const words =
+						where === "value"
+							? [...openingWord(text), ...midSentenceWords(text)]
+							: midSentenceWords(text)
+					for (const word of words) {
 						if (isKnown(word)) continue
 						const line = { kommune: lock.kommune, unitId: unit.unitId, field, where, word }
 						lines.set([lock.kommune, unit.unitId, field, where, word].join("\u0000"), line)

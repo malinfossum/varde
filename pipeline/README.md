@@ -116,9 +116,11 @@ Once, on my PC, in a Terminal tab I can see. Ctrl+C stops any stage; run it agai
    narrower `--only` replaces discover's whole report, so it never fixes this.
 4. `npm run sweep -- --only pilot | less` in a terminal outside any AI tool, right after the
    first score. The pager keeps the top of the list from scrolling away and writes no file;
-   `--only 3405` reads one kommune at a time instead. I read the list myself and never paste
-   it into an AI session. A real name means a redaction fix, a test fixture and a new
-   `verify`, never a hand edit of a lock.
+   `--only 3405` reads one kommune at a time instead. An AI session may read the lines for a
+   kommune that allows ClaudeBot. I read the lines for the seven that block it myself and never
+   paste them into an AI session. A value's own first word is listed too, so a one-word name
+   shows. A real name means a redaction fix, a test fixture and a new `verify`, never a hand
+   edit of a lock.
 5. `npm run score -- --only pilot --seed-blocked` writes "check by hand" entries for the seven
    kommuner that block ClaudeBot. I check those pages myself in a browser.
 6. Only after I have read the sweep and settled any name in it:
@@ -230,15 +232,18 @@ source) and `--national`, which adds Nav offices and catalogue findings.
 - Text I type in review (a reason, a role, an edited value) is public once the curated file is
   committed. Review warns me about a possible person name before it saves one.
 - Brreg sole proprietorships are dropped at the reader, and discover reads no phone or email.
-  A Brreg address with a "c/o" or "v/" line is dropped whole: the line names a person, and the
-  street is theirs. Discover files written before this come back without such an address.
+  A Brreg address with a "c/o" or "v/" mark is dropped whole: the line names a person, and the
+  street is theirs. So is a line that opens with "co" or "att", and a lower-case "ved" before a
+  capital. A place written after "v/" loses its address too; the rule stays simple so no person
+  slips through. Discover files written before this come back without such an address.
 - A catalogue only points to a provider's own page; no value is taken from it.
 - Do not open or print cached pages. If an AI tool helps with this code, it must never see a
   page from a kommune that blocks ClaudeBot.
 - No AI session opens, prints, quotes or reviews these, since they hold text from the pages of
   the seven kommuner that block ClaudeBot: `data/lock/3403.json`, `3412.json`, `3413.json`,
   `3414.json`, `3415.json`, `3417.json` and `3419.json`, `docs/pilot/pilot-report.md`, and the
-  output of `sweep` for any kommune. A review of a PR that changes them leaves those paths out.
+  output of `sweep` for those seven. A review of a PR that changes them leaves those paths out.
+  The `sweep` output for a kommune that allows ClaudeBot may be read in an AI session.
 
 A Dependabot bump of `zod` can change the exported schemas. The snapshot test then fails on
 purpose: run `npm run schema` in that PR and commit the result.

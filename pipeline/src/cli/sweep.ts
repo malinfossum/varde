@@ -1,6 +1,7 @@
 // Lists every capitalised word left in the lock files' values, roles and quotes that does not
 // open a sentence and is not a word Varde knows, so I can read them before a commit. It prints to
-// my terminal only and writes no file. I run it in Windows Terminal, outside any AI tool.
+// my terminal only and writes no file. I run it in Windows Terminal, outside any AI tool; lines for
+// a kommune that allows ClaudeBot may be read in an AI session, lines for the seven that block it never.
 //   node src/cli/sweep.ts [--only pilot|3405,0301] [--cache <dir>]
 import { fileURLToPath } from "node:url"
 import { parseArgs } from "node:util"
