@@ -1,7 +1,7 @@
 import type { UnitGroup } from "../curate/include.ts"
 import { lavterskel } from "../gates/lavterskel.ts"
 import type { Candidate } from "../gates/types.ts"
-import { namesMatch } from "../recall/match.ts"
+import { headingIsName, namesMatch } from "../recall/match.ts"
 import { brregRecordUrl } from "../registers/brreg.ts"
 import { isNavOfficeUrl } from "../registers/nav.ts"
 import { NKLM_PAGE, type NklmRow, nklmRecordId } from "../registers/nklm.ts"
@@ -116,7 +116,8 @@ export function withCost(p: Proposal, cost: Cost | undefined): Proposal {
 }
 
 // A homepage's top heading is often a news item, and it can name a person (ruled 23.11.2026). For
-// a Brreg unit the heading is the name only when it names that unit; otherwise the unit keeps its
+// a Brreg unit the heading is the name only when it is that unit's name (headingIsName, tightened
+// 24.11.2026 after a headline passed on a URL); otherwise the unit keeps its
 // Brreg name, the way include.ts already names it. A Nav office page is the exception: Brreg
 // names the office by region and street, and the page holds no news.
 function headlineName(g: UnitGroup, page: ExtractedPage, c: ExtractedCandidate): boolean {
@@ -125,7 +126,7 @@ function headlineName(g: UnitGroup, page: ExtractedPage, c: ExtractedCandidate):
 		g.unit !== undefined &&
 		!isNavOfficeUrl(page.finalUrl) &&
 		typeof c.value === "string" &&
-		!namesMatch(c.value, g.unit.name)
+		!headingIsName(c.value, g.unit.name)
 	)
 }
 

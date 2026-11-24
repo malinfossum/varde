@@ -156,6 +156,26 @@ describe("unitCandidates: the page heading as the name", () => {
 		expect(nameOf("Pris til Kari Nordmann", { unit, matchName: unit.name })).toBeUndefined()
 	})
 
+	// Ruled 24.11.2026: the old check passed when the Brreg name sat anywhere in the heading, even
+	// inside a URL, so a news headline and sentences about the unit were stored as its name.
+	it("drops a heading with words the Brreg name does not hold, or with a URL", () => {
+		for (const value of [
+			"Pris til Kari Nordmann deles ut https://www.eksempel-turlag.no/2026/pris/",
+			"Velkommen til Eksempel turlag!",
+			"Eksempel turlag er en frivillig organisasjon for alle",
+			"Eksempel turlag https://www.eksempelturlag.no/",
+			"eksempelturlag.no",
+		]) {
+			expect(nameOf(value, { unit, matchName: unit.name }), value).toBeUndefined()
+		}
+	})
+
+	it("keeps a heading that is the Brreg name in other case or a shorter form", () => {
+		const long = { ...unit, name: "EKSEMPEL TURLAG OG TURISTFORENING" }
+		expect(nameOf("EKSEMPEL TURLAG", { unit, matchName: unit.name })).toBe("EKSEMPEL TURLAG")
+		expect(nameOf("Eksempel turlag", { unit: long, matchName: long.name })).toBe("Eksempel turlag")
+	})
+
 	it("keeps the heading of a unit no register knows", () => {
 		expect(nameOf("Pris til Kari Nordmann", {})).toBe("Pris til Kari Nordmann")
 	})
