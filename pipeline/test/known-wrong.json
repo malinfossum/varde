@@ -1,3 +1,133 @@
 {
-	"entries": []
+	"entries": [
+		{
+			"kind": "disagreement",
+			"keyId": 201,
+			"unitId": "org:892517002",
+			"field": "phone"
+		},
+		{
+			"kind": "disagreement",
+			"keyId": 202,
+			"unitId": "org:892517142",
+			"field": "phone"
+		},
+		{
+			"kind": "disagreement",
+			"keyId": 209,
+			"unitId": "org:990228884",
+			"field": "openingHours"
+		},
+		{
+			"kind": "disagreement",
+			"keyId": 209,
+			"unitId": "org:990228884",
+			"field": "phone"
+		},
+		{
+			"kind": "disagreement",
+			"keyId": 207,
+			"unitId": "org:990228949",
+			"field": "phone"
+		},
+		{
+			"kind": "disagreement",
+			"keyId": 203,
+			"unitId": "org:991381163",
+			"field": "phone"
+		},
+		{
+			"kind": "disagreement",
+			"keyId": 214,
+			"unitId": "org:991381295",
+			"field": "phone"
+		},
+		{
+			"kind": "disagreement",
+			"keyId": 213,
+			"unitId": "org:992515422",
+			"field": "phone"
+		},
+		{
+			"kind": "disagreement",
+			"keyId": 205,
+			"unitId": "org:992516100",
+			"field": "phone"
+		},
+		{
+			"kind": "disagreement",
+			"keyId": 211,
+			"unitId": "org:992517239",
+			"field": "phone"
+		},
+		{
+			"kind": "disagreement",
+			"keyId": 212,
+			"unitId": "org:992517301",
+			"field": "phone"
+		},
+		{
+			"kind": "disagreement",
+			"keyId": 215,
+			"unitId": "org:992517379",
+			"field": "phone"
+		},
+		{
+			"kind": "disagreement",
+			"keyId": 206,
+			"unitId": "org:994672851",
+			"field": "phone"
+		},
+		{
+			"kind": "disagreement",
+			"keyId": 208,
+			"unitId": "org:994753908",
+			"field": "phone"
+		},
+		{
+			"kind": "disagreement",
+			"keyId": 204,
+			"unitId": "org:994753924",
+			"field": "phone"
+		},
+		{
+			"kind": "disagreement",
+			"keyId": 318,
+			"unitId": "org:973660853",
+			"field": "phone"
+		},
+		{
+			"kind": "disagreement",
+			"keyId": 101,
+			"unitId": "org:994011073",
+			"field": "openingHours"
+		},
+		{
+			"kind": "disagreement",
+			"keyId": 101,
+			"unitId": "org:994011073",
+			"field": "phone"
+		},
+		{
+			"kind": "disagreement",
+			"keyId": 113,
+			"unitId": "org:993500747",
+			"field": "phone"
+		},
+		{
+			"kind": "sample",
+			"unitId": "org:920585817",
+			"field": "phone"
+		},
+		{
+			"kind": "sample",
+			"unitId": "org:911665794",
+			"field": "name"
+		},
+		{
+			"kind": "sample",
+			"unitId": "org:911665794",
+			"field": "phone"
+		}
+	]
 }
