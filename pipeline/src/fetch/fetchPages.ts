@@ -100,8 +100,10 @@ export function mergeCrawlReports(
 		// anything) must not erase the stop the first run recorded.
 		const keepStop = h.requests === 0 && h.stopped === undefined && before.stopped !== undefined
 		const { stopped: _drop, ...rest } = h
+		// Nor may it lower the pace: a host the first run slowed to a long Crawl-delay keeps it.
 		hosts.set(h.host, {
 			...rest,
+			...(h.requests === 0 ? { delayMs: Math.max(before.delayMs, h.delayMs) } : {}),
 			requests: before.requests + h.requests,
 			...(keepStop
 				? { stopped: before.stopped }

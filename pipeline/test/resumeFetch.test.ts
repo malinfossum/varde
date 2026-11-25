@@ -129,6 +129,28 @@ describe("mergeCrawlReports", () => {
 		})
 	})
 
+	it("keeps the slower pace a host ended on when the resumed run made no request to it", () => {
+		const slow: CrawlReport = {
+			hosts: [{ host: BOOKING, requests: 3, delayMs: 12_000 }],
+			notFetched: [],
+		}
+		const untouched: CrawlReport = {
+			hosts: [{ host: BOOKING, requests: 0, delayMs: 5_000 }],
+			notFetched: [],
+		}
+		expect(mergeCrawlReports(slow, untouched).hosts).toEqual([
+			{ host: BOOKING, requests: 3, delayMs: 12_000 },
+		])
+		// A run that did ask the host ends on its own pace.
+		const asked: CrawlReport = {
+			hosts: [{ host: BOOKING, requests: 1, delayMs: 5_000 }],
+			notFetched: [],
+		}
+		expect(mergeCrawlReports(slow, asked).hosts).toEqual([
+			{ host: BOOKING, requests: 4, delayMs: 5_000 },
+		])
+	})
+
 	it("lets a line with requests and no stop replace the previous stop", () => {
 		const current: CrawlReport = {
 			hosts: [{ host: BOOKING, requests: 2, delayMs: 5_000 }],
