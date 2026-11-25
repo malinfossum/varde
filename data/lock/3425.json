@@ -6,7 +6,7 @@
 		"national": "sha256:b1bcb011b48ab138a21e5201d5ec2438a79e8ee9386ece7cd4a52e5fba3e5a5c",
 		"curated": "sha256:6c784a9b91c50e740383c55a5ff7a4715a253fe4b47ef7d95bbf1a1cafe6df95",
 		"nklm": "2026-01-01",
-		"rules": 16
+		"rules": 17
 	},
 	"units": [
 		{
@@ -34,7 +34,7 @@
 						"recordId": "964948976"
 					},
 					"fetchedAt": "2026-11-18T13:37:42Z",
-					"verifiedAt": "2026-11-25T13:43:38Z",
+					"verifiedAt": "2026-11-25T13:55:15Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -73,7 +73,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:37:42Z",
-					"verifiedAt": "2026-11-25T13:43:38Z",
+					"verifiedAt": "2026-11-25T13:55:15Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -136,7 +136,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:22:00Z",
-					"verifiedAt": "2026-11-25T13:43:38Z",
+					"verifiedAt": "2026-11-25T13:55:15Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -173,7 +173,7 @@
 						"recordId": "964948976"
 					},
 					"fetchedAt": "2026-11-18T13:22:00Z",
-					"verifiedAt": "2026-11-25T13:43:38Z",
+					"verifiedAt": "2026-11-25T13:55:15Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -212,7 +212,7 @@
 						"recordId": "0434"
 					},
 					"fetchedAt": "2026-11-18T13:22:00Z",
-					"verifiedAt": "2026-11-25T13:43:38Z",
+					"verifiedAt": "2026-11-25T13:55:15Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -251,7 +251,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:22:00Z",
-					"verifiedAt": "2026-11-25T13:43:38Z",
+					"verifiedAt": "2026-11-25T13:55:15Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -288,7 +288,7 @@
 						"recordId": "0434"
 					},
 					"fetchedAt": "2026-11-18T13:22:00Z",
-					"verifiedAt": "2026-11-25T13:43:38Z",
+					"verifiedAt": "2026-11-25T13:55:15Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -327,7 +327,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:22:00Z",
-					"verifiedAt": "2026-11-25T13:43:38Z",
+					"verifiedAt": "2026-11-25T13:55:15Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -386,7 +386,7 @@
 						"recordId": "964948976"
 					},
 					"fetchedAt": "2026-11-18T13:37:58Z",
-					"verifiedAt": "2026-11-25T13:43:38Z",
+					"verifiedAt": "2026-11-25T13:55:15Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -425,7 +425,7 @@
 						"recordId": "992849037"
 					},
 					"fetchedAt": "2026-11-18T13:37:58Z",
-					"verifiedAt": "2026-11-25T13:43:38Z",
+					"verifiedAt": "2026-11-25T13:55:15Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -456,7 +456,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.villmarksgaard.no/",
 					"fetchedAt": "2026-11-18T13:37:58Z",
-					"verifiedAt": "2026-11-25T13:43:38Z",
+					"verifiedAt": "2026-11-25T13:55:15Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -497,7 +497,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:37:58Z",
-					"verifiedAt": "2026-11-25T13:43:38Z",
+					"verifiedAt": "2026-11-25T13:55:15Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -555,7 +555,7 @@
 						"recordId": "964948976"
 					},
 					"fetchedAt": "2026-11-18T13:37:48Z",
-					"verifiedAt": "2026-11-25T13:43:38Z",
+					"verifiedAt": "2026-11-25T13:55:15Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -594,7 +594,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:37:48Z",
-					"verifiedAt": "2026-11-25T13:43:38Z",
+					"verifiedAt": "2026-11-25T13:55:15Z",
 					"gates": [
 						{
 							"gate": "source",

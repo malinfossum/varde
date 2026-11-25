@@ -6,7 +6,7 @@
 		"national": "sha256:b1bcb011b48ab138a21e5201d5ec2438a79e8ee9386ece7cd4a52e5fba3e5a5c",
 		"curated": "sha256:f041d839f9ee26a64437a7bfe8706b603ad20d3203e4897938abd65c79c30dc4",
 		"nklm": "2026-01-01",
-		"rules": 16
+		"rules": 17
 	},
 	"units": [
 		{
@@ -34,7 +34,7 @@
 						"recordId": "939984194"
 					},
 					"fetchedAt": "2026-11-18T13:40:36Z",
-					"verifiedAt": "2026-11-25T13:43:38Z",
+					"verifiedAt": "2026-11-25T13:55:15Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -73,7 +73,7 @@
 						"recordId": "914550610"
 					},
 					"fetchedAt": "2026-11-18T13:40:36Z",
-					"verifiedAt": "2026-11-25T13:43:38Z",
+					"verifiedAt": "2026-11-25T13:55:15Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -112,7 +112,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:40:36Z",
-					"verifiedAt": "2026-11-25T13:43:38Z",
+					"verifiedAt": "2026-11-25T13:55:15Z",
 					"gates": [
 						{
 							"gate": "source",
