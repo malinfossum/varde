@@ -28,6 +28,9 @@ export type MatchInput = {
 	addressId: (address: string) => string | undefined
 	kommuneHost?: string
 	nklmLegevakt: (pageName: string) => boolean
+	// The unit ids I answered include: false in the curated file. Such a unit never folds into a
+	// Nav office: its page would come back in through the office.
+	excluded?: ReadonlySet<string>
 }
 
 export type MatchResult = {
@@ -112,14 +115,15 @@ function belongs(
 // about the office is the same office (ruled 25.11.2026), so a group with exactly the office's name
 // (the Brreg name, or the page heading for a page with no Brreg unit) folds into the office's
 // group, page and all. The office keeps its own name and inclusion. Only an exact name folds, and
-// only into the one office with that name: "NAV X arbeid og ytelser" is another service.
-function foldIntoNavOffices(groups: Map<string, UnitGroup>): void {
+// only into the one office with that name: "NAV X arbeid og ytelser" is another service. A group
+// I answered include: false stays apart, so verify leaves it and its page out.
+function foldIntoNavOffices(groups: Map<string, UnitGroup>, excluded: ReadonlySet<string>): void {
 	const isOffice = (g: UnitGroup) =>
 		g.unit !== undefined && g.pages.some((p) => isNavOfficeUrl(p.finalUrl))
 	const nameOf = (g: UnitGroup) => normaliseText(g.unit?.name ?? g.name)
 	const offices = [...groups.values()].filter(isOffice)
 	for (const g of [...groups.values()]) {
-		if (isOffice(g)) continue
+		if (isOffice(g) || excluded.has(g.unitId)) continue
 		const same = offices.filter((o) => nameOf(o) === nameOf(g))
 		const office = same.length === 1 ? same[0] : undefined
 		if (office === undefined) continue
@@ -267,7 +271,7 @@ export function matchUnits(input: MatchInput): MatchResult {
 			},
 		})
 	}
-	foldIntoNavOffices(groups)
+	foldIntoNavOffices(groups, input.excluded ?? new Set())
 	const unitsWithoutPage = units.filter((u) => !pagesOf.has(u)).length
 	return {
 		groups: [...groups.values()].sort(byUnitId),

@@ -315,6 +315,9 @@ export async function verifyKommune(
 		addressId: (a) => addresses.get(a)?.addressId,
 		...(k.site === undefined ? {} : { kommuneHost: k.site.host }),
 		nklmLegevakt: (name) => nklmHere.some((r) => namesMatch(r.name, name)),
+		excluded: new Set(
+			(input.curated?.units ?? []).filter((u) => u.include === false).map((u) => u.unitId)
+		),
 	})
 	const sharers = new Map<string, UnitGroup[]>()
 	for (const g of match.groups)

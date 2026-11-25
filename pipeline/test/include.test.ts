@@ -253,6 +253,25 @@ describe("matchUnits: the kommune's page about a Nav office", () => {
 		expect(result.groups[0]?.inclusion).toEqual(alone?.inclusion)
 	})
 
+	it("never folds a unit I answered no to include, so its page stays out of the office", () => {
+		const kommunePart = unit({
+			orgNumber: "999999994",
+			name: "NAV EKSEMPEL",
+			naeringskode: "88.995",
+			parent: "999999980",
+			website: `${K}/nav/`,
+		})
+		const result = matchUnits({
+			...base,
+			national,
+			units: [state, kommunePart],
+			pages: [navPage, page(`${K}/nav/`, {}, "Nav Eksempel")],
+			excluded: new Set(["org:999999994"]),
+		})
+		expect(result.groups.map((g) => g.unitId)).toEqual(["org:999999993", "org:999999994"])
+		expect(result.groups[0]?.pages.map((p) => p.finalUrl)).toEqual([NAV_PAGE])
+	})
+
 	it("folds a kommune page with no Brreg unit that names the office", () => {
 		const result = matchUnits({
 			...base,
