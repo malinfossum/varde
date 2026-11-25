@@ -3,6 +3,26 @@
 		{
 			"kind": "disagreement",
 			"keyId": 11,
+			"unitId": "org:933714829",
+			"field": "phone",
+			"fingerprint": "sha256:5a0c63e1e16e55ee4b03913c8f8ae96390346ec80796cb197e936a9c53407499",
+			"ruling": "pipelineWrong",
+			"note": "Pipeline wrong: Nav's number is 55 55 33 33 for every office in the country; the key has it right.",
+			"by": "me"
+		},
+		{
+			"kind": "disagreement",
+			"keyId": 11,
+			"unitId": "org:933714829",
+			"field": "website",
+			"fingerprint": "sha256:200b24076c37e3da8cac53b600208b3ec326ba8f240035daf97912cc21d5b190",
+			"ruling": "pipelineWrong",
+			"note": "Pipeline wrong: it gives Hamar kommune's page about Nav. The key is out of date too; the right page is https://www.nav.no/kontor/nav-hamar.",
+			"by": "me"
+		},
+		{
+			"kind": "disagreement",
+			"keyId": 11,
 			"unitId": "org:990229023",
 			"field": "openingHours",
 			"fingerprint": "sha256:577be5ddf84d822899d39d26f17cc93cc43472cc52a222e590c6f8fdad279d59",
@@ -32,6 +52,26 @@
 		},
 		{
 			"kind": "disagreement",
+			"keyId": 101,
+			"unitId": "org:994011073",
+			"field": "openingHours",
+			"fingerprint": "sha256:577be5ddf84d822899d39d26f17cc93cc43472cc52a222e590c6f8fdad279d59",
+			"ruling": "pipelineWrong",
+			"note": "Live Nav Ringsaker page (org number matches) now shows Monday 12.00-13.00, Wednesday 12.00-13.00, Friday 10.00-11.00, Tue/Thu appointment only. Pipeline and key both hold the older 12-14/10-12 hours: outdated.",
+			"by": "me"
+		},
+		{
+			"kind": "disagreement",
+			"keyId": 101,
+			"unitId": "org:994011073",
+			"field": "phone",
+			"fingerprint": "sha256:e8800b6ae16b6c2a835b3714c1e04b5ae1901828d8092e2e8c9ea91ef92642e1",
+			"ruling": "pipelineWrong",
+			"note": "Pipeline value is Ringsaker kommune's switchboard from the Brreg kommune record. The live Nav Ringsaker page gives Nav's national number, the key's value.",
+			"by": "me"
+		},
+		{
+			"kind": "disagreement",
 			"keyId": 104,
 			"unitId": "org:992972831",
 			"field": "openingHours",
@@ -42,62 +82,12 @@
 		},
 		{
 			"kind": "disagreement",
-			"keyId": 302,
-			"unitId": "org:989425226",
-			"field": "openingHours",
-			"fingerprint": "sha256:bbb8c0cb54309c59b0118f2192f98c9a86bb83e3d18de1ec532fa762fa2d1cb5",
-			"ruling": "right",
-			"note": "Checked by hand in my browser: the source page shows the pipeline value, and the key value is right too.",
-			"by": "me"
-		},
-		{
-			"kind": "disagreement",
-			"keyId": 302,
-			"unitId": "org:989425226",
+			"keyId": 113,
+			"unitId": "org:993500747",
 			"field": "phone",
-			"fingerprint": "sha256:5a0c63e1e16e55ee4b03913c8f8ae96390346ec80796cb197e936a9c53407499",
+			"fingerprint": "sha256:8d8748af59d752f61e26a6ab01b98bd941d34267edb6171c2e8e1390039e7c54",
 			"ruling": "pipelineWrong",
-			"note": "Checked by hand in my browser: the source page does not show the pipeline value. The key value is right.",
-			"by": "me"
-		},
-		{
-			"kind": "disagreement",
-			"keyId": 241,
-			"unitId": "adr:285701987:sentrum-helsestasjon-for-ungdom-hfu",
-			"field": "website",
-			"fingerprint": "sha256:700400c09aef19c8e1168ad493b8e7fc5c10ca324cc002f90aa05994ae12b154",
-			"ruling": "right",
-			"note": "Live page loads (200) and its heading names this unit. The key holds only the Oslo kommune front page; the pipeline has the unit own page.",
-			"by": "me"
-		},
-		{
-			"kind": "disagreement",
-			"keyId": 232,
-			"unitId": "adr:285701987:ung-arena-oslo-sentrum",
-			"field": "website",
-			"fingerprint": "sha256:8b013d3811f9ca3a20cd79a19132dca5c65dcef364d10eb129b4a9a1ecd781b4",
-			"ruling": "right",
-			"note": "Live page loads (200) and its heading names this unit. The key holds only the Oslo kommune front page; the pipeline has the unit own page.",
-			"by": "me"
-		},
-		{
-			"kind": "disagreement",
-			"keyId": 230,
-			"unitId": "adr:285801670:rask-psykisk-helsehjelp-bydel-ullern",
-			"field": "website",
-			"fingerprint": "sha256:ea8b25e3b739bced591bcf6f8df4994ff9deb52b46bc74205bc726b5f6750d51",
-			"ruling": "right",
-			"note": "Live page loads (200) and its heading names this unit. The key holds only the Oslo kommune front page; the pipeline has the unit own page.",
-			"by": "me"
-		},
-		{
-			"kind": "disagreement",
-			"keyId": 229,
-			"unitId": "adr:6391482942:rask-psykisk-helsehjelp-bydel-alna",
-			"field": "website",
-			"fingerprint": "sha256:40b45149b8a58f20ec9db87bd6e18544d35285cc171e5e1da8d063bd15c99421",
-			"ruling": "right",
-			"note": "Live page loads (200) and its heading names this unit. The key holds only the Oslo kommune front page; the pipeline has the unit own page.",
+			"note": "Pipeline value is Elverum kommune's switchboard from the Brreg kommune record. The live Nav Elverum page (org number matches) gives Nav's national number, the key's value.",
 			"by": "me"
 		},
 		{
@@ -162,18 +152,18 @@
 		},
 		{
 			"kind": "disagreement",
-			"keyId": 209,
-			"unitId": "org:990228884",
+			"keyId": 203,
+			"unitId": "org:991381163",
 			"field": "openingHours",
 			"fingerprint": "sha256:f1c3166aaf78cb197d3406d67b790eac5468e3d1718c592c15ee5477a484fe38",
-			"ruling": "pipelineWrong",
-			"note": "Live page shows Mon-Fri 11.00-15.00 as in the pipeline, but also \"every Wednesday drop-in for economy advice 9 to 11\", which the key has and the pipeline misses (partial).",
+			"ruling": "right",
+			"note": "Live page table \"Åpningstider når du ikke har avtale\" shows Mon-Fri 11.00-15.00, matching the pipeline. The key adds the national contact centre phone time (weekdays 9-15), which the page lists under the phone number, not as office hours.",
 			"by": "me"
 		},
 		{
 			"kind": "disagreement",
-			"keyId": 209,
-			"unitId": "org:990228884",
+			"keyId": 203,
+			"unitId": "org:991381163",
 			"field": "phone",
 			"fingerprint": "sha256:d00853477875c095f8b6d54cc826c57474782c919aa79acee08b9e832d86b518",
 			"ruling": "pipelineWrong",
@@ -182,12 +172,102 @@
 		},
 		{
 			"kind": "disagreement",
-			"keyId": 209,
-			"unitId": "org:990228884",
+			"keyId": 203,
+			"unitId": "org:991381163",
 			"field": "website",
-			"fingerprint": "sha256:498ce775d9d9342fd076dfb4f0fbbeb5c3857132ef4ed29528f46b754a916d0b",
+			"fingerprint": "sha256:e4069cba2f6939d62ea59b7d0f2c634a5feb4dea3576c141c39238f7f741eecf",
 			"ruling": "right",
-			"note": "Live page is the office own page, heading \"Nav Sagene\". The key holds the generic nav.no front page.",
+			"note": "Live page is the office own page, heading \"Nav Frogner\". The key holds the generic nav.no front page.",
+			"by": "me"
+		},
+		{
+			"kind": "disagreement",
+			"keyId": 204,
+			"unitId": "org:994753924",
+			"field": "openingHours",
+			"fingerprint": "sha256:f1c3166aaf78cb197d3406d67b790eac5468e3d1718c592c15ee5477a484fe38",
+			"ruling": "right",
+			"note": "Live Nav Gamle Oslo page lists drop-in Monday to Friday 11.00-15.00, matching the pipeline. The key's phone time (weekdays 9-15) belongs to Nav's national phone line, so same hours written differently.",
+			"by": "me"
+		},
+		{
+			"kind": "disagreement",
+			"keyId": 204,
+			"unitId": "org:994753924",
+			"field": "phone",
+			"fingerprint": "sha256:d00853477875c095f8b6d54cc826c57474782c919aa79acee08b9e832d86b518",
+			"ruling": "pipelineWrong",
+			"note": "Pipeline value is Oslo kommune's switchboard from the parent Brreg record. The live Nav Gamle Oslo page (org number matches) gives Nav's national number, the key's value.",
+			"by": "me"
+		},
+		{
+			"kind": "disagreement",
+			"keyId": 204,
+			"unitId": "org:994753924",
+			"field": "website",
+			"fingerprint": "sha256:bd0b4b3c9bd05e2fd02273a1bdf7a25f4f23f20260d4f550eeb678cee170653e",
+			"ruling": "right",
+			"note": "Live page is the Nav Gamle Oslo office page with this unit's org number. The key holds the nav.no front page; the office page is more specific and still valid.",
+			"by": "me"
+		},
+		{
+			"kind": "disagreement",
+			"keyId": 205,
+			"unitId": "org:992516100",
+			"field": "openingHours",
+			"fingerprint": "sha256:f1c3166aaf78cb197d3406d67b790eac5468e3d1718c592c15ee5477a484fe38",
+			"ruling": "right",
+			"note": "Live page: Åpningstider når du ikke har avtale, Mandag to Fredag 11.00–15.00, matching the pipeline. The key adds telefontid 9–15, which belongs to the national Nav phone line, not drop-in hours. Same hours written differently.",
+			"by": "me"
+		},
+		{
+			"kind": "disagreement",
+			"keyId": 205,
+			"unitId": "org:992516100",
+			"field": "phone",
+			"fingerprint": "sha256:d00853477875c095f8b6d54cc826c57474782c919aa79acee08b9e832d86b518",
+			"ruling": "pipelineWrong",
+			"note": "02 180 comes from the Brreg record of Oslo kommune (org 958935420), the kommune switchboard, not this Nav office. The live office page shows only 55 55 33 33 (4 times) and never 02 180.",
+			"by": "me"
+		},
+		{
+			"kind": "disagreement",
+			"keyId": 205,
+			"unitId": "org:992516100",
+			"field": "website",
+			"fingerprint": "sha256:24cd5fbb95ada994f01494b6217fa590eb03a490c98c5cafd379e2305da20fb9",
+			"ruling": "right",
+			"note": "Live page is the office own Nav page, heading names the office. The key holds the generic nav.no front page; the pipeline holds the unit page. Both valid, pipeline more specific.",
+			"by": "me"
+		},
+		{
+			"kind": "disagreement",
+			"keyId": 206,
+			"unitId": "org:994672851",
+			"field": "openingHours",
+			"fingerprint": "sha256:f1c3166aaf78cb197d3406d67b790eac5468e3d1718c592c15ee5477a484fe38",
+			"ruling": "right",
+			"note": "Live page: Åpningstider når du ikke har avtale, Mandag to Fredag 11.00–15.00, matching the pipeline. The key adds telefontid 9–15, which belongs to the national Nav phone line, not drop-in hours. Same hours written differently.",
+			"by": "me"
+		},
+		{
+			"kind": "disagreement",
+			"keyId": 206,
+			"unitId": "org:994672851",
+			"field": "phone",
+			"fingerprint": "sha256:d00853477875c095f8b6d54cc826c57474782c919aa79acee08b9e832d86b518",
+			"ruling": "pipelineWrong",
+			"note": "Pipeline value is Oslo kommune's switchboard from the parent Brreg record, not the Nav office. The live Nav Grunerlokka page (org number matches) gives Nav's national number, which is the key's value.",
+			"by": "me"
+		},
+		{
+			"kind": "disagreement",
+			"keyId": 206,
+			"unitId": "org:994672851",
+			"field": "website",
+			"fingerprint": "sha256:5c01c5d624bd94647e260bb7e83ccf9e44ecad2e9f27e17d356c9491175e6cb0",
+			"ruling": "right",
+			"note": "Live page is the Nav Grunerlokka office page and shows this unit's org number. The key holds the nav.no front page; the office page is more specific and still valid.",
 			"by": "me"
 		},
 		{
@@ -232,18 +312,48 @@
 		},
 		{
 			"kind": "disagreement",
-			"keyId": 203,
-			"unitId": "org:991381163",
+			"keyId": 208,
+			"unitId": "org:994753908",
 			"field": "openingHours",
 			"fingerprint": "sha256:f1c3166aaf78cb197d3406d67b790eac5468e3d1718c592c15ee5477a484fe38",
 			"ruling": "right",
-			"note": "Live page table \"Åpningstider når du ikke har avtale\" shows Mon-Fri 11.00-15.00, matching the pipeline. The key adds the national contact centre phone time (weekdays 9-15), which the page lists under the phone number, not as office hours.",
+			"note": "Live Nav Nordstrand page lists drop-in Monday to Friday 11.00-15.00, matching the pipeline. The key's phone time (weekdays 9-15) belongs to Nav's national phone line, so same hours written differently.",
 			"by": "me"
 		},
 		{
 			"kind": "disagreement",
-			"keyId": 203,
-			"unitId": "org:991381163",
+			"keyId": 208,
+			"unitId": "org:994753908",
+			"field": "phone",
+			"fingerprint": "sha256:d00853477875c095f8b6d54cc826c57474782c919aa79acee08b9e832d86b518",
+			"ruling": "pipelineWrong",
+			"note": "Pipeline value is Oslo kommune's switchboard from the parent Brreg record. The live Nav Nordstrand page (org number matches) gives Nav's national number, the key's value.",
+			"by": "me"
+		},
+		{
+			"kind": "disagreement",
+			"keyId": 208,
+			"unitId": "org:994753908",
+			"field": "website",
+			"fingerprint": "sha256:1db08462c9aef027bb2420765087fd3bf8b9c135262b9067ae7ac9a78e558c6b",
+			"ruling": "right",
+			"note": "Live page is the Nav Nordstrand office page with this unit's org number. The key holds the nav.no front page; the office page is more specific and still valid.",
+			"by": "me"
+		},
+		{
+			"kind": "disagreement",
+			"keyId": 209,
+			"unitId": "org:990228884",
+			"field": "openingHours",
+			"fingerprint": "sha256:f1c3166aaf78cb197d3406d67b790eac5468e3d1718c592c15ee5477a484fe38",
+			"ruling": "pipelineWrong",
+			"note": "Live page shows Mon-Fri 11.00-15.00 as in the pipeline, but also \"every Wednesday drop-in for economy advice 9 to 11\", which the key has and the pipeline misses (partial).",
+			"by": "me"
+		},
+		{
+			"kind": "disagreement",
+			"keyId": 209,
+			"unitId": "org:990228884",
 			"field": "phone",
 			"fingerprint": "sha256:d00853477875c095f8b6d54cc826c57474782c919aa79acee08b9e832d86b518",
 			"ruling": "pipelineWrong",
@@ -252,112 +362,12 @@
 		},
 		{
 			"kind": "disagreement",
-			"keyId": 203,
-			"unitId": "org:991381163",
+			"keyId": 209,
+			"unitId": "org:990228884",
 			"field": "website",
-			"fingerprint": "sha256:e4069cba2f6939d62ea59b7d0f2c634a5feb4dea3576c141c39238f7f741eecf",
+			"fingerprint": "sha256:498ce775d9d9342fd076dfb4f0fbbeb5c3857132ef4ed29528f46b754a916d0b",
 			"ruling": "right",
-			"note": "Live page is the office own page, heading \"Nav Frogner\". The key holds the generic nav.no front page.",
-			"by": "me"
-		},
-		{
-			"kind": "disagreement",
-			"keyId": 214,
-			"unitId": "org:991381295",
-			"field": "address",
-			"fingerprint": "sha256:28ef11568c2dd700a32e586008841b7c5186edd8c822fc8a3f2aae6ffd7fbc45",
-			"ruling": "right",
-			"note": "Live page shows Besøksadresse Sørkedalsveien 150A, 0754 OSLO, with the entrance note as a separate line below. Pipeline holds the address itself; the key adds the entrance direction. Same address, not stale.",
-			"by": "me"
-		},
-		{
-			"kind": "disagreement",
-			"keyId": 214,
-			"unitId": "org:991381295",
-			"field": "openingHours",
-			"fingerprint": "sha256:f1c3166aaf78cb197d3406d67b790eac5468e3d1718c592c15ee5477a484fe38",
-			"ruling": "right",
-			"note": "Live page: Åpningstider når du ikke har avtale, Mandag to Fredag 11.00–15.00, matching the pipeline. The key adds telefontid 9–15, which belongs to the national Nav phone line, not drop-in hours. Same hours written differently.",
-			"by": "me"
-		},
-		{
-			"kind": "disagreement",
-			"keyId": 214,
-			"unitId": "org:991381295",
-			"field": "phone",
-			"fingerprint": "sha256:d00853477875c095f8b6d54cc826c57474782c919aa79acee08b9e832d86b518",
-			"ruling": "pipelineWrong",
-			"note": "02 180 comes from the Brreg record of Oslo kommune (org 958935420), the kommune switchboard, not this Nav office. The live office page shows only 55 55 33 33 (4 times) and never 02 180.",
-			"by": "me"
-		},
-		{
-			"kind": "disagreement",
-			"keyId": 214,
-			"unitId": "org:991381295",
-			"field": "website",
-			"fingerprint": "sha256:44f1da7aabf7d6fa4718d585e32ab8a990c702ced6200fe278b0e703e13b7d1a",
-			"ruling": "right",
-			"note": "Live page is the office own Nav page, heading names the office. The key holds the generic nav.no front page; the pipeline holds the unit page. Both valid, pipeline more specific.",
-			"by": "me"
-		},
-		{
-			"kind": "disagreement",
-			"keyId": 213,
-			"unitId": "org:992515422",
-			"field": "openingHours",
-			"fingerprint": "sha256:f1c3166aaf78cb197d3406d67b790eac5468e3d1718c592c15ee5477a484fe38",
-			"ruling": "right",
-			"note": "Live page: Åpningstider når du ikke har avtale, Mandag to Fredag 11.00–15.00, matching the pipeline. The key adds telefontid 9–15, which belongs to the national Nav phone line, not drop-in hours. Same hours written differently.",
-			"by": "me"
-		},
-		{
-			"kind": "disagreement",
-			"keyId": 213,
-			"unitId": "org:992515422",
-			"field": "phone",
-			"fingerprint": "sha256:d00853477875c095f8b6d54cc826c57474782c919aa79acee08b9e832d86b518",
-			"ruling": "pipelineWrong",
-			"note": "02 180 comes from the Brreg record of Oslo kommune (org 958935420), the kommune switchboard, not this Nav office. The live office page shows only 55 55 33 33 (4 times) and never 02 180.",
-			"by": "me"
-		},
-		{
-			"kind": "disagreement",
-			"keyId": 213,
-			"unitId": "org:992515422",
-			"field": "website",
-			"fingerprint": "sha256:8a52710fa7a1efe4ed9df908cf0c713113d089e203447fa6b2fc64ae229eeb14",
-			"ruling": "right",
-			"note": "Live page is the office own Nav page, heading names the office. The key holds the generic nav.no front page; the pipeline holds the unit page. Both valid, pipeline more specific.",
-			"by": "me"
-		},
-		{
-			"kind": "disagreement",
-			"keyId": 205,
-			"unitId": "org:992516100",
-			"field": "openingHours",
-			"fingerprint": "sha256:f1c3166aaf78cb197d3406d67b790eac5468e3d1718c592c15ee5477a484fe38",
-			"ruling": "right",
-			"note": "Live page: Åpningstider når du ikke har avtale, Mandag to Fredag 11.00–15.00, matching the pipeline. The key adds telefontid 9–15, which belongs to the national Nav phone line, not drop-in hours. Same hours written differently.",
-			"by": "me"
-		},
-		{
-			"kind": "disagreement",
-			"keyId": 205,
-			"unitId": "org:992516100",
-			"field": "phone",
-			"fingerprint": "sha256:d00853477875c095f8b6d54cc826c57474782c919aa79acee08b9e832d86b518",
-			"ruling": "pipelineWrong",
-			"note": "02 180 comes from the Brreg record of Oslo kommune (org 958935420), the kommune switchboard, not this Nav office. The live office page shows only 55 55 33 33 (4 times) and never 02 180.",
-			"by": "me"
-		},
-		{
-			"kind": "disagreement",
-			"keyId": 205,
-			"unitId": "org:992516100",
-			"field": "website",
-			"fingerprint": "sha256:24cd5fbb95ada994f01494b6217fa590eb03a490c98c5cafd379e2305da20fb9",
-			"ruling": "right",
-			"note": "Live page is the office own Nav page, heading names the office. The key holds the generic nav.no front page; the pipeline holds the unit page. Both valid, pipeline more specific.",
+			"note": "Live page is the office own page, heading \"Nav Sagene\". The key holds the generic nav.no front page.",
 			"by": "me"
 		},
 		{
@@ -422,6 +432,76 @@
 		},
 		{
 			"kind": "disagreement",
+			"keyId": 213,
+			"unitId": "org:992515422",
+			"field": "openingHours",
+			"fingerprint": "sha256:f1c3166aaf78cb197d3406d67b790eac5468e3d1718c592c15ee5477a484fe38",
+			"ruling": "right",
+			"note": "Live page: Åpningstider når du ikke har avtale, Mandag to Fredag 11.00–15.00, matching the pipeline. The key adds telefontid 9–15, which belongs to the national Nav phone line, not drop-in hours. Same hours written differently.",
+			"by": "me"
+		},
+		{
+			"kind": "disagreement",
+			"keyId": 213,
+			"unitId": "org:992515422",
+			"field": "phone",
+			"fingerprint": "sha256:d00853477875c095f8b6d54cc826c57474782c919aa79acee08b9e832d86b518",
+			"ruling": "pipelineWrong",
+			"note": "02 180 comes from the Brreg record of Oslo kommune (org 958935420), the kommune switchboard, not this Nav office. The live office page shows only 55 55 33 33 (4 times) and never 02 180.",
+			"by": "me"
+		},
+		{
+			"kind": "disagreement",
+			"keyId": 213,
+			"unitId": "org:992515422",
+			"field": "website",
+			"fingerprint": "sha256:8a52710fa7a1efe4ed9df908cf0c713113d089e203447fa6b2fc64ae229eeb14",
+			"ruling": "right",
+			"note": "Live page is the office own Nav page, heading names the office. The key holds the generic nav.no front page; the pipeline holds the unit page. Both valid, pipeline more specific.",
+			"by": "me"
+		},
+		{
+			"kind": "disagreement",
+			"keyId": 214,
+			"unitId": "org:991381295",
+			"field": "address",
+			"fingerprint": "sha256:28ef11568c2dd700a32e586008841b7c5186edd8c822fc8a3f2aae6ffd7fbc45",
+			"ruling": "right",
+			"note": "Live page shows Besøksadresse Sørkedalsveien 150A, 0754 OSLO, with the entrance note as a separate line below. Pipeline holds the address itself; the key adds the entrance direction. Same address, not stale.",
+			"by": "me"
+		},
+		{
+			"kind": "disagreement",
+			"keyId": 214,
+			"unitId": "org:991381295",
+			"field": "openingHours",
+			"fingerprint": "sha256:f1c3166aaf78cb197d3406d67b790eac5468e3d1718c592c15ee5477a484fe38",
+			"ruling": "right",
+			"note": "Live page: Åpningstider når du ikke har avtale, Mandag to Fredag 11.00–15.00, matching the pipeline. The key adds telefontid 9–15, which belongs to the national Nav phone line, not drop-in hours. Same hours written differently.",
+			"by": "me"
+		},
+		{
+			"kind": "disagreement",
+			"keyId": 214,
+			"unitId": "org:991381295",
+			"field": "phone",
+			"fingerprint": "sha256:d00853477875c095f8b6d54cc826c57474782c919aa79acee08b9e832d86b518",
+			"ruling": "pipelineWrong",
+			"note": "02 180 comes from the Brreg record of Oslo kommune (org 958935420), the kommune switchboard, not this Nav office. The live office page shows only 55 55 33 33 (4 times) and never 02 180.",
+			"by": "me"
+		},
+		{
+			"kind": "disagreement",
+			"keyId": 214,
+			"unitId": "org:991381295",
+			"field": "website",
+			"fingerprint": "sha256:44f1da7aabf7d6fa4718d585e32ab8a990c702ced6200fe278b0e703e13b7d1a",
+			"ruling": "right",
+			"note": "Live page is the office own Nav page, heading names the office. The key holds the generic nav.no front page; the pipeline holds the unit page. Both valid, pipeline more specific.",
+			"by": "me"
+		},
+		{
+			"kind": "disagreement",
 			"keyId": 215,
 			"unitId": "org:992517379",
 			"field": "openingHours",
@@ -452,92 +532,62 @@
 		},
 		{
 			"kind": "disagreement",
-			"keyId": 206,
-			"unitId": "org:994672851",
-			"field": "openingHours",
-			"fingerprint": "sha256:f1c3166aaf78cb197d3406d67b790eac5468e3d1718c592c15ee5477a484fe38",
-			"ruling": "right",
-			"note": "Live page: Åpningstider når du ikke har avtale, Mandag to Fredag 11.00–15.00, matching the pipeline. The key adds telefontid 9–15, which belongs to the national Nav phone line, not drop-in hours. Same hours written differently.",
-			"by": "me"
-		},
-		{
-			"kind": "disagreement",
-			"keyId": 206,
-			"unitId": "org:994672851",
-			"field": "phone",
-			"fingerprint": "sha256:d00853477875c095f8b6d54cc826c57474782c919aa79acee08b9e832d86b518",
-			"ruling": "pipelineWrong",
-			"note": "Pipeline value is Oslo kommune's switchboard from the parent Brreg record, not the Nav office. The live Nav Grunerlokka page (org number matches) gives Nav's national number, which is the key's value.",
-			"by": "me"
-		},
-		{
-			"kind": "disagreement",
-			"keyId": 206,
-			"unitId": "org:994672851",
+			"keyId": 229,
+			"unitId": "adr:6391482942:rask-psykisk-helsehjelp-bydel-alna",
 			"field": "website",
-			"fingerprint": "sha256:5c01c5d624bd94647e260bb7e83ccf9e44ecad2e9f27e17d356c9491175e6cb0",
+			"fingerprint": "sha256:40b45149b8a58f20ec9db87bd6e18544d35285cc171e5e1da8d063bd15c99421",
 			"ruling": "right",
-			"note": "Live page is the Nav Grunerlokka office page and shows this unit's org number. The key holds the nav.no front page; the office page is more specific and still valid.",
+			"note": "Live page loads (200) and its heading names this unit. The key holds only the Oslo kommune front page; the pipeline has the unit own page.",
 			"by": "me"
 		},
 		{
 			"kind": "disagreement",
-			"keyId": 208,
-			"unitId": "org:994753908",
-			"field": "openingHours",
-			"fingerprint": "sha256:f1c3166aaf78cb197d3406d67b790eac5468e3d1718c592c15ee5477a484fe38",
-			"ruling": "right",
-			"note": "Live Nav Nordstrand page lists drop-in Monday to Friday 11.00-15.00, matching the pipeline. The key's phone time (weekdays 9-15) belongs to Nav's national phone line, so same hours written differently.",
-			"by": "me"
-		},
-		{
-			"kind": "disagreement",
-			"keyId": 208,
-			"unitId": "org:994753908",
-			"field": "phone",
-			"fingerprint": "sha256:d00853477875c095f8b6d54cc826c57474782c919aa79acee08b9e832d86b518",
-			"ruling": "pipelineWrong",
-			"note": "Pipeline value is Oslo kommune's switchboard from the parent Brreg record. The live Nav Nordstrand page (org number matches) gives Nav's national number, the key's value.",
-			"by": "me"
-		},
-		{
-			"kind": "disagreement",
-			"keyId": 208,
-			"unitId": "org:994753908",
+			"keyId": 230,
+			"unitId": "adr:285801670:rask-psykisk-helsehjelp-bydel-ullern",
 			"field": "website",
-			"fingerprint": "sha256:1db08462c9aef027bb2420765087fd3bf8b9c135262b9067ae7ac9a78e558c6b",
+			"fingerprint": "sha256:ea8b25e3b739bced591bcf6f8df4994ff9deb52b46bc74205bc726b5f6750d51",
 			"ruling": "right",
-			"note": "Live page is the Nav Nordstrand office page with this unit's org number. The key holds the nav.no front page; the office page is more specific and still valid.",
+			"note": "Live page loads (200) and its heading names this unit. The key holds only the Oslo kommune front page; the pipeline has the unit own page.",
 			"by": "me"
 		},
 		{
 			"kind": "disagreement",
-			"keyId": 204,
-			"unitId": "org:994753924",
-			"field": "openingHours",
-			"fingerprint": "sha256:f1c3166aaf78cb197d3406d67b790eac5468e3d1718c592c15ee5477a484fe38",
-			"ruling": "right",
-			"note": "Live Nav Gamle Oslo page lists drop-in Monday to Friday 11.00-15.00, matching the pipeline. The key's phone time (weekdays 9-15) belongs to Nav's national phone line, so same hours written differently.",
-			"by": "me"
-		},
-		{
-			"kind": "disagreement",
-			"keyId": 204,
-			"unitId": "org:994753924",
-			"field": "phone",
-			"fingerprint": "sha256:d00853477875c095f8b6d54cc826c57474782c919aa79acee08b9e832d86b518",
-			"ruling": "pipelineWrong",
-			"note": "Pipeline value is Oslo kommune's switchboard from the parent Brreg record. The live Nav Gamle Oslo page (org number matches) gives Nav's national number, the key's value.",
-			"by": "me"
-		},
-		{
-			"kind": "disagreement",
-			"keyId": 204,
-			"unitId": "org:994753924",
+			"keyId": 232,
+			"unitId": "adr:285701987:ung-arena-oslo-sentrum",
 			"field": "website",
-			"fingerprint": "sha256:bd0b4b3c9bd05e2fd02273a1bdf7a25f4f23f20260d4f550eeb678cee170653e",
+			"fingerprint": "sha256:8b013d3811f9ca3a20cd79a19132dca5c65dcef364d10eb129b4a9a1ecd781b4",
 			"ruling": "right",
-			"note": "Live page is the Nav Gamle Oslo office page with this unit's org number. The key holds the nav.no front page; the office page is more specific and still valid.",
+			"note": "Live page loads (200) and its heading names this unit. The key holds only the Oslo kommune front page; the pipeline has the unit own page.",
+			"by": "me"
+		},
+		{
+			"kind": "disagreement",
+			"keyId": 241,
+			"unitId": "adr:285701987:sentrum-helsestasjon-for-ungdom-hfu",
+			"field": "website",
+			"fingerprint": "sha256:700400c09aef19c8e1168ad493b8e7fc5c10ca324cc002f90aa05994ae12b154",
+			"ruling": "right",
+			"note": "Live page loads (200) and its heading names this unit. The key holds only the Oslo kommune front page; the pipeline has the unit own page.",
+			"by": "me"
+		},
+		{
+			"kind": "disagreement",
+			"keyId": 302,
+			"unitId": "org:989425226",
+			"field": "openingHours",
+			"fingerprint": "sha256:bbb8c0cb54309c59b0118f2192f98c9a86bb83e3d18de1ec532fa762fa2d1cb5",
+			"ruling": "right",
+			"note": "Checked by hand in my browser: the source page shows the pipeline value, and the key value is right too.",
+			"by": "me"
+		},
+		{
+			"kind": "disagreement",
+			"keyId": 302,
+			"unitId": "org:989425226",
+			"field": "phone",
+			"fingerprint": "sha256:5a0c63e1e16e55ee4b03913c8f8ae96390346ec80796cb197e936a9c53407499",
+			"ruling": "pipelineWrong",
+			"note": "Checked by hand in my browser: the source page does not show the pipeline value. The key value is right.",
 			"by": "me"
 		},
 		{
@@ -568,63 +618,6 @@
 			"fingerprint": "sha256:6dc1e8a24581d70b4fc14a9b3679b745fefd29a6c5744b47f030d9c5f71ae6f5",
 			"ruling": "right",
 			"note": "Both URLs serve the same live Lillehammer Red Cross page. The pipeline's short URL is the one Brreg lists for the unit; the key's longer path is not outdated.",
-			"by": "me"
-		},
-		{
-			"kind": "disagreement",
-			"keyId": 101,
-			"unitId": "org:994011073",
-			"field": "openingHours",
-			"fingerprint": "sha256:577be5ddf84d822899d39d26f17cc93cc43472cc52a222e590c6f8fdad279d59",
-			"ruling": "pipelineWrong",
-			"note": "Live Nav Ringsaker page (org number matches) now shows Monday 12.00-13.00, Wednesday 12.00-13.00, Friday 10.00-11.00, Tue/Thu appointment only. Pipeline and key both hold the older 12-14/10-12 hours: outdated.",
-			"by": "me"
-		},
-		{
-			"kind": "disagreement",
-			"keyId": 101,
-			"unitId": "org:994011073",
-			"field": "phone",
-			"fingerprint": "sha256:e8800b6ae16b6c2a835b3714c1e04b5ae1901828d8092e2e8c9ea91ef92642e1",
-			"ruling": "pipelineWrong",
-			"note": "Pipeline value is Ringsaker kommune's switchboard from the Brreg kommune record. The live Nav Ringsaker page gives Nav's national number, the key's value.",
-			"by": "me"
-		},
-		{
-			"kind": "disagreement",
-			"keyId": 113,
-			"unitId": "org:993500747",
-			"field": "phone",
-			"fingerprint": "sha256:8d8748af59d752f61e26a6ab01b98bd941d34267edb6171c2e8e1390039e7c54",
-			"ruling": "pipelineWrong",
-			"note": "Pipeline value is Elverum kommune's switchboard from the Brreg kommune record. The live Nav Elverum page (org number matches) gives Nav's national number, the key's value.",
-			"by": "me"
-		},
-		{
-			"kind": "sample",
-			"unitId": "org:920585817",
-			"field": "name",
-			"fingerprint": "sha256:dafca0bd050d9d14e13497017e93bb9c984e7c72fae41aa7188a0789ee996c46",
-			"ruling": "right",
-			"note": "Live page heading and Brreg both name the unit Kongsvinger SV. Note: it is a political party branch with no active board, which may be out of scope for the directory.",
-			"by": "me"
-		},
-		{
-			"kind": "sample",
-			"unitId": "org:920585817",
-			"field": "phone",
-			"fingerprint": "sha256:0d4b34a8ead051e9da3e6ace0c9993c5f8ba9068d45dbd0b08954978d878f45f",
-			"ruling": "pipelineWrong",
-			"note": "Pipeline value is Kongsvinger kommune's switchboard from the Brreg kommune record. The party branch is not a kommune unit; its live page gives no phone, only the county party email.",
-			"by": "me"
-		},
-		{
-			"kind": "sample",
-			"unitId": "org:920585817",
-			"field": "website",
-			"fingerprint": "sha256:faa237593927d25db1bdfb659b0c743bd8a058f237e31166de39e1362188ff39",
-			"ruling": "right",
-			"note": "Live page is the Kongsvinger SV branch page; Brreg's listed short URL redirects to it.",
 			"by": "me"
 		},
 		{
@@ -661,6 +654,33 @@
 			"fingerprint": "sha256:332d2fb50d5c35820c8fc5783105b1b38336397d5bb00588d2e8f0848f393eeb",
 			"ruling": "right",
 			"note": "Live page is Gran kommune's own legevakt page with the unit's contact details, address and opening hours.",
+			"by": "me"
+		},
+		{
+			"kind": "sample",
+			"unitId": "org:920585817",
+			"field": "name",
+			"fingerprint": "sha256:dafca0bd050d9d14e13497017e93bb9c984e7c72fae41aa7188a0789ee996c46",
+			"ruling": "right",
+			"note": "Live page heading and Brreg both name the unit Kongsvinger SV. Note: it is a political party branch with no active board, which may be out of scope for the directory.",
+			"by": "me"
+		},
+		{
+			"kind": "sample",
+			"unitId": "org:920585817",
+			"field": "phone",
+			"fingerprint": "sha256:0d4b34a8ead051e9da3e6ace0c9993c5f8ba9068d45dbd0b08954978d878f45f",
+			"ruling": "pipelineWrong",
+			"note": "Pipeline value is Kongsvinger kommune's switchboard from the Brreg kommune record. The party branch is not a kommune unit; its live page gives no phone, only the county party email.",
+			"by": "me"
+		},
+		{
+			"kind": "sample",
+			"unitId": "org:920585817",
+			"field": "website",
+			"fingerprint": "sha256:faa237593927d25db1bdfb659b0c743bd8a058f237e31166de39e1362188ff39",
+			"ruling": "right",
+			"note": "Live page is the Kongsvinger SV branch page; Brreg's listed short URL redirects to it.",
 			"by": "me"
 		}
 	]

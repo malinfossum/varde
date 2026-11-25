@@ -2,10 +2,11 @@
 	"kommune": "3423",
 	"inputs": {
 		"extraction": "sha256:6117086fcd3e637cbfdb9cc4bf87017b482141085fc77ea9e89048333ba6d84c",
+		"discover": "sha256:338f23bfff6906b6d8f4f8b396dac7ae1e8a2c726a69a87a57122e42fa0d616c",
 		"national": "sha256:b1bcb011b48ab138a21e5201d5ec2438a79e8ee9386ece7cd4a52e5fba3e5a5c",
 		"curated": "sha256:191c4a50a6d5134eb08daf138fd03f960e0c8464c2f17fd0bbbdd12f60bb8667",
 		"nklm": "2026-01-01",
-		"rules": 14
+		"rules": 15
 	},
 	"units": [
 		{
@@ -29,7 +30,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:40:39Z",
-					"verifiedAt": "2026-11-25T11:52:12Z",
+					"verifiedAt": "2026-11-25T12:49:34Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -66,7 +67,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:40:39Z",
-					"verifiedAt": "2026-11-25T11:52:12Z",
+					"verifiedAt": "2026-11-25T12:49:34Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -107,7 +108,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:40:39Z",
-					"verifiedAt": "2026-11-25T11:52:12Z",
+					"verifiedAt": "2026-11-25T12:49:34Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -136,7 +137,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.stor-elvdal.kommune.no/tjenester/helse-og-mestring/tildelerenheten/",
 					"fetchedAt": "2026-11-18T13:40:39Z",
-					"verifiedAt": "2026-11-25T11:52:12Z",
+					"verifiedAt": "2026-11-25T12:49:34Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -176,7 +177,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:40:39Z",
-					"verifiedAt": "2026-11-25T11:52:12Z",
+					"verifiedAt": "2026-11-25T12:49:34Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -215,7 +216,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:40:39Z",
-					"verifiedAt": "2026-11-25T11:52:12Z",
+					"verifiedAt": "2026-11-25T12:49:34Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -274,7 +275,7 @@
 						"recordId": "964948887"
 					},
 					"fetchedAt": "2026-11-18T13:36:59Z",
-					"verifiedAt": "2026-11-25T11:52:12Z",
+					"verifiedAt": "2026-11-25T12:49:34Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -313,7 +314,7 @@
 						"recordId": "893969152"
 					},
 					"fetchedAt": "2026-11-18T13:36:59Z",
-					"verifiedAt": "2026-11-25T11:52:12Z",
+					"verifiedAt": "2026-11-25T12:49:34Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -352,7 +353,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:36:59Z",
-					"verifiedAt": "2026-11-25T11:52:12Z",
+					"verifiedAt": "2026-11-25T12:49:34Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -411,7 +412,7 @@
 						"recordId": "964948887"
 					},
 					"fetchedAt": "2026-11-18T13:37:19Z",
-					"verifiedAt": "2026-11-25T11:52:12Z",
+					"verifiedAt": "2026-11-25T12:49:34Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -450,7 +451,7 @@
 						"recordId": "972340065"
 					},
 					"fetchedAt": "2026-11-18T13:37:19Z",
-					"verifiedAt": "2026-11-25T11:52:12Z",
+					"verifiedAt": "2026-11-25T12:49:34Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -489,7 +490,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:37:19Z",
-					"verifiedAt": "2026-11-25T11:52:12Z",
+					"verifiedAt": "2026-11-25T12:49:34Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -547,7 +548,7 @@
 						"recordId": "964948887"
 					},
 					"fetchedAt": "2026-11-18T13:37:04Z",
-					"verifiedAt": "2026-11-25T11:52:12Z",
+					"verifiedAt": "2026-11-25T12:49:34Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -586,7 +587,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:37:04Z",
-					"verifiedAt": "2026-11-25T11:52:12Z",
+					"verifiedAt": "2026-11-25T12:49:34Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -649,7 +650,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:37:08Z",
-					"verifiedAt": "2026-11-25T11:52:12Z",
+					"verifiedAt": "2026-11-25T12:49:34Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -686,7 +687,7 @@
 						"recordId": "964948887"
 					},
 					"fetchedAt": "2026-11-18T13:37:08Z",
-					"verifiedAt": "2026-11-25T11:52:12Z",
+					"verifiedAt": "2026-11-25T12:49:34Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -725,7 +726,7 @@
 						"recordId": "0430"
 					},
 					"fetchedAt": "2026-11-18T13:37:08Z",
-					"verifiedAt": "2026-11-25T11:52:12Z",
+					"verifiedAt": "2026-11-25T12:49:34Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -764,7 +765,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:37:08Z",
-					"verifiedAt": "2026-11-25T11:52:12Z",
+					"verifiedAt": "2026-11-25T12:49:34Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -802,7 +803,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:37:08Z",
-					"verifiedAt": "2026-11-25T11:52:12Z",
+					"verifiedAt": "2026-11-25T12:49:34Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -861,7 +862,7 @@
 						"recordId": "964948887"
 					},
 					"fetchedAt": "2026-11-18T13:36:58Z",
-					"verifiedAt": "2026-11-25T11:52:12Z",
+					"verifiedAt": "2026-11-25T12:49:34Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -900,7 +901,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:36:58Z",
-					"verifiedAt": "2026-11-25T11:52:12Z",
+					"verifiedAt": "2026-11-25T12:49:34Z",
 					"gates": [
 						{
 							"gate": "source",

@@ -6,7 +6,7 @@ I score the committed lock and curated files with `npm run score`, against the a
 
 | Rule | Measured | Target | Result |
 |---|---|---|---|
-| 1. Zero wrong values in the key kommuner | 22 wrong. Differ from the key: 60; ruled key stale or right by me: 38 | 0 | fail |
+| 1. Zero wrong values in the key kommuner | 24 wrong. Differ from the key: 62; ruled key stale or right by me: 38 | 0 | fail |
 | 2. At most 1 unit in 10 with a field in review, in all pilot kommuner | 5 of 6 units (83.3%). Waiting for their inclusion answer, not counted: 1703 | at most 1 in 10 | fail |
 | 3. At least 9 in 10 key rows found in the key kommuner | 29 of 121 (24%) | at least 109 of 121 | fail |
 | 4. Lavterskel badges match the key, apart from the rows I decide once | rows that differ: none | none | pass |
@@ -14,7 +14,7 @@ I score the committed lock and curated files with `npm run score`, against the a
 
 Overall: **not passed yet**.
 
-Done when every disagreement has my ruling and every sampled field my check: disagreements ruled by me 60 of 60; sampled fields checked by me 7 of 7. Left to check by hand in the kommuner that block ClaudeBot: 0.
+Done when every disagreement has my ruling and every sampled field my check: disagreements ruled by me 62 of 62; sampled fields checked by me 7 of 7. Left to check by hand in the kommuner that block ClaudeBot: 0.
 
 ## 2. Per kommune
 
@@ -252,7 +252,7 @@ Found 29 of 121 key rows in the key kommuner. A row counts as found while its un
 
 ## 6. Disagreements
 
-60 accepted values differ from the key. 60 have my ruling, and 0 wait for a check by hand.
+62 accepted values differ from the key. 62 have my ruling, and 0 wait for a check by hand.
 
 ### Row 241, website, in 0301
 
@@ -852,6 +852,32 @@ Quotes:
 
 ```text
 Nav Gamle Oslo
+```
+
+### Row 11, phone, in 3403
+
+- Unit: `org:933714829`
+- Key value: `55 55 33 33`
+- Pipeline value: `62 56 30 00`
+- Source: `https://data.brreg.no/enhetsregisteret/api/enheter/970540008`
+- Proposed ruling: none
+- My ruling: pipeline wrong. Pipeline wrong: Nav's number is 55 55 33 33 for every office in the country; the key has it right.
+
+No quote: the value comes from a register.
+
+### Row 11, website, in 3403
+
+- Unit: `org:933714829`
+- Key value: `https://www.nav.no`
+- Pipeline value: `https://www.hamar.kommune.no/sosiale-tjenester-og-nav/nav-hamar/`
+- Source: `https://www.hamar.kommune.no/sosiale-tjenester-og-nav/nav-hamar/`
+- Proposed ruling: none
+- My ruling: pipeline wrong. Pipeline wrong: it gives Hamar kommune's page about Nav. The key is out of date too; the right page is https&#58;//www&#46;nav.no/kontor/nav-hamar.
+
+Quotes:
+
+```text
+NAV Hamar
 ```
 
 ### Row 302, openingHours, in 3403
