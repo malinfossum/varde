@@ -423,7 +423,18 @@ export async function verifyAndWrite(
 	inputs: Omit<LockInputs, "curated">,
 	io: RenameIo = {}
 ): Promise<VerifyCounts> {
-	const { lock, curated, counts } = await verifyKommune(input)
+	return writeVerified(dataDir, input, await verifyKommune(input), inputs, io)
+}
+
+// Writes what verifyKommune built, as verifyAndWrite does, for a caller that looked at it first.
+export async function writeVerified(
+	dataDir: string,
+	input: VerifyInput,
+	verified: Awaited<ReturnType<typeof verifyKommune>>,
+	inputs: Omit<LockInputs, "curated">,
+	io: RenameIo = {}
+): Promise<VerifyCounts> {
+	const { lock, curated, counts } = verified
 	const path =
 		findCuratedPath(dataDir, input.kommune.kommune) ??
 		curatedPathFor(dataDir, input.kommune.kommune, input.kommune.name)

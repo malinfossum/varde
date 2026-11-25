@@ -9,19 +9,21 @@ import {
 	type VerifyCounts,
 	VerifyError,
 	type VerifyInput,
-	verifyAndWrite,
 	verifyKommune,
+	writeVerified,
 } from "./verify.ts"
 
 // What every kommune of a run shares: the lookups, the registers and the clock. The kommune, its
 // extraction and my curated answers are added per kommune.
 export type VerifyShared = Omit<VerifyInput, "kommune" | "extraction" | "curated">
 
-// One kommune, as the verify command runs it. A kommune whose extraction holds no pages gets a
-// failed lock saying why, with no units, and its curated file keeps my answers. That happens only
-// when the crawl report settles every page: after a fetch stopped with Ctrl+C the kommune is not
-// finished, gets no lock, and score refuses it as never run. A dry run writes no file. failure is
-// set for a kommune that came through with nothing.
+// One kommune, as the verify command runs it. A kommune whose own extraction holds no pages, and
+// whose units no national page matches either, gets a failed lock saying why, with no units, and
+// its curated file keeps my answers. A national page (a Nav office) that matches one of its units
+// still gives it a normal lock. With no pages of its own, the crawl report has to settle every
+// page first: after a fetch stopped with Ctrl+C the kommune is not finished, gets no lock, and
+// score refuses it as never run. A dry run writes no file. failure is set for a kommune that came
+// through with nothing.
 export async function verifyOne(o: {
 	kommune: KommuneDiscovery
 	extraction: ExtractionFile
@@ -32,16 +34,11 @@ export async function verifyOne(o: {
 	dryRun: boolean
 }): Promise<{ counts: VerifyCounts; failure?: LockFailure }> {
 	const k = o.kommune
-	if (o.extraction.pages.length === 0) {
-		if (!fetchSettled(k, o.report)) {
-			throw new VerifyError(
-				`${k.kommune}: fetch did not settle every page: run fetch --resume, extract, then verify`
-			)
-		}
-		const failure = o.dryRun
-			? failedKind(k, o.report)
-			: await writeFailedLock(o.dataDir, k, o.report, o.inputs)
-		return { counts: failedCounts(k), failure }
+	const ownEmpty = o.extraction.pages.length === 0
+	if (ownEmpty && !fetchSettled(k, o.report)) {
+		throw new VerifyError(
+			`${k.kommune}: fetch did not settle every page: run fetch --resume, extract, then verify`
+		)
 	}
 	const curatedAt = findCuratedPath(o.dataDir, k.kommune)
 	const input: VerifyInput = {
@@ -50,9 +47,14 @@ export async function verifyOne(o: {
 		extraction: o.extraction,
 		...(curatedAt === undefined ? {} : { curated: readCuratedFile(curatedAt, k.kommune) }),
 	}
+	const verified = await verifyKommune(input)
+	if (ownEmpty && verified.lock.units.length === 0) {
+		const failure = o.dryRun
+			? failedKind(k, o.report)
+			: await writeFailedLock(o.dataDir, k, o.report, o.inputs)
+		return { counts: failedCounts(k), failure }
+	}
 	return {
-		counts: o.dryRun
-			? (await verifyKommune(input)).counts
-			: await verifyAndWrite(o.dataDir, input, o.inputs),
+		counts: o.dryRun ? verified.counts : await writeVerified(o.dataDir, input, verified, o.inputs),
 	}
 }

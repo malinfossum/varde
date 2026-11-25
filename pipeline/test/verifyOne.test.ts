@@ -54,6 +54,31 @@ describe("verifyOne, a kommune with nothing extracted", () => {
 		expect(lock.units).toEqual([])
 	})
 
+	it("writes a normal lock when a national page matches its unit, and a dry run writes none", async () => {
+		for (const dryRun of [false, true]) {
+			const { s } = emptyRun(true, dryRun)
+			// The kommune's own pages are empty, and the unit's page came in nationally instead.
+			const national = { ...s.input.extraction, scope: "national" as const }
+			const { counts, failure } = await verifyOne({
+				kommune: { ...s.input.kommune, pages: [{ url: GONE, from: "sitemap" }] },
+				extraction: { ...s.input.extraction, pages: [] },
+				shared: { ...s.input, national },
+				dataDir: s.dataDir,
+				report: { hosts: [], notFetched: [{ ok: false, url: GONE, reason: "robots" }] },
+				inputs: INPUTS,
+				dryRun,
+			})
+			expect(failure).toBeUndefined()
+			expect(counts.units).toBe(1)
+			if (dryRun) expect(existsSync(s.dataDir)).toBe(false)
+			else {
+				const lock = LockFile.parse(JSON.parse(readFileSync(lockPath(s.dataDir, "3405"), "utf8")))
+				expect(lock.failed).toBeUndefined()
+				expect(lock.units).toHaveLength(1)
+			}
+		}
+	})
+
 	it("writes no file in a dry run, settled or not", async () => {
 		const settled = emptyRun(true, true)
 		const { failure } = await settled.run()
