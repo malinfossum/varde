@@ -190,6 +190,28 @@ describe("sweepLocks", () => {
 		expect(out.indexOf(`3405 ${ID} phone quote: Kari`)).toBeLessThan(heading)
 	})
 
+	it("treats a page on a subdomain of a blocked site as on that site", () => {
+		const [unit] = LOCK.units
+		if (unit === undefined) throw new Error("no unit")
+		const onSubdomain = LockFile.parse({
+			...LOCK,
+			units: [
+				{
+					...unit,
+					sources: [{ kind: "page", ref: "https://tjenester.proveby.eksempel.kommune.no/x/" }],
+				},
+			],
+		})
+		expect(sweepLocks([onSubdomain], ["Eksempelby"], BLOCKED).every((l) => l.blocked)).toBe(true)
+		const lookalike = LockFile.parse({
+			...LOCK,
+			units: [
+				{ ...unit, sources: [{ kind: "page", ref: "https://ikkeproveby.eksempel.kommune.no/x/" }] },
+			],
+		})
+		expect(sweepLocks([lookalike], ["Eksempelby"], BLOCKED).some((l) => l.blocked)).toBe(false)
+	})
+
 	it("puts every line under the read-yourself heading when the blocked sites are unknown", () => {
 		const lines = sweepLocks([LOCK], ["Eksempelby"], { kommuner: ["3403"] })
 		expect(lines.length).toBe(6)

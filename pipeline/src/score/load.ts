@@ -120,6 +120,15 @@ function checkCoverage(discovery: DiscoveryFiles, pilot: readonly string[]): voi
 		)
 }
 
+// A URL on one of the sites named (siteHost form) or on a subdomain of one: a blocked kommune's
+// tjenester.<site> is its site too.
+export function onSiteOf(url: string, hosts: ReadonlySet<string>): boolean {
+	const host = siteHost(url)
+	if (host === undefined) return false
+	for (const h of hosts) if (host === h || host.endsWith(`.${h}`)) return true
+	return false
+}
+
 // The sites of the pilot kommuner that block ClaudeBot, as siteHost gives them, from what discover
 // found. Each blocking kommune is looked up by number, so one discover lacks throws too.
 export function blockedHostsOf(discovery: DiscoveryFiles, pilot: readonly string[]): string[] {

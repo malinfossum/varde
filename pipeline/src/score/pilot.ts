@@ -16,6 +16,7 @@ import {
 	type RULINGS,
 	valueFingerprint,
 } from "./checks.ts"
+import { onSiteOf } from "./load.ts"
 import { compareText, curatedIds, drawSample, SAMPLE_SIZE, waitsForInclusion } from "./sample.ts"
 
 export type Checks = z.infer<typeof PilotChecks>
@@ -283,14 +284,11 @@ export function scorePilot(input: PilotInput): PilotScore | ScoreRefusal {
 	const unitOf = (kommune: string, unitId: string) =>
 		byKommune.get(kommune)?.units.find((u) => u.unitId === unitId)
 	// A field reads a blocked kommune's text when its kommune blocks ClaudeBot, or when its value or
-	// any page of its unit lies on a blocked kommune's site (a unit in an open kommune can be hosted there).
+	// any page of its unit lies on a blocked kommune's site or a subdomain of it (a unit in an open
+	// kommune can be hosted there).
 	const blockedHosts = new Set(input.blockedHosts)
 	const readsBlocked = (kommune: string, urls: readonly string[]) =>
-		input.blocked.includes(kommune) ||
-		urls.some((url) => {
-			const host = siteHost(url)
-			return host !== undefined && blockedHosts.has(host)
-		})
+		input.blocked.includes(kommune) || urls.some((url) => onSiteOf(url, blockedHosts))
 	const pagesOf = (kommune: string, unitId: string) =>
 		(unitOf(kommune, unitId)?.sources ?? []).filter((s) => s.kind === "page").map((s) => s.ref)
 	const keyLocks = locks.filter((l) => input.keyKommuner.includes(l.kommune))

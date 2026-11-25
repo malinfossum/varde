@@ -579,6 +579,20 @@ describe("fields read from a blocked kommune's site", () => {
 		expect(none.done.checkByHand).toBe(0)
 	})
 
+	it("flags a sampled field whose source page lies on a subdomain of a blocked site", () => {
+		const onSub = withUnits(baseLocks(), "3401", [
+			named(41, "Tilbud 41", {
+				phone: acceptedField({ sourceUrl: `https://tjenester.${BLOCKED_SITE}/x/` }),
+			}),
+		])
+		expect(sampleByHand(scored(pilotInput({ locks: onSub, ...open([BLOCKED_SITE]) })), 41)).toEqual(
+			[
+				["name", false],
+				["phone", true],
+			]
+		)
+	})
+
 	it("flags every field of a unit that has a page on a blocked site", () => {
 		const s = scored(pilotInput({ locks: pageOnBlocked, ...open([BLOCKED_SITE]) }))
 		expect(sampleByHand(s, 41)).toEqual([

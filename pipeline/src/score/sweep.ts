@@ -7,8 +7,7 @@ import { FIELD_NAMES } from "../schema/common.ts"
 import { CuratedFile } from "../schema/curated.ts"
 import { evidenceQuotes, type LockFile } from "../schema/lock.ts"
 import { isKnownWord, midSentenceWords } from "../text/names.ts"
-import { siteHost } from "../text/normalise.ts"
-import { blockedHostsOf, readAllLocks, ScoreLoadError } from "./load.ts"
+import { blockedHostsOf, onSiteOf, readAllLocks, ScoreLoadError } from "./load.ts"
 import { compareText } from "./sample.ts"
 
 // Lines for a kommune that allows ClaudeBot may be read in an AI session. Lines for the seven that
@@ -21,8 +20,8 @@ const HOSTS_UNKNOWN =
 	"The sites of the kommuner that block ClaudeBot are not known (no discover files, or one has no site there), so every line is under the read-yourself heading."
 
 // What makes a line one I read myself: its kommune blocks ClaudeBot, or its field's source or a
-// page of its unit lies on one of their sites (siteHost form). No hosts: their sites are not
-// known, so every line is.
+// page of its unit lies on one of their sites or a subdomain of one (siteHost form). No hosts:
+// their sites are not known, so every line is.
 export type Blocked = { kommuner: readonly string[]; hosts?: readonly string[] }
 
 export type SweepLine = {
@@ -63,10 +62,7 @@ export function sweepLocks(
 		return answer
 	}
 	const hosts = blocked.hosts === undefined ? undefined : new Set(blocked.hosts)
-	const onBlockedSite = (url: string) => {
-		const host = siteHost(url)
-		return hosts === undefined || (host !== undefined && hosts.has(host))
-	}
+	const onBlockedSite = (url: string) => hosts === undefined || onSiteOf(url, hosts)
 	for (const lock of locks) {
 		const kommuneBlocked = blocked.kommuner.includes(lock.kommune)
 		for (const unit of lock.units) {
