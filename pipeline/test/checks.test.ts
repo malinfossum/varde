@@ -15,14 +15,17 @@ import {
 	ratchet,
 	readKnownWrong,
 	readPilotChecks,
+	valueFingerprint,
 } from "../src/score/checks.ts"
 import { acceptedField, lockUnit, testInputs } from "./helpers.ts"
 
+const RULED = valueFingerprint("phone", "62 00 00 01")
 const check = (over: Partial<PilotCheck> = {}): PilotCheck => ({
 	kind: "disagreement",
 	keyId: 12,
 	unitId: "org:999999999",
 	field: "phone",
+	fingerprint: RULED,
 	ruling: "pipelineWrong",
 	note: "The source page shows another number.",
 	by: "me",
@@ -45,7 +48,24 @@ const fileWith = (name: string, text: string) => {
 	return path
 }
 
+describe("valueFingerprint", () => {
+	it("is sha256 of the compared form, so spacing alone never changes it", () => {
+		expect(valueFingerprint("phone", "62 00 00 01")).toMatch(/^sha256:[0-9a-f]{64}$/)
+		expect(valueFingerprint("phone", "62000001")).toBe(valueFingerprint("phone", "62 00 00 01"))
+		expect(valueFingerprint("phone", "62 00 00 02")).not.toBe(RULED)
+		expect(valueFingerprint("phone", "62 00 00 01")).not.toContain("62")
+	})
+})
+
 describe("PilotChecks", () => {
+	it("needs the fingerprint of the value it rules on", () => {
+		const { fingerprint: _f, ...bare } = check()
+		expect(PilotChecks.safeParse({ checks: [bare] }).success).toBe(false)
+		expect(PilotChecks.safeParse({ checks: [check({ fingerprint: "62 00 00 01" })] }).success).toBe(
+			false
+		)
+	})
+
 	it("takes a disagreement with its key row and a sample without one", () => {
 		const { keyId: _keyId, ...noKey } = check({ kind: "sample", ruling: "right" })
 		expect(PilotChecks.safeParse({ checks: [check(), noKey] }).success).toBe(true)
@@ -118,7 +138,7 @@ describe("readPilotChecks and readKnownWrong", () => {
 })
 
 describe("ratchet", () => {
-	const wrong = { keyId: 12, unitId: "org:999999999", field: "phone" }
+	const wrong = { keyId: 12, unitId: "org:999999999", field: "phone", fingerprint: RULED }
 
 	it("passes a wrong value the list holds", () => {
 		expect(ratchet([wrong], { entries: [entry()] })).toEqual({ unlisted: [], gone: [] })
@@ -200,10 +220,21 @@ describe("checksAgree", () => {
 
 describe("keyIsWrong", () => {
 	it("lets a value pass that I ruled key stale or right, never a proposal or unclear", () => {
-		const w = { keyId: 12, unitId: "org:999999999", field: "phone" as const }
+		const w = { keyId: 12, unitId: "org:999999999", field: "phone" as const, fingerprint: RULED }
 		expect(keyIsWrong({ checks: [check({ ruling: "keyStale" })] }, w)).toBe(true)
 		expect(keyIsWrong({ checks: [check({ ruling: "right" })] }, w)).toBe(true)
 		expect(keyIsWrong({ checks: [check({ ruling: "keyStale", by: "proposed" })] }, w)).toBe(false)
 		expect(keyIsWrong({ checks: [check({ ruling: "unclear" })] }, w)).toBe(false)
+	})
+
+	it("holds for the value I ruled on only, never for a value the lock holds later", () => {
+		const later = {
+			keyId: 12,
+			unitId: "org:999999999",
+			field: "phone" as const,
+			fingerprint: valueFingerprint("phone", "62 00 00 02"),
+		}
+		expect(keyIsWrong({ checks: [check({ ruling: "keyStale" })] }, later)).toBe(false)
+		expect(keyIsWrong({ checks: [check({ ruling: "right" })] }, later)).toBe(false)
 	})
 })

@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest"
-import { PilotChecks } from "../src/score/checks.ts"
+import { PilotChecks, valueFingerprint } from "../src/score/checks.ts"
 import { CHECK_BY_HAND, seedBlocked, todoItems } from "../src/score/todo.ts"
 import { acceptedField } from "./helpers.ts"
 import {
@@ -77,6 +77,7 @@ describe("seedBlocked", () => {
 			keyId: 11,
 			unitId: unitIdOf(11),
 			field: "phone",
+			fingerprint: valueFingerprint("phone", "62 00 00 09"),
 			ruling: "unclear",
 			note: CHECK_BY_HAND,
 			by: "proposed",
@@ -84,8 +85,8 @@ describe("seedBlocked", () => {
 		for (const c of first.checks.checks) {
 			expect(Object.keys(c).sort()).toEqual(
 				c.kind === "sample"
-					? ["by", "field", "kind", "note", "ruling", "unitId"]
-					: ["by", "field", "keyId", "kind", "note", "ruling", "unitId"]
+					? ["by", "field", "fingerprint", "kind", "note", "ruling", "unitId"]
+					: ["by", "field", "fingerprint", "keyId", "kind", "note", "ruling", "unitId"]
 			)
 		}
 		expect(first.checks.checks.map((c) => `${c.kind} ${c.unitId} ${c.field}`)).toEqual([

@@ -2,6 +2,7 @@ import { describe, expect, it } from "vitest"
 import type { AnswerKey, KeyRow } from "../src/answerKey/schema.ts"
 import { matchKeyRow, score } from "../src/answerKey/score.ts"
 import type { LockFile, LockUnit } from "../src/schema/lock.ts"
+import { valueFingerprint } from "../src/score/checks.ts"
 import { acceptedField, lockUnit, testInputs } from "./helpers.ts"
 
 function keyRow(id: number, name: string, over: Partial<KeyRow["fields"]> = {}): KeyRow {
@@ -61,7 +62,14 @@ describe("score", () => {
 		const units = names.map((n, i) => unit(i, n))
 		units[3] = unit(3, names[3] ?? "", { phone: acceptedField({ value: "900 00 000" }) })
 		const result = run(units)
-		expect(result.wrong).toEqual([{ keyId: 4, unitId: "org:000000003", field: "phone" }])
+		expect(result.wrong).toEqual([
+			{
+				keyId: 4,
+				unitId: "org:000000003",
+				field: "phone",
+				fingerprint: valueFingerprint("phone", "900 00 000"),
+			},
+		])
 		expect(result.pass).toBe(false)
 	})
 
@@ -74,7 +82,14 @@ describe("score", () => {
 			evidence: { kind: "quote", quotes: [names[3] ?? ""] },
 		})
 		units[3] = unit(3, "", { name, phone: acceptedField({ value: "900 00 000" }) })
-		expect(run(units).wrong).toEqual([{ keyId: 4, unitId: "org:000000003", field: "phone" }])
+		expect(run(units).wrong).toEqual([
+			{
+				keyId: 4,
+				unitId: "org:000000003",
+				field: "phone",
+				fingerprint: valueFingerprint("phone", "900 00 000"),
+			},
+		])
 		// A value in review is not compared: it is not on the site yet.
 		const review = acceptedField({ status: "review", reason: "agreement", value: "900 00 000" })
 		units[3] = unit(3, "", { name, phone: review })
@@ -166,7 +181,12 @@ describe("score: badge mismatches for the ratchet", () => {
 		}
 		const units = names.map((n, i) => (i === 0 ? unit(i, n, badge) : unit(i, n)))
 		expect(run(units).badgeWrong).toEqual([
-			{ keyId: 1, unitId: "org:000000000", field: "lowThreshold" },
+			{
+				keyId: 1,
+				unitId: "org:000000000",
+				field: "lowThreshold",
+				fingerprint: valueFingerprint("lowThreshold", true),
+			},
 		])
 		expect(run(units, [1]).badgeWrong).toEqual([])
 	})

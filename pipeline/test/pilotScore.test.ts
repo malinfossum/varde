@@ -1,4 +1,5 @@
 import { describe, expect, it } from "vitest"
+import { valueFingerprint } from "../src/score/checks.ts"
 import type { Check, PilotScore } from "../src/score/pilot.ts"
 import { reasonParts, scorePilot } from "../src/score/pilot.ts"
 import { acceptedField, T } from "./helpers.ts"
@@ -35,11 +36,17 @@ const otherPhone = (n: number, phone: string) =>
 		}),
 	})
 
-const disagreementCheck = (by: Check["by"], ruling: Check["ruling"], keyId = 2): Check => ({
+const disagreementCheck = (
+	by: Check["by"],
+	ruling: Check["ruling"],
+	keyId = 2,
+	value = "62 00 00 01"
+): Check => ({
 	kind: "disagreement",
 	keyId,
 	unitId: unitIdOf(keyId),
 	field: "phone",
+	fingerprint: valueFingerprint("phone", value),
 	ruling,
 	note: "The live page shows the new number.",
 	by,
@@ -74,6 +81,7 @@ describe("rule 1: wrong values in the key kommuner", () => {
 				field: "phone",
 				keyValue: "62 00 00 00",
 				pipelineValue: "62 00 00 01",
+				fingerprint: valueFingerprint("phone", "62 00 00 01"),
 				sourceUrl: page("tjeneste-2"),
 				quotes: ["Telefon: 62 00 00 01"],
 				byHand: false,
@@ -150,7 +158,9 @@ describe("rule 1: wrong values in the key kommuner", () => {
 		const ruled = scored(
 			pilotInput({
 				locks: blocked,
-				checks: { checks: [...sampleChecks(), disagreementCheck("me", "keyStale", 11)] },
+				checks: {
+					checks: [...sampleChecks(), disagreementCheck("me", "keyStale", 11, "62 00 00 02")],
+				},
 			})
 		)
 		expect(ruled.disagreements[0]?.byHand).toBe(false)
@@ -272,6 +282,7 @@ describe("rule 4: Lavterskel badges", () => {
 			keyId: 1,
 			unitId: unitIdOf(1),
 			field: "lowThreshold",
+			fingerprint: valueFingerprint("lowThreshold", true),
 			ruling: "pipelineWrong",
 			note: "The page does not say it is open to all.",
 			by: "me",
@@ -386,11 +397,27 @@ describe("refusals", () => {
 		])
 	})
 
+	it("refuses a check ruled on another value than the lock holds now", () => {
+		const locks = withUnits(baseLocks(), "3405", [otherPhone(2, "62 00 00 01")])
+		const earlier = disagreementCheck("me", "keyStale", 2, "62 00 00 03")
+		const r = refusal(pilotInput({ locks, checks: { checks: [...sampleChecks(), earlier] } }))
+		expect(r.problems).toEqual([
+			"test/pilot-checks.json entry 7 (disagreement, row 2, phone) no longer occurs with the value it was ruled on: the lock's value changed, so rule it again with the new fingerprint, and change its known-wrong entry if it has one",
+		])
+		const sampled = sampleChecks().map((c, i) =>
+			i === 0 ? { ...c, fingerprint: valueFingerprint("name", "Tilbud 40") } : c
+		)
+		expect(refusal(pilotInput({ checks: { checks: sampled } })).problems).toEqual([
+			"test/pilot-checks.json entry 1 (sample, name) no longer occurs with the value it was ruled on: the lock's value changed, so rule it again with the new fingerprint, and change its known-wrong entry if it has one",
+		])
+	})
+
 	it("refuses a sample check whose field is no longer in the sample", () => {
 		const gone: Check = {
 			kind: "sample",
 			unitId: unitIdOf(99),
 			field: "phone",
+			fingerprint: valueFingerprint("phone", "62 00 00 00"),
 			ruling: "right",
 			note: "Matches the source page.",
 			by: "me",

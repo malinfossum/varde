@@ -3,6 +3,7 @@ import type { DiscoveryFiles } from "../src/discover/files.ts"
 import type { KommuneDiscovery } from "../src/discover/types.ts"
 import { GATE_NAMES } from "../src/schema/common.ts"
 import { type LockField, LockFile, type LockUnit } from "../src/schema/lock.ts"
+import { valueFingerprint } from "../src/score/checks.ts"
 import {
 	type Check,
 	type PilotInput,
@@ -177,6 +178,7 @@ export function sampleChecks(ns: readonly number[] = [41, 42, 43]): Check[] {
 			kind: "sample" as const,
 			unitId: unitIdOf(n),
 			field,
+			fingerprint: valueFingerprint(field, field === "name" ? `Tilbud ${n}` : "62 00 00 00"),
 			ruling: "right" as const,
 			note: "Matches the source page.",
 			by: "me" as const,

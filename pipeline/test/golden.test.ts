@@ -14,6 +14,7 @@ import {
 	ratchet,
 	readKnownWrong,
 	readPilotChecks,
+	valueFingerprint,
 } from "../src/score/checks.ts"
 import { acceptedField, lockUnit, testInputs } from "./helpers.ts"
 
@@ -51,7 +52,7 @@ function planted() {
 		],
 	})
 	const result = score({ locks: [lock], key, kommuner: [row.kommune], decideOnce })
-	return { row, lock, result }
+	return { row, lock, result, wrongPhone }
 }
 
 // Runs over the committed lock files only, never the page cache. A ratchet: the pilot's baseline
@@ -78,8 +79,15 @@ describe("golden test", () => {
 	})
 
 	it("goes red on one planted wrong value that the list does not hold", () => {
-		const { row, result: r } = planted()
-		expect(r.wrong).toEqual([{ keyId: row.id, unitId: "org:999999999", field: "phone" }])
+		const { row, result: r, wrongPhone } = planted()
+		expect(r.wrong).toEqual([
+			{
+				keyId: row.id,
+				unitId: "org:999999999",
+				field: "phone",
+				fingerprint: valueFingerprint("phone", wrongPhone),
+			},
+		])
 		expect(ratchet(r.wrong, { entries: [] }).unlisted).toEqual(r.wrong)
 		const listed = {
 			entries: [
@@ -114,6 +122,7 @@ describe("golden test", () => {
 			keyId: row.id,
 			unitId: "org:999999999",
 			field: "phone" as const,
+			fingerprint: valueFingerprint("phone", "62 00 00 01"),
 			ruling: "pipelineWrong" as const,
 			note: "The source page shows another number.",
 			by: "me" as const,

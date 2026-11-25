@@ -1,9 +1,11 @@
 import { comparable } from "../gates/compare.ts"
 import type { FieldName } from "../schema/common.ts"
 import type { LockFile, LockUnit } from "../schema/lock.ts"
+import { valueFingerprint } from "../score/checks.ts"
 import type { AnswerKey, KeyRow } from "./schema.ts"
 
-export type Wrong = { keyId: number; unitId: string; field: string }
+// fingerprint: the pipeline value's, as valueFingerprint gives it, so a ruling matches that value only.
+export type Wrong = { keyId: number; unitId: string; field: string; fingerprint: string }
 export type Score = {
 	units: number
 	unitsWithReview: number
@@ -98,7 +100,12 @@ export function score(input: {
 				const expected = row.fields[field]
 				if (value === undefined || expected === null) continue
 				if (comparable(field, value) !== comparable(field, expected)) {
-					wrong.push({ keyId: row.id, unitId: unit.unitId, field })
+					wrong.push({
+						keyId: row.id,
+						unitId: unit.unitId,
+						field,
+						fingerprint: valueFingerprint(field, value),
+					})
 				}
 			}
 			const badge = accepted(unit, "lowThreshold")
@@ -108,7 +115,12 @@ export function score(input: {
 				!input.decideOnce.includes(row.id)
 			) {
 				badgeMismatches.push(row.id)
-				badgeWrong.push({ keyId: row.id, unitId: unit.unitId, field: "lowThreshold" })
+				badgeWrong.push({
+					keyId: row.id,
+					unitId: unit.unitId,
+					field: "lowThreshold",
+					fingerprint: valueFingerprint("lowThreshold", badge),
+				})
 			}
 		}
 	}

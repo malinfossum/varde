@@ -128,7 +128,9 @@ Once, on my PC, in a Terminal tab I can see. Ctrl+C stops any stage; run it agai
    `npm run score -- --only pilot --todo ../.cache/pilot-todo.json` lists the other open
    checks, without the seven kommuner or any page on their sites. A fresh Claude session
    reads only that file and the live pages, and writes its proposals into
-   `test/pilot-checks.json` with `by: "proposed"`. I rule on each and set `by: "me"`; every
+   `test/pilot-checks.json` with `by: "proposed"` and the item's `fingerprint` (sha256 of the
+   value it rules on, never the value). A check holds for that value only: when the lock's value
+   changes, `score` refuses it as stale until I rule again. I rule on each and set `by: "me"`; every
    "pipeline wrong" ruling also goes into `test/known-wrong.json`.
 7. `npm run score -- --only pilot --pr-body ../.cache/pr-body.md` once more, then commit
    `data/lock/*.json`, `data/curated/*.json`, `docs/pilot/pilot-report.md`,

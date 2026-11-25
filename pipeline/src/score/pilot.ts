@@ -9,7 +9,13 @@ import type { CuratedFile } from "../schema/curated.ts"
 import { evidenceQuotes, type LockFile } from "../schema/lock.ts"
 import { normaliseUrl, siteHost } from "../text/normalise.ts"
 import { TRANSIENT_KINDS } from "../verify/failed.ts"
-import { checksAgree, type KnownWrong, type PilotChecks, type RULINGS } from "./checks.ts"
+import {
+	checksAgree,
+	type KnownWrong,
+	type PilotChecks,
+	type RULINGS,
+	valueFingerprint,
+} from "./checks.ts"
 import { compareText, curatedIds, drawSample, SAMPLE_SIZE, waitsForInclusion } from "./sample.ts"
 
 export type Checks = z.infer<typeof PilotChecks>
@@ -90,6 +96,8 @@ export type Disagreement = {
 	field: FieldName
 	keyValue: FieldValue
 	pipelineValue: FieldValue
+	// The pipeline value's fingerprint, which a check of it carries.
+	fingerprint: string
 	sourceUrl: string
 	quotes: string[]
 	proposed?: Ruling
@@ -99,6 +107,7 @@ export type Disagreement = {
 export type SampleField = {
 	field: FieldName
 	value: FieldValue
+	fingerprint: string
 	sourceUrl: string
 	quotes: string[]
 	proposed?: Ruling
@@ -227,7 +236,7 @@ function lostAt(
 	return { stage: "noMatch", reason: `a unit was built from its page, but ${NO_MATCH}` }
 }
 
-type Slot = { ruling: Ruling; entry: number }
+type Slot = { ruling: Ruling; fingerprint: string; entry: number }
 const targetOf = (kind: Check["kind"], keyId: number | undefined, unitId: string, field: string) =>
 	`${kind}|${keyId ?? "-"}|${unitId}|${field}`
 // Never the unit id: it holds an org number, and refusals print to public logs.
@@ -302,18 +311,24 @@ export function scorePilot(input: PilotInput): PilotScore | ScoreRefusal {
 		const slot = slots.get(target) ?? {}
 		const earlier = slot[c.by]
 		if (earlier === undefined)
-			slot[c.by] = { ruling: { ruling: c.ruling, note: c.note }, entry: i + 1 }
+			slot[c.by] = {
+				ruling: { ruling: c.ruling, note: c.note },
+				fingerprint: c.fingerprint,
+				entry: i + 1,
+			}
 		else
 			problems.push(
 				`test/pilot-checks.json entries ${earlier.entry} and ${i + 1} (${entryText(c)}) are both ${c.by === "me" ? "mine" : "proposals"}: keep one`
 			)
 		slots.set(target, slot)
 	}
-	const rulings = (target: string): { proposed?: Ruling; mine?: Ruling } => {
+	// A check holds for the value it was ruled on only: once the lock's value changes, it is stale.
+	const rulings = (target: string, fingerprint: string): { proposed?: Ruling; mine?: Ruling } => {
 		const slot = slots.get(target)
+		const { proposed, me } = slot ?? {}
 		return {
-			...(slot?.proposed === undefined ? {} : { proposed: slot.proposed.ruling }),
-			...(slot?.me === undefined ? {} : { mine: slot.me.ruling }),
+			...(proposed?.fingerprint === fingerprint ? { proposed: proposed.ruling } : {}),
+			...(me?.fingerprint === fingerprint ? { mine: me.ruling } : {}),
 		}
 	}
 
@@ -334,7 +349,7 @@ export function scorePilot(input: PilotInput): PilotScore | ScoreRefusal {
 		const lockField = unitOf(row.kommune, w.unitId)?.fields[field]
 		const keyValue = keyValueOf(row, field)
 		if (lockField?.value === undefined || keyValue === null) continue
-		const r = rulings(targetOf("disagreement", row.id, w.unitId, field))
+		const r = rulings(targetOf("disagreement", row.id, w.unitId, field), w.fingerprint)
 		disagreements.push({
 			keyId: row.id,
 			kommune: row.kommune,
@@ -342,6 +357,7 @@ export function scorePilot(input: PilotInput): PilotScore | ScoreRefusal {
 			field,
 			keyValue,
 			pipelineValue: lockField.value,
+			fingerprint: w.fingerprint,
 			sourceUrl: lockField.sourceUrl,
 			quotes: quotesOf(lockField),
 			...r,
@@ -369,10 +385,12 @@ export function scorePilot(input: PilotInput): PilotScore | ScoreRefusal {
 		for (const field of SORTED_FIELDS) {
 			const f = unit.fields[field]
 			if (f?.status !== "accepted" || f.value === undefined) continue
-			const r = rulings(targetOf("sample", undefined, unitId, field))
+			const fingerprint = valueFingerprint(field, f.value)
+			const r = rulings(targetOf("sample", undefined, unitId, field), fingerprint)
 			fields.push({
 				field,
 				value: f.value,
+				fingerprint,
 				sourceUrl: f.sourceUrl,
 				quotes: quotesOf(f),
 				...r,
@@ -390,14 +408,26 @@ export function scorePilot(input: PilotInput): PilotScore | ScoreRefusal {
 
 	// A check whose disagreement or sampled field no longer occurs fails the score, as a stale
 	// known-wrong entry fails the golden test. Each gap PR removes its own entries.
-	const live = new Set([
-		...disagreements.map((d) => targetOf("disagreement", d.keyId, d.unitId, d.field)),
-		...sample.flatMap((u) => u.fields.map((f) => targetOf("sample", undefined, u.unitId, f.field))),
+	// A check of a value the lock no longer holds is stale too: my ruling was on the old value.
+	const live = new Map<string, string>([
+		...disagreements.map(
+			(d) => [targetOf("disagreement", d.keyId, d.unitId, d.field), d.fingerprint] as const
+		),
+		...sample.flatMap((u) =>
+			u.fields.map(
+				(f) => [targetOf("sample", undefined, u.unitId, f.field), f.fingerprint] as const
+			)
+		),
 	])
 	for (const [i, c] of input.checks.checks.entries()) {
-		if (!live.has(targetOf(c.kind, c.keyId, c.unitId, c.field))) {
+		const now = live.get(targetOf(c.kind, c.keyId, c.unitId, c.field))
+		if (now === undefined) {
 			problems.push(
 				`test/pilot-checks.json entry ${i + 1} (${entryText(c)}) no longer occurs: remove it, and its known-wrong entry if it has one`
+			)
+		} else if (now !== c.fingerprint) {
+			problems.push(
+				`test/pilot-checks.json entry ${i + 1} (${entryText(c)}) no longer occurs with the value it was ruled on: the lock's value changed, so rule it again with the new fingerprint, and change its known-wrong entry if it has one`
 			)
 		}
 	}

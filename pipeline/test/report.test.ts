@@ -1,4 +1,5 @@
 import { describe, expect, it } from "vitest"
+import { valueFingerprint } from "../src/score/checks.ts"
 import type { Check, PilotScore } from "../src/score/pilot.ts"
 import {
 	PR_BODY_LIMIT,
@@ -142,6 +143,7 @@ describe("renderReport", () => {
 			keyId: 2,
 			unitId: unitIdOf(2),
 			field: "phone",
+			fingerprint: valueFingerprint("phone", "62 00 00 01"),
 			ruling: "keyStale",
 			note: "The live page shows 62 00 00 01.",
 			by: "proposed",

@@ -2,14 +2,24 @@ import { existsSync, readFileSync } from "node:fs"
 import { basename } from "node:path"
 import { z } from "zod"
 import type { Wrong } from "../answerKey/score.ts"
-import { FieldName, NonBlank } from "../schema/common.ts"
+import { comparable } from "../gates/compare.ts"
+import { sha256Of } from "../io/files.ts"
+import { FieldName, type FieldValue, NonBlank } from "../schema/common.ts"
 import { UnitId } from "../schema/ids.ts"
-import type { LockFile } from "../schema/lock.ts"
+import { type LockFile, Sha256 } from "../schema/lock.ts"
 
 // How I ruled an accepted value that differs from the answer key (a disagreement) or a sampled
 // row outside the key (a sample). keyStale: the live site shows an old value. pipelineWrong: the
 // lock is wrong, and known-wrong.json lists it. unclear: not settled yet. right: the lock is right.
 export const RULINGS = ["keyStale", "pipelineWrong", "unclear", "right"] as const
+
+// The pipeline value a check rules on, as sha256 of the form the scorer compares it in. A ruling
+// holds for that value only: when the lock's value changes, the check no longer matches it. The
+// fingerprint stands in for the value because pilot-checks.json is reviewed and committed, and the
+// values of the kommuner that block ClaudeBot must never enter it.
+export function valueFingerprint(field: FieldName, value: FieldValue): string {
+	return sha256Of(comparable(field, value))
+}
 const KINDS = ["disagreement", "sample"] as const
 
 type Identity = { kind: (typeof KINDS)[number]; keyId?: number; unitId: string; field: string }
@@ -41,6 +51,7 @@ export const PilotCheck = z
 		keyId: z.number().int().positive().optional(),
 		unitId: UnitId,
 		field: FieldName,
+		fingerprint: Sha256,
 		ruling: z.enum(RULINGS),
 		note: NonBlank.max(300),
 		by: z.enum(["proposed", "me"]),
@@ -182,7 +193,8 @@ export function checksAgree(checks: PilotChecks, known: KnownWrong): string[] {
 }
 
 // A disagreement I ruled key stale or right: the key is the wrong side, so the golden test lets the
-// value pass until the next key freeze. A proposal or an unclear ruling never does.
+// value pass until the next key freeze. A proposal or an unclear ruling never does, and nor does a
+// ruling on another value than the lock holds now.
 export function keyIsWrong(checks: PilotChecks, w: Wrong): boolean {
 	return checks.checks.some(
 		(c) =>
@@ -191,6 +203,7 @@ export function keyIsWrong(checks: PilotChecks, w: Wrong): boolean {
 			(c.ruling === "keyStale" || c.ruling === "right") &&
 			c.keyId === w.keyId &&
 			c.unitId === w.unitId &&
-			c.field === w.field
+			c.field === w.field &&
+			c.fingerprint === w.fingerprint
 	)
 }
