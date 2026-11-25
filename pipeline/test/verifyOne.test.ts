@@ -1,5 +1,6 @@
 import { existsSync, readFileSync } from "node:fs"
 import { describe, expect, it } from "vitest"
+import { OfflineMissError } from "../src/io/offline.ts"
 import type { CrawlReport } from "../src/net/crawler.ts"
 import { LockFile } from "../src/schema/lock.ts"
 import { RULES_VERSION } from "../src/verify/rules.ts"
@@ -81,6 +82,52 @@ describe("verifyOne, a kommune with nothing extracted", () => {
 				expect(lock.units).toHaveLength(1)
 			}
 		}
+	})
+
+	it("keeps the failed lock of a transient stop even when a national page matches, so score still refuses", async () => {
+		const { s } = emptyRun(true, false)
+		const national = { ...s.input.extraction, scope: "national" as const }
+		const host = new URL(K).host
+		const { counts, failure } = await verifyOne({
+			kommune: { ...s.input.kommune, pages: [{ url: GONE, from: "sitemap" }] },
+			extraction: { ...s.input.extraction, pages: [] },
+			shared: { ...s.input, national },
+			dataDir: s.dataDir,
+			report: {
+				hosts: [{ host, requests: 1, delayMs: 1000, stopped: "timeout" }],
+				notFetched: [{ ok: false, url: GONE, reason: "hostSkipped" }],
+			},
+			inputs: INPUTS,
+			dryRun: false,
+		})
+		expect(failure?.kind).toBe("timeout")
+		expect(counts.units).toBe(0)
+		const lock = LockFile.parse(JSON.parse(readFileSync(lockPath(s.dataDir, "3405"), "utf8")))
+		expect(lock.failed?.kind).toBe("timeout")
+		expect(lock.units).toEqual([])
+	})
+
+	it("writes the failed lock when an offline run misses a lookup for a kommune with no pages of its own", async () => {
+		const { s } = emptyRun(true, false)
+		const national = { ...s.input.extraction, scope: "national" as const }
+		const { failure } = await verifyOne({
+			kommune: { ...s.input.kommune, pages: [{ url: GONE, from: "sitemap" }] },
+			extraction: { ...s.input.extraction, pages: [] },
+			shared: {
+				...s.input,
+				national,
+				get: async (url: string) => {
+					throw new OfflineMissError(url)
+				},
+			},
+			dataDir: s.dataDir,
+			report: { hosts: [], notFetched: [{ ok: false, url: GONE, reason: "robots" }] },
+			inputs: INPUTS,
+			dryRun: false,
+		})
+		expect(failure).toEqual({ kind: "robots", reason: "every page refused by robots.txt" })
+		const lock = LockFile.parse(JSON.parse(readFileSync(lockPath(s.dataDir, "3405"), "utf8")))
+		expect(lock.failed?.kind).toBe("robots")
 	})
 
 	it("writes no file in a dry run, settled or not", async () => {
