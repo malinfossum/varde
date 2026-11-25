@@ -68,4 +68,13 @@ describe("stripScripts", () => {
 		expect($("a").text()).toBe("Last ned")
 		expect($("div").text()).toBe("Tekst")
 	})
+
+	it("drops a data: URL in a namespaced URL attribute such as xlink:href", () => {
+		const page = "data:text/html,%3Cscript%3Ego()%3C/script%3E"
+		const out = stripScripts(
+			`<svg><a xlink:href="${page}"><text>Les mer</text></a><use xlink:href="#ikon"></use></svg>`
+		)
+		expect(out).not.toContain("data:")
+		expect(load(out)("use").attr("xlink:href")).toBe("#ikon")
+	})
 })

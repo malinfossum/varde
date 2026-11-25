@@ -20,7 +20,9 @@ function dropped(name: string, value: string): boolean {
 	if (lower.startsWith("on") || lower === "srcdoc") return true
 	// biome-ignore lint/suspicious/noControlCharactersInRegex: browsers drop these from a scheme
 	const url = value.replace(/[\s\u0000-\u001f]/g, "")
-	return RUNS_CODE.test(url) || (URL_ATTRIBUTES.has(lower) && DATA_URL.test(url))
+	// A namespaced attribute loads its URL as the bare one does: xlink:href on an SVG link is href.
+	const bare = lower.slice(lower.lastIndexOf(":") + 1)
+	return RUNS_CODE.test(url) || (URL_ATTRIBUTES.has(bare) && DATA_URL.test(url))
 }
 
 // A page as the cache keeps it: nothing a browser could run or be sent away by. Extraction drops
