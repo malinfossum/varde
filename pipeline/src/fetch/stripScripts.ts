@@ -5,11 +5,22 @@ import { load } from "cheerio/slim"
 const DATA_TYPES = /^application\/(ld\+)?json$/i
 const INERT = "text/x-varde-stripped"
 // Browsers ignore whitespace and control characters inside a URL scheme ("java\tscript:").
-const RUNS_CODE = /^(javascript|vbscript|data:text\/html)/i
+const RUNS_CODE = /^(javascript|vbscript)/i
+const DATA_URL = /^data:/i
+// The attributes a browser loads or sends a URL from. A data: URL there can carry a whole page, or
+// an SVG with its own scripts, whatever type it names.
+const URL_ATTRIBUTES: ReadonlySet<string> = new Set(["src", "data", "href", "action", "formaction"])
+// Elements that load another document into the page. Extraction drops iframe and object anyway
+// (adapters/clean.ts), and none of them holds text it reads.
+const FRAMES = "iframe, object, embed, frame"
 
-function runsCode(value: string): boolean {
+function dropped(name: string, value: string): boolean {
+	const lower = name.toLowerCase()
+	// srcdoc is a whole page in an attribute.
+	if (lower.startsWith("on") || lower === "srcdoc") return true
 	// biome-ignore lint/suspicious/noControlCharactersInRegex: browsers drop these from a scheme
-	return RUNS_CODE.test(value.replace(/[\s\u0000-\u001f]/g, ""))
+	const url = value.replace(/[\s\u0000-\u001f]/g, "")
+	return RUNS_CODE.test(url) || (URL_ATTRIBUTES.has(lower) && DATA_URL.test(url))
 }
 
 // A page as the cache keeps it: nothing a browser could run or be sent away by. Extraction drops
@@ -26,10 +37,11 @@ export function stripScripts(html: string): string {
 	$("meta[http-equiv]").each((_, el) => {
 		if (($(el).attr("http-equiv") ?? "").trim().toLowerCase() === "refresh") $(el).remove()
 	})
+	$(FRAMES).remove()
 	$("*").each((_, el) => {
 		if (!("attribs" in el)) return
 		for (const [name, value] of Object.entries(el.attribs)) {
-			if (/^on/i.test(name) || runsCode(value)) $(el).removeAttr(name)
+			if (dropped(name, value)) $(el).removeAttr(name)
 		}
 	})
 	return $.html()

@@ -46,4 +46,26 @@ describe("stripScripts", () => {
 		expect(out).toContain('href="https://eksempel.no/"')
 		expect(out).toContain('title="Kontakt"')
 	})
+
+	it("drops frames, objects, embeds, srcdoc and every data: URL a browser could load", () => {
+		const svg = "data:image/svg+xml;base64,PHN2Zz48c2NyaXB0PmdvKCk8L3NjcmlwdD48L3N2Zz4="
+		const out = stripScripts(
+			[
+				'<iframe srcdoc="&lt;script&gt;go()&lt;/script&gt;"></iframe>',
+				`<object data="${svg}"></object>`,
+				'<embed src="https://scam.example/x.swf">',
+				'<frameset><frame src="https://scam.example/"></frameset>',
+				`<img src="${svg}" alt="Logo">`,
+				`<a href="${svg}">Last ned</a>`,
+				`<form action="${svg}"><button formaction="${svg}">Send</button></form>`,
+				'<div srcdoc="x">Tekst</div>',
+			].join("")
+		)
+		const $ = load(out)
+		expect($("iframe, object, embed, frame").length).toBe(0)
+		for (const gone of ["srcdoc", "data:", "scam.example"]) expect(out).not.toContain(gone)
+		expect($("img").attr("alt")).toBe("Logo")
+		expect($("a").text()).toBe("Last ned")
+		expect($("div").text()).toBe("Tekst")
+	})
 })
