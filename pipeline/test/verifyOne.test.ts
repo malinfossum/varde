@@ -8,7 +8,11 @@ import { verifyOne } from "../src/verify/verifyOne.ts"
 import { BV, K, UNIT_PAGE, unit, verifySetup } from "./verifyHelpers.ts"
 
 const GONE = `${K}/ikke-hentet/`
-const INPUTS = { extraction: `sha256:${"0".repeat(64)}`, rules: RULES_VERSION }
+const INPUTS = {
+	extraction: `sha256:${"0".repeat(64)}`,
+	discover: `sha256:${"1".repeat(64)}`,
+	rules: RULES_VERSION,
+}
 
 // A kommune whose extraction holds no pages, and a crawl report that either lists its one page as
 // refused by robots.txt (settled) or does not mention it (a fetch stopped with Ctrl+C).

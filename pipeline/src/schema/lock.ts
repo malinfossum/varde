@@ -196,6 +196,9 @@ export const Sha256 = z.string().regex(/^sha256:[0-9a-f]{64}$/)
 // file a new time, and a gate change leaves the extraction files alone.
 export const LockInputs = z.strictObject({
 	extraction: Sha256,
+	// The kommune's discover entry (its units, pages and site), as readDiscovery gives it: a new
+	// discover run can change a unit's address or website while its extraction file stays the same.
+	discover: Sha256,
 	national: Sha256.optional(),
 	curated: Sha256.optional(),
 	nklm: CalendarDate.optional(),

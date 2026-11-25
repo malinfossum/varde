@@ -275,9 +275,15 @@ function curatedFor(g: UnitGroup): CuratedUnit | undefined {
 	}
 }
 
-function defaultInputs(extraction: ExtractionFile): LockInputs {
+// The kommune's discover entry by hash. It is the parsed entry readDiscovery gives, so the hash
+// follows what verify reads, not the file's spacing.
+export function discoverHash(k: KommuneDiscovery): string {
+	return sha256Of(JSON.stringify(k))
+}
+
+function defaultInputs(extraction: ExtractionFile, k: KommuneDiscovery): LockInputs {
 	const hash = createHash("sha256").update(JSON.stringify(extraction)).digest("hex")
-	return { extraction: `sha256:${hash}`, rules: RULES_VERSION }
+	return { extraction: `sha256:${hash}`, discover: discoverHash(k), rules: RULES_VERSION }
 }
 
 // Verify one kommune: everything in memory, nothing written. A throw anywhere (a lookup, a schema)
@@ -398,7 +404,7 @@ export async function verifyKommune(
 	// A parse error would quote a value, so only the kommune is named.
 	const parsed = LockFile.safeParse({
 		kommune: k.kommune,
-		inputs: input.inputs ?? defaultInputs(input.extraction),
+		inputs: input.inputs ?? defaultInputs(input.extraction, k),
 		units: units.sort((a, b) => (a.unitId < b.unitId ? -1 : 1)),
 	})
 	if (!parsed.success)

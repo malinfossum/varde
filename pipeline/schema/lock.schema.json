@@ -16,6 +16,10 @@
 					"type": "string",
 					"pattern": "^sha256:[0-9a-f]{64}$"
 				},
+				"discover": {
+					"type": "string",
+					"pattern": "^sha256:[0-9a-f]{64}$"
+				},
 				"national": {
 					"type": "string",
 					"pattern": "^sha256:[0-9a-f]{64}$"
@@ -37,6 +41,7 @@
 			},
 			"required": [
 				"extraction",
+				"discover",
 				"rules"
 			],
 			"additionalProperties": false

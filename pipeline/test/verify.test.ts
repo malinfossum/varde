@@ -26,6 +26,7 @@ import { PLACE_MISMATCH } from "../src/text/address.ts"
 import { RULES_VERSION } from "../src/verify/rules.ts"
 import type { VerifyCounts } from "../src/verify/verify.ts"
 import {
+	discoverHash,
 	formatUnfinished,
 	formatVerifySummary,
 	lockPath,
@@ -65,7 +66,11 @@ const answer = (
 	...over,
 })
 // Inputs for a lock in a test that does not resume: any well-formed hash will do.
-const INPUTS = { extraction: `sha256:${"0".repeat(64)}`, rules: RULES_VERSION }
+const INPUTS = {
+	extraction: `sha256:${"0".repeat(64)}`,
+	discover: `sha256:${"1".repeat(64)}`,
+	rules: RULES_VERSION,
+}
 
 function setup(o: {
 	pages: Record<string, string>
@@ -127,13 +132,21 @@ function setup(o: {
 }
 
 describe("verifyKommune", () => {
-	it("records its inputs on the lock: the extraction's hash and RULES_VERSION unless given", async () => {
+	it("records its inputs on the lock: the extraction's and discover entry's hashes and RULES_VERSION unless given", async () => {
 		const { input } = setup({ pages: { [BV]: UNIT_PAGE }, units: [unit()] })
 		const { lock } = await verifyKommune(input)
 		const hash = createHash("sha256").update(JSON.stringify(input.extraction)).digest("hex")
-		expect(lock.inputs).toEqual({ extraction: `sha256:${hash}`, rules: RULES_VERSION })
+		expect(lock.inputs).toEqual({
+			extraction: `sha256:${hash}`,
+			discover: discoverHash(input.kommune),
+			rules: RULES_VERSION,
+		})
 		expect(Object.keys(lock)).toEqual(["kommune", "inputs", "units"])
-		const given = { extraction: `sha256:${"1".repeat(64)}`, rules: 7 }
+		const given = {
+			extraction: `sha256:${"1".repeat(64)}`,
+			discover: `sha256:${"2".repeat(64)}`,
+			rules: 7,
+		}
 		expect((await verifyKommune({ ...input, inputs: given })).lock.inputs).toEqual(given)
 	})
 

@@ -63,8 +63,8 @@ not-fetched lines are gone until a full `npm run fetch -- --only pilot --nationa
 `pages/run.json` also records whether the run finished, and `verify` and `score` refuse while
 a fetch stopped and was never resumed, or while `run.json` comes from a fetch that ran before
 this check existed. Either way the remedy is one `fetch --resume` with the same selection.
-`verify --resume` skips a kommune only when its lock's `inputs` (the hashes of its extraction file, the national extraction file and its curated
-file, the NKLM edition and `RULES_VERSION`) all match. A change to a rule file (`RULE_PATHS` in
+`verify --resume` skips a kommune only when its lock's `inputs` (the hashes of its extraction file, its discover entry, the national extraction file and
+its curated file, the NKLM edition and `RULES_VERSION`) all match. A change to a rule file (`RULE_PATHS` in
 `src/verify/rules.ts`) needs two edits there: a new `RULES_FINGERPRINT`, which
 `test/rules.test.ts` asks for, and a bump of `RULES_VERSION`, which no test checks. Without the
 bump `verify --resume` keeps every old lock.

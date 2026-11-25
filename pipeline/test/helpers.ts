@@ -42,7 +42,7 @@ export function lockUnit(over: Partial<LockUnit> = {}): LockUnit {
 // The inputs every fixture lock carries: an all-zero extraction hash and rules version 1. Only
 // the resume tests read them.
 export function testInputs(): LockInputs {
-	return { extraction: `sha256:${"0".repeat(64)}`, rules: 1 }
+	return { extraction: `sha256:${"0".repeat(64)}`, discover: `sha256:${"1".repeat(64)}`, rules: 1 }
 }
 
 export function curatedUnit(over: Partial<CuratedUnit> = {}): CuratedUnit {

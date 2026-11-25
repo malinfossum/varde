@@ -144,7 +144,7 @@ try {
 		async (k) => {
 			const extraction = readExtraction(root, k.kommune)
 			if (extraction === undefined) return undefined
-			const inputs = lockInputs({ cacheDir: root, dataDir, kommune: k.kommune, ...nklmDate })
+			const inputs = lockInputs({ cacheDir: root, dataDir, kommune: k, ...nklmDate })
 			const { counts: done, failure } = await verifyOne({
 				kommune: k,
 				extraction,

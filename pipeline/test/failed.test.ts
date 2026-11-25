@@ -21,7 +21,11 @@ const SITE = "www.eksempel.kommune.no"
 const OTHER = "www.eksempel-helse.no"
 const A = `https://${SITE}/barnevern/`
 const B = `https://${OTHER}/rus/`
-const INPUTS = { extraction: `sha256:${"0".repeat(64)}`, rules: RULES_VERSION }
+const INPUTS = {
+	extraction: `sha256:${"0".repeat(64)}`,
+	discover: `sha256:${"1".repeat(64)}`,
+	rules: RULES_VERSION,
+}
 
 const kommune = (pages: readonly string[] = [A, B]): KommuneDiscovery => ({
 	kommune: "3405",

@@ -150,9 +150,18 @@ describe("LockFile", () => {
 
 	it("takes every input a resume compares, and nothing else", () => {
 		const sha = `sha256:${"a".repeat(64)}`
-		const all = { extraction: sha, national: sha, curated: sha, nklm: "2026-11-01", rules: 1 }
+		const all = {
+			extraction: sha,
+			discover: sha,
+			national: sha,
+			curated: sha,
+			nklm: "2026-11-01",
+			rules: 1,
+		}
 		expect(LockInputs.safeParse(all).success).toBe(true)
-		expect(LockInputs.safeParse({ extraction: sha, rules: 1 }).success).toBe(true)
+		expect(LockInputs.safeParse({ extraction: sha, discover: sha, rules: 1 }).success).toBe(true)
+		// A lock written before verify hashed the discover entry is read again by a resume.
+		expect(LockInputs.safeParse({ extraction: sha, rules: 1 }).success).toBe(false)
 		expect(LockInputs.safeParse({ ...all, fetchedAt: T }).success).toBe(false)
 		expect(LockInputs.safeParse({ ...all, rules: 0 }).success).toBe(false)
 		expect(LockInputs.safeParse({ ...all, rules: 1.5 }).success).toBe(false)
@@ -169,9 +178,8 @@ describe("LockFile", () => {
 			`sha1:${"0".repeat(64)}`,
 		]) {
 			expect(Sha256.safeParse(bad).success, bad).toBe(false)
-			expect(LockFile.safeParse(lock([], { inputs: { extraction: bad, rules: 1 } })).success).toBe(
-				false
-			)
+			const inputs = { extraction: bad, discover: `sha256:${"0".repeat(64)}`, rules: 1 }
+			expect(LockFile.safeParse(lock([], { inputs })).success).toBe(false)
 		}
 	})
 
