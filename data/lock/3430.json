@@ -6,7 +6,7 @@
 		"national": "sha256:b1bcb011b48ab138a21e5201d5ec2438a79e8ee9386ece7cd4a52e5fba3e5a5c",
 		"curated": "sha256:268486c05153d4694c44c12a5159a4d9a95d783dd19837854e2c7af1e640cdf2",
 		"nklm": "2026-01-01",
-		"rules": 17
+		"rules": 18
 	},
 	"units": [
 		{
@@ -30,7 +30,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:42:58Z",
-					"verifiedAt": "2026-11-25T13:55:15Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -67,7 +67,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:42:58Z",
-					"verifiedAt": "2026-11-25T13:55:15Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -100,7 +100,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.os.kommune.no/tjenester/helse-og-omsorg/helsestasjon-og-skolehelsetjeneste/helsestasjon-0-5-ar/",
 					"fetchedAt": "2026-11-18T13:42:58Z",
-					"verifiedAt": "2026-11-25T13:55:15Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -132,7 +132,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.os.kommune.no/tjenester/helse-og-omsorg/helsestasjon-og-skolehelsetjeneste/helsestasjon-0-5-ar/",
 					"fetchedAt": "2026-11-18T13:42:58Z",
-					"verifiedAt": "2026-11-25T13:55:15Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -173,7 +173,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:42:58Z",
-					"verifiedAt": "2026-11-25T13:55:15Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -211,7 +211,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:42:58Z",
-					"verifiedAt": "2026-11-25T13:55:15Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -270,7 +270,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:44:11Z",
-					"verifiedAt": "2026-11-25T13:55:15Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -307,7 +307,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:44:11Z",
-					"verifiedAt": "2026-11-25T13:55:15Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -336,7 +336,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.os.kommune.no/tjenester/helse-og-omsorg/legekontor-og-legevakt/legekontor/",
 					"fetchedAt": "2026-11-18T13:44:11Z",
-					"verifiedAt": "2026-11-25T13:55:15Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -376,7 +376,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:44:11Z",
-					"verifiedAt": "2026-11-25T13:55:15Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -418,7 +418,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:44:11Z",
-					"verifiedAt": "2026-11-25T13:55:15Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -458,7 +458,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:44:11Z",
-					"verifiedAt": "2026-11-25T13:55:15Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -513,7 +513,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:43:49Z",
-					"verifiedAt": "2026-11-25T13:55:15Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -550,7 +550,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:43:49Z",
-					"verifiedAt": "2026-11-25T13:55:15Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -583,7 +583,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.os.kommune.no/tjenester/helse-og-omsorg/helsestasjon-og-skolehelsetjeneste/skolehelsetjenesten/",
 					"fetchedAt": "2026-11-18T13:43:49Z",
-					"verifiedAt": "2026-11-25T13:55:15Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -615,7 +615,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.os.kommune.no/tjenester/helse-og-omsorg/helsestasjon-og-skolehelsetjeneste/skolehelsetjenesten/",
 					"fetchedAt": "2026-11-18T13:43:49Z",
-					"verifiedAt": "2026-11-25T13:55:15Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -656,7 +656,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:43:49Z",
-					"verifiedAt": "2026-11-25T13:55:15Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -715,7 +715,7 @@
 						"recordId": "943464723"
 					},
 					"fetchedAt": "2026-11-18T13:29:30Z",
-					"verifiedAt": "2026-11-25T13:55:15Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -754,7 +754,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:29:30Z",
-					"verifiedAt": "2026-11-25T13:55:15Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -793,7 +793,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:29:30Z",
-					"verifiedAt": "2026-11-25T13:55:15Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
 					"gates": [
 						{
 							"gate": "source",
