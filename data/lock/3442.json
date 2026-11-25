@@ -1,0 +1,1745 @@
+{
+	"kommune": "3442",
+	"inputs": {
+		"extraction": "sha256:d6b9bf95766167c3d147a8a29d0a7f59edcb95f533e100244d14c1bf4f95edbb",
+		"national": "sha256:b1bcb011b48ab138a21e5201d5ec2438a79e8ee9386ece7cd4a52e5fba3e5a5c",
+		"curated": "sha256:6ae0e7b08e4ce7450a759a13954ff104131785ae7dbb5798702cd8cbfe54e2da",
+		"nklm": "2026-01-01",
+		"rules": 14
+	},
+	"units": [
+		{
+			"unitId": "org:819052662",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "819052662"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.villtotningen-villmarksklubb.no/"
+				}
+			],
+			"fields": {
+				"phone": {
+					"status": "accepted",
+					"value": "61 14 15 00",
+					"role": "Sentralbord",
+					"origin": "register",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/964949859",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "964949859"
+					},
+					"fetchedAt": "2026-11-18T13:45:52Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"address": {
+					"status": "review",
+					"value": "Bøverbrugata 5A",
+					"origin": "register",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/819052662",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "819052662"
+					},
+					"fetchedAt": "2026-11-18T13:45:52Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": false,
+							"onFail": "review",
+							"reason": "Kartverket does not know the address"
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "validity: Kartverket does not know the address"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.villtotningen-villmarksklubb.no/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.villtotningen-villmarksklubb.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"https://www.villtotningen-villmarksklubb.no/#mediaArrow"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:45:52Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no known category",
+				"suggestedCategories": [],
+				"providerType": "frivillig"
+			}
+		},
+		{
+			"unitId": "org:823378262",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "823378262"
+				},
+				{
+					"kind": "page",
+					"ref": "https://ostre-toten-idrettsraad.idrettenonline.no/access/websiteIsOffline"
+				}
+			],
+			"fields": {
+				"phone": {
+					"status": "accepted",
+					"value": "61 14 15 00",
+					"role": "Sentralbord",
+					"origin": "register",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/964949859",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "964949859"
+					},
+					"fetchedAt": "2026-11-18T13:43:10Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://ostre-toten-idrettsraad.idrettenonline.no/access/websiteIsOffline",
+					"origin": "unitPage",
+					"sourceUrl": "https://ostre-toten-idrettsraad.idrettenonline.no/access/websiteIsOffline",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] er under arbeid"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:43:10Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no known category",
+				"suggestedCategories": [],
+				"providerType": "frivillig"
+			}
+		},
+		{
+			"unitId": "org:872398392",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "872398392"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.leproas.no/"
+				}
+			],
+			"fields": {
+				"phone": {
+					"status": "accepted",
+					"value": "61 14 15 00",
+					"role": "Sentralbord",
+					"origin": "register",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/964949859",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "964949859"
+					},
+					"fetchedAt": "2026-11-18T13:45:36Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"address": {
+					"status": "review",
+					"value": "2850 LENA",
+					"origin": "register",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/underenheter/872398392",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "872398392"
+					},
+					"fetchedAt": "2026-11-18T13:45:36Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": false,
+							"onFail": "review",
+							"reason": "Kartverket does not know the address"
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "validity: Kartverket does not know the address"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.leproas.no/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.leproas.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] & [navn]"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:45:36Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"lowThreshold": {
+					"status": "accepted",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://www.leproas.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] deg som har et vedtak gjennom tildelingsenheten i Østre Toten kommune."
+						]
+					},
+					"fetchedAt": "2026-11-18T13:45:36Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true,
+							"reason": "needs a vedtak or a referral"
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "two or more register units share the page",
+				"suggestedCategories": []
+			}
+		},
+		{
+			"unitId": "org:912217515",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "912217515"
+				},
+				{
+					"kind": "page",
+					"ref": "https://nfl.no/"
+				}
+			],
+			"fields": {
+				"phone": {
+					"status": "accepted",
+					"value": "61 14 15 00",
+					"role": "Sentralbord",
+					"origin": "register",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/964949859",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "964949859"
+					},
+					"fetchedAt": "2026-11-18T13:45:54Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://nfl.no/",
+					"origin": "unitPage",
+					"sourceUrl": "https://nfl.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] i [navn]: [navn] for unghøna fra første dag https://nfl.no/2026/11/03/oppal-av-verpehoner-tollehaugen/"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:45:54Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no known category",
+				"suggestedCategories": [],
+				"providerType": "frivillig"
+			}
+		},
+		{
+			"unitId": "org:926002910",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "926002910"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.leproas.no/"
+				}
+			],
+			"fields": {
+				"phone": {
+					"status": "accepted",
+					"value": "61 14 15 00",
+					"role": "Sentralbord",
+					"origin": "register",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/964949859",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "964949859"
+					},
+					"fetchedAt": "2026-11-18T13:45:36Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"address": {
+					"status": "accepted",
+					"value": "Vågevegen 43, 2850 LENA",
+					"origin": "register",
+					"addressId": "384546956",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/underenheter/926002910",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "926002910"
+					},
+					"fetchedAt": "2026-11-18T13:45:36Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.leproas.no/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.leproas.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] & [navn]"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:45:36Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"lowThreshold": {
+					"status": "accepted",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://www.leproas.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] deg som har et vedtak gjennom tildelingsenheten i Østre Toten kommune."
+						]
+					},
+					"fetchedAt": "2026-11-18T13:45:36Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true,
+							"reason": "needs a vedtak or a referral"
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "two or more register units share the page",
+				"suggestedCategories": []
+			}
+		},
+		{
+			"unitId": "org:929743032",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "929743032"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.ototen.no/"
+				}
+			],
+			"fields": {
+				"phone": {
+					"status": "accepted",
+					"value": "61 14 15 00",
+					"role": "Sentralbord",
+					"origin": "register",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/964949859",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "964949859"
+					},
+					"fetchedAt": "2026-11-18T13:45:41Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"address": {
+					"status": "accepted",
+					"value": "Rådhusalleen 18, 2850 LENA",
+					"origin": "register",
+					"addressId": "381329342",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/929743032",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "929743032"
+					},
+					"fetchedAt": "2026-11-18T13:45:41Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.ototen.no/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.ototen.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] til Østre Toten kommune!"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:45:41Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"lowThreshold": {
+					"status": "accepted",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://www.ototen.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn], gebyrer, egenandeler https://www.ototen.no/tjenester/samfunn-og-strategi/[navn]-gebyrer-og-egenandeler/",
+							"[navn] for boligene er personer som har [navn] på helse- og omsorgstjenester.",
+							"[navn] er en forutsetning for å kunne kjøpe leilighet i [navn] 11."
+						]
+					},
+					"fetchedAt": "2026-11-18T13:45:41Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true,
+							"reason": "needs a vedtak or a referral"
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no known category",
+				"suggestedCategories": [],
+				"providerType": "frivillig"
+			}
+		},
+		{
+			"unitId": "org:979254032",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "979254032"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.glommen-mjosen.no/"
+				}
+			],
+			"fields": {
+				"phone": {
+					"status": "accepted",
+					"value": "61 14 15 00",
+					"role": "Sentralbord",
+					"origin": "register",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/964949859",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "964949859"
+					},
+					"fetchedAt": "2026-11-18T13:43:33Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.glommen-mjosen.no/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.glommen-mjosen.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] skaper verdier i skogen"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:43:33Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no known category",
+				"suggestedCategories": [],
+				"providerType": "frivillig"
+			}
+		},
+		{
+			"unitId": "org:983179894",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "983179894"
+				},
+				{
+					"kind": "page",
+					"ref": "https://hudportalen.no/"
+				}
+			],
+			"fields": {
+				"phone": {
+					"status": "accepted",
+					"value": "61 14 15 00",
+					"role": "Sentralbord",
+					"origin": "register",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/964949859",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "964949859"
+					},
+					"fetchedAt": "2026-11-18T13:15:00Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://hudportalen.no/",
+					"origin": "unitPage",
+					"sourceUrl": "https://hudportalen.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] medlem – få tilgang til unike fordeler"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:15:00Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"lowThreshold": {
+					"status": "accepted",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://hudportalen.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"50 kroner for medlemskap https://hudportalen.no/aktuelt/aktuelt/50-kroner-for-medlemskap",
+							"[navn] kan du bli medlem i [navn]- og eksemforbundet og [navn] for bare 50 kroner."
+						]
+					},
+					"fetchedAt": "2026-11-18T13:15:00Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true,
+							"reason": "the service itself costs money"
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no known category",
+				"suggestedCategories": [],
+				"providerType": "frivillig"
+			}
+		},
+		{
+			"unitId": "org:992974478",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "992974478"
+				},
+				{
+					"kind": "nav",
+					"ref": "0528"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.nav.no/kontor/nav-ostre-toten"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Nav Østre Toten",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.nav.no/kontor/nav-ostre-toten",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Nav Østre Toten"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:33:08Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "accepted",
+					"value": "61 14 15 00",
+					"role": "Sentralbord",
+					"origin": "register",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/964949859",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "964949859"
+					},
+					"fetchedAt": "2026-11-18T13:33:08Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"address": {
+					"status": "review",
+					"value": "Silogata 22, 2850 LENA",
+					"origin": "register",
+					"addressId": "379512804",
+					"sourceUrl": "https://www.nav.no/kontor/nav-ostre-toten",
+					"evidence": {
+						"kind": "register",
+						"register": "nav",
+						"recordId": "0528"
+					},
+					"fetchedAt": "2026-11-18T13:33:08Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register nav (ownPage)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register nav"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": false,
+							"onFail": "review",
+							"reason": "1 other source(s) disagree"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "agreement: 1 other source(s) disagree"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.nav.no/kontor/nav-ostre-toten",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.nav.no/kontor/nav-ostre-toten",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Nav Østre Toten"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:33:08Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"openingHours": {
+					"status": "accepted",
+					"value": "Onsdag kl. 12:00–14:00",
+					"origin": "register",
+					"sourceUrl": "https://www.nav.no/kontor/nav-ostre-toten",
+					"evidence": {
+						"kind": "register",
+						"register": "nav",
+						"recordId": "0528"
+					},
+					"fetchedAt": "2026-11-18T13:33:08Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register nav (ownPage)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register nav"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"lowThreshold": {
+					"status": "accepted",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://www.nav.no/kontor/nav-ostre-toten",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] finner informasjon om [navn] under [navn] http://www.nav.no/sosialhjelp/innsyn/utbetaling eller i vedtaksbrevet."
+						]
+					},
+					"fetchedAt": "2026-11-18T13:33:08Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true,
+							"reason": "needs a vedtak or a referral"
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no known category",
+				"suggestedCategories": [],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "org:993861839",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "993861839"
+				},
+				{
+					"kind": "page",
+					"ref": "https://lions.no/"
+				}
+			],
+			"fields": {
+				"phone": {
+					"status": "accepted",
+					"value": "61 14 15 00",
+					"role": "Sentralbord",
+					"origin": "register",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/964949859",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "964949859"
+					},
+					"fetchedAt": "2026-11-17T22:02:36Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"email": {
+					"status": "accepted",
+					"value": "post@lions.no",
+					"origin": "unitContact",
+					"sourceUrl": "https://lions.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"post@lions.no"
+						]
+					},
+					"fetchedAt": "2026-11-17T22:02:36Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://lions.no/",
+					"origin": "unitPage",
+					"sourceUrl": "https://lions.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] klubb https://lions.no/bunnlenker/[navn]-klubb/"
+						]
+					},
+					"fetchedAt": "2026-11-17T22:02:36Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"lowThreshold": {
+					"status": "accepted",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://lions.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] 100,00 kr"
+						]
+					},
+					"fetchedAt": "2026-11-17T22:02:36Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true,
+							"reason": "the service itself costs money"
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no known category",
+				"suggestedCategories": [],
+				"providerType": "frivillig"
+			}
+		},
+		{
+			"unitId": "org:993926515",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "993926515"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.revmatiker.no/ditt-lokallag/oppland/ostre-toten-2/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Østre Toten Revmatikerforening",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.revmatiker.no/ditt-lokallag/oppland/ostre-toten-2/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Østre Toten Revmatikerforening"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:24:18Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "review",
+					"value": "92442037",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.revmatiker.no/ditt-lokallag/oppland/ostre-toten-2/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"92442037"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:24:18Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "a mobile on the unit page needs its role label"
+						}
+					],
+					"reason": "safety: a mobile on the unit page needs its role label"
+				},
+				"address": {
+					"status": "accepted",
+					"value": "Meieritunet 7, 2850 LENA",
+					"origin": "register",
+					"addressId": "538304794",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/993926515",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "993926515"
+					},
+					"fetchedAt": "2026-11-18T13:24:18Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"email": {
+					"status": "dropped",
+					"sourceUrl": "https://www.revmatiker.no/ditt-lokallag/oppland/ostre-toten-2/",
+					"fetchedAt": "2026-11-18T13:24:18Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "drop",
+							"reason": "the email may be a person's own"
+						}
+					],
+					"reason": "safety: the email may be a person's own"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.revmatiker.no/ditt-lokallag/oppland/ostre-toten-2/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.revmatiker.no/ditt-lokallag/oppland/ostre-toten-2/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Østre Toten Revmatikerforening"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:24:18Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no known category",
+				"suggestedCategories": [],
+				"providerType": "frivillig"
+			}
+		}
+	]
+}

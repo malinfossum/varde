@@ -1,0 +1,881 @@
+{
+	"kommune": "3417",
+	"inputs": {
+		"extraction": "sha256:5579678f8a774529cd1fcc35eea82e27609bbd1a2777bf214f213c8608e4c6fc",
+		"national": "sha256:b1bcb011b48ab138a21e5201d5ec2438a79e8ee9386ece7cd4a52e5fba3e5a5c",
+		"curated": "sha256:561e7ce553508109fc510785d469f84ea8fd8ef3cfe3fc1348bfdf43949b87d7",
+		"nklm": "2026-01-01",
+		"rules": 14
+	},
+	"units": [
+		{
+			"unitId": "org:913261356",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "913261356"
+				},
+				{
+					"kind": "page",
+					"ref": "https://traktorcross.no/"
+				}
+			],
+			"fields": {
+				"phone": {
+					"status": "accepted",
+					"value": "62 94 20 00",
+					"role": "Sentralbord",
+					"origin": "register",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/964948143",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "964948143"
+					},
+					"fetchedAt": "2026-11-18T13:33:43Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://traktorcross.no/",
+					"origin": "unitPage",
+					"sourceUrl": "https://traktorcross.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn]"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:33:43Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"lowThreshold": {
+					"status": "review",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://traktorcross.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] hele lørdag: 250,-",
+							"[navn] til teltet etter stevnet lørdag: [navn]!"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:33:43Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "free and paid quotes together need my eye"
+						}
+					],
+					"reason": "safety: free and paid quotes together need my eye"
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no known category",
+				"suggestedCategories": [],
+				"providerType": "frivillig"
+			}
+		},
+		{
+			"unitId": "org:914867746",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "914867746"
+				},
+				{
+					"kind": "page",
+					"ref": "https://finnskogen.no/"
+				}
+			],
+			"fields": {
+				"phone": {
+					"status": "accepted",
+					"value": "62 94 20 00",
+					"role": "Sentralbord",
+					"origin": "register",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/964948143",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "964948143"
+					},
+					"fetchedAt": "2026-11-18T13:33:17Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"address": {
+					"status": "review",
+					"value": "Svullrya",
+					"origin": "register",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/914867746",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "914867746"
+					},
+					"fetchedAt": "2026-11-18T13:33:17Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": false,
+							"onFail": "review",
+							"reason": "Kartverket does not know the address"
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "validity: Kartverket does not know the address"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://finnskogen.no/",
+					"origin": "unitPage",
+					"sourceUrl": "https://finnskogen.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn]"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:33:17Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"lowThreshold": {
+					"status": "accepted",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://finnskogen.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] [navn] 100",
+							"[navn] [navn] 150 (18 års grense)",
+							"[navn]: [navn] 300,- for både kroshow og fotballkvelden."
+						]
+					},
+					"fetchedAt": "2026-11-18T13:33:17Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true,
+							"reason": "the service itself costs money"
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "two or more register units share the page",
+				"suggestedCategories": [],
+				"providerType": "frivillig"
+			}
+		},
+		{
+			"unitId": "org:914893925",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "914893925"
+				},
+				{
+					"kind": "page",
+					"ref": "https://finnskogen.no/"
+				}
+			],
+			"fields": {
+				"phone": {
+					"status": "accepted",
+					"value": "62 94 20 00",
+					"role": "Sentralbord",
+					"origin": "register",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/964948143",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "964948143"
+					},
+					"fetchedAt": "2026-11-18T13:33:17Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://finnskogen.no/",
+					"origin": "unitPage",
+					"sourceUrl": "https://finnskogen.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn]"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:33:17Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"lowThreshold": {
+					"status": "accepted",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://finnskogen.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] [navn] 100",
+							"[navn] [navn] 150 (18 års grense)",
+							"[navn]: [navn] 300,- for både kroshow og fotballkvelden."
+						]
+					},
+					"fetchedAt": "2026-11-18T13:33:17Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true,
+							"reason": "the service itself costs money"
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "two or more register units share the page",
+				"suggestedCategories": [],
+				"providerType": "frivillig"
+			}
+		},
+		{
+			"unitId": "org:971294647",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "971294647"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.dnt.no/finnskogen"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "DNT Finnskogen og Omegn",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.dnt.no/finnskogen",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"DNT Finnskogen og Omegn"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:11:54Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "accepted",
+					"value": "62 94 20 00",
+					"role": "Sentralbord",
+					"origin": "register",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/964948143",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "964948143"
+					},
+					"fetchedAt": "2026-11-18T13:11:54Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"address": {
+					"status": "review",
+					"value": "Bruveien",
+					"origin": "register",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/971294647",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "971294647"
+					},
+					"fetchedAt": "2026-11-18T13:11:54Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": false,
+							"onFail": "review",
+							"reason": "Kartverket does not know the address"
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "validity: Kartverket does not know the address"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.dnt.no/finnskogen",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.dnt.no/finnskogen",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"DNT Finnskogen og [navn]"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:11:54Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no known category",
+				"suggestedCategories": [],
+				"providerType": "frivillig"
+			}
+		},
+		{
+			"unitId": "org:982852900",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "982852900"
+				},
+				{
+					"kind": "page",
+					"ref": "https://skogfinner.no/"
+				}
+			],
+			"fields": {
+				"phone": {
+					"status": "accepted",
+					"value": "62 94 20 00",
+					"role": "Sentralbord",
+					"origin": "register",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/964948143",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "964948143"
+					},
+					"fetchedAt": "2026-11-18T13:33:33Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"address": {
+					"status": "review",
+					"value": "Gammelskula",
+					"origin": "register",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/982852900",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "982852900"
+					},
+					"fetchedAt": "2026-11-18T13:33:33Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": false,
+							"onFail": "review",
+							"reason": "Kartverket does not know the address"
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "validity: Kartverket does not know the address"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://skogfinner.no/",
+					"origin": "unitPage",
+					"sourceUrl": "https://skogfinner.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] oss"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:33:33Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no known category",
+				"suggestedCategories": [],
+				"providerType": "frivillig"
+			}
+		},
+		{
+			"unitId": "org:994192531",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "994192531"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.njff.no/hedmark/grue"
+				}
+			],
+			"fields": {
+				"phone": {
+					"status": "accepted",
+					"value": "62 94 20 00",
+					"role": "Sentralbord",
+					"origin": "register",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/964948143",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "964948143"
+					},
+					"fetchedAt": "2026-11-18T13:33:11Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.njff.no/hedmark/grue",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.njff.no/hedmark/grue",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn]- og [navn]"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:33:11Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no known category",
+				"suggestedCategories": [],
+				"providerType": "frivillig"
+			}
+		}
+	]
+}

@@ -1,0 +1,249 @@
+{
+	"kommune": "3438",
+	"inputs": {
+		"extraction": "sha256:81e533593351814b653e871fcdd206cb5540689ac46def84c3db41382c66bb9b",
+		"national": "sha256:b1bcb011b48ab138a21e5201d5ec2438a79e8ee9386ece7cd4a52e5fba3e5a5c",
+		"curated": "sha256:66f5128de81b91e73f340178dd5edc126467e63adcf9b122e8688bbd0b306508",
+		"nklm": "2026-01-01",
+		"rules": 14
+	},
+	"units": [
+		{
+			"unitId": "org:917068194",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "917068194"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.njff.no/oppland/sorfron"
+				}
+			],
+			"fields": {
+				"phone": {
+					"status": "accepted",
+					"value": "61 29 93 30",
+					"role": "Sentralbord",
+					"origin": "register",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/941827195",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "941827195"
+					},
+					"fetchedAt": "2026-11-18T13:21:27Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.njff.no/oppland/sorfron",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.njff.no/oppland/sorfron",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn]"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:21:27Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no known category",
+				"suggestedCategories": [],
+				"providerType": "frivillig"
+			}
+		},
+		{
+			"unitId": "org:921411529",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "921411529"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.bjornorfolket.no/"
+				}
+			],
+			"fields": {
+				"phone": {
+					"status": "accepted",
+					"value": "61 29 93 30",
+					"role": "Sentralbord",
+					"origin": "register",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/941827195",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "941827195"
+					},
+					"fetchedAt": "2026-11-18T13:43:51Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"address": {
+					"status": "review",
+					"value": "Vassneset 7",
+					"origin": "register",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/921411529",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "921411529"
+					},
+					"fetchedAt": "2026-11-18T13:43:51Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": false,
+							"onFail": "review",
+							"reason": "Kartverket does not know the address"
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "validity: Kartverket does not know the address"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.bjornorfolket.no/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.bjornorfolket.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn]"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:43:51Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no known category",
+				"suggestedCategories": [],
+				"providerType": "frivillig"
+			}
+		}
+	]
+}

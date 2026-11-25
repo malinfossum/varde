@@ -1,0 +1,546 @@
+{
+	"kommune": "3448",
+	"inputs": {
+		"extraction": "sha256:a296ac9f722483ff2a48e46be483e8fb7ae3110ffb824e14c89b152972d73198",
+		"national": "sha256:b1bcb011b48ab138a21e5201d5ec2438a79e8ee9386ece7cd4a52e5fba3e5a5c",
+		"curated": "sha256:c0b4ea40afacd263b0a2cb009d1ce7f9a13f15bde2f4d2581f3affcc02ed22cc",
+		"nklm": "2026-01-01",
+		"rules": 14
+	},
+	"units": [
+		{
+			"unitId": "org:891365942",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "891365942"
+				},
+				{
+					"kind": "nav",
+					"ref": "0538"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.nav.no/kontor/nav-land"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Nav Land",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.nav.no/kontor/nav-land",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Nav Land"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:28:18Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "accepted",
+					"value": "61 11 60 00",
+					"role": "Sentralbord",
+					"origin": "register",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/861381722",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "861381722"
+					},
+					"fetchedAt": "2026-11-18T13:28:18Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"address": {
+					"status": "accepted",
+					"value": "Storgata 28, 2870 DOKKA",
+					"origin": "register",
+					"addressId": "45443966",
+					"sourceUrl": "https://www.nav.no/kontor/nav-land",
+					"evidence": {
+						"kind": "register",
+						"register": "nav",
+						"recordId": "0538"
+					},
+					"fetchedAt": "2026-11-18T13:28:18Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register nav (ownPage)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register nav"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "2 sources agree"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.nav.no/kontor/nav-land",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.nav.no/kontor/nav-land",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Nav Land"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:28:18Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"lowThreshold": {
+					"status": "accepted",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://www.nav.no/kontor/nav-land",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] finner informasjon om [navn] under [navn] http://www.nav.no/sosialhjelp/innsyn/utbetaling eller i vedtaksbrevet."
+						]
+					},
+					"fetchedAt": "2026-11-18T13:28:18Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true,
+							"reason": "needs a vedtak or a referral"
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no known category",
+				"suggestedCategories": [],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "org:937677146",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "937677146"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.hjertesenteretanahata.no/"
+				}
+			],
+			"fields": {
+				"phone": {
+					"status": "accepted",
+					"value": "61 11 60 00",
+					"role": "Sentralbord",
+					"origin": "register",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/861381722",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "861381722"
+					},
+					"fetchedAt": "2026-11-18T13:48:21Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"address": {
+					"status": "accepted",
+					"value": "Drameidalsvegen 40, 2881 AUST-TORPA",
+					"origin": "register",
+					"addressId": "45447966",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/937677146",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "937677146"
+					},
+					"fetchedAt": "2026-11-18T13:48:21Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.hjertesenteretanahata.no/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.hjertesenteretanahata.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn]"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:48:21Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no known category",
+				"suggestedCategories": []
+			}
+		},
+		{
+			"unitId": "org:980779211",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "980779211"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.valdresbanen.no/"
+				}
+			],
+			"fields": {
+				"phone": {
+					"status": "accepted",
+					"value": "61 11 60 00",
+					"role": "Sentralbord",
+					"origin": "register",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/861381722",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "861381722"
+					},
+					"fetchedAt": "2026-11-18T13:48:35Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"email": {
+					"status": "accepted",
+					"value": "post@valdresbanen.no",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.valdresbanen.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] sendes ved å sende en e-post til post@valdresbanen.no,"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:48:35Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.valdresbanen.no/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.valdresbanen.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] medlem i Nye Valdresbanen."
+						]
+					},
+					"fetchedAt": "2026-11-18T13:48:35Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"lowThreshold": {
+					"status": "accepted",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://www.valdresbanen.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"150,-",
+							"250,-",
+							"310,-",
+							"90,- pr.",
+							"400,- (310 + 90)",
+							"490,- (310 + 90 + 90)",
+							"150,- til Nye Valdresbanen, på samme måte som man får en rosa sløyfe ved å støtte kreftsaken o.lign.",
+							"[navn] er for tiden kr 270,- pr.",
+							"250,- som dekker porto og emballasje.",
+							"330,- pr stk."
+						]
+					},
+					"fetchedAt": "2026-11-18T13:48:35Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true,
+							"reason": "the service itself costs money"
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no known category",
+				"suggestedCategories": [],
+				"providerType": "frivillig"
+			}
+		}
+	]
+}

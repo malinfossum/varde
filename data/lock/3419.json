@@ -1,0 +1,1894 @@
+{
+	"kommune": "3419",
+	"inputs": {
+		"extraction": "sha256:be90328a60abf4c711ebbb3f45911992e45d38be5274c476eecae64581d2fb12",
+		"national": "sha256:b1bcb011b48ab138a21e5201d5ec2438a79e8ee9386ece7cd4a52e5fba3e5a5c",
+		"curated": "sha256:20d3d62e4f3d1daf273df2d1bcf2ead19432c4c9a45b367442774aeff0df99a7",
+		"nklm": "2026-01-01",
+		"rules": 14
+	},
+	"units": [
+		{
+			"unitId": "adr:225120424:barnekoordinator",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.vaaler-he.kommune.no/helse-omsorg/barn-unge-og-familie/barnekoordinator/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Barnekoordinator",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.vaaler-he.kommune.no/helse-omsorg/barn-unge-og-familie/barnekoordinator/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Barnekoordinator"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:34:14Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "review",
+					"value": "99 08 57 37",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.vaaler-he.kommune.no/helse-omsorg/barn-unge-og-familie/barnekoordinator/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"99 08 57 37"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:34:14Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "a mobile on the unit page needs its role label"
+						}
+					],
+					"reason": "safety: a mobile on the unit page needs its role label"
+				},
+				"address": {
+					"status": "dropped",
+					"sourceUrl": "https://www.vaaler-he.kommune.no/helse-omsorg/barn-unge-og-familie/barnekoordinator/",
+					"fetchedAt": "2026-11-18T13:34:14Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": false,
+							"onFail": "drop",
+							"reason": "no quote holds the value"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "grounding: no quote holds the value"
+				},
+				"email": {
+					"status": "dropped",
+					"sourceUrl": "https://www.vaaler-he.kommune.no/helse-omsorg/barn-unge-og-familie/barnekoordinator/",
+					"fetchedAt": "2026-11-18T13:34:14Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "drop",
+							"reason": "the email may be a person's own"
+						}
+					],
+					"reason": "safety: the email may be a person's own"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.vaaler-he.kommune.no/helse-omsorg/barn-unge-og-familie/barnekoordinator/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.vaaler-he.kommune.no/helse-omsorg/barn-unge-og-familie/barnekoordinator/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Barnekoordinator"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:34:14Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "adr:225120424:dagsenter-for-hjemmeboende-med-demens-eller-kognitiv-svikt",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.vaaler-he.kommune.no/helse-omsorg/tjenester-for-hjemmeboende/demens/dagsenter-for-hjemmeboende-med-demens-eller-kognitiv-svikt/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Dagsenter for hjemmeboende med demens eller kognitiv svikt",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.vaaler-he.kommune.no/helse-omsorg/tjenester-for-hjemmeboende/demens/dagsenter-for-hjemmeboende-med-demens-eller-kognitiv-svikt/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Dagsenter for hjemmeboende med demens eller kognitiv svikt"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:36:23Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "review",
+					"value": "62 42 41 50",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.vaaler-he.kommune.no/helse-omsorg/tjenester-for-hjemmeboende/demens/dagsenter-for-hjemmeboende-med-demens-eller-kognitiv-svikt/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"62 42 41 50"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:36:23Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": false,
+							"onFail": "review",
+							"reason": "1 other source(s) disagree"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "agreement: 1 other source(s) disagree; a number next to a possible name, with no role word"
+				},
+				"address": {
+					"status": "dropped",
+					"sourceUrl": "https://www.vaaler-he.kommune.no/helse-omsorg/tjenester-for-hjemmeboende/demens/dagsenter-for-hjemmeboende-med-demens-eller-kognitiv-svikt/",
+					"fetchedAt": "2026-11-18T13:36:23Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": false,
+							"onFail": "drop",
+							"reason": "no quote holds the value"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "grounding: no quote holds the value"
+				},
+				"email": {
+					"status": "dropped",
+					"sourceUrl": "https://www.vaaler-he.kommune.no/helse-omsorg/tjenester-for-hjemmeboende/demens/dagsenter-for-hjemmeboende-med-demens-eller-kognitiv-svikt/",
+					"fetchedAt": "2026-11-18T13:36:23Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "drop",
+							"reason": "the email may be a person's own"
+						}
+					],
+					"reason": "safety: the email may be a person's own"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.vaaler-he.kommune.no/helse-omsorg/tjenester-for-hjemmeboende/demens/dagsenter-for-hjemmeboende-med-demens-eller-kognitiv-svikt/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.vaaler-he.kommune.no/helse-omsorg/tjenester-for-hjemmeboende/demens/dagsenter-for-hjemmeboende-med-demens-eller-kognitiv-svikt/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Dagsenter for hjemmeboende med demens eller kognitiv svikt"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:36:23Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "adr:452323232:skolehelsetjeneste",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.vaaler-he.kommune.no/helse-omsorg/barn-unge-og-familie/skolehelsetjeneste/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Skolehelsetjeneste",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.vaaler-he.kommune.no/helse-omsorg/barn-unge-og-familie/skolehelsetjeneste/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Skolehelsetjeneste"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:34:51Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "review",
+					"value": "48 99 76 96",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.vaaler-he.kommune.no/helse-omsorg/barn-unge-og-familie/skolehelsetjeneste/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"48 99 76 96"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:34:51Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": false,
+							"onFail": "review",
+							"reason": "1 other source(s) disagree"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "a mobile on the unit page needs its role label"
+						}
+					],
+					"reason": "agreement: 1 other source(s) disagree; safety: a mobile on the unit page needs its role label"
+				},
+				"address": {
+					"status": "dropped",
+					"sourceUrl": "https://www.vaaler-he.kommune.no/helse-omsorg/barn-unge-og-familie/skolehelsetjeneste/",
+					"fetchedAt": "2026-11-18T13:34:51Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": false,
+							"onFail": "drop",
+							"reason": "no quote holds the value"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "grounding: no quote holds the value"
+				},
+				"email": {
+					"status": "dropped",
+					"sourceUrl": "https://www.vaaler-he.kommune.no/helse-omsorg/barn-unge-og-familie/skolehelsetjeneste/",
+					"fetchedAt": "2026-11-18T13:34:51Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": false,
+							"onFail": "review",
+							"reason": "1 other source(s) disagree"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "drop",
+							"reason": "the email may be a person's own"
+						}
+					],
+					"reason": "safety: the email may be a person's own"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.vaaler-he.kommune.no/helse-omsorg/barn-unge-og-familie/skolehelsetjeneste/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.vaaler-he.kommune.no/helse-omsorg/barn-unge-og-familie/skolehelsetjeneste/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Skolehelsetjeneste"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:34:51Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"lowThreshold": {
+					"status": "review",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://www.vaaler-he.kommune.no/helse-omsorg/barn-unge-og-familie/skolehelsetjeneste/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] består av helsesykepleier og helsestasjonslege, og er et gratis tilbud til alle elever i barne- og ungdomsskolen.",
+							"[navn] er et gratis tilbud til alle elever."
+						]
+					},
+					"fetchedAt": "2026-11-18T13:34:51Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "no quote on referral"
+						}
+					],
+					"reason": "safety: no quote on referral"
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "adr:454077329:helsestasjon",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.vaaler-he.kommune.no/helse-omsorg/barn-unge-og-familie/helsestasjon/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Helsestasjon",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.vaaler-he.kommune.no/helse-omsorg/barn-unge-og-familie/helsestasjon/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Helsestasjon"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:34:35Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "review",
+					"value": "62 42 41 80",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.vaaler-he.kommune.no/helse-omsorg/barn-unge-og-familie/helsestasjon/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"62 42 41 80"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:34:35Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": false,
+							"onFail": "review",
+							"reason": "1 other source(s) disagree"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "agreement: 1 other source(s) disagree; a number next to a possible name, with no role word"
+				},
+				"address": {
+					"status": "dropped",
+					"sourceUrl": "https://www.vaaler-he.kommune.no/helse-omsorg/barn-unge-og-familie/helsestasjon/",
+					"fetchedAt": "2026-11-18T13:34:35Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": false,
+							"onFail": "drop",
+							"reason": "no quote holds the value"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "grounding: no quote holds the value"
+				},
+				"email": {
+					"status": "dropped",
+					"sourceUrl": "https://www.vaaler-he.kommune.no/helse-omsorg/barn-unge-og-familie/helsestasjon/",
+					"fetchedAt": "2026-11-18T13:34:35Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "drop",
+							"reason": "the email may be a person's own"
+						}
+					],
+					"reason": "safety: the email may be a person's own"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.vaaler-he.kommune.no/helse-omsorg/barn-unge-og-familie/helsestasjon/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.vaaler-he.kommune.no/helse-omsorg/barn-unge-og-familie/helsestasjon/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Helsestasjon"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:34:35Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"openingHours": {
+					"status": "dropped",
+					"sourceUrl": "https://www.vaaler-he.kommune.no/helse-omsorg/barn-unge-og-familie/helsestasjon/",
+					"fetchedAt": "2026-11-18T13:34:35Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": false,
+							"onFail": "review",
+							"reason": "hours are longer than 200 characters"
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "the hours text may hold a person name"
+				},
+				"lowThreshold": {
+					"status": "accepted",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://www.vaaler-he.kommune.no/helse-omsorg/barn-unge-og-familie/helsestasjon/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] tilbyr gratis oppfølging til barn og foreldre, med veiledning, helseundersøkelser og vaksiner for å støtte barns utvikling og trivsel.",
+							"[navn] er et gratis tilbud til alle barn og foreldre i kommunen.",
+							"[navn] til andre kommunale tjenester eller spesialister ved behov"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:34:35Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true,
+							"reason": "needs a vedtak or a referral"
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [
+					"familie-og-barn"
+				],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "adr:454077329:jordmortjeneste",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.vaaler-he.kommune.no/helse-omsorg/barn-unge-og-familie/jordmortjeneste/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Jordmortjeneste",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.vaaler-he.kommune.no/helse-omsorg/barn-unge-og-familie/jordmortjeneste/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Jordmortjeneste"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:34:41Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "review",
+					"value": "62 42 41 80",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.vaaler-he.kommune.no/helse-omsorg/barn-unge-og-familie/jordmortjeneste/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"62 42 41 80"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:34:41Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": false,
+							"onFail": "review",
+							"reason": "1 other source(s) disagree"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "agreement: 1 other source(s) disagree; a number next to a possible name, with no role word"
+				},
+				"address": {
+					"status": "dropped",
+					"sourceUrl": "https://www.vaaler-he.kommune.no/helse-omsorg/barn-unge-og-familie/jordmortjeneste/",
+					"fetchedAt": "2026-11-18T13:34:41Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": false,
+							"onFail": "drop",
+							"reason": "no quote holds the value"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "grounding: no quote holds the value"
+				},
+				"email": {
+					"status": "dropped",
+					"sourceUrl": "https://www.vaaler-he.kommune.no/helse-omsorg/barn-unge-og-familie/jordmortjeneste/",
+					"fetchedAt": "2026-11-18T13:34:41Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "drop",
+							"reason": "the email may be a person's own"
+						}
+					],
+					"reason": "safety: the email may be a person's own"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.vaaler-he.kommune.no/helse-omsorg/barn-unge-og-familie/jordmortjeneste/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.vaaler-he.kommune.no/helse-omsorg/barn-unge-og-familie/jordmortjeneste/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Jordmortjeneste"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:34:41Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"openingHours": {
+					"status": "dropped",
+					"sourceUrl": "https://www.vaaler-he.kommune.no/helse-omsorg/barn-unge-og-familie/jordmortjeneste/",
+					"fetchedAt": "2026-11-18T13:34:41Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": false,
+							"onFail": "review",
+							"reason": "hours are longer than 200 characters"
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "the hours text may hold a person name"
+				},
+				"lowThreshold": {
+					"status": "accepted",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://www.vaaler-he.kommune.no/helse-omsorg/barn-unge-og-familie/jordmortjeneste/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] tilbyr gratis svangerskapsomsorg med veiledning, [navn] og støtte før og etter fødsel.",
+							"[navn] er et gratis tilbud og består av jordmor.",
+							"[navn] omfatter individuelle helseundersøkelser, rådgivning og nødvendig [navn] eller henvisning.",
+							"[navn] og henvisning ved behov"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:34:41Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true,
+							"reason": "needs a vedtak or a referral"
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "adr:454077329:tjenester-innen-psykisk-helse-og-avhengighet",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.vaaler-he.kommune.no/helse-omsorg/psykisk-helse-og-avhengighet/informasjon-om-tilbud/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Tjenester innen psykisk helse og avhengighet",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.vaaler-he.kommune.no/helse-omsorg/psykisk-helse-og-avhengighet/informasjon-om-tilbud/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Tjenester innen psykisk helse og avhengighet"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:35:07Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "accepted",
+					"value": "62 42 41 36",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.vaaler-he.kommune.no/helse-omsorg/psykisk-helse-og-avhengighet/informasjon-om-tilbud/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"telefon: 62 42 41 36"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:35:07Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phoneHours": {
+					"status": "accepted",
+					"value": "telefontid: kl. 09:00–14:30",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.vaaler-he.kommune.no/helse-omsorg/psykisk-helse-og-avhengighet/informasjon-om-tilbud/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"telefontid: kl. 09.00-14.30"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:35:07Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"address": {
+					"status": "dropped",
+					"sourceUrl": "https://www.vaaler-he.kommune.no/helse-omsorg/psykisk-helse-og-avhengighet/informasjon-om-tilbud/",
+					"fetchedAt": "2026-11-18T13:35:07Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": false,
+							"onFail": "drop",
+							"reason": "no quote holds the value"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "grounding: no quote holds the value"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.vaaler-he.kommune.no/helse-omsorg/psykisk-helse-og-avhengighet/informasjon-om-tilbud/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.vaaler-he.kommune.no/helse-omsorg/psykisk-helse-og-avhengighet/informasjon-om-tilbud/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] innen psykisk helse og avhengighet"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:35:07Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"lowThreshold": {
+					"status": "review",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://www.vaaler-he.kommune.no/helse-omsorg/psykisk-helse-og-avhengighet/informasjon-om-tilbud/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] er et lavterskeltilbud hvor brukere kan ta direkte kontakt, eller henvises av fastlege, [navn], spesialisthelsetjenesten eller andre samarbeidspartnere.",
+							"[navn] kan selv ta direkte kontakt, eller bli henvist av fastlege, [navn], spesialisthelsetjenesten eller andre samarbeidspartnere.",
+							"[navn] til rusbehandling, samt innsøking og oppfølging i [navn]",
+							"[navn] er gratis; det betales ikke egenandel.",
+							"[navn] henvisninger behandles av et inntaksteam, slik at brukere får en helhetlig vurdering.",
+							"[navn] er et lavterskeltilbud der barn, ungdom og familier kan ta direkte kontakt, eller bli henvist av fastlege, barnehage, skole, helsestasjon/skolehelsetjeneste eller andre samarbeidspartnere.",
+							"[navn] samarbeid og [navn] til relevante hjelpeinstanser"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:35:07Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "the referral quotes disagree or the negation is unclear"
+						}
+					],
+					"reason": "safety: the referral quotes disagree or the negation is unclear"
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "org:893368612",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "893368612"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.lfps.no/"
+				}
+			],
+			"fields": {
+				"phone": {
+					"status": "accepted",
+					"value": "62 42 40 00",
+					"role": "Sentralbord",
+					"origin": "register",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/871034222",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "871034222"
+					},
+					"fetchedAt": "2026-11-18T13:34:05Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.lfps.no/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.lfps.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] for august fra [navn] med muligheter for tur til [navn] skogfinsk museum https://www.[navn].no/[navn]-for-august-fra-[navn]-med-muligheter-for-tur-til-[navn]-skogfinsk-museum/"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:34:05Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no known category",
+				"suggestedCategories": [],
+				"providerType": "frivillig"
+			}
+		},
+		{
+			"unitId": "org:973814559",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "973814559"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.valervekst.no/no/"
+				}
+			],
+			"fields": {
+				"phone": {
+					"status": "accepted",
+					"value": "62 42 40 00",
+					"role": "Sentralbord",
+					"origin": "register",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/871034222",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "871034222"
+					},
+					"fetchedAt": "2026-11-18T13:34:24Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"address": {
+					"status": "accepted",
+					"value": "Tuvrønningsvegen 1, 2436 VÅLER I SOLØR",
+					"origin": "register",
+					"addressId": "452289276",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/underenheter/973814559",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "973814559"
+					},
+					"fetchedAt": "2026-11-18T13:34:24Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.valervekst.no/no/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.valervekst.no/no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] gir bærekraftige muligheter til alle"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:34:24Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no known category",
+				"suggestedCategories": []
+			}
+		},
+		{
+			"unitId": "org:987061006",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "987061006"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.solormcklubb.no/"
+				}
+			],
+			"fields": {
+				"phone": {
+					"status": "accepted",
+					"value": "62 42 40 00",
+					"role": "Sentralbord",
+					"origin": "register",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/871034222",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "871034222"
+					},
+					"fetchedAt": "2026-11-18T13:33:51Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.solormcklubb.no/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.solormcklubb.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn]"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:33:51Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no known category",
+				"suggestedCategories": [],
+				"providerType": "frivillig"
+			}
+		},
+		{
+			"unitId": "org:993500038",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "993500038"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.njff.no/hedmark/valer"
+				}
+			],
+			"fields": {
+				"phone": {
+					"status": "accepted",
+					"value": "62 42 40 00",
+					"role": "Sentralbord",
+					"origin": "register",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/871034222",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "871034222"
+					},
+					"fetchedAt": "2026-11-18T13:20:20Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"address": {
+					"status": "review",
+					"value": "2435 BRASKEREIDFOSS",
+					"origin": "register",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/993500038",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "993500038"
+					},
+					"fetchedAt": "2026-11-18T13:20:20Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": false,
+							"onFail": "review",
+							"reason": "Kartverket does not know the address"
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "validity: Kartverket does not know the address"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.njff.no/hedmark/valer",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.njff.no/hedmark/valer",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn]"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:20:20Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no known category",
+				"suggestedCategories": [],
+				"providerType": "frivillig"
+			}
+		}
+	]
+}

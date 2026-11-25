@@ -1,0 +1,22 @@
+{
+	"kommune": "3446",
+	"name": "Gran",
+	"units": [
+		{
+			"unitId": "org:911665794",
+			"name": "Legevakt",
+			"include": true,
+			"sources": {
+				"orgNumber": "911665794",
+				"pages": [
+					"https://www.gran.kommune.no/tjenester/helse-og-omsorg/legehjelp-og-vaksinering/legevakt"
+				]
+			},
+			"categories": [
+				"nodtjenester"
+			],
+			"providerType": "offentlig",
+			"decisions": []
+		}
+	]
+}

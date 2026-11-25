@@ -1,0 +1,2515 @@
+{
+	"kommune": "3420",
+	"inputs": {
+		"extraction": "sha256:34ec3a208941a96d87f4d1d4c6e9ddd1fed468808c51874e6f221df6eb3ad652",
+		"national": "sha256:b1bcb011b48ab138a21e5201d5ec2438a79e8ee9386ece7cd4a52e5fba3e5a5c",
+		"curated": "sha256:3de87bc1d6e516f02ed8d3794500da1ada7ac33a082f78ee98cf23cc4de0cda9",
+		"nklm": "2026-01-01",
+		"rules": 14
+	},
+	"units": [
+		{
+			"unitId": "org:912429261",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "912429261"
+				},
+				{
+					"kind": "page",
+					"ref": "https://lfn.no/"
+				}
+			],
+			"fields": {
+				"phone": {
+					"status": "accepted",
+					"value": "62 43 30 00",
+					"role": "Sentralbord",
+					"origin": "register",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/952857991",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "952857991"
+					},
+					"fetchedAt": "2026-11-18T13:16:47Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"address": {
+					"status": "accepted",
+					"value": "Nordstadvegen 73, 2412 SØRSKOGBYGDA",
+					"origin": "register",
+					"addressId": "341328944",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/912429261",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "912429261"
+					},
+					"fetchedAt": "2026-11-18T13:16:47Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"email": {
+					"status": "dropped",
+					"sourceUrl": "https://lfn.no/",
+					"fetchedAt": "2026-11-18T13:16:47Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": false,
+							"onFail": "review",
+							"reason": "1 other source(s) disagree"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "drop",
+							"reason": "the email may be a person's own"
+						}
+					],
+					"reason": "safety: the email may be a person's own"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://lfn.no/",
+					"origin": "unitPage",
+					"sourceUrl": "https://lfn.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] til [navn] du nakkeskadd? [navn] kan hjelpe degVi har likepersoner du kan snakke med oglokalforeninger rundt om i [navn]."
+						]
+					},
+					"fetchedAt": "2026-11-18T13:16:47Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no known category",
+				"suggestedCategories": [],
+				"providerType": "frivillig"
+			}
+		},
+		{
+			"unitId": "org:914629985",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "914629985"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.momentum.nu/"
+				}
+			],
+			"fields": {
+				"phone": {
+					"status": "accepted",
+					"value": "62 43 30 00",
+					"role": "Sentralbord",
+					"origin": "register",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/952857991",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "952857991"
+					},
+					"fetchedAt": "2026-11-18T13:06:43Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.momentum.nu/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.momentum.nu/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] for amputerte, dysmelister og ortosebrukere"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:06:43Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"lowThreshold": {
+					"status": "accepted",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://www.momentum.nu/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] bowl [navn], [navn] 2a, 1671 [navn]: (19 nov) 17:00 – 20:00 [navn] inviterer til en hyggelig julebowling, pizza og godt selskap!"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:06:43Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true,
+							"reason": "the service itself costs money"
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no known category",
+				"suggestedCategories": [],
+				"providerType": "frivillig"
+			}
+		},
+		{
+			"unitId": "org:914772079",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "914772079"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.ulo.no/"
+				}
+			],
+			"fields": {
+				"phone": {
+					"status": "accepted",
+					"value": "62 43 30 00",
+					"role": "Sentralbord",
+					"origin": "register",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/952857991",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "952857991"
+					},
+					"fetchedAt": "2026-11-18T13:35:29Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.ulo.no/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.ulo.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"ulo.no"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:35:29Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no known category",
+				"suggestedCategories": [],
+				"providerType": "frivillig"
+			}
+		},
+		{
+			"unitId": "org:917056986",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "917056986"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.revmatiker.no/"
+				}
+			],
+			"fields": {
+				"phone": {
+					"status": "accepted",
+					"value": "62 43 30 00",
+					"role": "Sentralbord",
+					"origin": "register",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/952857991",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "952857991"
+					},
+					"fetchedAt": "2026-11-18T13:23:06Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"address": {
+					"status": "accepted",
+					"value": "Grindalsvegen 14, 2406 ELVERUM",
+					"origin": "register",
+					"addressId": "225678149",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/underenheter/917056986",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "917056986"
+					},
+					"fetchedAt": "2026-11-18T13:23:06Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.revmatiker.no/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.revmatiker.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] oss https://www.revmatiker.no/om-nrf/[navn]-oss/"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:23:06Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no known category",
+				"suggestedCategories": [],
+				"providerType": "frivillig"
+			}
+		},
+		{
+			"unitId": "org:917160325",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "917160325"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.tradmunnspill.no/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Tradisjonsmunnspill",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.tradmunnspill.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Tradisjonsmunnspill"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:36:00Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "accepted",
+					"value": "62 43 30 00",
+					"role": "Sentralbord",
+					"origin": "register",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/952857991",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "952857991"
+					},
+					"fetchedAt": "2026-11-18T13:36:00Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.tradmunnspill.no/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.tradmunnspill.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn]"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:36:00Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no known category",
+				"suggestedCategories": [],
+				"providerType": "frivillig"
+			}
+		},
+		{
+			"unitId": "org:921898363",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "921898363"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.musikk.no/innlandet/elverum-musikkrad/om-oss"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Elverum musikkråd",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.musikk.no/innlandet/elverum-musikkrad/om-oss",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Elverum musikkråd"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:18:05Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "accepted",
+					"value": "62 43 30 00",
+					"role": "Sentralbord",
+					"origin": "register",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/952857991",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "952857991"
+					},
+					"fetchedAt": "2026-11-18T13:18:05Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.musikk.no/innlandet/elverum-musikkrad/om-oss",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.musikk.no/innlandet/elverum-musikkrad/om-oss",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Elverum musikkråd"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:18:05Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no known category",
+				"suggestedCategories": [],
+				"providerType": "frivillig"
+			}
+		},
+		{
+			"unitId": "org:930698385",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "930698385"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.aktivogung.no/"
+				}
+			],
+			"fields": {
+				"phone": {
+					"status": "accepted",
+					"value": "62 43 30 00",
+					"role": "Sentralbord",
+					"origin": "register",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/952857991",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "952857991"
+					},
+					"fetchedAt": "2026-11-18T13:34:21Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"address": {
+					"status": "accepted",
+					"value": "Trysilvegen 99A, 2413 ELVERUM",
+					"origin": "register",
+					"addressId": "225682684",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/underenheter/930698385",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "930698385"
+					},
+					"fetchedAt": "2026-11-18T13:34:21Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.aktivogung.no/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.aktivogung.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn]"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:34:21Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no known category",
+				"suggestedCategories": []
+			}
+		},
+		{
+			"unitId": "org:936316042",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "936316042"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.cesilierobertsen.no/"
+				}
+			],
+			"fields": {
+				"phone": {
+					"status": "accepted",
+					"value": "62 43 30 00",
+					"role": "Sentralbord",
+					"origin": "register",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/952857991",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "952857991"
+					},
+					"fetchedAt": "2026-11-18T13:34:34Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"address": {
+					"status": "accepted",
+					"value": "Elvarheimgata 10C, 2408 ELVERUM",
+					"origin": "register",
+					"addressId": "225677262",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/underenheter/936316042",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "936316042"
+					},
+					"fetchedAt": "2026-11-18T13:34:34Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.cesilierobertsen.no/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.cesilierobertsen.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] med [navn]/[navn] og hormoner som endrer seg"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:34:34Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"lowThreshold": {
+					"status": "review",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://www.cesilierobertsen.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] en gratis prat https://system.easypractice.net/book/cesilierobertsen#choose-time",
+							"350 kr",
+							"1150 kr",
+							"8000 kr",
+							"[navn] 590 kr / mnd"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:34:34Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "free and paid quotes together need my eye"
+						}
+					],
+					"reason": "safety: free and paid quotes together need my eye"
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no known category",
+				"suggestedCategories": []
+			}
+		},
+		{
+			"unitId": "org:972572772",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "972572772"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.namibiaforeningen.no/"
+				}
+			],
+			"fields": {
+				"phone": {
+					"status": "accepted",
+					"value": "62 43 30 00",
+					"role": "Sentralbord",
+					"origin": "register",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/952857991",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "952857991"
+					},
+					"fetchedAt": "2026-11-18T13:34:48Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"address": {
+					"status": "accepted",
+					"value": "Sven Morens veg 7, 2408 ELVERUM",
+					"origin": "register",
+					"addressId": "225683698",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/underenheter/972572772",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "972572772"
+					},
+					"fetchedAt": "2026-11-18T13:34:48Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.namibiaforeningen.no/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.namibiaforeningen.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] til Namibiaforeningen"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:34:48Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no known category",
+				"suggestedCategories": [],
+				"providerType": "frivillig"
+			}
+		},
+		{
+			"unitId": "org:984040490",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "984040490"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.naaf.no/"
+				}
+			],
+			"fields": {
+				"phone": {
+					"status": "accepted",
+					"value": "62 43 30 00",
+					"role": "Sentralbord",
+					"origin": "register",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/952857991",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "952857991"
+					},
+					"fetchedAt": "2026-11-18T13:06:49Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.naaf.no/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.naaf.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] dag https://www.naaf.no/arrangementer/[navn]-dag-2"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:06:49Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "two or more register units share the page",
+				"suggestedCategories": [],
+				"providerType": "frivillig"
+			}
+		},
+		{
+			"unitId": "org:984133863",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "984133863"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.naaf.no/"
+				}
+			],
+			"fields": {
+				"phone": {
+					"status": "accepted",
+					"value": "62 43 30 00",
+					"role": "Sentralbord",
+					"origin": "register",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/952857991",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "952857991"
+					},
+					"fetchedAt": "2026-11-18T13:06:49Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.naaf.no/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.naaf.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] dag https://www.naaf.no/arrangementer/[navn]-dag-2"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:06:49Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "two or more register units share the page",
+				"suggestedCategories": [],
+				"providerType": "frivillig"
+			}
+		},
+		{
+			"unitId": "org:988037486",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "988037486"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.birgittalosjen.no/"
+				}
+			],
+			"fields": {
+				"phone": {
+					"status": "accepted",
+					"value": "62 43 30 00",
+					"role": "Sentralbord",
+					"origin": "register",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/952857991",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "952857991"
+					},
+					"fetchedAt": "2026-11-18T13:34:27Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.birgittalosjen.no/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.birgittalosjen.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn]"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:34:27Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no known category",
+				"suggestedCategories": [],
+				"providerType": "frivillig"
+			}
+		},
+		{
+			"unitId": "org:993500747",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "993500747"
+				},
+				{
+					"kind": "nav",
+					"ref": "0427"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.nav.no/kontor/nav-elverum"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Nav Elverum",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.nav.no/kontor/nav-elverum",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Nav Elverum"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:21:49Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "accepted",
+					"value": "62 43 30 00",
+					"role": "Sentralbord",
+					"origin": "register",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/952857991",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "952857991"
+					},
+					"fetchedAt": "2026-11-18T13:21:49Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"address": {
+					"status": "accepted",
+					"value": "St. Olavs gate 4, 2414 ELVERUM",
+					"origin": "register",
+					"addressId": "225681721",
+					"sourceUrl": "https://www.nav.no/kontor/nav-elverum",
+					"evidence": {
+						"kind": "register",
+						"register": "nav",
+						"recordId": "0427"
+					},
+					"fetchedAt": "2026-11-18T13:21:49Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register nav (ownPage)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register nav"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "2 sources agree"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.nav.no/kontor/nav-elverum",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.nav.no/kontor/nav-elverum",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Nav Elverum"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:21:49Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"openingHours": {
+					"status": "review",
+					"value": "Mandag kl. 09:00–11:00, Tirsdag kl. 09:00–11:00, Torsdag kl. 09:00–11:00",
+					"origin": "register",
+					"sourceUrl": "https://www.nav.no/kontor/nav-elverum",
+					"evidence": {
+						"kind": "register",
+						"register": "nav",
+						"recordId": "0427"
+					},
+					"fetchedAt": "2026-11-18T13:21:49Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register nav (ownPage)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register nav"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "Nav lists appointment-only hours"
+				},
+				"lowThreshold": {
+					"status": "accepted",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://www.nav.no/kontor/nav-elverum",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] finner informasjon om [navn] under [navn] http://www.nav.no/sosialhjelp/innsyn/utbetaling eller i vedtaksbrevet."
+						]
+					},
+					"fetchedAt": "2026-11-18T13:21:49Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true,
+							"reason": "needs a vedtak or a referral"
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no known category",
+				"suggestedCategories": [],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "org:993782548",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "993782548"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.eurasierklubben.no/"
+				}
+			],
+			"fields": {
+				"phone": {
+					"status": "accepted",
+					"value": "62 43 30 00",
+					"role": "Sentralbord",
+					"origin": "register",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/952857991",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "952857991"
+					},
+					"fetchedAt": "2026-11-18T13:34:45Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"address": {
+					"status": "accepted",
+					"value": "Prost Erichsens veg 10A, 2407 ELVERUM",
+					"origin": "register",
+					"addressId": "225686932",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/993782548",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "993782548"
+					},
+					"fetchedAt": "2026-11-18T13:34:45Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"email": {
+					"status": "dropped",
+					"sourceUrl": "https://www.eurasierklubben.no/",
+					"fetchedAt": "2026-11-18T13:34:45Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "drop",
+							"reason": "the email may be a person's own"
+						}
+					],
+					"reason": "safety: the email may be a person's own"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.eurasierklubben.no/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.eurasierklubben.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] til Norsk Eurasierklubb"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:34:45Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"lowThreshold": {
+					"status": "review",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://www.eurasierklubben.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] genetisk oppdagelse hos [navn] – hyperkolesterolemi, og mulighet for gratis testing",
+							"[navn] vil informere om [navn] [navn] oppdagelse hos [navn] – [navn] arvelig tilstand kalt hyperkolesterolemi – og om muligheten til å teste hunden din gratis.",
+							"([navn] vil presisere at selve testingen er gratis, ikke blodprøvetakingen og heller ikke forsendelsen!",
+							"[navn] slik test koster vanligvis mellom 700- 1500kr.",
+							"[navn] genetisk oppdagelse hos [navn] – hyperkolesterolemi, og mulighet for gratis testing https://www.eurasierklubben.no/post/[navn]-genetisk-oppdagelse-hos-[navn]-hyperkolesterolemi-og-mulighet-for-gratis-testing",
+							"[navn] alle sammen, [navn] vil informere om [navn] [navn] oppdagelse hos [navn] – [navn] arvelig tilstand kalt hyperkolesterolemi – og om muligheten til å teste hunden din gratis."
+						]
+					},
+					"fetchedAt": "2026-11-18T13:34:45Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "free and paid quotes together need my eye"
+						}
+					],
+					"reason": "safety: free and paid quotes together need my eye"
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no known category",
+				"suggestedCategories": [],
+				"providerType": "frivillig"
+			}
+		},
+		{
+			"unitId": "org:995828308",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "995828308"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.amcarelverum.no/"
+				}
+			],
+			"fields": {
+				"phone": {
+					"status": "accepted",
+					"value": "62 43 30 00",
+					"role": "Sentralbord",
+					"origin": "register",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/952857991",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "952857991"
+					},
+					"fetchedAt": "2026-11-18T13:34:26Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"address": {
+					"status": "accepted",
+					"value": "Bjørkelivegen 7, 2409 ELVERUM",
+					"origin": "register",
+					"addressId": "225684396",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/995828308",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "995828308"
+					},
+					"fetchedAt": "2026-11-18T13:34:26Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"email": {
+					"status": "accepted",
+					"value": "post@amcarelverum.no",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.amcarelverum.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"post@amcarelverum.no"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:34:26Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.amcarelverum.no/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.amcarelverum.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn]"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:34:26Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no known category",
+				"suggestedCategories": [],
+				"providerType": "frivillig"
+			}
+		},
+		{
+			"unitId": "org:996745570",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "996745570"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.birdlife.no/organisasjonen/fylkesavdelinger/hedmark//"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "BirdLife Hedmark",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.birdlife.no/organisasjonen/fylkesavdelinger/hedmark//",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"BirdLife Hedmark"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:34:35Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "accepted",
+					"value": "62 43 30 00",
+					"role": "Sentralbord",
+					"origin": "register",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/952857991",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "952857991"
+					},
+					"fetchedAt": "2026-11-18T13:34:35Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.birdlife.no/organisasjonen/fylkesavdelinger/hedmark//",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.birdlife.no/organisasjonen/fylkesavdelinger/hedmark//",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"BirdLife Hedmark"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:34:35Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no known category",
+				"suggestedCategories": [],
+				"providerType": "frivillig"
+			}
+		},
+		{
+			"unitId": "org:996995313",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "996995313"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.brystkreftforeningen.no/innlandet/elverum/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Brystkreftforeningen Elverum",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.brystkreftforeningen.no/innlandet/elverum/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Brystkreftforeningen Elverum"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:10:32Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "accepted",
+					"value": "62 43 30 00",
+					"role": "Sentralbord",
+					"origin": "register",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/952857991",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "952857991"
+					},
+					"fetchedAt": "2026-11-18T13:10:32Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"email": {
+					"status": "dropped",
+					"sourceUrl": "https://www.brystkreftforeningen.no/innlandet/elverum/",
+					"fetchedAt": "2026-11-18T13:10:32Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "drop",
+							"reason": "the email may be a person's own"
+						}
+					],
+					"reason": "safety: the email may be a person's own"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.brystkreftforeningen.no/innlandet/elverum/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.brystkreftforeningen.no/innlandet/elverum/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Brystkreftforeningen Elverum"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:10:32Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no known category",
+				"suggestedCategories": [],
+				"providerType": "frivillig"
+			}
+		}
+	]
+}

@@ -1,0 +1,1498 @@
+{
+	"kommune": "3441",
+	"inputs": {
+		"extraction": "sha256:54e4461772883bb7ba8650b44f0333d9fce8b2e77f26fa00f0b6e8cbbfef45ec",
+		"national": "sha256:b1bcb011b48ab138a21e5201d5ec2438a79e8ee9386ece7cd4a52e5fba3e5a5c",
+		"curated": "sha256:c2d6e1f3b34750601954ae5c1ddcefd019ec065fb37c5a826250bccac92274c8",
+		"nklm": "2026-01-01",
+		"rules": 14
+	},
+	"units": [
+		{
+			"unitId": "adr:102538317:aktivitetstilbud-for-mennesker-med-tilrettelagte-tjenester",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://gausdal.kommune.no/helse-og-velferd/helsehus-og-botilbud/dagsenter/aktivitetsenteret/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Aktivitetstilbud for mennesker med tilrettelagte tjenester",
+					"origin": "unitPage",
+					"sourceUrl": "https://gausdal.kommune.no/helse-og-velferd/helsehus-og-botilbud/dagsenter/aktivitetsenteret/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Aktivitetstilbud for mennesker med tilrettelagte tjenester"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:46:04Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "review",
+					"value": "477 69 897",
+					"origin": "unitContact",
+					"sourceUrl": "https://gausdal.kommune.no/helse-og-velferd/helsehus-og-botilbud/dagsenter/aktivitetsenteret/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"477 69 897"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:46:04Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "a mobile on the unit page needs its role label"
+						}
+					],
+					"reason": "safety: a mobile on the unit page needs its role label; a number next to a possible name, with no role word"
+				},
+				"address": {
+					"status": "dropped",
+					"sourceUrl": "https://gausdal.kommune.no/helse-og-velferd/helsehus-og-botilbud/dagsenter/aktivitetsenteret/",
+					"fetchedAt": "2026-11-18T13:46:04Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": false,
+							"onFail": "drop",
+							"reason": "no quote holds the value"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "grounding: no quote holds the value"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://gausdal.kommune.no/helse-og-velferd/helsehus-og-botilbud/dagsenter/aktivitetsenteret/",
+					"origin": "unitPage",
+					"sourceUrl": "https://gausdal.kommune.no/helse-og-velferd/helsehus-og-botilbud/dagsenter/aktivitetsenteret/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] for mennesker med tilrettelagte tjenester"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:46:04Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"openingHours": {
+					"status": "accepted",
+					"value": "Aktivitetssenteret har tilbud og er åpent mandag til fredag fra kl. 08:00–14:45.",
+					"origin": "unitPage",
+					"sourceUrl": "https://gausdal.kommune.no/helse-og-velferd/helsehus-og-botilbud/dagsenter/aktivitetsenteret/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Aktivitetssenteret har tilbud og er åpent mandag til fredag fra 08.00-14.45."
+						]
+					},
+					"fetchedAt": "2026-11-18T13:46:04Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "org:889584092",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "889584092"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.lillehammerbaatforening.no/"
+				}
+			],
+			"fields": {
+				"phone": {
+					"status": "accepted",
+					"value": "61 22 44 00",
+					"role": "Sentralbord",
+					"origin": "register",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/961381274",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "961381274"
+					},
+					"fetchedAt": "2026-11-18T13:29:26Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"address": {
+					"status": "review",
+					"value": "B Lundgaardsgate",
+					"origin": "register",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/889584092",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "889584092"
+					},
+					"fetchedAt": "2026-11-18T13:29:26Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": false,
+							"onFail": "review",
+							"reason": "Kartverket does not know the address"
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "validity: Kartverket does not know the address"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.lillehammerbaatforening.no/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.lillehammerbaatforening.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn]"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:29:26Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no known category",
+				"suggestedCategories": [],
+				"providerType": "frivillig"
+			}
+		},
+		{
+			"unitId": "org:922356602",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "922356602"
+				},
+				{
+					"kind": "page",
+					"ref": "https://gausdal.kommune.no/helse-og-velferd/helsehus-og-botilbud/dagsenter/krysset-gjenbruk/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Krysset Gjenbruk",
+					"origin": "unitPage",
+					"sourceUrl": "https://gausdal.kommune.no/helse-og-velferd/helsehus-og-botilbud/dagsenter/krysset-gjenbruk/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Krysset Gjenbruk"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:46:30Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "review",
+					"value": "954 27 795",
+					"origin": "unitContact",
+					"sourceUrl": "https://gausdal.kommune.no/helse-og-velferd/helsehus-og-botilbud/dagsenter/krysset-gjenbruk/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"954 27 795"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:46:30Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "a mobile on the unit page needs its role label"
+						}
+					],
+					"reason": "safety: a mobile on the unit page needs its role label; a number next to a possible name, with no role word"
+				},
+				"address": {
+					"status": "dropped",
+					"sourceUrl": "https://gausdal.kommune.no/helse-og-velferd/helsehus-og-botilbud/dagsenter/krysset-gjenbruk/",
+					"fetchedAt": "2026-11-18T13:46:30Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": false,
+							"onFail": "drop",
+							"reason": "no quote holds the value"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "2 sources agree"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "grounding: no quote holds the value"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://gausdal.kommune.no/helse-og-velferd/helsehus-og-botilbud/dagsenter/krysset-gjenbruk/",
+					"origin": "unitPage",
+					"sourceUrl": "https://gausdal.kommune.no/helse-og-velferd/helsehus-og-botilbud/dagsenter/krysset-gjenbruk/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Krysset Gjenbruk"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:46:30Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no known category",
+				"suggestedCategories": [],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "org:983653960",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "983653960"
+				},
+				{
+					"kind": "page",
+					"ref": "https://gausdal.kommune.no/helse-og-velferd/helsetilbud/helsestasjons-og-skolehelsetjenesten-i-gausdal/helsestasjon-0-5-ar/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Helsestasjon 0-5 år",
+					"origin": "unitPage",
+					"sourceUrl": "https://gausdal.kommune.no/helse-og-velferd/helsetilbud/helsestasjons-og-skolehelsetjenesten-i-gausdal/helsestasjon-0-5-ar/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Helsestasjon 0-5 år"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:49:43Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "review",
+					"value": "908 85 651",
+					"origin": "unitContact",
+					"sourceUrl": "https://gausdal.kommune.no/helse-og-velferd/helsetilbud/helsestasjons-og-skolehelsetjenesten-i-gausdal/helsestasjon-0-5-ar/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"908 85 651"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:49:43Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "a mobile on the unit page needs its role label"
+						}
+					],
+					"reason": "safety: a mobile on the unit page needs its role label"
+				},
+				"address": {
+					"status": "dropped",
+					"sourceUrl": "https://gausdal.kommune.no/helse-og-velferd/helsetilbud/helsestasjons-og-skolehelsetjenesten-i-gausdal/helsestasjon-0-5-ar/",
+					"fetchedAt": "2026-11-18T13:49:43Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": false,
+							"onFail": "drop",
+							"reason": "no quote holds the value"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "2 sources agree"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "grounding: no quote holds the value"
+				},
+				"email": {
+					"status": "dropped",
+					"sourceUrl": "https://gausdal.kommune.no/helse-og-velferd/helsetilbud/helsestasjons-og-skolehelsetjenesten-i-gausdal/helsestasjon-0-5-ar/",
+					"fetchedAt": "2026-11-18T13:49:43Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": false,
+							"onFail": "review",
+							"reason": "4 other source(s) disagree"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "drop",
+							"reason": "the email may be a person's own"
+						}
+					],
+					"reason": "safety: the email may be a person's own"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://gausdal.kommune.no/helse-og-velferd/helsetilbud/helsestasjons-og-skolehelsetjenesten-i-gausdal/helsestasjon-0-5-ar/",
+					"origin": "unitPage",
+					"sourceUrl": "https://gausdal.kommune.no/helse-og-velferd/helsetilbud/helsestasjons-og-skolehelsetjenesten-i-gausdal/helsestasjon-0-5-ar/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Helsestasjon 0-5 år"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:49:43Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"lowThreshold": {
+					"status": "review",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://gausdal.kommune.no/helse-og-velferd/helsetilbud/helsestasjons-og-skolehelsetjenesten-i-gausdal/helsestasjon-0-5-ar/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] oss har du mulighet for drop-in for selv å veie barnet ditt.",
+							"å bidra til at barn får oppfølging og henvises videre ved behov"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:49:43Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "the referral quotes disagree or the negation is unclear"
+						}
+					],
+					"reason": "safety: the referral quotes disagree or the negation is unclear"
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no known category",
+				"suggestedCategories": [
+					"familie-og-barn"
+				],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "org:991774009",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "991774009"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.rodekors.no/lokalforeninger/oppland/gausdal/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Gausdal Røde Kors",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.rodekors.no/lokalforeninger/oppland/gausdal/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Gausdal Røde Kors"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:30:11Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "accepted",
+					"value": "61 22 44 00",
+					"role": "Sentralbord",
+					"origin": "register",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/961381274",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "961381274"
+					},
+					"fetchedAt": "2026-11-18T13:30:11Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"address": {
+					"status": "accepted",
+					"value": "Østringsvegen 339, 2651 ØSTRE GAUSDAL",
+					"origin": "register",
+					"addressId": "295112525",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/991774009",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "991774009"
+					},
+					"fetchedAt": "2026-11-18T13:30:11Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"email": {
+					"status": "dropped",
+					"sourceUrl": "https://www.rodekors.no/lokalforeninger/oppland/gausdal/",
+					"fetchedAt": "2026-11-18T13:30:11Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": false,
+							"onFail": "review",
+							"reason": "1 other source(s) disagree"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "drop",
+							"reason": "the email may be a person's own"
+						}
+					],
+					"reason": "safety: the email may be a person's own"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.rodekors.no/lokalforeninger/oppland/gausdal/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.rodekors.no/lokalforeninger/oppland/gausdal/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Gausdal Røde Kors"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:30:11Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"lowThreshold": {
+					"status": "review",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://www.rodekors.no/lokalforeninger/oppland/gausdal/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] er et lavterskeltilbud der man forplikter seg til å avsette en kveld i året til kvalifiserende opplæring."
+						]
+					},
+					"fetchedAt": "2026-11-18T13:30:11Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "the referral quotes disagree or the negation is unclear"
+						}
+					],
+					"reason": "safety: the referral quotes disagree or the negation is unclear"
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no known category",
+				"suggestedCategories": [],
+				"providerType": "frivillig"
+			}
+		},
+		{
+			"unitId": "org:993763551",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "993763551"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.lions.no/?PageNotFound"
+				}
+			],
+			"fields": {
+				"phone": {
+					"status": "accepted",
+					"value": "61 22 44 00",
+					"role": "Sentralbord",
+					"origin": "register",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/961381274",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "961381274"
+					},
+					"fetchedAt": "2026-11-18T13:07:47Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"email": {
+					"status": "accepted",
+					"value": "post@lions.no",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.lions.no/?PageNotFound",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"post@lions.no"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:07:47Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.lions.no/?PageNotFound",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.lions.no/?PageNotFound",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] klubb https://www.lions.no/bunnlenker/[navn]-klubb/"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:07:47Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"lowThreshold": {
+					"status": "accepted",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://www.lions.no/?PageNotFound",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] 100,00 kr"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:07:47Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true,
+							"reason": "the service itself costs money"
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no known category",
+				"suggestedCategories": [],
+				"providerType": "frivillig"
+			}
+		},
+		{
+			"unitId": "org:996007987",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "996007987"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.gausdaltrekkhundklubb.no/"
+				}
+			],
+			"fields": {
+				"phone": {
+					"status": "accepted",
+					"value": "61 22 44 00",
+					"role": "Sentralbord",
+					"origin": "register",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/961381274",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "961381274"
+					},
+					"fetchedAt": "2026-11-18T13:44:57Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"address": {
+					"status": "accepted",
+					"value": "Forsetseterlia 279, 2653 VESTRE GAUSDAL",
+					"origin": "register",
+					"addressId": "312163763",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/996007987",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "996007987"
+					},
+					"fetchedAt": "2026-11-18T13:44:57Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.gausdaltrekkhundklubb.no/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.gausdaltrekkhundklubb.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"https://www.gausdaltrekkhundklubb.no/index.html"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:44:57Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"lowThreshold": {
+					"status": "accepted",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://www.gausdaltrekkhundklubb.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] kr.30.- [navn] kr.500.-",
+							"[navn] er påmelding på stedet og startkontigenten er 300 kr.",
+							"kr 550.- pr person inkl frokost"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:44:57Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true,
+							"reason": "the service itself costs money"
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no known category",
+				"suggestedCategories": [],
+				"providerType": "frivillig"
+			}
+		},
+		{
+			"unitId": "org:997654005",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "997654005"
+				},
+				{
+					"kind": "page",
+					"ref": "https://utogned.com/"
+				}
+			],
+			"fields": {
+				"phone": {
+					"status": "accepted",
+					"value": "61 22 44 00",
+					"role": "Sentralbord",
+					"origin": "register",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/961381274",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "961381274"
+					},
+					"fetchedAt": "2026-11-18T13:45:15Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"address": {
+					"status": "accepted",
+					"value": "Øverbygdsvegen 1167, 2656 FOLLEBU",
+					"origin": "register",
+					"addressId": "296551034",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/997654005",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "997654005"
+					},
+					"fetchedAt": "2026-11-18T13:45:15Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://utogned.com/",
+					"origin": "unitPage",
+					"sourceUrl": "https://utogned.com/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] høyt. [navn] vilt. [navn] gøy."
+						]
+					},
+					"fetchedAt": "2026-11-18T13:45:15Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no known category",
+				"suggestedCategories": [],
+				"providerType": "frivillig"
+			}
+		}
+	]
+}

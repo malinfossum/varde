@@ -1,0 +1,540 @@
+{
+	"kommune": "3433",
+	"inputs": {
+		"extraction": "sha256:388724d4289e14c3a5268a507f043e3d348600840fcbadf4ef9fbdf99509bd58",
+		"national": "sha256:b1bcb011b48ab138a21e5201d5ec2438a79e8ee9386ece7cd4a52e5fba3e5a5c",
+		"curated": "sha256:a0446597403434ab801cde39e9b63cb68481b1ad7c48fc100b0dc3305a601488",
+		"nklm": "2026-01-01",
+		"rules": 14
+	},
+	"units": [
+		{
+			"unitId": "org:917212953",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "917212953"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.janmagnusbruheim.no/"
+				}
+			],
+			"fields": {
+				"phone": {
+					"status": "accepted",
+					"value": "61 21 70 00",
+					"role": "Sentralbord",
+					"origin": "register",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/961381096",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "961381096"
+					},
+					"fetchedAt": "2026-11-18T13:42:08Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.janmagnusbruheim.no/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.janmagnusbruheim.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] navigation https://www.janmagnusbruheim.no/#wrapper"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:42:08Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"lowThreshold": {
+					"status": "accepted",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://www.janmagnusbruheim.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"\"[navn] og andre [navn]\" kr 150",
+							"\"[navn] i utval\" kr 250,-",
+							"[navn] postkort kr 10,-"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:42:08Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true,
+							"reason": "the service itself costs money"
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no known category",
+				"suggestedCategories": [],
+				"providerType": "frivillig"
+			}
+		},
+		{
+			"unitId": "org:990229198",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "990229198"
+				},
+				{
+					"kind": "nav",
+					"ref": "0513"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.nav.no/kontor/nav-lom-skjak"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Nav Lom-Skjåk",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.nav.no/kontor/nav-lom-skjak",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Nav Lom-Skjåk"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:29:29Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "accepted",
+					"value": "61 21 70 00",
+					"role": "Sentralbord",
+					"origin": "register",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/961381096",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "961381096"
+					},
+					"fetchedAt": "2026-11-18T13:29:29Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"address": {
+					"status": "accepted",
+					"value": "Industrivegen 13, 2690 Skjåk",
+					"origin": "register",
+					"addressId": "482332550",
+					"sourceUrl": "https://www.nav.no/kontor/nav-lom-skjak",
+					"evidence": {
+						"kind": "register",
+						"register": "nav",
+						"recordId": "0513"
+					},
+					"fetchedAt": "2026-11-18T13:29:29Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register nav (ownPage)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register nav"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "2 sources agree"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.nav.no/kontor/nav-lom-skjak",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.nav.no/kontor/nav-lom-skjak",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Nav Lom-Skjåk"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:29:29Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"lowThreshold": {
+					"status": "accepted",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://www.nav.no/kontor/nav-lom-skjak",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] finn informasjon om [navn] under [navn] http://www.nav.no/sosialhjelp/innsyn/utbetaling eller i vedtaksbrevet."
+						]
+					},
+					"fetchedAt": "2026-11-18T13:29:29Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true,
+							"reason": "needs a vedtak or a referral"
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no known category",
+				"suggestedCategories": [],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "org:992660074",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "992660074"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.dnt.no/dnt-der-du-er/dnt-gudbrandsdalen/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "DNT Gudbrandsdalen",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.dnt.no/dnt-der-du-er/dnt-gudbrandsdalen/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"DNT Gudbrandsdalen"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:12:05Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "accepted",
+					"value": "61 21 70 00",
+					"role": "Sentralbord",
+					"origin": "register",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/961381096",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "961381096"
+					},
+					"fetchedAt": "2026-11-18T13:12:05Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"address": {
+					"status": "accepted",
+					"value": "Industrivegen 10, 2690 SKJÅK",
+					"origin": "register",
+					"addressId": "52388256",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/992660074",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "992660074"
+					},
+					"fetchedAt": "2026-11-18T13:12:05Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.dnt.no/dnt-der-du-er/dnt-gudbrandsdalen/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.dnt.no/dnt-der-du-er/dnt-gudbrandsdalen/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"DNT Gudbrandsdalen"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:12:05Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no known category",
+				"suggestedCategories": [],
+				"providerType": "frivillig"
+			}
+		}
+	]
+}

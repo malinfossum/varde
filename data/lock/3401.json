@@ -1,0 +1,7649 @@
+{
+	"kommune": "3401",
+	"inputs": {
+		"extraction": "sha256:f3f1c783109a47dcd9dae3ef6ce457d3151867e8e4f4f1ab33e9163c595329ff",
+		"national": "sha256:b1bcb011b48ab138a21e5201d5ec2438a79e8ee9386ece7cd4a52e5fba3e5a5c",
+		"curated": "sha256:97a754c3f49247d5c079f6d6c7e8ebcc020e26f563d784f97c7ee8daaa359afd",
+		"nklm": "2026-01-01",
+		"rules": 14
+	},
+	"units": [
+		{
+			"unitId": "adr:110136960:familieavdelingen",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.kongsvinger.kommune.no/helse-omsorg-sosial/barn-unge-og-familie/famileavdelingen/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Familieavdelingen",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.kongsvinger.kommune.no/helse-omsorg-sosial/barn-unge-og-familie/famileavdelingen/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Familieavdelingen"
+						]
+					},
+					"fetchedAt": "2026-11-18T14:26:13Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "review",
+					"value": "48 99 48 00",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.kongsvinger.kommune.no/helse-omsorg-sosial/barn-unge-og-familie/famileavdelingen/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"48 99 48 00"
+						]
+					},
+					"fetchedAt": "2026-11-18T14:26:13Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "a mobile on the unit page needs its role label"
+						}
+					],
+					"reason": "safety: a mobile on the unit page needs its role label"
+				},
+				"address": {
+					"status": "dropped",
+					"sourceUrl": "https://www.kongsvinger.kommune.no/helse-omsorg-sosial/barn-unge-og-familie/famileavdelingen/",
+					"fetchedAt": "2026-11-18T14:26:13Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": false,
+							"onFail": "drop",
+							"reason": "no quote holds the value"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "grounding: no quote holds the value"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.kongsvinger.kommune.no/helse-omsorg-sosial/barn-unge-og-familie/famileavdelingen/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.kongsvinger.kommune.no/helse-omsorg-sosial/barn-unge-og-familie/famileavdelingen/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn]"
+						]
+					},
+					"fetchedAt": "2026-11-18T14:26:13Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "adr:110139366:frisklivssentralen",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.kongsvinger.kommune.no/helse-omsorg-sosial/avlastning-stotte-og-friskliv/frisklivssentralen-1/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Frisklivssentralen",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.kongsvinger.kommune.no/helse-omsorg-sosial/avlastning-stotte-og-friskliv/frisklivssentralen-1/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Frisklivssentralen"
+						]
+					},
+					"fetchedAt": "2026-11-18T14:05:30Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "review",
+					"value": "47477349",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.kongsvinger.kommune.no/helse-omsorg-sosial/avlastning-stotte-og-friskliv/frisklivssentralen-1/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"47477349"
+						]
+					},
+					"fetchedAt": "2026-11-18T14:05:30Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": false,
+							"onFail": "review",
+							"reason": "1 other source(s) disagree"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "a mobile on the unit page needs its role label"
+						}
+					],
+					"reason": "agreement: 1 other source(s) disagree; safety: a mobile on the unit page needs its role label"
+				},
+				"address": {
+					"status": "dropped",
+					"sourceUrl": "https://www.kongsvinger.kommune.no/helse-omsorg-sosial/avlastning-stotte-og-friskliv/frisklivssentralen-1/",
+					"fetchedAt": "2026-11-18T14:05:30Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": false,
+							"onFail": "drop",
+							"reason": "no quote holds the value"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "grounding: no quote holds the value"
+				},
+				"email": {
+					"status": "dropped",
+					"sourceUrl": "https://www.kongsvinger.kommune.no/helse-omsorg-sosial/avlastning-stotte-og-friskliv/frisklivssentralen-1/",
+					"fetchedAt": "2026-11-18T14:05:30Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "drop",
+							"reason": "the email may be a person's own"
+						}
+					],
+					"reason": "safety: the email may be a person's own"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.kongsvinger.kommune.no/helse-omsorg-sosial/avlastning-stotte-og-friskliv/frisklivssentralen-1/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.kongsvinger.kommune.no/helse-omsorg-sosial/avlastning-stotte-og-friskliv/frisklivssentralen-1/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Frisklivssentralen"
+						]
+					},
+					"fetchedAt": "2026-11-18T14:05:30Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"lowThreshold": {
+					"status": "accepted",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://www.kongsvinger.kommune.no/helse-omsorg-sosial/avlastning-stotte-og-friskliv/frisklivssentralen-1/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] i Kongsvinger gir støtte og veiledning for en friskere hverdag – helt uten henvisning!",
+							"[navn] er lavterskel og du trenger ikke henvisning for å komme i kontakt med oss.",
+							"[navn] kurs og gruppetilbud kan ha en egenandel."
+						]
+					},
+					"fetchedAt": "2026-11-18T14:05:30Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true,
+							"reason": "the service itself costs money"
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "adr:110140394:kreftkoordinator",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.kongsvinger.kommune.no/helse-omsorg-sosial/eldre/kreftkoordinator/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Kreftkoordinator",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.kongsvinger.kommune.no/helse-omsorg-sosial/eldre/kreftkoordinator/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Kreftkoordinator"
+						]
+					},
+					"fetchedAt": "2026-11-18T14:36:53Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "review",
+					"value": "47 47 85 43",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.kongsvinger.kommune.no/helse-omsorg-sosial/eldre/kreftkoordinator/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"47 47 85 43"
+						]
+					},
+					"fetchedAt": "2026-11-18T14:36:53Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "a mobile on the unit page needs its role label"
+						}
+					],
+					"reason": "safety: a mobile on the unit page needs its role label"
+				},
+				"address": {
+					"status": "dropped",
+					"sourceUrl": "https://www.kongsvinger.kommune.no/helse-omsorg-sosial/eldre/kreftkoordinator/",
+					"fetchedAt": "2026-11-18T14:36:53Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": false,
+							"onFail": "drop",
+							"reason": "no quote holds the value"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "grounding: no quote holds the value"
+				},
+				"email": {
+					"status": "dropped",
+					"sourceUrl": "https://www.kongsvinger.kommune.no/helse-omsorg-sosial/eldre/kreftkoordinator/",
+					"fetchedAt": "2026-11-18T14:36:53Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "drop",
+							"reason": "the email may be a person's own"
+						}
+					],
+					"reason": "safety: the email may be a person's own"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.kongsvinger.kommune.no/helse-omsorg-sosial/eldre/kreftkoordinator/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.kongsvinger.kommune.no/helse-omsorg-sosial/eldre/kreftkoordinator/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Kreftkoordinator"
+						]
+					},
+					"fetchedAt": "2026-11-18T14:36:53Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"lowThreshold": {
+					"status": "review",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://www.kongsvinger.kommune.no/helse-omsorg-sosial/eldre/kreftkoordinator/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] er gratis, og du trenger ingen henvisning."
+						]
+					},
+					"fetchedAt": "2026-11-18T14:36:53Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "the referral quotes disagree or the negation is unclear"
+						}
+					],
+					"reason": "safety: the referral quotes disagree or the negation is unclear"
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "adr:110140394:planlegg-din-alderdom",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.kongsvinger.kommune.no/helse-omsorg-sosial/eldre/planlegg-din-alderdom/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Planlegg din alderdom",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.kongsvinger.kommune.no/helse-omsorg-sosial/eldre/planlegg-din-alderdom/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Planlegg din alderdom"
+						]
+					},
+					"fetchedAt": "2026-11-18T14:37:23Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "accepted",
+					"value": "62 87 40 00",
+					"role": "Sentralbord",
+					"origin": "register",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/944117784",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "944117784"
+					},
+					"fetchedAt": "2026-11-18T14:37:23Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"address": {
+					"status": "dropped",
+					"sourceUrl": "https://www.kongsvinger.kommune.no/helse-omsorg-sosial/eldre/planlegg-din-alderdom/",
+					"fetchedAt": "2026-11-18T14:37:23Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": false,
+							"onFail": "drop",
+							"reason": "no quote holds the value"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "grounding: no quote holds the value"
+				},
+				"email": {
+					"status": "dropped",
+					"sourceUrl": "https://www.kongsvinger.kommune.no/helse-omsorg-sosial/eldre/planlegg-din-alderdom/",
+					"fetchedAt": "2026-11-18T14:37:23Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "drop",
+							"reason": "the email may be a person's own"
+						}
+					],
+					"reason": "safety: the email may be a person's own"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.kongsvinger.kommune.no/helse-omsorg-sosial/eldre/planlegg-din-alderdom/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.kongsvinger.kommune.no/helse-omsorg-sosial/eldre/planlegg-din-alderdom/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Planlegg din alderdom"
+						]
+					},
+					"fetchedAt": "2026-11-18T14:37:23Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "adr:110140394:ungdomskontakter",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.kongsvinger.kommune.no/kultur-idrett-fritid/ungdomskontakter/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Ungdomskontakter",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.kongsvinger.kommune.no/kultur-idrett-fritid/ungdomskontakter/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Ungdomskontakter"
+						]
+					},
+					"fetchedAt": "2026-11-18T21:01:27Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "review",
+					"value": "48997825",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.kongsvinger.kommune.no/kultur-idrett-fritid/ungdomskontakter/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"48997825"
+						]
+					},
+					"fetchedAt": "2026-11-18T21:01:27Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": false,
+							"onFail": "review",
+							"reason": "1 other source(s) disagree"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "a mobile on the unit page needs its role label"
+						}
+					],
+					"reason": "agreement: 1 other source(s) disagree; safety: a mobile on the unit page needs its role label"
+				},
+				"address": {
+					"status": "dropped",
+					"sourceUrl": "https://www.kongsvinger.kommune.no/kultur-idrett-fritid/ungdomskontakter/",
+					"fetchedAt": "2026-11-18T21:01:27Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": false,
+							"onFail": "drop",
+							"reason": "no quote holds the value"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "grounding: no quote holds the value"
+				},
+				"email": {
+					"status": "dropped",
+					"sourceUrl": "https://www.kongsvinger.kommune.no/kultur-idrett-fritid/ungdomskontakter/",
+					"fetchedAt": "2026-11-18T21:01:27Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": false,
+							"onFail": "review",
+							"reason": "1 other source(s) disagree"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "drop",
+							"reason": "the email may be a person's own"
+						}
+					],
+					"reason": "safety: the email may be a person's own"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.kongsvinger.kommune.no/kultur-idrett-fritid/ungdomskontakter/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.kongsvinger.kommune.no/kultur-idrett-fritid/ungdomskontakter/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Ungdomskontakter"
+						]
+					},
+					"fetchedAt": "2026-11-18T21:01:27Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "adr:110141926:barnevern",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.kongsvinger.kommune.no/helse-omsorg-sosial/barn-unge-og-familie/barnevern/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Barnevern",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.kongsvinger.kommune.no/helse-omsorg-sosial/barn-unge-og-familie/barnevern/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Barnevern"
+						]
+					},
+					"fetchedAt": "2026-11-18T14:22:40Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "review",
+					"value": "116 111",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.kongsvinger.kommune.no/helse-omsorg-sosial/barn-unge-og-familie/barnevern/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Telefon: 116 111"
+						]
+					},
+					"fetchedAt": "2026-11-18T14:22:40Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": false,
+							"onFail": "review",
+							"reason": "1 other source(s) disagree"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "agreement: 1 other source(s) disagree"
+				},
+				"address": {
+					"status": "dropped",
+					"sourceUrl": "https://www.kongsvinger.kommune.no/helse-omsorg-sosial/barn-unge-og-familie/barnevern/",
+					"fetchedAt": "2026-11-18T14:22:40Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": false,
+							"onFail": "drop",
+							"reason": "no quote holds the value"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "grounding: no quote holds the value"
+				},
+				"email": {
+					"status": "dropped",
+					"sourceUrl": "https://www.kongsvinger.kommune.no/helse-omsorg-sosial/barn-unge-og-familie/barnevern/",
+					"fetchedAt": "2026-11-18T14:22:40Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": false,
+							"onFail": "review",
+							"reason": "3 other source(s) disagree"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "drop",
+							"reason": "the email may be a person's own"
+						}
+					],
+					"reason": "safety: the email may be a person's own"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.kongsvinger.kommune.no/helse-omsorg-sosial/barn-unge-og-familie/barnevern/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.kongsvinger.kommune.no/helse-omsorg-sosial/barn-unge-og-familie/barnevern/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Barnevern"
+						]
+					},
+					"fetchedAt": "2026-11-18T14:22:40Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"lowThreshold": {
+					"status": "review",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://www.kongsvinger.kommune.no/helse-omsorg-sosial/barn-unge-og-familie/barnevern/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] kveldstid kan du kontakte barnevernsvakten der denne finnes – eller ringe gratis til den landsdekkende [navn] for barn og unge (tlf."
+						]
+					},
+					"fetchedAt": "2026-11-18T14:22:40Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "no quote on referral"
+						}
+					],
+					"reason": "safety: no quote on referral"
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [
+					"familie-og-barn"
+				],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "adr:110141926:hukommelsesteamet",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.kongsvinger.kommune.no/helse-omsorg-sosial/eldre/hukommelseteam/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Hukommelsesteamet",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.kongsvinger.kommune.no/helse-omsorg-sosial/eldre/hukommelseteam/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Hukommelsesteamet"
+						]
+					},
+					"fetchedAt": "2026-11-18T14:35:52Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "review",
+					"value": "48 89 23 53",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.kongsvinger.kommune.no/helse-omsorg-sosial/eldre/hukommelseteam/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"48 89 23 53"
+						]
+					},
+					"fetchedAt": "2026-11-18T14:35:52Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "a mobile on the unit page needs its role label"
+						}
+					],
+					"reason": "safety: a mobile on the unit page needs its role label"
+				},
+				"address": {
+					"status": "dropped",
+					"sourceUrl": "https://www.kongsvinger.kommune.no/helse-omsorg-sosial/eldre/hukommelseteam/",
+					"fetchedAt": "2026-11-18T14:35:52Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": false,
+							"onFail": "drop",
+							"reason": "no quote holds the value"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "grounding: no quote holds the value"
+				},
+				"email": {
+					"status": "dropped",
+					"sourceUrl": "https://www.kongsvinger.kommune.no/helse-omsorg-sosial/eldre/hukommelseteam/",
+					"fetchedAt": "2026-11-18T14:35:52Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "drop",
+							"reason": "the email may be a person's own"
+						}
+					],
+					"reason": "safety: the email may be a person's own"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.kongsvinger.kommune.no/helse-omsorg-sosial/eldre/hukommelseteam/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.kongsvinger.kommune.no/helse-omsorg-sosial/eldre/hukommelseteam/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn]"
+						]
+					},
+					"fetchedAt": "2026-11-18T14:35:52Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"lowThreshold": {
+					"status": "review",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://www.kongsvinger.kommune.no/helse-omsorg-sosial/eldre/hukommelseteam/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] er et tilbud du kan oppsøke direkte uten henvisning fra lege."
+						]
+					},
+					"fetchedAt": "2026-11-18T14:35:52Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "the referral quotes disagree or the negation is unclear"
+						}
+					],
+					"reason": "safety: the referral quotes disagree or the negation is unclear"
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "adr:110143566:seniorsenteret",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.kongsvinger.kommune.no/helse-omsorg-sosial/eldre/seniorsenter/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Seniorsenteret",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.kongsvinger.kommune.no/helse-omsorg-sosial/eldre/seniorsenter/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Seniorsenteret"
+						]
+					},
+					"fetchedAt": "2026-11-18T14:42:27Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "review",
+					"value": "45 97 12 96",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.kongsvinger.kommune.no/helse-omsorg-sosial/eldre/seniorsenter/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"45 97 12 96"
+						]
+					},
+					"fetchedAt": "2026-11-18T14:42:27Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "a mobile on the unit page needs its role label"
+						}
+					],
+					"reason": "safety: a mobile on the unit page needs its role label"
+				},
+				"address": {
+					"status": "dropped",
+					"sourceUrl": "https://www.kongsvinger.kommune.no/helse-omsorg-sosial/eldre/seniorsenter/",
+					"fetchedAt": "2026-11-18T14:42:27Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": false,
+							"onFail": "drop",
+							"reason": "no quote holds the value"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "grounding: no quote holds the value"
+				},
+				"email": {
+					"status": "dropped",
+					"sourceUrl": "https://www.kongsvinger.kommune.no/helse-omsorg-sosial/eldre/seniorsenter/",
+					"fetchedAt": "2026-11-18T14:42:27Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "drop",
+							"reason": "the email may be a person's own"
+						}
+					],
+					"reason": "safety: the email may be a person's own"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.kongsvinger.kommune.no/helse-omsorg-sosial/eldre/seniorsenter/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.kongsvinger.kommune.no/helse-omsorg-sosial/eldre/seniorsenter/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn]"
+						]
+					},
+					"fetchedAt": "2026-11-18T14:42:27Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"openingHours": {
+					"status": "dropped",
+					"sourceUrl": "https://www.kongsvinger.kommune.no/helse-omsorg-sosial/eldre/seniorsenter/",
+					"fetchedAt": "2026-11-18T14:42:27Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": false,
+							"onFail": "review",
+							"reason": "hours are longer than 200 characters"
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "the hours text may hold a person name"
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "adr:110144114:kontakte-byggsak",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.kongsvinger.kommune.no/bolig-eiendom-utbygging/bygge-rive-eller-endre/kontakte-byggsak/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Kontakte Byggsak",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.kongsvinger.kommune.no/bolig-eiendom-utbygging/bygge-rive-eller-endre/kontakte-byggsak/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Kontakte Byggsak"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:34:33Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "accepted",
+					"value": "62 87 40 50",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.kongsvinger.kommune.no/bolig-eiendom-utbygging/bygge-rive-eller-endre/kontakte-byggsak/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Telefon: 62 87 40 50"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:34:33Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"address": {
+					"status": "dropped",
+					"sourceUrl": "https://www.kongsvinger.kommune.no/bolig-eiendom-utbygging/bygge-rive-eller-endre/kontakte-byggsak/",
+					"fetchedAt": "2026-11-18T13:34:33Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": false,
+							"onFail": "drop",
+							"reason": "no quote holds the value"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "grounding: no quote holds the value"
+				},
+				"email": {
+					"status": "dropped",
+					"sourceUrl": "https://www.kongsvinger.kommune.no/bolig-eiendom-utbygging/bygge-rive-eller-endre/kontakte-byggsak/",
+					"fetchedAt": "2026-11-18T13:34:33Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "drop",
+							"reason": "the email may be a person's own"
+						}
+					],
+					"reason": "safety: the email may be a person's own"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.kongsvinger.kommune.no/bolig-eiendom-utbygging/bygge-rive-eller-endre/kontakte-byggsak/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.kongsvinger.kommune.no/bolig-eiendom-utbygging/bygge-rive-eller-endre/kontakte-byggsak/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Kontakte Byggsak"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:34:33Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "adr:110144114:tjenestekontoret",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.kongsvinger.kommune.no/helse-omsorg-sosial/sok-om-tjenester-og-tilbud/tjenestekontoret/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Tjenestekontoret",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.kongsvinger.kommune.no/helse-omsorg-sosial/sok-om-tjenester-og-tilbud/tjenestekontoret/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Tjenestekontoret"
+						]
+					},
+					"fetchedAt": "2026-11-18T20:42:16Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "review",
+					"value": "99 03 50 22",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.kongsvinger.kommune.no/helse-omsorg-sosial/sok-om-tjenester-og-tilbud/tjenestekontoret/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"99 03 50 22"
+						]
+					},
+					"fetchedAt": "2026-11-18T20:42:16Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": false,
+							"onFail": "review",
+							"reason": "1 other source(s) disagree"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "a mobile on the unit page needs its role label"
+						}
+					],
+					"reason": "agreement: 1 other source(s) disagree; safety: a mobile on the unit page needs its role label"
+				},
+				"address": {
+					"status": "dropped",
+					"sourceUrl": "https://www.kongsvinger.kommune.no/helse-omsorg-sosial/sok-om-tjenester-og-tilbud/tjenestekontoret/",
+					"fetchedAt": "2026-11-18T20:42:16Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": false,
+							"onFail": "drop",
+							"reason": "no quote holds the value"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "grounding: no quote holds the value"
+				},
+				"email": {
+					"status": "dropped",
+					"sourceUrl": "https://www.kongsvinger.kommune.no/helse-omsorg-sosial/sok-om-tjenester-og-tilbud/tjenestekontoret/",
+					"fetchedAt": "2026-11-18T20:42:16Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": false,
+							"onFail": "review",
+							"reason": "2 other source(s) disagree"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "drop",
+							"reason": "the email may be a person's own"
+						}
+					],
+					"reason": "safety: the email may be a person's own"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.kongsvinger.kommune.no/helse-omsorg-sosial/sok-om-tjenester-og-tilbud/tjenestekontoret/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.kongsvinger.kommune.no/helse-omsorg-sosial/sok-om-tjenester-og-tilbud/tjenestekontoret/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Tjenestekontoret"
+						]
+					},
+					"fetchedAt": "2026-11-18T20:42:16Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"lowThreshold": {
+					"status": "accepted",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://www.kongsvinger.kommune.no/helse-omsorg-sosial/sok-om-tjenester-og-tilbud/tjenestekontoret/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] på vedtak https://www.kongsvinger.kommune.no/helse-omsorg-sosial/sok-om-tjenester-og-tilbud/tjenestekontoret/#newtext-h2-4-79587",
+							"[navn] vedtak blir revurdert ved endrede behov.",
+							"[navn] på vedtak",
+							"[navn] har fire ukers klagefrist fra den dagen [navn] ble gjort kjent med innholdet i vedtaket.",
+							"[navn] kommunen opprettholder sitt vedtak vil klagen gå til [navn].",
+							"[navn] andre tjenester kan det være en egenandel."
+						]
+					},
+					"fetchedAt": "2026-11-18T20:42:16Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true,
+							"reason": "needs a vedtak or a referral"
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "adr:110144216:hov-bofellesskap-for-eldre-og-funksjonshemmede",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.kongsvinger.kommune.no/helse-omsorg-sosial/omsorgsbolig-og-sykehjem/hov-bofellesskap/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Hov bofellesskap for eldre og funksjonshemmede",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.kongsvinger.kommune.no/helse-omsorg-sosial/omsorgsbolig-og-sykehjem/hov-bofellesskap/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Hov bofellesskap for eldre og funksjonshemmede"
+						]
+					},
+					"fetchedAt": "2026-11-18T20:15:59Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "accepted",
+					"value": "62 87 40 00",
+					"role": "Sentralbord",
+					"origin": "register",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/944117784",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "944117784"
+					},
+					"fetchedAt": "2026-11-18T20:15:59Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"address": {
+					"status": "dropped",
+					"sourceUrl": "https://www.kongsvinger.kommune.no/helse-omsorg-sosial/omsorgsbolig-og-sykehjem/hov-bofellesskap/",
+					"fetchedAt": "2026-11-18T20:15:59Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": false,
+							"onFail": "drop",
+							"reason": "no quote holds the value"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "grounding: no quote holds the value"
+				},
+				"email": {
+					"status": "dropped",
+					"sourceUrl": "https://www.kongsvinger.kommune.no/helse-omsorg-sosial/omsorgsbolig-og-sykehjem/hov-bofellesskap/",
+					"fetchedAt": "2026-11-18T20:15:59Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": false,
+							"onFail": "review",
+							"reason": "1 other source(s) disagree"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "drop",
+							"reason": "the email may be a person's own"
+						}
+					],
+					"reason": "safety: the email may be a person's own"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.kongsvinger.kommune.no/helse-omsorg-sosial/omsorgsbolig-og-sykehjem/hov-bofellesskap/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.kongsvinger.kommune.no/helse-omsorg-sosial/omsorgsbolig-og-sykehjem/hov-bofellesskap/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Hov bofellesskap for eldre og funksjonshemmede"
+						]
+					},
+					"fetchedAt": "2026-11-18T20:15:59Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"openingHours": {
+					"status": "dropped",
+					"sourceUrl": "https://www.kongsvinger.kommune.no/helse-omsorg-sosial/omsorgsbolig-og-sykehjem/hov-bofellesskap/",
+					"fetchedAt": "2026-11-18T20:15:59Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "the hours text may hold a person name"
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "adr:110144217:hjelpemiddellager",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.kongsvinger.kommune.no/helse-omsorg-sosial/avlastning-stotte-og-friskliv/hjelpemidler-hjelpemiddelsentralen/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Hjelpemiddellager",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.kongsvinger.kommune.no/helse-omsorg-sosial/avlastning-stotte-og-friskliv/hjelpemidler-hjelpemiddelsentralen/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Hjelpemiddellager"
+						]
+					},
+					"fetchedAt": "2026-11-18T14:20:39Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "review",
+					"value": "45 63 61 99",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.kongsvinger.kommune.no/helse-omsorg-sosial/avlastning-stotte-og-friskliv/hjelpemidler-hjelpemiddelsentralen/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"45 63 61 99"
+						]
+					},
+					"fetchedAt": "2026-11-18T14:20:39Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "a mobile on the unit page needs its role label"
+						}
+					],
+					"reason": "safety: a mobile on the unit page needs its role label"
+				},
+				"address": {
+					"status": "dropped",
+					"sourceUrl": "https://www.kongsvinger.kommune.no/helse-omsorg-sosial/avlastning-stotte-og-friskliv/hjelpemidler-hjelpemiddelsentralen/",
+					"fetchedAt": "2026-11-18T14:20:39Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": false,
+							"onFail": "drop",
+							"reason": "no quote holds the value"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "grounding: no quote holds the value"
+				},
+				"email": {
+					"status": "dropped",
+					"sourceUrl": "https://www.kongsvinger.kommune.no/helse-omsorg-sosial/avlastning-stotte-og-friskliv/hjelpemidler-hjelpemiddelsentralen/",
+					"fetchedAt": "2026-11-18T14:20:39Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "drop",
+							"reason": "the email may be a person's own"
+						}
+					],
+					"reason": "safety: the email may be a person's own"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.kongsvinger.kommune.no/helse-omsorg-sosial/avlastning-stotte-og-friskliv/hjelpemidler-hjelpemiddelsentralen/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.kongsvinger.kommune.no/helse-omsorg-sosial/avlastning-stotte-og-friskliv/hjelpemidler-hjelpemiddelsentralen/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn]"
+						]
+					},
+					"fetchedAt": "2026-11-18T14:20:39Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"lowThreshold": {
+					"status": "accepted",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://www.kongsvinger.kommune.no/helse-omsorg-sosial/avlastning-stotte-og-friskliv/hjelpemidler-hjelpemiddelsentralen/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn], formidle, utføre service og reparasjoner for hjelpemidler som eies og finansieres av folketrygden (vedtak fra [navn] hjelpemiddelsentral)."
+						]
+					},
+					"fetchedAt": "2026-11-18T14:20:39Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true,
+							"reason": "needs a vedtak or a referral"
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "adr:110145448:holt-hdo",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.kongsvinger.kommune.no/helse-omsorg-sosial/omsorgsbolig-og-sykehjem/holt-hdo/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Holt HDO",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.kongsvinger.kommune.no/helse-omsorg-sosial/omsorgsbolig-og-sykehjem/holt-hdo/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Holt HDO"
+						]
+					},
+					"fetchedAt": "2026-11-18T20:09:55Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "review",
+					"value": "40031087",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.kongsvinger.kommune.no/helse-omsorg-sosial/omsorgsbolig-og-sykehjem/holt-hdo/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"40031087"
+						]
+					},
+					"fetchedAt": "2026-11-18T20:09:55Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": false,
+							"onFail": "review",
+							"reason": "1 other source(s) disagree"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "a mobile on the unit page needs its role label"
+						}
+					],
+					"reason": "agreement: 1 other source(s) disagree; safety: a mobile on the unit page needs its role label"
+				},
+				"address": {
+					"status": "dropped",
+					"sourceUrl": "https://www.kongsvinger.kommune.no/helse-omsorg-sosial/omsorgsbolig-og-sykehjem/holt-hdo/",
+					"fetchedAt": "2026-11-18T20:09:55Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": false,
+							"onFail": "drop",
+							"reason": "no quote holds the value"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "grounding: no quote holds the value"
+				},
+				"email": {
+					"status": "dropped",
+					"sourceUrl": "https://www.kongsvinger.kommune.no/helse-omsorg-sosial/omsorgsbolig-og-sykehjem/holt-hdo/",
+					"fetchedAt": "2026-11-18T20:09:55Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": false,
+							"onFail": "review",
+							"reason": "2 other source(s) disagree"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "drop",
+							"reason": "the email may be a person's own"
+						}
+					],
+					"reason": "safety: the email may be a person's own"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.kongsvinger.kommune.no/helse-omsorg-sosial/omsorgsbolig-og-sykehjem/holt-hdo/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.kongsvinger.kommune.no/helse-omsorg-sosial/omsorgsbolig-og-sykehjem/holt-hdo/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Holt HDO"
+						]
+					},
+					"fetchedAt": "2026-11-18T20:09:55Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "adr:110145824:kommunal-akutt-dognenhet-kad",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.kongsvinger.kommune.no/helse-omsorg-sosial/akutt-krise-og-helsehjelp/kommunal-akutt-dognenhet-kad/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Kommunal akutt døgnenhet (KAD)",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.kongsvinger.kommune.no/helse-omsorg-sosial/akutt-krise-og-helsehjelp/kommunal-akutt-dognenhet-kad/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Kommunal akutt døgnenhet (KAD)"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:59:55Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "review",
+					"value": "62 87 41 20",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.kongsvinger.kommune.no/helse-omsorg-sosial/akutt-krise-og-helsehjelp/kommunal-akutt-dognenhet-kad/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"62 87 41 20"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:59:55Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "a number next to a possible name, with no role word"
+				},
+				"address": {
+					"status": "dropped",
+					"sourceUrl": "https://www.kongsvinger.kommune.no/helse-omsorg-sosial/akutt-krise-og-helsehjelp/kommunal-akutt-dognenhet-kad/",
+					"fetchedAt": "2026-11-18T13:59:55Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": false,
+							"onFail": "drop",
+							"reason": "no quote holds the value"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "grounding: no quote holds the value"
+				},
+				"email": {
+					"status": "dropped",
+					"sourceUrl": "https://www.kongsvinger.kommune.no/helse-omsorg-sosial/akutt-krise-og-helsehjelp/kommunal-akutt-dognenhet-kad/",
+					"fetchedAt": "2026-11-18T13:59:55Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "drop",
+							"reason": "the email may be a person's own"
+						}
+					],
+					"reason": "safety: the email may be a person's own"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.kongsvinger.kommune.no/helse-omsorg-sosial/akutt-krise-og-helsehjelp/kommunal-akutt-dognenhet-kad/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.kongsvinger.kommune.no/helse-omsorg-sosial/akutt-krise-og-helsehjelp/kommunal-akutt-dognenhet-kad/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Kommunal akutt døgnenhet (KAD)"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:59:55Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "adr:110146549:skyrud-demenssenter",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.kongsvinger.kommune.no/helse-omsorg-sosial/omsorgsbolig-og-sykehjem/skyrud-demenssenter/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Skyrud demenssenter",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.kongsvinger.kommune.no/helse-omsorg-sosial/omsorgsbolig-og-sykehjem/skyrud-demenssenter/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Skyrud demenssenter"
+						]
+					},
+					"fetchedAt": "2026-11-18T20:31:09Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "accepted",
+					"value": "62 87 40 00",
+					"role": "Sentralbord",
+					"origin": "register",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/944117784",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "944117784"
+					},
+					"fetchedAt": "2026-11-18T20:31:09Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"address": {
+					"status": "dropped",
+					"sourceUrl": "https://www.kongsvinger.kommune.no/helse-omsorg-sosial/omsorgsbolig-og-sykehjem/skyrud-demenssenter/",
+					"fetchedAt": "2026-11-18T20:31:09Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": false,
+							"onFail": "drop",
+							"reason": "no quote holds the value"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "grounding: no quote holds the value"
+				},
+				"email": {
+					"status": "dropped",
+					"sourceUrl": "https://www.kongsvinger.kommune.no/helse-omsorg-sosial/omsorgsbolig-og-sykehjem/skyrud-demenssenter/",
+					"fetchedAt": "2026-11-18T20:31:09Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": false,
+							"onFail": "review",
+							"reason": "3 other source(s) disagree"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "drop",
+							"reason": "the email may be a person's own"
+						}
+					],
+					"reason": "safety: the email may be a person's own"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.kongsvinger.kommune.no/helse-omsorg-sosial/omsorgsbolig-og-sykehjem/skyrud-demenssenter/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.kongsvinger.kommune.no/helse-omsorg-sosial/omsorgsbolig-og-sykehjem/skyrud-demenssenter/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Skyrud demenssenter"
+						]
+					},
+					"fetchedAt": "2026-11-18T20:31:09Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"openingHours": {
+					"status": "dropped",
+					"sourceUrl": "https://www.kongsvinger.kommune.no/helse-omsorg-sosial/omsorgsbolig-og-sykehjem/skyrud-demenssenter/",
+					"fetchedAt": "2026-11-18T20:31:09Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "the hours text may hold a person name"
+				},
+				"lowThreshold": {
+					"status": "accepted",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://www.kongsvinger.kommune.no/helse-omsorg-sosial/omsorgsbolig-og-sykehjem/skyrud-demenssenter/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] adgang til å kreve egenandel for opphold på sykehjem er hjemlet i helse- og omsorgstjenesteloven § 11-2.",
+							"[navn] om egenandel for kommunale helse- og omsorgstjenester beskriver hvordan beregning av egenandel for opphold i institusjon skal skje."
+						]
+					},
+					"fetchedAt": "2026-11-18T20:31:09Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true,
+							"reason": "the service itself costs money"
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "adr:110157810:holttunet",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.kongsvinger.kommune.no/helse-omsorg-sosial/omsorgsbolig-og-sykehjem/holttunet/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Holttunet",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.kongsvinger.kommune.no/helse-omsorg-sosial/omsorgsbolig-og-sykehjem/holttunet/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Holttunet"
+						]
+					},
+					"fetchedAt": "2026-11-18T20:12:57Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "review",
+					"value": "45973029",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.kongsvinger.kommune.no/helse-omsorg-sosial/omsorgsbolig-og-sykehjem/holttunet/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"45973029"
+						]
+					},
+					"fetchedAt": "2026-11-18T20:12:57Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "a mobile on the unit page needs its role label"
+						}
+					],
+					"reason": "safety: a mobile on the unit page needs its role label"
+				},
+				"address": {
+					"status": "dropped",
+					"sourceUrl": "https://www.kongsvinger.kommune.no/helse-omsorg-sosial/omsorgsbolig-og-sykehjem/holttunet/",
+					"fetchedAt": "2026-11-18T20:12:57Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": false,
+							"onFail": "drop",
+							"reason": "no quote holds the value"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "grounding: no quote holds the value"
+				},
+				"email": {
+					"status": "dropped",
+					"sourceUrl": "https://www.kongsvinger.kommune.no/helse-omsorg-sosial/omsorgsbolig-og-sykehjem/holttunet/",
+					"fetchedAt": "2026-11-18T20:12:57Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "drop",
+							"reason": "the email may be a person's own"
+						}
+					],
+					"reason": "safety: the email may be a person's own"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.kongsvinger.kommune.no/helse-omsorg-sosial/omsorgsbolig-og-sykehjem/holttunet/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.kongsvinger.kommune.no/helse-omsorg-sosial/omsorgsbolig-og-sykehjem/holttunet/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Holttunet"
+						]
+					},
+					"fetchedAt": "2026-11-18T20:12:57Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"lowThreshold": {
+					"status": "accepted",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://www.kongsvinger.kommune.no/helse-omsorg-sosial/omsorgsbolig-og-sykehjem/holttunet/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] adgang til å kreve egenandel for opphold på sykehjem er hjemlet i helse- og omsorgstjenesteloven § 11-2.",
+							"[navn] om egenandel for kommunale helse- og omsorgstjenester beskriver hvordan beregning av egenandel for opphold i institusjon skal skje."
+						]
+					},
+					"fetchedAt": "2026-11-18T20:12:57Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true,
+							"reason": "the service itself costs money"
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "adr:110158709:austbo-austmarka-hdo",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.kongsvinger.kommune.no/helse-omsorg-sosial/omsorgsbolig-og-sykehjem/austbo-austmarka-hdo/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Austbo (Austmarka HDO)",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.kongsvinger.kommune.no/helse-omsorg-sosial/omsorgsbolig-og-sykehjem/austbo-austmarka-hdo/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Austbo (Austmarka HDO)"
+						]
+					},
+					"fetchedAt": "2026-11-18T20:07:24Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "review",
+					"value": "90 24 47 63",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.kongsvinger.kommune.no/helse-omsorg-sosial/omsorgsbolig-og-sykehjem/austbo-austmarka-hdo/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"90 24 47 63"
+						]
+					},
+					"fetchedAt": "2026-11-18T20:07:24Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "a mobile on the unit page needs its role label"
+						}
+					],
+					"reason": "safety: a mobile on the unit page needs its role label; a number next to a possible name, with no role word"
+				},
+				"address": {
+					"status": "dropped",
+					"sourceUrl": "https://www.kongsvinger.kommune.no/helse-omsorg-sosial/omsorgsbolig-og-sykehjem/austbo-austmarka-hdo/",
+					"fetchedAt": "2026-11-18T20:07:24Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": false,
+							"onFail": "drop",
+							"reason": "no quote holds the value"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "grounding: no quote holds the value"
+				},
+				"email": {
+					"status": "dropped",
+					"sourceUrl": "https://www.kongsvinger.kommune.no/helse-omsorg-sosial/omsorgsbolig-og-sykehjem/austbo-austmarka-hdo/",
+					"fetchedAt": "2026-11-18T20:07:24Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "drop",
+							"reason": "the email may be a person's own"
+						}
+					],
+					"reason": "safety: the email may be a person's own"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.kongsvinger.kommune.no/helse-omsorg-sosial/omsorgsbolig-og-sykehjem/austbo-austmarka-hdo/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.kongsvinger.kommune.no/helse-omsorg-sosial/omsorgsbolig-og-sykehjem/austbo-austmarka-hdo/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Austbo (Austmarka HDO)"
+						]
+					},
+					"fetchedAt": "2026-11-18T20:07:24Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"openingHours": {
+					"status": "dropped",
+					"sourceUrl": "https://www.kongsvinger.kommune.no/helse-omsorg-sosial/omsorgsbolig-og-sykehjem/austbo-austmarka-hdo/",
+					"fetchedAt": "2026-11-18T20:07:24Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "the hours text may hold a person name"
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "adr:336682922:rask-psykisk-helsehjelp",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.kongsvinger.kommune.no/helse-omsorg-sosial/psykisk-helse-rus-og-overgrep/rask-psykisk-helsehjelp/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Rask psykisk helsehjelp",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.kongsvinger.kommune.no/helse-omsorg-sosial/psykisk-helse-rus-og-overgrep/rask-psykisk-helsehjelp/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Rask psykisk helsehjelp"
+						]
+					},
+					"fetchedAt": "2026-11-18T20:38:44Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "review",
+					"value": "45 72 62 81",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.kongsvinger.kommune.no/helse-omsorg-sosial/psykisk-helse-rus-og-overgrep/rask-psykisk-helsehjelp/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"45 72 62 81"
+						]
+					},
+					"fetchedAt": "2026-11-18T20:38:44Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": false,
+							"onFail": "review",
+							"reason": "1 other source(s) disagree"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "a mobile on the unit page needs its role label"
+						}
+					],
+					"reason": "agreement: 1 other source(s) disagree; safety: a mobile on the unit page needs its role label"
+				},
+				"address": {
+					"status": "dropped",
+					"sourceUrl": "https://www.kongsvinger.kommune.no/helse-omsorg-sosial/psykisk-helse-rus-og-overgrep/rask-psykisk-helsehjelp/",
+					"fetchedAt": "2026-11-18T20:38:44Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": false,
+							"onFail": "drop",
+							"reason": "no quote holds the value"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "grounding: no quote holds the value"
+				},
+				"email": {
+					"status": "dropped",
+					"sourceUrl": "https://www.kongsvinger.kommune.no/helse-omsorg-sosial/psykisk-helse-rus-og-overgrep/rask-psykisk-helsehjelp/",
+					"fetchedAt": "2026-11-18T20:38:44Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "drop",
+							"reason": "the email may be a person's own"
+						}
+					],
+					"reason": "safety: the email may be a person's own"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.kongsvinger.kommune.no/helse-omsorg-sosial/psykisk-helse-rus-og-overgrep/rask-psykisk-helsehjelp/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.kongsvinger.kommune.no/helse-omsorg-sosial/psykisk-helse-rus-og-overgrep/rask-psykisk-helsehjelp/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Rask psykisk helsehjelp"
+						]
+					},
+					"fetchedAt": "2026-11-18T20:38:44Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"lowThreshold": {
+					"status": "review",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://www.kongsvinger.kommune.no/helse-omsorg-sosial/psykisk-helse-rus-og-overgrep/rask-psykisk-helsehjelp/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] er gratis og du trenger ikke henvisning.",
+							"[navn] er et lavterskeltilbud for deg som opplever:"
+						]
+					},
+					"fetchedAt": "2026-11-18T20:38:44Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "the referral quotes disagree or the negation is unclear"
+						}
+					],
+					"reason": "safety: the referral quotes disagree or the negation is unclear"
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "org:812409182",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "812409182"
+				},
+				{
+					"kind": "page",
+					"ref": "https://norskeutdanningssentre.no/"
+				}
+			],
+			"fields": {
+				"phone": {
+					"status": "accepted",
+					"value": "62 87 40 00",
+					"role": "Sentralbord",
+					"origin": "register",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/944117784",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "944117784"
+					},
+					"fetchedAt": "2026-11-18T13:28:28Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"address": {
+					"status": "accepted",
+					"value": "Strandvegen 3, 2212 KONGSVINGER",
+					"origin": "register",
+					"addressId": "280874310",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/812409182",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "812409182"
+					},
+					"fetchedAt": "2026-11-18T13:28:28Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://norskeutdanningssentre.no/",
+					"origin": "unitPage",
+					"sourceUrl": "https://norskeutdanningssentre.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] pådriver – lokal forankring – livslang læring"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:28:28Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no known category",
+				"suggestedCategories": [],
+				"providerType": "frivillig"
+			}
+		},
+		{
+			"unitId": "org:883774892",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "883774892"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.gumf.no/"
+				}
+			],
+			"fields": {
+				"phone": {
+					"status": "accepted",
+					"value": "62 87 40 00",
+					"role": "Sentralbord",
+					"origin": "register",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/944117784",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "944117784"
+					},
+					"fetchedAt": "2026-11-18T13:28:04Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"address": {
+					"status": "accepted",
+					"value": "Vingersjøvegen 3, 2211 KONGSVINGER",
+					"origin": "register",
+					"addressId": "110144185",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/883774892",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "883774892"
+					},
+					"fetchedAt": "2026-11-18T13:28:04Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"email": {
+					"status": "accepted",
+					"value": "post@gumf.no",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.gumf.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"post@gumf.no"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:28:04Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.gumf.no/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.gumf.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"https://www.gumf.no/informasjon/nyheter/vis/?T=[navn]%20skjer%20i%20sommer%3F&[navn]=61246&af=1&"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:28:04Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no known category",
+				"suggestedCategories": [],
+				"providerType": "frivillig"
+			}
+		},
+		{
+			"unitId": "org:894212152",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "894212152"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.kongsvingeridrettsrad.no/"
+				}
+			],
+			"fields": {
+				"phone": {
+					"status": "accepted",
+					"value": "62 87 40 00",
+					"role": "Sentralbord",
+					"origin": "register",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/944117784",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "944117784"
+					},
+					"fetchedAt": "2026-11-18T13:28:10Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.kongsvingeridrettsrad.no/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.kongsvingeridrettsrad.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn]"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:28:10Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"lowThreshold": {
+					"status": "accepted",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://www.kongsvingeridrettsrad.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] – [navn] i kommunestyret 17.12.2020 https://www.kongsvingeridrettsrad.no/[navn]-[navn]-i-kommunestyret-17-12-2020/"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:28:10Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true,
+							"reason": "needs a vedtak or a referral"
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no known category",
+				"suggestedCategories": [],
+				"providerType": "frivillig"
+			}
+		},
+		{
+			"unitId": "org:912435407",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "912435407"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.nbfromerike.org/"
+				}
+			],
+			"fields": {
+				"phone": {
+					"status": "accepted",
+					"value": "62 87 40 00",
+					"role": "Sentralbord",
+					"origin": "register",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/944117784",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "944117784"
+					},
+					"fetchedAt": "2026-11-18T13:28:10Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.nbfromerike.org/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.nbfromerike.org/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] til NBF Romerike og [navn]"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:28:10Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no known category",
+				"suggestedCategories": [],
+				"providerType": "frivillig"
+			}
+		},
+		{
+			"unitId": "org:912654478",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "912654478"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.kongsvinger.kommune.no/helse-omsorg-sosial/omsorgsbolig-og-sykehjem/langelandhjemmet/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Langelandhjemmet",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.kongsvinger.kommune.no/helse-omsorg-sosial/omsorgsbolig-og-sykehjem/langelandhjemmet/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Langelandhjemmet"
+						]
+					},
+					"fetchedAt": "2026-11-18T20:18:00Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "review",
+					"value": "48 20 20 37",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.kongsvinger.kommune.no/helse-omsorg-sosial/omsorgsbolig-og-sykehjem/langelandhjemmet/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"48 20 20 37"
+						]
+					},
+					"fetchedAt": "2026-11-18T20:18:00Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "a mobile on the unit page needs its role label"
+						}
+					],
+					"reason": "safety: a mobile on the unit page needs its role label"
+				},
+				"address": {
+					"status": "dropped",
+					"sourceUrl": "https://www.kongsvinger.kommune.no/helse-omsorg-sosial/omsorgsbolig-og-sykehjem/langelandhjemmet/",
+					"fetchedAt": "2026-11-18T20:18:00Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": false,
+							"onFail": "drop",
+							"reason": "no quote holds the value"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "2 sources agree"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "grounding: no quote holds the value"
+				},
+				"email": {
+					"status": "dropped",
+					"sourceUrl": "https://www.kongsvinger.kommune.no/helse-omsorg-sosial/omsorgsbolig-og-sykehjem/langelandhjemmet/",
+					"fetchedAt": "2026-11-18T20:18:00Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": false,
+							"onFail": "review",
+							"reason": "5 other source(s) disagree"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "drop",
+							"reason": "the email may be a person's own"
+						}
+					],
+					"reason": "safety: the email may be a person's own"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.kongsvinger.kommune.no/helse-omsorg-sosial/omsorgsbolig-og-sykehjem/langelandhjemmet/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.kongsvinger.kommune.no/helse-omsorg-sosial/omsorgsbolig-og-sykehjem/langelandhjemmet/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Langelandhjemmet"
+						]
+					},
+					"fetchedAt": "2026-11-18T20:18:00Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"openingHours": {
+					"status": "dropped",
+					"sourceUrl": "https://www.kongsvinger.kommune.no/helse-omsorg-sosial/omsorgsbolig-og-sykehjem/langelandhjemmet/",
+					"fetchedAt": "2026-11-18T20:18:00Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": false,
+							"onFail": "review",
+							"reason": "hours are longer than 200 characters"
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "the hours text may hold a person name"
+				},
+				"lowThreshold": {
+					"status": "accepted",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://www.kongsvinger.kommune.no/helse-omsorg-sosial/omsorgsbolig-og-sykehjem/langelandhjemmet/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] adgang til å kreve egenandel for opphold på sykehjem er hjemlet i helse- og omsorgstjenesteloven § 11-2.",
+							"[navn] om egenandel for kommunale helse- og omsorgstjenester beskriver hvordan beregning av egenandel for opphold i institusjon skal skje."
+						]
+					},
+					"fetchedAt": "2026-11-18T20:18:00Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true,
+							"reason": "the service itself costs money"
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no known category",
+				"suggestedCategories": []
+			}
+		},
+		{
+			"unitId": "org:914041031",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "914041031"
+				},
+				{
+					"kind": "page",
+					"ref": "https://eskoleia.no/"
+				}
+			],
+			"fields": {
+				"phone": {
+					"status": "accepted",
+					"value": "62 87 40 00",
+					"role": "Sentralbord",
+					"origin": "register",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/944117784",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "944117784"
+					},
+					"fetchedAt": "2026-11-18T13:28:12Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"address": {
+					"status": "accepted",
+					"value": "Bevervegen 8, 2211 KONGSVINGER",
+					"origin": "register",
+					"addressId": "110145455",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/914041031",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "914041031"
+					},
+					"fetchedAt": "2026-11-18T13:28:12Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://eskoleia.no/",
+					"origin": "unitPage",
+					"sourceUrl": "https://eskoleia.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn]"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:28:12Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no known category",
+				"suggestedCategories": [],
+				"providerType": "frivillig"
+			}
+		},
+		{
+			"unitId": "org:914062721",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "914062721"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.atelier-austmarka.no/"
+				}
+			],
+			"fields": {
+				"phone": {
+					"status": "accepted",
+					"value": "62 87 40 00",
+					"role": "Sentralbord",
+					"origin": "register",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/944117784",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "944117784"
+					},
+					"fetchedAt": "2026-11-18T13:27:54Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"address": {
+					"status": "accepted",
+					"value": "Holmenvegen 70, 2224 AUSTMARKA",
+					"origin": "register",
+					"addressId": "110147905",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/914062721",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "914062721"
+					},
+					"fetchedAt": "2026-11-18T13:27:54Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.atelier-austmarka.no/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.atelier-austmarka.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] side for Atelier Austmarka"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:27:54Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no known category",
+				"suggestedCategories": [],
+				"providerType": "frivillig"
+			}
+		},
+		{
+			"unitId": "org:920585817",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "920585817"
+				},
+				{
+					"kind": "page",
+					"ref": "https://innlandet.sv.no/kontakt/lokallag/kongsvinger/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Kongsvinger SV",
+					"origin": "unitPage",
+					"sourceUrl": "https://innlandet.sv.no/kontakt/lokallag/kongsvinger/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Kongsvinger SV"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:26:00Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "accepted",
+					"value": "62 87 40 00",
+					"role": "Sentralbord",
+					"origin": "register",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/944117784",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "944117784"
+					},
+					"fetchedAt": "2026-11-18T13:26:00Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"address": {
+					"status": "review",
+					"value": "Gågata 10, 2211 KONGSVINGER",
+					"origin": "register",
+					"addressId": "110141934",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/920585817",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "920585817"
+					},
+					"fetchedAt": "2026-11-18T13:26:00Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": false,
+							"onFail": "review",
+							"reason": "1 other source(s) disagree"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "agreement: 1 other source(s) disagree"
+				},
+				"email": {
+					"status": "dropped",
+					"sourceUrl": "https://innlandet.sv.no/kontakt/lokallag/kongsvinger/",
+					"fetchedAt": "2026-11-18T13:26:00Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": false,
+							"onFail": "review",
+							"reason": "1 other source(s) disagree"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "drop",
+							"reason": "the email may be a person's own"
+						}
+					],
+					"reason": "safety: the email may be a person's own"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://innlandet.sv.no/kontakt/lokallag/kongsvinger/",
+					"origin": "unitPage",
+					"sourceUrl": "https://innlandet.sv.no/kontakt/lokallag/kongsvinger/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Kongsvinger SV"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:26:00Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "auto",
+				"reason": "one register unit, one page, a known category",
+				"suggestedCategories": [
+					"nodtjenester"
+				],
+				"providerType": "frivillig"
+			}
+		},
+		{
+			"unitId": "org:922408165",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "922408165"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.velavel.net/"
+				}
+			],
+			"fields": {
+				"phone": {
+					"status": "accepted",
+					"value": "62 87 40 00",
+					"role": "Sentralbord",
+					"origin": "register",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/944117784",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "944117784"
+					},
+					"fetchedAt": "2026-11-18T13:28:20Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.velavel.net/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.velavel.net/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn]"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:28:20Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no known category",
+				"suggestedCategories": [],
+				"providerType": "frivillig"
+			}
+		},
+		{
+			"unitId": "org:922481520",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "922481520"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.ms.no/om-oss/region-ost/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Region øst",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.ms.no/om-oss/region-ost/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Region øst"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:18:04Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "accepted",
+					"value": "62 87 40 00",
+					"role": "Sentralbord",
+					"origin": "register",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/944117784",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "944117784"
+					},
+					"fetchedAt": "2026-11-18T13:18:04Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"email": {
+					"status": "dropped",
+					"sourceUrl": "https://www.ms.no/om-oss/region-ost/",
+					"fetchedAt": "2026-11-18T13:18:04Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": false,
+							"onFail": "review",
+							"reason": "7 other source(s) disagree"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "drop",
+							"reason": "the email may be a person's own"
+						}
+					],
+					"reason": "safety: the email may be a person's own"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.ms.no/om-oss/region-ost/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.ms.no/om-oss/region-ost/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Region øst"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:18:04Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no known category",
+				"suggestedCategories": [],
+				"providerType": "frivillig"
+			}
+		},
+		{
+			"unitId": "org:932684128",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "932684128"
+				},
+				{
+					"kind": "page",
+					"ref": "https://naturvernforbundet.no/"
+				}
+			],
+			"fields": {
+				"phone": {
+					"status": "accepted",
+					"value": "62 87 40 00",
+					"role": "Sentralbord",
+					"origin": "register",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/944117784",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "944117784"
+					},
+					"fetchedAt": "2026-11-18T13:07:24Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://naturvernforbundet.no/",
+					"origin": "unitPage",
+					"sourceUrl": "https://naturvernforbundet.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] for naturen"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:07:24Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"lowThreshold": {
+					"status": "accepted",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://naturvernforbundet.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] har også gjort vedtak om kampen mot etablering av nye datasentere."
+						]
+					},
+					"fetchedAt": "2026-11-18T13:07:24Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true,
+							"reason": "needs a vedtak or a referral"
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no known category",
+				"suggestedCategories": [],
+				"providerType": "frivillig"
+			}
+		},
+		{
+			"unitId": "org:971291443",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "971291443"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.austmarkahistorielag.no/"
+				}
+			],
+			"fields": {
+				"phone": {
+					"status": "accepted",
+					"value": "62 87 40 00",
+					"role": "Sentralbord",
+					"origin": "register",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/944117784",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "944117784"
+					},
+					"fetchedAt": "2026-11-18T13:27:55Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"address": {
+					"status": "accepted",
+					"value": "Åbogenvegen 28, 2224 AUSTMARKA",
+					"origin": "register",
+					"addressId": "183416629",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/971291443",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "971291443"
+					},
+					"fetchedAt": "2026-11-18T13:27:55Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.austmarkahistorielag.no/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.austmarkahistorielag.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] https://www.austmarkahistorielag.no/index.php/179-[navn]-for-2021-2022-2023"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:27:55Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no known category",
+				"suggestedCategories": [],
+				"providerType": "frivillig"
+			}
+		},
+		{
+			"unitId": "org:973466089",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "973466089"
+				},
+				{
+					"kind": "page",
+					"ref": "https://glomdalhms.no/"
+				}
+			],
+			"fields": {
+				"phone": {
+					"status": "accepted",
+					"value": "62 87 40 00",
+					"role": "Sentralbord",
+					"origin": "register",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/944117784",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "944117784"
+					},
+					"fetchedAt": "2026-11-18T13:27:51Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"address": {
+					"status": "accepted",
+					"value": "Gågata 32, 2211 KONGSVINGER",
+					"origin": "register",
+					"addressId": "369221039",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/underenheter/973466089",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "973466089"
+					},
+					"fetchedAt": "2026-11-18T13:27:51Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://glomdalhms.no/",
+					"origin": "unitPage",
+					"sourceUrl": "https://glomdalhms.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] du [navn] for din bransje?"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:27:51Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no known category",
+				"suggestedCategories": []
+			}
+		},
+		{
+			"unitId": "org:974576287",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "974576287"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.kongsvinger.kommune.no/helse-omsorg-sosial/eldre/hjemmebaserte-tjenester/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Hjemmebaserte tjenester",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.kongsvinger.kommune.no/helse-omsorg-sosial/eldre/hjemmebaserte-tjenester/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Hjemmebaserte tjenester"
+						]
+					},
+					"fetchedAt": "2026-11-18T14:32:50Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "review",
+					"value": "62 87 41 30",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.kongsvinger.kommune.no/helse-omsorg-sosial/eldre/hjemmebaserte-tjenester/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Tlf: 62 87 41 30 / 90 67 24 35"
+						]
+					},
+					"fetchedAt": "2026-11-18T14:32:50Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": false,
+							"onFail": "review",
+							"reason": "1 other source(s) disagree"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "agreement: 1 other source(s) disagree"
+				},
+				"address": {
+					"status": "accepted",
+					"value": "Otervegen 26, 2211 Kongsvinger",
+					"origin": "unitContact",
+					"addressId": "110141926",
+					"sourceUrl": "https://www.kongsvinger.kommune.no/helse-omsorg-sosial/eldre/hjemmebaserte-tjenester/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Besøksadresse: Otervegen 26, 2211 Kongsvinger"
+						]
+					},
+					"fetchedAt": "2026-11-18T14:32:50Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "2 sources agree"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.kongsvinger.kommune.no/helse-omsorg-sosial/eldre/hjemmebaserte-tjenester/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.kongsvinger.kommune.no/helse-omsorg-sosial/eldre/hjemmebaserte-tjenester/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Hjemmebaserte tjenester"
+						]
+					},
+					"fetchedAt": "2026-11-18T14:32:50Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"lowThreshold": {
+					"status": "accepted",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://www.kongsvinger.kommune.no/helse-omsorg-sosial/eldre/hjemmebaserte-tjenester/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] brukeren har behov for tjenester fra hjemmesykepleien på natt, vil det gis et vedtak på dette."
+						]
+					},
+					"fetchedAt": "2026-11-18T14:32:50Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true,
+							"reason": "needs a vedtak or a referral"
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no known category",
+				"suggestedCategories": [],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "org:976730070",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "976730070"
+				},
+				{
+					"kind": "page",
+					"ref": "https://byen-var.no/"
+				}
+			],
+			"fields": {
+				"phone": {
+					"status": "accepted",
+					"value": "62 87 40 00",
+					"role": "Sentralbord",
+					"origin": "register",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/944117784",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "944117784"
+					},
+					"fetchedAt": "2026-11-18T13:28:13Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"address": {
+					"status": "accepted",
+					"value": "Storgata 12, 2212 KONGSVINGER",
+					"origin": "register",
+					"addressId": "207260963",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/976730070",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "976730070"
+					},
+					"fetchedAt": "2026-11-18T13:28:13Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://byen-var.no/",
+					"origin": "unitPage",
+					"sourceUrl": "https://byen-var.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Byen Vår er en medlemsorganisasjon som jobber for vekst og trivsel i Kongsvinger"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:28:13Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no known category",
+				"suggestedCategories": [],
+				"providerType": "frivillig"
+			}
+		},
+		{
+			"unitId": "org:982131286",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "982131286"
+				},
+				{
+					"kind": "page",
+					"ref": "https://prematurforeningen.no/"
+				}
+			],
+			"fields": {
+				"phone": {
+					"status": "accepted",
+					"value": "62 87 40 00",
+					"role": "Sentralbord",
+					"origin": "register",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/944117784",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "944117784"
+					},
+					"fetchedAt": "2026-11-18T13:28:30Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"address": {
+					"status": "accepted",
+					"value": "Strandvegen 4, 2212 KONGSVINGER",
+					"origin": "register",
+					"addressId": "6417694220",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/982131286",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "982131286"
+					},
+					"fetchedAt": "2026-11-18T13:28:30Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://prematurforeningen.no/",
+					"origin": "unitPage",
+					"sourceUrl": "https://prematurforeningen.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] største miraklene i verden er ganske små!"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:28:30Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no known category",
+				"suggestedCategories": [],
+				"providerType": "frivillig"
+			}
+		},
+		{
+			"unitId": "org:984675631",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "984675631"
+				},
+				{
+					"kind": "page",
+					"ref": "https://austmarka.no/"
+				}
+			],
+			"fields": {
+				"phone": {
+					"status": "accepted",
+					"value": "62 87 40 00",
+					"role": "Sentralbord",
+					"origin": "register",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/944117784",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "944117784"
+					},
+					"fetchedAt": "2026-11-18T13:28:12Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"address": {
+					"status": "review",
+					"value": "2224 AUSTMARKA",
+					"origin": "register",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/984675631",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "984675631"
+					},
+					"fetchedAt": "2026-11-18T13:28:12Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": false,
+							"onFail": "review",
+							"reason": "Kartverket does not know the address"
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "validity: Kartverket does not know the address"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://austmarka.no/",
+					"origin": "unitPage",
+					"sourceUrl": "https://austmarka.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] om Austmarka https://austmarka.no/[navn]-om-austmarka/"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:28:12Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no known category",
+				"suggestedCategories": [],
+				"providerType": "frivillig"
+			}
+		},
+		{
+			"unitId": "org:993262021",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "993262021"
+				},
+				{
+					"kind": "page",
+					"ref": "https://kongsvingeril.no/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Kongsvinger Idrettslag",
+					"origin": "unitPage",
+					"sourceUrl": "https://kongsvingeril.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Kongsvinger Idrettslag"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:28:22Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "accepted",
+					"value": "62 87 40 00",
+					"role": "Sentralbord",
+					"origin": "register",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/944117784",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "944117784"
+					},
+					"fetchedAt": "2026-11-18T13:28:22Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"email": {
+					"status": "accepted",
+					"value": "post@epost.no",
+					"origin": "unitContact",
+					"sourceUrl": "https://kongsvingeril.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"post@epost.no https://kongsvingeril.no/#"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:28:22Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://kongsvingeril.no/",
+					"origin": "unitPage",
+					"sourceUrl": "https://kongsvingeril.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Kongsvinger Idrettslag"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:28:22Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"lowThreshold": {
+					"status": "review",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://kongsvingeril.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] er en gratis utlånsordning av utstyr til diverse aktivitet."
+						]
+					},
+					"fetchedAt": "2026-11-18T13:28:22Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "no quote on referral"
+						}
+					],
+					"reason": "safety: no quote on referral"
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no known category",
+				"suggestedCategories": [],
+				"providerType": "frivillig"
+			}
+		},
+		{
+			"unitId": "org:994107593",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "994107593"
+				},
+				{
+					"kind": "nav",
+					"ref": "0402"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.kongsvinger.kommune.no/helse-omsorg-sosial/sosiale-tjenester-nav-kongsvinger/nav-kongsvinger/"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.nav.no/kontor/nav-kongsvinger"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "review",
+					"value": "NAV Kongsvinger",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.kongsvinger.kommune.no/helse-omsorg-sosial/sosiale-tjenester-nav-kongsvinger/nav-kongsvinger/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"NAV Kongsvinger"
+						]
+					},
+					"fetchedAt": "2026-11-18T20:45:47Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "2 sources agree"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "the page is shared by 2 units"
+				},
+				"phone": {
+					"status": "review",
+					"value": "55 55 33 33",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.kongsvinger.kommune.no/helse-omsorg-sosial/sosiale-tjenester-nav-kongsvinger/nav-kongsvinger/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"55 55 33 33"
+						]
+					},
+					"fetchedAt": "2026-11-18T20:45:47Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "the page is shared by 2 units"
+				},
+				"address": {
+					"status": "accepted",
+					"value": "Rådhusplassen 14, 2212 Kongsvinger",
+					"origin": "register",
+					"addressId": "298446730",
+					"sourceUrl": "https://www.nav.no/kontor/nav-kongsvinger",
+					"evidence": {
+						"kind": "register",
+						"register": "nav",
+						"recordId": "0402"
+					},
+					"fetchedAt": "2026-11-18T13:27:47Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register nav (ownPage)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register nav"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "2 sources agree"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.nav.no/kontor/nav-kongsvinger",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.nav.no/kontor/nav-kongsvinger",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Nav Kongsvinger"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:27:47Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"openingHours": {
+					"status": "accepted",
+					"value": "Tirsdag kl. 12:00–14:00, Torsdag kl. 12:00–14:00",
+					"origin": "register",
+					"sourceUrl": "https://www.nav.no/kontor/nav-kongsvinger",
+					"evidence": {
+						"kind": "register",
+						"register": "nav",
+						"recordId": "0402"
+					},
+					"fetchedAt": "2026-11-18T13:27:47Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register nav (ownPage)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register nav"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"lowThreshold": {
+					"status": "accepted",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://www.kongsvinger.kommune.no/helse-omsorg-sosial/sosiale-tjenester-nav-kongsvinger/nav-kongsvinger/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] finner informasjon om [navn] under [navn] http://www.nav.no/sosialhjelp/innsyn/utbetaling eller i vedtaksbrevet."
+						]
+					},
+					"fetchedAt": "2026-11-18T20:45:47Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true,
+							"reason": "needs a vedtak or a referral"
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "two or more register units share the page",
+				"suggestedCategories": [],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "org:994939874",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "994939874"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.forsvaretsseniorforbund.no/"
+				}
+			],
+			"fields": {
+				"phone": {
+					"status": "accepted",
+					"value": "62 87 40 00",
+					"role": "Sentralbord",
+					"origin": "register",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/944117784",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "944117784"
+					},
+					"fetchedAt": "2026-11-18T13:13:24Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"address": {
+					"status": "accepted",
+					"value": "Bæreiavegen 588, 2208 KONGSVINGER",
+					"origin": "register",
+					"addressId": "110144775",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/994939874",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "994939874"
+					},
+					"fetchedAt": "2026-11-18T13:13:24Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"email": {
+					"status": "accepted",
+					"value": "post@fsforb.no",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.forsvaretsseniorforbund.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"post@fsforb.no"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:13:24Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.forsvaretsseniorforbund.no/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.forsvaretsseniorforbund.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn]"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:13:24Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no known category",
+				"suggestedCategories": [],
+				"providerType": "frivillig"
+			}
+		},
+		{
+			"unitId": "org:995075601",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "995075601"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.kongsvinger.kommune.no/helse-omsorg-sosial/sosiale-tjenester-nav-kongsvinger/nav-kongsvinger/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "review",
+					"value": "NAV Kongsvinger",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.kongsvinger.kommune.no/helse-omsorg-sosial/sosiale-tjenester-nav-kongsvinger/nav-kongsvinger/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"NAV Kongsvinger"
+						]
+					},
+					"fetchedAt": "2026-11-18T20:45:47Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "the page is shared by 2 units"
+				},
+				"phone": {
+					"status": "review",
+					"value": "55 55 33 33",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.kongsvinger.kommune.no/helse-omsorg-sosial/sosiale-tjenester-nav-kongsvinger/nav-kongsvinger/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"55 55 33 33"
+						]
+					},
+					"fetchedAt": "2026-11-18T20:45:47Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "the page is shared by 2 units"
+				},
+				"address": {
+					"status": "dropped",
+					"sourceUrl": "https://www.kongsvinger.kommune.no/helse-omsorg-sosial/sosiale-tjenester-nav-kongsvinger/nav-kongsvinger/",
+					"fetchedAt": "2026-11-18T20:45:47Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": false,
+							"onFail": "drop",
+							"reason": "no quote holds the value"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "2 sources agree"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "grounding: no quote holds the value"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.kongsvinger.kommune.no/helse-omsorg-sosial/sosiale-tjenester-nav-kongsvinger/nav-kongsvinger/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.kongsvinger.kommune.no/helse-omsorg-sosial/sosiale-tjenester-nav-kongsvinger/nav-kongsvinger/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"NAV Kongsvinger"
+						]
+					},
+					"fetchedAt": "2026-11-18T20:45:47Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"openingHours": {
+					"status": "accepted",
+					"value": "Tirsdager kl. 12:00–14:00, Torsdager kl. 12:00–14:00, Mandag, onsdag og fredag er det kun timeavtale.",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.kongsvinger.kommune.no/helse-omsorg-sosial/sosiale-tjenester-nav-kongsvinger/nav-kongsvinger/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Tirsdager kl. 12:00-14:00",
+							"Torsdager kl. 12:00-14:00",
+							"Mandag, onsdag og fredag er det kun timeavtale."
+						]
+					},
+					"fetchedAt": "2026-11-18T20:45:47Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"lowThreshold": {
+					"status": "accepted",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://www.kongsvinger.kommune.no/helse-omsorg-sosial/sosiale-tjenester-nav-kongsvinger/nav-kongsvinger/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] finner informasjon om [navn] under [navn] http://www.nav.no/sosialhjelp/innsyn/utbetaling eller i vedtaksbrevet."
+						]
+					},
+					"fetchedAt": "2026-11-18T20:45:47Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true,
+							"reason": "needs a vedtak or a referral"
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "two or more register units share the page",
+				"suggestedCategories": []
+			}
+		},
+		{
+			"unitId": "org:997891333",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "997891333"
+				},
+				{
+					"kind": "page",
+					"ref": "https://grenseland-fotoklubb.no/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Grenseland fotoklubb",
+					"origin": "unitPage",
+					"sourceUrl": "https://grenseland-fotoklubb.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Grenseland fotoklubb"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:27:50Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "accepted",
+					"value": "62 87 40 00",
+					"role": "Sentralbord",
+					"origin": "register",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/944117784",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "944117784"
+					},
+					"fetchedAt": "2026-11-18T13:27:50Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"email": {
+					"status": "dropped",
+					"sourceUrl": "https://grenseland-fotoklubb.no/",
+					"fetchedAt": "2026-11-18T13:27:50Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": false,
+							"onFail": "review",
+							"reason": "3 other source(s) disagree"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "drop",
+							"reason": "the email may be a person's own"
+						}
+					],
+					"reason": "safety: the email may be a person's own"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://grenseland-fotoklubb.no/",
+					"origin": "unitPage",
+					"sourceUrl": "https://grenseland-fotoklubb.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Grenseland fotoklubb"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:27:50Z",
+					"verifiedAt": "2026-11-25T11:52:12Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no known category",
+				"suggestedCategories": [],
+				"providerType": "frivillig"
+			}
+		}
+	]
+}

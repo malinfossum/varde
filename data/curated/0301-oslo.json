@@ -1,0 +1,38 @@
+{
+	"kommune": "0301",
+	"name": "Oslo",
+	"units": [
+		{
+			"unitId": "org:919139765",
+			"name": "Oslo",
+			"include": true,
+			"sources": {
+				"orgNumber": "919139765",
+				"pages": [
+					"https://norskbibliotekforening.no/region/nbf-oslo/"
+				]
+			},
+			"categories": [
+				"nodtjenester"
+			],
+			"providerType": "frivillig",
+			"decisions": []
+		},
+		{
+			"unitId": "org:995213400",
+			"name": "Oslo",
+			"include": true,
+			"sources": {
+				"orgNumber": "995213400",
+				"pages": [
+					"https://syklistforeningen.no/lokallag/oslo/"
+				]
+			},
+			"categories": [
+				"nodtjenester"
+			],
+			"providerType": "frivillig",
+			"decisions": []
+		}
+	]
+}
