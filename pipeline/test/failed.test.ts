@@ -61,9 +61,19 @@ describe("failedKind", () => {
 		expect(TRANSIENT_KINDS).toContain(failure.kind)
 	})
 
-	it("puts the kommune's own site first, before another page host that stopped", () => {
+	it("puts the kommune's own site first, before another page host that stopped for a lasting reason", () => {
+		const r = report({ hosts: [host(OTHER, "visitTime"), host(SITE, "visitTime")] })
+		expect(failedKind(kommune(), r).reason).toBe(`host stopped: visitTime (${SITE})`)
+		const both = report({ hosts: [host(OTHER, "serverError"), host(SITE, "timeout")] })
+		expect(failedKind(kommune(), both).kind).toBe("timeout")
+	})
+
+	it("gives a page host's transient stop over the own site's lasting one, so score refuses until fetch --resume", () => {
 		const r = report({ hosts: [host(OTHER, "serverError"), host(SITE, "visitTime")] })
-		expect(failedKind(kommune(), r).kind).toBe("visitTime")
+		expect(failedKind(kommune(), r)).toEqual({
+			kind: "serverError",
+			reason: `host stopped: serverError (${OTHER})`,
+		})
 	})
 
 	it("gives a page host's stop when the kommune's own site ran", () => {

@@ -107,10 +107,10 @@ describe("verifyOne, a kommune with nothing extracted", () => {
 		expect(lock.units).toEqual([])
 	})
 
-	it("writes the failed lock when an offline run misses a lookup for a kommune with no pages of its own", async () => {
+	it("stops a kommune with no pages of its own as unfinished when an offline run misses a lookup, and writes no lock", async () => {
 		const { s } = emptyRun(true, false)
 		const national = { ...s.input.extraction, scope: "national" as const }
-		const { failure } = await verifyOne({
+		const err: unknown = await verifyOne({
 			kommune: { ...s.input.kommune, pages: [{ url: GONE, from: "sitemap" }] },
 			extraction: { ...s.input.extraction, pages: [] },
 			shared: {
@@ -124,10 +124,46 @@ describe("verifyOne, a kommune with nothing extracted", () => {
 			report: { hosts: [], notFetched: [{ ok: false, url: GONE, reason: "robots" }] },
 			inputs: INPUTS,
 			dryRun: false,
+		}).catch((e: unknown) => e)
+		expect(err).toBeInstanceOf(VerifyError)
+		expect((err as VerifyError).message).toBe(
+			"3405: offline: a lookup for a kommune with no pages of its own is not in the cache: run verify without --offline for it"
+		)
+		expect(existsSync(lockPath(s.dataDir, "3405"))).toBe(false)
+	})
+
+	it("keeps the failed lock when another page host stopped for a transient reason and the own site for a lasting one", async () => {
+		const { s } = emptyRun(true, false)
+		const national = { ...s.input.extraction, scope: "national" as const }
+		const own = new URL(K).host
+		const other = "https://www.eksempel-helse.no/rus/"
+		const { failure } = await verifyOne({
+			kommune: {
+				...s.input.kommune,
+				pages: [
+					{ url: GONE, from: "sitemap" },
+					{ url: other, from: "sitemap" },
+				],
+			},
+			extraction: { ...s.input.extraction, pages: [] },
+			shared: { ...s.input, national },
+			dataDir: s.dataDir,
+			report: {
+				hosts: [
+					{ host: own, requests: 1, delayMs: 1000, stopped: "visitTime" },
+					{ host: "www.eksempel-helse.no", requests: 1, delayMs: 1000, stopped: "timeout" },
+				],
+				notFetched: [
+					{ ok: false, url: GONE, reason: "hostSkipped" },
+					{ ok: false, url: other, reason: "hostSkipped" },
+				],
+			},
+			inputs: INPUTS,
+			dryRun: false,
 		})
-		expect(failure).toEqual({ kind: "robots", reason: "every page refused by robots.txt" })
+		expect(failure?.kind).toBe("timeout")
 		const lock = LockFile.parse(JSON.parse(readFileSync(lockPath(s.dataDir, "3405"), "utf8")))
-		expect(lock.failed?.kind).toBe("robots")
+		expect(lock.failed?.kind).toBe("timeout")
 	})
 
 	it("writes no file in a dry run, settled or not", async () => {

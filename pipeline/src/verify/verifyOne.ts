@@ -28,12 +28,13 @@ export type VerifyShared = Omit<VerifyInput, "kommune" | "extraction" | "curated
 // whose units no national page matches either, gets a failed lock saying why, with no units, and
 // its curated file keeps my answers. A national page (a Nav office) that matches one of its units
 // still gives it a normal lock, but only when the reason is lasting: a transient stop (a timeout, a
-// network or server error) always gets the failed lock, so score refuses the pilot until fetch
-// --resume. An offline run that misses a lookup for such a kommune writes the failed lock too: the
-// run that cached those answers never looked them up. With no pages of its own, the crawl report
-// has to settle every page first: after a fetch stopped with Ctrl+C the kommune is not finished,
-// gets no lock, and score refuses it as never run. A dry run writes no file. failure is set for a
-// kommune that came through with nothing.
+// network or server error) on its own site or any other page host always gets the failed lock, so
+// score refuses the pilot until fetch --resume. An offline run that misses a lookup for such a
+// kommune stops it as unfinished and writes nothing: the run that filled the cache may never have
+// looked those answers up, and a guessed lock could differ from an online one. With no pages of
+// its own, the crawl report has to settle every page first: after a fetch stopped with Ctrl+C the
+// kommune is not finished, gets no lock, and score refuses it as never run. A dry run writes no
+// file. failure is set for a kommune that came through with nothing.
 export async function verifyOne(o: {
 	kommune: KommuneDiscovery
 	extraction: ExtractionFile
@@ -68,7 +69,12 @@ export async function verifyOne(o: {
 	try {
 		verified = await verifyKommune(input)
 	} catch (err) {
-		if (ownEmpty && err instanceof OfflineMissError) return failed()
+		// The miss names a search built from page text, so the message leaves it out.
+		if (ownEmpty && err instanceof OfflineMissError) {
+			throw new VerifyError(
+				`${k.kommune}: offline: a lookup for a kommune with no pages of its own is not in the cache: run verify without --offline for it`
+			)
+		}
 		throw err
 	}
 	if (ownEmpty && verified.lock.units.length === 0) return failed()
