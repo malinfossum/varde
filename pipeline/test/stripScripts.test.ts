@@ -77,4 +77,20 @@ describe("stripScripts", () => {
 		expect(out).not.toContain("data:")
 		expect(load(out)("use").attr("xlink:href")).toBe("#ikon")
 	})
+
+	it("drops an SVG animation that sets a URL attribute, and keeps one that sets anything else", () => {
+		const page = "data:text/html,%3Cscript%3Ego()%3C/script%3E"
+		const out = stripScripts(
+			[
+				"<svg><a>",
+				`<set attributeName="href" to="${page}"></set>`,
+				`<animate attributeName="xlink:href" values="${page}"></animate>`,
+				'<animate attributeName="opacity" from="0" to="1"></animate>',
+				"<text>Les mer</text></a></svg>",
+			].join("")
+		)
+		expect(out).not.toContain("data:")
+		expect(load(out)("animate").length).toBe(1)
+		expect(load(out)("text").text()).toBe("Les mer")
+	})
 })

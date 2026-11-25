@@ -40,6 +40,13 @@ export function stripScripts(html: string): string {
 		if (($(el).attr("http-equiv") ?? "").trim().toLowerCase() === "refresh") $(el).remove()
 	})
 	$(FRAMES).remove()
+	// An SVG animation can set a URL attribute at run time (to, from, values, by), so one that targets
+	// a URL attribute goes whole. It holds no text extraction reads.
+	$("set, animate").each((_, el) => {
+		const target = Object.entries(el.attribs).find(([n]) => n.toLowerCase() === "attributename")
+		const name = (target?.[1] ?? "").trim().toLowerCase()
+		if (URL_ATTRIBUTES.has(name.slice(name.lastIndexOf(":") + 1))) $(el).remove()
+	})
 	$("*").each((_, el) => {
 		if (!("attribs" in el)) return
 		for (const [name, value] of Object.entries(el.attribs)) {
