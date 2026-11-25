@@ -32,11 +32,13 @@ function ownSiteStops(k: KommuneDiscovery, report: CrawlReport | undefined): Hos
 	)
 }
 
-// Why nothing came through for a kommune, from the crawl report. A transient stop comes first,
-// wherever it sits, so score refuses the pilot until fetch --resume: a lasting stop on the own
-// site must not hide a timeout on another page host. Within each class: the own site's stop (its
-// host, then its www twin), then the first stopped host among its pages' hosts and their twins
-// (in the report's host order). Then robots when robots.txt refused every page, else no pages.
+// Why nothing came through for a kommune, from the crawl report. A transient stop comes first, so
+// score refuses the pilot until fetch --resume: a lasting stop on the own site must not hide a
+// timeout on another page host. Another page host's transient stop counts only when it skipped
+// one of this kommune's pages: a shared host can time out on other kommuner's pages alone. Within
+// each class: the own site's stop (its host, then its www twin), then the first stopped host among
+// its pages' hosts and their twins (in the report's host order). Then robots when robots.txt
+// refused every page, else no pages.
 // Hosts are public; a reason never holds a URL.
 export function failedKind(k: KommuneDiscovery, report: CrawlReport | undefined): LockFailure {
 	const hosts = report?.hosts ?? []
@@ -46,12 +48,23 @@ export function failedKind(k: KommuneDiscovery, report: CrawlReport | undefined)
 			return h === undefined ? [] : withTwin(h)
 		})
 	)
-	const lines = [
-		...ownSiteStops(k, report),
-		...hosts.filter((h) => h.stopped !== undefined && pageHosts.has(h.host)),
-	]
+	const skipped = new Set(
+		(report?.notFetched ?? []).filter((n) => n.reason === "hostSkipped").map((n) => n.url)
+	)
+	const skippedHosts = new Set(
+		k.pages.flatMap((p) => {
+			const h = skipped.has(p.url) ? httpsHost(p.url) : undefined
+			return h === undefined ? [] : withTwin(h)
+		})
+	)
+	const transient = (h: HostLine) => h.stopped !== undefined && TRANSIENT_KINDS.includes(h.stopped)
+	const own = ownSiteStops(k, report)
+	const pageLines = hosts.filter((h) => h.stopped !== undefined && pageHosts.has(h.host))
 	const line =
-		lines.find((h) => h.stopped !== undefined && TRANSIENT_KINDS.includes(h.stopped)) ?? lines[0]
+		own.find(transient) ??
+		pageLines.find((h) => transient(h) && skippedHosts.has(h.host)) ??
+		own[0] ??
+		pageLines[0]
 	if (line?.stopped !== undefined) return hostStopped(line.host, line.stopped)
 	const refused = new Set(
 		(report?.notFetched ?? []).filter((n) => n.reason === "robots").map((n) => n.url)

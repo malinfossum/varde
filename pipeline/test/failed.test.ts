@@ -69,11 +69,19 @@ describe("failedKind", () => {
 	})
 
 	it("gives a page host's transient stop over the own site's lasting one, so score refuses until fetch --resume", () => {
-		const r = report({ hosts: [host(OTHER, "serverError"), host(SITE, "visitTime")] })
+		const r = report({
+			hosts: [host(OTHER, "serverError"), host(SITE, "visitTime")],
+			notFetched: [{ ok: false, url: B, reason: "hostSkipped" }],
+		})
 		expect(failedKind(kommune(), r)).toEqual({
 			kind: "serverError",
 			reason: `host stopped: serverError (${OTHER})`,
 		})
+	})
+
+	it("keeps the own site's lasting stop when a shared page host's timeout skipped none of this kommune's pages", () => {
+		const r = report({ hosts: [host(OTHER, "timeout"), host(SITE, "visitTime")] })
+		expect(failedKind(kommune(), r).kind).toBe("visitTime")
 	})
 
 	it("gives a page host's stop when the kommune's own site ran", () => {
