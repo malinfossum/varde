@@ -128,6 +128,36 @@
 			"kind": "sample",
 			"unitId": "org:911665794",
 			"field": "phone"
+		},
+		{
+			"kind": "disagreement",
+			"keyId": 11,
+			"unitId": "org:990229023",
+			"field": "phone"
+		},
+		{
+			"kind": "disagreement",
+			"keyId": 104,
+			"unitId": "org:992972831",
+			"field": "openingHours"
+		},
+		{
+			"kind": "disagreement",
+			"keyId": 104,
+			"unitId": "org:992972831",
+			"field": "phone"
+		},
+		{
+			"kind": "disagreement",
+			"keyId": 108,
+			"unitId": "org:991359869",
+			"field": "phone"
+		},
+		{
+			"kind": "disagreement",
+			"keyId": 302,
+			"unitId": "org:989425226",
+			"field": "phone"
 		}
 	]
 }
