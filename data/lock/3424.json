@@ -1,0 +1,640 @@
+{
+	"kommune": "3424",
+	"inputs": {
+		"extraction": "sha256:debd358d51193424df4f6b473be40c23a53892a76dfb9805d66d214e22b78393",
+		"discover": "sha256:3a739d2c8d34f00d32ff5a55129adaa807e8ef5956f6684460e93191dbb58fea",
+		"national": "sha256:b1bcb011b48ab138a21e5201d5ec2438a79e8ee9386ece7cd4a52e5fba3e5a5c",
+		"curated": "sha256:26bb2cdbbb826febad6a9b7f4d8748679785d1fa054b612b38369ca8d5575260",
+		"nklm": "2026-01-01",
+		"rules": 18
+	},
+	"units": [
+		{
+			"unitId": "org:926062999",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "926062999"
+				},
+				{
+					"kind": "page",
+					"ref": "https://rsf.klubb247.no/"
+				}
+			],
+			"fields": {
+				"phone": {
+					"status": "accepted",
+					"value": "62 46 85 00",
+					"role": "Sentralbord",
+					"origin": "register",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/940028515",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "940028515"
+					},
+					"fetchedAt": "2026-11-18T13:37:09Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://rsf.klubb247.no/",
+					"origin": "unitPage",
+					"sourceUrl": "https://rsf.klubb247.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] har fått ny hjemmeside!"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:37:09Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no known category",
+				"suggestedCategories": [],
+				"providerType": "frivillig"
+			}
+		},
+		{
+			"unitId": "org:979718756",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "979718756"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.fosterhjemsforening.no/"
+				}
+			],
+			"fields": {
+				"phone": {
+					"status": "accepted",
+					"value": "62 46 85 00",
+					"role": "Sentralbord",
+					"origin": "register",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/940028515",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "940028515"
+					},
+					"fetchedAt": "2026-11-18T13:05:17Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"address": {
+					"status": "accepted",
+					"value": "Hårennveien 1142, 2485 RENDALEN",
+					"origin": "register",
+					"addressId": "173165800",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/979718756",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "979718756"
+					},
+					"fetchedAt": "2026-11-18T13:05:17Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.fosterhjemsforening.no/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.fosterhjemsforening.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] for alle fosterhjem, besøkshjem og beredskapshjem"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:05:17Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no known category",
+				"suggestedCategories": [],
+				"providerType": "frivillig"
+			}
+		},
+		{
+			"unitId": "org:984073267",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "984073267"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.njff.no/hedmark/ytrerendal"
+				}
+			],
+			"fields": {
+				"phone": {
+					"status": "accepted",
+					"value": "62 46 85 00",
+					"role": "Sentralbord",
+					"origin": "register",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/940028515",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "940028515"
+					},
+					"fetchedAt": "2026-11-18T13:20:47Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.njff.no/hedmark/ytrerendal",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.njff.no/hedmark/ytrerendal",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn]"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:20:47Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no known category",
+				"suggestedCategories": [],
+				"providerType": "frivillig"
+			}
+		},
+		{
+			"unitId": "org:991924957",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "991924957"
+				},
+				{
+					"kind": "page",
+					"ref": "https://mentalhelse.no/"
+				}
+			],
+			"fields": {
+				"phone": {
+					"status": "accepted",
+					"value": "62 46 85 00",
+					"role": "Sentralbord",
+					"origin": "register",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/940028515",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "940028515"
+					},
+					"fetchedAt": "2026-11-18T13:06:36Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://mentalhelse.no/",
+					"origin": "unitPage",
+					"sourceUrl": "https://mentalhelse.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] som redder liv"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:06:36Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "two or more register units share the page",
+				"suggestedCategories": [],
+				"providerType": "frivillig"
+			}
+		},
+		{
+			"unitId": "org:994068172",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "994068172"
+				},
+				{
+					"kind": "page",
+					"ref": "https://mentalhelse.no/"
+				}
+			],
+			"fields": {
+				"phone": {
+					"status": "accepted",
+					"value": "62 46 85 00",
+					"role": "Sentralbord",
+					"origin": "register",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/940028515",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "940028515"
+					},
+					"fetchedAt": "2026-11-18T13:06:36Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://mentalhelse.no/",
+					"origin": "unitPage",
+					"sourceUrl": "https://mentalhelse.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] som redder liv"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:06:36Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "two or more register units share the page",
+				"suggestedCategories": [],
+				"providerType": "frivillig"
+			}
+		},
+		{
+			"unitId": "org:994263625",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "994263625"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.rendalennaturligvis.no/"
+				}
+			],
+			"fields": {
+				"phone": {
+					"status": "accepted",
+					"value": "62 46 85 00",
+					"role": "Sentralbord",
+					"origin": "register",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/940028515",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "940028515"
+					},
+					"fetchedAt": "2026-11-18T13:37:43Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.rendalennaturligvis.no/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.rendalennaturligvis.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] rike byr på mange hemmeligheter"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:37:43Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no known category",
+				"suggestedCategories": [],
+				"providerType": "frivillig"
+			}
+		}
+	]
+}

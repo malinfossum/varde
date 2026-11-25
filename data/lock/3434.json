@@ -1,0 +1,280 @@
+{
+	"kommune": "3434",
+	"inputs": {
+		"extraction": "sha256:dff84d5ffbeb3f61e825964e4d25b8dd90a286b0e5ffa104c9eb102590406a1d",
+		"discover": "sha256:a1817321431d4974367a4cfca693b32dc9884b91e4cba84773b46de1193c3a36",
+		"national": "sha256:b1bcb011b48ab138a21e5201d5ec2438a79e8ee9386ece7cd4a52e5fba3e5a5c",
+		"curated": "sha256:758303e3d1f15faf306c9d8de664377302a433cd3ca0373f9fefa3aeeee6ac26",
+		"nklm": "2026-01-01",
+		"rules": 18
+	},
+	"units": [
+		{
+			"unitId": "org:897776642",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "897776642"
+				},
+				{
+					"kind": "page",
+					"ref": "https://torjonsson.no/"
+				}
+			],
+			"fields": {
+				"phone": {
+					"status": "accepted",
+					"value": "61 21 73 00",
+					"role": "Sentralbord",
+					"origin": "register",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/959377677",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "959377677"
+					},
+					"fetchedAt": "2026-11-18T13:42:36Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"email": {
+					"status": "dropped",
+					"sourceUrl": "https://torjonsson.no/",
+					"fetchedAt": "2026-11-18T13:42:36Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "drop",
+							"reason": "the email may be a person's own"
+						}
+					],
+					"reason": "safety: the email may be a person's own"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://torjonsson.no/",
+					"origin": "unitPage",
+					"sourceUrl": "https://torjonsson.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn]"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:42:36Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no known category",
+				"suggestedCategories": [],
+				"providerType": "frivillig"
+			}
+		},
+		{
+			"unitId": "org:998333903",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "998333903"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.ghhk.no/"
+				}
+			],
+			"fields": {
+				"phone": {
+					"status": "accepted",
+					"value": "61 21 73 00",
+					"role": "Sentralbord",
+					"origin": "register",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/959377677",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "959377677"
+					},
+					"fetchedAt": "2026-11-18T13:42:23Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"address": {
+					"status": "accepted",
+					"value": "Gamelvegen 7, 2686 LOM",
+					"origin": "register",
+					"addressId": "314460567",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/998333903",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "998333903"
+					},
+					"fetchedAt": "2026-11-18T13:42:23Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.ghhk.no/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.ghhk.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn]"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:42:23Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no known category",
+				"suggestedCategories": [],
+				"providerType": "frivillig"
+			}
+		}
+	]
+}

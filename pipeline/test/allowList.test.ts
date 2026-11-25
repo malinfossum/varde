@@ -1,5 +1,6 @@
 import { describe, expect, it } from "vitest"
 import { AllowList, wwwTwin } from "../src/net/allowList.ts"
+import { isUnsafeHost } from "../src/sources/hosts.ts"
 import { asHttpsUrl, foldNorwegian, httpsHost } from "../src/text/normalise.ts"
 
 describe("AllowList", () => {
@@ -16,7 +17,7 @@ describe("AllowList", () => {
 		expect(list.licence("www.nav.no")).toBe("ownPage")
 		expect(list.licence("dinutvei.no")).toBe("pending")
 		expect(list.licence("frivilligsentral.no")).toBe("pending")
-		expect(list.licence("kirkensbymisjon.no")).toBe("ownPage")
+		expect(list.licence("kirkensbymisjon.no")).toBe("granted")
 		expect(list.has("api.aimcms.no")).toBe(false)
 		// NKLM's file link redirects to www.norceresearch.no; no other subdomain is allowed.
 		expect(list.get("www.norceresearch.no")).toEqual({
@@ -92,6 +93,36 @@ describe("AllowList", () => {
 		expect(list.add("10.0.0.1", "provider", "ownPage")).toBe(false)
 		expect(list.add("www.facebook.com", "provider", "ownPage")).toBe(false)
 		expect(list.add("m.facebook.com", "provider", "ownPage")).toBe(false)
+		expect(list.entries()).toEqual([])
+	})
+
+	it("refuses an unsafe domain for every kind, its www twin and its subdomains", () => {
+		const list = new AllowList([])
+		expect(list.add("www.moderne.no", "provider", "ownPage")).toBe(false)
+		expect(list.add("moderne.no", "kommune", "ownPage")).toBe(false)
+		expect(list.add("shop.climateact.org", "catalogue", "pending")).toBe(false)
+		expect(
+			AllowList.restore([
+				{ host: "www.amaderjalsha.com", kind: "provider", licence: "ownPage" },
+			]).has("www.amaderjalsha.com")
+		).toBe(false)
+		expect(list.entries()).toEqual([])
+	})
+
+	it("refuses one unsafe site on a shared platform and keeps its neighbors", () => {
+		const list = new AllowList([])
+		expect(list.add("hamarjazz.blogspot.com", "provider", "ownPage")).toBe(false)
+		expect(list.add("www.hamarjazz.blogspot.com", "provider", "ownPage")).toBe(false)
+		expect(isUnsafeHost("HamarJazz.blogspot.com.")).toBe(true)
+		expect(list.entries()).toEqual([])
+		expect(list.add("example.blogspot.com", "provider", "ownPage")).toBe(true)
+		expect(isUnsafeHost("nothamarjazz.blogspot.com")).toBe(false)
+	})
+
+	it("refuses the spam domains found by hand in the weak tier", () => {
+		const list = new AllowList([])
+		expect(list.add("www.bylan.net", "provider", "ownPage")).toBe(false)
+		expect(list.add("www.theworlddrum.com", "provider", "ownPage")).toBe(false)
 		expect(list.entries()).toEqual([])
 	})
 })

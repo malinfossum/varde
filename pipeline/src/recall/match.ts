@@ -50,6 +50,21 @@ export function namesMatch(a: string, b: string): boolean {
 	return few.every((w) => many.some((m) => sameWord(w, m)))
 }
 
+// A web address in a heading: a scheme, "www." or a host such as "eksempel.no". A heading that
+// holds one is a news item or a link, never a name.
+const WEB_ADDRESS = /https?:\/\/|www\.|[\p{L}\p{N}-]+\.(?:no|com|org|net|info)(?![\p{L}\p{N}])/iu
+
+// A page heading that is the register's name, not a sentence about the unit (ruled 24.11.2026):
+// every word of the heading is in the name, and it holds no web address. "Eksempel turlag" is
+// "EKSEMPEL TURLAG"; "Velkommen til Eksempel turlag!" and "Eksempel turlag er en forening" are
+// not. One way only, unlike namesMatch, so a short name inside a long headline never passes.
+export function headingIsName(heading: string, name: string): boolean {
+	if (WEB_ADDRESS.test(heading)) return false
+	const wh = nameWords(heading)
+	const wn = nameWords(name)
+	return wh.length > 0 && wh.every((w) => wn.some((m) => sameWord(w, m)))
+}
+
 // Same street and number, and the same postcode. Without a postcode two addresses never match.
 export function sameAddress(a: string, b: string): boolean {
 	const x = splitAddress(a)

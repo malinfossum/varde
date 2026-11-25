@@ -1,7 +1,9 @@
 import { z } from "zod"
 import { fitsNumberPlan } from "../gates/validity.ts"
 import type { Get } from "../net/crawler.ts"
-import { asHttpsUrl, phoneDigits } from "../text/normalise.ts"
+import { isUnsafeHost } from "../sources/hosts.ts"
+import { isCareOfAddress } from "../text/address.ts"
+import { asHttpsUrl, httpsHost, phoneDigits } from "../text/normalise.ts"
 import { isMobileDigits } from "../text/phone.ts"
 import { readJson } from "./json.ts"
 
@@ -58,12 +60,16 @@ function formatAddress(a: z.infer<typeof Address> | undefined): string | undefin
 	const place = [a.postnummer, a.poststed]
 		.filter((p): p is string => p !== undefined && p.trim() !== "")
 		.join(" ")
+	// A unit registered in someone's care has no address of its own to show.
+	if (street.some(isCareOfAddress)) return undefined
 	const text = [...street, place].filter((part) => part !== "").join(", ")
 	return text === "" ? undefined : text
 }
 
 // Person data stops here. A sole proprietorship (ENK) is a person, so it is dropped before
 // anything is stored, and only counted. Closed and malformed units are dropped the same way.
+// An address with a care mark ("c/o", "v/", "co", "att", see isCareOfAddress) names a person, so
+// formatAddress gives the unit none.
 export function parseBrregPage(
 	json: unknown,
 	register: BrregRegister
@@ -96,7 +102,9 @@ export function parseBrregPage(
 		if (address !== undefined) unit.address = address
 		if (where?.kommunenummer !== undefined) unit.kommune = where.kommunenummer
 		const website = u.hjemmeside === undefined ? undefined : asHttpsUrl(u.hjemmeside)
-		if (website !== undefined) unit.website = website
+		// A unit whose registered site is on the unsafe list keeps its other fields but no website.
+		if (website !== undefined && !isUnsafeHost(httpsHost(website) ?? website))
+			unit.website = website
 		if (u.overordnetEnhet !== undefined) unit.parent = u.overordnetEnhet
 		const phone = u.telefon?.trim()
 		if (u.organisasjonsform.kode === "KOMM" && phone !== undefined) {

@@ -19,7 +19,7 @@ export type RecallResult = {
 	notes: string[]
 }
 
-const STOP_TEXT: Readonly<Record<HostStop, string>> = {
+export const STOP_TEXT: Readonly<Record<HostStop, string>> = {
 	visitTime: "outside its Visit-time window",
 	crawlDelayTooLong: "its Crawl-delay is over a minute",
 	retryAfterTooLong: "it asked to wait more than ten minutes",
@@ -150,11 +150,16 @@ export function recall(input: {
 }
 
 // Text from the key goes into a public PR body: no markup, no HTML, no mention can ping anyone.
+// GitHub's markdown API still links "&#64;" as a mention and an email, and in a table cell it
+// links "@<!-- -->name" as a mention too. An empty span after each @ splits the token in running
+// text and in a cell (it comes after the escapes, so its < stays markup; cellText escapes nothing
+// after this). A line break (\n, \r\n or a lone \r) and the space after it fold into one space: a
+// single quantifier, linear time.
 export function inert(text: string): string {
 	return text
 		.replace(/[\\`*_[\]<>|#]/g, (ch) => `\\${ch}`)
-		.replace(/@/g, "&#64;")
-		.replace(/\s*\n\s*/g, " ")
+		.replace(/@/g, "@<span></span>")
+		.replace(/[\r\n]\s*/g, " ")
 }
 
 const dotted = (iso: string) => `${iso.slice(8, 10)}.${iso.slice(5, 7)}.${iso.slice(0, 4)}`

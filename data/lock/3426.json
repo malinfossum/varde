@@ -1,0 +1,387 @@
+{
+	"kommune": "3426",
+	"inputs": {
+		"extraction": "sha256:31ba058a7b73b354cae56f1aa396eaf814f348470b0f8a7f8ccab586c7d1a26d",
+		"discover": "sha256:550516f566f226a3701e2819e89992a65f8c5f9574356dfff269290e6160f3b3",
+		"national": "sha256:b1bcb011b48ab138a21e5201d5ec2438a79e8ee9386ece7cd4a52e5fba3e5a5c",
+		"curated": "sha256:3d33cb9c882375745629132b6f0a12c33ca53b9543c896c15523f043383af215",
+		"nklm": "2026-01-01",
+		"rules": 18
+	},
+	"units": [
+		{
+			"unitId": "org:912602559",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "912602559"
+				},
+				{
+					"kind": "page",
+					"ref": "https://sanitetskvinnene.no/"
+				}
+			],
+			"fields": {
+				"phone": {
+					"status": "accepted",
+					"value": "62 49 65 00",
+					"role": "Sentralbord",
+					"origin": "register",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/940192404",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "940192404"
+					},
+					"fetchedAt": "2026-11-18T13:24:05Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://sanitetskvinnene.no/",
+					"origin": "unitPage",
+					"sourceUrl": "https://sanitetskvinnene.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn]"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:24:05Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"lowThreshold": {
+					"status": "review",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://sanitetskvinnene.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] er et lavterskel samtaletilbud for pårørende i alle aldersgrupper.",
+							"[navn] tilbyr gratis aktiviteter og trygge møteplasser."
+						]
+					},
+					"fetchedAt": "2026-11-18T13:24:05Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "the referral quotes disagree or the negation is unclear"
+						}
+					],
+					"reason": "safety: the referral quotes disagree or the negation is unclear"
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no known category",
+				"suggestedCategories": [],
+				"providerType": "frivillig"
+			}
+		},
+		{
+			"unitId": "org:915477135",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "915477135"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.njff.no/hedmark/tolga"
+				}
+			],
+			"fields": {
+				"phone": {
+					"status": "accepted",
+					"value": "62 49 65 00",
+					"role": "Sentralbord",
+					"origin": "register",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/940192404",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "940192404"
+					},
+					"fetchedAt": "2026-11-18T13:38:29Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"address": {
+					"status": "accepted",
+					"value": "Øversjødalsveien 886, 2540 TOLGA",
+					"origin": "register",
+					"addressId": "173762541",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/915477135",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "915477135"
+					},
+					"fetchedAt": "2026-11-18T13:38:29Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.njff.no/hedmark/tolga",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.njff.no/hedmark/tolga",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn]"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:38:29Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no known category",
+				"suggestedCategories": [],
+				"providerType": "frivillig"
+			}
+		},
+		{
+			"unitId": "org:994613944",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "994613944"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.dnt.no/dnt-der-du-er/dnt-nord-osterdal/"
+				}
+			],
+			"fields": {
+				"phone": {
+					"status": "accepted",
+					"value": "62 49 65 00",
+					"role": "Sentralbord",
+					"origin": "register",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/940192404",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "940192404"
+					},
+					"fetchedAt": "2026-11-18T13:11:59Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.dnt.no/dnt-der-du-er/dnt-nord-osterdal/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.dnt.no/dnt-der-du-er/dnt-nord-osterdal/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"DNT Nord-Østerdal"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:11:59Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no known category",
+				"suggestedCategories": [],
+				"providerType": "frivillig"
+			}
+		}
+	]
+}

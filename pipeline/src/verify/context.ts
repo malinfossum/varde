@@ -1,10 +1,12 @@
 import { readUnitPage } from "../extract/page.ts"
 import type { AddressHit, Candidate, GateContext, UnitFacts } from "../gates/types.ts"
+import type { AddressCache } from "../io/addressCache.ts"
 import type { ManifestEntry } from "../io/pageCache.ts"
 import type { AllowList } from "../net/allowList.ts"
 import type { Get } from "../net/crawler.ts"
 import { findAddress } from "../registers/kartverket.ts"
 import { REGISTER_SOURCES } from "../sources/registers.ts"
+import { placePart } from "../text/address.ts"
 import { normaliseUrl } from "../text/normalise.ts"
 
 export type Lookups = Omit<GateContext, "unit" | "peers">
@@ -29,7 +31,8 @@ const hostOf = (url: string) => {
 // Every lookup the gates need that does not depend on the unit. Built once per kommune from the
 // cache: robots.txt was checked when the crawler fetched each page, so a URL the manifest holds
 // passed it; the host of a register that serves no pages is a documented open API. Anything else
-// is refused. A URL I typed in review gets the status verify asked the crawler for (checkedUrls).
+// is refused. A URL I typed in review gets the status verify asked the crawler for (checkedUrls)
+// when verify runs online. Offline, checkedUrls is empty, so such a URL has no status.
 export function buildLookups(input: {
 	manifest: readonly ManifestEntry[]
 	readHtml: (entry: ManifestEntry) => string | undefined
@@ -82,21 +85,28 @@ export function contextFor(
 	return { ...lookups, unit, peers }
 }
 
-// Each distinct address once, through Kartverket, before any gate runs: the gates are
-// synchronous, the address API is not.
+// Each distinct address once, through Kartverket and its cache, before any gate runs: the gates
+// are synchronous, the address API is not. One at a time: the crawler sends Kartverket one
+// request at a time anyway, and this way a second spelling of one search ("2999 Eksempelby" and
+// "2999 EKSEMPELBY") finds the answer the first one cached.
 export async function resolveAddresses(
 	get: Get,
 	addresses: Iterable<string>,
-	kommune: string
+	kommune: string,
+	cache?: AddressCache
 ): Promise<Map<string, AddressHit | undefined>> {
-	const distinct = [...new Set(addresses)]
-	const hits = await Promise.all(distinct.map((a) => findAddress(get, a, kommune)))
-	return new Map(distinct.map((a, i) => [a, hits[i]]))
+	const found = new Map<string, AddressHit | undefined>()
+	for (const a of addresses) {
+		if (!found.has(a)) found.set(a, await findAddress(get, a, kommune, cache))
+	}
+	return found
 }
 
 // The status of each website or chat URL I typed in review, asked once through the crawler, so
 // its allow-list, robots and pace apply. A URL the crawler refuses has no 200, so the validity gate
 // sends it to review, and my decision settles that review. Review showed me the reason first.
+// Online only: offline verify never calls this, so a URL the manifest lacks has no status and gets
+// the same review.
 export async function resolveUrls(
 	get: Get,
 	urls: Iterable<string>
@@ -108,9 +118,15 @@ export async function resolveUrls(
 	return new Map(keys.map((k, i) => [k, answers[i]?.status]))
 }
 
-// The value verify stores: Kartverket's own street text, then the page's postcode and place.
-export function kartverketForm(value: string, hit: AddressHit): string {
-	if (hit.text === undefined) return value
-	const comma = value.indexOf(",")
-	return comma < 0 ? hit.text : `${hit.text}${value.slice(comma)}`
+// The value verify stores: Kartverket's street text, then the page's postcode and poststed when
+// they are Kartverket's own (placePart). Any other place part sends the field to review, and the
+// value holds Kartverket's street text alone: page text Kartverket did not confirm (a name, a
+// label, a floor line) never stands in a stored value, so redaction also takes a name out of the
+// quote (inValue in gates/run.ts spares only the value's own words).
+export function kartverketForm(value: string, hit: AddressHit): { value: string; review?: string } {
+	if (hit.text === undefined) return { value }
+	const place = placePart(value, hit.postcode, hit.poststed)
+	if (place === undefined) return { value: hit.text }
+	if ("review" in place) return { value: hit.text, review: place.review }
+	return { value: `${hit.text}${place.place}` }
 }

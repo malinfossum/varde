@@ -1,0 +1,539 @@
+{
+	"kommune": "3440",
+	"inputs": {
+		"extraction": "sha256:8f620e4067945376c79152d51dac3babf318168134a5a732bf7092898f5d0046",
+		"discover": "sha256:05d023d519b82f09ef1d30b3f614d29776017e4a94b671585719e214932a6e7a",
+		"national": "sha256:b1bcb011b48ab138a21e5201d5ec2438a79e8ee9386ece7cd4a52e5fba3e5a5c",
+		"curated": "sha256:06e7e9b446ea93869685d40990d7a9fa401d4c9cbd0622394a2bee85c0abfc81",
+		"nklm": "2026-01-01",
+		"rules": 18
+	},
+	"units": [
+		{
+			"unitId": "org:918800093",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "918800093"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.wildx.no/"
+				}
+			],
+			"fields": {
+				"phone": {
+					"status": "accepted",
+					"value": "61 26 81 00",
+					"role": "Sentralbord",
+					"origin": "register",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/961381185",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "961381185"
+					},
+					"fetchedAt": "2026-11-18T13:27:31Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.wildx.no/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.wildx.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] med på et vakkert eventyr"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:27:31Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no known category",
+				"suggestedCategories": [],
+				"providerType": "frivillig"
+			}
+		},
+		{
+			"unitId": "org:994407260",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "994407260"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.lions.no/"
+				}
+			],
+			"fields": {
+				"phone": {
+					"status": "accepted",
+					"value": "61 26 81 00",
+					"role": "Sentralbord",
+					"origin": "register",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/961381185",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "961381185"
+					},
+					"fetchedAt": "2026-11-18T13:06:25Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"email": {
+					"status": "accepted",
+					"value": "post@lions.no",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.lions.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"post@lions.no"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:06:25Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.lions.no/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.lions.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] klubb https://www.lions.no/bunnlenker/[navn]-klubb/"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:06:25Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"lowThreshold": {
+					"status": "accepted",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://www.lions.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] 100,00 kr"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:06:25Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true,
+							"reason": "the service itself costs money"
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no known category",
+				"suggestedCategories": [],
+				"providerType": "frivillig"
+			}
+		},
+		{
+			"unitId": "org:994672819",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "994672819"
+				},
+				{
+					"kind": "nav",
+					"ref": "0521"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.nav.no/kontor/nav-oyer"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Nav Øyer",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.nav.no/kontor/nav-oyer",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Nav Øyer"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:33:19Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "accepted",
+					"value": "61 26 81 00",
+					"role": "Sentralbord",
+					"origin": "register",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/961381185",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "961381185"
+					},
+					"fetchedAt": "2026-11-18T13:33:19Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"address": {
+					"status": "accepted",
+					"value": "Kongsvegen 1553, 2635 Tretten",
+					"origin": "register",
+					"addressId": "332193321",
+					"sourceUrl": "https://www.nav.no/kontor/nav-oyer",
+					"evidence": {
+						"kind": "register",
+						"register": "nav",
+						"recordId": "0521"
+					},
+					"fetchedAt": "2026-11-18T13:33:19Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register nav (ownPage)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register nav"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "2 sources agree"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.nav.no/kontor/nav-oyer",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.nav.no/kontor/nav-oyer",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Nav Øyer"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:33:19Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"openingHours": {
+					"status": "review",
+					"value": "Mandag kl. 12:00–14:00",
+					"origin": "register",
+					"sourceUrl": "https://www.nav.no/kontor/nav-oyer",
+					"evidence": {
+						"kind": "register",
+						"register": "nav",
+						"recordId": "0521"
+					},
+					"fetchedAt": "2026-11-18T13:33:19Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register nav (ownPage)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register nav"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "Nav lists a note on the hours"
+				},
+				"lowThreshold": {
+					"status": "accepted",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://www.nav.no/kontor/nav-oyer",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] finner informasjon om [navn] under [navn] http://www.nav.no/sosialhjelp/innsyn/utbetaling eller i vedtaksbrevet."
+						]
+					},
+					"fetchedAt": "2026-11-18T13:33:19Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true,
+							"reason": "needs a vedtak or a referral"
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no known category",
+				"suggestedCategories": [],
+				"providerType": "offentlig"
+			}
+		}
+	]
+}

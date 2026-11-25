@@ -1,0 +1,1009 @@
+{
+	"kommune": "3435",
+	"inputs": {
+		"extraction": "sha256:c01f17733b08cbcae54f6ede4d69f6d78536e88196de3927f273ce40ba88fc38",
+		"discover": "sha256:a89dc5ecf56b4a29b089986bbaa9afc30ac8b1a7f5995646f63f2db44b67c5e5",
+		"national": "sha256:b1bcb011b48ab138a21e5201d5ec2438a79e8ee9386ece7cd4a52e5fba3e5a5c",
+		"curated": "sha256:c6333f8532855ba7be66e1755ad5fe921d4ec10cbdb568040b30ce943a5159d4",
+		"nklm": "2026-01-01",
+		"rules": 18
+	},
+	"units": [
+		{
+			"unitId": "org:875334832",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "875334832"
+				},
+				{
+					"kind": "page",
+					"ref": "https://norges-linforening.no/"
+				}
+			],
+			"fields": {
+				"phone": {
+					"status": "accepted",
+					"value": "61 29 36 00",
+					"role": "Sentralbord",
+					"origin": "register",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/939607706",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "939607706"
+					},
+					"fetchedAt": "2026-11-18T13:43:21Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://norges-linforening.no/",
+					"origin": "unitPage",
+					"sourceUrl": "https://norges-linforening.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] på [navn] på Hamar. KL18-21. 19.11.2026 https://norges-linforening.no/2026/[navn]-pa-[navn]-pa-hamar-kl18-21-19-11-2026/"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:43:21Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no known category",
+				"suggestedCategories": [],
+				"providerType": "frivillig"
+			}
+		},
+		{
+			"unitId": "org:913320654",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "913320654"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.traktorrock.no/"
+				}
+			],
+			"fields": {
+				"phone": {
+					"status": "accepted",
+					"value": "61 29 36 00",
+					"role": "Sentralbord",
+					"origin": "register",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/939607706",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "939607706"
+					},
+					"fetchedAt": "2026-11-18T13:42:54Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"address": {
+					"status": "accepted",
+					"value": "Industrivegen 36, 2680 VÅGÅ",
+					"origin": "register",
+					"addressId": "52895602",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/913320654",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "913320654"
+					},
+					"fetchedAt": "2026-11-18T13:42:54Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.traktorrock.no/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.traktorrock.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] direktesending frå Traktorrock med"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:42:54Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no known category",
+				"suggestedCategories": [],
+				"providerType": "frivillig"
+			}
+		},
+		{
+			"unitId": "org:968678086",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "968678086"
+				},
+				{
+					"kind": "page",
+					"ref": "https://kulturarv.no/"
+				}
+			],
+			"fields": {
+				"phone": {
+					"status": "accepted",
+					"value": "61 29 36 00",
+					"role": "Sentralbord",
+					"origin": "register",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/939607706",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "939607706"
+					},
+					"fetchedAt": "2026-11-18T13:43:03Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"address": {
+					"status": "accepted",
+					"value": "Edvard Storms veg 26, 2680 VÅGÅ",
+					"origin": "register",
+					"addressId": "52893484",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/968678086",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "968678086"
+					},
+					"fetchedAt": "2026-11-18T13:43:03Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://kulturarv.no/",
+					"origin": "unitPage",
+					"sourceUrl": "https://kulturarv.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] kulturarv"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:43:03Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no known category",
+				"suggestedCategories": [],
+				"providerType": "frivillig"
+			}
+		},
+		{
+			"unitId": "org:990229244",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "990229244"
+				},
+				{
+					"kind": "nav",
+					"ref": "0515"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.nav.no/kontor/nav-vaga"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Nav Vågå",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.nav.no/kontor/nav-vaga",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Nav Vågå"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:39:00Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "accepted",
+					"value": "61 29 36 00",
+					"role": "Sentralbord",
+					"origin": "register",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/939607706",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "939607706"
+					},
+					"fetchedAt": "2026-11-18T13:39:00Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"address": {
+					"status": "accepted",
+					"value": "Edvard Storms veg 2, 2680 Vågå",
+					"origin": "register",
+					"addressId": "52893470",
+					"sourceUrl": "https://www.nav.no/kontor/nav-vaga",
+					"evidence": {
+						"kind": "register",
+						"register": "nav",
+						"recordId": "0515"
+					},
+					"fetchedAt": "2026-11-18T13:39:00Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register nav (ownPage)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register nav"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "2 sources agree"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.nav.no/kontor/nav-vaga",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.nav.no/kontor/nav-vaga",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Nav Vågå"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:39:00Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"lowThreshold": {
+					"status": "accepted",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://www.nav.no/kontor/nav-vaga",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] finn informasjon om [navn] under [navn] http://www.nav.no/sosialhjelp/innsyn/utbetaling eller i vedtaksbrevet."
+						]
+					},
+					"fetchedAt": "2026-11-18T13:39:00Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true,
+							"reason": "needs a vedtak or a referral"
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no known category",
+				"suggestedCategories": [],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "org:993956031",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "993956031"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.njff.no/oppland/vaga"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Vågå JFF",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.njff.no/oppland/vaga",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Vågå JFF"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:21:10Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "accepted",
+					"value": "61 29 36 00",
+					"role": "Sentralbord",
+					"origin": "register",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/939607706",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "939607706"
+					},
+					"fetchedAt": "2026-11-18T13:21:10Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.njff.no/oppland/vaga",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.njff.no/oppland/vaga",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Vågå JFF"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:21:10Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no known category",
+				"suggestedCategories": [],
+				"providerType": "frivillig"
+			}
+		},
+		{
+			"unitId": "org:994869043",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "994869043"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.vtk.no/"
+				}
+			],
+			"fields": {
+				"phone": {
+					"status": "accepted",
+					"value": "61 29 36 00",
+					"role": "Sentralbord",
+					"origin": "register",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/939607706",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "939607706"
+					},
+					"fetchedAt": "2026-11-18T13:43:14Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.vtk.no/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.vtk.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] - [navn] lokale kraftleverandør!"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:43:14Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"lowThreshold": {
+					"status": "review",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://www.vtk.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] gratis [navn] og ein av dei rimlegaste kraftprisane i [navn] er vi eit godt alternativ for deg."
+						]
+					},
+					"fetchedAt": "2026-11-18T13:43:14Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "no quote on referral"
+						}
+					],
+					"reason": "safety: no quote on referral"
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no known category",
+				"suggestedCategories": [],
+				"providerType": "frivillig"
+			}
+		},
+		{
+			"unitId": "org:996350878",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "996350878"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.jfehk.no/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Jotunfjell-Fjordane Elghundklubb",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.jfehk.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Jotunfjell-Fjordane Elghundklubb"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:42:42Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "accepted",
+					"value": "61 29 36 00",
+					"role": "Sentralbord",
+					"origin": "register",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/939607706",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "939607706"
+					},
+					"fetchedAt": "2026-11-18T13:42:42Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.jfehk.no/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.jfehk.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Jotunfjell-Fjordane Elghundklubb"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:42:42Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no known category",
+				"suggestedCategories": [],
+				"providerType": "frivillig"
+			}
+		}
+	]
+}

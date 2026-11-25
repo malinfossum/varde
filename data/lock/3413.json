@@ -1,0 +1,6528 @@
+{
+	"kommune": "3413",
+	"inputs": {
+		"extraction": "sha256:7bd13bb1446ba2f36a1a346ac895d43be2391ecff019b5717cedb12c725a67ef",
+		"discover": "sha256:212e0aa6b76d5d373194842b7b81ffb4a46bfdd274b2d6ad4753701dc8098f26",
+		"national": "sha256:b1bcb011b48ab138a21e5201d5ec2438a79e8ee9386ece7cd4a52e5fba3e5a5c",
+		"curated": "sha256:993af58f94cd41efba62366330f3272332cd5aac41734a7a76c4e33417f9301d",
+		"nklm": "2026-01-01",
+		"rules": 18
+	},
+	"units": [
+		{
+			"unitId": "adr:34046192:stange-kulturskole",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.stange.kommune.no/kultur-og-frivillighet/kulturskolen/om-kulturskolen/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Stange kulturskole",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.stange.kommune.no/kultur-og-frivillighet/kulturskolen/om-kulturskolen/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Stange kulturskole"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:54:05Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "review",
+					"value": "90898140",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.stange.kommune.no/kultur-og-frivillighet/kulturskolen/om-kulturskolen/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"90898140"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:54:05Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "a mobile on the unit page needs its role label"
+						}
+					],
+					"reason": "safety: a mobile on the unit page needs its role label; a number next to a possible name, with no role word"
+				},
+				"address": {
+					"status": "dropped",
+					"sourceUrl": "https://www.stange.kommune.no/kultur-og-frivillighet/kulturskolen/om-kulturskolen/",
+					"fetchedAt": "2026-11-18T13:54:05Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": false,
+							"onFail": "drop",
+							"reason": "no quote holds the value"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "grounding: no quote holds the value"
+				},
+				"email": {
+					"status": "dropped",
+					"sourceUrl": "https://www.stange.kommune.no/kultur-og-frivillighet/kulturskolen/om-kulturskolen/",
+					"fetchedAt": "2026-11-18T13:54:05Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": false,
+							"onFail": "review",
+							"reason": "1 other source(s) disagree"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "drop",
+							"reason": "the email may be a person's own"
+						}
+					],
+					"reason": "safety: the email may be a person's own"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.stange.kommune.no/kultur-og-frivillighet/kulturskolen/om-kulturskolen/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.stange.kommune.no/kultur-og-frivillighet/kulturskolen/om-kulturskolen/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Stange kulturskole"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:54:05Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "adr:34046194:stange-svommehall",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.stange.kommune.no/kultur-og-frivillighet/idrett-og-friluftsliv/idrettsanlegg/stange-svommehall/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Stange svømmehall",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.stange.kommune.no/kultur-og-frivillighet/idrett-og-friluftsliv/idrettsanlegg/stange-svommehall/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Stange svømmehall"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:53:11Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "accepted",
+					"value": "62 56 20 00",
+					"role": "Sentralbord",
+					"origin": "register",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/970169717",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "970169717"
+					},
+					"fetchedAt": "2026-11-18T13:53:11Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"address": {
+					"status": "dropped",
+					"sourceUrl": "https://www.stange.kommune.no/kultur-og-frivillighet/idrett-og-friluftsliv/idrettsanlegg/stange-svommehall/",
+					"fetchedAt": "2026-11-18T13:53:11Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": false,
+							"onFail": "drop",
+							"reason": "no quote holds the value"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "grounding: no quote holds the value"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.stange.kommune.no/kultur-og-frivillighet/idrett-og-friluftsliv/idrettsanlegg/stange-svommehall/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.stange.kommune.no/kultur-og-frivillighet/idrett-og-friluftsliv/idrettsanlegg/stange-svommehall/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Stange svømmehall"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:53:11Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "adr:34047126:integreringstjenesten",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.stange.kommune.no/sosiale-tjenester/introduksjonstilbud-for-flyktninger/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Integreringstjenesten",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.stange.kommune.no/sosiale-tjenester/introduksjonstilbud-for-flyktninger/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Integreringstjenesten"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:59:02Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "review",
+					"value": "48957124",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.stange.kommune.no/sosiale-tjenester/introduksjonstilbud-for-flyktninger/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"48957124"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:59:02Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": false,
+							"onFail": "review",
+							"reason": "1 other source(s) disagree"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "a mobile on the unit page needs its role label"
+						}
+					],
+					"reason": "agreement: 1 other source(s) disagree; safety: a mobile on the unit page needs its role label; a number next to a possible name, with no role word"
+				},
+				"address": {
+					"status": "dropped",
+					"sourceUrl": "https://www.stange.kommune.no/sosiale-tjenester/introduksjonstilbud-for-flyktninger/",
+					"fetchedAt": "2026-11-18T13:59:02Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": false,
+							"onFail": "drop",
+							"reason": "no quote holds the value"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "grounding: no quote holds the value"
+				},
+				"email": {
+					"status": "dropped",
+					"sourceUrl": "https://www.stange.kommune.no/sosiale-tjenester/introduksjonstilbud-for-flyktninger/",
+					"fetchedAt": "2026-11-18T13:59:02Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": false,
+							"onFail": "review",
+							"reason": "5 other source(s) disagree"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "drop",
+							"reason": "the email may be a person's own"
+						}
+					],
+					"reason": "safety: the email may be a person's own"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.stange.kommune.no/sosiale-tjenester/introduksjonstilbud-for-flyktninger/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.stange.kommune.no/sosiale-tjenester/introduksjonstilbud-for-flyktninger/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn]"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:59:02Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "adr:34047130:barn-som-parorende",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.stange.kommune.no/helse-og-mestring/barn-unge-og-familie/helsestasjon/barn-og-unge-med-funksjonsnedsettelse-og-eller-alvorlig-sykdom/barn-som-parorende/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Barn som pårørende",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.stange.kommune.no/helse-og-mestring/barn-unge-og-familie/helsestasjon/barn-og-unge-med-funksjonsnedsettelse-og-eller-alvorlig-sykdom/barn-som-parorende/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Barn som pårørende"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:34:20Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "accepted",
+					"value": "62 56 20 00",
+					"role": "Sentralbord",
+					"origin": "register",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/970169717",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "970169717"
+					},
+					"fetchedAt": "2026-11-18T13:34:20Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"address": {
+					"status": "dropped",
+					"sourceUrl": "https://www.stange.kommune.no/helse-og-mestring/barn-unge-og-familie/helsestasjon/barn-og-unge-med-funksjonsnedsettelse-og-eller-alvorlig-sykdom/barn-som-parorende/",
+					"fetchedAt": "2026-11-18T13:34:20Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": false,
+							"onFail": "drop",
+							"reason": "no quote holds the value"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "grounding: no quote holds the value"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.stange.kommune.no/helse-og-mestring/barn-unge-og-familie/helsestasjon/barn-og-unge-med-funksjonsnedsettelse-og-eller-alvorlig-sykdom/barn-som-parorende/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.stange.kommune.no/helse-og-mestring/barn-unge-og-familie/helsestasjon/barn-og-unge-med-funksjonsnedsettelse-og-eller-alvorlig-sykdom/barn-som-parorende/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Barn som pårørende"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:34:20Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "adr:34047130:barnepalliasjon",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.stange.kommune.no/helse-og-mestring/barn-unge-og-familie/helsestasjon/barn-og-unge-med-funksjonsnedsettelse-og-eller-alvorlig-sykdom/barn-med-alvorlig-sykdom-barnepalliasjon/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Barnepalliasjon",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.stange.kommune.no/helse-og-mestring/barn-unge-og-familie/helsestasjon/barn-og-unge-med-funksjonsnedsettelse-og-eller-alvorlig-sykdom/barn-med-alvorlig-sykdom-barnepalliasjon/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Barnepalliasjon"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:34:15Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "review",
+					"value": "97477904",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.stange.kommune.no/helse-og-mestring/barn-unge-og-familie/helsestasjon/barn-og-unge-med-funksjonsnedsettelse-og-eller-alvorlig-sykdom/barn-med-alvorlig-sykdom-barnepalliasjon/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"97477904"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:34:15Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": false,
+							"onFail": "review",
+							"reason": "8 other source(s) disagree"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "a mobile on the unit page needs its role label"
+						}
+					],
+					"reason": "agreement: 8 other source(s) disagree; safety: a mobile on the unit page needs its role label; a number next to a possible name, with no role word"
+				},
+				"address": {
+					"status": "dropped",
+					"sourceUrl": "https://www.stange.kommune.no/helse-og-mestring/barn-unge-og-familie/helsestasjon/barn-og-unge-med-funksjonsnedsettelse-og-eller-alvorlig-sykdom/barn-med-alvorlig-sykdom-barnepalliasjon/",
+					"fetchedAt": "2026-11-18T13:34:15Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": false,
+							"onFail": "drop",
+							"reason": "no quote holds the value"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "grounding: no quote holds the value"
+				},
+				"email": {
+					"status": "dropped",
+					"sourceUrl": "https://www.stange.kommune.no/helse-og-mestring/barn-unge-og-familie/helsestasjon/barn-og-unge-med-funksjonsnedsettelse-og-eller-alvorlig-sykdom/barn-med-alvorlig-sykdom-barnepalliasjon/",
+					"fetchedAt": "2026-11-18T13:34:15Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "drop",
+							"reason": "the email may be a person's own"
+						}
+					],
+					"reason": "safety: the email may be a person's own"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.stange.kommune.no/helse-og-mestring/barn-unge-og-familie/helsestasjon/barn-og-unge-med-funksjonsnedsettelse-og-eller-alvorlig-sykdom/barn-med-alvorlig-sykdom-barnepalliasjon/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.stange.kommune.no/helse-og-mestring/barn-unge-og-familie/helsestasjon/barn-og-unge-med-funksjonsnedsettelse-og-eller-alvorlig-sykdom/barn-med-alvorlig-sykdom-barnepalliasjon/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Barnepalliasjon"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:34:15Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "adr:34047130:bostotte",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.stange.kommune.no/sosiale-tjenester/bolig/bostotte/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Bostøtte",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.stange.kommune.no/sosiale-tjenester/bolig/bostotte/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Bostøtte"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:56:26Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "accepted",
+					"value": "62 56 20 00",
+					"role": "Sentralbord",
+					"origin": "register",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/970169717",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "970169717"
+					},
+					"fetchedAt": "2026-11-18T13:56:26Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"address": {
+					"status": "dropped",
+					"sourceUrl": "https://www.stange.kommune.no/sosiale-tjenester/bolig/bostotte/",
+					"fetchedAt": "2026-11-18T13:56:26Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": false,
+							"onFail": "drop",
+							"reason": "no quote holds the value"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "grounding: no quote holds the value"
+				},
+				"email": {
+					"status": "accepted",
+					"value": "post@stange.kommune.no",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.stange.kommune.no/sosiale-tjenester/bolig/bostotte/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] e-post post@stange.kommune.no"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:56:26Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.stange.kommune.no/sosiale-tjenester/bolig/bostotte/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.stange.kommune.no/sosiale-tjenester/bolig/bostotte/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Bostøtte"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:56:26Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"lowThreshold": {
+					"status": "accepted",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://www.stange.kommune.no/sosiale-tjenester/bolig/bostotte/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] på vedtak om bostøtte https://www.stange.kommune.no/sosiale-tjenester/bolig/bostotte/#newtext-h2-1-18377",
+							"[navn] fatter vedtak, men det er kommunen som behandler søknaden og har all kontakt med deg som søker.",
+							"[navn] alltid at det er brukt riktige opplysninger i vedtaket du får.",
+							"[navn] på vedtak om bostøtte",
+							"[navn] du mener noe er feil i vedtaket, kan du [navn] https://www.[navn].no/person/bostotte/[navn]/?redirect=/bostotte/slik-klager-du-pa-bostotte/innen 3 uker etter du mottok vedtaket."
+						]
+					},
+					"fetchedAt": "2026-11-18T13:56:26Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true,
+							"reason": "needs a vedtak or a referral"
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "adr:34047130:helse-og-omsorgstjenester-til-barn-og-unge",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.stange.kommune.no/helse-og-mestring/barn-unge-og-familie/helsestasjon/barn-og-unge-med-funksjonsnedsettelse-og-eller-alvorlig-sykdom/tjenestetilbudet/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Helse- og omsorgstjenester til barn og unge",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.stange.kommune.no/helse-og-mestring/barn-unge-og-familie/helsestasjon/barn-og-unge-med-funksjonsnedsettelse-og-eller-alvorlig-sykdom/tjenestetilbudet/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Helse- og omsorgstjenester til barn og unge"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:34:26Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "review",
+					"value": "97477904",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.stange.kommune.no/helse-og-mestring/barn-unge-og-familie/helsestasjon/barn-og-unge-med-funksjonsnedsettelse-og-eller-alvorlig-sykdom/tjenestetilbudet/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"97477904"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:34:26Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": false,
+							"onFail": "review",
+							"reason": "1 other source(s) disagree"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "a mobile on the unit page needs its role label"
+						}
+					],
+					"reason": "agreement: 1 other source(s) disagree; safety: a mobile on the unit page needs its role label; a number next to a possible name, with no role word"
+				},
+				"address": {
+					"status": "dropped",
+					"sourceUrl": "https://www.stange.kommune.no/helse-og-mestring/barn-unge-og-familie/helsestasjon/barn-og-unge-med-funksjonsnedsettelse-og-eller-alvorlig-sykdom/tjenestetilbudet/",
+					"fetchedAt": "2026-11-18T13:34:26Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": false,
+							"onFail": "drop",
+							"reason": "no quote holds the value"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "grounding: no quote holds the value"
+				},
+				"email": {
+					"status": "dropped",
+					"sourceUrl": "https://www.stange.kommune.no/helse-og-mestring/barn-unge-og-familie/helsestasjon/barn-og-unge-med-funksjonsnedsettelse-og-eller-alvorlig-sykdom/tjenestetilbudet/",
+					"fetchedAt": "2026-11-18T13:34:26Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": false,
+							"onFail": "review",
+							"reason": "1 other source(s) disagree"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "drop",
+							"reason": "the email may be a person's own"
+						}
+					],
+					"reason": "safety: the email may be a person's own"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.stange.kommune.no/helse-og-mestring/barn-unge-og-familie/helsestasjon/barn-og-unge-med-funksjonsnedsettelse-og-eller-alvorlig-sykdom/tjenestetilbudet/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.stange.kommune.no/helse-og-mestring/barn-unge-og-familie/helsestasjon/barn-og-unge-med-funksjonsnedsettelse-og-eller-alvorlig-sykdom/tjenestetilbudet/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Helse- og omsorgstjenester til barn og unge"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:34:26Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "adr:34047130:pp-tjeneste",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.stange.kommune.no/helse-og-mestring/psykisk-helse-og-rus/stangehjelpa/barn-og-unge/pp-tjenesten/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "PP-tjeneste",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.stange.kommune.no/helse-og-mestring/psykisk-helse-og-rus/stangehjelpa/barn-og-unge/pp-tjenesten/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"PP-tjeneste"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:41:19Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "review",
+					"value": "92402180",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.stange.kommune.no/helse-og-mestring/psykisk-helse-og-rus/stangehjelpa/barn-og-unge/pp-tjenesten/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"92402180"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:41:19Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": false,
+							"onFail": "review",
+							"reason": "1 other source(s) disagree"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "a mobile on the unit page needs its role label"
+						}
+					],
+					"reason": "agreement: 1 other source(s) disagree; safety: a mobile on the unit page needs its role label; a number next to a possible name, with no role word"
+				},
+				"address": {
+					"status": "dropped",
+					"sourceUrl": "https://www.stange.kommune.no/helse-og-mestring/psykisk-helse-og-rus/stangehjelpa/barn-og-unge/pp-tjenesten/",
+					"fetchedAt": "2026-11-18T13:41:19Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": false,
+							"onFail": "drop",
+							"reason": "no quote holds the value"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "grounding: no quote holds the value"
+				},
+				"email": {
+					"status": "dropped",
+					"sourceUrl": "https://www.stange.kommune.no/helse-og-mestring/psykisk-helse-og-rus/stangehjelpa/barn-og-unge/pp-tjenesten/",
+					"fetchedAt": "2026-11-18T13:41:19Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": false,
+							"onFail": "review",
+							"reason": "1 other source(s) disagree"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "drop",
+							"reason": "the email may be a person's own"
+						}
+					],
+					"reason": "safety: the email may be a person's own"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.stange.kommune.no/helse-og-mestring/psykisk-helse-og-rus/stangehjelpa/barn-og-unge/pp-tjenesten/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.stange.kommune.no/helse-og-mestring/psykisk-helse-og-rus/stangehjelpa/barn-og-unge/pp-tjenesten/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn]"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:41:19Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"lowThreshold": {
+					"status": "review",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://www.stange.kommune.no/helse-og-mestring/psykisk-helse-og-rus/stangehjelpa/barn-og-unge/pp-tjenesten/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] - kun lese og skrivevansker ([navn], 230KB) https://www.stange.kommune.no/getfile.php/13132420-1755532030/Stange%20kommune/[navn]%20-%20STANGE/[navn]%20og%20skole/[navn]%20barnehage%20%28galleri%29/[navn]_kun_lese_skrivevansker_skrivbar.[navn]",
+							"[navn] logoped ([navn], 175KB) https://www.stange.kommune.no/getfile.php/13132423-1755532075/Stange%20kommune/[navn]%20-%20STANGE/[navn]%20og%20skole/[navn]%20barnehage%20%28galleri%29/[navn]_logoped_skrivbar.[navn]",
+							"[navn] - [navn] vurdering ([navn], 252KB) https://www.stange.kommune.no/getfile.php/13132426-1755532122/Stange%20kommune/[navn]%20-%20STANGE/[navn]%20og%20skole/[navn]%20barnehage%20%28galleri%29/[navn]_[navn]_vurdering_[navn]_skrivbar.[navn]",
+							"[navn] om [navn] vurdering sendes inn via [navn] eller skole.",
+							"[navn] [navn] barnehager, skoler og andre instanser er det utarbeidet digitale skjemaer [navn] innsending av [navn] til [navn].",
+							"[navn] fleste som har behov [navn] logoped får hjelp via vårt lavterskeltilbud.",
+							"[navn] ytterligere behov [navn] logopedoppfølging, vurderes behov i [navn] vurdering ([navn]), og det gjøres et vedtak.",
+							"I lavterskeltilbudet deler [navn] året inn i perioder, og bytter på å jobbe [navn] [navn] ulike enhetene i kommunen [navn] å kunne nå flest mulig barn.",
+							"[navn] logoped",
+							"[navn] barnehager og skoler – i samarbeid med foresatte - sender [navn] via fagsystem.",
+							"[navn] barnehager, skoler og andre instanser – i samarbeid med foresatte – sender [navn] via digitalt skjema",
+							"[navn] er gratis, og [navn] jobber [navn] at alle skal få et inkluderende og trygt læringsmiljø.",
+							"[navn] jobber forebyggende [navn] å støtte barnehager og skoler med å vurdere om et barn/elev har behov [navn] tilpasning, og vurderer hvilke tiltak [navn] bør prøve ut [navn] det sendes [navn] om [navn] vurdering."
+						]
+					},
+					"fetchedAt": "2026-11-18T13:41:19Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "the referral quotes disagree or the negation is unclear"
+						}
+					],
+					"reason": "safety: the referral quotes disagree or the negation is unclear"
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "adr:34047130:slik-samarbeider-vi",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.stange.kommune.no/helse-og-mestring/psykisk-helse-og-rus/stangehjelpa/om-oss-og-om-vart-samarbeid/slik-samarbeider-vi/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Slik samarbeider vi",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.stange.kommune.no/helse-og-mestring/psykisk-helse-og-rus/stangehjelpa/om-oss-og-om-vart-samarbeid/slik-samarbeider-vi/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Slik samarbeider vi"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:42:30Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "review",
+					"value": "62562300",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.stange.kommune.no/helse-og-mestring/psykisk-helse-og-rus/stangehjelpa/om-oss-og-om-vart-samarbeid/slik-samarbeider-vi/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"62562300"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:42:30Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": false,
+							"onFail": "review",
+							"reason": "2 other source(s) disagree"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "agreement: 2 other source(s) disagree; a number next to a possible name, with no role word"
+				},
+				"address": {
+					"status": "dropped",
+					"sourceUrl": "https://www.stange.kommune.no/helse-og-mestring/psykisk-helse-og-rus/stangehjelpa/om-oss-og-om-vart-samarbeid/slik-samarbeider-vi/",
+					"fetchedAt": "2026-11-18T13:42:30Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": false,
+							"onFail": "drop",
+							"reason": "no quote holds the value"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "grounding: no quote holds the value"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.stange.kommune.no/helse-og-mestring/psykisk-helse-og-rus/stangehjelpa/om-oss-og-om-vart-samarbeid/slik-samarbeider-vi/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.stange.kommune.no/helse-og-mestring/psykisk-helse-og-rus/stangehjelpa/om-oss-og-om-vart-samarbeid/slik-samarbeider-vi/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Slik samarbeider vi"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:42:30Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"openingHours": {
+					"status": "dropped",
+					"sourceUrl": "https://www.stange.kommune.no/helse-og-mestring/psykisk-helse-og-rus/stangehjelpa/om-oss-og-om-vart-samarbeid/slik-samarbeider-vi/",
+					"fetchedAt": "2026-11-18T13:42:30Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "the hours text may hold a person name"
+				},
+				"lowThreshold": {
+					"status": "review",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://www.stange.kommune.no/helse-og-mestring/psykisk-helse-og-rus/stangehjelpa/om-oss-og-om-vart-samarbeid/slik-samarbeider-vi/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] er gratis å motta hjelp hos oss.",
+							"[navn] er et tilbud med lav terskel og du trenger ingen henvisning (med unntak fra [navn]).",
+							"[navn] av [navn] er vedtaksbasert."
+						]
+					},
+					"fetchedAt": "2026-11-18T13:42:30Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "the referral quotes disagree or the negation is unclear"
+						}
+					],
+					"reason": "safety: the referral quotes disagree or the negation is unclear"
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "adr:34047130:startlan",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.stange.kommune.no/sosiale-tjenester/bolig/startlan/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Startlån",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.stange.kommune.no/sosiale-tjenester/bolig/startlan/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Startlån"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:58:51Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "review",
+					"value": "95703462",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.stange.kommune.no/sosiale-tjenester/bolig/startlan/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"95703462"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:58:51Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": false,
+							"onFail": "review",
+							"reason": "1 other source(s) disagree"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "a mobile on the unit page needs its role label"
+						}
+					],
+					"reason": "agreement: 1 other source(s) disagree; safety: a mobile on the unit page needs its role label; a number next to a possible name, with no role word"
+				},
+				"address": {
+					"status": "dropped",
+					"sourceUrl": "https://www.stange.kommune.no/sosiale-tjenester/bolig/startlan/",
+					"fetchedAt": "2026-11-18T13:58:51Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": false,
+							"onFail": "drop",
+							"reason": "no quote holds the value"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "grounding: no quote holds the value"
+				},
+				"email": {
+					"status": "review",
+					"value": "post@stange.kommune.no",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.stange.kommune.no/sosiale-tjenester/bolig/startlan/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] e-post post@stange.kommune.no"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:58:51Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": false,
+							"onFail": "review",
+							"reason": "2 other source(s) disagree"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "agreement: 2 other source(s) disagree"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.stange.kommune.no/sosiale-tjenester/bolig/startlan/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.stange.kommune.no/sosiale-tjenester/bolig/startlan/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Startlån"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:58:51Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "adr:34047130:velkommen-til-barnevernstjenesten",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.stange.kommune.no/helse-og-mestring/barn-unge-og-familie/barnevern/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Velkommen til barnevernstjenesten",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.stange.kommune.no/helse-og-mestring/barn-unge-og-familie/barnevern/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Velkommen til barnevernstjenesten"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:33:25Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "review",
+					"value": "90542305",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.stange.kommune.no/helse-og-mestring/barn-unge-og-familie/barnevern/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"90542305"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:33:25Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": false,
+							"onFail": "review",
+							"reason": "2 other source(s) disagree"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "a mobile on the unit page needs its role label"
+						}
+					],
+					"reason": "agreement: 2 other source(s) disagree; safety: a mobile on the unit page needs its role label"
+				},
+				"address": {
+					"status": "dropped",
+					"sourceUrl": "https://www.stange.kommune.no/helse-og-mestring/barn-unge-og-familie/barnevern/",
+					"fetchedAt": "2026-11-18T13:33:25Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": false,
+							"onFail": "drop",
+							"reason": "no quote holds the value"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "grounding: no quote holds the value"
+				},
+				"email": {
+					"status": "review",
+					"value": "post@stange.kommune.no",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.stange.kommune.no/helse-og-mestring/barn-unge-og-familie/barnevern/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] e-post post@stange.kommune.no"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:33:25Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": false,
+							"onFail": "review",
+							"reason": "1 other source(s) disagree"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "agreement: 1 other source(s) disagree"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.stange.kommune.no/helse-og-mestring/barn-unge-og-familie/barnevern/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.stange.kommune.no/helse-og-mestring/barn-unge-og-familie/barnevern/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] til barnevernstjenesten"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:33:25Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"openingHours": {
+					"status": "accepted",
+					"value": "Besøkstid, Mandag til fredag kl. 08:00–15:30 (rådhusets åpningstid kl. 09:00–15:00)",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.stange.kommune.no/helse-og-mestring/barn-unge-og-familie/barnevern/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Besøkstid",
+							"Mandag til fredag 08:00-15:30 (rådhusets åpningstid 09:00-15:00)"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:33:25Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [
+					"familie-og-barn"
+				],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "adr:34047333:helsestasjon-for-ungdom",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.stange.kommune.no/helse-og-mestring/barn-unge-og-familie/helsestasjon/helsestasjon-for-ungdom/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Helsestasjon for ungdom",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.stange.kommune.no/helse-og-mestring/barn-unge-og-familie/helsestasjon/helsestasjon-for-ungdom/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Helsestasjon for ungdom"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:35:03Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "review",
+					"value": "91742050",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.stange.kommune.no/helse-og-mestring/barn-unge-og-familie/helsestasjon/helsestasjon-for-ungdom/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"91742050"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:35:03Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "a mobile on the unit page needs its role label"
+						}
+					],
+					"reason": "safety: a mobile on the unit page needs its role label; a number next to a possible name, with no role word"
+				},
+				"address": {
+					"status": "dropped",
+					"sourceUrl": "https://www.stange.kommune.no/helse-og-mestring/barn-unge-og-familie/helsestasjon/helsestasjon-for-ungdom/",
+					"fetchedAt": "2026-11-18T13:35:03Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": false,
+							"onFail": "drop",
+							"reason": "no quote holds the value"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "grounding: no quote holds the value"
+				},
+				"email": {
+					"status": "dropped",
+					"sourceUrl": "https://www.stange.kommune.no/helse-og-mestring/barn-unge-og-familie/helsestasjon/helsestasjon-for-ungdom/",
+					"fetchedAt": "2026-11-18T13:35:03Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "drop",
+							"reason": "the email may be a person's own"
+						}
+					],
+					"reason": "safety: the email may be a person's own"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.stange.kommune.no/helse-og-mestring/barn-unge-og-familie/helsestasjon/helsestasjon-for-ungdom/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.stange.kommune.no/helse-og-mestring/barn-unge-og-familie/helsestasjon/helsestasjon-for-ungdom/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Helsestasjon for ungdom"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:35:03Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"lowThreshold": {
+					"status": "review",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://www.stange.kommune.no/helse-og-mestring/barn-unge-og-familie/helsestasjon/helsestasjon-for-ungdom/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn]"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:35:03Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "no quote on cost"
+						}
+					],
+					"reason": "safety: no quote on cost"
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [
+					"familie-og-barn"
+				],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "adr:34047334:stangehallen",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.stange.kommune.no/kultur-og-frivillighet/idrett-og-friluftsliv/idrettsanlegg/stangehallen/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Stangehallen",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.stange.kommune.no/kultur-og-frivillighet/idrett-og-friluftsliv/idrettsanlegg/stangehallen/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Stangehallen"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:53:16Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "accepted",
+					"value": "62 56 20 00",
+					"role": "Sentralbord",
+					"origin": "register",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/970169717",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "970169717"
+					},
+					"fetchedAt": "2026-11-18T13:53:16Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"address": {
+					"status": "dropped",
+					"sourceUrl": "https://www.stange.kommune.no/kultur-og-frivillighet/idrett-og-friluftsliv/idrettsanlegg/stangehallen/",
+					"fetchedAt": "2026-11-18T13:53:16Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": false,
+							"onFail": "drop",
+							"reason": "no quote holds the value"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "grounding: no quote holds the value"
+				},
+				"email": {
+					"status": "accepted",
+					"value": "post@stangehallen.no",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.stange.kommune.no/kultur-og-frivillighet/idrett-og-friluftsliv/idrettsanlegg/stangehallen/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] e-post post@stangehallen.no"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:53:16Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.stange.kommune.no/kultur-og-frivillighet/idrett-og-friluftsliv/idrettsanlegg/stangehallen/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.stange.kommune.no/kultur-og-frivillighet/idrett-og-friluftsliv/idrettsanlegg/stangehallen/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Stangehallen"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:53:16Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "adr:34052882:ottestad-bo-og-servicesenter",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.stange.kommune.no/sosiale-tjenester/bolig/soke-om-kommunal-bolig/omsorgsboliger/ottestad-bo-og-servicesenter/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Ottestad bo- og servicesenter",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.stange.kommune.no/sosiale-tjenester/bolig/soke-om-kommunal-bolig/omsorgsboliger/ottestad-bo-og-servicesenter/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Ottestad bo- og servicesenter"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:58:40Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "review",
+					"value": "45616590",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.stange.kommune.no/sosiale-tjenester/bolig/soke-om-kommunal-bolig/omsorgsboliger/ottestad-bo-og-servicesenter/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"45616590"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:58:40Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "a mobile on the unit page needs its role label"
+						}
+					],
+					"reason": "safety: a mobile on the unit page needs its role label; a number next to a possible name, with no role word"
+				},
+				"address": {
+					"status": "dropped",
+					"sourceUrl": "https://www.stange.kommune.no/sosiale-tjenester/bolig/soke-om-kommunal-bolig/omsorgsboliger/ottestad-bo-og-servicesenter/",
+					"fetchedAt": "2026-11-18T13:58:40Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": false,
+							"onFail": "drop",
+							"reason": "no quote holds the value"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "grounding: no quote holds the value"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.stange.kommune.no/sosiale-tjenester/bolig/soke-om-kommunal-bolig/omsorgsboliger/ottestad-bo-og-servicesenter/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.stange.kommune.no/sosiale-tjenester/bolig/soke-om-kommunal-bolig/omsorgsboliger/ottestad-bo-og-servicesenter/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Ottestad bo- og servicesenter"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:58:40Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "adr:34062831:aktiviteter-for-ungdom",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.stange.kommune.no/kultur-og-frivillighet/aktiviteter-for-ungdom/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Aktiviteter for ungdom",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.stange.kommune.no/kultur-og-frivillighet/aktiviteter-for-ungdom/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Aktiviteter for ungdom"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:50:56Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "review",
+					"value": "97076177",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.stange.kommune.no/kultur-og-frivillighet/aktiviteter-for-ungdom/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"97076177"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:50:56Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": false,
+							"onFail": "review",
+							"reason": "2 other source(s) disagree"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "a mobile on the unit page needs its role label"
+						}
+					],
+					"reason": "agreement: 2 other source(s) disagree; safety: a mobile on the unit page needs its role label; a number next to a possible name, with no role word"
+				},
+				"address": {
+					"status": "accepted",
+					"value": "Skolegata 13, 2335 Stange",
+					"origin": "unitContact",
+					"addressId": "34062831",
+					"sourceUrl": "https://www.stange.kommune.no/kultur-og-frivillighet/aktiviteter-for-ungdom/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Skolegata 13, 2335 Stange https://maps.app.goo.gl/As8R54dMgLPRw45F6"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:50:56Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"email": {
+					"status": "dropped",
+					"sourceUrl": "https://www.stange.kommune.no/kultur-og-frivillighet/aktiviteter-for-ungdom/",
+					"fetchedAt": "2026-11-18T13:50:56Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": false,
+							"onFail": "review",
+							"reason": "3 other source(s) disagree"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "drop",
+							"reason": "the email may be a person's own"
+						}
+					],
+					"reason": "safety: the email may be a person's own"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.stange.kommune.no/kultur-og-frivillighet/aktiviteter-for-ungdom/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.stange.kommune.no/kultur-og-frivillighet/aktiviteter-for-ungdom/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Aktiviteter for ungdom"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:50:56Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"openingHours": {
+					"status": "dropped",
+					"sourceUrl": "https://www.stange.kommune.no/kultur-og-frivillighet/aktiviteter-for-ungdom/",
+					"fetchedAt": "2026-11-18T13:50:56Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": false,
+							"onFail": "review",
+							"reason": "hours are longer than 200 characters"
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "the hours text may hold a person name"
+				},
+				"lowThreshold": {
+					"status": "review",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://www.stange.kommune.no/kultur-og-frivillighet/aktiviteter-for-ungdom/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] har i tillegg gratis lavterskeltilbud rettet mot ungdom gjennom Stange musikkverksted og [navn] ungdomshus."
+						]
+					},
+					"fetchedAt": "2026-11-18T13:50:56Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "the referral quotes disagree or the negation is unclear"
+						}
+					],
+					"reason": "safety: the referral quotes disagree or the negation is unclear"
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "adr:34062831:stangehjelpa-aktivitetshus",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.stange.kommune.no/helse-og-mestring/psykisk-helse-og-rus/stangehjelpa/voksne/stangehjelpa-aktivitetshus/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Stangehjelpa aktivitetshus",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.stange.kommune.no/helse-og-mestring/psykisk-helse-og-rus/stangehjelpa/voksne/stangehjelpa-aktivitetshus/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Stangehjelpa aktivitetshus"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:46:29Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "review",
+					"value": "91165956",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.stange.kommune.no/helse-og-mestring/psykisk-helse-og-rus/stangehjelpa/voksne/stangehjelpa-aktivitetshus/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"91165956"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:46:29Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": false,
+							"onFail": "review",
+							"reason": "2 other source(s) disagree"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "a mobile on the unit page needs its role label"
+						}
+					],
+					"reason": "agreement: 2 other source(s) disagree; safety: a mobile on the unit page needs its role label"
+				},
+				"address": {
+					"status": "dropped",
+					"sourceUrl": "https://www.stange.kommune.no/helse-og-mestring/psykisk-helse-og-rus/stangehjelpa/voksne/stangehjelpa-aktivitetshus/",
+					"fetchedAt": "2026-11-18T13:46:29Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": false,
+							"onFail": "drop",
+							"reason": "no quote holds the value"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "grounding: no quote holds the value"
+				},
+				"email": {
+					"status": "dropped",
+					"sourceUrl": "https://www.stange.kommune.no/helse-og-mestring/psykisk-helse-og-rus/stangehjelpa/voksne/stangehjelpa-aktivitetshus/",
+					"fetchedAt": "2026-11-18T13:46:29Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": false,
+							"onFail": "review",
+							"reason": "1 other source(s) disagree"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "drop",
+							"reason": "the email may be a person's own"
+						}
+					],
+					"reason": "safety: the email may be a person's own"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.stange.kommune.no/helse-og-mestring/psykisk-helse-og-rus/stangehjelpa/voksne/stangehjelpa-aktivitetshus/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.stange.kommune.no/helse-og-mestring/psykisk-helse-og-rus/stangehjelpa/voksne/stangehjelpa-aktivitetshus/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Stangehjelpa aktivitetshus"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:46:29Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"openingHours": {
+					"status": "dropped",
+					"sourceUrl": "https://www.stange.kommune.no/helse-og-mestring/psykisk-helse-og-rus/stangehjelpa/voksne/stangehjelpa-aktivitetshus/",
+					"fetchedAt": "2026-11-18T13:46:29Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "the hours text may hold a person name"
+				},
+				"lowThreshold": {
+					"status": "review",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://www.stange.kommune.no/helse-og-mestring/psykisk-helse-og-rus/stangehjelpa/voksne/stangehjelpa-aktivitetshus/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] har tilbud om gratis transport for deg som trenger det for å komme deg til og fra."
+						]
+					},
+					"fetchedAt": "2026-11-18T13:46:29Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "no quote on referral"
+						}
+					],
+					"reason": "safety: no quote on referral"
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "adr:436286829:ottestadhallen",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.stange.kommune.no/kultur-og-frivillighet/idrett-og-friluftsliv/idrettsanlegg/ottestadhallen/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Ottestadhallen",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.stange.kommune.no/kultur-og-frivillighet/idrett-og-friluftsliv/idrettsanlegg/ottestadhallen/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Ottestadhallen"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:53:05Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "accepted",
+					"value": "62567900",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.stange.kommune.no/kultur-og-frivillighet/idrett-og-friluftsliv/idrettsanlegg/ottestadhallen/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Telefon 62567900"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:53:05Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"address": {
+					"status": "dropped",
+					"sourceUrl": "https://www.stange.kommune.no/kultur-og-frivillighet/idrett-og-friluftsliv/idrettsanlegg/ottestadhallen/",
+					"fetchedAt": "2026-11-18T13:53:05Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": false,
+							"onFail": "drop",
+							"reason": "no quote holds the value"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "grounding: no quote holds the value"
+				},
+				"email": {
+					"status": "accepted",
+					"value": "post@stangehallen.no",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.stange.kommune.no/kultur-og-frivillighet/idrett-og-friluftsliv/idrettsanlegg/ottestadhallen/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Epost post@stangehallen.no"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:53:05Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.stange.kommune.no/kultur-og-frivillighet/idrett-og-friluftsliv/idrettsanlegg/ottestadhallen/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.stange.kommune.no/kultur-og-frivillighet/idrett-og-friluftsliv/idrettsanlegg/ottestadhallen/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Ottestadhallen"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:53:05Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "adr:6425250440:ottestad-frivilligsentral",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.stange.kommune.no/kjonerudtunet/ottestad-frivilligsentral/"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.stange.kommune.no/kultur-og-frivillighet/frivillighet/ottestad-frivilligsentral/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Ottestad frivilligsentral",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.stange.kommune.no/kjonerudtunet/ottestad-frivilligsentral/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Ottestad frivilligsentral"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:50:23Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "review",
+					"value": "94093665",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.stange.kommune.no/kjonerudtunet/ottestad-frivilligsentral/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"94093665"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:50:23Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "a mobile on the unit page needs its role label"
+						}
+					],
+					"reason": "safety: a mobile on the unit page needs its role label; a number next to a possible name, with no role word"
+				},
+				"address": {
+					"status": "dropped",
+					"sourceUrl": "https://www.stange.kommune.no/kjonerudtunet/ottestad-frivilligsentral/",
+					"fetchedAt": "2026-11-18T13:50:23Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": false,
+							"onFail": "drop",
+							"reason": "no quote holds the value"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "grounding: no quote holds the value"
+				},
+				"email": {
+					"status": "dropped",
+					"sourceUrl": "https://www.stange.kommune.no/kjonerudtunet/ottestad-frivilligsentral/",
+					"fetchedAt": "2026-11-18T13:50:23Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "drop",
+							"reason": "the email may be a person's own"
+						}
+					],
+					"reason": "safety: the email may be a person's own"
+				},
+				"website": {
+					"status": "review",
+					"value": "https://www.stange.kommune.no/kjonerudtunet/ottestad-frivilligsentral/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.stange.kommune.no/kjonerudtunet/ottestad-frivilligsentral/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Ottestad frivilligsentral"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:50:23Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": false,
+							"onFail": "review",
+							"reason": "1 other source(s) disagree"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "agreement: 1 other source(s) disagree"
+				},
+				"lowThreshold": {
+					"status": "accepted",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://www.stange.kommune.no/kjonerudtunet/ottestad-frivilligsentral/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"250,- pr."
+						]
+					},
+					"fetchedAt": "2026-11-18T13:50:23Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true,
+							"reason": "the service itself costs money"
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "org:871299722",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "871299722"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.hestoghelse.no/"
+				}
+			],
+			"fields": {
+				"phone": {
+					"status": "accepted",
+					"value": "62 56 20 00",
+					"role": "Sentralbord",
+					"origin": "register",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/970169717",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "970169717"
+					},
+					"fetchedAt": "2026-11-18T13:32:42Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"address": {
+					"status": "accepted",
+					"value": "Jønsbergvegen 430, 2335 STANGE",
+					"origin": "register",
+					"addressId": "34052989",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/871299722",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "871299722"
+					},
+					"fetchedAt": "2026-11-18T13:32:42Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.hestoghelse.no/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.hestoghelse.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] motto er:"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:32:42Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no known category",
+				"suggestedCategories": [],
+				"providerType": "frivillig"
+			}
+		},
+		{
+			"unitId": "org:879973112",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "879973112"
+				},
+				{
+					"kind": "page",
+					"ref": "https://stiftelsensrb.no/"
+				}
+			],
+			"fields": {
+				"phone": {
+					"status": "accepted",
+					"value": "62 56 20 00",
+					"role": "Sentralbord",
+					"origin": "register",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/970169717",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "970169717"
+					},
+					"fetchedAt": "2026-11-18T13:32:15Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"address": {
+					"status": "accepted",
+					"value": "Mågårdvegen 84, 2334 ROMEDAL",
+					"origin": "register",
+					"addressId": "34048204",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/879973112",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "879973112"
+					},
+					"fetchedAt": "2026-11-18T13:32:15Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://stiftelsensrb.no/",
+					"origin": "unitPage",
+					"sourceUrl": "https://stiftelsensrb.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] er et resultat av det som tidligere var den lokale brannkassen \"Stange og Romedal Brannkasse\". [navn] ble stiftet så tidlig som i 1848."
+						]
+					},
+					"fetchedAt": "2026-11-18T13:32:15Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no known category",
+				"suggestedCategories": [],
+				"providerType": "frivillig"
+			}
+		},
+		{
+			"unitId": "org:918944184",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "918944184"
+				},
+				{
+					"kind": "page",
+					"ref": "https://hamarrevyen.no/"
+				}
+			],
+			"fields": {
+				"phone": {
+					"status": "accepted",
+					"value": "62 56 20 00",
+					"role": "Sentralbord",
+					"origin": "register",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/970169717",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "970169717"
+					},
+					"fetchedAt": "2026-11-18T13:32:07Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"address": {
+					"status": "accepted",
+					"value": "Skogvegen 6, 2312 OTTESTAD",
+					"origin": "register",
+					"addressId": "34051192",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/918944184",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "918944184"
+					},
+					"fetchedAt": "2026-11-18T13:32:07Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://hamarrevyen.no/",
+					"origin": "unitPage",
+					"sourceUrl": "https://hamarrevyen.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Hamarrevyen 2026 har premiere torsdag 29. oktober på [navn] og spilles frem til søndag 8. november."
+						]
+					},
+					"fetchedAt": "2026-11-18T13:32:07Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no known category",
+				"suggestedCategories": [],
+				"providerType": "frivillig"
+			}
+		},
+		{
+			"unitId": "org:922939306",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "922939306"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.seniornett.no/lokalforening/stange/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Seniornett Stange",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.seniornett.no/lokalforening/stange/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Seniornett Stange"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:24:14Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "accepted",
+					"value": "62 56 20 00",
+					"role": "Sentralbord",
+					"origin": "register",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/970169717",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "970169717"
+					},
+					"fetchedAt": "2026-11-18T13:24:14Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"email": {
+					"status": "dropped",
+					"sourceUrl": "https://www.seniornett.no/lokalforening/stange/",
+					"fetchedAt": "2026-11-18T13:24:14Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "drop",
+							"reason": "the email may be a person's own"
+						}
+					],
+					"reason": "safety: the email may be a person's own"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.seniornett.no/lokalforening/stange/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.seniornett.no/lokalforening/stange/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Seniornett Stange"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:24:14Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no known category",
+				"suggestedCategories": [],
+				"providerType": "frivillig"
+			}
+		},
+		{
+			"unitId": "org:927161222",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "927161222"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.hamar.kommune.no/"
+				}
+			],
+			"fields": {
+				"phone": {
+					"status": "accepted",
+					"value": "62 56 20 00",
+					"role": "Sentralbord",
+					"origin": "register",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/970169717",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "970169717"
+					},
+					"fetchedAt": "2026-11-18T13:46:57Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"address": {
+					"status": "accepted",
+					"value": "Tunbekkvegen 8, 2312 OTTESTAD",
+					"origin": "register",
+					"addressId": "6375577295",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/underenheter/927161222",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "927161222"
+					},
+					"fetchedAt": "2026-11-18T13:46:57Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "2 sources agree"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.hamar.kommune.no/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.hamar.kommune.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] vil du gjøre?"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:46:57Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no known category",
+				"suggestedCategories": []
+			}
+		},
+		{
+			"unitId": "org:971321946",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "971321946"
+				},
+				{
+					"kind": "page",
+					"ref": "https://biodynamisk.no/"
+				}
+			],
+			"fields": {
+				"phone": {
+					"status": "accepted",
+					"value": "62 56 20 00",
+					"role": "Sentralbord",
+					"origin": "register",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/970169717",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "970169717"
+					},
+					"fetchedAt": "2026-11-18T13:31:56Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"address": {
+					"status": "accepted",
+					"value": "Fokholgutua 216, 2335 STANGE",
+					"origin": "register",
+					"addressId": "34057867",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/971321946",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "971321946"
+					},
+					"fetchedAt": "2026-11-18T13:31:56Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"email": {
+					"status": "dropped",
+					"sourceUrl": "https://biodynamisk.no/",
+					"fetchedAt": "2026-11-18T13:31:56Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "drop",
+							"reason": "the email may be a person's own"
+						}
+					],
+					"reason": "safety: the email may be a person's own"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://biodynamisk.no/",
+					"origin": "unitPage",
+					"sourceUrl": "https://biodynamisk.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] – [navn] filmer fra [navn] biodynamiske gårder https://biodynamisk.no/uncategorized/[navn]-[navn]-filmer-fra-[navn]-biodynamiske-garder/"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:31:56Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no known category",
+				"suggestedCategories": [],
+				"providerType": "frivillig"
+			}
+		},
+		{
+			"unitId": "org:974250179",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "974250179"
+				},
+				{
+					"kind": "page",
+					"ref": "https://nalf.no/"
+				}
+			],
+			"fields": {
+				"phone": {
+					"status": "accepted",
+					"value": "62 56 20 00",
+					"role": "Sentralbord",
+					"origin": "register",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/970169717",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "970169717"
+					},
+					"fetchedAt": "2026-11-18T13:31:42Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://nalf.no/",
+					"origin": "unitPage",
+					"sourceUrl": "https://nalf.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"40 bygdeallmenningertilsluttet Norsk Almenningsforbund."
+						]
+					},
+					"fetchedAt": "2026-11-18T13:31:42Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no known category",
+				"suggestedCategories": [],
+				"providerType": "frivillig"
+			}
+		},
+		{
+			"unitId": "org:974489074",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "974489074"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.sandvikavel.no/"
+				}
+			],
+			"fields": {
+				"phone": {
+					"status": "accepted",
+					"value": "62 56 20 00",
+					"role": "Sentralbord",
+					"origin": "register",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/970169717",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "970169717"
+					},
+					"fetchedAt": "2026-11-18T13:31:53Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"address": {
+					"status": "accepted",
+					"value": "Fagerlivegen 22, 2312 OTTESTAD",
+					"origin": "register",
+					"addressId": "34047662",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/974489074",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "974489074"
+					},
+					"fetchedAt": "2026-11-18T13:31:53Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"email": {
+					"status": "accepted",
+					"value": "kontakt@sandvikavel.no",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.sandvikavel.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"E‑post: kontakt@sandvikavel.no"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:31:53Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.sandvikavel.no/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.sandvikavel.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] nytt"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:31:53Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no known category",
+				"suggestedCategories": [],
+				"providerType": "frivillig"
+			}
+		},
+		{
+			"unitId": "org:975497259",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "975497259"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.ovl.no/"
+				}
+			],
+			"fields": {
+				"phone": {
+					"status": "accepted",
+					"value": "62 56 20 00",
+					"role": "Sentralbord",
+					"origin": "register",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/970169717",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "970169717"
+					},
+					"fetchedAt": "2026-11-18T13:31:52Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.ovl.no/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.ovl.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn]"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:31:52Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no known category",
+				"suggestedCategories": [],
+				"providerType": "frivillig"
+			}
+		},
+		{
+			"unitId": "org:976639928",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "976639928"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.stange.kommune.no/sosiale-tjenester/bolig/soke-om-kommunal-bolig/omsorgsboliger/vallset-bo-og-servicesenter/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Vallset bo- og servicesenter",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.stange.kommune.no/sosiale-tjenester/bolig/soke-om-kommunal-bolig/omsorgsboliger/vallset-bo-og-servicesenter/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Vallset bo- og servicesenter"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:58:46Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "review",
+					"value": "48179321",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.stange.kommune.no/sosiale-tjenester/bolig/soke-om-kommunal-bolig/omsorgsboliger/vallset-bo-og-servicesenter/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"48179321"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:58:46Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "a mobile on the unit page needs its role label"
+						}
+					],
+					"reason": "safety: a mobile on the unit page needs its role label; a number next to a possible name, with no role word"
+				},
+				"address": {
+					"status": "dropped",
+					"sourceUrl": "https://www.stange.kommune.no/sosiale-tjenester/bolig/soke-om-kommunal-bolig/omsorgsboliger/vallset-bo-og-servicesenter/",
+					"fetchedAt": "2026-11-18T13:58:46Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": false,
+							"onFail": "drop",
+							"reason": "no quote holds the value"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "2 sources agree"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "grounding: no quote holds the value"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.stange.kommune.no/sosiale-tjenester/bolig/soke-om-kommunal-bolig/omsorgsboliger/vallset-bo-og-servicesenter/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.stange.kommune.no/sosiale-tjenester/bolig/soke-om-kommunal-bolig/omsorgsboliger/vallset-bo-og-servicesenter/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Vallset bo- og servicesenter"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:58:46Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no known category",
+				"suggestedCategories": [],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "org:983521525",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "983521525"
+				},
+				{
+					"kind": "page",
+					"ref": "https://mentalhelse.no/"
+				}
+			],
+			"fields": {
+				"phone": {
+					"status": "accepted",
+					"value": "62 56 20 00",
+					"role": "Sentralbord",
+					"origin": "register",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/970169717",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "970169717"
+					},
+					"fetchedAt": "2026-11-18T13:06:36Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"address": {
+					"status": "review",
+					"value": "Sole",
+					"origin": "register",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/983521525",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "983521525"
+					},
+					"fetchedAt": "2026-11-18T13:06:36Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": false,
+							"onFail": "review",
+							"reason": "Kartverket does not know the address"
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "validity: Kartverket does not know the address"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://mentalhelse.no/",
+					"origin": "unitPage",
+					"sourceUrl": "https://mentalhelse.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] som redder liv"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:06:36Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no known category",
+				"suggestedCategories": [],
+				"providerType": "frivillig"
+			}
+		},
+		{
+			"unitId": "org:992902671",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "992902671"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.lions.no/?PageNotFound"
+				}
+			],
+			"fields": {
+				"phone": {
+					"status": "accepted",
+					"value": "62 56 20 00",
+					"role": "Sentralbord",
+					"origin": "register",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/970169717",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "970169717"
+					},
+					"fetchedAt": "2026-11-18T13:07:26Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"email": {
+					"status": "accepted",
+					"value": "post@lions.no",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.lions.no/?PageNotFound",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"post@lions.no"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:07:26Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.lions.no/?PageNotFound",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.lions.no/?PageNotFound",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] klubb https://www.lions.no/bunnlenker/[navn]-klubb/"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:07:26Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"lowThreshold": {
+					"status": "accepted",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://www.lions.no/?PageNotFound",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] 100,00 kr"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:07:26Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true,
+							"reason": "the service itself costs money"
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no known category",
+				"suggestedCategories": [],
+				"providerType": "frivillig"
+			}
+		},
+		{
+			"unitId": "org:992972831",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "992972831"
+				},
+				{
+					"kind": "nav",
+					"ref": "0417"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.nav.no/kontor/nav-stange"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.stange.kommune.no/sosiale-tjenester/nav/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Nav Stange",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.nav.no/kontor/nav-stange",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Nav Stange"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:36:58Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "2 sources agree"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "review",
+					"value": "99321516",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.stange.kommune.no/sosiale-tjenester/nav/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"99321516"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:59:12Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "a mobile on the unit page needs its role label"
+						}
+					],
+					"reason": "safety: a mobile on the unit page needs its role label; a number next to a possible name, with no role word"
+				},
+				"address": {
+					"status": "review",
+					"value": "Storgata 43, 2335 Stange",
+					"origin": "register",
+					"addressId": "34047129",
+					"sourceUrl": "https://www.nav.no/kontor/nav-stange",
+					"evidence": {
+						"kind": "register",
+						"register": "nav",
+						"recordId": "0417"
+					},
+					"fetchedAt": "2026-11-18T13:36:58Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register nav (ownPage)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register nav"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": false,
+							"onFail": "review",
+							"reason": "1 other source(s) disagree"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "agreement: 1 other source(s) disagree"
+				},
+				"email": {
+					"status": "dropped",
+					"sourceUrl": "https://www.stange.kommune.no/sosiale-tjenester/nav/",
+					"fetchedAt": "2026-11-18T13:59:12Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": false,
+							"onFail": "review",
+							"reason": "1 other source(s) disagree"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "drop",
+							"reason": "the email may be a person's own"
+						}
+					],
+					"reason": "safety: the email may be a person's own"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.nav.no/kontor/nav-stange",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.nav.no/kontor/nav-stange",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Nav Stange"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:36:58Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"openingHours": {
+					"status": "accepted",
+					"value": "Onsdag kl. 09:00–12:00",
+					"origin": "register",
+					"sourceUrl": "https://www.nav.no/kontor/nav-stange",
+					"evidence": {
+						"kind": "register",
+						"register": "nav",
+						"recordId": "0417"
+					},
+					"fetchedAt": "2026-11-18T13:36:58Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register nav (ownPage)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register nav"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"lowThreshold": {
+					"status": "accepted",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://www.nav.no/kontor/nav-stange",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] finner informasjon om [navn] under [navn] http://www.nav.no/sosialhjelp/innsyn/utbetaling eller i vedtaksbrevet."
+						]
+					},
+					"fetchedAt": "2026-11-18T13:36:58Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true,
+							"reason": "needs a vedtak or a referral"
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no known category",
+				"suggestedCategories": [],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "org:993543519",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "993543519"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.rodekors.no/lokalforeninger/hedmark/stange/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Stange Røde Kors",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.rodekors.no/lokalforeninger/hedmark/stange/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Stange Røde Kors"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:30:06Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "accepted",
+					"value": "62 56 20 00",
+					"role": "Sentralbord",
+					"origin": "register",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/970169717",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "970169717"
+					},
+					"fetchedAt": "2026-11-18T13:30:06Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"address": {
+					"status": "review",
+					"value": "Østgård Aktivitetssenter",
+					"origin": "register",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/993543519",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "993543519"
+					},
+					"fetchedAt": "2026-11-18T13:30:06Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": false,
+							"onFail": "review",
+							"reason": "Kartverket does not know the address"
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "validity: Kartverket does not know the address"
+				},
+				"email": {
+					"status": "dropped",
+					"sourceUrl": "https://www.rodekors.no/lokalforeninger/hedmark/stange/",
+					"fetchedAt": "2026-11-18T13:30:06Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": false,
+							"onFail": "review",
+							"reason": "2 other source(s) disagree"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "drop",
+							"reason": "the email may be a person's own"
+						}
+					],
+					"reason": "safety: the email may be a person's own"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.rodekors.no/lokalforeninger/hedmark/stange/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.rodekors.no/lokalforeninger/hedmark/stange/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Stange Røde Kors"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:30:06Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no known category",
+				"suggestedCategories": [],
+				"providerType": "frivillig"
+			}
+		},
+		{
+			"unitId": "org:993567132",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "993567132"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.rodekors.no/"
+				}
+			],
+			"fields": {
+				"phone": {
+					"status": "accepted",
+					"value": "62 56 20 00",
+					"role": "Sentralbord",
+					"origin": "register",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/970169717",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "970169717"
+					},
+					"fetchedAt": "2026-11-18T13:30:01Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.rodekors.no/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.rodekors.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Røde Kors startsiden"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:30:01Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no known category",
+				"suggestedCategories": [],
+				"providerType": "frivillig"
+			}
+		},
+		{
+			"unitId": "org:993869856",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "993869856"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.njff.no/hedmark/romedalogvallset"
+				}
+			],
+			"fields": {
+				"phone": {
+					"status": "accepted",
+					"value": "62 56 20 00",
+					"role": "Sentralbord",
+					"origin": "register",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/970169717",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "970169717"
+					},
+					"fetchedAt": "2026-11-18T13:19:47Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"address": {
+					"status": "accepted",
+					"value": "Engebakken 15, 2330 VALLSET",
+					"origin": "register",
+					"addressId": "480064691",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/993869856",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "993869856"
+					},
+					"fetchedAt": "2026-11-18T13:19:47Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"email": {
+					"status": "dropped",
+					"sourceUrl": "https://www.njff.no/hedmark/romedalogvallset",
+					"fetchedAt": "2026-11-18T13:19:47Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "drop",
+							"reason": "the email may be a person's own"
+						}
+					],
+					"reason": "safety: the email may be a person's own"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.njff.no/hedmark/romedalogvallset",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.njff.no/hedmark/romedalogvallset",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] og [navn]"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:19:47Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no known category",
+				"suggestedCategories": [],
+				"providerType": "frivillig"
+			}
+		},
+		{
+			"unitId": "org:996305783",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "996305783"
+				},
+				{
+					"kind": "page",
+					"ref": "https://mjosabatforbund.no/"
+				}
+			],
+			"fields": {
+				"phone": {
+					"status": "accepted",
+					"value": "62 56 20 00",
+					"role": "Sentralbord",
+					"origin": "register",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/970169717",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "970169717"
+					},
+					"fetchedAt": "2026-11-18T13:32:08Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"address": {
+					"status": "accepted",
+					"value": "Basterudvegen 23C, 2312 OTTESTAD",
+					"origin": "register",
+					"addressId": "34057108",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/996305783",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "996305783"
+					},
+					"fetchedAt": "2026-11-18T13:32:08Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://mjosabatforbund.no/",
+					"origin": "unitPage",
+					"sourceUrl": "https://mjosabatforbund.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] nummer"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:32:08Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no known category",
+				"suggestedCategories": [],
+				"providerType": "frivillig"
+			}
+		}
+	]
+}

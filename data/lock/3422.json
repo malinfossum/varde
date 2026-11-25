@@ -1,0 +1,329 @@
+{
+	"kommune": "3422",
+	"inputs": {
+		"extraction": "sha256:8a09b55170069bc53491b4f0b86b9d382a37fb38f36a096ec434788fc4db451a",
+		"discover": "sha256:792bf6ae098d7dd22eff79f24851f3e4817d8f9226bfa09986f77ffb60ca411a",
+		"national": "sha256:b1bcb011b48ab138a21e5201d5ec2438a79e8ee9386ece7cd4a52e5fba3e5a5c",
+		"curated": "sha256:936a08fcd32f549f245c28ab7cb9051823444b1443c6a972cb2b2831efaac505",
+		"nklm": "2026-01-01",
+		"rules": 18
+	},
+	"units": [
+		{
+			"unitId": "org:984261721",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "984261721"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.gunners.no/"
+				}
+			],
+			"fields": {
+				"phone": {
+					"status": "accepted",
+					"value": "62 43 40 00",
+					"role": "Sentralbord",
+					"origin": "register",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/940152496",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "940152496"
+					},
+					"fetchedAt": "2026-11-18T13:36:32Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.gunners.no/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.gunners.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Gunners"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:36:32Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no known category",
+				"suggestedCategories": [],
+				"providerType": "frivillig"
+			}
+		},
+		{
+			"unitId": "org:993841331",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "993841331"
+				},
+				{
+					"kind": "nav",
+					"ref": "0429"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.nav.no/kontor/nav-amot"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Nav Åmot",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.nav.no/kontor/nav-amot",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Nav Åmot"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:18:51Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "accepted",
+					"value": "62 43 40 00",
+					"role": "Sentralbord",
+					"origin": "register",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/940152496",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "940152496"
+					},
+					"fetchedAt": "2026-11-18T13:18:51Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"address": {
+					"status": "review",
+					"value": "Torget 1, 2450 Rena",
+					"origin": "register",
+					"addressId": "227979208",
+					"sourceUrl": "https://www.nav.no/kontor/nav-amot",
+					"evidence": {
+						"kind": "register",
+						"register": "nav",
+						"recordId": "0429"
+					},
+					"fetchedAt": "2026-11-18T13:18:51Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register nav (ownPage)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register nav"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": false,
+							"onFail": "review",
+							"reason": "1 other source(s) disagree"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "agreement: 1 other source(s) disagree"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.nav.no/kontor/nav-amot",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.nav.no/kontor/nav-amot",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Nav Åmot"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:18:51Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"lowThreshold": {
+					"status": "accepted",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://www.nav.no/kontor/nav-amot",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] finner informasjon om [navn] under [navn] http://www.nav.no/sosialhjelp/innsyn/utbetaling eller i vedtaksbrevet."
+						]
+					},
+					"fetchedAt": "2026-11-18T13:18:51Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true,
+							"reason": "needs a vedtak or a referral"
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no known category",
+				"suggestedCategories": [],
+				"providerType": "offentlig"
+			}
+		}
+	]
+}

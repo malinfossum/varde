@@ -1,3 +1,4 @@
+import { createHash } from "node:crypto"
 import {
 	existsSync,
 	mkdirSync,
@@ -16,13 +17,16 @@ import type { DiscoveredUnit, KommuneDiscovery } from "../src/discover/types.ts"
 import { extractScope } from "../src/extract/extract.ts"
 import { PageCache } from "../src/io/pageCache.ts"
 import { AllowList } from "../src/net/allowList.ts"
-import type { Fetched, Get } from "../src/net/crawler.ts"
+import type { Get } from "../src/net/crawler.ts"
 import { addressQuery } from "../src/registers/kartverket.ts"
 import { readKommuneFiles } from "../src/review/queue.ts"
 import { runReview } from "../src/review/session.ts"
 import type { CuratedFile } from "../src/schema/curated.ts"
+import { PLACE_MISMATCH } from "../src/text/address.ts"
+import { RULES_VERSION } from "../src/verify/rules.ts"
 import type { VerifyCounts } from "../src/verify/verify.ts"
 import {
+	discoverHash,
 	formatUnfinished,
 	formatVerifySummary,
 	lockPath,
@@ -33,39 +37,21 @@ import {
 	verifyKommune,
 } from "../src/verify/verify.ts"
 import { fakeGet } from "./netHelpers.ts"
+import {
+	address,
+	BV,
+	fetched,
+	H1,
+	html,
+	K,
+	KARTVERKET,
+	kartverket,
+	NOW,
+	UNIT_PAGE,
+	unit,
+} from "./verifyHelpers.ts"
 
-const K = "https://www.eksempel.kommune.no"
-const NOW = "2026-11-06T10:00:00Z"
 const D = "\u2013"
-const html = (body: string) =>
-	`<html><head><meta name="acos-cmscontext" content="x"></head><body><main class="main">${body}</main></body></html>`
-// The default unit: a barneverntjeneste (SN 88.991), one of the codes that include by rule.
-// A helsestasjon goes to review, so it cannot show an automatic include.
-const BV = `${K}/barnevern/`
-const H1 = "<h1>Eksempel barneverntjeneste</h1>"
-const UNIT_PAGE = html(
-	[
-		H1,
-		"<p>Barneverntjenesten er gratis, og du trenger ikke henvisning.</p>",
-		"<h2>Kontakt</h2>",
-		"<p>Telefon: 62 00 00 00</p>",
-		'<p>E-post: <a href="mailto:barnevern@eksempel.kommune.no">barnevern@eksempel.kommune.no</a></p>',
-		"<p>Besøksadresse: Storgata 1, 2609 Lillehammer</p>",
-		"<h2>Åpningstider</h2>",
-		"<p>Mandag 08.00-15.30</p>",
-	].join("")
-)
-const unit = (over: Partial<DiscoveredUnit> = {}): DiscoveredUnit => ({
-	orgNumber: "999999991",
-	name: "EKSEMPEL KOMMUNE BARNEVERNTJENESTE",
-	orgForm: "BEDR",
-	naeringskode: "88.991",
-	address: "Storgata 1, 2609 LILLEHAMMER",
-	kommune: "3405",
-	website: BV,
-	register: "underenheter",
-	...over,
-})
 const answer = (
 	decisions: CuratedFile["units"][number]["decisions"],
 	over: Partial<CuratedFile["units"][number]> = {}
@@ -79,26 +65,12 @@ const answer = (
 	decisions,
 	...over,
 })
-const address = (id: string, text: string) => ({
-	body: JSON.stringify({
-		adresser: [{ adresseid: id, adressetekst: text, kommunenummer: "3405", postnummer: "2609" }],
-	}),
-})
-const KARTVERKET = {
-	[addressQuery("storgata 1", "3405")]: address("a1", "Storgata 1"),
-	[addressQuery("storgata 2", "3405")]: address("a2", "Storgata 2"),
+// Inputs for a lock in a test that does not resume: any well-formed hash will do.
+const INPUTS = {
+	extraction: `sha256:${"0".repeat(64)}`,
+	discover: `sha256:${"1".repeat(64)}`,
+	rules: RULES_VERSION,
 }
-const kartverket = fakeGet(KARTVERKET)
-const fetched = (url: string, body: string, fetchedAt = "2026-11-06T09:00:00Z"): Fetched => ({
-	ok: true,
-	url,
-	finalUrl: url,
-	status: 200,
-	contentType: "text/html",
-	headers: {},
-	body,
-	fetchedAt,
-})
 
 function setup(o: {
 	pages: Record<string, string>
@@ -160,6 +132,24 @@ function setup(o: {
 }
 
 describe("verifyKommune", () => {
+	it("records its inputs on the lock: the extraction's and discover entry's hashes and RULES_VERSION unless given", async () => {
+		const { input } = setup({ pages: { [BV]: UNIT_PAGE }, units: [unit()] })
+		const { lock } = await verifyKommune(input)
+		const hash = createHash("sha256").update(JSON.stringify(input.extraction)).digest("hex")
+		expect(lock.inputs).toEqual({
+			extraction: `sha256:${hash}`,
+			discover: discoverHash(input.kommune),
+			rules: RULES_VERSION,
+		})
+		expect(Object.keys(lock)).toEqual(["kommune", "inputs", "units"])
+		const given = {
+			extraction: `sha256:${"1".repeat(64)}`,
+			discover: `sha256:${"2".repeat(64)}`,
+			rules: 7,
+		}
+		expect((await verifyKommune({ ...input, inputs: given })).lock.inputs).toEqual(given)
+	})
+
 	it("includes a clear unit by itself and accepts every value that passes the five gates", async () => {
 		const { input } = setup({ pages: { [BV]: UNIT_PAGE }, units: [unit()] })
 		const { lock, curated, counts } = await verifyKommune(input)
@@ -174,7 +164,7 @@ describe("verifyKommune", () => {
 			website: ["accepted", BV],
 			phone: ["accepted", "62 00 00 00"],
 			email: ["accepted", "barnevern@eksempel.kommune.no"],
-			address: ["accepted", "Storgata 1, 2609 Lillehammer"],
+			address: ["accepted", "Storgata 1, 2999 Eksempelby"],
 			openingHours: ["accepted", `Mandag kl. 08:00${D}15:30`],
 		})
 		expect(u?.fields.address?.addressId).toBe("a1")
@@ -220,13 +210,13 @@ describe("verifyKommune", () => {
 
 	it("accepts an address Kartverket knows without the mobile that follows it on the page", async () => {
 		const page = html(
-			`${H1}<h2>Kontakt</h2><p>Besøksadresse: Storgata 1, 2609 Lillehammer. Telefon 900 00 000</p>`
+			`${H1}<h2>Kontakt</h2><p>Besøksadresse: Storgata 1, 2999 Eksempelby. Telefon 900 00 000</p>`
 		)
 		const { input } = setup({ pages: { [BV]: page }, units: [unit({ address: undefined })] })
 		const { lock } = await verifyKommune(input)
 		expect(lock.units[0]?.fields.address).toMatchObject({
 			status: "accepted",
-			value: "Storgata 1, 2609 Lillehammer",
+			value: "Storgata 1, 2999 Eksempelby",
 			addressId: "a1",
 		})
 		expect(lock.units[0]?.fields.address?.value).not.toContain("900")
@@ -434,10 +424,10 @@ describe("verifyKommune", () => {
 		const decisions = [
 			{
 				field: "address" as const,
-				value: "Storgata 1, 2609 Lillehammer",
+				value: "Storgata 1, 2999 Eksempelby",
 				sourceUrl: BV,
 				decision: "edit" as const,
-				editedValue: "Storgata 2, 2609 Lillehammer",
+				editedValue: "Storgata 2, 2999 Eksempelby",
 				decidedOn: "2026-11-06",
 			},
 		]
@@ -450,7 +440,7 @@ describe("verifyKommune", () => {
 		const { lock } = await verifyKommune(input)
 		expect(lock.units[0]?.fields.address).toMatchObject({
 			status: "accepted",
-			value: "Storgata 2, 2609 Lillehammer",
+			value: "Storgata 2, 2999 Eksempelby",
 			addressId: "a2",
 		})
 	})
@@ -668,7 +658,7 @@ describe("verifyKommune", () => {
 				"<h1>Eksempel legevakt</h1>",
 				"<h2>Kontakt</h2>",
 				"<p>Telefon: 62 00 00 00</p>",
-				"<p>Besøksadresse: Storgata 1, 2609 Lillehammer</p>",
+				"<p>Besøksadresse: Storgata 1, 2999 Eksempelby</p>",
 			].join("")
 		)
 		const legevakt = unit({
@@ -725,7 +715,7 @@ describe("verifyKommune", () => {
 describe("verifyAndWrite", () => {
 	it("writes the lock and curated files of a kommune that completes", async () => {
 		const { dir, input } = setup({ pages: { [BV]: UNIT_PAGE }, units: [unit()] })
-		await verifyAndWrite(join(dir, "data"), input)
+		await verifyAndWrite(join(dir, "data"), input, INPUTS)
 		expect(JSON.parse(readFileSync(lockPath(join(dir, "data"), "3405"), "utf8")).kommune).toBe(
 			"3405"
 		)
@@ -736,7 +726,7 @@ describe("verifyAndWrite", () => {
 
 	it("writes files data:check passes for a plain accepted unit", async () => {
 		const { dir, input } = setup({ pages: { [BV]: UNIT_PAGE }, units: [unit()] })
-		const counts = await verifyAndWrite(join(dir, "data"), input)
+		const counts = await verifyAndWrite(join(dir, "data"), input, INPUTS)
 		expect(counts.accepted).toBeGreaterThan(0)
 		expect(checkData(dir)).toEqual([])
 	})
@@ -763,7 +753,7 @@ describe("verifyAndWrite", () => {
 			units: [unit({ address: undefined })],
 			curated,
 		})
-		await verifyAndWrite(join(dir, "data"), input)
+		await verifyAndWrite(join(dir, "data"), input, INPUTS)
 		expect(
 			JSON.parse(readFileSync(lockPath(join(dir, "data"), "3405"), "utf8")).units[0].fields.phone
 				.value
@@ -778,7 +768,9 @@ describe("verifyAndWrite", () => {
 			if (to === lockPath(data, "3405")) throw Object.assign(new Error("full"), { code: "ENOSPC" })
 			renameSync(from, to)
 		}
-		await expect(verifyAndWrite(data, input, { rename })).rejects.toThrow("could not save the lock")
+		await expect(verifyAndWrite(data, input, INPUTS, { rename })).rejects.toThrow(
+			"could not save the lock"
+		)
 		expect(existsSync(join(data, "curated", "3405-lillehammer.json"))).toBe(true)
 		expect(existsSync(lockPath(data, "3405"))).toBe(false)
 	})
@@ -791,7 +783,7 @@ describe("verifyAndWrite", () => {
 		const data = join(dir, "data")
 		mkdirSync(join(data, "lock"), { recursive: true })
 		writeFileSync(lockPath(data, "3405"), '{"kommune":"3405","units":[]}\n')
-		await expect(verifyAndWrite(data, input)).rejects.toThrow()
+		await expect(verifyAndWrite(data, input, INPUTS)).rejects.toThrow()
 		expect(readFileSync(lockPath(data, "3405"), "utf8")).toBe('{"kommune":"3405","units":[]}\n')
 	})
 })
@@ -801,7 +793,7 @@ describe("review then verify", () => {
 		const page = html(`${H1}<h2>Kontakt</h2><p>Telefon: 62 00 00 00</p><p>Telefon: 62 00 00 02</p>`)
 		const { dir, input } = setup({ pages: { [BV]: page }, units: [unit({ address: undefined })] })
 		const data = join(dir, "data")
-		await verifyAndWrite(data, input)
+		await verifyAndWrite(data, input, INPUTS)
 		expect(
 			JSON.parse(readFileSync(lockPath(data, "3405"), "utf8")).units[0].fields.phone.status
 		).toBe("review")
@@ -822,7 +814,7 @@ describe("review then verify", () => {
 		stdin.end("e\n62 00 00 09\n\n")
 		expect(await done).toMatchObject({ outcome: "done", answered: 1 })
 		const curated = JSON.parse(readFileSync(files[0]?.curatedPath ?? "", "utf8")) as CuratedFile
-		await verifyAndWrite(data, { ...input, curated })
+		await verifyAndWrite(data, { ...input, curated }, INPUTS)
 		const phone = JSON.parse(readFileSync(lockPath(data, "3405"), "utf8")).units[0].fields.phone
 		expect(phone).toMatchObject({ status: "accepted", value: "62 00 00 09" })
 		expect(phone.evidence).toMatchObject({ kind: "decision", decidedOn: "2026-11-06" })
@@ -832,6 +824,19 @@ describe("review then verify", () => {
 
 describe("verifyEach", () => {
 	const counts = (kommune: string) => ({ kommune }) as unknown as VerifyCounts
+	it("reports each kommune it finishes, with a running count", async () => {
+		const lines: string[] = []
+		await verifyEach(
+			["3405", "3407", "3411"].map((kommune) => ({ kommune })),
+			async ({ kommune }) => {
+				if (kommune === "3407") throw new VerifyError("3407: the curated file is not valid JSON")
+				return counts(kommune)
+			},
+			(k, at, of) => lines.push(`${k.kommune} ${at} of ${of}`)
+		)
+		expect(lines).toEqual(["3405 1 of 3", "3411 3 of 3"])
+	})
+
 	it("finishes every kommune after one that stops, and names each one not finished", async () => {
 		const run = async ({ kommune }: { kommune: string }) => {
 			if (kommune === "3405") throw new VerifyError("3405: the curated file is not valid JSON")
@@ -866,5 +871,124 @@ describe("readCuratedFile", () => {
 		expect(() => readCuratedFile(bad, "3405")).toThrow(
 			"3405: the curated file does not match its schema"
 		)
+	})
+})
+
+describe("the address place part", () => {
+	const page = (line: string) => html(`${H1}<h2>Kontakt</h2><p>Besøksadresse: ${line}</p>`)
+	// Kartverket's answer for Storgata 3: postcode 2999, and the poststed given (null: none).
+	const storgata3 = (poststed: string | null, postnummer = "2999") =>
+		fakeGet({
+			...KARTVERKET,
+			[addressQuery("storgata 3", "3405")]: address("a3", "Storgata 3", postnummer, poststed),
+		})
+	const lockFor = async (line: string, get: Get, curated?: CuratedFile) => {
+		const { input } = setup({
+			pages: { [BV]: page(line) },
+			units: [unit({ address: undefined })],
+			get,
+			curated,
+		})
+		return (await verifyKommune(input)).lock
+	}
+
+	it("cuts a trailing name from the value, so redaction removes it from the quote too", async () => {
+		const lock = await lockFor("Storgata 3, 2999 Eksempelby Kari Nordmann", storgata3("EKSEMPELBY"))
+		expect(lock.units[0]?.fields.address).toMatchObject({
+			status: "accepted",
+			value: "Storgata 3, 2999 Eksempelby",
+			addressId: "a3",
+		})
+		expect(JSON.stringify(lock)).not.toMatch(/Kari|Nordmann/)
+	})
+
+	it("cuts a trailing Telefon from the value", async () => {
+		const lock = await lockFor(
+			"Storgata 3, 2999 Eksempelby Telefon 62 00 00 00",
+			storgata3("EKSEMPELBY")
+		)
+		expect(lock.units[0]?.fields.address).toMatchObject({
+			status: "accepted",
+			value: "Storgata 3, 2999 Eksempelby",
+		})
+	})
+
+	it("leaves a clean value as the page wrote it", async () => {
+		const lock = await lockFor("Storgata 3, 2999 Eksempelby", storgata3("EKSEMPELBY"))
+		expect(lock.units[0]?.fields.address).toMatchObject({
+			status: "accepted",
+			value: "Storgata 3, 2999 Eksempelby",
+			addressId: "a3",
+		})
+	})
+
+	it("sends a different postcode to review through the validity gate, with the text before the comma alone", async () => {
+		// pickAddress refuses a record with another postcode, so there is no hit and no place-part check.
+		const lock = await lockFor("Storgata 3, 2998 Eksempelby Kari Nordmann", storgata3("EKSEMPELBY"))
+		const field = lock.units[0]?.fields.address
+		expect(field).toMatchObject({
+			status: "review",
+			value: "Storgata 3",
+			reason: "validity: Kartverket does not know the address",
+		})
+		expect(field?.addressId).toBeUndefined()
+		expect(JSON.stringify(lock)).not.toMatch(/Kari|Nordmann/)
+	})
+
+	it("does not count a register peer with the same line as a disagreement", async () => {
+		// Brreg states the identical line, so it is the same claim as the page's, not a rival.
+		const { input } = setup({
+			pages: { [BV]: page("Storgata 3, 2998 Eksempelby") },
+			units: [unit({ address: "Storgata 3, 2998 EKSEMPELBY" })],
+			get: storgata3("EKSEMPELBY"),
+		})
+		const lock = (await verifyKommune(input)).lock
+		expect(lock.units[0]?.fields.address).toMatchObject({
+			status: "review",
+			value: "Storgata 3",
+			reason: "validity: Kartverket does not know the address",
+		})
+	})
+
+	it("sends an answer with no poststed to review, with the street text alone", async () => {
+		const lock = await lockFor("Storgata 3, 2999 Eksempelby Kari Nordmann", storgata3(null))
+		expect(lock.units[0]?.fields.address).toMatchObject({
+			status: "review",
+			value: "Storgata 3",
+			reason: PLACE_MISMATCH,
+			addressId: "a3",
+		})
+		expect(JSON.stringify(lock)).not.toMatch(/Kari|Nordmann/)
+	})
+
+	it("sends a hyphenated poststed to review, and my accept settles it", async () => {
+		const line = "Storgata 3, 2999 Nordre-Eksempelby"
+		const before = await lockFor(line, storgata3("NORDRE EKSEMPELBY"))
+		expect(before.units[0]?.fields.address).toMatchObject({
+			status: "review",
+			value: "Storgata 3",
+			reason: PLACE_MISMATCH,
+		})
+		const decisions = [
+			{
+				field: "address" as const,
+				value: "Storgata 3",
+				sourceUrl: BV,
+				decision: "accept" as const,
+				decidedOn: "2026-11-06",
+			},
+		]
+		const curated: CuratedFile = {
+			kommune: "3405",
+			name: "Lillehammer",
+			units: [answer(decisions)],
+		}
+		const after = await lockFor(line, storgata3("NORDRE EKSEMPELBY"), curated)
+		expect(after.units[0]?.fields.address).toMatchObject({
+			status: "accepted",
+			value: "Storgata 3",
+			addressId: "a3",
+		})
+		expect(after.units[0]?.fields.address?.reason).toBeUndefined()
 	})
 })

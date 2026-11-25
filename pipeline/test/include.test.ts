@@ -216,3 +216,105 @@ describe("matchUnits", () => {
 		expect(result.groups[0]).toMatchObject({ unitId: "org:999999993", providerType: "offentlig" })
 	})
 })
+
+// One Nav office is two Brreg units: the state part, which Nav's office list names, and the
+// kommune part under the kommune, with the same name. The kommune's page about the office is the
+// same office (ruled 25.11.2026), so it joins the office's unit instead of making a second one.
+describe("matchUnits: the kommune's page about a Nav office", () => {
+	const NAV_PAGE = "https://www.nav.no/kontor/nav-eksempel"
+	const state = unit({
+		orgNumber: "999999993",
+		name: "NAV EKSEMPEL",
+		naeringskode: "88.995",
+		parent: "874652202",
+		website: undefined,
+		address: undefined,
+	})
+	const navPage = page(NAV_PAGE, { orgNumber: "999999993" }, "Nav Eksempel")
+	const national = new Set([NAV_PAGE])
+	const alone = matchUnits({ ...base, national, units: [state], pages: [navPage] }).groups[0]
+
+	it("folds a same-named kommune unit and its page into the office's unit", () => {
+		const kommunePart = unit({
+			orgNumber: "999999994",
+			name: "NAV EKSEMPEL",
+			naeringskode: "88.995",
+			parent: "999999980",
+			website: `${K}/nav/`,
+		})
+		const result = matchUnits({
+			...base,
+			national,
+			units: [state, kommunePart],
+			pages: [navPage, page(`${K}/nav/`, {}, "Nav Eksempel")],
+		})
+		expect(result.groups.map((g) => g.unitId)).toEqual(["org:999999993"])
+		expect(result.groups[0]?.pages.map((p) => p.finalUrl)).toEqual([NAV_PAGE, `${K}/nav/`])
+		expect(result.groups[0]?.inclusion).toEqual(alone?.inclusion)
+	})
+
+	it("never folds a unit I answered no to include, so its page stays out of the office", () => {
+		const kommunePart = unit({
+			orgNumber: "999999994",
+			name: "NAV EKSEMPEL",
+			naeringskode: "88.995",
+			parent: "999999980",
+			website: `${K}/nav/`,
+		})
+		const result = matchUnits({
+			...base,
+			national,
+			units: [state, kommunePart],
+			pages: [navPage, page(`${K}/nav/`, {}, "Nav Eksempel")],
+			excluded: new Set(["org:999999994"]),
+		})
+		expect(result.groups.map((g) => g.unitId)).toEqual(["org:999999993", "org:999999994"])
+		expect(result.groups[0]?.pages.map((p) => p.finalUrl)).toEqual([NAV_PAGE])
+	})
+
+	it("never folds a unit into an office I answered no to include, so my yes to the unit survives", () => {
+		const kommunePart = unit({
+			orgNumber: "999999994",
+			name: "NAV EKSEMPEL",
+			naeringskode: "88.995",
+			parent: "999999980",
+			website: `${K}/nav/`,
+		})
+		const result = matchUnits({
+			...base,
+			national,
+			units: [state, kommunePart],
+			pages: [navPage, page(`${K}/nav/`, {}, "Nav Eksempel")],
+			excluded: new Set(["org:999999993"]),
+		})
+		expect(result.groups.map((g) => g.unitId)).toEqual(["org:999999993", "org:999999994"])
+		expect(result.groups[1]?.pages.map((p) => p.finalUrl)).toEqual([`${K}/nav/`])
+	})
+
+	it("folds a kommune page with no Brreg unit that names the office", () => {
+		const result = matchUnits({
+			...base,
+			national,
+			units: [state],
+			pages: [navPage, page(`${K}/nav/`, {}, "Nav  eksempel")],
+		})
+		expect(result.groups.map((g) => g.unitId)).toEqual(["org:999999993"])
+		expect(result.groups[0]?.pages).toHaveLength(2)
+	})
+
+	it("keeps a unit apart whose name only begins with the office's name", () => {
+		const other = unit({
+			orgNumber: "999999995",
+			name: "NAV EKSEMPEL ARBEID OG YTELSER",
+			naeringskode: "84.300",
+			website: `${K}/ytelser/`,
+		})
+		const result = matchUnits({
+			...base,
+			national,
+			units: [state, other],
+			pages: [navPage, page(`${K}/ytelser/`, {}, "Nav Eksempel arbeid og ytelser")],
+		})
+		expect(result.groups.map((g) => g.unitId)).toEqual(["org:999999993", "org:999999995"])
+	})
+})

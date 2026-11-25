@@ -5,8 +5,11 @@ Finds, checks and refreshes Varde's service data. Design:
 
 So far: the schema for `data/curated/` and `data/lock/`, the five verification gates, the
 answer key and the golden test (PR 1), discover and fetch (PR 2), and extract, verify and
-review (PR 3). Extraction is rule-based: no model and no page text leaves the machine. Nothing
-here writes to the repo's `data/` yet; PR 4 commits the pilot's lock files.
+review (PR 3). Extraction is rule-based: no model and no page text leaves the machine.
+PR 4 added the pilot run: one full run over Oslo and the 46 Innlandet kommuner, committed as a
+scored baseline in `data/` and `docs/pilot/pilot-report.md`. Nothing in `data/` reaches the
+site until spec B's publish step, and `data:check --publish` refuses while
+`test/known-wrong.json` lists a value.
 
 ## Commands
 
@@ -16,18 +19,25 @@ Run from `pipeline/` (Node 24 or newer).
 npm ci
 npm test              # unit, gate, stage and golden tests; none touches the network
 npm run typecheck
-npm run data:check    # validates every file in data/
+npm run data:check    # validates every file in data/; add -- --publish before a publish
 npm run schema        # rewrites schema/*.schema.json after a schema change
-npm run discover -- --only 34,0301      # Innlandet and Oslo: units and pages, no page text
-npm run fetch -- --only 3405 --limit 3  # pages discover listed, into the cache
-npm run extract -- --only 3405          # field values with their quotes, into the cache
-npm run verify -- --data <dir> --only 3405 --nklm-file <path>   # the five gates, lock and curated files
-npm run review -- --data <dir>          # my answers, one item at a time, in a terminal
+npm run discover -- --only pilot                # Oslo and Innlandet (or --only 34,0301): units and pages, no page text
+npm run fetch -- --only pilot --national        # pages discover listed, into the cache, scripts made inert; --resume after a stop
+npm run extract -- --only pilot --national      # field values with their quotes, into the cache
+npm run verify -- --data ../data --only pilot --nklm-fetch   # the five gates, lock and curated files
+npm run review -- --data ../data                # my answers, one item at a time, in a terminal
+npm run score -- --only pilot                   # the pass mark and docs/pilot/pilot-report.md
+npm run sweep -- --only pilot                   # capitalised words left in the locks, for me to read
 npm run recall-report > ../.cache/recall-report.md  # discover's output against the 138-row answer key
+npm run suspect-sites                           # Brreg websites that may have changed hands (--all for weak signs)
 ```
 
-`verify` and `review` need `--data <dir>`, a folder holding `curated/` and `lock/`. Until PR 4,
-`verify` refuses the repo's own `data/` and every folder inside it. Only one of them runs in a
+A site in the strong tier of `suspect-sites` (gambling spam) goes into `UNSAFE_DOMAINS` in
+`src/sources/hosts.ts` once I have looked at it. That list is never fetched, listed or kept as
+a website.
+
+`verify` and `review` need `--data <dir>`, a folder holding `curated/` and `lock/`. The pilot
+writes to the repo's own `data/` (`--data ../data`). Only one of them runs in a
 data folder at a time: each holds `<data>/.pipeline.lock` while it runs and refuses to start
 when the file is there. A run that was killed outright can leave the file behind; delete it
 when no verify or review is running. `verify --nklm-fetch` downloads NKLM's legevakt file from
@@ -39,11 +49,105 @@ which reads and counts and writes nothing to `--data`. With `--nklm-fetch` it st
 NKLM file in the cache. Both commands take `--cache <dir>` (default `.cache/` at the repo root)
 for discover's and extract's output, and `review --kommune 3405` walks one kommune only.
 
+`fetch`, `extract` and `verify` each hold `<cache>/pages/run.lock` while they run, and
+`discover` holds it while it writes its files and purges, so two of them never share a cache.
+A lock left by a process that is gone is taken over. `score` and `sweep` only read and take
+neither lock. Run while `verify` or `review` writes to `data/`, they would read a mix of old
+and new locks, so I start them only after. Each stage prints a line when a kommune is done,
+with a running count, and `fetch` prints a line about every five minutes.
+
+`fetch --resume` skips a page the same run already fetched and any page under 24 hours old. A
+`fetch` without `--resume` starts a new run for the whole cache, whatever its `--only`: it
+replaces `pages/run.json` and deletes `pages/report.json`, so every other kommune's stops and
+not-fetched lines are gone until a full `npm run fetch -- --only pilot --national`.
+`pages/run.json` also records whether the run finished, and `verify` and `score` refuse while
+a fetch stopped and was never resumed, or while `run.json` comes from a fetch that ran before
+this check existed. Either way the remedy is one `fetch --resume` with the same selection.
+`verify --resume` skips a kommune only when its lock's `inputs` (the hashes of its extraction file, its discover entry, the national extraction file and
+its curated file, the NKLM edition and `RULES_VERSION`) all match. A change to a rule file (`RULE_PATHS` in
+`src/verify/rules.ts`) needs two edits there: a new `RULES_FINGERPRINT`, which
+`test/rules.test.ts` asks for, and a bump of `RULES_VERSION`, which no test checks. Without the
+bump `verify --resume` keeps every old lock.
+
+`extract --offline` and `verify --offline` fetch nothing and let nothing expire: a page or a
+Kartverket answer missing from the cache stops the kommune and names what it missed.
+`verify --offline` does not ask for the status of a website or chat URL I typed in review
+again: its status comes from the page manifest when that holds the URL, and otherwise my
+decision stands. Gap PRs score this way, so a rule change is never mixed with changes on the
+source pages. An offline `verify` writes no Kartverket counts and no time for the PR body, and
+a resumed online one adds its counts and time to the earlier run's.
+
+Kartverket's address API gets its own pace, one request a second, and its answers are cached
+for 30 days in `<cache>/kartverket/`, each file named by a hash of its search. The purge in
+`discover`, `fetch` and `verify` clears them when they are past that age.
+
 `data:check` accepts a value I edited when the curated file holds a matching `edit` decision, and
 it grounds every value the same way the grounding gate does (a website by its source page, hours
 by their quote). An answer settles a Lavterskel question only when the rule itself is unsure: if
 the rule gives an automatic yes or no that the value contradicts, the item stays in review.
 When such an item is in review, `r` (drop the field) is the only answer that overrules the rule.
+
+## Pilot run
+
+Once, on my PC, in a Terminal tab I can see. Ctrl+C stops any stage; run it again with
+`--resume` (fetch, verify) or as it was (discover, extract).
+
+1. Freeze the answer key from the live site, so no disagreement comes from an old freeze:
+   download `resources.nb.json`, `resources.en.json` and `municipalities.json` from
+   `https://varde.pages.dev/data/` into a folder, then
+   `npm run key:freeze -- <folder> <yyyy-mm-dd>`.
+2. Keep the PC awake. The slowest host at a 5-second pace sets the time, likely an afternoon
+   into the evening.
+3. Run, each with `--only pilot`:
+
+   ```bash
+   npm run discover -- --only pilot
+   npm run fetch -- --only pilot --national
+   npm run extract -- --only pilot --national
+   npm run verify -- --data ../data --only pilot --nklm-fetch
+   npm run score -- --only pilot --pr-body ../.cache/pr-body.md
+   ```
+
+   If `score` refuses because a kommune failed on a timeout, a network error or a server
+   error, run `npm run fetch -- --only pilot --national --resume`, then extract (with
+   `--national` again), `verify --resume` and score again. `score` also refuses when
+   discover's files lack a pilot kommune or a kommune that blocks ClaudeBot has no site there:
+   it names the kommune numbers, and I run `npm run discover -- --only pilot` again. A
+   narrower `--only` replaces discover's whole report, so it never fixes this.
+4. `npm run sweep -- --only pilot | less` in a terminal outside any AI tool, right after the
+   first score. The pager keeps the top of the list from scrolling away and writes no file;
+   `--only 3405` reads one kommune at a time instead. An AI session may read the lines above
+   the read-yourself heading. I read the lines under it myself and never paste them into an AI
+   session: the seven that block ClaudeBot, and any unit whose page or value lies on one of
+   their sites, whatever its kommune. A value's own first word is listed too, so a one-word name
+   shows. A real name means a redaction fix, a test fixture and a new `verify`, never a hand
+   edit of a lock.
+5. `npm run score -- --only pilot --seed-blocked` writes "check by hand" entries for the seven
+   kommuner that block ClaudeBot. I check those pages myself in a browser.
+6. Only after I have read the sweep and settled any name in it:
+   `npm run score -- --only pilot --todo ../.cache/pilot-todo.json` lists the other open
+   checks, without the seven kommuner or any page on their sites. A fresh Claude session
+   reads only that file and the live pages, and writes its proposals into
+   `test/pilot-checks.json` with `by: "proposed"` and the item's `fingerprint` (sha256 of the
+   value it rules on, never the value). A check holds for that value only: when the lock's value
+   changes, `score` refuses it as stale until I rule again. I rule on each and set `by: "me"`; every
+   "pipeline wrong" ruling also goes into `test/known-wrong.json`.
+7. `npm run score -- --only pilot --pr-body ../.cache/pr-body.md` once more, then commit
+   `data/lock/*.json`, `data/curated/*.json`, `docs/pilot/pilot-report.md`,
+   `test/known-wrong.json`, `test/pilot-checks.json` and `test/answer-key.json` if the freeze
+   changed it. Only the `.json` files: a `<file>.<pid>.tmp` left by a save that failed holds
+   values like a lock, and `data:check` flags one.
+
+Gap PRs re-run these from the local caches, which takes minutes:
+
+```bash
+npm run extract -- --only pilot --national --offline
+npm run verify -- --data ../data --only pilot --offline --resume
+npm run score -- --only pilot
+```
+
+The report states the date of the oldest page behind the locks, so a re-baseline after the
+90-day purge shows as one.
 
 ## Review
 
@@ -79,7 +183,8 @@ turns colour off, and meaning never rests on colour. `review` refuses to run wit
 interactive terminal. Git Bash's own window is not one to Node: run it in PowerShell or Windows
 Terminal, or start it as `winpty npm run review -- --data <dir>`.
 
-`--only` takes kommune numbers or two-digit fylke prefixes, and `discover` requires it. An
+`--only` takes kommune numbers, two-digit fylke prefixes or `pilot`, and `discover` requires
+it. `score` takes `--only pilot` and nothing else. An
 `--only` that matches no kommune stops `discover` before it writes anything, and a `fetch`
 selection with no pages exits with code 2 and leaves `pages/report.json` as it was.
 `discover` and `fetch` take `--dry-run` (read and report, write nothing) and `--cache <dir>`
@@ -106,6 +211,10 @@ source) and `--national`, which adds Nav offices and catalogue findings.
 - A 429 or 503 waits for `Retry-After`; a second one stops the host for the run. Outside a
   host's `Visit-time` the host is skipped. A timeout, a server error, 30 seconds or 5 MB end
   a request; the run goes on and lists what it skipped.
+- A skipped redirect is listed under the URL fetch asked for. When the page redirected to its
+  host's www twin, verify reads the twin's stop as the site's own. A redirect to a third host
+  (an old domain to a new one) is not followed there: such a kommune reads as not settled, and
+  `fetch --resume` cannot change it.
 - The manifest (`pages/manifest.json` in the cache) holds the pages fetched with status 200.
   Every other final status sits in `pages/report.json`. A page that later stops answering
   keeps its manifest entry until the 90-day purge.
@@ -115,7 +224,9 @@ source) and `--national`, which adds Nav offices and catalogue findings.
 - Raw pages can hold staff names. They live in the cache folder only (gitignored here, the
   job's temporary folder in Actions), and a local cache drops them after 90 days.
 - Commands print counts, hosts, kommune numbers and reasons. Never page text, unit names,
-  org numbers, phone numbers or URLs; URL lists go to report files in the cache folder.
+  org numbers, phone numbers or URLs; URL lists go to report files in the cache folder. Two
+  exceptions, both local only: `sweep` prints unit ids and words from the locks, and an
+  `--offline` miss names the URL or the search it missed.
 - A role mobile keeps two quotes only, the role word and the number. Every other quote has its
   possible names replaced by `[navn]` before it is stored. A value is stored as the page writes
   it, so a name that is part of a value stays: a street named after a person, or an hours line
@@ -124,9 +235,18 @@ source) and `--national`, which adds Nav offices and catalogue findings.
 - Text I type in review (a reason, a role, an edited value) is public once the curated file is
   committed. Review warns me about a possible person name before it saves one.
 - Brreg sole proprietorships are dropped at the reader, and discover reads no phone or email.
+  A Brreg address with a "c/o" or "v/" mark is dropped whole: the line names a person, and the
+  street is theirs. So is a line that opens with "co" or "att", and a lower-case "ved" before a
+  capital. A place written after "v/" loses its address too; the rule stays simple so no person
+  slips through. Discover files written before this come back without such an address.
 - A catalogue only points to a provider's own page; no value is taken from it.
 - Do not open or print cached pages. If an AI tool helps with this code, it must never see a
   page from a kommune that blocks ClaudeBot.
+- No AI session opens, prints, quotes or reviews these, since they hold text from the pages of
+  the seven kommuner that block ClaudeBot: `data/lock/3403.json`, `3412.json`, `3413.json`,
+  `3414.json`, `3415.json`, `3417.json` and `3419.json`, `docs/pilot/pilot-report.md`, and the
+  `sweep` lines under its read-yourself heading. A review of a PR that changes them leaves those paths out.
+  The `sweep` lines above its read-yourself heading may be read in an AI session.
 
 A Dependabot bump of `zod` can change the exported schemas. The snapshot test then fails on
 purpose: run `npm run schema` in that PR and commit the result.

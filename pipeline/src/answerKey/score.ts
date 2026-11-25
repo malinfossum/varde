@@ -1,9 +1,11 @@
 import { comparable } from "../gates/compare.ts"
 import type { FieldName } from "../schema/common.ts"
 import type { LockFile, LockUnit } from "../schema/lock.ts"
+import { valueFingerprint } from "../score/checks.ts"
 import type { AnswerKey, KeyRow } from "./schema.ts"
 
-export type Wrong = { keyId: number; unitId: string; field: string }
+// fingerprint: the pipeline value's, as valueFingerprint gives it, so a ruling matches that value only.
+export type Wrong = { keyId: number; unitId: string; field: string; fingerprint: string }
 export type Score = {
 	units: number
 	unitsWithReview: number
@@ -11,6 +13,8 @@ export type Score = {
 	found: number
 	wrong: Wrong[]
 	badgeMismatches: number[]
+	// Each badge mismatch with its unit, as a wrong value of the field lowThreshold, for the ratchet.
+	badgeWrong: Wrong[]
 	pass: boolean
 }
 
@@ -26,20 +30,35 @@ const COMPARED = [
 	"alwaysOpen",
 ] as const satisfies readonly FieldName[]
 
-function accepted(unit: LockUnit, field: FieldName): string | boolean | undefined {
+// A field's value when its status counts: accepted only, or with anyStatus accepted or in review.
+// A dropped field never counts.
+function held(unit: LockUnit, field: FieldName, anyStatus: boolean): string | boolean | undefined {
 	const f = unit.fields[field]
-	return f?.status === "accepted" ? f.value : undefined
+	if (f === undefined) return undefined
+	return f.status === "accepted" || (anyStatus && f.status === "review") ? f.value : undefined
 }
 
-// A unit matches a key row by name, or (when it was renamed) by address and phone together.
-export function matchKeyRow(unit: LockUnit, rows: readonly KeyRow[]): KeyRow | undefined {
-	const name = accepted(unit, "name")
+function accepted(unit: LockUnit, field: FieldName): string | boolean | undefined {
+	return held(unit, field, false)
+}
+
+// A unit matches a key row by name, or (when it was renamed) by address and phone together. With
+// anyStatus the name, address and phone may still wait in review: a unit that finds the row
+// counts as found while I settle its fields (Decided 8). score finds rows this way too, and
+// compares accepted values only.
+export function matchKeyRow(
+	unit: LockUnit,
+	rows: readonly KeyRow[],
+	options: { anyStatus?: boolean } = {}
+): KeyRow | undefined {
+	const anyStatus = options.anyStatus === true
+	const name = held(unit, "name", anyStatus)
 	if (typeof name === "string") {
 		const byName = rows.find((r) => comparable("name", r.name) === comparable("name", name))
 		if (byName !== undefined) return byName
 	}
-	const address = accepted(unit, "address")
-	const phone = accepted(unit, "phone")
+	const address = held(unit, "address", anyStatus)
+	const phone = held(unit, "phone", anyStatus)
 	if (typeof address !== "string" || typeof phone !== "string") return undefined
 	return rows.find(
 		(r) =>
@@ -64,6 +83,7 @@ export function score(input: {
 	const found = new Set<number>()
 	const wrong: Wrong[] = []
 	const badgeMismatches: number[] = []
+	const badgeWrong: Wrong[] = []
 	let units = 0
 	let unitsWithReview = 0
 	for (const lock of input.locks) {
@@ -71,7 +91,8 @@ export function score(input: {
 		for (const unit of lock.units) {
 			units++
 			if (Object.values(unit.fields).some((f) => f?.status === "review")) unitsWithReview++
-			const row = matchKeyRow(unit, rows)
+			// A unit whose name still waits in review is still compared on its accepted values.
+			const row = matchKeyRow(unit, rows, { anyStatus: true })
 			if (row === undefined) continue
 			found.add(row.id)
 			for (const field of COMPARED) {
@@ -79,7 +100,12 @@ export function score(input: {
 				const expected = row.fields[field]
 				if (value === undefined || expected === null) continue
 				if (comparable(field, value) !== comparable(field, expected)) {
-					wrong.push({ keyId: row.id, unitId: unit.unitId, field })
+					wrong.push({
+						keyId: row.id,
+						unitId: unit.unitId,
+						field,
+						fingerprint: valueFingerprint(field, value),
+					})
 				}
 			}
 			const badge = accepted(unit, "lowThreshold")
@@ -89,6 +115,12 @@ export function score(input: {
 				!input.decideOnce.includes(row.id)
 			) {
 				badgeMismatches.push(row.id)
+				badgeWrong.push({
+					keyId: row.id,
+					unitId: unit.unitId,
+					field: "lowThreshold",
+					fingerprint: valueFingerprint("lowThreshold", badge),
+				})
 			}
 		}
 	}
@@ -98,5 +130,14 @@ export function score(input: {
 		unitsWithReview * 10 <= units &&
 		found.size * 10 >= keyRows * 9 &&
 		badgeMismatches.length === 0
-	return { units, unitsWithReview, keyRows, found: found.size, wrong, badgeMismatches, pass }
+	return {
+		units,
+		unitsWithReview,
+		keyRows,
+		found: found.size,
+		wrong,
+		badgeMismatches,
+		badgeWrong,
+		pass,
+	}
 }

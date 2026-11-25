@@ -128,3 +128,179 @@ describe("withCost", () => {
 		expect(withCost(phone, "free")).toBe(phone)
 	})
 })
+
+describe("unitCandidates: the page heading as the name", () => {
+	const heading = (value: string): ExtractedCandidate => ({
+		field: "name",
+		value,
+		evidence: { kind: "quote", quotes: [value] },
+		origin: "unitPage",
+	})
+	const unit = {
+		orgNumber: "999999991",
+		name: "EKSEMPEL TURLAG",
+		orgForm: "FLI",
+		register: "enheter" as const,
+	}
+	const nameOf = (value: string, over: Partial<UnitGroup>) =>
+		unitCandidates({ ...base, group: group(page([heading(value)]), over) }).chosen.find(
+			(c) => c.candidate.field === "name"
+		)?.candidate.value
+
+	it("keeps a heading that names the Brreg unit", () => {
+		expect(nameOf("Eksempel turlag", { unit, matchName: unit.name })).toBe("Eksempel turlag")
+	})
+
+	// Ruled 23.11.2026: a homepage's top heading is often a news item naming a person.
+	it("drops a heading that does not name the Brreg unit", () => {
+		expect(nameOf("Pris til Kari Nordmann", { unit, matchName: unit.name })).toBeUndefined()
+	})
+
+	// Ruled 24.11.2026: the old check passed when the Brreg name sat anywhere in the heading, even
+	// inside a URL, so a news headline and sentences about the unit were stored as its name.
+	it("drops a heading with words the Brreg name does not hold, or with a URL", () => {
+		for (const value of [
+			"Pris til Kari Nordmann deles ut https://www.eksempel-turlag.no/2026/pris/",
+			"Velkommen til Eksempel turlag!",
+			"Eksempel turlag er en frivillig organisasjon for alle",
+			"Eksempel turlag https://www.eksempelturlag.no/",
+			"eksempelturlag.no",
+		]) {
+			expect(nameOf(value, { unit, matchName: unit.name }), value).toBeUndefined()
+		}
+	})
+
+	it("keeps a heading that is the Brreg name in other case or a shorter form", () => {
+		const long = { ...unit, name: "EKSEMPEL TURLAG OG TURISTFORENING" }
+		expect(nameOf("EKSEMPEL TURLAG", { unit, matchName: unit.name })).toBe("EKSEMPEL TURLAG")
+		expect(nameOf("Eksempel turlag", { unit: long, matchName: long.name })).toBe("Eksempel turlag")
+	})
+
+	it("keeps the heading of a unit no register knows", () => {
+		expect(nameOf("Pris til Kari Nordmann", {})).toBe("Pris til Kari Nordmann")
+	})
+})
+
+describe("unitCandidates: a Nav office page's heading", () => {
+	// Ruled 23.11.2026: Brreg names a Nav office by region and street, so its own page's heading
+	// never matches the register name, and a nav.no office page holds no news.
+	it("keeps the heading as the name though it does not name the Brreg unit", () => {
+		const url = "https://www.nav.no/kontor/nav-eksempel"
+		const p: ExtractedPage = {
+			...page([
+				{
+					field: "name",
+					value: "Nav Eksempel",
+					evidence: { kind: "quote", quotes: ["Nav Eksempel"] },
+					origin: "unitPage",
+				},
+			]),
+			url,
+			finalUrl: url,
+		}
+		const unit = {
+			orgNumber: "999999992",
+			name: "NAV INNLANDET EKSEMPELVEGEN 4",
+			orgForm: "BEDR",
+			register: "underenheter" as const,
+		}
+		const { chosen } = unitCandidates({ ...base, group: group(p, { unit, matchName: unit.name }) })
+		expect(chosen.find((c) => c.candidate.field === "name")?.candidate.value).toBe("Nav Eksempel")
+	})
+})
+
+// Ruled 25.11.2026: for a Nav office, the nav.no office page wins over the kommune's page about
+// the office for website, opening hours and address, whatever the origin.
+describe("unitCandidates: a Nav office with the kommune's page as well", () => {
+	it("takes website, opening hours and address from the nav.no office page", () => {
+		const NAV = "https://www.nav.no/kontor/nav-eksempel"
+		const quote = (field: ExtractedCandidate["field"], value: string): ExtractedCandidate => ({
+			field,
+			value,
+			evidence: { kind: "quote", quotes: [value] },
+			origin: "unitContact",
+		})
+		const nav = (field: ExtractedCandidate["field"], value: string): ExtractedCandidate => ({
+			field,
+			value,
+			evidence: { kind: "register", register: "nav", recordId: "0499" },
+			origin: "register",
+		})
+		const kommunePage = page([
+			quote("website", URL_A),
+			quote("openingHours", "Mandag-fredag 08:00-15:00"),
+			quote("address", "Storgata 1, 2609 Lillehammer"),
+			quote("email", "nav@eksempel.kommune.no"),
+		])
+		const navPage: ExtractedPage = {
+			...page([
+				{ ...quote("website", NAV), origin: "unitPage" },
+				nav("openingHours", "Mandag-fredag 10:00-14:00"),
+				nav("address", "Storgata 2, 2609 Lillehammer"),
+			]),
+			url: NAV,
+			finalUrl: NAV,
+		}
+		const { chosen } = unitCandidates({
+			...base,
+			group: group(kommunePage, { pages: [kommunePage, navPage] }),
+		})
+		const from = (field: string) => chosen.find((c) => c.candidate.field === field)?.candidate
+		expect(from("website")).toMatchObject({ value: NAV, sourceUrl: NAV })
+		expect(from("openingHours")).toMatchObject({
+			value: "Mandag-fredag 10:00-14:00",
+			sourceUrl: NAV,
+		})
+		expect(from("address")).toMatchObject({ value: "Storgata 2, 2609 Lillehammer", sourceUrl: NAV })
+		expect(from("email")?.sourceUrl).toBe(URL_A)
+	})
+
+	// Ruled 25.11.2026: the kommune page's value for those fields is a lower source, not a
+	// disagreement for me. A register still counts.
+	it("leaves the kommune page's values for those fields out of the peers, and keeps Brreg", () => {
+		const NAV = "https://www.nav.no/kontor/nav-eksempel"
+		const quote = (field: ExtractedCandidate["field"], value: string): ExtractedCandidate => ({
+			field,
+			value,
+			evidence: { kind: "quote", quotes: [value] },
+			origin: "unitContact",
+		})
+		const kommunePage = page([
+			quote("website", URL_A),
+			quote("openingHours", "Mandag-fredag 08:00-15:00"),
+			quote("address", "Storgata 1, 2609 Lillehammer"),
+			quote("email", "nav@eksempel.kommune.no"),
+		])
+		const navPage: ExtractedPage = {
+			...page([
+				{ ...quote("website", NAV), origin: "unitPage" },
+				{
+					...quote("openingHours", "Mandag-fredag 10:00-14:00"),
+					evidence: { kind: "register", register: "nav", recordId: "0499" },
+					origin: "register",
+				},
+			]),
+			url: NAV,
+			finalUrl: NAV,
+		}
+		const unit = {
+			orgNumber: "999999991",
+			name: "NAV EKSEMPEL",
+			orgForm: "BEDR",
+			address: "Storgata 3, 2609 Lillehammer",
+			register: "underenheter" as const,
+		}
+		const { peers } = unitCandidates({
+			...base,
+			group: group(kommunePage, { pages: [kommunePage, navPage], unit }),
+		})
+		const sources = (field: string) =>
+			peers.filter((p) => p.field === field).map((p) => p.sourceUrl)
+		expect(sources("website")).toEqual([NAV])
+		expect(sources("openingHours")).toEqual([NAV])
+		expect(sources("email")).toEqual([URL_A])
+		// No nav.no address here, so the kommune page's address stays a peer, beside Brreg's.
+		expect(sources("address")).toHaveLength(2)
+		expect(sources("address")).toContain(URL_A)
+	})
+})

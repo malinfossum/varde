@@ -1,0 +1,636 @@
+{
+	"kommune": "3431",
+	"inputs": {
+		"extraction": "sha256:2e54837378f765e9ff5eb606ed7e310113677d182476ffe995fcd3c1814d9582",
+		"discover": "sha256:1e933133eb8fa632d19a9696410e25b7ad9a9d47918914acc6e1cc7027ee0921",
+		"national": "sha256:b1bcb011b48ab138a21e5201d5ec2438a79e8ee9386ece7cd4a52e5fba3e5a5c",
+		"curated": "sha256:5ff94694b830c60845746dc42bb12c2ea9fd627b5c07f2a44ebdb89b2e03cac8",
+		"nklm": "2026-01-01",
+		"rules": 18
+	},
+	"units": [
+		{
+			"unitId": "org:911816199",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "911816199"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.njff.no/oppland/dovre"
+				}
+			],
+			"fields": {
+				"website": {
+					"status": "accepted",
+					"value": "https://www.njff.no/oppland/dovre",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.njff.no/oppland/dovre",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn]"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:20:53Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no known category",
+				"suggestedCategories": [],
+				"providerType": "frivillig"
+			}
+		},
+		{
+			"unitId": "org:920258980",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "920258980"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.hjerleid.no/"
+				}
+			],
+			"fields": {
+				"email": {
+					"status": "dropped",
+					"sourceUrl": "https://www.hjerleid.no/",
+					"fetchedAt": "2026-11-18T13:41:42Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": false,
+							"onFail": "review",
+							"reason": "1 other source(s) disagree"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "drop",
+							"reason": "the email may be a person's own"
+						}
+					],
+					"reason": "safety: the email may be a person's own"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.hjerleid.no/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.hjerleid.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] og praktisk utdanning"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:41:42Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no known category",
+				"suggestedCategories": [],
+				"providerType": "frivillig"
+			}
+		},
+		{
+			"unitId": "org:927095688",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "927095688"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.kongsvollfjellhage.no/"
+				}
+			],
+			"fields": {
+				"address": {
+					"status": "review",
+					"value": "Dovrevegen 3663",
+					"origin": "register",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/927095688",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "927095688"
+					},
+					"fetchedAt": "2026-11-18T13:41:36Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": false,
+							"onFail": "review",
+							"reason": "Kartverket does not know the address"
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "validity: Kartverket does not know the address"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.kongsvollfjellhage.no/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.kongsvollfjellhage.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] botaniske fjellhage på [navn]"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:41:36Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no known category",
+				"suggestedCategories": [],
+				"providerType": "frivillig"
+			}
+		},
+		{
+			"unitId": "org:928230309",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "928230309"
+				},
+				{
+					"kind": "page",
+					"ref": "https://dombaashyttepark.no/"
+				}
+			],
+			"fields": {
+				"website": {
+					"status": "accepted",
+					"value": "https://dombaashyttepark.no/",
+					"origin": "unitPage",
+					"sourceUrl": "https://dombaashyttepark.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] unikt fjelleventyr rett utenfor hyttedøra"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:41:50Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no known category",
+				"suggestedCategories": [],
+				"providerType": "frivillig"
+			}
+		},
+		{
+			"unitId": "org:990229112",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "990229112"
+				},
+				{
+					"kind": "nav",
+					"ref": "0511"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.nav.no/kontor/nav-lesja-dovre"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Nav Lesja - Dovre",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.nav.no/kontor/nav-lesja-dovre",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Nav Lesja - Dovre"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:28:38Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"address": {
+					"status": "accepted",
+					"value": "Kyrkjevegen 18, 2660 DOMBÅS",
+					"origin": "register",
+					"addressId": "51689533",
+					"sourceUrl": "https://www.nav.no/kontor/nav-lesja-dovre",
+					"evidence": {
+						"kind": "register",
+						"register": "nav",
+						"recordId": "0511"
+					},
+					"fetchedAt": "2026-11-18T13:28:38Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register nav (ownPage)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register nav"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "2 sources agree"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.nav.no/kontor/nav-lesja-dovre",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.nav.no/kontor/nav-lesja-dovre",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Nav Lesja - Dovre"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:28:38Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"openingHours": {
+					"status": "accepted",
+					"value": "Onsdag kl. 10:00–12:00",
+					"origin": "register",
+					"sourceUrl": "https://www.nav.no/kontor/nav-lesja-dovre",
+					"evidence": {
+						"kind": "register",
+						"register": "nav",
+						"recordId": "0511"
+					},
+					"fetchedAt": "2026-11-18T13:28:38Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register nav (ownPage)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register nav"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"lowThreshold": {
+					"status": "accepted",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://www.nav.no/kontor/nav-lesja-dovre",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] finner informasjon om [navn] under [navn] http://www.nav.no/sosialhjelp/innsyn/utbetaling eller i vedtaksbrevet."
+						]
+					},
+					"fetchedAt": "2026-11-18T13:28:38Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true,
+							"reason": "needs a vedtak or a referral"
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no known category",
+				"suggestedCategories": [],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "org:996149242",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "996149242"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.pilegrimsleden.no/"
+				}
+			],
+			"fields": {
+				"address": {
+					"status": "accepted",
+					"value": "Hjerkinnhusvegen 33, 2661 HJERKINN",
+					"origin": "register",
+					"addressId": "146927697",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/996149242",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "996149242"
+					},
+					"fetchedAt": "2026-11-18T13:37:04Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.pilegrimsleden.no/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.pilegrimsleden.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] har vært det samme i 1000 år, men reisen dit er din egen å finne"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:37:04Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no known category",
+				"suggestedCategories": [],
+				"providerType": "frivillig"
+			}
+		}
+	]
+}

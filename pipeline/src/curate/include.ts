@@ -1,10 +1,11 @@
 import type { DiscoveredUnit } from "../discover/types.ts"
 import { namesMatch } from "../recall/match.ts"
+import { isNavOfficeUrl } from "../registers/nav.ts"
 import type { CategorySlug, ProviderType } from "../schema/common.ts"
 import type { ExtractedPage } from "../schema/extraction.ts"
 import { unitId } from "../schema/ids.ts"
 import type { Inclusion } from "../schema/lock.ts"
-import { normaliseUrl } from "../text/normalise.ts"
+import { normaliseText, normaliseUrl } from "../text/normalise.ts"
 import { categoriesFor, providerTypeFor } from "./categories.ts"
 
 export type UnitGroup = {
@@ -27,6 +28,9 @@ export type MatchInput = {
 	addressId: (address: string) => string | undefined
 	kommuneHost?: string
 	nklmLegevakt: (pageName: string) => boolean
+	// The unit ids I answered include: false in the curated file. Such a unit never folds into a
+	// Nav office: its page would come back in through the office.
+	excluded?: ReadonlySet<string>
 }
 
 export type MatchResult = {
@@ -104,6 +108,30 @@ function belongs(
 	return id !== undefined && id === addressId(u.address) && namesMatch(u.name, name)
 		? "weak"
 		: undefined
+}
+
+// One Nav office is two Brreg units with one name: the state part, which Nav's office list names
+// and which holds the nav.no office page, and the kommune part under the kommune. The kommune's page
+// about the office is the same office (ruled 25.11.2026), so a group with exactly the office's name
+// (the Brreg name, or the page heading for a page with no Brreg unit) folds into the office's
+// group, page and all. The office keeps its own name and inclusion. Only an exact name folds, and
+// only into the one office with that name: "NAV X arbeid og ytelser" is another service. A group
+// I answered include: false stays apart, so verify leaves it and its page out, and no group folds
+// into an office I answered include: false, so my answer on that group still counts.
+function foldIntoNavOffices(groups: Map<string, UnitGroup>, excluded: ReadonlySet<string>): void {
+	const isOffice = (g: UnitGroup) =>
+		g.unit !== undefined && g.pages.some((p) => isNavOfficeUrl(p.finalUrl))
+	const nameOf = (g: UnitGroup) => normaliseText(g.unit?.name ?? g.name)
+	const offices = [...groups.values()].filter(isOffice)
+	for (const g of [...groups.values()]) {
+		if (isOffice(g) || excluded.has(g.unitId)) continue
+		const same = offices.filter((o) => nameOf(o) === nameOf(g))
+		const office = same.length === 1 ? same[0] : undefined
+		if (office === undefined || excluded.has(office.unitId)) continue
+		for (const p of g.pages)
+			if (!office.pages.some((q) => q.finalUrl === p.finalUrl)) office.pages.push(p)
+		groups.delete(g.unitId)
+	}
 }
 
 const byUnitId = (a: UnitGroup, b: UnitGroup) =>
@@ -244,6 +272,7 @@ export function matchUnits(input: MatchInput): MatchResult {
 			},
 		})
 	}
+	foldIntoNavOffices(groups, input.excluded ?? new Set())
 	const unitsWithoutPage = units.filter((u) => !pagesOf.has(u)).length
 	return {
 		groups: [...groups.values()].sort(byUnitId),

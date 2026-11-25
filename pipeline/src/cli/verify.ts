@@ -1,31 +1,33 @@
-// Runs the five gates on what extract found and writes lock and curated files into --data.
-//   node src/cli/verify.ts --data <dir> [--only 3405] [--cache <dir>] [--nklm-file <path>] [--nklm-fetch] [--dry-run]
+// Runs the five gates on what extract found and writes lock and curated files into --data. The
+// repo's own data/ is a valid target: PR 4 commits the pilot there.
+//   node src/cli/verify.ts --data <dir> [--only pilot|3405,0301] [--cache <dir>]
+//     [--nklm-file <path>] [--nklm-fetch] [--resume] [--offline] [--dry-run]
 import { join, resolve } from "node:path"
-import { fileURLToPath } from "node:url"
 import { parseArgs } from "node:util"
-import { DataBusyError, holdDataDir, isRepoData, SaveError } from "../curate/write.ts"
+import { DataBusyError, holdDataDir, SaveError } from "../curate/write.ts"
 import { DiscoverError } from "../discover/discover.ts"
 import { readDiscovery } from "../discover/files.ts"
 import { readExtraction } from "../extract/extract.ts"
-import { DEFAULT_CACHE_DIR, PageCache } from "../io/pageCache.ts"
+import { readCrawlReport } from "../fetch/fetchPages.ts"
+import { AddressCache } from "../io/addressCache.ts"
+import { offlineGet } from "../io/offline.ts"
+import { DEFAULT_CACHE_DIR, FETCH_UNFINISHED, fetchUnfinished, PageCache } from "../io/pageCache.ts"
+import { CacheBusyError, holdCache } from "../io/runLock.ts"
+import { recordVerifyRun } from "../io/timings.ts"
 import { AllowList } from "../net/allowList.ts"
 import { systemClock } from "../net/clock.ts"
-import { Crawler } from "../net/crawler.ts"
+import { Crawler, type Get } from "../net/crawler.ts"
 import { httpsTransport } from "../net/http.ts"
+import { parseOnly, selects } from "../pilot/list.ts"
 import { fetchNklm, kommuneLookup, loadNklm, readNklm } from "../registers/nklm.ts"
-import {
-	findCuratedPath,
-	formatUnfinished,
-	formatVerifySummary,
-	readCuratedFile,
-	VerifyError,
-	verifyAndWrite,
-	verifyEach,
-	verifyKommune,
-} from "../verify/verify.ts"
+import type { LockFailure } from "../schema/lock.ts"
+import { ownSiteStopTransient, TRANSIENT_KINDS } from "../verify/failed.ts"
+import { lockInputs, splitResume } from "../verify/resume.ts"
+import { formatUnfinished, formatVerifySummary, VerifyError, verifyEach } from "../verify/verify.ts"
+import { verifyOne } from "../verify/verifyOne.ts"
 
 const USAGE =
-	"usage: verify --data <dir> [--only 3405,0301] [--cache <dir>] [--nklm-file <path>] [--nklm-fetch] [--dry-run]"
+	"usage: verify --data <dir> [--only pilot|3405,0301] [--cache <dir>] [--nklm-file <path>] [--nklm-fetch] [--resume] [--offline] [--dry-run]"
 
 const { values } = parseArgs({
 	options: {
@@ -34,50 +36,73 @@ const { values } = parseArgs({
 		cache: { type: "string" },
 		"nklm-file": { type: "string" },
 		"nklm-fetch": { type: "boolean", default: false },
+		resume: { type: "boolean", default: false },
+		offline: { type: "boolean", default: false },
 		"dry-run": { type: "boolean", default: false },
 	},
 })
-const only = (values.only ?? "")
-	.split(",")
-	.map((p) => p.trim())
-	.filter((p) => p !== "")
-if (values.data === undefined || only.some((p) => !/^\d{2}(?:\d{2})?$/.test(p))) {
+const only = parseOnly(values.only)
+// Offline nothing is fetched, so --nklm-fetch with --offline asks for two opposite things.
+if (values.data === undefined || only === undefined || (values.offline && values["nklm-fetch"])) {
 	console.error(USAGE)
 	process.exit(2)
 }
 const dataDir = resolve(values.data)
-// PR 3 never writes to the repo's own data/ or any folder inside it, in any spelling of the path:
-// PR 4 lifts this when it commits the pilot.
-const repoData = resolve(fileURLToPath(new URL("../../../data/", import.meta.url)))
-if (isRepoData(dataDir, repoData)) {
-	console.error("verify does not write to the repo's data/ yet: point --data at another folder")
+const root = values.cache ?? DEFAULT_CACHE_DIR
+const dryRun = values["dry-run"]
+const offline = values.offline
+const started = Date.now()
+const now = new Date(started).toISOString().replace(/\.\d{3}Z$/, "Z")
+
+// A fetch that stopped and was never resumed leaves kommuner with part of their pages, and each
+// would get a normal lock from them.
+if (fetchUnfinished(join(root, "pages"))) {
+	console.error(FETCH_UNFINISHED)
 	process.exit(2)
 }
 
-const root = values.cache ?? DEFAULT_CACHE_DIR
-const now = new Date().toISOString().replace(/\.\d{3}Z$/, "Z")
-// One writer at a time in the data folder: a review running now would lose my answers.
+// One writer at a time in the data folder (a review running now would lose my answers), and one
+// process at a time in the page cache (a fetch running now would change the pages under me).
 let held: { release: () => void } | undefined
+let cacheHeld: { release: () => void } | undefined
+const releaseAll = () => {
+	held?.release()
+	cacheHeld?.release()
+}
 try {
-	held = values["dry-run"] ? undefined : holdDataDir(dataDir)
+	cacheHeld = holdCache(join(root, "pages"))
+	held = dryRun ? undefined : holdDataDir(dataDir)
 } catch (err) {
+	releaseAll()
 	console.error(
-		err instanceof DataBusyError ? err.message : "verify could not take the data folder"
+		err instanceof DataBusyError || err instanceof CacheBusyError
+			? err.message
+			: "verify could not take the data folder or the page cache"
 	)
 	process.exit(2)
 }
 process.on("SIGINT", () => {
-	held?.release()
+	releaseAll()
 	process.exit(130)
 })
 try {
 	const found = readDiscovery(join(root, "discover"))
 	const allowList = AllowList.restore(found.hosts)
-	const crawler = new Crawler({ transport: httpsTransport, clock: systemClock, allowList })
+	// Offline no crawler exists: every page and address answers from the caches, and a miss names
+	// itself. A website or chat URL I typed in review is not looked up: it has the status the page
+	// manifest holds, else none, and the validity gate asks for my decision.
+	const get: Get = offline
+		? offlineGet
+		: new Crawler({ transport: httpsTransport, clock: systemClock, allowList }).get
 	const cache = new PageCache(join(root, "pages"), { dryRun: true })
+	const addressCache = new AddressCache(join(root, "kartverket"), { offline, dryRun })
+	// Kartverket answers are keyed by page text, so they age out like the pages. Offline nothing
+	// expires.
+	if (!offline && !dryRun)
+		console.log(`Kartverket answers purged: ${addressCache.purge(Date.now())}`)
 	const nklmDir = join(root, "nklm")
 	if (values["nklm-fetch"]) {
-		const fetched = await fetchNklm(crawler.get, nklmDir, now)
+		const fetched = await fetchNklm(get, nklmDir, now)
 		console.log(
 			fetched.ok
 				? `NKLM file fetched (${fetched.changed ? "changed" : "unchanged"})`
@@ -100,35 +125,86 @@ try {
 				: `NKLM: not used (${read.reason})`
 	)
 	const nklm = read?.ok === true ? { date: read.date, rows: read.rows } : undefined
+	const nklmDate = nklm === undefined ? {} : { nklmDate: nklm.date }
 	const national = readExtraction(root, "national")
-	const kommuner = found.kommuner.filter(
-		(k) => only.length === 0 || only.some((p) => k.kommune.startsWith(p))
-	)
+	const report = readCrawlReport(join(root, "pages", "report.json"))
+	const kommuner = found.kommuner.filter((k) => selects(only, k.kommune))
+	const { todo, skipped } = values.resume
+		? splitResume(kommuner, { cacheDir: root, dataDir, ...nklmDate })
+		: { todo: kommuner, skipped: [] }
+	if (values.resume)
+		console.log(
+			`resume: ${skipped.length} of ${kommuner.length} kommuner skipped, their inputs unchanged`
+		)
+	const failed: { kommune: string; failure: LockFailure }[] = []
 	// One kommune that stops never stops the next: the summary prints the ones done, then names
 	// the ones not finished.
-	const { counts, missing, unfinished } = await verifyEach(kommuner, async (k) => {
-		const extraction = readExtraction(root, k.kommune)
-		if (extraction === undefined) return undefined
-		const curatedAt = findCuratedPath(dataDir, k.kommune)
-		const input = {
-			kommune: k,
-			extraction,
-			...(national === undefined ? {} : { national }),
-			manifest: cache.entries(),
-			readHtml: (e: Parameters<typeof cache.read>[0]) => cache.read(e),
-			allowList,
-			validKommuner: new Set(found.report.kommuner),
-			places: found.kommuner.map((x) => x.name),
-			get: crawler.get,
-			...(nklm === undefined ? {} : { nklm }),
-			...(curatedAt === undefined ? {} : { curated: readCuratedFile(curatedAt, k.kommune) }),
-			now,
-		}
-		return values["dry-run"] ? (await verifyKommune(input)).counts : verifyAndWrite(dataDir, input)
-	})
+	const { counts, missing, unfinished } = await verifyEach(
+		todo,
+		async (k) => {
+			const extraction = readExtraction(root, k.kommune)
+			if (extraction === undefined) return undefined
+			const inputs = lockInputs({ cacheDir: root, dataDir, kommune: k, ...nklmDate })
+			const { counts: done, failure } = await verifyOne({
+				kommune: k,
+				extraction,
+				shared: {
+					...(national === undefined ? {} : { national }),
+					manifest: cache.entries(),
+					readHtml: (e) => cache.read(e),
+					allowList,
+					validKommuner: new Set(found.report.kommuner),
+					places: found.kommuner.map((x) => x.name),
+					get,
+					offline,
+					addressCache,
+					...(nklm === undefined ? {} : { nklm }),
+					now,
+				},
+				dataDir,
+				report,
+				inputs,
+				dryRun,
+			})
+			if (failure !== undefined) failed.push({ kommune: k.kommune, failure })
+			return done
+		},
+		(k, at, of) => console.log(`verify: ${k.kommune} ${k.name} done (${at} of ${of})`)
+	)
 	console.log(formatVerifySummary(counts))
 	if (missing.length > 0)
 		console.log(`No extraction file (run extract first): ${missing.join(", ")}`)
+	if (failed.length > 0)
+		console.log(
+			`Nothing came through, so the lock has no units and its reason: ${failed
+				.map((f) => `${f.kommune} ${f.failure.kind}`)
+				.join(", ")}`
+		)
+	// A host that stopped halfway leaves a kommune with some pages: its lock is normal and the rest
+	// is missing. score refuses one whose own site stopped this way (Task 10).
+	const cut = kommuner.filter(
+		(k) => !failed.some((f) => f.kommune === k.kommune) && ownSiteStopTransient(k, report)
+	)
+	if (cut.length > 0)
+		console.log(
+			`Pages missing after a timeout, a network error or a server error: run fetch --resume, extract and verify --resume before score for ${cut
+				.map((k) => k.kommune)
+				.join(", ")}`
+		)
+	const transient = failed.filter((f) => TRANSIENT_KINDS.includes(f.failure.kind))
+	if (transient.length > 0)
+		console.log(
+			`Stopped by a timeout, a network error or a server error, so score refuses them: run fetch --resume, extract and verify again for ${transient
+				.map((f) => f.kommune)
+				.join(", ")}`
+		)
+	// A resumed run adds its counts and its time to the earlier run's; offline writes neither.
+	if (!dryRun)
+		recordVerifyRun(
+			root,
+			{ lookups: addressCache.lookups, hits: addressCache.hits, ms: Date.now() - started },
+			{ resume: values.resume, offline }
+		)
 	if (unfinished.length > 0) {
 		console.error(formatUnfinished(unfinished))
 		process.exitCode = 1
@@ -139,5 +215,5 @@ try {
 	console.error(known ? err.message : "verify stopped on an unexpected error")
 	process.exitCode = 1
 } finally {
-	held?.release()
+	releaseAll()
 }

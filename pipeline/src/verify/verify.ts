@@ -1,15 +1,27 @@
+import { createHash } from "node:crypto"
 import { existsSync, readdirSync, readFileSync } from "node:fs"
 import { join } from "node:path"
 import { matchUnits, type UnitGroup } from "../curate/include.ts"
-import { type RenameIo, SaveError, writeCuratedFile, writeLockFile } from "../curate/write.ts"
+import {
+	curatedText,
+	type RenameIo,
+	SaveError,
+	writeCuratedFile,
+	writeLockFile,
+} from "../curate/write.ts"
 import type { KommuneDiscovery } from "../discover/types.ts"
+import { comparable } from "../gates/compare.ts"
 import { norwegianDate } from "../gates/grounding.ts"
 import { runGates } from "../gates/run.ts"
 import type { GateContext, UnitFacts } from "../gates/types.ts"
+import type { AddressCache } from "../io/addressCache.ts"
+import { sha256Of } from "../io/files.ts"
+import { OfflineMissError } from "../io/offline.ts"
 import type { ManifestEntry } from "../io/pageCache.ts"
 import type { AllowList } from "../net/allowList.ts"
 import type { Get } from "../net/crawler.ts"
 import { namesMatch } from "../recall/match.ts"
+import { AddressLookupError } from "../registers/kartverket.ts"
 import type { NklmRow } from "../registers/nklm.ts"
 import type { FieldName } from "../schema/common.ts"
 import {
@@ -20,7 +32,13 @@ import {
 } from "../schema/curated.ts"
 import type { ExtractedPage, ExtractionFile } from "../schema/extraction.ts"
 import { slugify } from "../schema/ids.ts"
-import { acceptedCost, type LockField, LockFile, type LockUnit } from "../schema/lock.ts"
+import {
+	acceptedCost,
+	type LockField,
+	LockFile,
+	type LockInputs,
+	type LockUnit,
+} from "../schema/lock.ts"
 import { normaliseText, siteHost } from "../text/normalise.ts"
 import { type Proposal, unitCandidates, withCost } from "./candidates.ts"
 import {
@@ -30,6 +48,7 @@ import {
 	resolveAddresses,
 	resolveUrls,
 } from "./context.ts"
+import { RULES_VERSION } from "./rules.ts"
 
 export class VerifyError extends Error {
 	constructor(message: string) {
@@ -48,9 +67,17 @@ export type VerifyInput = {
 	validKommuner: ReadonlySet<string>
 	places: readonly string[]
 	get: Get
+	// Offline nothing is asked of any URL: a website or chat URL I typed in review has the status the
+	// page manifest holds, else none, and the validity gate sends it to review for my decision.
+	offline?: boolean
+	// Kartverket's answers on disk. Offline it answers from disk alone, and a miss stops the kommune.
+	addressCache?: AddressCache
 	nklm?: { date: string; rows: readonly NklmRow[] }
 	curated?: CuratedFile
 	now: string
+	// What the lock records it was built from: the file hashes, the NKLM edition and
+	// RULES_VERSION. Without it, the hash of the extraction in hand and today's RULES_VERSION.
+	inputs?: LockInputs
 }
 
 export type VerifyCounts = {
@@ -122,8 +149,12 @@ function quotesStillOnPage(c: Proposal["candidate"], ctx: GateContext): boolean 
 }
 
 // One field: Kartverket's form for an address, my answer if I gave one, then the five gates. A
-// rule's or the shared page's review reason applies only where I have not answered. An answer
-// whose quotes left the page counts as no answer, so the gates judge the value afresh.
+// rule's, the shared page's or the place part's review reason applies only where I have not
+// answered: my decision is found by the stored value, Kartverket's form, so an accept settles a
+// place mismatch as it settles any other review. An address Kartverket gave no hit keeps only the
+// text before its first comma: no place was confirmed, so a name after it never stands in the
+// value or, through inValue, in the quote. An answer whose quotes left the page counts as no
+// answer, so the gates judge the value afresh.
 function settle(
 	p: Proposal,
 	ctx: GateContext,
@@ -131,14 +162,36 @@ function settle(
 	now: string
 ): { field: LockField; unsettled: boolean } {
 	let c = p.candidate
+	let placeReview: string | undefined
+	let gateCtx = ctx
 	if (c.field === "address" && typeof c.value === "string") {
 		const hit = ctx.findAddress(c.value)
-		if (hit !== undefined) c = { ...c, value: kartverketForm(c.value, hit) }
+		if (hit !== undefined) {
+			const form = kartverketForm(c.value, hit)
+			c = { ...c, value: form.value }
+			placeReview = form.review
+		} else {
+			const comma = c.value.indexOf(",")
+			const street = comma < 0 ? "" : c.value.slice(0, comma).trim()
+			if (street !== "") {
+				c = { ...c, value: street }
+				// A peer stating the same raw line (my own candidate, Brreg, NKLM, another page) is the
+				// same claim, not a disagreement with the cut street, so it leaves the peers.
+				const raw = comparable(c.field, p.candidate.value)
+				gateCtx = {
+					...ctx,
+					peers: ctx.peers.filter(
+						(x) =>
+							x !== p.candidate && !(x.field === c.field && comparable(x.field, x.value) === raw)
+					),
+				}
+			}
+		}
 	}
 	const found = findDecision(decisions, { field: c.field, value: c.value, sourceUrl: c.sourceUrl })
 	const d = found !== undefined && quotesStillOnPage(c, ctx) ? found : undefined
 	if (d?.decision === "reject") {
-		const { gates } = runGates(c, ctx, now)
+		const { gates } = runGates(c, gateCtx, now)
 		const field: LockField = {
 			status: "dropped",
 			sourceUrl: c.sourceUrl,
@@ -158,10 +211,11 @@ function settle(
 			// The role I typed with an edited mobile: the safety gate passes a mobile only with one.
 			...(d.role === undefined ? {} : { role: d.role }),
 		}
-		const field = runGates(c, ctx, now)
+		const field = runGates(c, gateCtx, now)
 		return { field, unsettled: field.status !== "accepted" }
 	}
-	const field = runGates(c, ctx, now)
+	const gated = runGates(c, gateCtx, now)
+	const field = placeReview === undefined ? gated : toReview(gated, placeReview)
 	return { field: p.review === undefined ? field : toReview(field, p.review), unsettled: false }
 }
 
@@ -221,6 +275,17 @@ function curatedFor(g: UnitGroup): CuratedUnit | undefined {
 	}
 }
 
+// The kommune's discover entry by hash. It is the parsed entry readDiscovery gives, so the hash
+// follows what verify reads, not the file's spacing.
+export function discoverHash(k: KommuneDiscovery): string {
+	return sha256Of(JSON.stringify(k))
+}
+
+function defaultInputs(extraction: ExtractionFile, k: KommuneDiscovery): LockInputs {
+	const hash = createHash("sha256").update(JSON.stringify(extraction)).digest("hex")
+	return { extraction: `sha256:${hash}`, discover: discoverHash(k), rules: RULES_VERSION }
+}
+
 // Verify one kommune: everything in memory, nothing written. A throw anywhere (a lookup, a schema)
 // leaves the files as they were.
 export async function verifyKommune(
@@ -240,14 +305,14 @@ export async function verifyKommune(
 			if (c.field === "address" && typeof c.value === "string") wanted.add(c.value)
 	for (const r of nklmHere) if (r.address !== undefined) wanted.add(r.address)
 	for (const a of editedValues(input.curated, new Set(["address"]))) wanted.add(a)
-	const resolved = await resolveAddresses(input.get, wanted, k.kommune)
+	const resolved = await resolveAddresses(input.get, wanted, k.kommune, input.addressCache)
 	const addresses = new Map(resolved)
 	for (const [a, hit] of resolved)
-		if (hit?.text !== undefined) addresses.set(kartverketForm(a, hit), hit)
-	const checkedUrls = await resolveUrls(
-		input.get,
-		editedValues(input.curated, new Set(["website", "chatUrl"]))
-	)
+		if (hit?.text !== undefined) addresses.set(kartverketForm(a, hit).value, hit)
+	const checkedUrls =
+		input.offline === true
+			? new Map<string, number | undefined>()
+			: await resolveUrls(input.get, editedValues(input.curated, new Set(["website", "chatUrl"])))
 
 	const match = matchUnits({
 		units: k.units,
@@ -256,6 +321,9 @@ export async function verifyKommune(
 		addressId: (a) => addresses.get(a)?.addressId,
 		...(k.site === undefined ? {} : { kommuneHost: k.site.host }),
 		nklmLegevakt: (name) => nklmHere.some((r) => namesMatch(r.name, name)),
+		excluded: new Set(
+			(input.curated?.units ?? []).filter((u) => u.include === false).map((u) => u.unitId)
+		),
 	})
 	const sharers = new Map<string, UnitGroup[]>()
 	for (const g of match.groups)
@@ -336,6 +404,7 @@ export async function verifyKommune(
 	// A parse error would quote a value, so only the kommune is named.
 	const parsed = LockFile.safeParse({
 		kommune: k.kommune,
+		inputs: input.inputs ?? defaultInputs(input.extraction, k),
 		units: units.sort((a, b) => (a.unitId < b.unitId ? -1 : 1)),
 	})
 	if (!parsed.success)
@@ -351,18 +420,33 @@ export async function verifyKommune(
 // retry. Nothing is written for a kommune that does not complete. The curated file goes first: a
 // lock that fails to save after it leaves extra curated units, which review never walks, while a
 // lock with no curated file would stop the whole review run. The CLI holds the data folder
-// (holdDataDir) for the whole run, so no review writes the curated file in between.
+// (holdDataDir) for the whole run, so no review writes the curated file in between. The lock
+// records the curated file as this run saves it: a resume right after compares equal, and a
+// review that saves my answers later makes it differ.
 export async function verifyAndWrite(
 	dataDir: string,
 	input: VerifyInput,
+	inputs: Omit<LockInputs, "curated">,
 	io: RenameIo = {}
 ): Promise<VerifyCounts> {
-	const { lock, curated, counts } = await verifyKommune(input)
+	return writeVerified(dataDir, input, await verifyKommune(input), inputs, io)
+}
+
+// Writes what verifyKommune built, as verifyAndWrite does, for a caller that looked at it first.
+export async function writeVerified(
+	dataDir: string,
+	input: VerifyInput,
+	verified: Awaited<ReturnType<typeof verifyKommune>>,
+	inputs: Omit<LockInputs, "curated">,
+	io: RenameIo = {}
+): Promise<VerifyCounts> {
+	const { lock, curated, counts } = verified
 	const path =
 		findCuratedPath(dataDir, input.kommune.kommune) ??
 		curatedPathFor(dataDir, input.kommune.kommune, input.kommune.name)
+	const recorded: LockInputs = { ...inputs, curated: sha256Of(curatedText(curated)) }
 	await writeCuratedFile(path, curated, io)
-	await writeLockFile(lockPath(dataDir, input.kommune.kommune), lock, io)
+	await writeLockFile(lockPath(dataDir, input.kommune.kommune), { ...lock, inputs: recorded }, io)
 	return counts
 }
 
@@ -374,24 +458,34 @@ export type Unfinished = { kommune: string; reason: string }
 export function unfinishedReason(kommune: string, err: unknown): string {
 	if (err instanceof VerifyError) return err.message
 	if (err instanceof SaveError) return `${kommune}: ${err.message}`
+	// An offline miss names the URL or the search it missed: --offline runs on my PC only. A stopped
+	// Kartverket names no search.
+	if (err instanceof OfflineMissError || err instanceof AddressLookupError) {
+		return `${kommune}: ${err.message}`
+	}
 	return `${kommune}: stopped on an unexpected error`
 }
 
 // Each kommune on its own, as extract runs each scope: one that stops is named in the summary and
 // never stops the next, and the counts of the ones done still print. run gives undefined for a
-// kommune with no extraction file.
+// kommune with no extraction file. onDone hears of each kommune that finished, with its place in
+// the run, for the progress line.
 export async function verifyEach<K extends { kommune: string }>(
 	kommuner: readonly K[],
-	run: (k: K) => Promise<VerifyCounts | undefined>
+	run: (k: K) => Promise<VerifyCounts | undefined>,
+	onDone?: (k: K, at: number, of: number) => void
 ): Promise<{ counts: VerifyCounts[]; missing: string[]; unfinished: Unfinished[] }> {
 	const counts: VerifyCounts[] = []
 	const missing: string[] = []
 	const unfinished: Unfinished[] = []
-	for (const k of kommuner) {
+	for (const [i, k] of kommuner.entries()) {
 		try {
 			const done = await run(k)
 			if (done === undefined) missing.push(k.kommune)
-			else counts.push(done)
+			else {
+				counts.push(done)
+				onDone?.(k, i + 1, kommuner.length)
+			}
 		} catch (err) {
 			unfinished.push({ kommune: k.kommune, reason: unfinishedReason(k.kommune, err) })
 		}

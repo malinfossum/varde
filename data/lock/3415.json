@@ -1,0 +1,1502 @@
+{
+	"kommune": "3415",
+	"inputs": {
+		"extraction": "sha256:af1546a896aa0a5c14e036ce0339fb3f4cad6be591f542646a5eb45e21752a32",
+		"discover": "sha256:69754194a6fa34a0a1db1d0735166eecc325750563168fc2ea43a47d73a23e0d",
+		"national": "sha256:b1bcb011b48ab138a21e5201d5ec2438a79e8ee9386ece7cd4a52e5fba3e5a5c",
+		"curated": "sha256:e0a5aff0482e462aab0f09d6753af065dc5132310aabe83fb95cc682de4d4e9a",
+		"nklm": "2026-01-01",
+		"rules": 18
+	},
+	"units": [
+		{
+			"unitId": "adr:111545169:solstua-dagsenter-for-demenssyke",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.sor-odal.kommune.no/helse-sosial-familie/eldre/dagsenter-demens/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Solstua dagsenter for demenssyke",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.sor-odal.kommune.no/helse-sosial-familie/eldre/dagsenter-demens/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Solstua dagsenter for demenssyke"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:36:27Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "accepted",
+					"value": "62 96 80 00",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.sor-odal.kommune.no/helse-sosial-familie/eldre/dagsenter-demens/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Telefon: 62 96 80 00"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:36:27Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"address": {
+					"status": "dropped",
+					"sourceUrl": "https://www.sor-odal.kommune.no/helse-sosial-familie/eldre/dagsenter-demens/",
+					"fetchedAt": "2026-11-18T13:36:27Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": false,
+							"onFail": "drop",
+							"reason": "no quote holds the value"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "grounding: no quote holds the value"
+				},
+				"email": {
+					"status": "dropped",
+					"sourceUrl": "https://www.sor-odal.kommune.no/helse-sosial-familie/eldre/dagsenter-demens/",
+					"fetchedAt": "2026-11-18T13:36:27Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "drop",
+							"reason": "the email may be a person's own"
+						}
+					],
+					"reason": "safety: the email may be a person's own"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.sor-odal.kommune.no/helse-sosial-familie/eldre/dagsenter-demens/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.sor-odal.kommune.no/helse-sosial-familie/eldre/dagsenter-demens/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] dagsenter for demenssyke"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:36:27Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"openingHours": {
+					"status": "dropped",
+					"sourceUrl": "https://www.sor-odal.kommune.no/helse-sosial-familie/eldre/dagsenter-demens/",
+					"fetchedAt": "2026-11-18T13:36:27Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": false,
+							"onFail": "review",
+							"reason": "hours are longer than 200 characters"
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "the hours text may hold a person name"
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "adr:232551709:barnevern",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.sor-odal.kommune.no/helse-sosial-familie/barn-unge-familie/barnevern/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Barnevern",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.sor-odal.kommune.no/helse-sosial-familie/barn-unge-familie/barnevern/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Barnevern"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:33:27Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "accepted",
+					"value": "62 96 80 92",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.sor-odal.kommune.no/helse-sosial-familie/barn-unge-familie/barnevern/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Telefon: 62 96 80 92"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:33:27Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"address": {
+					"status": "dropped",
+					"sourceUrl": "https://www.sor-odal.kommune.no/helse-sosial-familie/barn-unge-familie/barnevern/",
+					"fetchedAt": "2026-11-18T13:33:27Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": false,
+							"onFail": "drop",
+							"reason": "no quote holds the value"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "grounding: no quote holds the value"
+				},
+				"email": {
+					"status": "dropped",
+					"sourceUrl": "https://www.sor-odal.kommune.no/helse-sosial-familie/barn-unge-familie/barnevern/",
+					"fetchedAt": "2026-11-18T13:33:27Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "drop",
+							"reason": "the email may be a person's own"
+						}
+					],
+					"reason": "safety: the email may be a person's own"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.sor-odal.kommune.no/helse-sosial-familie/barn-unge-familie/barnevern/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.sor-odal.kommune.no/helse-sosial-familie/barn-unge-familie/barnevern/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Barnevern"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:33:27Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"lowThreshold": {
+					"status": "accepted",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://www.sor-odal.kommune.no/helse-sosial-familie/barn-unge-familie/barnevern/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] klager du på kommunale vedtak https://www.sor-odal.kommune.no/helse-sosial-familie/barn-unge-familie/barnevern/[navn]-klager-du-pa-kommunale-vedtak"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:33:27Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true,
+							"reason": "needs a vedtak or a referral"
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [
+					"familie-og-barn"
+				],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "adr:232551709:hjelp-til-bolig",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.sor-odal.kommune.no/helse-sosial-familie/bolig-og-sosiale-tjenester/hjelp-til-bolig/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Hjelp til bolig",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.sor-odal.kommune.no/helse-sosial-familie/bolig-og-sosiale-tjenester/hjelp-til-bolig/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Hjelp til bolig"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:35:51Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "accepted",
+					"value": "62 96 80 00",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.sor-odal.kommune.no/helse-sosial-familie/bolig-og-sosiale-tjenester/hjelp-til-bolig/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Telefon 62 96 80 00 (sentralbord, åpent kl. 10:00-14:00)"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:35:51Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phoneHours": {
+					"status": "accepted",
+					"value": "sentralbord, åpent kl. 10:00–14:00",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.sor-odal.kommune.no/helse-sosial-familie/bolig-og-sosiale-tjenester/hjelp-til-bolig/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Telefon 62 96 80 00 (sentralbord, åpent kl. 10:00-14:00)"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:35:51Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"address": {
+					"status": "dropped",
+					"sourceUrl": "https://www.sor-odal.kommune.no/helse-sosial-familie/bolig-og-sosiale-tjenester/hjelp-til-bolig/",
+					"fetchedAt": "2026-11-18T13:35:51Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": false,
+							"onFail": "drop",
+							"reason": "no quote holds the value"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "grounding: no quote holds the value"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.sor-odal.kommune.no/helse-sosial-familie/bolig-og-sosiale-tjenester/hjelp-til-bolig/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.sor-odal.kommune.no/helse-sosial-familie/bolig-og-sosiale-tjenester/hjelp-til-bolig/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Hjelp til bolig"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:35:51Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "adr:425949809:helsetilbud-til-ungdom",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.sor-odal.kommune.no/helse-sosial-familie/barn-unge-familie/helsestasjon-for-ungdom/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Helsetilbud til ungdom",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.sor-odal.kommune.no/helse-sosial-familie/barn-unge-familie/helsestasjon-for-ungdom/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Helsetilbud til ungdom"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:34:17Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "review",
+					"value": "95821961",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.sor-odal.kommune.no/helse-sosial-familie/barn-unge-familie/helsestasjon-for-ungdom/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"95821961"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:34:17Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": false,
+							"onFail": "review",
+							"reason": "1 other source(s) disagree"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "a mobile on the unit page needs its role label"
+						}
+					],
+					"reason": "agreement: 1 other source(s) disagree; safety: a mobile on the unit page needs its role label"
+				},
+				"address": {
+					"status": "dropped",
+					"sourceUrl": "https://www.sor-odal.kommune.no/helse-sosial-familie/barn-unge-familie/helsestasjon-for-ungdom/",
+					"fetchedAt": "2026-11-18T13:34:17Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": false,
+							"onFail": "drop",
+							"reason": "no quote holds the value"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "grounding: no quote holds the value"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.sor-odal.kommune.no/helse-sosial-familie/barn-unge-familie/helsestasjon-for-ungdom/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.sor-odal.kommune.no/helse-sosial-familie/barn-unge-familie/helsestasjon-for-ungdom/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] til ungdom"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:34:17Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"lowThreshold": {
+					"status": "review",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://www.sor-odal.kommune.no/helse-sosial-familie/barn-unge-familie/helsestasjon-for-ungdom/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] hver onsdag https://www.sor-odal.kommune.no/helse-sosial-familie/barn-unge-familie/helsestasjon-for-ungdom/#newtext-h2-3-85201",
+							"[navn] er lavterskeltilbud hvor det er enkelt å få hjelp.",
+							"[navn] helstasjon for ungdom og [navn] arena er gratis, og [navn] kan ta kontakt uten henvisning eller timeavtale.",
+							"[navn] arena er et [navn] psykisk helsetilbud for ungdom mellom 13 og 18 år.",
+							"[navn] betyr at [navn] ikke trenger henvisning for å ta kontakt med oss.",
+							"[navn] trenger ingen henvisning, og [navn] hjelper deg å finne ut hva som passer best for deg.",
+							"[navn] hver onsdag",
+							"[navn] har åpen dør/[navn] hver onsdag kl."
+						]
+					},
+					"fetchedAt": "2026-11-18T13:34:17Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "the referral quotes disagree or the negation is unclear"
+						}
+					],
+					"reason": "safety: the referral quotes disagree or the negation is unclear"
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [
+					"familie-og-barn"
+				],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "org:912816737",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "912816737"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.australskegjeterhunder.no/"
+				}
+			],
+			"fields": {
+				"phone": {
+					"status": "accepted",
+					"value": "62 96 80 00",
+					"role": "Sentralbord",
+					"origin": "register",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/964947716",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "964947716"
+					},
+					"fetchedAt": "2026-11-18T13:32:24Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"email": {
+					"status": "dropped",
+					"sourceUrl": "https://www.australskegjeterhunder.no/",
+					"fetchedAt": "2026-11-18T13:32:24Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": false,
+							"onFail": "review",
+							"reason": "2 other source(s) disagree"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "drop",
+							"reason": "the email may be a person's own"
+						}
+					],
+					"reason": "safety: the email may be a person's own"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.australskegjeterhunder.no/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.australskegjeterhunder.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] i [navn] lørdag 25.noember 2017"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:32:24Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no known category",
+				"suggestedCategories": [],
+				"providerType": "frivillig"
+			}
+		},
+		{
+			"unitId": "org:924287403",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "924287403"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.dansinn.no/"
+				}
+			],
+			"fields": {
+				"phone": {
+					"status": "accepted",
+					"value": "62 96 80 00",
+					"role": "Sentralbord",
+					"origin": "register",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/964947716",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "964947716"
+					},
+					"fetchedAt": "2026-11-18T13:32:33Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.dansinn.no/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.dansinn.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"DansINN"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:32:33Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no known category",
+				"suggestedCategories": [],
+				"providerType": "frivillig"
+			}
+		},
+		{
+			"unitId": "org:994107852",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "994107852"
+				},
+				{
+					"kind": "nav",
+					"ref": "0419"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.nav.no/kontor/nav-odal"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Nav Odal",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.nav.no/kontor/nav-odal",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Nav Odal"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:32:17Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "accepted",
+					"value": "62 96 80 00",
+					"role": "Sentralbord",
+					"origin": "register",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/964947716",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "964947716"
+					},
+					"fetchedAt": "2026-11-18T13:32:17Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"address": {
+					"status": "accepted",
+					"value": "Øgardsvegen 2, 2100 Skarnes",
+					"origin": "register",
+					"addressId": "232551709",
+					"sourceUrl": "https://www.nav.no/kontor/nav-odal",
+					"evidence": {
+						"kind": "register",
+						"register": "nav",
+						"recordId": "0419"
+					},
+					"fetchedAt": "2026-11-18T13:32:17Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register nav (ownPage)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register nav"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "2 sources agree"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.nav.no/kontor/nav-odal",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.nav.no/kontor/nav-odal",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Nav Odal"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:32:17Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"openingHours": {
+					"status": "review",
+					"value": "Mandag kl. 12:00–14:00",
+					"origin": "register",
+					"sourceUrl": "https://www.nav.no/kontor/nav-odal",
+					"evidence": {
+						"kind": "register",
+						"register": "nav",
+						"recordId": "0419"
+					},
+					"fetchedAt": "2026-11-18T13:32:17Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register nav (ownPage)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register nav"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "Nav lists more than one reception"
+				},
+				"lowThreshold": {
+					"status": "accepted",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://www.nav.no/kontor/nav-odal",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] finner informasjon om [navn] under [navn] http://www.nav.no/sosialhjelp/innsyn/utbetaling eller i vedtaksbrevet."
+						]
+					},
+					"fetchedAt": "2026-11-18T13:32:17Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true,
+							"reason": "needs a vedtak or a referral"
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no known category",
+				"suggestedCategories": [],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "org:996869598",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "996869598"
+				},
+				{
+					"kind": "page",
+					"ref": "https://glamdal.nvio.no/"
+				}
+			],
+			"fields": {
+				"phone": {
+					"status": "accepted",
+					"value": "62 96 80 00",
+					"role": "Sentralbord",
+					"origin": "register",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/964947716",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "964947716"
+					},
+					"fetchedAt": "2026-11-18T13:21:24Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"email": {
+					"status": "accepted",
+					"value": "post@glamdal.nvio.no",
+					"origin": "unitContact",
+					"sourceUrl": "https://glamdal.nvio.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"post@glamdal.nvio.no"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:21:24Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://glamdal.nvio.no/",
+					"origin": "unitPage",
+					"sourceUrl": "https://glamdal.nvio.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"NVIO - Glåmdal"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:21:24Z",
+					"verifiedAt": "2026-11-25T13:59:46Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no known category",
+				"suggestedCategories": [],
+				"providerType": "frivillig"
+			}
+		}
+	]
+}

@@ -1,8 +1,9 @@
 import type { UnitGroup } from "../curate/include.ts"
 import { lavterskel } from "../gates/lavterskel.ts"
 import type { Candidate } from "../gates/types.ts"
-import { namesMatch } from "../recall/match.ts"
+import { headingIsName, namesMatch } from "../recall/match.ts"
 import { brregRecordUrl } from "../registers/brreg.ts"
+import { isNavOfficeUrl } from "../registers/nav.ts"
 import { NKLM_PAGE, type NklmRow, nklmRecordId } from "../registers/nklm.ts"
 import { type Cost, FIELD_NAMES, type FieldName } from "../schema/common.ts"
 import type { ExtractedCandidate, ExtractedPage } from "../schema/extraction.ts"
@@ -35,6 +36,10 @@ export const SHARED_FIELDS: ReadonlySet<FieldName> = new Set([
 ])
 
 const ORIGIN_ORDER: Readonly<Record<string, number>> = { unitContact: 0, unitPage: 1, register: 2 }
+
+// For a Nav office the nav.no office page wins over the kommune's page about the office for these
+// fields, before the origin order (ruled 25.11.2026): it is Nav's own, direct source.
+const NAV_PAGE_FIRST: ReadonlySet<FieldName> = new Set(["website", "openingHours", "address"])
 
 function toCandidate(input: CandidateInput, page: ExtractedPage, c: ExtractedCandidate): Candidate {
 	const quotes = c.evidence.kind === "quote" ? c.evidence.quotes : []
@@ -114,6 +119,21 @@ export function withCost(p: Proposal, cost: Cost | undefined): Proposal {
 	}
 }
 
+// A homepage's top heading is often a news item, and it can name a person (ruled 23.11.2026). For
+// a Brreg unit the heading is the name only when it is that unit's name (headingIsName, tightened
+// 24.11.2026 after a headline passed on a URL); otherwise the unit keeps its
+// Brreg name, the way include.ts already names it. A Nav office page is the exception: Brreg
+// names the office by region and street, and the page holds no news.
+function headlineName(g: UnitGroup, page: ExtractedPage, c: ExtractedCandidate): boolean {
+	return (
+		c.field === "name" &&
+		g.unit !== undefined &&
+		!isNavOfficeUrl(page.finalUrl) &&
+		typeof c.value === "string" &&
+		!headingIsName(c.value, g.unit.name)
+	)
+}
+
 // One proposal per field for the unit, and every candidate the agreement gate compares it with.
 export function unitCandidates(input: CandidateInput): { chosen: Proposal[]; peers: Candidate[] } {
 	const proposals: Proposal[] = []
@@ -121,6 +141,7 @@ export function unitCandidates(input: CandidateInput): { chosen: Proposal[]; pee
 	const firstFetch = g.pages[0]?.fetchedAt ?? "1970-01-01T00:00:00Z"
 	for (const page of g.pages) {
 		for (const c of page.candidates) {
+			if (headlineName(g, page, c)) continue
 			const verdict = shared(input, page, c)
 			if (verdict === "skip") continue
 			const sharers = input.sharers.get(page.finalUrl)?.length ?? 1
@@ -133,8 +154,16 @@ export function unitCandidates(input: CandidateInput): { chosen: Proposal[]; pee
 			})
 		}
 	}
+	// Where the nav.no office page gives a NAV_PAGE_FIRST field, another page's value for it is a
+	// lower source, not a disagreement for me (ruled 25.11.2026). Registers stay peers.
+	const navGives = new Set(
+		proposals
+			.filter((p) => NAV_PAGE_FIRST.has(p.candidate.field) && isNavOfficeUrl(p.candidate.sourceUrl))
+			.map((p) => p.candidate.field)
+	)
 	const peers: Candidate[] = proposals
 		.filter((p) => p.candidate.field !== "phone")
+		.filter((p) => !navGives.has(p.candidate.field) || isNavOfficeUrl(p.candidate.sourceUrl))
 		.map((p) => p.candidate)
 	if (g.unit?.address !== undefined) {
 		const url = brregRecordUrl(g.unit.register, g.unit.orgNumber)
@@ -209,8 +238,12 @@ export function unitCandidates(input: CandidateInput): { chosen: Proposal[]; pee
 						)
 					: []
 		}
+		const navFirst = (p: Proposal) =>
+			NAV_PAGE_FIRST.has(field) && isNavOfficeUrl(p.candidate.sourceUrl) ? 0 : 1
 		const best = [...list].sort(
-			(a, b) => (ORIGIN_ORDER[a.candidate.origin] ?? 3) - (ORIGIN_ORDER[b.candidate.origin] ?? 3)
+			(a, b) =>
+				navFirst(a) - navFirst(b) ||
+				(ORIGIN_ORDER[a.candidate.origin] ?? 3) - (ORIGIN_ORDER[b.candidate.origin] ?? 3)
 		)[0]
 		if (best !== undefined) chosen.push(best)
 		else if (field === "address" && g.unit?.address !== undefined) {
