@@ -1,4 +1,12 @@
-import { existsSync, mkdirSync, mkdtempSync, readFileSync, writeFileSync } from "node:fs"
+import {
+	existsSync,
+	mkdirSync,
+	mkdtempSync,
+	readdirSync,
+	readFileSync,
+	rmSync,
+	writeFileSync,
+} from "node:fs"
 import { tmpdir } from "node:os"
 import { join } from "node:path"
 import { describe, expect, it } from "vitest"
@@ -43,6 +51,23 @@ describe("holdCache", () => {
 		const held = holdCache(dir, () => false)
 		expect(readFileSync(lockOf(dir), "utf8")).toBe(`${process.pid}\n`)
 		held.release()
+	})
+
+	it("never takes a lock another process took over from the same stale one in between", () => {
+		const dir = pagesDir()
+		writeFileSync(lockOf(dir), "4242\n")
+		// While I check 4242, a second process finds it gone too and takes the lock over first.
+		const isAlive = (pid: number) => {
+			if (pid === 4242) {
+				rmSync(lockOf(dir))
+				writeFileSync(lockOf(dir), "5151\n")
+				return false
+			}
+			return pid === 5151
+		}
+		expect(() => holdCache(dir, isAlive)).toThrow(CacheBusyError)
+		expect(readFileSync(lockOf(dir), "utf8")).toBe("5151\n")
+		expect(readdirSync(dir)).toEqual(["run.lock"])
 	})
 
 	it("takes over a lock it cannot read a process id from", () => {

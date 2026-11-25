@@ -1,4 +1,13 @@
-import { closeSync, mkdirSync, openSync, readFileSync, rmSync, writeFileSync } from "node:fs"
+import { randomUUID } from "node:crypto"
+import {
+	closeSync,
+	mkdirSync,
+	openSync,
+	readFileSync,
+	renameSync,
+	rmSync,
+	writeFileSync,
+} from "node:fs"
 import { basename, join } from "node:path"
 
 export const RUN_LOCK = "run.lock"
@@ -23,17 +32,21 @@ export function pidAlive(pid: number): boolean {
 	}
 }
 
-function readPid(path: string): number | undefined {
+function readText(path: string): string | undefined {
 	try {
-		const text = readFileSync(path, "utf8").trim()
-		return /^\d{1,10}$/.test(text) && Number(text) > 0 ? Number(text) : undefined
+		return readFileSync(path, "utf8")
 	} catch {
 		return undefined
 	}
 }
 
+function pidIn(text: string | undefined): number | undefined {
+	const t = text?.trim() ?? ""
+	return /^\d{1,10}$/.test(t) && Number(t) > 0 ? Number(t) : undefined
+}
+
 // The "wx" flag creates the file only when it does not exist yet, in one step. false: it exists.
-function create(path: string): boolean {
+function create(path: string, text = `${process.pid}\n`): boolean {
 	let fd: number
 	try {
 		fd = openSync(path, "wx")
@@ -41,9 +54,33 @@ function create(path: string): boolean {
 		if ((err as { code?: string }).code === "EEXIST") return false
 		throw err
 	}
-	writeFileSync(fd, `${process.pid}\n`)
+	writeFileSync(fd, text)
 	closeSync(fd)
 	return true
+}
+
+// Takes over the stale lock whose text I read. Two processes can find one lock stale at once, and
+// a remove followed by a create lets the slower one delete the lock the faster one just made. A
+// rename is one step, so the lock moves aside under a name of my own first, and then I look at
+// what moved: the stale text is removed and the place is mine to try; anything else is another
+// process's new lock, which goes back unless a third process took the place in the meantime.
+function takeOver(path: string, stale: string | undefined): boolean {
+	const aside = `${path}.stale-${process.pid}-${randomUUID()}`
+	try {
+		renameSync(path, aside)
+	} catch (err) {
+		// Gone already: another process removed it, so the place is free to try.
+		if ((err as { code?: string }).code === "ENOENT") return create(path)
+		throw err
+	}
+	const moved = readText(aside)
+	if (moved !== stale) {
+		if (moved !== undefined) create(path, moved)
+		rmSync(aside, { force: true })
+		return false
+	}
+	rmSync(aside, { force: true })
+	return create(path)
 }
 
 // One process per cache. Two fetch runs in two terminal tabs would interleave the journal and
@@ -57,11 +94,11 @@ export function holdCache(
 	mkdirSync(dir, { recursive: true })
 	const path = join(dir, RUN_LOCK)
 	if (!create(path)) {
-		const pid = readPid(path)
+		const text = readText(path)
+		const pid = pidIn(text)
 		if (pid !== undefined && isAlive(pid)) throw new CacheBusyError(dir)
-		rmSync(path, { force: true })
 		// Another process took it over in between: it is busy after all.
-		if (!create(path)) throw new CacheBusyError(dir)
+		if (!takeOver(path, text)) throw new CacheBusyError(dir)
 	}
 	let released = false
 	return {
