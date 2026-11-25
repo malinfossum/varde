@@ -116,7 +116,8 @@ function belongs(
 // (the Brreg name, or the page heading for a page with no Brreg unit) folds into the office's
 // group, page and all. The office keeps its own name and inclusion. Only an exact name folds, and
 // only into the one office with that name: "NAV X arbeid og ytelser" is another service. A group
-// I answered include: false stays apart, so verify leaves it and its page out.
+// I answered include: false stays apart, so verify leaves it and its page out, and no group folds
+// into an office I answered include: false, so my answer on that group still counts.
 function foldIntoNavOffices(groups: Map<string, UnitGroup>, excluded: ReadonlySet<string>): void {
 	const isOffice = (g: UnitGroup) =>
 		g.unit !== undefined && g.pages.some((p) => isNavOfficeUrl(p.finalUrl))
@@ -126,7 +127,7 @@ function foldIntoNavOffices(groups: Map<string, UnitGroup>, excluded: ReadonlySe
 		if (isOffice(g) || excluded.has(g.unitId)) continue
 		const same = offices.filter((o) => nameOf(o) === nameOf(g))
 		const office = same.length === 1 ? same[0] : undefined
-		if (office === undefined) continue
+		if (office === undefined || excluded.has(office.unitId)) continue
 		for (const p of g.pages)
 			if (!office.pages.some((q) => q.finalUrl === p.finalUrl)) office.pages.push(p)
 		groups.delete(g.unitId)
