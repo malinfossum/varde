@@ -254,4 +254,53 @@ describe("unitCandidates: a Nav office with the kommune's page as well", () => {
 		expect(from("address")).toMatchObject({ value: "Storgata 2, 2609 Lillehammer", sourceUrl: NAV })
 		expect(from("email")?.sourceUrl).toBe(URL_A)
 	})
+
+	// Ruled 25.11.2026: the kommune page's value for those fields is a lower source, not a
+	// disagreement for me. A register still counts.
+	it("leaves the kommune page's values for those fields out of the peers, and keeps Brreg", () => {
+		const NAV = "https://www.nav.no/kontor/nav-eksempel"
+		const quote = (field: ExtractedCandidate["field"], value: string): ExtractedCandidate => ({
+			field,
+			value,
+			evidence: { kind: "quote", quotes: [value] },
+			origin: "unitContact",
+		})
+		const kommunePage = page([
+			quote("website", URL_A),
+			quote("openingHours", "Mandag-fredag 08:00-15:00"),
+			quote("address", "Storgata 1, 2609 Lillehammer"),
+			quote("email", "nav@eksempel.kommune.no"),
+		])
+		const navPage: ExtractedPage = {
+			...page([
+				{ ...quote("website", NAV), origin: "unitPage" },
+				{
+					...quote("openingHours", "Mandag-fredag 10:00-14:00"),
+					evidence: { kind: "register", register: "nav", recordId: "0499" },
+					origin: "register",
+				},
+			]),
+			url: NAV,
+			finalUrl: NAV,
+		}
+		const unit = {
+			orgNumber: "999999991",
+			name: "NAV EKSEMPEL",
+			orgForm: "BEDR",
+			address: "Storgata 3, 2609 Lillehammer",
+			register: "underenheter" as const,
+		}
+		const { peers } = unitCandidates({
+			...base,
+			group: group(kommunePage, { pages: [kommunePage, navPage], unit }),
+		})
+		const sources = (field: string) =>
+			peers.filter((p) => p.field === field).map((p) => p.sourceUrl)
+		expect(sources("website")).toEqual([NAV])
+		expect(sources("openingHours")).toEqual([NAV])
+		expect(sources("email")).toEqual([URL_A])
+		// No nav.no address here, so the kommune page's address stays a peer, beside Brreg's.
+		expect(sources("address")).toHaveLength(2)
+		expect(sources("address")).toContain(URL_A)
+	})
 })

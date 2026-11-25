@@ -30,44 +30,8 @@
 		{
 			"kind": "disagreement",
 			"keyId": 104,
-			"unitId": "adr:34047129:nav-stange",
-			"field": "website",
-			"ruling": "right",
-			"note": "Checked by hand in my browser: the pipeline gives the kommune page about the office and the key gives its nav.no office page. Both are the office own pages; the nav.no page is the one to use.",
-			"by": "me"
-		},
-		{
-			"kind": "disagreement",
-			"keyId": 104,
 			"unitId": "org:992972831",
 			"field": "openingHours",
-			"ruling": "pipelineWrong",
-			"note": "Checked by hand in my browser: the source page does not show the pipeline value. The key value is right.",
-			"by": "me"
-		},
-		{
-			"kind": "disagreement",
-			"keyId": 104,
-			"unitId": "org:992972831",
-			"field": "phone",
-			"ruling": "pipelineWrong",
-			"note": "Checked by hand in my browser: the source page does not show the pipeline value. The key value is right.",
-			"by": "me"
-		},
-		{
-			"kind": "disagreement",
-			"keyId": 108,
-			"unitId": "org:976665937",
-			"field": "website",
-			"ruling": "right",
-			"note": "Checked by hand in my browser: the pipeline gives the kommune page about the office and the key gives its nav.no office page. Both are the office own pages; the nav.no page is the one to use.",
-			"by": "me"
-		},
-		{
-			"kind": "disagreement",
-			"keyId": 108,
-			"unitId": "org:991359869",
-			"field": "phone",
 			"ruling": "pipelineWrong",
 			"note": "Checked by hand in my browser: the source page does not show the pipeline value. The key value is right.",
 			"by": "me"

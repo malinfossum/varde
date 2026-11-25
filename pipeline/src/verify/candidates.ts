@@ -154,8 +154,16 @@ export function unitCandidates(input: CandidateInput): { chosen: Proposal[]; pee
 			})
 		}
 	}
+	// Where the nav.no office page gives a NAV_PAGE_FIRST field, another page's value for it is a
+	// lower source, not a disagreement for me (ruled 25.11.2026). Registers stay peers.
+	const navGives = new Set(
+		proposals
+			.filter((p) => NAV_PAGE_FIRST.has(p.candidate.field) && isNavOfficeUrl(p.candidate.sourceUrl))
+			.map((p) => p.candidate.field)
+	)
 	const peers: Candidate[] = proposals
 		.filter((p) => p.candidate.field !== "phone")
+		.filter((p) => !navGives.has(p.candidate.field) || isNavOfficeUrl(p.candidate.sourceUrl))
 		.map((p) => p.candidate)
 	if (g.unit?.address !== undefined) {
 		const url = brregRecordUrl(g.unit.register, g.unit.orgNumber)
