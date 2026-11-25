@@ -65,6 +65,22 @@ describe("score", () => {
 		expect(result.pass).toBe(false)
 	})
 
+	it("compares the accepted values of a unit whose name is still in review", () => {
+		const units = names.map((n, i) => unit(i, n))
+		const name = acceptedField({
+			status: "review",
+			reason: "agreement: 1 other source(s) disagree",
+			value: names[3] ?? "",
+			evidence: { kind: "quote", quotes: [names[3] ?? ""] },
+		})
+		units[3] = unit(3, "", { name, phone: acceptedField({ value: "900 00 000" }) })
+		expect(run(units).wrong).toEqual([{ keyId: 4, unitId: "org:000000003", field: "phone" }])
+		// A value in review is not compared: it is not on the site yet.
+		const review = acceptedField({ status: "review", reason: "agreement", value: "900 00 000" })
+		units[3] = unit(3, "", { name, phone: review })
+		expect(run(units).wrong).toEqual([])
+	})
+
 	it("allows one row in ten with a review field, not two", () => {
 		const review = acceptedField({
 			status: "review",

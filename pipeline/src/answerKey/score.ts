@@ -42,7 +42,8 @@ function accepted(unit: LockUnit, field: FieldName): string | boolean | undefine
 
 // A unit matches a key row by name, or (when it was renamed) by address and phone together. With
 // anyStatus the name, address and phone may still wait in review: a unit that finds the row
-// counts as found while I settle its fields (Decided 8). The golden test uses accepted values only.
+// counts as found while I settle its fields (Decided 8). score finds rows this way too, and
+// compares accepted values only.
 export function matchKeyRow(
 	unit: LockUnit,
 	rows: readonly KeyRow[],
@@ -88,7 +89,8 @@ export function score(input: {
 		for (const unit of lock.units) {
 			units++
 			if (Object.values(unit.fields).some((f) => f?.status === "review")) unitsWithReview++
-			const row = matchKeyRow(unit, rows)
+			// A unit whose name still waits in review is still compared on its accepted values.
+			const row = matchKeyRow(unit, rows, { anyStatus: true })
 			if (row === undefined) continue
 			found.add(row.id)
 			for (const field of COMPARED) {
