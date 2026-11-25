@@ -122,7 +122,7 @@ function checkCoverage(discovery: DiscoveryFiles, pilot: readonly string[]): voi
 
 // The sites of the pilot kommuner that block ClaudeBot, as siteHost gives them, from what discover
 // found. Each blocking kommune is looked up by number, so one discover lacks throws too.
-function blockedHostsOf(discovery: DiscoveryFiles, pilot: readonly string[]): string[] {
+export function blockedHostsOf(discovery: DiscoveryFiles, pilot: readonly string[]): string[] {
 	const hosts = new Set<string>()
 	for (const kommune of CLAUDEBOT_BLOCKED.filter((k) => pilot.includes(k))) {
 		const k = discovery.kommuner.find((x) => x.kommune === kommune)

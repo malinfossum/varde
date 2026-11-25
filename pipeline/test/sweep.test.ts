@@ -3,7 +3,14 @@ import { tmpdir } from "node:os"
 import { dirname, join } from "node:path"
 import { describe, expect, it } from "vitest"
 import { LockFile } from "../src/schema/lock.ts"
-import { formatSweep, runSweep, SWEEP_HEADER, sweepLocks, sweepPlaces } from "../src/score/sweep.ts"
+import {
+	BLOCKED_HEADER,
+	formatSweep,
+	runSweep,
+	SWEEP_HEADER,
+	sweepLocks,
+	sweepPlaces,
+} from "../src/score/sweep.ts"
 import { isKnownWord } from "../src/text/names.ts"
 import { acceptedField, allGatesPass, T, testInputs } from "./helpers.ts"
 import { discovery } from "./pilotFixture.ts"
@@ -63,13 +70,17 @@ const LOCK = LockFile.parse({
 	],
 })
 
-const line = (field: string, where: "value" | "role" | "quote", word: string) => ({
+const line = (field: string, where: "value" | "role" | "quote", word: string, blocked = false) => ({
 	kommune: "3405",
 	unitId: ID,
 	field,
 	where,
 	word,
+	blocked,
 })
+// 3405 allows ClaudeBot. The fictional blocked site is another host than the unit's page.
+const BLOCKED = { kommuner: ["3403"], hosts: ["proveby.eksempel.kommune.no"] }
+const BLOCKED_URL = "https://www.proveby.eksempel.kommune.no/tilbud/"
 
 describe("isKnownWord", () => {
 	it("knows days, months, labels, roles and places, and not a name", () => {
@@ -93,7 +104,7 @@ describe("isKnownWord", () => {
 
 describe("sweepLocks", () => {
 	it("lists each name left in a value or quote once, sorted, and nothing else", () => {
-		expect(sweepLocks([LOCK], ["Eksempelby"])).toEqual([
+		expect(sweepLocks([LOCK], ["Eksempelby"], BLOCKED)).toEqual([
 			line("email", "quote", "Nordmann"),
 			line("name", "quote", "Helsestasjon"),
 			line("name", "value", "Eksempel"),
@@ -119,15 +130,19 @@ describe("sweepLocks", () => {
 				},
 			],
 		})
-		expect(sweepLocks([lock], ["Eksempelby"])).toEqual([line("openingHours", "value", "Kari")])
+		expect(sweepLocks([lock], ["Eksempelby"], BLOCKED)).toEqual([
+			line("openingHours", "value", "Kari"),
+		])
 	})
 
 	it("lists a kommune name when it does not know the place", () => {
-		expect(sweepLocks([LOCK], [])).toContainEqual(line("openingHours", "value", "Eksempelby"))
+		expect(sweepLocks([LOCK], [], BLOCKED)).toContainEqual(
+			line("openingHours", "value", "Eksempelby")
+		)
 	})
 
 	it("prints one line per word, then a count", () => {
-		expect(formatSweep(sweepLocks([LOCK], ["Eksempelby"]))).toBe(
+		expect(formatSweep(sweepLocks([LOCK], ["Eksempelby"], BLOCKED))).toBe(
 			[
 				`3405 ${ID} email quote: Nordmann`,
 				`3405 ${ID} name quote: Helsestasjon`,
@@ -135,9 +150,50 @@ describe("sweepLocks", () => {
 				`3405 ${ID} name value: Helsestasjon`,
 				`3405 ${ID} phone quote: Kari`,
 				`3405 ${ID} phone quote: Nordmann`,
+				BLOCKED_HEADER,
 				"6 words to read.",
 			].join("\n")
 		)
+	})
+
+	it("puts a line of an open kommune under the read-yourself heading when its page or field lies on a blocked site", () => {
+		const [unit] = LOCK.units
+		if (unit === undefined) throw new Error("no unit")
+		const onBlockedPage = LockFile.parse({
+			...LOCK,
+			units: [{ ...unit, sources: [{ kind: "page", ref: BLOCKED_URL }] }],
+		})
+		const all = sweepLocks([onBlockedPage], ["Eksempelby"], BLOCKED)
+		expect(all.length).toBe(6)
+		expect(all.every((l) => l.blocked)).toBe(true)
+		const fieldOnBlocked = LockFile.parse({
+			...LOCK,
+			units: [
+				{
+					...unit,
+					fields: {
+						...unit.fields,
+						openingHours: acceptedField({
+							value: "Kari",
+							sourceUrl: BLOCKED_URL,
+							evidence: { kind: "quote", quotes: ["Kari"] },
+						}),
+					},
+				},
+			],
+		})
+		const lines = sweepLocks([fieldOnBlocked], ["Eksempelby"], BLOCKED)
+		expect(lines.filter((l) => l.blocked)).toEqual([line("openingHours", "value", "Kari", true)])
+		const out = formatSweep(lines).split("\n")
+		const heading = out.indexOf(BLOCKED_HEADER)
+		expect(out.indexOf(`3405 ${ID} openingHours value: Kari`)).toBeGreaterThan(heading)
+		expect(out.indexOf(`3405 ${ID} phone quote: Kari`)).toBeLessThan(heading)
+	})
+
+	it("puts every line under the read-yourself heading when the blocked sites are unknown", () => {
+		const lines = sweepLocks([LOCK], ["Eksempelby"], { kommuner: ["3403"] })
+		expect(lines.length).toBe(6)
+		expect(lines.every((l) => l.blocked)).toBe(true)
 	})
 })
 
