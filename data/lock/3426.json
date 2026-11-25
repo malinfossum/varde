@@ -6,7 +6,7 @@
 		"national": "sha256:b1bcb011b48ab138a21e5201d5ec2438a79e8ee9386ece7cd4a52e5fba3e5a5c",
 		"curated": "sha256:3d33cb9c882375745629132b6f0a12c33ca53b9543c896c15523f043383af215",
 		"nklm": "2026-01-01",
-		"rules": 15
+		"rules": 16
 	},
 	"units": [
 		{
@@ -34,7 +34,7 @@
 						"recordId": "940192404"
 					},
 					"fetchedAt": "2026-11-18T13:24:05Z",
-					"verifiedAt": "2026-11-25T12:49:34Z",
+					"verifiedAt": "2026-11-25T13:43:38Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -73,7 +73,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:24:05Z",
-					"verifiedAt": "2026-11-25T12:49:34Z",
+					"verifiedAt": "2026-11-25T13:43:38Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -112,7 +112,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:24:05Z",
-					"verifiedAt": "2026-11-25T12:49:34Z",
+					"verifiedAt": "2026-11-25T13:43:38Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -173,7 +173,7 @@
 						"recordId": "940192404"
 					},
 					"fetchedAt": "2026-11-18T13:38:29Z",
-					"verifiedAt": "2026-11-25T12:49:34Z",
+					"verifiedAt": "2026-11-25T13:43:38Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -212,7 +212,7 @@
 						"recordId": "915477135"
 					},
 					"fetchedAt": "2026-11-18T13:38:29Z",
-					"verifiedAt": "2026-11-25T12:49:34Z",
+					"verifiedAt": "2026-11-25T13:43:38Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -251,7 +251,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:38:29Z",
-					"verifiedAt": "2026-11-25T12:49:34Z",
+					"verifiedAt": "2026-11-25T13:43:38Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -310,7 +310,7 @@
 						"recordId": "940192404"
 					},
 					"fetchedAt": "2026-11-18T13:11:59Z",
-					"verifiedAt": "2026-11-25T12:49:34Z",
+					"verifiedAt": "2026-11-25T13:43:38Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -349,7 +349,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:11:59Z",
-					"verifiedAt": "2026-11-25T12:49:34Z",
+					"verifiedAt": "2026-11-25T13:43:38Z",
 					"gates": [
 						{
 							"gate": "source",

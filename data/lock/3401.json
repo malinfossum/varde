@@ -6,7 +6,7 @@
 		"national": "sha256:b1bcb011b48ab138a21e5201d5ec2438a79e8ee9386ece7cd4a52e5fba3e5a5c",
 		"curated": "sha256:97a754c3f49247d5c079f6d6c7e8ebcc020e26f563d784f97c7ee8daaa359afd",
 		"nklm": "2026-01-01",
-		"rules": 15
+		"rules": 16
 	},
 	"units": [
 		{
@@ -30,7 +30,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T14:26:13Z",
-					"verifiedAt": "2026-11-25T12:49:34Z",
+					"verifiedAt": "2026-11-25T13:43:38Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -67,7 +67,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T14:26:13Z",
-					"verifiedAt": "2026-11-25T12:49:34Z",
+					"verifiedAt": "2026-11-25T13:43:38Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -99,7 +99,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.kongsvinger.kommune.no/helse-omsorg-sosial/barn-unge-og-familie/famileavdelingen/",
 					"fetchedAt": "2026-11-18T14:26:13Z",
-					"verifiedAt": "2026-11-25T12:49:34Z",
+					"verifiedAt": "2026-11-25T13:43:38Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -139,7 +139,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T14:26:13Z",
-					"verifiedAt": "2026-11-25T12:49:34Z",
+					"verifiedAt": "2026-11-25T13:43:38Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -194,7 +194,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T14:05:30Z",
-					"verifiedAt": "2026-11-25T12:49:34Z",
+					"verifiedAt": "2026-11-25T13:43:38Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -231,7 +231,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T14:05:30Z",
-					"verifiedAt": "2026-11-25T12:49:34Z",
+					"verifiedAt": "2026-11-25T13:43:38Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -264,7 +264,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.kongsvinger.kommune.no/helse-omsorg-sosial/avlastning-stotte-og-friskliv/frisklivssentralen-1/",
 					"fetchedAt": "2026-11-18T14:05:30Z",
-					"verifiedAt": "2026-11-25T12:49:34Z",
+					"verifiedAt": "2026-11-25T13:43:38Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -296,7 +296,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.kongsvinger.kommune.no/helse-omsorg-sosial/avlastning-stotte-og-friskliv/frisklivssentralen-1/",
 					"fetchedAt": "2026-11-18T14:05:30Z",
-					"verifiedAt": "2026-11-25T12:49:34Z",
+					"verifiedAt": "2026-11-25T13:43:38Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -336,7 +336,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T14:05:30Z",
-					"verifiedAt": "2026-11-25T12:49:34Z",
+					"verifiedAt": "2026-11-25T13:43:38Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -376,7 +376,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T14:05:30Z",
-					"verifiedAt": "2026-11-25T12:49:34Z",
+					"verifiedAt": "2026-11-25T13:43:38Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -431,7 +431,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T14:36:53Z",
-					"verifiedAt": "2026-11-25T12:49:34Z",
+					"verifiedAt": "2026-11-25T13:43:38Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -468,7 +468,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T14:36:53Z",
-					"verifiedAt": "2026-11-25T12:49:34Z",
+					"verifiedAt": "2026-11-25T13:43:38Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -500,7 +500,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.kongsvinger.kommune.no/helse-omsorg-sosial/eldre/kreftkoordinator/",
 					"fetchedAt": "2026-11-18T14:36:53Z",
-					"verifiedAt": "2026-11-25T12:49:34Z",
+					"verifiedAt": "2026-11-25T13:43:38Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -532,7 +532,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.kongsvinger.kommune.no/helse-omsorg-sosial/eldre/kreftkoordinator/",
 					"fetchedAt": "2026-11-18T14:36:53Z",
-					"verifiedAt": "2026-11-25T12:49:34Z",
+					"verifiedAt": "2026-11-25T13:43:38Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -572,7 +572,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T14:36:53Z",
-					"verifiedAt": "2026-11-25T12:49:34Z",
+					"verifiedAt": "2026-11-25T13:43:38Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -610,7 +610,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T14:36:53Z",
-					"verifiedAt": "2026-11-25T12:49:34Z",
+					"verifiedAt": "2026-11-25T13:43:38Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -667,7 +667,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T14:37:23Z",
-					"verifiedAt": "2026-11-25T12:49:34Z",
+					"verifiedAt": "2026-11-25T13:43:38Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -704,7 +704,7 @@
 						"recordId": "944117784"
 					},
 					"fetchedAt": "2026-11-18T14:37:23Z",
-					"verifiedAt": "2026-11-25T12:49:34Z",
+					"verifiedAt": "2026-11-25T13:43:38Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -735,7 +735,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.kongsvinger.kommune.no/helse-omsorg-sosial/eldre/planlegg-din-alderdom/",
 					"fetchedAt": "2026-11-18T14:37:23Z",
-					"verifiedAt": "2026-11-25T12:49:34Z",
+					"verifiedAt": "2026-11-25T13:43:38Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -767,7 +767,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.kongsvinger.kommune.no/helse-omsorg-sosial/eldre/planlegg-din-alderdom/",
 					"fetchedAt": "2026-11-18T14:37:23Z",
-					"verifiedAt": "2026-11-25T12:49:34Z",
+					"verifiedAt": "2026-11-25T13:43:38Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -807,7 +807,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T14:37:23Z",
-					"verifiedAt": "2026-11-25T12:49:34Z",
+					"verifiedAt": "2026-11-25T13:43:38Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -862,7 +862,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T21:01:27Z",
-					"verifiedAt": "2026-11-25T12:49:34Z",
+					"verifiedAt": "2026-11-25T13:43:38Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -899,7 +899,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T21:01:27Z",
-					"verifiedAt": "2026-11-25T12:49:34Z",
+					"verifiedAt": "2026-11-25T13:43:38Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -932,7 +932,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.kongsvinger.kommune.no/kultur-idrett-fritid/ungdomskontakter/",
 					"fetchedAt": "2026-11-18T21:01:27Z",
-					"verifiedAt": "2026-11-25T12:49:34Z",
+					"verifiedAt": "2026-11-25T13:43:38Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -964,7 +964,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.kongsvinger.kommune.no/kultur-idrett-fritid/ungdomskontakter/",
 					"fetchedAt": "2026-11-18T21:01:27Z",
-					"verifiedAt": "2026-11-25T12:49:34Z",
+					"verifiedAt": "2026-11-25T13:43:38Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1005,7 +1005,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T21:01:27Z",
-					"verifiedAt": "2026-11-25T12:49:34Z",
+					"verifiedAt": "2026-11-25T13:43:38Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1060,7 +1060,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T14:22:40Z",
-					"verifiedAt": "2026-11-25T12:49:34Z",
+					"verifiedAt": "2026-11-25T13:43:38Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1097,7 +1097,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T14:22:40Z",
-					"verifiedAt": "2026-11-25T12:49:34Z",
+					"verifiedAt": "2026-11-25T13:43:38Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1128,7 +1128,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.kongsvinger.kommune.no/helse-omsorg-sosial/barn-unge-og-familie/barnevern/",
 					"fetchedAt": "2026-11-18T14:22:40Z",
-					"verifiedAt": "2026-11-25T12:49:34Z",
+					"verifiedAt": "2026-11-25T13:43:38Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1160,7 +1160,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.kongsvinger.kommune.no/helse-omsorg-sosial/barn-unge-og-familie/barnevern/",
 					"fetchedAt": "2026-11-18T14:22:40Z",
-					"verifiedAt": "2026-11-25T12:49:34Z",
+					"verifiedAt": "2026-11-25T13:43:38Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1201,7 +1201,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T14:22:40Z",
-					"verifiedAt": "2026-11-25T12:49:34Z",
+					"verifiedAt": "2026-11-25T13:43:38Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1239,7 +1239,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T14:22:40Z",
-					"verifiedAt": "2026-11-25T12:49:34Z",
+					"verifiedAt": "2026-11-25T13:43:38Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1298,7 +1298,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T14:35:52Z",
-					"verifiedAt": "2026-11-25T12:49:34Z",
+					"verifiedAt": "2026-11-25T13:43:38Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1335,7 +1335,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T14:35:52Z",
-					"verifiedAt": "2026-11-25T12:49:34Z",
+					"verifiedAt": "2026-11-25T13:43:38Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1367,7 +1367,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.kongsvinger.kommune.no/helse-omsorg-sosial/eldre/hukommelseteam/",
 					"fetchedAt": "2026-11-18T14:35:52Z",
-					"verifiedAt": "2026-11-25T12:49:34Z",
+					"verifiedAt": "2026-11-25T13:43:38Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1399,7 +1399,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.kongsvinger.kommune.no/helse-omsorg-sosial/eldre/hukommelseteam/",
 					"fetchedAt": "2026-11-18T14:35:52Z",
-					"verifiedAt": "2026-11-25T12:49:34Z",
+					"verifiedAt": "2026-11-25T13:43:38Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1439,7 +1439,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T14:35:52Z",
-					"verifiedAt": "2026-11-25T12:49:34Z",
+					"verifiedAt": "2026-11-25T13:43:38Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1477,7 +1477,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T14:35:52Z",
-					"verifiedAt": "2026-11-25T12:49:34Z",
+					"verifiedAt": "2026-11-25T13:43:38Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1534,7 +1534,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T14:42:27Z",
-					"verifiedAt": "2026-11-25T12:49:34Z",
+					"verifiedAt": "2026-11-25T13:43:38Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1571,7 +1571,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T14:42:27Z",
-					"verifiedAt": "2026-11-25T12:49:34Z",
+					"verifiedAt": "2026-11-25T13:43:38Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1603,7 +1603,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.kongsvinger.kommune.no/helse-omsorg-sosial/eldre/seniorsenter/",
 					"fetchedAt": "2026-11-18T14:42:27Z",
-					"verifiedAt": "2026-11-25T12:49:34Z",
+					"verifiedAt": "2026-11-25T13:43:38Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1635,7 +1635,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.kongsvinger.kommune.no/helse-omsorg-sosial/eldre/seniorsenter/",
 					"fetchedAt": "2026-11-18T14:42:27Z",
-					"verifiedAt": "2026-11-25T12:49:34Z",
+					"verifiedAt": "2026-11-25T13:43:38Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1675,7 +1675,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T14:42:27Z",
-					"verifiedAt": "2026-11-25T12:49:34Z",
+					"verifiedAt": "2026-11-25T13:43:38Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1705,7 +1705,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.kongsvinger.kommune.no/helse-omsorg-sosial/eldre/seniorsenter/",
 					"fetchedAt": "2026-11-18T14:42:27Z",
-					"verifiedAt": "2026-11-25T12:49:34Z",
+					"verifiedAt": "2026-11-25T13:43:38Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1762,7 +1762,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:34:33Z",
-					"verifiedAt": "2026-11-25T12:49:34Z",
+					"verifiedAt": "2026-11-25T13:43:38Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1799,7 +1799,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:34:33Z",
-					"verifiedAt": "2026-11-25T12:49:34Z",
+					"verifiedAt": "2026-11-25T13:43:38Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1828,7 +1828,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.kongsvinger.kommune.no/bolig-eiendom-utbygging/bygge-rive-eller-endre/kontakte-byggsak/",
 					"fetchedAt": "2026-11-18T13:34:33Z",
-					"verifiedAt": "2026-11-25T12:49:34Z",
+					"verifiedAt": "2026-11-25T13:43:38Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1860,7 +1860,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.kongsvinger.kommune.no/bolig-eiendom-utbygging/bygge-rive-eller-endre/kontakte-byggsak/",
 					"fetchedAt": "2026-11-18T13:34:33Z",
-					"verifiedAt": "2026-11-25T12:49:34Z",
+					"verifiedAt": "2026-11-25T13:43:38Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1900,7 +1900,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:34:33Z",
-					"verifiedAt": "2026-11-25T12:49:34Z",
+					"verifiedAt": "2026-11-25T13:43:38Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1955,7 +1955,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T20:42:16Z",
-					"verifiedAt": "2026-11-25T12:49:34Z",
+					"verifiedAt": "2026-11-25T13:43:38Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1992,7 +1992,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T20:42:16Z",
-					"verifiedAt": "2026-11-25T12:49:34Z",
+					"verifiedAt": "2026-11-25T13:43:38Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2025,7 +2025,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.kongsvinger.kommune.no/helse-omsorg-sosial/sok-om-tjenester-og-tilbud/tjenestekontoret/",
 					"fetchedAt": "2026-11-18T20:42:16Z",
-					"verifiedAt": "2026-11-25T12:49:34Z",
+					"verifiedAt": "2026-11-25T13:43:38Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2057,7 +2057,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.kongsvinger.kommune.no/helse-omsorg-sosial/sok-om-tjenester-og-tilbud/tjenestekontoret/",
 					"fetchedAt": "2026-11-18T20:42:16Z",
-					"verifiedAt": "2026-11-25T12:49:34Z",
+					"verifiedAt": "2026-11-25T13:43:38Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2098,7 +2098,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T20:42:16Z",
-					"verifiedAt": "2026-11-25T12:49:34Z",
+					"verifiedAt": "2026-11-25T13:43:38Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2141,7 +2141,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T20:42:16Z",
-					"verifiedAt": "2026-11-25T12:49:34Z",
+					"verifiedAt": "2026-11-25T13:43:38Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2196,7 +2196,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T20:15:59Z",
-					"verifiedAt": "2026-11-25T12:49:34Z",
+					"verifiedAt": "2026-11-25T13:43:38Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2233,7 +2233,7 @@
 						"recordId": "944117784"
 					},
 					"fetchedAt": "2026-11-18T20:15:59Z",
-					"verifiedAt": "2026-11-25T12:49:34Z",
+					"verifiedAt": "2026-11-25T13:43:38Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2264,7 +2264,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.kongsvinger.kommune.no/helse-omsorg-sosial/omsorgsbolig-og-sykehjem/hov-bofellesskap/",
 					"fetchedAt": "2026-11-18T20:15:59Z",
-					"verifiedAt": "2026-11-25T12:49:34Z",
+					"verifiedAt": "2026-11-25T13:43:38Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2296,7 +2296,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.kongsvinger.kommune.no/helse-omsorg-sosial/omsorgsbolig-og-sykehjem/hov-bofellesskap/",
 					"fetchedAt": "2026-11-18T20:15:59Z",
-					"verifiedAt": "2026-11-25T12:49:34Z",
+					"verifiedAt": "2026-11-25T13:43:38Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2337,7 +2337,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T20:15:59Z",
-					"verifiedAt": "2026-11-25T12:49:34Z",
+					"verifiedAt": "2026-11-25T13:43:38Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2367,7 +2367,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.kongsvinger.kommune.no/helse-omsorg-sosial/omsorgsbolig-og-sykehjem/hov-bofellesskap/",
 					"fetchedAt": "2026-11-18T20:15:59Z",
-					"verifiedAt": "2026-11-25T12:49:34Z",
+					"verifiedAt": "2026-11-25T13:43:38Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2422,7 +2422,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T14:20:39Z",
-					"verifiedAt": "2026-11-25T12:49:34Z",
+					"verifiedAt": "2026-11-25T13:43:38Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2459,7 +2459,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T14:20:39Z",
-					"verifiedAt": "2026-11-25T12:49:34Z",
+					"verifiedAt": "2026-11-25T13:43:38Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2491,7 +2491,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.kongsvinger.kommune.no/helse-omsorg-sosial/avlastning-stotte-og-friskliv/hjelpemidler-hjelpemiddelsentralen/",
 					"fetchedAt": "2026-11-18T14:20:39Z",
-					"verifiedAt": "2026-11-25T12:49:34Z",
+					"verifiedAt": "2026-11-25T13:43:38Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2523,7 +2523,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.kongsvinger.kommune.no/helse-omsorg-sosial/avlastning-stotte-og-friskliv/hjelpemidler-hjelpemiddelsentralen/",
 					"fetchedAt": "2026-11-18T14:20:39Z",
-					"verifiedAt": "2026-11-25T12:49:34Z",
+					"verifiedAt": "2026-11-25T13:43:38Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2563,7 +2563,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T14:20:39Z",
-					"verifiedAt": "2026-11-25T12:49:34Z",
+					"verifiedAt": "2026-11-25T13:43:38Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2601,7 +2601,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T14:20:39Z",
-					"verifiedAt": "2026-11-25T12:49:34Z",
+					"verifiedAt": "2026-11-25T13:43:38Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2656,7 +2656,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T20:09:55Z",
-					"verifiedAt": "2026-11-25T12:49:34Z",
+					"verifiedAt": "2026-11-25T13:43:38Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2693,7 +2693,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T20:09:55Z",
-					"verifiedAt": "2026-11-25T12:49:34Z",
+					"verifiedAt": "2026-11-25T13:43:38Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2726,7 +2726,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.kongsvinger.kommune.no/helse-omsorg-sosial/omsorgsbolig-og-sykehjem/holt-hdo/",
 					"fetchedAt": "2026-11-18T20:09:55Z",
-					"verifiedAt": "2026-11-25T12:49:34Z",
+					"verifiedAt": "2026-11-25T13:43:38Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2758,7 +2758,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.kongsvinger.kommune.no/helse-omsorg-sosial/omsorgsbolig-og-sykehjem/holt-hdo/",
 					"fetchedAt": "2026-11-18T20:09:55Z",
-					"verifiedAt": "2026-11-25T12:49:34Z",
+					"verifiedAt": "2026-11-25T13:43:38Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2799,7 +2799,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T20:09:55Z",
-					"verifiedAt": "2026-11-25T12:49:34Z",
+					"verifiedAt": "2026-11-25T13:43:38Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2854,7 +2854,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:59:55Z",
-					"verifiedAt": "2026-11-25T12:49:34Z",
+					"verifiedAt": "2026-11-25T13:43:38Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2891,7 +2891,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:59:55Z",
-					"verifiedAt": "2026-11-25T12:49:34Z",
+					"verifiedAt": "2026-11-25T13:43:38Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2921,7 +2921,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.kongsvinger.kommune.no/helse-omsorg-sosial/akutt-krise-og-helsehjelp/kommunal-akutt-dognenhet-kad/",
 					"fetchedAt": "2026-11-18T13:59:55Z",
-					"verifiedAt": "2026-11-25T12:49:34Z",
+					"verifiedAt": "2026-11-25T13:43:38Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2953,7 +2953,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.kongsvinger.kommune.no/helse-omsorg-sosial/akutt-krise-og-helsehjelp/kommunal-akutt-dognenhet-kad/",
 					"fetchedAt": "2026-11-18T13:59:55Z",
-					"verifiedAt": "2026-11-25T12:49:34Z",
+					"verifiedAt": "2026-11-25T13:43:38Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2993,7 +2993,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:59:55Z",
-					"verifiedAt": "2026-11-25T12:49:34Z",
+					"verifiedAt": "2026-11-25T13:43:38Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3048,7 +3048,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T20:31:09Z",
-					"verifiedAt": "2026-11-25T12:49:34Z",
+					"verifiedAt": "2026-11-25T13:43:38Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3085,7 +3085,7 @@
 						"recordId": "944117784"
 					},
 					"fetchedAt": "2026-11-18T20:31:09Z",
-					"verifiedAt": "2026-11-25T12:49:34Z",
+					"verifiedAt": "2026-11-25T13:43:38Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3116,7 +3116,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.kongsvinger.kommune.no/helse-omsorg-sosial/omsorgsbolig-og-sykehjem/skyrud-demenssenter/",
 					"fetchedAt": "2026-11-18T20:31:09Z",
-					"verifiedAt": "2026-11-25T12:49:34Z",
+					"verifiedAt": "2026-11-25T13:43:38Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3148,7 +3148,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.kongsvinger.kommune.no/helse-omsorg-sosial/omsorgsbolig-og-sykehjem/skyrud-demenssenter/",
 					"fetchedAt": "2026-11-18T20:31:09Z",
-					"verifiedAt": "2026-11-25T12:49:34Z",
+					"verifiedAt": "2026-11-25T13:43:38Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3189,7 +3189,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T20:31:09Z",
-					"verifiedAt": "2026-11-25T12:49:34Z",
+					"verifiedAt": "2026-11-25T13:43:38Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3219,7 +3219,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.kongsvinger.kommune.no/helse-omsorg-sosial/omsorgsbolig-og-sykehjem/skyrud-demenssenter/",
 					"fetchedAt": "2026-11-18T20:31:09Z",
-					"verifiedAt": "2026-11-25T12:49:34Z",
+					"verifiedAt": "2026-11-25T13:43:38Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3258,7 +3258,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T20:31:09Z",
-					"verifiedAt": "2026-11-25T12:49:34Z",
+					"verifiedAt": "2026-11-25T13:43:38Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3313,7 +3313,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T20:12:57Z",
-					"verifiedAt": "2026-11-25T12:49:34Z",
+					"verifiedAt": "2026-11-25T13:43:38Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3350,7 +3350,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T20:12:57Z",
-					"verifiedAt": "2026-11-25T12:49:34Z",
+					"verifiedAt": "2026-11-25T13:43:38Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3382,7 +3382,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.kongsvinger.kommune.no/helse-omsorg-sosial/omsorgsbolig-og-sykehjem/holttunet/",
 					"fetchedAt": "2026-11-18T20:12:57Z",
-					"verifiedAt": "2026-11-25T12:49:34Z",
+					"verifiedAt": "2026-11-25T13:43:38Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3414,7 +3414,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.kongsvinger.kommune.no/helse-omsorg-sosial/omsorgsbolig-og-sykehjem/holttunet/",
 					"fetchedAt": "2026-11-18T20:12:57Z",
-					"verifiedAt": "2026-11-25T12:49:34Z",
+					"verifiedAt": "2026-11-25T13:43:38Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3454,7 +3454,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T20:12:57Z",
-					"verifiedAt": "2026-11-25T12:49:34Z",
+					"verifiedAt": "2026-11-25T13:43:38Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3493,7 +3493,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T20:12:57Z",
-					"verifiedAt": "2026-11-25T12:49:34Z",
+					"verifiedAt": "2026-11-25T13:43:38Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3548,7 +3548,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T20:07:24Z",
-					"verifiedAt": "2026-11-25T12:49:34Z",
+					"verifiedAt": "2026-11-25T13:43:38Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3585,7 +3585,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T20:07:24Z",
-					"verifiedAt": "2026-11-25T12:49:34Z",
+					"verifiedAt": "2026-11-25T13:43:38Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3617,7 +3617,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.kongsvinger.kommune.no/helse-omsorg-sosial/omsorgsbolig-og-sykehjem/austbo-austmarka-hdo/",
 					"fetchedAt": "2026-11-18T20:07:24Z",
-					"verifiedAt": "2026-11-25T12:49:34Z",
+					"verifiedAt": "2026-11-25T13:43:38Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3649,7 +3649,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.kongsvinger.kommune.no/helse-omsorg-sosial/omsorgsbolig-og-sykehjem/austbo-austmarka-hdo/",
 					"fetchedAt": "2026-11-18T20:07:24Z",
-					"verifiedAt": "2026-11-25T12:49:34Z",
+					"verifiedAt": "2026-11-25T13:43:38Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3689,7 +3689,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T20:07:24Z",
-					"verifiedAt": "2026-11-25T12:49:34Z",
+					"verifiedAt": "2026-11-25T13:43:38Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3719,7 +3719,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.kongsvinger.kommune.no/helse-omsorg-sosial/omsorgsbolig-og-sykehjem/austbo-austmarka-hdo/",
 					"fetchedAt": "2026-11-18T20:07:24Z",
-					"verifiedAt": "2026-11-25T12:49:34Z",
+					"verifiedAt": "2026-11-25T13:43:38Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3774,7 +3774,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T20:38:44Z",
-					"verifiedAt": "2026-11-25T12:49:34Z",
+					"verifiedAt": "2026-11-25T13:43:38Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3811,7 +3811,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T20:38:44Z",
-					"verifiedAt": "2026-11-25T12:49:34Z",
+					"verifiedAt": "2026-11-25T13:43:38Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3844,7 +3844,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.kongsvinger.kommune.no/helse-omsorg-sosial/psykisk-helse-rus-og-overgrep/rask-psykisk-helsehjelp/",
 					"fetchedAt": "2026-11-18T20:38:44Z",
-					"verifiedAt": "2026-11-25T12:49:34Z",
+					"verifiedAt": "2026-11-25T13:43:38Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3876,7 +3876,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.kongsvinger.kommune.no/helse-omsorg-sosial/psykisk-helse-rus-og-overgrep/rask-psykisk-helsehjelp/",
 					"fetchedAt": "2026-11-18T20:38:44Z",
-					"verifiedAt": "2026-11-25T12:49:34Z",
+					"verifiedAt": "2026-11-25T13:43:38Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3916,7 +3916,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T20:38:44Z",
-					"verifiedAt": "2026-11-25T12:49:34Z",
+					"verifiedAt": "2026-11-25T13:43:38Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3955,7 +3955,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T20:38:44Z",
-					"verifiedAt": "2026-11-25T12:49:34Z",
+					"verifiedAt": "2026-11-25T13:43:38Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4016,7 +4016,7 @@
 						"recordId": "944117784"
 					},
 					"fetchedAt": "2026-11-18T13:28:28Z",
-					"verifiedAt": "2026-11-25T12:49:34Z",
+					"verifiedAt": "2026-11-25T13:43:38Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4055,7 +4055,7 @@
 						"recordId": "812409182"
 					},
 					"fetchedAt": "2026-11-18T13:28:28Z",
-					"verifiedAt": "2026-11-25T12:49:34Z",
+					"verifiedAt": "2026-11-25T13:43:38Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4094,7 +4094,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:28:28Z",
-					"verifiedAt": "2026-11-25T12:49:34Z",
+					"verifiedAt": "2026-11-25T13:43:38Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4153,7 +4153,7 @@
 						"recordId": "944117784"
 					},
 					"fetchedAt": "2026-11-18T13:28:04Z",
-					"verifiedAt": "2026-11-25T12:49:34Z",
+					"verifiedAt": "2026-11-25T13:43:38Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4192,7 +4192,7 @@
 						"recordId": "883774892"
 					},
 					"fetchedAt": "2026-11-18T13:28:04Z",
-					"verifiedAt": "2026-11-25T12:49:34Z",
+					"verifiedAt": "2026-11-25T13:43:38Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4231,7 +4231,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:28:04Z",
-					"verifiedAt": "2026-11-25T12:49:34Z",
+					"verifiedAt": "2026-11-25T13:43:38Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4268,7 +4268,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:28:04Z",
-					"verifiedAt": "2026-11-25T12:49:34Z",
+					"verifiedAt": "2026-11-25T13:43:38Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4327,7 +4327,7 @@
 						"recordId": "944117784"
 					},
 					"fetchedAt": "2026-11-18T13:28:10Z",
-					"verifiedAt": "2026-11-25T12:49:34Z",
+					"verifiedAt": "2026-11-25T13:43:38Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4366,7 +4366,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:28:10Z",
-					"verifiedAt": "2026-11-25T12:49:34Z",
+					"verifiedAt": "2026-11-25T13:43:38Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4404,7 +4404,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:28:10Z",
-					"verifiedAt": "2026-11-25T12:49:34Z",
+					"verifiedAt": "2026-11-25T13:43:38Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4463,7 +4463,7 @@
 						"recordId": "944117784"
 					},
 					"fetchedAt": "2026-11-18T13:28:10Z",
-					"verifiedAt": "2026-11-25T12:49:34Z",
+					"verifiedAt": "2026-11-25T13:43:38Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4502,7 +4502,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:28:10Z",
-					"verifiedAt": "2026-11-25T12:49:34Z",
+					"verifiedAt": "2026-11-25T13:43:38Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4561,7 +4561,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T20:18:00Z",
-					"verifiedAt": "2026-11-25T12:49:34Z",
+					"verifiedAt": "2026-11-25T13:43:38Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4598,7 +4598,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T20:18:00Z",
-					"verifiedAt": "2026-11-25T12:49:34Z",
+					"verifiedAt": "2026-11-25T13:43:38Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4630,7 +4630,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.kongsvinger.kommune.no/helse-omsorg-sosial/omsorgsbolig-og-sykehjem/langelandhjemmet/",
 					"fetchedAt": "2026-11-18T20:18:00Z",
-					"verifiedAt": "2026-11-25T12:49:34Z",
+					"verifiedAt": "2026-11-25T13:43:38Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4662,7 +4662,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.kongsvinger.kommune.no/helse-omsorg-sosial/omsorgsbolig-og-sykehjem/langelandhjemmet/",
 					"fetchedAt": "2026-11-18T20:18:00Z",
-					"verifiedAt": "2026-11-25T12:49:34Z",
+					"verifiedAt": "2026-11-25T13:43:38Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4703,7 +4703,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T20:18:00Z",
-					"verifiedAt": "2026-11-25T12:49:34Z",
+					"verifiedAt": "2026-11-25T13:43:38Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4733,7 +4733,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.kongsvinger.kommune.no/helse-omsorg-sosial/omsorgsbolig-og-sykehjem/langelandhjemmet/",
 					"fetchedAt": "2026-11-18T20:18:00Z",
-					"verifiedAt": "2026-11-25T12:49:34Z",
+					"verifiedAt": "2026-11-25T13:43:38Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4774,7 +4774,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T20:18:00Z",
-					"verifiedAt": "2026-11-25T12:49:34Z",
+					"verifiedAt": "2026-11-25T13:43:38Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4832,7 +4832,7 @@
 						"recordId": "944117784"
 					},
 					"fetchedAt": "2026-11-18T13:28:12Z",
-					"verifiedAt": "2026-11-25T12:49:34Z",
+					"verifiedAt": "2026-11-25T13:43:38Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4871,7 +4871,7 @@
 						"recordId": "914041031"
 					},
 					"fetchedAt": "2026-11-18T13:28:12Z",
-					"verifiedAt": "2026-11-25T12:49:34Z",
+					"verifiedAt": "2026-11-25T13:43:38Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4910,7 +4910,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:28:12Z",
-					"verifiedAt": "2026-11-25T12:49:34Z",
+					"verifiedAt": "2026-11-25T13:43:38Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4969,7 +4969,7 @@
 						"recordId": "944117784"
 					},
 					"fetchedAt": "2026-11-18T13:27:54Z",
-					"verifiedAt": "2026-11-25T12:49:34Z",
+					"verifiedAt": "2026-11-25T13:43:38Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5008,7 +5008,7 @@
 						"recordId": "914062721"
 					},
 					"fetchedAt": "2026-11-18T13:27:54Z",
-					"verifiedAt": "2026-11-25T12:49:34Z",
+					"verifiedAt": "2026-11-25T13:43:38Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5047,7 +5047,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:27:54Z",
-					"verifiedAt": "2026-11-25T12:49:34Z",
+					"verifiedAt": "2026-11-25T13:43:38Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5106,7 +5106,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:26:00Z",
-					"verifiedAt": "2026-11-25T12:49:34Z",
+					"verifiedAt": "2026-11-25T13:43:38Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5143,7 +5143,7 @@
 						"recordId": "944117784"
 					},
 					"fetchedAt": "2026-11-18T13:26:00Z",
-					"verifiedAt": "2026-11-25T12:49:34Z",
+					"verifiedAt": "2026-11-25T13:43:38Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5182,7 +5182,7 @@
 						"recordId": "920585817"
 					},
 					"fetchedAt": "2026-11-18T13:26:00Z",
-					"verifiedAt": "2026-11-25T12:49:34Z",
+					"verifiedAt": "2026-11-25T13:43:38Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5215,7 +5215,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://innlandet.sv.no/kontakt/lokallag/kongsvinger/",
 					"fetchedAt": "2026-11-18T13:26:00Z",
-					"verifiedAt": "2026-11-25T12:49:34Z",
+					"verifiedAt": "2026-11-25T13:43:38Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5256,7 +5256,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:26:00Z",
-					"verifiedAt": "2026-11-25T12:49:34Z",
+					"verifiedAt": "2026-11-25T13:43:38Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5317,7 +5317,7 @@
 						"recordId": "944117784"
 					},
 					"fetchedAt": "2026-11-18T13:28:20Z",
-					"verifiedAt": "2026-11-25T12:49:34Z",
+					"verifiedAt": "2026-11-25T13:43:38Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5356,7 +5356,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:28:20Z",
-					"verifiedAt": "2026-11-25T12:49:34Z",
+					"verifiedAt": "2026-11-25T13:43:38Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5415,7 +5415,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:18:04Z",
-					"verifiedAt": "2026-11-25T12:49:34Z",
+					"verifiedAt": "2026-11-25T13:43:38Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5452,7 +5452,7 @@
 						"recordId": "944117784"
 					},
 					"fetchedAt": "2026-11-18T13:18:04Z",
-					"verifiedAt": "2026-11-25T12:49:34Z",
+					"verifiedAt": "2026-11-25T13:43:38Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5483,7 +5483,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.ms.no/om-oss/region-ost/",
 					"fetchedAt": "2026-11-18T13:18:04Z",
-					"verifiedAt": "2026-11-25T12:49:34Z",
+					"verifiedAt": "2026-11-25T13:43:38Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5524,7 +5524,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:18:04Z",
-					"verifiedAt": "2026-11-25T12:49:34Z",
+					"verifiedAt": "2026-11-25T13:43:38Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5583,7 +5583,7 @@
 						"recordId": "944117784"
 					},
 					"fetchedAt": "2026-11-18T13:07:24Z",
-					"verifiedAt": "2026-11-25T12:49:34Z",
+					"verifiedAt": "2026-11-25T13:43:38Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5622,7 +5622,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:07:24Z",
-					"verifiedAt": "2026-11-25T12:49:34Z",
+					"verifiedAt": "2026-11-25T13:43:38Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5660,7 +5660,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:07:24Z",
-					"verifiedAt": "2026-11-25T12:49:34Z",
+					"verifiedAt": "2026-11-25T13:43:38Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5719,7 +5719,7 @@
 						"recordId": "944117784"
 					},
 					"fetchedAt": "2026-11-18T13:27:55Z",
-					"verifiedAt": "2026-11-25T12:49:34Z",
+					"verifiedAt": "2026-11-25T13:43:38Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5758,7 +5758,7 @@
 						"recordId": "971291443"
 					},
 					"fetchedAt": "2026-11-18T13:27:55Z",
-					"verifiedAt": "2026-11-25T12:49:34Z",
+					"verifiedAt": "2026-11-25T13:43:38Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5797,7 +5797,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:27:55Z",
-					"verifiedAt": "2026-11-25T12:49:34Z",
+					"verifiedAt": "2026-11-25T13:43:38Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5856,7 +5856,7 @@
 						"recordId": "944117784"
 					},
 					"fetchedAt": "2026-11-18T13:27:51Z",
-					"verifiedAt": "2026-11-25T12:49:34Z",
+					"verifiedAt": "2026-11-25T13:43:38Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5895,7 +5895,7 @@
 						"recordId": "973466089"
 					},
 					"fetchedAt": "2026-11-18T13:27:51Z",
-					"verifiedAt": "2026-11-25T12:49:34Z",
+					"verifiedAt": "2026-11-25T13:43:38Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5934,7 +5934,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:27:51Z",
-					"verifiedAt": "2026-11-25T12:49:34Z",
+					"verifiedAt": "2026-11-25T13:43:38Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5992,7 +5992,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T14:32:50Z",
-					"verifiedAt": "2026-11-25T12:49:34Z",
+					"verifiedAt": "2026-11-25T13:43:38Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -6029,7 +6029,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T14:32:50Z",
-					"verifiedAt": "2026-11-25T12:49:34Z",
+					"verifiedAt": "2026-11-25T13:43:38Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -6069,7 +6069,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T14:32:50Z",
-					"verifiedAt": "2026-11-25T12:49:34Z",
+					"verifiedAt": "2026-11-25T13:43:38Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -6106,7 +6106,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T14:32:50Z",
-					"verifiedAt": "2026-11-25T12:49:34Z",
+					"verifiedAt": "2026-11-25T13:43:38Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -6144,7 +6144,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T14:32:50Z",
-					"verifiedAt": "2026-11-25T12:49:34Z",
+					"verifiedAt": "2026-11-25T13:43:38Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -6203,7 +6203,7 @@
 						"recordId": "944117784"
 					},
 					"fetchedAt": "2026-11-18T13:28:13Z",
-					"verifiedAt": "2026-11-25T12:49:34Z",
+					"verifiedAt": "2026-11-25T13:43:38Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -6242,7 +6242,7 @@
 						"recordId": "976730070"
 					},
 					"fetchedAt": "2026-11-18T13:28:13Z",
-					"verifiedAt": "2026-11-25T12:49:34Z",
+					"verifiedAt": "2026-11-25T13:43:38Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -6281,7 +6281,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:28:13Z",
-					"verifiedAt": "2026-11-25T12:49:34Z",
+					"verifiedAt": "2026-11-25T13:43:38Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -6340,7 +6340,7 @@
 						"recordId": "944117784"
 					},
 					"fetchedAt": "2026-11-18T13:28:30Z",
-					"verifiedAt": "2026-11-25T12:49:34Z",
+					"verifiedAt": "2026-11-25T13:43:38Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -6379,7 +6379,7 @@
 						"recordId": "982131286"
 					},
 					"fetchedAt": "2026-11-18T13:28:30Z",
-					"verifiedAt": "2026-11-25T12:49:34Z",
+					"verifiedAt": "2026-11-25T13:43:38Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -6418,7 +6418,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:28:30Z",
-					"verifiedAt": "2026-11-25T12:49:34Z",
+					"verifiedAt": "2026-11-25T13:43:38Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -6477,7 +6477,7 @@
 						"recordId": "944117784"
 					},
 					"fetchedAt": "2026-11-18T13:28:12Z",
-					"verifiedAt": "2026-11-25T12:49:34Z",
+					"verifiedAt": "2026-11-25T13:43:38Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -6515,7 +6515,7 @@
 						"recordId": "984675631"
 					},
 					"fetchedAt": "2026-11-18T13:28:12Z",
-					"verifiedAt": "2026-11-25T12:49:34Z",
+					"verifiedAt": "2026-11-25T13:43:38Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -6557,7 +6557,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:28:12Z",
-					"verifiedAt": "2026-11-25T12:49:34Z",
+					"verifiedAt": "2026-11-25T13:43:38Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -6616,7 +6616,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:28:22Z",
-					"verifiedAt": "2026-11-25T12:49:34Z",
+					"verifiedAt": "2026-11-25T13:43:38Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -6653,7 +6653,7 @@
 						"recordId": "944117784"
 					},
 					"fetchedAt": "2026-11-18T13:28:22Z",
-					"verifiedAt": "2026-11-25T12:49:34Z",
+					"verifiedAt": "2026-11-25T13:43:38Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -6692,7 +6692,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:28:22Z",
-					"verifiedAt": "2026-11-25T12:49:34Z",
+					"verifiedAt": "2026-11-25T13:43:38Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -6729,7 +6729,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:28:22Z",
-					"verifiedAt": "2026-11-25T12:49:34Z",
+					"verifiedAt": "2026-11-25T13:43:38Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -6767,7 +6767,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:28:22Z",
-					"verifiedAt": "2026-11-25T12:49:34Z",
+					"verifiedAt": "2026-11-25T13:43:38Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -6836,7 +6836,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T20:45:47Z",
-					"verifiedAt": "2026-11-25T12:49:34Z",
+					"verifiedAt": "2026-11-25T13:43:38Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -6874,7 +6874,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T20:45:47Z",
-					"verifiedAt": "2026-11-25T12:49:34Z",
+					"verifiedAt": "2026-11-25T13:43:38Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -6912,7 +6912,7 @@
 						"recordId": "0402"
 					},
 					"fetchedAt": "2026-11-18T13:27:47Z",
-					"verifiedAt": "2026-11-25T12:49:34Z",
+					"verifiedAt": "2026-11-25T13:43:38Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -6951,7 +6951,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:27:47Z",
-					"verifiedAt": "2026-11-25T12:49:34Z",
+					"verifiedAt": "2026-11-25T13:43:38Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -6988,7 +6988,7 @@
 						"recordId": "0402"
 					},
 					"fetchedAt": "2026-11-18T13:27:47Z",
-					"verifiedAt": "2026-11-25T12:49:34Z",
+					"verifiedAt": "2026-11-25T13:43:38Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -7027,7 +7027,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T20:45:47Z",
-					"verifiedAt": "2026-11-25T12:49:34Z",
+					"verifiedAt": "2026-11-25T13:43:38Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -7086,7 +7086,7 @@
 						"recordId": "944117784"
 					},
 					"fetchedAt": "2026-11-18T13:13:24Z",
-					"verifiedAt": "2026-11-25T12:49:34Z",
+					"verifiedAt": "2026-11-25T13:43:38Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -7125,7 +7125,7 @@
 						"recordId": "994939874"
 					},
 					"fetchedAt": "2026-11-18T13:13:24Z",
-					"verifiedAt": "2026-11-25T12:49:34Z",
+					"verifiedAt": "2026-11-25T13:43:38Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -7164,7 +7164,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:13:24Z",
-					"verifiedAt": "2026-11-25T12:49:34Z",
+					"verifiedAt": "2026-11-25T13:43:38Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -7201,7 +7201,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:13:24Z",
-					"verifiedAt": "2026-11-25T12:49:34Z",
+					"verifiedAt": "2026-11-25T13:43:38Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -7260,7 +7260,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T20:45:47Z",
-					"verifiedAt": "2026-11-25T12:49:34Z",
+					"verifiedAt": "2026-11-25T13:43:38Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -7298,7 +7298,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T20:45:47Z",
-					"verifiedAt": "2026-11-25T12:49:34Z",
+					"verifiedAt": "2026-11-25T13:43:38Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -7328,7 +7328,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.kongsvinger.kommune.no/helse-omsorg-sosial/sosiale-tjenester-nav-kongsvinger/nav-kongsvinger/",
 					"fetchedAt": "2026-11-18T20:45:47Z",
-					"verifiedAt": "2026-11-25T12:49:34Z",
+					"verifiedAt": "2026-11-25T13:43:38Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -7368,7 +7368,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T20:45:47Z",
-					"verifiedAt": "2026-11-25T12:49:34Z",
+					"verifiedAt": "2026-11-25T13:43:38Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -7408,7 +7408,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T20:45:47Z",
-					"verifiedAt": "2026-11-25T12:49:34Z",
+					"verifiedAt": "2026-11-25T13:43:38Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -7445,7 +7445,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T20:45:47Z",
-					"verifiedAt": "2026-11-25T12:49:34Z",
+					"verifiedAt": "2026-11-25T13:43:38Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -7503,7 +7503,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:27:50Z",
-					"verifiedAt": "2026-11-25T12:49:34Z",
+					"verifiedAt": "2026-11-25T13:43:38Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -7540,7 +7540,7 @@
 						"recordId": "944117784"
 					},
 					"fetchedAt": "2026-11-18T13:27:50Z",
-					"verifiedAt": "2026-11-25T12:49:34Z",
+					"verifiedAt": "2026-11-25T13:43:38Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -7571,7 +7571,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://grenseland-fotoklubb.no/",
 					"fetchedAt": "2026-11-18T13:27:50Z",
-					"verifiedAt": "2026-11-25T12:49:34Z",
+					"verifiedAt": "2026-11-25T13:43:38Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -7612,7 +7612,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:27:50Z",
-					"verifiedAt": "2026-11-25T12:49:34Z",
+					"verifiedAt": "2026-11-25T13:43:38Z",
 					"gates": [
 						{
 							"gate": "source",
