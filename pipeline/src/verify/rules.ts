@@ -6,12 +6,12 @@ import { join } from "node:path"
 // verify --resume re-runs a kommune whose lock holds another one. Bump it with every change to a
 // gate, a field rule, the address rule or Kartverket's reader, and set RULES_FINGERPRINT to match:
 // test/rules.test.ts fails until the two move together.
-export const RULES_VERSION = 12
+export const RULES_VERSION = 13
 
 // rulesFingerprint over this repo's rule files when RULES_VERSION was last set. A hash of source
 // code, not of page data.
 export const RULES_FINGERPRINT =
-	"sha256:13dd15ed501a47b87bbfc7aeee465dcb622db981cec09c29a97bed07c28a103d"
+	"sha256:04e0c28ca54bef92a93a1d22e1aeedfdd8172db63244a5cf2c7f5a3109b8d627"
 
 // The code that decides a lock's values: every file verify.ts imports, outside src/net/ and
 // src/io/ (ruleGaps checks this). A formatting-only change asks for a bump too: that costs one

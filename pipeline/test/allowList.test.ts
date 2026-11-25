@@ -17,7 +17,7 @@ describe("AllowList", () => {
 		expect(list.licence("www.nav.no")).toBe("ownPage")
 		expect(list.licence("dinutvei.no")).toBe("pending")
 		expect(list.licence("frivilligsentral.no")).toBe("pending")
-		expect(list.licence("kirkensbymisjon.no")).toBe("ownPage")
+		expect(list.licence("kirkensbymisjon.no")).toBe("granted")
 		expect(list.has("api.aimcms.no")).toBe(false)
 		// NKLM's file link redirects to www.norceresearch.no; no other subdomain is allowed.
 		expect(list.get("www.norceresearch.no")).toEqual({

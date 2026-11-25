@@ -208,3 +208,50 @@ describe("unitCandidates: a Nav office page's heading", () => {
 		expect(chosen.find((c) => c.candidate.field === "name")?.candidate.value).toBe("Nav Eksempel")
 	})
 })
+
+// Ruled 25.11.2026: for a Nav office, the nav.no office page wins over the kommune's page about
+// the office for website, opening hours and address, whatever the origin.
+describe("unitCandidates: a Nav office with the kommune's page as well", () => {
+	it("takes website, opening hours and address from the nav.no office page", () => {
+		const NAV = "https://www.nav.no/kontor/nav-eksempel"
+		const quote = (field: ExtractedCandidate["field"], value: string): ExtractedCandidate => ({
+			field,
+			value,
+			evidence: { kind: "quote", quotes: [value] },
+			origin: "unitContact",
+		})
+		const nav = (field: ExtractedCandidate["field"], value: string): ExtractedCandidate => ({
+			field,
+			value,
+			evidence: { kind: "register", register: "nav", recordId: "0499" },
+			origin: "register",
+		})
+		const kommunePage = page([
+			quote("website", URL_A),
+			quote("openingHours", "Mandag-fredag 08:00-15:00"),
+			quote("address", "Storgata 1, 2609 Lillehammer"),
+			quote("email", "nav@eksempel.kommune.no"),
+		])
+		const navPage: ExtractedPage = {
+			...page([
+				{ ...quote("website", NAV), origin: "unitPage" },
+				nav("openingHours", "Mandag-fredag 10:00-14:00"),
+				nav("address", "Storgata 2, 2609 Lillehammer"),
+			]),
+			url: NAV,
+			finalUrl: NAV,
+		}
+		const { chosen } = unitCandidates({
+			...base,
+			group: group(kommunePage, { pages: [kommunePage, navPage] }),
+		})
+		const from = (field: string) => chosen.find((c) => c.candidate.field === field)?.candidate
+		expect(from("website")).toMatchObject({ value: NAV, sourceUrl: NAV })
+		expect(from("openingHours")).toMatchObject({
+			value: "Mandag-fredag 10:00-14:00",
+			sourceUrl: NAV,
+		})
+		expect(from("address")).toMatchObject({ value: "Storgata 2, 2609 Lillehammer", sourceUrl: NAV })
+		expect(from("email")?.sourceUrl).toBe(URL_A)
+	})
+})

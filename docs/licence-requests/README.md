@@ -11,7 +11,7 @@ provider's own page and to cross-check, and takes the facts from that page or a 
 | NKLM | The legevakt list | [nklm.md](nklm.md) | 03.11.2026 | 05.11.2026: yes, from an NKLM adviser, for the file dated 01.01.2026 (granted) |
 | NKVTS | dinutvei.no's help services | [nkvts-dinutvei.md](nkvts-dinutvei.md) | 03.11.2026 | |
 | Norges Frivilligsentraler | The frivilligsentral register | [norges-frivilligsentraler.md](norges-frivilligsentraler.md) | 03.11.2026 | |
-| Kirkens Bymisjon | The tilbud list | [kirkens-bymisjon.md](kirkens-bymisjon.md) | 03.11.2026 | |
+| Kirkens Bymisjon | The tilbud list | [kirkens-bymisjon.md](kirkens-bymisjon.md) | 03.11.2026 | 20.11.2026: yes, from their IT service desk on behalf of their communications director, on two conditions: Varde shows that the information comes from their website, and keeps to information about the tilbud. Automated regular updates are welcome (granted) |
 
 When an answer comes, I record it here and set the host's licence status in the pipeline:
 `pipeline/src/sources/hosts.ts` for catalogues, `pipeline/src/sources/registers.ts` for
@@ -25,3 +25,8 @@ NKLM's permission covers the file dated 01.01.2026. The pipeline knows that file
 (`pipeline/src/registers/nklm.ts`, `NKLM_EDITIONS`), so a new edition stops the NKLM step until
 I record here that the permission covers it too. Credit line for "Kilder og lisenser":
 «Oversikt over legevakter i Norge, NKLM (NORCE), per 01.01.2026».
+
+Kirkens Bymisjon's permission holds while Varde keeps both conditions. Every value keeps its
+source link, and the request promised a credit under "Kilder og lisenser" on Om Varde before any
+of their data shows. That section does not exist yet: it ships with the UI follow-up, before the
+first pipeline row goes live (national data design, "Delivery").

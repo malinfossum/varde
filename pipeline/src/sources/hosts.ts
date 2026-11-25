@@ -29,9 +29,11 @@ export const FIXED_HOSTS: readonly HostEntry[] = [
 	// Finders only, until NKVTS and Norges Frivilligsentraler say yes.
 	{ host: "dinutvei.no", kind: "catalogue", licence: "pending" },
 	{ host: "frivilligsentral.no", kind: "catalogue", licence: "pending" },
-	// Their lists point to their own office and tilbud pages, which are the provider's own.
+	// Its list points to its own office pages, which are the provider's own.
 	{ host: "konfliktraadet.no", kind: "catalogue", licence: "ownPage" },
-	{ host: "kirkensbymisjon.no", kind: "catalogue", licence: "ownPage" },
+	// Said yes on 20.11.2026 (docs/licence-requests/README.md): Varde shows that the information
+	// comes from their site, keeps to information about the tilbud, and may update automatically.
+	{ host: "kirkensbymisjon.no", kind: "catalogue", licence: "granted" },
 ]
 
 // Registrable domains a catalogue or Brreg may link to that are never a provider's own site.

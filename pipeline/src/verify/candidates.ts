@@ -37,6 +37,10 @@ export const SHARED_FIELDS: ReadonlySet<FieldName> = new Set([
 
 const ORIGIN_ORDER: Readonly<Record<string, number>> = { unitContact: 0, unitPage: 1, register: 2 }
 
+// For a Nav office the nav.no office page wins over the kommune's page about the office for these
+// fields, before the origin order (ruled 25.11.2026): it is Nav's own, direct source.
+const NAV_PAGE_FIRST: ReadonlySet<FieldName> = new Set(["website", "openingHours", "address"])
+
 function toCandidate(input: CandidateInput, page: ExtractedPage, c: ExtractedCandidate): Candidate {
 	const quotes = c.evidence.kind === "quote" ? c.evidence.quotes : []
 	const ctx = { unitName: `${input.group.name} ${input.group.matchName}`, places: input.places }
@@ -226,8 +230,12 @@ export function unitCandidates(input: CandidateInput): { chosen: Proposal[]; pee
 						)
 					: []
 		}
+		const navFirst = (p: Proposal) =>
+			NAV_PAGE_FIRST.has(field) && isNavOfficeUrl(p.candidate.sourceUrl) ? 0 : 1
 		const best = [...list].sort(
-			(a, b) => (ORIGIN_ORDER[a.candidate.origin] ?? 3) - (ORIGIN_ORDER[b.candidate.origin] ?? 3)
+			(a, b) =>
+				navFirst(a) - navFirst(b) ||
+				(ORIGIN_ORDER[a.candidate.origin] ?? 3) - (ORIGIN_ORDER[b.candidate.origin] ?? 3)
 		)[0]
 		if (best !== undefined) chosen.push(best)
 		else if (field === "address" && g.unit?.address !== undefined) {
