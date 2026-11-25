@@ -207,6 +207,9 @@ describe("recall over the key", () => {
 
 	it("folds each line break and the space after it into one space, in linear time", () => {
 		expect(inert("Tilbud\n  for unge")).toBe("Tilbud for unge")
+		// A Windows line break, and a lone carriage return, leave no \r in a table cell.
+		expect(inert("Tilbud\r\n  for unge")).toBe("Tilbud for unge")
+		expect(inert("Tilbud\rfor unge")).toBe("Tilbud for unge")
 		const spaces = " ".repeat(40_000)
 		const started = performance.now()
 		expect(inert(`a${spaces}b`)).toBe(`a${spaces}b`)
