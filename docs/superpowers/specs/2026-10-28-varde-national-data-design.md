@@ -33,7 +33,8 @@ asks me when a machine cannot be sure. Two requirements govern it:
 5. **Five automatic gates per field.** A failed gate drops the value or sends it to review,
    never to the site.
 6. **Phone order:** the unit's own service phone, then a number the kommune publishes on the
-   unit's page (even a manager's), then the kommune switchboard labelled "Sentralbord".
+   unit's page (even a manager's), then the kommune switchboard labelled "Sentralbord", for the
+   kommune's own units only (ruled 26.11.2026, see the phone order below).
 7. **New Lavterskel rule:** free to attend, and no vedtak or referral needed. Free to attend
    with paid extras (`Cost` Partly) counts.
 8. **Frivillige organisasjoner are a provider type**, not an 11th category.
@@ -705,6 +706,15 @@ The phone order from the main spec decides which number the unit gets:
    are empty. It is read once per kommune: from the kommune's own record in brreg (register
    evidence), or from the kommune's own contact page where the number sits next to
    "Sentralbord" or "Servicetorg" (a quote).
+   **Ruled 26.11.2026, after the pilot:** the switchboard goes only to a unit the kommune runs.
+   That is a Brreg unit under the kommune's own Brreg unit, or a unit with no Brreg record whose
+   every page is on the kommune's site. An acute unit (`nodtjenester`) never gets it. Any other
+   unit with no number of its own gets no phone. The pilot gave the switchboard to every such
+   unit (1407 of the 1693 units with a phone, Nav offices and associations included), and all
+   22 checked were wrong.
+   **Nav offices (same ruling):** the phone box on a nav.no office page ("Telefonnummeret til Nav
+   er", the number, its "Telefontid" line) is the office's rank 1 number with its `phoneHours`.
+   Nav's contact centre answers for every office and puts the caller through.
 
 Two different numbers on the same rank with no label that tells them apart: review.
 
