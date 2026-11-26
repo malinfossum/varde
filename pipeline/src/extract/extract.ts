@@ -18,7 +18,7 @@ import { emailCandidates } from "./fields/email.ts"
 import { navHoursCandidate, pageHoursCandidate } from "./fields/hours.ts"
 import { lavterskelQuotes } from "./fields/lavterskel.ts"
 import { nameCandidate } from "./fields/name.ts"
-import { dedupe, LOST_TO_NAME, phoneCandidates } from "./fields/phone.ts"
+import { dedupe, LOST_TO_NAME, navPhoneBox, phoneCandidates } from "./fields/phone.ts"
 import { websiteCandidate } from "./fields/website.ts"
 import { allLines, readUnitPage } from "./page.ts"
 
@@ -82,12 +82,14 @@ function readWithRules(entry: ManifestEntry, html: string, ctx: ExtractContext):
 			})
 		}
 	}
+	const navPhone = nav === undefined ? undefined : navPhoneBox(unit.main, unitName, blocks.length)
 	const hours = nav === undefined ? pageHoursCandidate(unit) : undefined
 	const website = websiteCandidate(entry.finalUrl, unit.main)
 	const candidates = dedupe([
 		...(name === undefined ? [] : [name]),
 		...(website === undefined ? [] : [website]),
 		...phoneCandidates(blocks, rule),
+		...(navPhone?.candidates ?? []),
 		...emailCandidates(blocks, allLines(unit)),
 		...addressCandidates(blocks),
 		...navValues,
@@ -99,7 +101,7 @@ function readWithRules(entry: ManifestEntry, html: string, ctx: ExtractContext):
 		fetchedAt: entry.fetchedAt,
 		adapter: unit.adapter,
 		fallback: unit.fallback,
-		blocks,
+		blocks: navPhone === undefined ? blocks : [...blocks, navPhone.block],
 		candidates,
 		lavterskelQuotes: lavterskelQuotes(allLines(unit)),
 	}
