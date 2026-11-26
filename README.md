@@ -27,7 +27,8 @@ Cloudflare Pages 2026-09-18.
 
 **Live:** https://varde.pages.dev
 
-How the parts fit together, as five domain stories: [docs/domain-stories/](docs/domain-stories/).
+How the parts fit together, as one overview and six domain stories: [docs/domain-stories/](docs/domain-stories/).
+The words Varde uses for its own parts: [docs/glossary.md](docs/glossary.md).
 
 The site is static. Every page is prerendered from the database once a day and on every
 push, so nothing waits on a server. Search runs in the browser over a small JSON index.
