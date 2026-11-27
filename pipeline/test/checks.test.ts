@@ -203,28 +203,37 @@ describe("changedSamples", () => {
 		fingerprint: valueFingerprint("phone", "62 00 00 00"),
 	})
 	const mine = { checks: [ruledSample] }
+	// lockWith gives kommune 3405; the sample drew the unit from there.
+	const drawn = [{ kommune: "3405", unitId: "org:999999999" }]
+	const in3401 = (phone: string) => ({
+		...lockWith({ phone: acceptedField({ value: phone }) }),
+		kommune: "3401",
+	})
 
 	it("gives a sample entry whose accepted value is no longer the one I ruled pipeline wrong", () => {
 		const later = lockWith({ phone: acceptedField({ value: "62 00 00 02" }) })
-		expect(changedSamples({ entries: [sample()] }, [later], mine)).toEqual([sample()])
+		expect(changedSamples({ entries: [sample()] }, [later], mine, drawn)).toEqual([sample()])
 	})
 
-	it("keeps it while one lock still holds the ruled value: one ruling per place cannot cover two", () => {
-		// A unit in two kommuners' locks: score checks the sampled one's value itself.
+	it("reads the lock of the kommune the unit was drawn from only, as score does", () => {
+		// A unit in two kommuners' locks: one ruling per place covers the sampled one's value.
 		const same = lockWith({ phone: acceptedField() })
-		const later = {
-			...lockWith({ phone: acceptedField({ value: "62 00 00 02" }) }),
-			kommune: "3401",
-		}
-		expect(changedSamples({ entries: [sample()] }, [same, later], mine)).toEqual([])
-	})
-
-	it("keeps one with the value I ruled on, and leaves a gone field and a missing ruling to the others", () => {
-		const same = lockWith({ phone: acceptedField() })
-		expect(changedSamples({ entries: [sample()] }, [same], mine)).toEqual([])
-		expect(changedSamples({ entries: [sample()] }, [lockWith({})], mine)).toEqual([])
 		const later = lockWith({ phone: acceptedField({ value: "62 00 00 02" }) })
-		expect(changedSamples({ entries: [sample()] }, [later], { checks: [] })).toEqual([])
+		expect(
+			changedSamples({ entries: [sample()] }, [same, in3401("62 00 00 02")], mine, drawn)
+		).toEqual([])
+		expect(
+			changedSamples({ entries: [sample()] }, [later, in3401("62 00 00 00")], mine, drawn)
+		).toEqual([sample()])
+	})
+
+	it("keeps one with the value I ruled on, and leaves a gone field, a missing ruling and an undrawn unit to the others", () => {
+		const same = lockWith({ phone: acceptedField() })
+		expect(changedSamples({ entries: [sample()] }, [same], mine, drawn)).toEqual([])
+		expect(changedSamples({ entries: [sample()] }, [lockWith({})], mine, drawn)).toEqual([])
+		const later = lockWith({ phone: acceptedField({ value: "62 00 00 02" }) })
+		expect(changedSamples({ entries: [sample()] }, [later], { checks: [] }, drawn)).toEqual([])
+		expect(changedSamples({ entries: [sample()] }, [later], mine, [])).toEqual([])
 	})
 })
 

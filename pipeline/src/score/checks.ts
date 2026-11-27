@@ -188,22 +188,26 @@ export function goneSamples(known: KnownWrong, locks: readonly LockFile[]): Know
 	return known.entries.filter((e) => e.kind === "sample" && acceptedPrints(e, locks).length === 0)
 }
 
-// A listed sample whose field is still accepted, but no lock holds the value I ruled pipeline
-// wrong: the new value needs a ruling of its own. A unit in two kommuners' locks can hold two
-// values, and one ruling per place covers one, so a lock that keeps it is enough here; score
-// checks the sampled kommune's value itself.
+// A listed sample whose field, in the lock of the kommune the sample drew the unit from, is
+// accepted with another value than I ruled pipeline wrong: the new value needs a ruling of its
+// own. That lock alone, as score reads it: a unit in two kommuners' locks can hold two values,
+// and one ruling per place covers the drawn one. drawn is drawSample's answer. A unit it no
+// longer draws, a gone field and a place with no ruling of mine are for the other checks.
 export function changedSamples(
 	known: KnownWrong,
 	locks: readonly LockFile[],
-	checks: PilotChecks
+	checks: PilotChecks,
+	drawn: readonly { kommune: string; unitId: string }[]
 ): KnownWrongEntry[] {
 	const ruled = ruledWrong(checks)
 	return known.entries.filter((e) => {
 		const ruledOn = ruled.get(identity(e))
-		const prints = acceptedPrints(e, locks)
-		return (
-			e.kind === "sample" && ruledOn !== undefined && prints.length > 0 && !prints.includes(ruledOn)
+		const from = new Set(drawn.filter((d) => d.unitId === e.unitId).map((d) => d.kommune))
+		const prints = acceptedPrints(
+			e,
+			locks.filter((l) => from.has(l.kommune))
 		)
+		return e.kind === "sample" && ruledOn !== undefined && prints.some((p) => p !== ruledOn)
 	})
 }
 

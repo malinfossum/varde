@@ -15,13 +15,13 @@ export const RUN_LOCK = "run.lock"
 export const TAKEOVER = `${RUN_LOCK}.takeover`
 
 // The message names the lock file by its folder only, never a machine path: Actions logs are public.
-// An empty lock gets its own advice: its process is writing it, so deleting it now lets a second
-// process in.
+// An empty lock gets its own advice: its process is writing it, so deleting it by hand could let
+// a second process in, and one a crash left is taken over by itself.
 export class CacheBusyError extends Error {
 	constructor(dir: string, file = RUN_LOCK, empty = false) {
 		super(
 			empty
-				? `${basename(dir)}/${file} is empty: another discover, fetch, extract or verify is starting. Try again in a few seconds; delete it only if it is still empty after 10 seconds`
+				? `${basename(dir)}/${file} is empty: another discover, fetch, extract or verify is starting. Try again in a few seconds: one a crash left is taken over after 10 seconds`
 				: `another discover, fetch, extract or verify is running on this cache: ${basename(dir)}/${file} holds its process id. If none is running, delete that file and start again`
 		)
 		this.name = "CacheBusyError"
@@ -53,11 +53,13 @@ function pidIn(text: string | undefined): number | undefined {
 }
 
 // An empty lock lives for the few steps between its creation and its text. Older than this, a
-// crash left it. One I cannot read the age of is gone already, so it is not young either.
+// crash left it. One I cannot read the age of is gone already, so it is not young either, and nor
+// is one whose time lies ahead of the clock (a clock set back): it would never age.
 const EMPTY_MS = 10_000
 function young(path: string): boolean {
 	try {
-		return Date.now() - statSync(path).mtimeMs <= EMPTY_MS
+		const age = Date.now() - statSync(path).mtimeMs
+		return age >= 0 && age <= EMPTY_MS
 	} catch {
 		return false
 	}

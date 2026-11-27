@@ -119,7 +119,7 @@ describe("holdCache", () => {
 		expect(() => holdCache(dir, () => false)).toThrow(CacheBusyError)
 		// Not the usual advice: deleting it now would let a second process in.
 		expect(() => holdCache(dir, () => false)).toThrow(
-			"pages/run.lock is empty: another discover, fetch, extract or verify is starting. Try again in a few seconds; delete it only if it is still empty after 10 seconds"
+			"pages/run.lock is empty: another discover, fetch, extract or verify is starting. Try again in a few seconds: one a crash left is taken over after 10 seconds"
 		)
 		expect(readFileSync(lockOf(dir), "utf8")).toBe("")
 	})
@@ -128,6 +128,16 @@ describe("holdCache", () => {
 		const dir = pagesDir()
 		writeFileSync(lockOf(dir), "")
 		ageOut(lockOf(dir))
+		const held = holdCache(dir, () => false)
+		expect(readFileSync(lockOf(dir), "utf8")).toMatch(MINE)
+		held.release()
+	})
+
+	it("takes over an empty lock whose time lies ahead of the clock, which can never age", () => {
+		const dir = pagesDir()
+		writeFileSync(lockOf(dir), "")
+		const ahead = new Date(Date.now() + 3_600_000)
+		utimesSync(lockOf(dir), ahead, ahead)
 		const held = holdCache(dir, () => false)
 		expect(readFileSync(lockOf(dir), "utf8")).toMatch(MINE)
 		held.release()
