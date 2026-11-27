@@ -371,7 +371,9 @@ describe("matchUnits: the kommune's page about a Nav office", () => {
 		expect(result.groups[0]?.pages.map((p) => p.finalUrl)).toEqual([NAV_PAGE, `${K}/nav/`])
 	})
 
-	it("never gives the page to an office I answered no to include", () => {
+	// Ruled 27.11.2026: my no to the office never hands its kommune page to the wider name; the page
+	// is its own question.
+	it("never gives the page to an office I answered no to include, nor to the wider name", () => {
 		const result = matchUnits({
 			...base,
 			national,
@@ -379,8 +381,23 @@ describe("matchUnits: the kommune's page about a Nav office", () => {
 			pages: [navPage, page(`${K}/nav/`, {}, "Nav Eksempel")],
 			excluded: new Set(["org:999999993"]),
 		})
-		expect(result.groups.map((g) => g.unitId)).toEqual(["org:999999993", "org:999999995"])
-		expect(result.groups[1]?.pages.map((p) => p.finalUrl)).toEqual([`${K}/nav/`])
+		const office = result.groups.find((g) => g.unitId === "org:999999993")
+		const alone = result.groups.find((g) => g.unit === undefined)
+		expect(result.groups.some((g) => g.unitId === "org:999999995")).toBe(false)
+		expect(office?.pages.map((p) => p.finalUrl)).toEqual([NAV_PAGE])
+		expect(alone?.pages.map((p) => p.finalUrl)).toEqual([`${K}/nav/`])
+		expect(alone?.inclusion.status).toBe("review")
+	})
+
+	it("drops the wider name when the office's two parts share its name on a page with no org number", () => {
+		const kommunePart = { ...atStorgata, orgNumber: "999999994", parent: "999999980" }
+		const result = matchUnits({
+			...base,
+			national,
+			units: [atStorgata, kommunePart, wider],
+			pages: [page(NAV_PAGE, {}, "Nav Eksempel"), page(`${K}/nav/`, {}, "Nav Eksempel")],
+		})
+		expect(result.groups.some((g) => g.unitId === "org:999999995")).toBe(false)
 	})
 
 	it("keeps a same-named kommune part I answered no to apart, with the page", () => {

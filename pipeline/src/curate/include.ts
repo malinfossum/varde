@@ -169,13 +169,15 @@ export function matchUnits(input: MatchInput): MatchResult {
 	// The kommune's page about a Nav office is the office (ruled 25.11.2026). A wider name that
 	// holds every word of the heading and shares the address ("NAV ARBEID OG YTELSER TORGGATA 63
 	// HAMAR" for "NAV Hamar") must not make it a second office: when the page matches by name and
-	// address only, and its heading is exactly the name of one office, the page keeps only the units
+	// address only, and its heading is exactly the name of an office, the page keeps only the units
 	// with exactly that name: the office, or its kommune part, which foldIntoNavOffices joins to the
 	// office or keeps apart when I answered no to it. With none of them, the page stands alone and
 	// the fold joins it to the office; a national page cannot stand alone, so it keeps its units.
 	// An office is a unit on a nav.no office page, as in foldIntoNavOffices. An office I answered no
-	// to takes no page this way.
+	// to takes no page this way, and its page stands alone as its own question (ruled 27.11.2026).
 	const excluded = input.excluded ?? new Set<string>()
+	const isExcluded = (u: DiscoveredUnit) =>
+		excluded.has(unitId({ orgNumber: u.orgNumber, name: u.name }))
 	const offices = [
 		...new Set(usable.flatMap((p) => (isNavOfficeUrl(p.finalUrl) ? (unitsOf.get(p) ?? []) : []))),
 	]
@@ -184,10 +186,9 @@ export function matchUnits(input: MatchInput): MatchResult {
 		if (heading === undefined) continue
 		const exact = (u: DiscoveredUnit) => normaliseText(u.name) === normaliseText(heading)
 		const office = offices.filter(exact)
-		if (office.length !== 1) continue
-		const o = office[0] as DiscoveredUnit
-		if (excluded.has(unitId({ orgNumber: o.orgNumber, name: o.name }))) continue
-		const named = (unitsOf.get(p) ?? []).filter(exact)
+		if (office.length === 0) continue
+		const saidNo = new Set(office.filter(isExcluded))
+		const named = (unitsOf.get(p) ?? []).filter((u) => exact(u) && !saidNo.has(u))
 		if (named.length > 0 || !input.national.has(p.url)) unitsOf.set(p, named)
 	}
 	for (const p of usable)
