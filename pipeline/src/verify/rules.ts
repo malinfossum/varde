@@ -11,7 +11,7 @@ export const RULES_VERSION = 22
 // rulesFingerprint over this repo's rule files when RULES_VERSION was last set. A hash of source
 // code, not of page data.
 export const RULES_FINGERPRINT =
-	"sha256:3f9949c1c75d7ec7bdd1d92327a6592244c9173ef33228f6afa9c290cc3bc869"
+	"sha256:31bf6643429fc31fa7a29956f394ea2f691d2d5cb64f8a871f3d70b846433407"
 
 // The code that decides a lock's values: every file verify.ts imports, outside src/net/ and
 // src/io/ (ruleGaps checks this). A formatting-only change asks for a bump too: that costs one

@@ -342,6 +342,24 @@ describe("matchUnits: the kommune's page about a Nav office", () => {
 		expect(result.unitsWithoutPage).toBe(1)
 	})
 
+	it("gives the page to the same-named kommune part when the office has no matching address", () => {
+		const kommunePart = unit({
+			orgNumber: "999999994",
+			name: "NAV EKSEMPEL",
+			naeringskode: "88.995",
+			parent: "999999980",
+			website: undefined,
+		})
+		const result = matchUnits({
+			...base,
+			national,
+			units: [state, kommunePart, wider],
+			pages: [navPage, page(`${K}/nav/`, {}, "Nav Eksempel")],
+		})
+		expect(result.groups.map((g) => g.unitId)).toEqual(["org:999999993"])
+		expect(result.groups[0]?.pages.map((p) => p.finalUrl)).toEqual([NAV_PAGE, `${K}/nav/`])
+	})
+
 	it("still shares a page whose heading is not exactly the office's name", () => {
 		const result = matchUnits({
 			...base,

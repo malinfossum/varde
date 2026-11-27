@@ -169,21 +169,25 @@ export function matchUnits(input: MatchInput): MatchResult {
 	// The kommune's page about a Nav office is the office (ruled 25.11.2026). A wider name that
 	// holds every word of the heading and shares the address ("NAV ARBEID OG YTELSER TORGGATA 63
 	// HAMAR" for "NAV Hamar") must not make it a second office: when the page matches by name and
-	// address only, and its heading is exactly the name of one office among those units, the page
-	// is that office's alone.
-	const offices = new Set(
-		usable.flatMap((p) =>
-			isNavOfficeUrl(p.finalUrl) && !weakOnly.has(p) ? (unitsOf.get(p) ?? []) : []
-		)
-	)
+	// address only, and its heading is exactly the name of one office, the page is the office's
+	// alone. When the office's own address does not match, the page goes to the units with exactly
+	// that name (the kommune part), which foldIntoNavOffices then joins to the office.
+	const offices = [
+		...new Set(
+			usable.flatMap((p) =>
+				isNavOfficeUrl(p.finalUrl) && !weakOnly.has(p) ? (unitsOf.get(p) ?? []) : []
+			)
+		),
+	]
 	for (const p of weakOnly) {
 		const found = unitsOf.get(p) ?? []
 		const heading = pageName(p)
 		if (found.length < 2 || heading === undefined) continue
-		const named = found.filter(
-			(u) => offices.has(u) && normaliseText(u.name) === normaliseText(heading)
-		)
-		if (named.length === 1) unitsOf.set(p, named)
+		const exact = (u: DiscoveredUnit) => normaliseText(u.name) === normaliseText(heading)
+		const office = offices.filter(exact)
+		if (office.length !== 1) continue
+		const named = found.includes(office[0] as DiscoveredUnit) ? office : found.filter(exact)
+		if (named.length > 0) unitsOf.set(p, named)
 	}
 	for (const p of usable)
 		for (const u of unitsOf.get(p) ?? []) pagesOf.set(u, [...(pagesOf.get(u) ?? []), p])
