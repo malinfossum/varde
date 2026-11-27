@@ -317,4 +317,50 @@ describe("matchUnits: the kommune's page about a Nav office", () => {
 		})
 		expect(result.groups.map((g) => g.unitId)).toEqual(["org:999999993", "org:999999995"])
 	})
+
+	// Hamar and Kongsvinger, 25.11.2026: "NAV ARBEID OG YTELSER TORGGATA 63 HAMAR" holds every word
+	// of the heading "NAV Hamar" and shares the office's address, so the kommune's page about the
+	// office made it a second Nav Hamar with no page of its own.
+	const atStorgata = { ...state, address: "Storgata 1, 2609 LILLEHAMMER" }
+	const wider = unit({
+		orgNumber: "999999995",
+		name: "NAV EKSEMPEL ARBEID OG YTELSER STORGATA 1",
+		naeringskode: "84.300",
+		website: undefined,
+	})
+
+	it("gives the kommune's page to the office alone when a wider name matches it by name and address too", () => {
+		const result = matchUnits({
+			...base,
+			national,
+			units: [atStorgata, wider],
+			pages: [navPage, page(`${K}/nav/`, {}, "Nav Eksempel")],
+		})
+		expect(result.groups.map((g) => g.unitId)).toEqual(["org:999999993"])
+		expect(result.groups[0]?.pages.map((p) => p.finalUrl)).toEqual([NAV_PAGE, `${K}/nav/`])
+		expect(result.groups[0]?.inclusion.reason).toBe("the unit has two or more pages")
+		expect(result.unitsWithoutPage).toBe(1)
+	})
+
+	it("still shares a page whose heading is not exactly the office's name", () => {
+		const result = matchUnits({
+			...base,
+			national,
+			units: [atStorgata, wider],
+			pages: [navPage, page(`${K}/nav/`, {}, "Nav Eksempel arbeid")],
+		})
+		expect(result.groups.map((g) => g.unitId)).toEqual(["org:999999993", "org:999999995"])
+		expect(result.groups[1]?.inclusion.reason).toBe("two or more register units share the page")
+	})
+
+	it("leaves a page a unit's website names with that unit, whatever its heading", () => {
+		const result = matchUnits({
+			...base,
+			national,
+			units: [atStorgata, { ...wider, website: `${K}/nav/` }],
+			pages: [navPage, page(`${K}/nav/`, {}, "Nav Eksempel")],
+		})
+		expect(result.groups.map((g) => g.unitId)).toEqual(["org:999999993", "org:999999995"])
+		expect(result.groups[1]?.pages.map((p) => p.finalUrl)).toEqual([`${K}/nav/`])
+	})
 })
