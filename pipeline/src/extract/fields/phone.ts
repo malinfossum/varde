@@ -298,9 +298,10 @@ const NAV_PHONE_HEADING: ReadonlySet<string> = new Set(["telefonnummeret til nav
 // "Telefontid hverdager kl. 9–15. Nav kontaktsenter kan hjelpe deg": the hours end at the first
 // full stop after a digit, so the stop in "kl." stays inside them, or at the end of the line. A
 // colon may follow "Telefontid".
-const NAV_PHONE_TIME = /^telefontid:?\s+(.*?\d)(?:\.(?:\s|$)|$)/iu
-// After the hours, Nav's own sentence about its contact center ("Nav kontaktsenter kan hjelpe deg").
-const NAV_OWN_TEXT = /^nav\b/iu
+const NAV_PHONE_TIME = /^telefontid(?::\s*|\s+)(.*?\d)(?:\.(?:\s|$)|$)/iu
+// After the hours, Nav's own sentence about its contact center ("Nav kontaktsenter kan hjelpe deg"),
+// with no digit in it: a sentence with a number may hold more hours.
+const NAV_OWN_TEXT = /^nav\b\D*$/iu
 
 // Nav's phone box on an office page: the heading "Telefonnummeret til Nav er", the number alone
 // on the next line, then its "Telefontid" line. Nav's contact center answers for every office
