@@ -2,11 +2,11 @@
 	"kommune": "3450",
 	"inputs": {
 		"extraction": "sha256:baaec7110e92f35afa041d535a4d152d8eb49f8b3dd1bfd4fd3f42c39f346f07",
-		"discover": "sha256:23a35c72334dfd63e9176c8290512cfbe56e04c0174956097501312ae80fbe4a",
+		"discover": "sha256:75c1079ec086a44121b106f2e86a5253c3d366a1582bb1eef92d128288087eae",
 		"national": "sha256:ec61647f5eacdbebf2f24cb693ce86701b59481a9675c3a07695779d89bb141e",
 		"curated": "sha256:556bf4da0204d6761d956befac6394c2640ba955a86a7c42b11c2526a0bab128",
 		"nklm": "2026-01-01",
-		"rules": 19
+		"rules": 20
 	},
 	"units": []
 }

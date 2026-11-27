@@ -2,11 +2,11 @@
 	"kommune": "3422",
 	"inputs": {
 		"extraction": "sha256:bddcc77c66553f9a8365e00b7f973215639d442973fd96f960fef2ab3eba79b9",
-		"discover": "sha256:792bf6ae098d7dd22eff79f24851f3e4817d8f9226bfa09986f77ffb60ca411a",
+		"discover": "sha256:e5bf1af247bc8f36dedf7f84762bd72072756389272eb11a0be7628d6a743bfd",
 		"national": "sha256:ec61647f5eacdbebf2f24cb693ce86701b59481a9675c3a07695779d89bb141e",
 		"curated": "sha256:936a08fcd32f549f245c28ab7cb9051823444b1443c6a972cb2b2831efaac505",
 		"nklm": "2026-01-01",
-		"rules": 19
+		"rules": 20
 	},
 	"units": [
 		{
@@ -34,7 +34,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:36:32Z",
-					"verifiedAt": "2026-11-26T14:23:32Z",
+					"verifiedAt": "2026-11-27T10:53:59Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -97,7 +97,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:18:51Z",
-					"verifiedAt": "2026-11-26T14:23:32Z",
+					"verifiedAt": "2026-11-27T10:53:59Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -135,7 +135,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:18:51Z",
-					"verifiedAt": "2026-11-26T14:23:32Z",
+					"verifiedAt": "2026-11-27T10:53:59Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -172,7 +172,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:18:51Z",
-					"verifiedAt": "2026-11-26T14:23:32Z",
+					"verifiedAt": "2026-11-27T10:53:59Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -209,7 +209,7 @@
 						"recordId": "0429"
 					},
 					"fetchedAt": "2026-11-18T13:18:51Z",
-					"verifiedAt": "2026-11-26T14:23:32Z",
+					"verifiedAt": "2026-11-27T10:53:59Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -250,7 +250,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:18:51Z",
-					"verifiedAt": "2026-11-26T14:23:32Z",
+					"verifiedAt": "2026-11-27T10:53:59Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -288,7 +288,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:18:51Z",
-					"verifiedAt": "2026-11-26T14:23:32Z",
+					"verifiedAt": "2026-11-27T10:53:59Z",
 					"gates": [
 						{
 							"gate": "source",

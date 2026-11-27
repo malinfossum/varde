@@ -2,11 +2,11 @@
 	"kommune": "3441",
 	"inputs": {
 		"extraction": "sha256:de2a2361d4acabab7bb9d4c66685a4ebb7c6f0b8f3c3490069b99b6496d40f09",
-		"discover": "sha256:58e92ea8295d17a8603834cd87ac906c8573c0c64268be189d73dcc527b0a3f8",
+		"discover": "sha256:522a1e35ae0a121f8fa00c615bc0b5882d4f5ddf0f1953c7f63d96d462b4cd4b",
 		"national": "sha256:ec61647f5eacdbebf2f24cb693ce86701b59481a9675c3a07695779d89bb141e",
 		"curated": "sha256:c2d6e1f3b34750601954ae5c1ddcefd019ec065fb37c5a826250bccac92274c8",
 		"nklm": "2026-01-01",
-		"rules": 19
+		"rules": 20
 	},
 	"units": [
 		{
@@ -30,7 +30,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:46:04Z",
-					"verifiedAt": "2026-11-26T14:23:32Z",
+					"verifiedAt": "2026-11-27T10:53:59Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -67,7 +67,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:46:04Z",
-					"verifiedAt": "2026-11-26T14:23:32Z",
+					"verifiedAt": "2026-11-27T10:53:59Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -99,7 +99,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://gausdal.kommune.no/helse-og-velferd/helsehus-og-botilbud/dagsenter/aktivitetsenteret/",
 					"fetchedAt": "2026-11-18T13:46:04Z",
-					"verifiedAt": "2026-11-26T14:23:32Z",
+					"verifiedAt": "2026-11-27T10:53:59Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -139,7 +139,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:46:04Z",
-					"verifiedAt": "2026-11-26T14:23:32Z",
+					"verifiedAt": "2026-11-27T10:53:59Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -177,7 +177,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:46:04Z",
-					"verifiedAt": "2026-11-26T14:23:32Z",
+					"verifiedAt": "2026-11-27T10:53:59Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -234,7 +234,7 @@
 						"recordId": "889584092"
 					},
 					"fetchedAt": "2026-11-18T13:29:26Z",
-					"verifiedAt": "2026-11-26T14:23:32Z",
+					"verifiedAt": "2026-11-27T10:53:59Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -276,7 +276,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:29:26Z",
-					"verifiedAt": "2026-11-26T14:23:32Z",
+					"verifiedAt": "2026-11-27T10:53:59Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -335,7 +335,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:46:30Z",
-					"verifiedAt": "2026-11-26T14:23:32Z",
+					"verifiedAt": "2026-11-27T10:53:59Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -372,7 +372,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:46:30Z",
-					"verifiedAt": "2026-11-26T14:23:32Z",
+					"verifiedAt": "2026-11-27T10:53:59Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -404,7 +404,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://gausdal.kommune.no/helse-og-velferd/helsehus-og-botilbud/dagsenter/krysset-gjenbruk/",
 					"fetchedAt": "2026-11-18T13:46:30Z",
-					"verifiedAt": "2026-11-26T14:23:32Z",
+					"verifiedAt": "2026-11-27T10:53:59Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -444,7 +444,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:46:30Z",
-					"verifiedAt": "2026-11-26T14:23:32Z",
+					"verifiedAt": "2026-11-27T10:53:59Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -503,7 +503,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:49:43Z",
-					"verifiedAt": "2026-11-26T14:23:32Z",
+					"verifiedAt": "2026-11-27T10:53:59Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -540,7 +540,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:49:43Z",
-					"verifiedAt": "2026-11-26T14:23:32Z",
+					"verifiedAt": "2026-11-27T10:53:59Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -572,7 +572,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://gausdal.kommune.no/helse-og-velferd/helsetilbud/helsestasjons-og-skolehelsetjenesten-i-gausdal/helsestasjon-0-5-ar/",
 					"fetchedAt": "2026-11-18T13:49:43Z",
-					"verifiedAt": "2026-11-26T14:23:32Z",
+					"verifiedAt": "2026-11-27T10:53:59Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -604,7 +604,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://gausdal.kommune.no/helse-og-velferd/helsetilbud/helsestasjons-og-skolehelsetjenesten-i-gausdal/helsestasjon-0-5-ar/",
 					"fetchedAt": "2026-11-18T13:49:43Z",
-					"verifiedAt": "2026-11-26T14:23:32Z",
+					"verifiedAt": "2026-11-27T10:53:59Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -645,7 +645,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:49:43Z",
-					"verifiedAt": "2026-11-26T14:23:32Z",
+					"verifiedAt": "2026-11-27T10:53:59Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -684,7 +684,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:49:43Z",
-					"verifiedAt": "2026-11-26T14:23:32Z",
+					"verifiedAt": "2026-11-27T10:53:59Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -747,7 +747,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:30:11Z",
-					"verifiedAt": "2026-11-26T14:23:32Z",
+					"verifiedAt": "2026-11-27T10:53:59Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -784,7 +784,7 @@
 						"recordId": "991774009"
 					},
 					"fetchedAt": "2026-11-18T13:30:11Z",
-					"verifiedAt": "2026-11-26T14:23:32Z",
+					"verifiedAt": "2026-11-27T10:53:59Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -815,7 +815,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.rodekors.no/lokalforeninger/oppland/gausdal/",
 					"fetchedAt": "2026-11-18T13:30:11Z",
-					"verifiedAt": "2026-11-26T14:23:32Z",
+					"verifiedAt": "2026-11-27T10:53:59Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -856,7 +856,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:30:11Z",
-					"verifiedAt": "2026-11-26T14:23:32Z",
+					"verifiedAt": "2026-11-27T10:53:59Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -894,7 +894,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:30:11Z",
-					"verifiedAt": "2026-11-26T14:23:32Z",
+					"verifiedAt": "2026-11-27T10:53:59Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -955,7 +955,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:07:47Z",
-					"verifiedAt": "2026-11-26T14:23:32Z",
+					"verifiedAt": "2026-11-27T10:53:59Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -992,7 +992,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:07:47Z",
-					"verifiedAt": "2026-11-26T14:23:32Z",
+					"verifiedAt": "2026-11-27T10:53:59Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1030,7 +1030,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:07:47Z",
-					"verifiedAt": "2026-11-26T14:23:32Z",
+					"verifiedAt": "2026-11-27T10:53:59Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1089,7 +1089,7 @@
 						"recordId": "996007987"
 					},
 					"fetchedAt": "2026-11-18T13:44:57Z",
-					"verifiedAt": "2026-11-26T14:23:32Z",
+					"verifiedAt": "2026-11-27T10:53:59Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1128,7 +1128,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:44:57Z",
-					"verifiedAt": "2026-11-26T14:23:32Z",
+					"verifiedAt": "2026-11-27T10:53:59Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1168,7 +1168,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:44:57Z",
-					"verifiedAt": "2026-11-26T14:23:32Z",
+					"verifiedAt": "2026-11-27T10:53:59Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1227,7 +1227,7 @@
 						"recordId": "997654005"
 					},
 					"fetchedAt": "2026-11-18T13:45:15Z",
-					"verifiedAt": "2026-11-26T14:23:32Z",
+					"verifiedAt": "2026-11-27T10:53:59Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1266,7 +1266,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:45:15Z",
-					"verifiedAt": "2026-11-26T14:23:32Z",
+					"verifiedAt": "2026-11-27T10:53:59Z",
 					"gates": [
 						{
 							"gate": "source",

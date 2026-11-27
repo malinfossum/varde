@@ -2,11 +2,11 @@
 	"kommune": "3447",
 	"inputs": {
 		"extraction": "sha256:a1ebcae8510c4bfd04e469bf0fef7c314b18145a45b2ef996da291080af139bd",
-		"discover": "sha256:7b74b8c91be4c163ffe0538ca5c4457ff872f14caa92764593346d3f6a9b9c20",
+		"discover": "sha256:5d64d817b87eb87db1432e7a56d0575c744e3ff1a60f9a684b60de0ae28aa587",
 		"national": "sha256:ec61647f5eacdbebf2f24cb693ce86701b59481a9675c3a07695779d89bb141e",
 		"curated": "sha256:17478cc34ae2a8d718b0661a9411d209f39f6db42ed066713fb1bb37d6e8c19b",
 		"nklm": "2026-01-01",
-		"rules": 19
+		"rules": 20
 	},
 	"units": [
 		{
@@ -26,7 +26,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://naturvernforbundet.no/innlandet/",
 					"fetchedAt": "2026-11-18T13:07:40Z",
-					"verifiedAt": "2026-11-26T14:23:32Z",
+					"verifiedAt": "2026-11-27T10:53:59Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -66,7 +66,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:07:40Z",
-					"verifiedAt": "2026-11-26T14:23:32Z",
+					"verifiedAt": "2026-11-27T10:53:59Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -125,7 +125,7 @@
 						"recordId": "993928240"
 					},
 					"fetchedAt": "2026-11-18T13:48:27Z",
-					"verifiedAt": "2026-11-26T14:23:32Z",
+					"verifiedAt": "2026-11-27T10:53:59Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -164,7 +164,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:48:27Z",
-					"verifiedAt": "2026-11-26T14:23:32Z",
+					"verifiedAt": "2026-11-27T10:53:59Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -203,7 +203,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:48:27Z",
-					"verifiedAt": "2026-11-26T14:23:32Z",
+					"verifiedAt": "2026-11-27T10:53:59Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -262,7 +262,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:22:07Z",
-					"verifiedAt": "2026-11-26T14:23:32Z",
+					"verifiedAt": "2026-11-27T10:53:59Z",
 					"gates": [
 						{
 							"gate": "source",

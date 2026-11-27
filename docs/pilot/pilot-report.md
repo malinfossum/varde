@@ -20,7 +20,7 @@ Done when every disagreement has my ruling and every sampled field my check: dis
 
 | Kommune | Units | Waiting for inclusion | Units with review | Accepted fields | Review fields | Dropped fields | Note |
 |---|---|---|---|---|---|---|---|
-| 0301 Oslo | 1201 | 1199 | 2 | 2303 | 443 | 364 |  |
+| 0301 Oslo | 1201 | 1199 | 2 | 2305 | 443 | 364 |  |
 | 3401 Kongsvinger | 40 | 39 | 1 | 97 | 26 | 46 |  |
 | 3403 Hamar | 50 | 49 | 1 | 108 | 30 | 38 |  |
 | 3405 Lillehammer | 42 | 42 | 0 | 78 | 13 | 9 |  |
