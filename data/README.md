@@ -19,8 +19,9 @@ Check the files: `cd pipeline && npm run data:check`.
 whose values it credits. `npm run data:check -- --publish` fails while an accepted lock value or
 an included curated unit comes from a source that owes a line and has none: the NLOD and CC BY
 registers (Kartverket and KLASS through their address ids and kommune numbers), a catalog whose
-owner said yes, NKLM when verify read its file, and Nav. The file is empty until the Om Varde
-section ships, because no credit is shown yet.
+owner said yes, NKLM for every kommune verify checked against its file (today that is every
+kommune), and Nav. The file is empty until the Om Varde section ships, because no credit is shown
+yet: a line goes in only when the section renders it.
 
 ## Sources and licences
 

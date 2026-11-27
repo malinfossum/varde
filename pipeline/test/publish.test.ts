@@ -246,4 +246,21 @@ describe("data:check --publish credit lines", () => {
 	it("changes nothing without --publish", () => {
 		expect(checkData(repo(NONE, { credits: null, locks: owingLocks }))).toEqual([])
 	})
+
+	// The Om Varde section renders the file, so every PR's check reads its shape, and an unknown
+	// key is named by kind, never by its text.
+	it("checks the credits file's shape without --publish too", () => {
+		const url = { credits: [line(["https://kirkensbymisjon.no"])] }
+		expect(checkData(repo(NONE, { credits: url }))).toEqual([
+			"data/credits.json credits.0.hosts.0: a bare lowercase host name, like data.brreg.no",
+		])
+		const extra = { credits: [], "Kari Nordmann": 1 }
+		expect(checkData(repo(NONE, { credits: extra }))).toEqual(["data/credits.json: unknown key"])
+	})
+
+	it("takes a register's second host in the credits file as the register", () => {
+		const credits = { credits: [line(["www.ssb.no"])] }
+		const root = repo(NONE, { credits, locks: { "3403.json": kommunePageOnly } })
+		expect(checkData(root, { publish: true })).toEqual([])
+	})
 })

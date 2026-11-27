@@ -9,7 +9,7 @@ import { FieldName, type FieldValue } from "../schema/common.ts"
 import { CuratedFile } from "../schema/curated.ts"
 import { type Evidence, evidenceQuotes, LockFile } from "../schema/lock.ts"
 import { ChecksFileError, type KnownWrong, readKnownWrong } from "../score/checks.ts"
-import { creditProblems, OwedCredits } from "./credits.ts"
+import { creditProblems, OwedCredits, readCredits } from "./credits.ts"
 
 // Runs in CI on every PR: the schemas, the file names, and the gate checks that need no
 // page (a quote still holds its value, the phone plan, the hours limit, no account
@@ -55,6 +55,8 @@ export function checkData(root: string, options: { publish?: boolean } = {}): st
 	const problems: string[] = [...strayFiles(root)]
 	const curatedOf = new Map<string, CuratedFile>()
 	const owed = new OwedCredits()
+	const credits = readCredits(join(root, "data", "credits.json"))
+	if (credits.kind === "broken") problems.push(...credits.problems)
 
 	for (const { file, data, valid } of readJsonDir(join(root, "data", "curated"))) {
 		if (!valid) {
@@ -133,10 +135,7 @@ export function checkData(root: string, options: { publish?: boolean } = {}): st
 		owed.lockFile(anyAccepted, parsed.data.inputs.nklm, `lock/${file}`)
 	}
 	if (options.publish === true) {
-		problems.push(
-			...publishProblems(root),
-			...creditProblems(join(root, "data", "credits.json"), owed)
-		)
+		problems.push(...publishProblems(root), ...creditProblems(credits, owed))
 	}
 	return problems
 }

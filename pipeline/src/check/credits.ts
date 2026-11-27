@@ -123,11 +123,14 @@ export class OwedCredits {
 		for (const host of hosts) this.#note(host, "units", at)
 	}
 
-	// Every owed host the credits file names no line for, sorted by host. A www twin in the file
-	// counts, so www.kirkensbymisjon.no credits kirkensbymisjon.no.
+	// Every owed host the credits file names no line for, sorted by host. A www twin or a
+	// register's second host in the file counts, so www.kirkensbymisjon.no credits
+	// kirkensbymisjon.no and www.ssb.no credits KLASS.
 	missing(credits: CreditsFile): string[] {
 		const credited = new Set(
-			credits.credits.flatMap((c) => c.hosts.flatMap((h) => [h, wwwTwin(h)]))
+			credits.credits.flatMap((c) =>
+				c.hosts.flatMap((h) => [h, wwwTwin(h), REGISTER_ALIASES[h] ?? h])
+			)
 		)
 		return [...this.#owed.entries()]
 			.filter(([host]) => !credited.has(host))
@@ -148,20 +151,36 @@ function count(n: number, noun: string): string {
 	return n === 0 ? "" : `${n} ${noun}${n === 1 ? "" : "s"}`
 }
 
-// The publish gate, part two. Every source that owes a credit line needs one in data/credits.json
-// before its values publish, since Om Varde renders that file under «Kilder og lisenser». A
-// missing or broken file fails too, named and never quoted.
-export function creditProblems(path: string, owed: OwedCredits): string[] {
-	if (!existsSync(path)) return ["data/credits.json is missing"]
+export type CreditsRead =
+	| { kind: "missing" }
+	| { kind: "broken"; problems: string[] }
+	| { kind: "ok"; file: CreditsFile }
+
+// Reads data/credits.json. Every check reads its shape, since the Om Varde section renders it; a
+// problem names the file and the path, never the file's text (an unknown key is named by kind).
+export function readCredits(path: string): CreditsRead {
+	if (!existsSync(path)) return { kind: "missing" }
 	let data: unknown
 	try {
 		data = JSON.parse(readFileSync(path, "utf8"))
 	} catch {
-		return ["data/credits.json is not valid JSON"]
+		return { kind: "broken", problems: ["data/credits.json is not valid JSON"] }
 	}
 	const parsed = CreditsFile.safeParse(data)
-	if (!parsed.success) {
-		return parsed.error.issues.map((i) => `data/credits.json ${i.path.join(".")}: ${i.message}`)
+	if (parsed.success) return { kind: "ok", file: parsed.data }
+	return {
+		kind: "broken",
+		problems: parsed.error.issues.map((i) => {
+			const at = i.path.length === 0 ? "" : ` ${i.path.join(".")}`
+			return `data/credits.json${at}: ${i.code === "unrecognized_keys" ? "unknown key" : i.message}`
+		}),
 	}
-	return owed.missing(parsed.data)
+}
+
+// The publish gate, part two. Every source that owes a credit line needs one in data/credits.json
+// before its values publish, since Om Varde renders that file under «Kilder og lisenser». A
+// missing file fails too; a broken one is already reported by every check.
+export function creditProblems(credits: CreditsRead, owed: OwedCredits): string[] {
+	if (credits.kind === "missing") return ["data/credits.json is missing"]
+	return credits.kind === "ok" ? owed.missing(credits.file) : []
 }
