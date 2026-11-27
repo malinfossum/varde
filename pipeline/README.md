@@ -51,7 +51,9 @@ for discover's and extract's output, and `review --kommune 3405` walks one kommu
 
 `fetch`, `extract` and `verify` each hold `<cache>/pages/run.lock` while they run, and
 `discover` holds it while it writes its files and purges, so two of them never share a cache.
-A lock left by a process that is gone is taken over. `score` and `sweep` only read and take
+A lock left by a process that is gone is taken over. A takeover holds `pages/run.lock.takeover`
+for a moment, so only one process removes a stale lock; one a crash left is cleared after 10
+seconds, and so is an empty `run.lock`. `score` and `sweep` only read and take
 neither lock. Run while `verify` or `review` writes to `data/`, they would read a mix of old
 and new locks, so I start them only after. Each stage prints a line when a kommune is done,
 with a running count, and `fetch` prints a line about every five minutes.
@@ -226,7 +228,8 @@ source) and `--national`, which adds Nav offices and catalogue findings.
 - Commands print counts, hosts, kommune numbers and reasons. Never page text, unit names,
   org numbers, phone numbers or URLs; URL lists go to report files in the cache folder. Two
   exceptions, both local only: `sweep` prints unit ids and words from the locks, and an
-  `--offline` miss names the URL or the search it missed.
+  `--offline` miss names the URL it missed. An address search miss names its kommune only,
+  because the search is page text.
 - A role mobile keeps two quotes only, the role word and the number. Every other quote has its
   possible names replaced by `[navn]` before it is stored. A value is stored as the page writes
   it, so a name that is part of a value stays: a street named after a person, or an hours line

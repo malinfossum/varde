@@ -5,6 +5,7 @@ import { describe, expect, it } from "vitest"
 import type { LockFile, LockUnit } from "../src/schema/lock.ts"
 import {
 	ChecksFileError,
+	changedSamples,
 	checksAgree,
 	goneSamples,
 	KnownWrong,
@@ -161,31 +162,27 @@ describe("ratchet", () => {
 	it("holds a listed value only while the lock has the value I ruled pipeline wrong", () => {
 		const later = { ...wrong, fingerprint: valueFingerprint("phone", "62 00 00 02") }
 		expect(ratchet([later], { entries: [entry()] }, mine)).toEqual({ unlisted: [later], gone: [] })
-		const proposed = { checks: [check({ by: "proposed" })] }
-		expect(ratchet([wrong], { entries: [entry()] }, proposed).unlisted).toEqual([wrong])
 	})
 
-	it("leaves sample entries to goneSamples", () => {
+	it("leaves a listed value with no ruling of mine to checksAgree, so it is named once", () => {
+		const proposed = { checks: [check({ by: "proposed" })] }
+		expect(ratchet([wrong], { entries: [entry()] }, proposed)).toEqual({ unlisted: [], gone: [] })
+	})
+
+	it("leaves sample entries to goneSamples and changedSamples", () => {
 		expect(ratchet([], { entries: [sample()] }, mine)).toEqual({ unlisted: [], gone: [] })
 	})
 })
 
-describe("goneSamples", () => {
-	const lock = (fields: LockUnit["fields"]): LockFile => ({
-		kommune: "3405",
-		inputs: testInputs(),
-		units: [lockUnit({ fields })],
-	})
-	const { keyId: _keyId, ...ruledSample } = check({
-		kind: "sample",
-		fingerprint: valueFingerprint("phone", "62 00 00 00"),
-	})
-	const mine = { checks: [ruledSample] }
+const lockWith = (fields: LockUnit["fields"]): LockFile => ({
+	kommune: "3405",
+	inputs: testInputs(),
+	units: [lockUnit({ fields })],
+})
 
+describe("goneSamples", () => {
 	it("keeps a sample entry whose field is still accepted in a lock", () => {
-		expect(goneSamples({ entries: [sample()] }, [lock({ phone: acceptedField() })], mine)).toEqual(
-			[]
-		)
+		expect(goneSamples({ entries: [sample()] }, [lockWith({ phone: acceptedField() })])).toEqual([])
 	})
 
 	it("gives a sample entry whose field left accepted, or whose unit is gone", () => {
@@ -193,17 +190,31 @@ describe("goneSamples", () => {
 			status: "review",
 			reason: "agreement: 1 other source(s) disagree",
 		})
-		expect(goneSamples({ entries: [sample()] }, [lock({ phone: review })], mine)).toEqual([
-			sample(),
-		])
-		expect(
-			goneSamples({ entries: [sample({ unitId: "org:999999998" })] }, [lock({})], mine)
-		).toEqual([sample({ unitId: "org:999999998" })])
+		expect(goneSamples({ entries: [sample()] }, [lockWith({ phone: review })])).toEqual([sample()])
+		expect(goneSamples({ entries: [sample({ unitId: "org:999999998" })] }, [lockWith({})])).toEqual(
+			[sample({ unitId: "org:999999998" })]
+		)
 	})
+})
+
+describe("changedSamples", () => {
+	const { keyId: _keyId, ...ruledSample } = check({
+		kind: "sample",
+		fingerprint: valueFingerprint("phone", "62 00 00 00"),
+	})
+	const mine = { checks: [ruledSample] }
 
 	it("gives a sample entry whose accepted value is no longer the one I ruled pipeline wrong", () => {
-		const later = acceptedField({ value: "62 00 00 02" })
-		expect(goneSamples({ entries: [sample()] }, [lock({ phone: later })], mine)).toEqual([sample()])
+		const later = lockWith({ phone: acceptedField({ value: "62 00 00 02" }) })
+		expect(changedSamples({ entries: [sample()] }, [later], mine)).toEqual([sample()])
+	})
+
+	it("keeps one with the value I ruled on, and leaves a gone field and a missing ruling to the others", () => {
+		const same = lockWith({ phone: acceptedField() })
+		expect(changedSamples({ entries: [sample()] }, [same], mine)).toEqual([])
+		expect(changedSamples({ entries: [sample()] }, [lockWith({})], mine)).toEqual([])
+		const later = lockWith({ phone: acceptedField({ value: "62 00 00 02" }) })
+		expect(changedSamples({ entries: [sample()] }, [later], { checks: [] })).toEqual([])
 	})
 })
 

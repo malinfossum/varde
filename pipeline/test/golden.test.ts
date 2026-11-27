@@ -8,6 +8,7 @@ import { readJsonDir } from "../src/io/files.ts"
 import { KEY_KOMMUNER } from "../src/pilot/list.ts"
 import { LockFile } from "../src/schema/lock.ts"
 import {
+	changedSamples,
 	checksAgree,
 	goneSamples,
 	keyIsWrong,
@@ -67,11 +68,13 @@ describe("golden test", () => {
 
 	it("finds no wrong value in the key kommuner that known-wrong.json does not list", () => {
 		expect(ratchet(wrong, known, checks).unlisted).toEqual([])
+		// A listed sample whose value changed since I ruled on it needs a new ruling.
+		expect(changedSamples(known, locks, checks)).toEqual([])
 	})
 
 	it("lists no wrong value that no longer occurs", () => {
 		expect(ratchet(wrong, known, checks).gone).toEqual([])
-		expect(goneSamples(known, locks, checks)).toEqual([])
+		expect(goneSamples(known, locks)).toEqual([])
 	})
 
 	it("lists exactly the values I ruled pipeline wrong in pilot-checks.json", () => {
@@ -122,7 +125,7 @@ describe("golden test", () => {
 		}
 		expect(ratchet([], { entries: [fixed] }, { checks: [] }).gone).toEqual([fixed])
 		const sampled = { kind: "sample" as const, unitId: "org:999999998", field: "phone" as const }
-		expect(goneSamples({ entries: [sampled] }, [planted().lock], { checks: [] })).toEqual([sampled])
+		expect(goneSamples({ entries: [sampled] }, [planted().lock])).toEqual([sampled])
 	})
 
 	it("goes red when a pipeline wrong ruling of mine is missing from the list", () => {

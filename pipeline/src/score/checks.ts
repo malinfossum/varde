@@ -140,19 +140,20 @@ export function readKnownWrong(path: string): KnownWrong {
 	return readChecked(path, KnownWrong)
 }
 
-// The fingerprints I ruled pipeline wrong, by place. known-wrong.json lists a place only, so a
-// listed value holds while the lock keeps the value I ruled on: a new wrong value there is unlisted.
-function ruledWrong(checks: PilotChecks): Set<string> {
-	return new Set(
+// The fingerprint I ruled pipeline wrong, by place. known-wrong.json lists a place only, so a
+// listed value holds while the lock keeps the value I ruled on. PilotChecks allows one ruling of
+// mine per place. A listed place with no ruling of mine is checksAgree's to name.
+function ruledWrong(checks: PilotChecks): Map<string, string> {
+	return new Map(
 		checks.checks
 			.filter((c) => c.by === "me" && c.ruling === "pipelineWrong")
-			.map((c) => `${identity(c)}|${c.fingerprint}`)
+			.map((c) => [identity(c), c.fingerprint] as const)
 	)
 }
 
 // The golden test's ratchet over disagreements: a wrong value the list lacks, or holds for another
 // value than I ruled on, and a listed one that no longer occurs, by key row, unit and field.
-// Sample entries have no key row; goneSamples checks them.
+// Sample entries have no key row; goneSamples and changedSamples check them.
 export function ratchet(
 	wrong: readonly Wrong[],
 	known: KnownWrong,
@@ -163,36 +164,45 @@ export function ratchet(
 	const listedAt = new Set(listed.map(identity))
 	const ruled = ruledWrong(checks)
 	const wrongAt = new Set(wrong.map(place))
+	const ruledOn = (w: Wrong) => ruled.get(place(w)) ?? w.fingerprint
 	return {
-		unlisted: wrong.filter(
-			(w) => !listedAt.has(place(w)) || !ruled.has(`${place(w)}|${w.fingerprint}`)
-		),
+		unlisted: wrong.filter((w) => !listedAt.has(place(w)) || ruledOn(w) !== w.fingerprint),
 		gone: listed.filter((e) => !wrongAt.has(identity(e))),
 	}
 }
 
-// A listed sample is gone when no committed lock still holds that unit's field as accepted with
-// the value I ruled pipeline wrong.
-export function goneSamples(
+// The accepted values of one unit's field, as fingerprints, over every committed lock.
+function acceptedPrints(e: KnownWrongEntry, locks: readonly LockFile[]): string[] {
+	return locks.flatMap((l) =>
+		l.units.flatMap((u) => {
+			const f = u.unitId === e.unitId ? u.fields[e.field] : undefined
+			return f?.status === "accepted" && f.value !== undefined
+				? [valueFingerprint(e.field, f.value)]
+				: []
+		})
+	)
+}
+
+// A listed sample is gone when no committed lock still holds that unit's field as accepted.
+export function goneSamples(known: KnownWrong, locks: readonly LockFile[]): KnownWrongEntry[] {
+	return known.entries.filter((e) => e.kind === "sample" && acceptedPrints(e, locks).length === 0)
+}
+
+// A listed sample whose field is still accepted, but with another value than I ruled pipeline
+// wrong: the new value needs a ruling of its own.
+export function changedSamples(
 	known: KnownWrong,
 	locks: readonly LockFile[],
 	checks: PilotChecks
 ): KnownWrongEntry[] {
 	const ruled = ruledWrong(checks)
-	return known.entries.filter(
-		(e) =>
-			e.kind === "sample" &&
-			!locks.some((l) =>
-				l.units.some((u) => {
-					const f = u.unitId === e.unitId ? u.fields[e.field] : undefined
-					return (
-						f?.status === "accepted" &&
-						f.value !== undefined &&
-						ruled.has(`${identity(e)}|${valueFingerprint(e.field, f.value)}`)
-					)
-				})
-			)
-	)
+	return known.entries.filter((e) => {
+		const ruledOn = ruled.get(identity(e))
+		const prints = acceptedPrints(e, locks)
+		return (
+			e.kind === "sample" && ruledOn !== undefined && prints.length > 0 && !prints.includes(ruledOn)
+		)
+	})
 }
 
 const label = (e: Identity) =>

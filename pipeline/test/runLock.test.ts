@@ -6,6 +6,7 @@ import {
 	readFileSync,
 	rmSync,
 	statSync,
+	utimesSync,
 	writeFileSync,
 } from "node:fs"
 import { tmpdir } from "node:os"
@@ -20,12 +21,17 @@ function pagesDir(): string {
 	return dir
 }
 const lockOf = (dir: string) => join(dir, "run.lock")
+// My process id, then a token of this hold, so a later holder with the same id never writes the same text.
+const MINE = new RegExp(`^${process.pid} [0-9a-f-]{36}\\n$`)
+// Past the age at which an empty lock or a guard file counts as left by a crash.
+const ageOut = (path: string) =>
+	utimesSync(path, new Date(Date.now() - 60_000), new Date(Date.now() - 60_000))
 
 describe("holdCache", () => {
 	it("writes run.lock with my process id, and removes it on release", () => {
 		const dir = pagesDir()
 		const held = holdCache(dir)
-		expect(readFileSync(lockOf(dir), "utf8")).toBe(`${process.pid}\n`)
+		expect(readFileSync(lockOf(dir), "utf8")).toMatch(MINE)
 		held.release()
 		expect(existsSync(lockOf(dir))).toBe(false)
 	})
@@ -50,7 +56,7 @@ describe("holdCache", () => {
 		const dir = pagesDir()
 		writeFileSync(lockOf(dir), "4242\n")
 		const held = holdCache(dir, () => false)
-		expect(readFileSync(lockOf(dir), "utf8")).toBe(`${process.pid}\n`)
+		expect(readFileSync(lockOf(dir), "utf8")).toMatch(MINE)
 		held.release()
 	})
 
@@ -114,11 +120,41 @@ describe("holdCache", () => {
 		expect(readFileSync(lockOf(dir), "utf8")).toBe("")
 	})
 
+	it("takes over an empty lock its process left behind, once it is past its age", () => {
+		const dir = pagesDir()
+		writeFileSync(lockOf(dir), "")
+		ageOut(lockOf(dir))
+		const held = holdCache(dir, () => false)
+		expect(readFileSync(lockOf(dir), "utf8")).toMatch(MINE)
+		held.release()
+	})
+
+	it("clears a guard file a crash left behind, once it is past its age, and takes the lock over", () => {
+		const dir = pagesDir()
+		writeFileSync(lockOf(dir), "4242\n")
+		writeFileSync(join(dir, "run.lock.takeover"), "5151\n")
+		ageOut(join(dir, "run.lock.takeover"))
+		const held = holdCache(dir, () => false)
+		expect(readdirSync(dir)).toEqual(["run.lock"])
+		expect(readFileSync(lockOf(dir), "utf8")).toMatch(MINE)
+		held.release()
+	})
+
+	it("writes another text for each hold, so a reused process id never looks like the stale lock", () => {
+		const dir = pagesDir()
+		const first = holdCache(dir)
+		const text = readFileSync(lockOf(dir), "utf8")
+		first.release()
+		const second = holdCache(dir)
+		expect(readFileSync(lockOf(dir), "utf8")).not.toBe(text)
+		second.release()
+	})
+
 	it("takes over a lock it cannot read a process id from", () => {
 		const dir = pagesDir()
 		writeFileSync(lockOf(dir), "Kari Nordmann")
 		const held = holdCache(dir, () => true)
-		expect(readFileSync(lockOf(dir), "utf8")).toBe(`${process.pid}\n`)
+		expect(readFileSync(lockOf(dir), "utf8")).toMatch(MINE)
 		held.release()
 	})
 
