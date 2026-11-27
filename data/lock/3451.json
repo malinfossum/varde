@@ -6,7 +6,7 @@
 		"national": "sha256:8328a4ca56a8a533da225bc68924404f2dc116bd04c23c4e03b1e78b980f042b",
 		"curated": "sha256:8df42941cdbf3773a779a28a35405421b67a05170d7796a3d5fadfbc5db5ab99",
 		"nklm": "2026-01-01",
-		"rules": 22
+		"rules": 23
 	},
 	"units": [
 		{
@@ -34,7 +34,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:49:28Z",
-					"verifiedAt": "2026-11-27T13:14:08Z",
+					"verifiedAt": "2026-11-27T13:20:05Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -71,7 +71,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:49:28Z",
-					"verifiedAt": "2026-11-27T13:14:08Z",
+					"verifiedAt": "2026-11-27T13:20:05Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -130,7 +130,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:49:23Z",
-					"verifiedAt": "2026-11-27T13:14:08Z",
+					"verifiedAt": "2026-11-27T13:20:05Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -189,7 +189,7 @@
 						"recordId": "970157077"
 					},
 					"fetchedAt": "2026-11-18T13:49:26Z",
-					"verifiedAt": "2026-11-27T13:14:08Z",
+					"verifiedAt": "2026-11-27T13:20:05Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -228,7 +228,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:49:26Z",
-					"verifiedAt": "2026-11-27T13:14:08Z",
+					"verifiedAt": "2026-11-27T13:20:05Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -287,7 +287,7 @@
 						"recordId": "972255033"
 					},
 					"fetchedAt": "2026-11-18T13:50:14Z",
-					"verifiedAt": "2026-11-27T13:14:08Z",
+					"verifiedAt": "2026-11-27T13:20:05Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -326,7 +326,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:50:14Z",
-					"verifiedAt": "2026-11-27T13:14:08Z",
+					"verifiedAt": "2026-11-27T13:20:05Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -384,7 +384,7 @@
 						"recordId": "983944809"
 					},
 					"fetchedAt": "2026-11-18T13:49:46Z",
-					"verifiedAt": "2026-11-27T13:14:08Z",
+					"verifiedAt": "2026-11-27T13:20:05Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -423,7 +423,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:49:46Z",
-					"verifiedAt": "2026-11-27T13:14:08Z",
+					"verifiedAt": "2026-11-27T13:20:05Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -486,7 +486,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:39:10Z",
-					"verifiedAt": "2026-11-27T13:14:08Z",
+					"verifiedAt": "2026-11-27T13:20:05Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -524,7 +524,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:39:10Z",
-					"verifiedAt": "2026-11-27T13:14:08Z",
+					"verifiedAt": "2026-11-27T13:20:05Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -561,7 +561,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:39:10Z",
-					"verifiedAt": "2026-11-27T13:14:08Z",
+					"verifiedAt": "2026-11-27T13:20:05Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -598,7 +598,7 @@
 						"recordId": "0542"
 					},
 					"fetchedAt": "2026-11-18T13:39:10Z",
-					"verifiedAt": "2026-11-27T13:14:08Z",
+					"verifiedAt": "2026-11-27T13:20:05Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -637,7 +637,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:39:10Z",
-					"verifiedAt": "2026-11-27T13:14:08Z",
+					"verifiedAt": "2026-11-27T13:20:05Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -675,7 +675,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:39:10Z",
-					"verifiedAt": "2026-11-27T13:14:08Z",
+					"verifiedAt": "2026-11-27T13:20:05Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -734,7 +734,7 @@
 						"recordId": "994431811"
 					},
 					"fetchedAt": "2026-11-18T13:49:00Z",
-					"verifiedAt": "2026-11-27T13:14:08Z",
+					"verifiedAt": "2026-11-27T13:20:05Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -773,7 +773,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:49:00Z",
-					"verifiedAt": "2026-11-27T13:14:08Z",
+					"verifiedAt": "2026-11-27T13:20:05Z",
 					"gates": [
 						{
 							"gate": "source",
