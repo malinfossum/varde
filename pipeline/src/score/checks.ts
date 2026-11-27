@@ -188,8 +188,10 @@ export function goneSamples(known: KnownWrong, locks: readonly LockFile[]): Know
 	return known.entries.filter((e) => e.kind === "sample" && acceptedPrints(e, locks).length === 0)
 }
 
-// A listed sample whose field is accepted, in any lock, with another value than I ruled pipeline
-// wrong: the new value needs a ruling of its own.
+// A listed sample whose field is still accepted, but no lock holds the value I ruled pipeline
+// wrong: the new value needs a ruling of its own. A unit in two kommuners' locks can hold two
+// values, and one ruling per place covers one, so a lock that keeps it is enough here; score
+// checks the sampled kommune's value itself.
 export function changedSamples(
 	known: KnownWrong,
 	locks: readonly LockFile[],
@@ -199,7 +201,9 @@ export function changedSamples(
 	return known.entries.filter((e) => {
 		const ruledOn = ruled.get(identity(e))
 		const prints = acceptedPrints(e, locks)
-		return e.kind === "sample" && ruledOn !== undefined && prints.some((p) => p !== ruledOn)
+		return (
+			e.kind === "sample" && ruledOn !== undefined && prints.length > 0 && !prints.includes(ruledOn)
+		)
 	})
 }
 

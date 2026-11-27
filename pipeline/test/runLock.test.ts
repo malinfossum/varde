@@ -117,6 +117,10 @@ describe("holdCache", () => {
 		const dir = pagesDir()
 		writeFileSync(lockOf(dir), "")
 		expect(() => holdCache(dir, () => false)).toThrow(CacheBusyError)
+		// Not the usual advice: deleting it now would let a second process in.
+		expect(() => holdCache(dir, () => false)).toThrow(
+			"pages/run.lock is empty: another discover, fetch, extract or verify is starting. Try again in a few seconds; delete it only if it is still empty after 10 seconds"
+		)
 		expect(readFileSync(lockOf(dir), "utf8")).toBe("")
 	})
 
