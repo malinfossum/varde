@@ -31,18 +31,18 @@ const cachedRoot = () => {
 }
 
 describe("verify --offline", () => {
-	it("stops a kommune on an address the Kartverket cache does not hold, and names the search", async () => {
+	it("stops a kommune on an address the Kartverket cache does not hold, and never names the search", async () => {
 		const s = verifySetup({ pages: { [BV]: UNIT_PAGE }, units: [unit()], get: offlineGet })
 		const addressCache = new AddressCache(join(s.cacheDir, "kartverket"), { offline: true })
 		const err: unknown = await verifyKommune({ ...s.input, addressCache }).catch((e: unknown) => e)
 		expect(err).toBeInstanceOf(OfflineMissError)
 		const miss = err as OfflineMissError
 		expect(miss.message).toBe(`offline: not in the cache: ${miss.what}`)
-		expect(miss.what.toLowerCase()).toContain("storgata")
+		expect(miss.what).toMatch(/^an address search in kommune \d{4}$/)
 		expect(addressCache.hits).toBe(0)
 	})
 
-	it("names the kommune and the miss in the run's reasons, the one reason that prints a search", async () => {
+	it("names the kommune and the miss in the run's reasons, as the miss names it", async () => {
 		const run = async (): Promise<undefined> => {
 			throw new OfflineMissError("storgata 1")
 		}

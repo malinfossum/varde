@@ -402,13 +402,14 @@ describe("refusals", () => {
 		const earlier = disagreementCheck("me", "keyStale", 2, "62 00 00 03")
 		const r = refusal(pilotInput({ locks, checks: { checks: [...sampleChecks(), earlier] } }))
 		expect(r.problems).toEqual([
-			"test/pilot-checks.json entry 7 (disagreement, row 2, phone) no longer occurs with the value it was ruled on: the lock's value changed, so rule it again with the new fingerprint, and change its known-wrong entry if it has one",
+			`test/pilot-checks.json entry 7 (disagreement, row 2, phone) no longer occurs with the value it was ruled on: the lock's value changed, so rule it again with its new fingerprint ${valueFingerprint("phone", "62 00 00 01")}; if the new value is right, remove its known-wrong entry if it has one`,
 		])
+		const now = sampleChecks()[0]?.fingerprint
 		const sampled = sampleChecks().map((c, i) =>
 			i === 0 ? { ...c, fingerprint: valueFingerprint("name", "Tilbud 40") } : c
 		)
 		expect(refusal(pilotInput({ checks: { checks: sampled } })).problems).toEqual([
-			"test/pilot-checks.json entry 1 (sample, name) no longer occurs with the value it was ruled on: the lock's value changed, so rule it again with the new fingerprint, and change its known-wrong entry if it has one",
+			`test/pilot-checks.json entry 1 (sample, name) no longer occurs with the value it was ruled on: the lock's value changed, so rule it again with its new fingerprint ${now}; if the new value is right, remove its known-wrong entry if it has one`,
 		])
 	})
 

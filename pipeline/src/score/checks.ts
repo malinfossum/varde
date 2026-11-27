@@ -17,6 +17,10 @@ export const RULINGS = ["keyStale", "pipelineWrong", "unclear", "right"] as cons
 // holds for that value only: when the lock's value changes, the check no longer matches it. The
 // fingerprint stands in for the value because pilot-checks.json is reviewed and committed, and the
 // values of the kommuner that block ClaudeBot must never enter it.
+// It hides the value from view only. It is unsalted, so a value from a small space (an 8-digit
+// phone has 10^8) can be found again by hashing every candidate, which takes minutes. That is
+// enough here: the aim is that no session reads the value, and the lock files hold the values in
+// the open anyway. A keyed hash would need its key in CI, where the golden test recomputes it.
 export function valueFingerprint(field: FieldName, value: FieldValue): string {
 	return sha256Of(comparable(field, value))
 }
@@ -136,22 +140,51 @@ export function readKnownWrong(path: string): KnownWrong {
 	return readChecked(path, KnownWrong)
 }
 
-// The golden test's ratchet over disagreements: a wrong value the list lacks, and a listed one
-// that no longer occurs, both by key row, unit and field. Sample entries have no key row;
-// goneSamples checks them.
+// The fingerprint I ruled pipeline wrong, by place. known-wrong.json lists a place only, so a
+// listed value holds while the lock keeps the value I ruled on. PilotChecks allows one ruling of
+// mine per place. A listed place with no ruling of mine is checksAgree's to name.
+function ruledWrong(checks: PilotChecks): Map<string, string> {
+	return new Map(
+		checks.checks
+			.filter((c) => c.by === "me" && c.ruling === "pipelineWrong")
+			.map((c) => [identity(c), c.fingerprint] as const)
+	)
+}
+
+// The golden test's ratchet over disagreements: a wrong value the list lacks, or holds for another
+// value than I ruled on, and a listed one that no longer occurs, by key row, unit and field.
+// Sample entries have no key row; goneSamples and changedSamples check them.
 export function ratchet(
 	wrong: readonly Wrong[],
-	known: KnownWrong
+	known: KnownWrong,
+	checks: PilotChecks
 ): { unlisted: Wrong[]; gone: KnownWrongEntry[] } {
-	const at = (keyId: number | undefined, unitId: string, field: string) =>
-		`${keyId ?? ""}|${unitId}|${field}`
+	const place = (w: Wrong) => identity({ kind: "disagreement", ...w })
 	const listed = known.entries.filter((e) => e.kind === "disagreement")
-	const listedAt = new Set(listed.map((e) => at(e.keyId, e.unitId, e.field)))
-	const wrongAt = new Set(wrong.map((w) => at(w.keyId, w.unitId, w.field)))
+	const listedAt = new Set(listed.map(identity))
+	const ruled = ruledWrong(checks)
+	const wrongAt = new Set(wrong.map(place))
 	return {
-		unlisted: wrong.filter((w) => !listedAt.has(at(w.keyId, w.unitId, w.field))),
-		gone: listed.filter((e) => !wrongAt.has(at(e.keyId, e.unitId, e.field))),
+		// A listed place with no ruling of mine is left to checksAgree.
+		unlisted: wrong.filter((w) => {
+			const at = place(w)
+			const ruledOn = ruled.get(at)
+			return !listedAt.has(at) || (ruledOn !== undefined && ruledOn !== w.fingerprint)
+		}),
+		gone: listed.filter((e) => !wrongAt.has(identity(e))),
 	}
+}
+
+// The accepted values of one unit's field in the given locks, as fingerprints.
+function acceptedPrints(e: KnownWrongEntry, locks: readonly LockFile[]): string[] {
+	return locks.flatMap((l) =>
+		l.units.flatMap((u) => {
+			const f = u.unitId === e.unitId ? u.fields[e.field] : undefined
+			return f?.status === "accepted" && f.value !== undefined
+				? [valueFingerprint(e.field, f.value)]
+				: []
+		})
+	)
 }
 
 // A listed sample is gone when no committed lock still holds that unit's field as accepted.
@@ -165,6 +198,30 @@ export function goneSamples(known: KnownWrong, locks: readonly LockFile[]): Know
 	)
 }
 
+// A listed sample whose field, in the lock of the kommune the sample drew the unit from, is
+// accepted with another value than I ruled pipeline wrong: the new value needs a ruling of its
+// own. That lock alone, as score reads it: a unit in two kommuners' locks can hold two values,
+// and one ruling per place covers the drawn one. drawn is drawSample's answer. A unit it no
+// longer draws, a gone field and a place with no ruling of mine are for the other checks.
+export function changedSamples(
+	known: KnownWrong,
+	locks: readonly LockFile[],
+	checks: PilotChecks,
+	drawn: readonly { kommune: string; unitId: string }[]
+): KnownWrongEntry[] {
+	const ruled = ruledWrong(checks)
+	return known.entries.filter((e) => {
+		const ruledOn = ruled.get(identity(e))
+		if (e.kind !== "sample" || ruledOn === undefined) return false
+		const from = new Set(drawn.filter((d) => d.unitId === e.unitId).map((d) => d.kommune))
+		const prints = acceptedPrints(
+			e,
+			locks.filter((l) => from.has(l.kommune))
+		)
+		return prints.some((p) => p !== ruledOn)
+	})
+}
+
 const label = (e: Identity) =>
 	e.kind === "disagreement"
 		? `disagreement with key row ${e.keyId}, unit ${e.unitId}, field ${e.field}`
@@ -174,7 +231,7 @@ const label = (e: Identity) =>
 // there has one. A proposal does not count until I make it mine.
 export function checksAgree(checks: PilotChecks, known: KnownWrong): string[] {
 	const mine = checks.checks.filter((c) => c.ruling === "pipelineWrong" && c.by === "me")
-	const ruled = new Set(mine.map(identity))
+	const ruled = ruledWrong(checks)
 	const listed = new Set(known.entries.map(identity))
 	return [
 		...mine

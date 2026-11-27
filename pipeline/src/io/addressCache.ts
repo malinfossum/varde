@@ -60,9 +60,9 @@ export class AddressCache {
 			this.hits++
 			return answer.records
 		}
-		if (this.#offline) {
-			throw new OfflineMissError(`address search "${search}" in kommune ${kommune}`)
-		}
+		// Never the search: it is built from page text, and a kommune that blocks ClaudeBot must not
+		// have its text in a terminal a session reads.
+		if (this.#offline) throw new OfflineMissError(`an address search in kommune ${kommune}`)
 		return undefined
 	}
 

@@ -5,9 +5,11 @@ import { describe, expect, it } from "vitest"
 import { AnswerKey } from "../src/answerKey/schema.ts"
 import { score } from "../src/answerKey/score.ts"
 import { readJsonDir } from "../src/io/files.ts"
-import { KEY_KOMMUNER } from "../src/pilot/list.ts"
+import { KEY_KOMMUNER, PILOT } from "../src/pilot/list.ts"
+import { CuratedFile } from "../src/schema/curated.ts"
 import { LockFile } from "../src/schema/lock.ts"
 import {
+	changedSamples,
 	checksAgree,
 	goneSamples,
 	keyIsWrong,
@@ -16,6 +18,7 @@ import {
 	readPilotChecks,
 	valueFingerprint,
 } from "../src/score/checks.ts"
+import { drawSample } from "../src/score/sample.ts"
 import { acceptedField, lockUnit, testInputs } from "./helpers.ts"
 
 const ROOT = fileURLToPath(new URL("../../", import.meta.url))
@@ -64,13 +67,19 @@ describe("golden test", () => {
 	// A badge that differs from the key, apart from the rows I decide once, is a wrong value too, so
 	// it fails here unless the list holds it. A value I ruled key stale or right passes.
 	const wrong = [...result.wrong, ...result.badgeWrong].filter((w) => !keyIsWrong(checks, w))
+	// The sample as score draws it, from the pilot kommuner the key does not cover.
+	const curated = readJsonDir(join(ROOT, "data", "curated")).map((f) => CuratedFile.parse(f.data))
+	const outside = PILOT.filter((k) => !KEY_KOMMUNER.includes(k))
+	const drawn = drawSample(locks, curated, outside)
 
 	it("finds no wrong value in the key kommuner that known-wrong.json does not list", () => {
-		expect(ratchet(wrong, known).unlisted).toEqual([])
+		expect(ratchet(wrong, known, checks).unlisted).toEqual([])
+		// A listed sample whose value changed since I ruled on it needs a new ruling.
+		expect(changedSamples(known, locks, checks, drawn)).toEqual([])
 	})
 
 	it("lists no wrong value that no longer occurs", () => {
-		expect(ratchet(wrong, known).gone).toEqual([])
+		expect(ratchet(wrong, known, checks).gone).toEqual([])
 		expect(goneSamples(known, locks)).toEqual([])
 	})
 
@@ -88,18 +97,28 @@ describe("golden test", () => {
 				fingerprint: valueFingerprint("phone", wrongPhone),
 			},
 		])
-		expect(ratchet(r.wrong, { entries: [] }).unlisted).toEqual(r.wrong)
-		const listed = {
-			entries: [
+		expect(ratchet(r.wrong, { entries: [] }, { checks: [] }).unlisted).toEqual(r.wrong)
+		const place = {
+			kind: "disagreement" as const,
+			keyId: row.id,
+			unitId: "org:999999999",
+			field: "phone" as const,
+		}
+		const listed = { entries: [place] }
+		const ruledOn = (phone: string) => ({
+			checks: [
 				{
-					kind: "disagreement" as const,
-					keyId: row.id,
-					unitId: "org:999999999",
-					field: "phone" as const,
+					...place,
+					fingerprint: valueFingerprint("phone", phone),
+					ruling: "pipelineWrong" as const,
+					note: "The source page shows another number.",
+					by: "me" as const,
 				},
 			],
-		}
-		expect(ratchet(r.wrong, listed)).toEqual({ unlisted: [], gone: [] })
+		})
+		expect(ratchet(r.wrong, listed, ruledOn(wrongPhone))).toEqual({ unlisted: [], gone: [] })
+		// The list holds the place, but my ruling was on another value: the new one goes red.
+		expect(ratchet(r.wrong, listed, ruledOn("00 00 00 00")).unlisted).toEqual(r.wrong)
 	})
 
 	it("goes red on a listed wrong value that no longer occurs", () => {
@@ -110,7 +129,7 @@ describe("golden test", () => {
 			unitId: "org:999999999",
 			field: "phone" as const,
 		}
-		expect(ratchet([], { entries: [fixed] }).gone).toEqual([fixed])
+		expect(ratchet([], { entries: [fixed] }, { checks: [] }).gone).toEqual([fixed])
 		const sampled = { kind: "sample" as const, unitId: "org:999999998", field: "phone" as const }
 		expect(goneSamples({ entries: [sampled] }, [planted().lock])).toEqual([sampled])
 	})
