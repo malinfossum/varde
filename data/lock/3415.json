@@ -6,7 +6,7 @@
 		"national": "sha256:8328a4ca56a8a533da225bc68924404f2dc116bd04c23c4e03b1e78b980f042b",
 		"curated": "sha256:e0a5aff0482e462aab0f09d6753af065dc5132310aabe83fb95cc682de4d4e9a",
 		"nklm": "2026-01-01",
-		"rules": 23
+		"rules": 24
 	},
 	"units": [
 		{
@@ -30,7 +30,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:36:27Z",
-					"verifiedAt": "2026-11-27T13:20:05Z",
+					"verifiedAt": "2026-11-27T13:27:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -67,7 +67,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:36:27Z",
-					"verifiedAt": "2026-11-27T13:20:05Z",
+					"verifiedAt": "2026-11-27T13:27:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -96,7 +96,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.sor-odal.kommune.no/helse-sosial-familie/eldre/dagsenter-demens/",
 					"fetchedAt": "2026-11-18T13:36:27Z",
-					"verifiedAt": "2026-11-27T13:20:05Z",
+					"verifiedAt": "2026-11-27T13:27:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -128,7 +128,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.sor-odal.kommune.no/helse-sosial-familie/eldre/dagsenter-demens/",
 					"fetchedAt": "2026-11-18T13:36:27Z",
-					"verifiedAt": "2026-11-27T13:20:05Z",
+					"verifiedAt": "2026-11-27T13:27:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -168,7 +168,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:36:27Z",
-					"verifiedAt": "2026-11-27T13:20:05Z",
+					"verifiedAt": "2026-11-27T13:27:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -198,7 +198,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.sor-odal.kommune.no/helse-sosial-familie/eldre/dagsenter-demens/",
 					"fetchedAt": "2026-11-18T13:36:27Z",
-					"verifiedAt": "2026-11-27T13:20:05Z",
+					"verifiedAt": "2026-11-27T13:27:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -255,7 +255,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:33:27Z",
-					"verifiedAt": "2026-11-27T13:20:05Z",
+					"verifiedAt": "2026-11-27T13:27:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -292,7 +292,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:33:27Z",
-					"verifiedAt": "2026-11-27T13:20:05Z",
+					"verifiedAt": "2026-11-27T13:27:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -321,7 +321,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.sor-odal.kommune.no/helse-sosial-familie/barn-unge-familie/barnevern/",
 					"fetchedAt": "2026-11-18T13:33:27Z",
-					"verifiedAt": "2026-11-27T13:20:05Z",
+					"verifiedAt": "2026-11-27T13:27:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -353,7 +353,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.sor-odal.kommune.no/helse-sosial-familie/barn-unge-familie/barnevern/",
 					"fetchedAt": "2026-11-18T13:33:27Z",
-					"verifiedAt": "2026-11-27T13:20:05Z",
+					"verifiedAt": "2026-11-27T13:27:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -393,7 +393,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:33:27Z",
-					"verifiedAt": "2026-11-27T13:20:05Z",
+					"verifiedAt": "2026-11-27T13:27:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -431,7 +431,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:33:27Z",
-					"verifiedAt": "2026-11-27T13:20:05Z",
+					"verifiedAt": "2026-11-27T13:27:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -488,7 +488,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:35:51Z",
-					"verifiedAt": "2026-11-27T13:20:05Z",
+					"verifiedAt": "2026-11-27T13:27:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -525,7 +525,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:35:51Z",
-					"verifiedAt": "2026-11-27T13:20:05Z",
+					"verifiedAt": "2026-11-27T13:27:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -562,7 +562,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:35:51Z",
-					"verifiedAt": "2026-11-27T13:20:05Z",
+					"verifiedAt": "2026-11-27T13:27:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -591,7 +591,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.sor-odal.kommune.no/helse-sosial-familie/bolig-og-sosiale-tjenester/hjelp-til-bolig/",
 					"fetchedAt": "2026-11-18T13:35:51Z",
-					"verifiedAt": "2026-11-27T13:20:05Z",
+					"verifiedAt": "2026-11-27T13:27:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -631,7 +631,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:35:51Z",
-					"verifiedAt": "2026-11-27T13:20:05Z",
+					"verifiedAt": "2026-11-27T13:27:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -686,7 +686,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:34:17Z",
-					"verifiedAt": "2026-11-27T13:20:05Z",
+					"verifiedAt": "2026-11-27T13:27:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -723,7 +723,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:34:17Z",
-					"verifiedAt": "2026-11-27T13:20:05Z",
+					"verifiedAt": "2026-11-27T13:27:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -756,7 +756,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.sor-odal.kommune.no/helse-sosial-familie/barn-unge-familie/helsestasjon-for-ungdom/",
 					"fetchedAt": "2026-11-18T13:34:17Z",
-					"verifiedAt": "2026-11-27T13:20:05Z",
+					"verifiedAt": "2026-11-27T13:27:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -796,7 +796,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:34:17Z",
-					"verifiedAt": "2026-11-27T13:20:05Z",
+					"verifiedAt": "2026-11-27T13:27:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -841,7 +841,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:34:17Z",
-					"verifiedAt": "2026-11-27T13:20:05Z",
+					"verifiedAt": "2026-11-27T13:27:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -896,7 +896,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.australskegjeterhunder.no/",
 					"fetchedAt": "2026-11-18T13:32:24Z",
-					"verifiedAt": "2026-11-27T13:20:05Z",
+					"verifiedAt": "2026-11-27T13:27:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -937,7 +937,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:32:24Z",
-					"verifiedAt": "2026-11-27T13:20:05Z",
+					"verifiedAt": "2026-11-27T13:27:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -996,7 +996,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:32:33Z",
-					"verifiedAt": "2026-11-27T13:20:05Z",
+					"verifiedAt": "2026-11-27T13:27:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1059,7 +1059,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:32:17Z",
-					"verifiedAt": "2026-11-27T13:20:05Z",
+					"verifiedAt": "2026-11-27T13:27:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1097,7 +1097,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:32:17Z",
-					"verifiedAt": "2026-11-27T13:20:05Z",
+					"verifiedAt": "2026-11-27T13:27:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1134,7 +1134,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:32:17Z",
-					"verifiedAt": "2026-11-27T13:20:05Z",
+					"verifiedAt": "2026-11-27T13:27:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1171,7 +1171,7 @@
 						"recordId": "0419"
 					},
 					"fetchedAt": "2026-11-18T13:32:17Z",
-					"verifiedAt": "2026-11-27T13:20:05Z",
+					"verifiedAt": "2026-11-27T13:27:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1210,7 +1210,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:32:17Z",
-					"verifiedAt": "2026-11-27T13:20:05Z",
+					"verifiedAt": "2026-11-27T13:27:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1247,7 +1247,7 @@
 						"recordId": "0419"
 					},
 					"fetchedAt": "2026-11-18T13:32:17Z",
-					"verifiedAt": "2026-11-27T13:20:05Z",
+					"verifiedAt": "2026-11-27T13:27:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1287,7 +1287,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:32:17Z",
-					"verifiedAt": "2026-11-27T13:20:05Z",
+					"verifiedAt": "2026-11-27T13:27:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1346,7 +1346,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:21:24Z",
-					"verifiedAt": "2026-11-27T13:20:05Z",
+					"verifiedAt": "2026-11-27T13:27:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1383,7 +1383,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:21:24Z",
-					"verifiedAt": "2026-11-27T13:20:05Z",
+					"verifiedAt": "2026-11-27T13:27:14Z",
 					"gates": [
 						{
 							"gate": "source",
