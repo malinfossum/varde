@@ -39,17 +39,22 @@ const BRREG_HOST = REGISTER_SOURCES.brreg.host
 const NAV_HOST = REGISTER_SOURCES.nav.host
 const KARTVERKET_HOST = REGISTER_SOURCES.kartverket.host
 // KLASS's kommune number is in every lock, and NKLM's file only cross-checks legevakt values, so
-// no value names either host: they are owed per lock file instead.
+// no value names either host: they are owed per lock file and per included unit instead.
 const KLASS_HOST = REGISTER_SOURCES.klass.host
 const NKLM_HOST = REGISTER_SOURCES.nklm.host
+// A register's second host in FIXED_HOSTS (a redirect target) owes the register's line.
+const REGISTER_ALIASES: Readonly<Record<string, string>> = {
+	"www.ssb.no": KLASS_HOST,
+	"www.norceresearch.no": NKLM_HOST,
+}
 const LABELS: Readonly<Record<string, string>> = {
 	[KLASS_HOST]: `${KLASS_HOST} (KLASS)`,
 	[NKLM_HOST]: `${NKLM_HOST} (NKLM)`,
 }
 
-// The host a source URL owes its credit to, as FIXED_HOSTS names it, or undefined. A catalog's
-// www twin counts as the catalog, since the allow-list lets it in; a register goes by its exact
-// host.
+// The host a source URL owes its credit to, as REGISTER_SOURCES or FIXED_HOSTS names it, or
+// undefined. A catalog's www twin counts as the catalog, since the allow-list lets it in, and
+// nav.no counts as Nav; any other register goes by its exact host.
 export function owedCreditHost(sourceUrl: string): string | undefined {
 	let host: string
 	try {
@@ -58,12 +63,13 @@ export function owedCreditHost(sourceUrl: string): string | undefined {
 		return undefined
 	}
 	const entry = FIXED_HOSTS.find(
-		(e) => e.host === host || (e.kind !== "register" && wwwTwin(host) === e.host)
+		(e) =>
+			e.host === host ||
+			((e.kind !== "register" || PROMISED_HOSTS.has(e.host)) && wwwTwin(host) === e.host)
 	)
 	if (entry === undefined) return undefined
-	return OWING_LICENSES.has(entry.licence) || PROMISED_HOSTS.has(entry.host)
-		? entry.host
-		: undefined
+	if (!OWING_LICENSES.has(entry.licence) && !PROMISED_HOSTS.has(entry.host)) return undefined
+	return REGISTER_ALIASES[entry.host] ?? entry.host
 }
 
 type Tally = { values: number; units: number; files: number; first: string }
@@ -79,12 +85,15 @@ export class OwedCredits {
 		this.#owed.set(host, tally)
 	}
 
-	// An accepted value owes its source's line, and Kartverket's when it holds an address id.
+	// An accepted value owes its source's line, and Kartverket's when it holds an address id. Each
+	// host counts once a value.
 	lockField(field: LockField, at: string): void {
 		if (field.status !== "accepted") return
+		const hosts = new Set<string>()
 		const host = owedCreditHost(field.sourceUrl)
-		if (host !== undefined) this.#note(host, "values", at)
-		if (field.addressId !== undefined) this.#note(KARTVERKET_HOST, "values", at)
+		if (host !== undefined) hosts.add(host)
+		if (field.addressId !== undefined) hosts.add(KARTVERKET_HOST)
+		for (const h of hosts) this.#note(h, "values", at)
 	}
 
 	// A lock with an accepted value owes KLASS's line, and NKLM's when verify read an NKLM edition.
@@ -96,13 +105,16 @@ export class OwedCredits {
 
 	// An included unit's curated entry can publish what no lock field carries: verify keeps the
 	// curated name when a page heading is not the unit's name, and the entry holds Brreg's org
-	// number, Nav's office id and the pages the unit was read from. Each host counts once a unit.
+	// number, Nav's office id and the pages the unit was read from. Its id is Brreg's org number
+	// (org:) or Kartverket's adresseid (adr:), and it publishes under its KLASS kommune number.
+	// Each host counts once a unit.
 	curatedUnit(unit: CuratedUnit, at: string): void {
 		if (!unit.include) return
-		const hosts = new Set<string>()
+		const hosts = new Set<string>([KLASS_HOST])
 		if (unit.sources.orgNumber !== undefined || unit.unitId.startsWith("org:")) {
 			hosts.add(BRREG_HOST)
 		}
+		if (unit.unitId.startsWith("adr:")) hosts.add(KARTVERKET_HOST)
 		if (unit.sources.navOfficeId !== undefined) hosts.add(NAV_HOST)
 		for (const page of unit.sources.pages) {
 			const host = owedCreditHost(page)

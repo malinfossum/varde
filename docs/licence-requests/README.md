@@ -31,4 +31,5 @@ source link, and the request promised a credit under "Kilder og lisenser" on Om 
 of their data shows. That section does not exist yet: it ships with the UI follow-up, before the
 first pipeline row goes live (national data design, "Delivery"). Until it does, the publish gate
 holds their values back: `data:check --publish` fails while a lock holds an accepted value from
-kirkensbymisjon.no and `data/credits.json` has no line for that host.
+kirkensbymisjon.no (or its www twin), or an included curated unit lists one of their pages, and
+`data/credits.json` has no line for that host.

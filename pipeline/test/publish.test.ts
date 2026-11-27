@@ -158,8 +158,39 @@ describe("data:check --publish credit lines", () => {
 		const locks = { "0301.json": lockOf("0301", [lockUnit({ unitId: "org:944384448" })]) }
 		expect(checkData(repo(NONE, { files, locks }), { publish: true })).toEqual([
 			`${has("data.brreg.no")}: 1 included unit needs one, first curated/0301-oslo.json`,
-			`${has("data.ssb.no (KLASS)")}: 1 lock file needs one, first lock/0301.json`,
+			`${has("data.ssb.no (KLASS)")}: 1 included unit and 1 lock file need one, first curated/0301-oslo.json`,
 			`${has("kirkensbymisjon.no")}: 1 included unit needs one, first curated/0301-oslo.json`,
+			`${has("www.nav.no")}: 1 included unit needs one, first curated/0301-oslo.json`,
+		])
+	})
+
+	// An adr: id is Kartverket's adresseid and an org: id is Brreg's org number, so a unit owes their
+	// lines by its id alone, and its kommune number owes KLASS's even with no accepted lock value.
+	it("owes the lines a unit's id comes from, and KLASS's for a kommune with only curated units", () => {
+		const unit = curatedUnit({ unitId: "adr:285671004:holmen", sources: { pages: [] } })
+		const files = { "curated/0301-oslo.json": curatedOslo([unit]) }
+		expect(checkData(repo(NONE, { files }), { publish: true })).toEqual([
+			`${has("api.kartverket.no")}: 1 included unit needs one, first curated/0301-oslo.json`,
+			`${has("data.ssb.no (KLASS)")}: 1 included unit needs one, first curated/0301-oslo.json`,
+		])
+	})
+
+	it("counts a register's second host as the register, and a field once a host", () => {
+		const klass = acceptedField({ sourceUrl: "https://www.ssb.no/klass/klassifikasjoner/131" })
+		const address = bymisjonAddress("api.kartverket.no")
+		const navPage = curatedUnit({
+			unitId: "adr:285671004:holmen",
+			sources: { pages: ["https://nav.no/kontor/nav-oslo"] },
+		})
+		const files = { "curated/0301-oslo.json": curatedOslo([navPage]) }
+		const locks = {
+			"0301.json": lockOf("0301", [
+				lockUnit({ unitId: "adr:285671004:holmen", fields: { address, phone: klass } }),
+			]),
+		}
+		const credits = { credits: [line(["data.ssb.no"])] }
+		expect(checkData(repo(NONE, { credits, files, locks }), { publish: true })).toEqual([
+			`${has("api.kartverket.no")}: 1 accepted value and 1 included unit need one, first curated/0301-oslo.json`,
 			`${has("www.nav.no")}: 1 included unit needs one, first curated/0301-oslo.json`,
 		])
 	})
