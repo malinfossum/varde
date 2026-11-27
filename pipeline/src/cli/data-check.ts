@@ -1,7 +1,9 @@
 // Validates every file in data/. Exit code 1 when anything is wrong.
 //   node src/cli/data-check.ts [--publish]
-// --publish also fails while pipeline/test/known-wrong.json lists a value. Spec B's publish step
-// and PR 5's workflows run it, so a value I ruled wrong never reaches the site.
+// --publish also fails while pipeline/test/known-wrong.json lists a value, and while a source
+// that owes a credit line has none in data/credits.json. Spec B's publish step and PR 5's
+// workflows run it, so a value I ruled wrong, or one whose source Om Varde does not credit yet,
+// never reaches the site.
 import { fileURLToPath } from "node:url"
 import { parseArgs } from "node:util"
 import { checkData } from "../check/dataCheck.ts"
