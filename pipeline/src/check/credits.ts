@@ -7,6 +7,7 @@ import type { CuratedUnit } from "../schema/curated.ts"
 import type { LockField } from "../schema/lock.ts"
 import { FIXED_HOSTS } from "../sources/hosts.ts"
 import { REGISTER_SOURCES } from "../sources/registers.ts"
+import { httpsHost } from "../text/normalise.ts"
 
 // data/credits.json: the lines Om Varde shows under «Kilder og lisenser», each with the hosts
 // whose values it credits. The publish gate reads it; the Om Varde section renders it.
@@ -33,7 +34,6 @@ export type CreditsFile = z.infer<typeof CreditsFile>
 // credit too. A kommune's or provider's own page owes no line: its source link sits beside the
 // value instead.
 const OWING_LICENSES: ReadonlySet<LicenceStatus> = new Set(["nlod", "ccBy", "granted"])
-const PROMISED_HOSTS: ReadonlySet<string> = new Set([REGISTER_SOURCES.nav.host])
 
 const BRREG_HOST = REGISTER_SOURCES.brreg.host
 const NAV_HOST = REGISTER_SOURCES.nav.host
@@ -55,20 +55,16 @@ const LABELS: Readonly<Record<string, string>> = {
 // The host a source URL owes its credit to, as REGISTER_SOURCES or FIXED_HOSTS names it, or
 // undefined. A catalog's www twin counts as the catalog, since the allow-list lets it in, and
 // nav.no counts as Nav; any other register goes by its exact host.
-export function owedCreditHost(sourceUrl: string): string | undefined {
-	let host: string
-	try {
-		host = new URL(sourceUrl).hostname.toLowerCase()
-	} catch {
-		return undefined
-	}
+function owedCreditHost(sourceUrl: string): string | undefined {
+	const host = httpsHost(sourceUrl)
+	if (host === undefined) return undefined
 	const entry = FIXED_HOSTS.find(
 		(e) =>
 			e.host === host ||
-			((e.kind !== "register" || PROMISED_HOSTS.has(e.host)) && wwwTwin(host) === e.host)
+			((e.kind !== "register" || e.host === NAV_HOST) && wwwTwin(host) === e.host)
 	)
 	if (entry === undefined) return undefined
-	if (!OWING_LICENSES.has(entry.licence) && !PROMISED_HOSTS.has(entry.host)) return undefined
+	if (!OWING_LICENSES.has(entry.licence) && entry.host !== NAV_HOST) return undefined
 	return REGISTER_ALIASES[entry.host] ?? entry.host
 }
 
@@ -129,7 +125,11 @@ export class OwedCredits {
 	missing(credits: CreditsFile): string[] {
 		const credited = new Set(
 			credits.credits.flatMap((c) =>
-				c.hosts.flatMap((h) => [h, wwwTwin(h), REGISTER_ALIASES[h] ?? h])
+				c.hosts.flatMap((h) => [
+					h,
+					wwwTwin(h),
+					...(REGISTER_ALIASES[h] === undefined ? [] : [REGISTER_ALIASES[h]]),
+				])
 			)
 		)
 		return [...this.#owed.entries()]
