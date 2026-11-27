@@ -1,12 +1,12 @@
 {
 	"kommune": "3434",
 	"inputs": {
-		"extraction": "sha256:88079e9c7f3cabdcdbf615a6d3f3e67dc2cad81500e29003c2cb1dcfebb534cd",
-		"discover": "sha256:722325b3f5de54117f4631cace483415f8c00f1a1fe49ba18a398d2e170ff461",
-		"national": "sha256:ec61647f5eacdbebf2f24cb693ce86701b59481a9675c3a07695779d89bb141e",
+		"extraction": "sha256:ebd2bbca47a2c172a1320471292cb8959a8183e667a7dea6eaf7c5372b996869",
+		"discover": "sha256:b963a98ad011e8bc5f969b64b0e5ef2b2040102fd274b30e894aa4c7a721ced3",
+		"national": "sha256:2f4ea70761e1ae9becf8466cd5f01b83e4c4303b576bce0400842b9f93ee5d77",
 		"curated": "sha256:758303e3d1f15faf306c9d8de664377302a433cd3ca0373f9fefa3aeeee6ac26",
 		"nklm": "2026-01-01",
-		"rules": 20
+		"rules": 21
 	},
 	"units": [
 		{
@@ -26,7 +26,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://torjonsson.no/",
 					"fetchedAt": "2026-11-18T13:42:36Z",
-					"verifiedAt": "2026-11-27T10:53:59Z",
+					"verifiedAt": "2026-11-27T11:24:05Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -66,7 +66,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:42:36Z",
-					"verifiedAt": "2026-11-27T10:53:59Z",
+					"verifiedAt": "2026-11-27T11:24:05Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -125,7 +125,7 @@
 						"recordId": "998333903"
 					},
 					"fetchedAt": "2026-11-18T13:42:23Z",
-					"verifiedAt": "2026-11-27T10:53:59Z",
+					"verifiedAt": "2026-11-27T11:24:05Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -164,7 +164,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:42:23Z",
-					"verifiedAt": "2026-11-27T10:53:59Z",
+					"verifiedAt": "2026-11-27T11:24:05Z",
 					"gates": [
 						{
 							"gate": "source",
