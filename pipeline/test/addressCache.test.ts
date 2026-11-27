@@ -183,12 +183,18 @@ describe("AddressCache: offline", () => {
 		expect({ lookups: offline.lookups, hits: offline.hits }).toEqual({ lookups: 1, hits: 1 })
 	})
 
-	it("fails on a miss and names the search and the kommune", async () => {
+	it("fails on a miss and names the kommune, never the search: it is page text", async () => {
 		const offline = new AddressCache(folder(), { offline: true, now: at(T_NOON) })
 		expect(() => offline.read("storgata 9", KOMMUNE)).toThrow(OfflineMissError)
-		await expect(
-			findAddress(offlineGet, "Storgata 9, 2999 Eksempelby", KOMMUNE, offline)
-		).rejects.toThrow('offline: not in the cache: address search "storgata 9" in kommune 3405')
+		const miss: unknown = await findAddress(
+			offlineGet,
+			"Storgata 9, 2999 Eksempelby",
+			KOMMUNE,
+			offline
+		).catch((e: unknown) => e)
+		expect((miss as Error).message).toBe(
+			"offline: not in the cache: an address search in kommune 3405"
+		)
 	})
 
 	it("lets no request through: offlineGet fails and names the URL", async () => {
