@@ -169,9 +169,11 @@ export function matchUnits(input: MatchInput): MatchResult {
 	// The kommune's page about a Nav office is the office (ruled 25.11.2026). A wider name that
 	// holds every word of the heading and shares the address ("NAV ARBEID OG YTELSER TORGGATA 63
 	// HAMAR" for "NAV Hamar") must not make it a second office: when the page matches by name and
-	// address only, and its heading is exactly the name of one office, the page is the office's
-	// alone. When the office's own address does not match, the page goes to the units with exactly
-	// that name (the kommune part), which foldIntoNavOffices then joins to the office.
+	// address only, and its heading is exactly the name of one office, the page keeps only the units
+	// with exactly that name: the office, or its kommune part, which foldIntoNavOffices joins to the
+	// office or keeps apart when I answered no to it. With none of them, the page stands alone and
+	// the fold joins it to the office. An office I answered no to takes no page this way.
+	const excluded = input.excluded ?? new Set<string>()
 	const offices = [
 		...new Set(
 			usable.flatMap((p) =>
@@ -180,14 +182,14 @@ export function matchUnits(input: MatchInput): MatchResult {
 		),
 	]
 	for (const p of weakOnly) {
-		const found = unitsOf.get(p) ?? []
 		const heading = pageName(p)
-		if (found.length < 2 || heading === undefined) continue
+		if (heading === undefined) continue
 		const exact = (u: DiscoveredUnit) => normaliseText(u.name) === normaliseText(heading)
 		const office = offices.filter(exact)
 		if (office.length !== 1) continue
-		const named = found.includes(office[0] as DiscoveredUnit) ? office : found.filter(exact)
-		if (named.length > 0) unitsOf.set(p, named)
+		const o = office[0] as DiscoveredUnit
+		if (excluded.has(unitId({ orgNumber: o.orgNumber, name: o.name }))) continue
+		unitsOf.set(p, (unitsOf.get(p) ?? []).filter(exact))
 	}
 	for (const p of usable)
 		for (const u of unitsOf.get(p) ?? []) pagesOf.set(u, [...(pagesOf.get(u) ?? []), p])
@@ -297,7 +299,7 @@ export function matchUnits(input: MatchInput): MatchResult {
 			},
 		})
 	}
-	foldIntoNavOffices(groups, input.excluded ?? new Set())
+	foldIntoNavOffices(groups, excluded)
 	const unitsWithoutPage = units.filter((u) => !pagesOf.has(u)).length
 	return {
 		groups: [...groups.values()].sort(byUnitId),

@@ -360,6 +360,48 @@ describe("matchUnits: the kommune's page about a Nav office", () => {
 		expect(result.groups[0]?.pages.map((p) => p.finalUrl)).toEqual([NAV_PAGE, `${K}/nav/`])
 	})
 
+	it("folds the page into the office when only the wider name matches it", () => {
+		const result = matchUnits({
+			...base,
+			national,
+			units: [state, wider],
+			pages: [navPage, page(`${K}/nav/`, {}, "Nav Eksempel")],
+		})
+		expect(result.groups.map((g) => g.unitId)).toEqual(["org:999999993"])
+		expect(result.groups[0]?.pages.map((p) => p.finalUrl)).toEqual([NAV_PAGE, `${K}/nav/`])
+	})
+
+	it("never gives the page to an office I answered no to include", () => {
+		const result = matchUnits({
+			...base,
+			national,
+			units: [atStorgata, wider],
+			pages: [navPage, page(`${K}/nav/`, {}, "Nav Eksempel")],
+			excluded: new Set(["org:999999993"]),
+		})
+		expect(result.groups.map((g) => g.unitId)).toEqual(["org:999999993", "org:999999995"])
+		expect(result.groups[1]?.pages.map((p) => p.finalUrl)).toEqual([`${K}/nav/`])
+	})
+
+	it("keeps a same-named kommune part I answered no to apart, with the page", () => {
+		const kommunePart = unit({
+			orgNumber: "999999994",
+			name: "NAV EKSEMPEL",
+			naeringskode: "88.995",
+			parent: "999999980",
+			website: undefined,
+		})
+		const result = matchUnits({
+			...base,
+			national,
+			units: [atStorgata, kommunePart, wider],
+			pages: [navPage, page(`${K}/nav/`, {}, "Nav Eksempel")],
+			excluded: new Set(["org:999999994"]),
+		})
+		expect(result.groups.map((g) => g.unitId)).toEqual(["org:999999993", "org:999999994"])
+		expect(result.groups[1]?.pages.map((p) => p.finalUrl)).toEqual([`${K}/nav/`])
+	})
+
 	it("still shares a page whose heading is not exactly the office's name", () => {
 		const result = matchUnits({
 			...base,
