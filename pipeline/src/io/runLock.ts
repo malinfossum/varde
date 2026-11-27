@@ -9,10 +9,11 @@ import {
 	writeFileSync,
 } from "node:fs"
 import { basename, join } from "node:path"
+import { pause } from "./files.ts"
 
 export const RUN_LOCK = "run.lock"
 // Held for the few steps of a takeover, so only one process removes a stale lock.
-export const TAKEOVER = `${RUN_LOCK}.takeover`
+const TAKEOVER = `${RUN_LOCK}.takeover`
 
 // The message names the lock file by its folder only, never a machine path: Actions logs are public.
 // An empty lock gets its own advice: its process is writing it, so deleting it by hand could let
@@ -73,7 +74,6 @@ function refuseEmpty(dir: string, path: string, text: string | undefined): void 
 // On Windows a removed file can linger for a moment while another process still reads it, and
 // "wx" then fails with EPERM. A few short waits let it go; an EPERM that stays is a real one.
 const EPERM_TRIES = 5
-const pause = (ms: number) => Atomics.wait(new Int32Array(new SharedArrayBuffer(4)), 0, 0, ms)
 
 // The "wx" flag creates the file only when it does not exist yet, in one step. undefined: it
 // exists. The text, which this gives back, is my process id and a token of this hold, so a later
@@ -114,8 +114,10 @@ function takeOver(dir: string, path: string, stale: string | undefined): string 
 		const now = readText(path)
 		// The same empty text can be a new process's lock, made since I read the old one.
 		refuseEmpty(dir, path, now)
-		if (now !== undefined && now !== stale) throw new CacheBusyError(dir)
-		if (now !== undefined) rmSync(path, { force: true })
+		if (now !== undefined) {
+			if (now !== stale) throw new CacheBusyError(dir)
+			rmSync(path, { force: true })
+		}
 		// A process that found the place free in between holds it now.
 		const mine = create(path)
 		if (mine === undefined) throw new CacheBusyError(dir)

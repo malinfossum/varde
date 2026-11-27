@@ -164,14 +164,18 @@ export function ratchet(
 	const listedAt = new Set(listed.map(identity))
 	const ruled = ruledWrong(checks)
 	const wrongAt = new Set(wrong.map(place))
-	const ruledOn = (w: Wrong) => ruled.get(place(w)) ?? w.fingerprint
 	return {
-		unlisted: wrong.filter((w) => !listedAt.has(place(w)) || ruledOn(w) !== w.fingerprint),
+		// A listed place with no ruling of mine is left to checksAgree.
+		unlisted: wrong.filter((w) => {
+			const at = place(w)
+			const ruledOn = ruled.get(at)
+			return !listedAt.has(at) || (ruledOn !== undefined && ruledOn !== w.fingerprint)
+		}),
 		gone: listed.filter((e) => !wrongAt.has(identity(e))),
 	}
 }
 
-// The accepted values of one unit's field, as fingerprints, over every committed lock.
+// The accepted values of one unit's field in the given locks, as fingerprints.
 function acceptedPrints(e: KnownWrongEntry, locks: readonly LockFile[]): string[] {
 	return locks.flatMap((l) =>
 		l.units.flatMap((u) => {
@@ -185,7 +189,13 @@ function acceptedPrints(e: KnownWrongEntry, locks: readonly LockFile[]): string[
 
 // A listed sample is gone when no committed lock still holds that unit's field as accepted.
 export function goneSamples(known: KnownWrong, locks: readonly LockFile[]): KnownWrongEntry[] {
-	return known.entries.filter((e) => e.kind === "sample" && acceptedPrints(e, locks).length === 0)
+	return known.entries.filter(
+		(e) =>
+			e.kind === "sample" &&
+			!locks.some((l) =>
+				l.units.some((u) => u.unitId === e.unitId && u.fields[e.field]?.status === "accepted")
+			)
+	)
 }
 
 // A listed sample whose field, in the lock of the kommune the sample drew the unit from, is
@@ -202,12 +212,13 @@ export function changedSamples(
 	const ruled = ruledWrong(checks)
 	return known.entries.filter((e) => {
 		const ruledOn = ruled.get(identity(e))
+		if (e.kind !== "sample" || ruledOn === undefined) return false
 		const from = new Set(drawn.filter((d) => d.unitId === e.unitId).map((d) => d.kommune))
 		const prints = acceptedPrints(
 			e,
 			locks.filter((l) => from.has(l.kommune))
 		)
-		return e.kind === "sample" && ruledOn !== undefined && prints.some((p) => p !== ruledOn)
+		return prints.some((p) => p !== ruledOn)
 	})
 }
 
@@ -220,7 +231,7 @@ const label = (e: Identity) =>
 // there has one. A proposal does not count until I make it mine.
 export function checksAgree(checks: PilotChecks, known: KnownWrong): string[] {
 	const mine = checks.checks.filter((c) => c.ruling === "pipelineWrong" && c.by === "me")
-	const ruled = new Set(mine.map(identity))
+	const ruled = ruledWrong(checks)
 	const listed = new Set(known.entries.map(identity))
 	return [
 		...mine

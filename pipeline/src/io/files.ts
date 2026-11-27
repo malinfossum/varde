@@ -37,7 +37,8 @@ export type RenameIo = {
 
 // Another program can hold a file for a moment on Windows (an editor, a virus scanner).
 const RETRYABLE = new Set(["EPERM", "EBUSY", "EACCES"])
-const pause = (ms: number) => Atomics.wait(new Int32Array(new SharedArrayBuffer(4)), 0, 0, ms)
+export const pause = (ms: number) =>
+	Atomics.wait(new Int32Array(new SharedArrayBuffer(4)), 0, 0, ms)
 
 // Renames temp onto path. A busy rename is retried, five attempts 200 ms apart; one that keeps
 // failing, or fails for another reason, throws its error with the temporary file kept. The lock,
