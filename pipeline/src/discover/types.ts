@@ -50,6 +50,10 @@ export const KommuneDiscovery = z.strictObject({
 	switchboard: z
 		.strictObject({ phone: NonBlank, orgNumber: z.string().regex(/^\d{9}$/) })
 		.optional(),
+	// The kommune's own departments in Brreg (kommuneDepartments): a unit under one of them is the
+	// kommune's, so it may get the switchboard. Optional, so an older discovery file still parses;
+	// without it only a unit directly under the kommune's record gets it.
+	departments: z.array(z.string().regex(/^\d{9}$/)).optional(),
 	brregComplete: z.boolean(),
 	allSitemapUrls: z.array(z.string()),
 	units: z.array(DiscoveredUnit),

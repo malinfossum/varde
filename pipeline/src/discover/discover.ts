@@ -4,6 +4,8 @@ import type { Get } from "../net/crawler.ts"
 import type { Robots } from "../net/robots.ts"
 import {
 	type BrregUnit,
+	departmentsQuery,
+	kommuneDepartments,
 	kommuneSites,
 	kommuneSitesQuery,
 	kommuneSwitchboards,
@@ -98,6 +100,12 @@ async function discoverKommune(
 		readBrreg(o.get, "enheter", unitsQuery("enheter", kommune.code, ORGANISATION_CODES)),
 		...NAMED_UNITS.map((name) => readBrreg(o.get, "underenheter", namedQuery(kommune.code, name))),
 	])
+	// The kommune's departments are read only to tell its own units from the rest: they never
+	// become units or pages of their own.
+	const departments =
+		board === undefined
+			? undefined
+			: await readBrreg(o.get, "enheter", departmentsQuery(kommune.code))
 	const units = sortUnits(reads.flatMap((r) => r.units))
 	for (const u of units) if (u.website !== undefined) addProvider(o.allowList, u.website)
 	const host = site === undefined ? undefined : httpsHost(site)
@@ -128,7 +136,7 @@ async function discoverKommune(
 		kommune: kommune.code,
 		name: kommune.name,
 		discoveredAt: o.now(),
-		brregComplete: reads.every((r) => r.complete),
+		brregComplete: reads.every((r) => r.complete) && departments?.complete !== false,
 		allSitemapUrls: sitemaps.urls.map((u) => u.loc),
 		units,
 		pages,
@@ -144,6 +152,8 @@ async function discoverKommune(
 		}
 	}
 	if (board !== undefined) discovery.switchboard = board
+	if (board !== undefined && departments !== undefined)
+		discovery.departments = kommuneDepartments(board.orgNumber, departments.units)
 	return discovery
 }
 

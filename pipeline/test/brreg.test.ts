@@ -2,6 +2,8 @@ import { readFileSync } from "node:fs"
 import { describe, expect, it } from "vitest"
 import {
 	brregRecordUrl,
+	departmentsQuery,
+	kommuneDepartments,
 	kommuneSites,
 	kommuneSitesQuery,
 	kommuneSwitchboards,
@@ -98,6 +100,9 @@ describe("Brreg queries", () => {
 		expect(unitsQuery("underenheter", "3405", ["88.995", "86.942"])(2)).toBe(
 			"https://data.brreg.no/enhetsregisteret/api/underenheter?kommunenummer=3405&naeringskode=88.995,86.942&size=100&page=2"
 		)
+		expect(departmentsQuery("3405")(1)).toBe(
+			"https://data.brreg.no/enhetsregisteret/api/enheter?organisasjonsform=ORGL&kommunenummer=3405&size=100&page=1"
+		)
 		expect(namedQuery("3405", "legevakt")(0)).toBe(
 			"https://data.brreg.no/enhetsregisteret/api/underenheter?kommunenummer=3405&navn=legevakt&size=100&page=0"
 		)
@@ -170,6 +175,27 @@ describe("the kommune switchboard", () => {
 	it("still reads no telefon for any other unit", () => {
 		const page = parseBrregPage(fixture("units.json"), "underenheter")
 		expect(page?.units.every((u) => u.switchboard === undefined)).toBe(true)
+	})
+
+	it("lists the kommune's departments: every ORGL whose parents lead to the kommune", () => {
+		const orgl = (orgNumber: string, parent?: string) => ({
+			orgNumber,
+			name: `AVDELING ${orgNumber}`,
+			orgForm: "ORGL",
+			register: "enheter" as const,
+			...(parent === undefined ? {} : { parent }),
+		})
+		const units = [
+			orgl("999999973", "999999972"), // two levels down
+			orgl("999999972", "999999981"),
+			orgl("999999971", "999999981"),
+			orgl("999999974", "999999960"), // under the state, not the kommune
+			orgl("999999975"), // under no one
+			orgl("999999976", "999999977"), // a loop
+			orgl("999999977", "999999976"),
+			{ ...orgl("999999978", "999999981"), orgForm: "BEDR" }, // not a department
+		]
+		expect(kommuneDepartments("999999981", units)).toEqual(["999999971", "999999972", "999999973"])
 	})
 
 	it("points a record at Brreg's own API", () => {

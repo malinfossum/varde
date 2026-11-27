@@ -119,6 +119,12 @@ export function parseBrregPage(
 export const kommuneSitesQuery = (page: number) =>
 	`${BRREG_API}/enheter?organisasjonsform=KOMM&size=${SIZE}&page=${page}`
 
+// The kommune's departments (organisasjonsledd), which Brreg files between the kommune and many of
+// its units. Read by the department's own address, so one the kommune registers elsewhere is
+// missed and its units get no switchboard: the safe side.
+export const departmentsQuery = (kommune: string) => (page: number) =>
+	`${BRREG_API}/enheter?organisasjonsform=ORGL&kommunenummer=${kommune}&size=${SIZE}&page=${page}`
+
 export const unitsQuery =
 	(register: BrregRegister, kommune: string, codes: readonly string[]) => (page: number) =>
 		`${BRREG_API}/${register}?kommunenummer=${kommune}&naeringskode=${codes.join(",")}&size=${SIZE}&page=${page}`
@@ -169,6 +175,25 @@ export function kommuneSwitchboards(
 		}
 	}
 	return boards
+}
+
+// The kommune's own departments: every ORGL whose parents lead up to the kommune's KOMM record,
+// sorted. A chain that ends anywhere else (the state, no parent, a loop) is not the kommune's.
+export function kommuneDepartments(kommuneOrg: string, units: readonly BrregUnit[]): string[] {
+	const parentOf = new Map<string, string>()
+	for (const u of units)
+		if (u.orgForm === "ORGL" && u.parent !== undefined) parentOf.set(u.orgNumber, u.parent)
+	const own = new Set<string>()
+	for (const org of parentOf.keys()) {
+		const chain = new Set<string>()
+		let at: string | undefined = org
+		while (at !== undefined && at !== kommuneOrg && !own.has(at) && !chain.has(at)) {
+			chain.add(at)
+			at = parentOf.get(at)
+		}
+		if (at === kommuneOrg || (at !== undefined && own.has(at))) for (const c of chain) own.add(c)
+	}
+	return [...own].sort()
 }
 
 export const brregRecordUrl = (register: BrregRegister, orgNumber: string) =>

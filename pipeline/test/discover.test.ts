@@ -8,7 +8,12 @@ import { readDiscovery, writeDiscovery } from "../src/discover/files.ts"
 import type { DiscoverReport } from "../src/discover/types.ts"
 import { AllowList } from "../src/net/allowList.ts"
 import { Crawler } from "../src/net/crawler.ts"
-import { kommuneSitesQuery, namedQuery, unitsQuery } from "../src/registers/brreg.ts"
+import {
+	departmentsQuery,
+	kommuneSitesQuery,
+	namedQuery,
+	unitsQuery,
+} from "../src/registers/brreg.ts"
 import { changesQuery, codesAtQuery } from "../src/registers/klass.ts"
 import { NAV_SITEMAP } from "../src/registers/nav.ts"
 import { NAMED_UNITS, ORGANISATION_CODES, UNIT_CODES } from "../src/registers/sn2025.ts"
@@ -39,6 +44,19 @@ function web(): Record<string, Route> {
 		[kommuneSitesQuery(0)]: json(fixture("brreg/komm.json")),
 		[unitsQuery("underenheter", "3405", UNIT_CODES)(0)]: json(fixture("brreg/units.json")),
 		[unitsQuery("enheter", "3405", ORGANISATION_CODES)(0)]: EMPTY,
+		[departmentsQuery("3405")(0)]: json({
+			_embedded: {
+				enheter: [
+					{
+						organisasjonsnummer: "999999972",
+						navn: "EKSEMPEL KOMMUNE HELSE OG OMSORG",
+						organisasjonsform: { kode: "ORGL" },
+						overordnetEnhet: "999999981",
+					},
+				],
+			},
+			page: { totalPages: 1 },
+		}),
 		...Object.fromEntries(NAMED_UNITS.map((n) => [namedQuery("3405", n)(0), EMPTY])),
 		[wpQuery("dinutvei", 1)]: json(
 			[
@@ -111,6 +129,7 @@ describe("discover", () => {
 		expect(k).toMatchObject({ kommune: "3405", name: "Lillehammer", brregComplete: true })
 		expect(k?.units.map((u) => u.orgNumber)).toEqual(["999999991"])
 		expect(k?.switchboard).toEqual({ phone: "62 00 00 00", orgNumber: "999999981" })
+		expect(k?.departments).toEqual(["999999972"])
 		expect(JSON.stringify(k?.units)).not.toContain("switchboard")
 		expect(k?.pages).toEqual([
 			{ url: `${L}/helse/helsestasjonen/`, from: "sitemap", lastmod: "2026-11-02" },

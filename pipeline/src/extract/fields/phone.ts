@@ -296,8 +296,9 @@ export function phoneCandidates(
 
 const NAV_PHONE_HEADING: ReadonlySet<string> = new Set(["telefonnummeret til nav er"])
 // "Telefontid hverdager kl. 9–15. Nav kontaktsenter kan hjelpe deg": the hours end at the first
-// full stop after a digit, so the stop in "kl." stays inside them.
-const NAV_PHONE_TIME = /^telefontid\s+(.*?\d)\.(?:\s|$)/iu
+// full stop after a digit, so the stop in "kl." stays inside them, or at the end of the line. A
+// colon may follow "Telefontid".
+const NAV_PHONE_TIME = /^telefontid:?\s+(.*?\d)(?:\.(?:\s|$)|$)/iu
 
 // Nav's phone box on an office page: the heading "Telefonnummeret til Nav er", the number alone
 // on the next line, then its "Telefontid" line. Nav's contact centre answers for every office
