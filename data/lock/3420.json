@@ -1,12 +1,12 @@
 {
 	"kommune": "3420",
 	"inputs": {
-		"extraction": "sha256:34ec3a208941a96d87f4d1d4c6e9ddd1fed468808c51874e6f221df6eb3ad652",
+		"extraction": "sha256:eec6926dbbf3d4621c00dfa2d5a1645cb626aa4babea60b472d8da0a8d984c1e",
 		"discover": "sha256:ee7ba784fa2e81e91f3b6fa4b4e677bde356b285e0c22c2cc240404d922db45d",
-		"national": "sha256:b1bcb011b48ab138a21e5201d5ec2438a79e8ee9386ece7cd4a52e5fba3e5a5c",
+		"national": "sha256:ec61647f5eacdbebf2f24cb693ce86701b59481a9675c3a07695779d89bb141e",
 		"curated": "sha256:3de87bc1d6e516f02ed8d3794500da1ada7ac33a082f78ee98cf23cc4de0cda9",
 		"nklm": "2026-01-01",
-		"rules": 18
+		"rules": 19
 	},
 	"units": [
 		{
@@ -22,45 +22,6 @@
 				}
 			],
 			"fields": {
-				"phone": {
-					"status": "accepted",
-					"value": "62 43 30 00",
-					"role": "Sentralbord",
-					"origin": "register",
-					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/952857991",
-					"evidence": {
-						"kind": "register",
-						"register": "brreg",
-						"recordId": "952857991"
-					},
-					"fetchedAt": "2026-11-18T13:16:47Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true,
-							"reason": "register brreg (nlod)"
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "register brreg"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
 				"address": {
 					"status": "accepted",
 					"value": "Nordstadvegen 73, 2412 SØRSKOGBYGDA",
@@ -73,7 +34,7 @@
 						"recordId": "912429261"
 					},
 					"fetchedAt": "2026-11-18T13:16:47Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
+					"verifiedAt": "2026-11-26T14:23:32Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -104,7 +65,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://lfn.no/",
 					"fetchedAt": "2026-11-18T13:16:47Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
+					"verifiedAt": "2026-11-26T14:23:32Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -145,7 +106,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:16:47Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
+					"verifiedAt": "2026-11-26T14:23:32Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -192,45 +153,6 @@
 				}
 			],
 			"fields": {
-				"phone": {
-					"status": "accepted",
-					"value": "62 43 30 00",
-					"role": "Sentralbord",
-					"origin": "register",
-					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/952857991",
-					"evidence": {
-						"kind": "register",
-						"register": "brreg",
-						"recordId": "952857991"
-					},
-					"fetchedAt": "2026-11-18T13:06:43Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true,
-							"reason": "register brreg (nlod)"
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "register brreg"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
 				"website": {
 					"status": "accepted",
 					"value": "https://www.momentum.nu/",
@@ -243,7 +165,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:06:43Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
+					"verifiedAt": "2026-11-26T14:23:32Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -281,7 +203,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:06:43Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
+					"verifiedAt": "2026-11-26T14:23:32Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -328,45 +250,6 @@
 				}
 			],
 			"fields": {
-				"phone": {
-					"status": "accepted",
-					"value": "62 43 30 00",
-					"role": "Sentralbord",
-					"origin": "register",
-					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/952857991",
-					"evidence": {
-						"kind": "register",
-						"register": "brreg",
-						"recordId": "952857991"
-					},
-					"fetchedAt": "2026-11-18T13:35:29Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true,
-							"reason": "register brreg (nlod)"
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "register brreg"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
 				"website": {
 					"status": "accepted",
 					"value": "https://www.ulo.no/",
@@ -379,7 +262,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:35:29Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
+					"verifiedAt": "2026-11-26T14:23:32Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -426,45 +309,6 @@
 				}
 			],
 			"fields": {
-				"phone": {
-					"status": "accepted",
-					"value": "62 43 30 00",
-					"role": "Sentralbord",
-					"origin": "register",
-					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/952857991",
-					"evidence": {
-						"kind": "register",
-						"register": "brreg",
-						"recordId": "952857991"
-					},
-					"fetchedAt": "2026-11-18T13:23:06Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true,
-							"reason": "register brreg (nlod)"
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "register brreg"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
 				"address": {
 					"status": "accepted",
 					"value": "Grindalsvegen 14, 2406 ELVERUM",
@@ -477,7 +321,7 @@
 						"recordId": "917056986"
 					},
 					"fetchedAt": "2026-11-18T13:23:06Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
+					"verifiedAt": "2026-11-26T14:23:32Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -516,7 +360,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:23:06Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
+					"verifiedAt": "2026-11-26T14:23:32Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -575,7 +419,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:36:00Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
+					"verifiedAt": "2026-11-26T14:23:32Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -584,45 +428,6 @@
 						{
 							"gate": "grounding",
 							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"phone": {
-					"status": "accepted",
-					"value": "62 43 30 00",
-					"role": "Sentralbord",
-					"origin": "register",
-					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/952857991",
-					"evidence": {
-						"kind": "register",
-						"register": "brreg",
-						"recordId": "952857991"
-					},
-					"fetchedAt": "2026-11-18T13:36:00Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true,
-							"reason": "register brreg (nlod)"
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "register brreg"
 						},
 						{
 							"gate": "validity",
@@ -651,7 +456,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:36:00Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
+					"verifiedAt": "2026-11-26T14:23:32Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -710,7 +515,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:18:05Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
+					"verifiedAt": "2026-11-26T14:23:32Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -719,45 +524,6 @@
 						{
 							"gate": "grounding",
 							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"phone": {
-					"status": "accepted",
-					"value": "62 43 30 00",
-					"role": "Sentralbord",
-					"origin": "register",
-					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/952857991",
-					"evidence": {
-						"kind": "register",
-						"register": "brreg",
-						"recordId": "952857991"
-					},
-					"fetchedAt": "2026-11-18T13:18:05Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true,
-							"reason": "register brreg (nlod)"
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "register brreg"
 						},
 						{
 							"gate": "validity",
@@ -786,7 +552,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:18:05Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
+					"verifiedAt": "2026-11-26T14:23:32Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -833,45 +599,6 @@
 				}
 			],
 			"fields": {
-				"phone": {
-					"status": "accepted",
-					"value": "62 43 30 00",
-					"role": "Sentralbord",
-					"origin": "register",
-					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/952857991",
-					"evidence": {
-						"kind": "register",
-						"register": "brreg",
-						"recordId": "952857991"
-					},
-					"fetchedAt": "2026-11-18T13:34:21Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true,
-							"reason": "register brreg (nlod)"
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "register brreg"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
 				"address": {
 					"status": "accepted",
 					"value": "Trysilvegen 99A, 2413 ELVERUM",
@@ -884,7 +611,7 @@
 						"recordId": "930698385"
 					},
 					"fetchedAt": "2026-11-18T13:34:21Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
+					"verifiedAt": "2026-11-26T14:23:32Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -923,7 +650,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:34:21Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
+					"verifiedAt": "2026-11-26T14:23:32Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -969,45 +696,6 @@
 				}
 			],
 			"fields": {
-				"phone": {
-					"status": "accepted",
-					"value": "62 43 30 00",
-					"role": "Sentralbord",
-					"origin": "register",
-					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/952857991",
-					"evidence": {
-						"kind": "register",
-						"register": "brreg",
-						"recordId": "952857991"
-					},
-					"fetchedAt": "2026-11-18T13:34:34Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true,
-							"reason": "register brreg (nlod)"
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "register brreg"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
 				"address": {
 					"status": "accepted",
 					"value": "Elvarheimgata 10C, 2408 ELVERUM",
@@ -1020,7 +708,7 @@
 						"recordId": "936316042"
 					},
 					"fetchedAt": "2026-11-18T13:34:34Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
+					"verifiedAt": "2026-11-26T14:23:32Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1059,7 +747,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:34:34Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
+					"verifiedAt": "2026-11-26T14:23:32Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1101,7 +789,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:34:34Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
+					"verifiedAt": "2026-11-26T14:23:32Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1149,45 +837,6 @@
 				}
 			],
 			"fields": {
-				"phone": {
-					"status": "accepted",
-					"value": "62 43 30 00",
-					"role": "Sentralbord",
-					"origin": "register",
-					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/952857991",
-					"evidence": {
-						"kind": "register",
-						"register": "brreg",
-						"recordId": "952857991"
-					},
-					"fetchedAt": "2026-11-18T13:34:48Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true,
-							"reason": "register brreg (nlod)"
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "register brreg"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
 				"address": {
 					"status": "accepted",
 					"value": "Sven Morens veg 7, 2408 ELVERUM",
@@ -1200,7 +849,7 @@
 						"recordId": "972572772"
 					},
 					"fetchedAt": "2026-11-18T13:34:48Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
+					"verifiedAt": "2026-11-26T14:23:32Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1239,7 +888,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:34:48Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
+					"verifiedAt": "2026-11-26T14:23:32Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1286,45 +935,6 @@
 				}
 			],
 			"fields": {
-				"phone": {
-					"status": "accepted",
-					"value": "62 43 30 00",
-					"role": "Sentralbord",
-					"origin": "register",
-					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/952857991",
-					"evidence": {
-						"kind": "register",
-						"register": "brreg",
-						"recordId": "952857991"
-					},
-					"fetchedAt": "2026-11-18T13:06:49Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true,
-							"reason": "register brreg (nlod)"
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "register brreg"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
 				"website": {
 					"status": "accepted",
 					"value": "https://www.naaf.no/",
@@ -1337,7 +947,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:06:49Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
+					"verifiedAt": "2026-11-26T14:23:32Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1384,45 +994,6 @@
 				}
 			],
 			"fields": {
-				"phone": {
-					"status": "accepted",
-					"value": "62 43 30 00",
-					"role": "Sentralbord",
-					"origin": "register",
-					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/952857991",
-					"evidence": {
-						"kind": "register",
-						"register": "brreg",
-						"recordId": "952857991"
-					},
-					"fetchedAt": "2026-11-18T13:06:49Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true,
-							"reason": "register brreg (nlod)"
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "register brreg"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
 				"website": {
 					"status": "accepted",
 					"value": "https://www.naaf.no/",
@@ -1435,7 +1006,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:06:49Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
+					"verifiedAt": "2026-11-26T14:23:32Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1482,45 +1053,6 @@
 				}
 			],
 			"fields": {
-				"phone": {
-					"status": "accepted",
-					"value": "62 43 30 00",
-					"role": "Sentralbord",
-					"origin": "register",
-					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/952857991",
-					"evidence": {
-						"kind": "register",
-						"register": "brreg",
-						"recordId": "952857991"
-					},
-					"fetchedAt": "2026-11-18T13:34:27Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true,
-							"reason": "register brreg (nlod)"
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "register brreg"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
 				"website": {
 					"status": "accepted",
 					"value": "https://www.birgittalosjen.no/",
@@ -1533,7 +1065,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:34:27Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
+					"verifiedAt": "2026-11-26T14:23:32Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1596,7 +1128,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:21:49Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
+					"verifiedAt": "2026-11-26T14:23:32Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1623,27 +1155,63 @@
 				},
 				"phone": {
 					"status": "accepted",
-					"value": "62 43 30 00",
-					"role": "Sentralbord",
-					"origin": "register",
-					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/952857991",
+					"value": "55 55 33 33",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.nav.no/kontor/nav-elverum",
 					"evidence": {
-						"kind": "register",
-						"register": "brreg",
-						"recordId": "952857991"
+						"kind": "quote",
+						"quotes": [
+							"Telefonnummeret til [navn] er",
+							"55 55 33 33"
+						]
 					},
 					"fetchedAt": "2026-11-18T13:21:49Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
+					"verifiedAt": "2026-11-26T14:23:32Z",
 					"gates": [
 						{
 							"gate": "source",
-							"pass": true,
-							"reason": "register brreg (nlod)"
+							"pass": true
 						},
 						{
 							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
 							"pass": true,
-							"reason": "register brreg"
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phoneHours": {
+					"status": "accepted",
+					"value": "hverdager kl. 09:00–15:00",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.nav.no/kontor/nav-elverum",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Telefontid hverdager kl. 9–15. [navn] kontaktsenter kan hjelpe deg, eller sette deg i kontakt med [navn] ditt."
+						]
+					},
+					"fetchedAt": "2026-11-18T13:21:49Z",
+					"verifiedAt": "2026-11-26T14:23:32Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
 						},
 						{
 							"gate": "validity",
@@ -1672,7 +1240,7 @@
 						"recordId": "0427"
 					},
 					"fetchedAt": "2026-11-18T13:21:49Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
+					"verifiedAt": "2026-11-26T14:23:32Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1711,7 +1279,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:21:49Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
+					"verifiedAt": "2026-11-26T14:23:32Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1748,7 +1316,7 @@
 						"recordId": "0427"
 					},
 					"fetchedAt": "2026-11-18T13:21:49Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
+					"verifiedAt": "2026-11-26T14:23:32Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1788,7 +1356,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:21:49Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
+					"verifiedAt": "2026-11-26T14:23:32Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1835,45 +1403,6 @@
 				}
 			],
 			"fields": {
-				"phone": {
-					"status": "accepted",
-					"value": "62 43 30 00",
-					"role": "Sentralbord",
-					"origin": "register",
-					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/952857991",
-					"evidence": {
-						"kind": "register",
-						"register": "brreg",
-						"recordId": "952857991"
-					},
-					"fetchedAt": "2026-11-18T13:34:45Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true,
-							"reason": "register brreg (nlod)"
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "register brreg"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
 				"address": {
 					"status": "accepted",
 					"value": "Prost Erichsens veg 10A, 2407 ELVERUM",
@@ -1886,7 +1415,7 @@
 						"recordId": "993782548"
 					},
 					"fetchedAt": "2026-11-18T13:34:45Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
+					"verifiedAt": "2026-11-26T14:23:32Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1917,7 +1446,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.eurasierklubben.no/",
 					"fetchedAt": "2026-11-18T13:34:45Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
+					"verifiedAt": "2026-11-26T14:23:32Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1957,7 +1486,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:34:45Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
+					"verifiedAt": "2026-11-26T14:23:32Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2000,7 +1529,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:34:45Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
+					"verifiedAt": "2026-11-26T14:23:32Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2049,45 +1578,6 @@
 				}
 			],
 			"fields": {
-				"phone": {
-					"status": "accepted",
-					"value": "62 43 30 00",
-					"role": "Sentralbord",
-					"origin": "register",
-					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/952857991",
-					"evidence": {
-						"kind": "register",
-						"register": "brreg",
-						"recordId": "952857991"
-					},
-					"fetchedAt": "2026-11-18T13:34:26Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true,
-							"reason": "register brreg (nlod)"
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "register brreg"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
 				"address": {
 					"status": "accepted",
 					"value": "Bjørkelivegen 7, 2409 ELVERUM",
@@ -2100,7 +1590,7 @@
 						"recordId": "995828308"
 					},
 					"fetchedAt": "2026-11-18T13:34:26Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
+					"verifiedAt": "2026-11-26T14:23:32Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2139,7 +1629,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:34:26Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
+					"verifiedAt": "2026-11-26T14:23:32Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2176,7 +1666,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:34:26Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
+					"verifiedAt": "2026-11-26T14:23:32Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2235,7 +1725,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:34:35Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
+					"verifiedAt": "2026-11-26T14:23:32Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2244,45 +1734,6 @@
 						{
 							"gate": "grounding",
 							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"phone": {
-					"status": "accepted",
-					"value": "62 43 30 00",
-					"role": "Sentralbord",
-					"origin": "register",
-					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/952857991",
-					"evidence": {
-						"kind": "register",
-						"register": "brreg",
-						"recordId": "952857991"
-					},
-					"fetchedAt": "2026-11-18T13:34:35Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true,
-							"reason": "register brreg (nlod)"
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "register brreg"
 						},
 						{
 							"gate": "validity",
@@ -2311,7 +1762,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:34:35Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
+					"verifiedAt": "2026-11-26T14:23:32Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2370,7 +1821,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:10:32Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
+					"verifiedAt": "2026-11-26T14:23:32Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2379,45 +1830,6 @@
 						{
 							"gate": "grounding",
 							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"phone": {
-					"status": "accepted",
-					"value": "62 43 30 00",
-					"role": "Sentralbord",
-					"origin": "register",
-					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/952857991",
-					"evidence": {
-						"kind": "register",
-						"register": "brreg",
-						"recordId": "952857991"
-					},
-					"fetchedAt": "2026-11-18T13:10:32Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true,
-							"reason": "register brreg (nlod)"
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "register brreg"
 						},
 						{
 							"gate": "validity",
@@ -2438,7 +1850,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.brystkreftforeningen.no/innlandet/elverum/",
 					"fetchedAt": "2026-11-18T13:10:32Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
+					"verifiedAt": "2026-11-26T14:23:32Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2478,7 +1890,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:10:32Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
+					"verifiedAt": "2026-11-26T14:23:32Z",
 					"gates": [
 						{
 							"gate": "source",

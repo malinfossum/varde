@@ -1,12 +1,12 @@
 {
 	"kommune": "3422",
 	"inputs": {
-		"extraction": "sha256:8a09b55170069bc53491b4f0b86b9d382a37fb38f36a096ec434788fc4db451a",
+		"extraction": "sha256:bddcc77c66553f9a8365e00b7f973215639d442973fd96f960fef2ab3eba79b9",
 		"discover": "sha256:792bf6ae098d7dd22eff79f24851f3e4817d8f9226bfa09986f77ffb60ca411a",
-		"national": "sha256:b1bcb011b48ab138a21e5201d5ec2438a79e8ee9386ece7cd4a52e5fba3e5a5c",
+		"national": "sha256:ec61647f5eacdbebf2f24cb693ce86701b59481a9675c3a07695779d89bb141e",
 		"curated": "sha256:936a08fcd32f549f245c28ab7cb9051823444b1443c6a972cb2b2831efaac505",
 		"nklm": "2026-01-01",
-		"rules": 18
+		"rules": 19
 	},
 	"units": [
 		{
@@ -22,45 +22,6 @@
 				}
 			],
 			"fields": {
-				"phone": {
-					"status": "accepted",
-					"value": "62 43 40 00",
-					"role": "Sentralbord",
-					"origin": "register",
-					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/940152496",
-					"evidence": {
-						"kind": "register",
-						"register": "brreg",
-						"recordId": "940152496"
-					},
-					"fetchedAt": "2026-11-18T13:36:32Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true,
-							"reason": "register brreg (nlod)"
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "register brreg"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
 				"website": {
 					"status": "accepted",
 					"value": "https://www.gunners.no/",
@@ -73,7 +34,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:36:32Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
+					"verifiedAt": "2026-11-26T14:23:32Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -136,7 +97,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:18:51Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
+					"verifiedAt": "2026-11-26T14:23:32Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -163,27 +124,63 @@
 				},
 				"phone": {
 					"status": "accepted",
-					"value": "62 43 40 00",
-					"role": "Sentralbord",
-					"origin": "register",
-					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/940152496",
+					"value": "55 55 33 33",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.nav.no/kontor/nav-amot",
 					"evidence": {
-						"kind": "register",
-						"register": "brreg",
-						"recordId": "940152496"
+						"kind": "quote",
+						"quotes": [
+							"Telefonnummeret til [navn] er",
+							"55 55 33 33"
+						]
 					},
 					"fetchedAt": "2026-11-18T13:18:51Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
+					"verifiedAt": "2026-11-26T14:23:32Z",
 					"gates": [
 						{
 							"gate": "source",
-							"pass": true,
-							"reason": "register brreg (nlod)"
+							"pass": true
 						},
 						{
 							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
 							"pass": true,
-							"reason": "register brreg"
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phoneHours": {
+					"status": "accepted",
+					"value": "hverdager kl. 09:00–15:00",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.nav.no/kontor/nav-amot",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Telefontid hverdager kl. 9–15. [navn] kontaktsenter kan hjelpe deg, eller sette deg i kontakt med [navn] ditt."
+						]
+					},
+					"fetchedAt": "2026-11-18T13:18:51Z",
+					"verifiedAt": "2026-11-26T14:23:32Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
 						},
 						{
 							"gate": "validity",
@@ -212,7 +209,7 @@
 						"recordId": "0429"
 					},
 					"fetchedAt": "2026-11-18T13:18:51Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
+					"verifiedAt": "2026-11-26T14:23:32Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -253,7 +250,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:18:51Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
+					"verifiedAt": "2026-11-26T14:23:32Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -291,7 +288,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:18:51Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
+					"verifiedAt": "2026-11-26T14:23:32Z",
 					"gates": [
 						{
 							"gate": "source",

@@ -1,12 +1,12 @@
 {
 	"kommune": "3407",
 	"inputs": {
-		"extraction": "sha256:8e3628c53bca3ce2db441ab05c387d9dc06edfc5310fb1f8c95fe21eed8e8150",
+		"extraction": "sha256:f82dd42acb64dcff222c02b3c277f1a3868783e87957c7f992211cc008f16ec9",
 		"discover": "sha256:8c5309b34103aacb6da99d8adfc2e48e35d697f25cb7e6fbeb2a4fdc7461936a",
-		"national": "sha256:b1bcb011b48ab138a21e5201d5ec2438a79e8ee9386ece7cd4a52e5fba3e5a5c",
+		"national": "sha256:ec61647f5eacdbebf2f24cb693ce86701b59481a9675c3a07695779d89bb141e",
 		"curated": "sha256:b41a2e7daa943d788b70e6d1e5dbfeddc3863666d96ce723045cdaf8b776155a",
 		"nklm": "2026-01-01",
-		"rules": 18
+		"rules": 19
 	},
 	"units": [
 		{
@@ -30,7 +30,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:32:40Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
+					"verifiedAt": "2026-11-26T14:23:32Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -67,7 +67,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:32:40Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
+					"verifiedAt": "2026-11-26T14:23:32Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -107,7 +107,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:32:40Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
+					"verifiedAt": "2026-11-26T14:23:32Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -136,7 +136,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.gjovik.kommune.no/tjenester/barn-ungdom-og-familie/helsestasjonen/helsestasjon-for-ungdom/",
 					"fetchedAt": "2026-11-18T13:32:40Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
+					"verifiedAt": "2026-11-26T14:23:32Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -176,7 +176,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:32:40Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
+					"verifiedAt": "2026-11-26T14:23:32Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -215,7 +215,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:32:40Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
+					"verifiedAt": "2026-11-26T14:23:32Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -274,7 +274,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:30:52Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
+					"verifiedAt": "2026-11-26T14:23:32Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -311,7 +311,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:30:52Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
+					"verifiedAt": "2026-11-26T14:23:32Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -349,7 +349,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:30:52Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
+					"verifiedAt": "2026-11-26T14:23:32Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -378,7 +378,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.gjovik.kommune.no/tjenester/barn-ungdom-og-familie/barn-og-unge-med-ekstra-behov/logopedtjenesten/",
 					"fetchedAt": "2026-11-18T13:30:52Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
+					"verifiedAt": "2026-11-26T14:23:32Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -418,7 +418,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:30:52Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
+					"verifiedAt": "2026-11-26T14:23:32Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -458,7 +458,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:30:52Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
+					"verifiedAt": "2026-11-26T14:23:32Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -513,7 +513,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:31:08Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
+					"verifiedAt": "2026-11-26T14:23:32Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -550,7 +550,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:31:08Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
+					"verifiedAt": "2026-11-26T14:23:32Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -588,7 +588,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:31:08Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
+					"verifiedAt": "2026-11-26T14:23:32Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -617,7 +617,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.gjovik.kommune.no/tjenester/barn-ungdom-og-familie/barn-og-unge-med-ekstra-behov/spesialundervisning-og-ppt/",
 					"fetchedAt": "2026-11-18T13:31:08Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
+					"verifiedAt": "2026-11-26T14:23:32Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -657,7 +657,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:31:08Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
+					"verifiedAt": "2026-11-26T14:23:32Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -696,7 +696,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:31:08Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
+					"verifiedAt": "2026-11-26T14:23:32Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -743,45 +743,6 @@
 				}
 			],
 			"fields": {
-				"phone": {
-					"status": "accepted",
-					"value": "61 18 95 00",
-					"role": "Sentralbord",
-					"origin": "register",
-					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/940155223",
-					"evidence": {
-						"kind": "register",
-						"register": "brreg",
-						"recordId": "940155223"
-					},
-					"fetchedAt": "2026-11-18T13:30:08Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true,
-							"reason": "register brreg (nlod)"
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "register brreg"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
 				"address": {
 					"status": "review",
 					"value": "NTNU i Gjøvik",
@@ -793,7 +754,7 @@
 						"recordId": "811940372"
 					},
 					"fetchedAt": "2026-11-18T13:30:08Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
+					"verifiedAt": "2026-11-26T14:23:32Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -835,7 +796,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:30:08Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
+					"verifiedAt": "2026-11-26T14:23:32Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -894,7 +855,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:08:24Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
+					"verifiedAt": "2026-11-26T14:23:32Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -903,45 +864,6 @@
 						{
 							"gate": "grounding",
 							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"phone": {
-					"status": "accepted",
-					"value": "61 18 95 00",
-					"role": "Sentralbord",
-					"origin": "register",
-					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/940155223",
-					"evidence": {
-						"kind": "register",
-						"register": "brreg",
-						"recordId": "940155223"
-					},
-					"fetchedAt": "2026-11-18T13:08:24Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true,
-							"reason": "register brreg (nlod)"
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "register brreg"
 						},
 						{
 							"gate": "validity",
@@ -970,7 +892,7 @@
 						"recordId": "825736662"
 					},
 					"fetchedAt": "2026-11-18T13:08:24Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
+					"verifiedAt": "2026-11-26T14:23:32Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1001,7 +923,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://parkinson.no/fylkes-og-lokalforeninger/innlandet-parkinsonforening/",
 					"fetchedAt": "2026-11-18T13:08:24Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
+					"verifiedAt": "2026-11-26T14:23:32Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1041,7 +963,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:08:24Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
+					"verifiedAt": "2026-11-26T14:23:32Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1088,45 +1010,6 @@
 				}
 			],
 			"fields": {
-				"phone": {
-					"status": "accepted",
-					"value": "61 18 95 00",
-					"role": "Sentralbord",
-					"origin": "register",
-					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/940155223",
-					"evidence": {
-						"kind": "register",
-						"register": "brreg",
-						"recordId": "940155223"
-					},
-					"fetchedAt": "2026-11-18T13:30:39Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true,
-							"reason": "register brreg (nlod)"
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "register brreg"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
 				"address": {
 					"status": "accepted",
 					"value": "Øverbygdsvegen 1037, 2836 BIRI",
@@ -1139,7 +1022,7 @@
 						"recordId": "899219872"
 					},
 					"fetchedAt": "2026-11-18T13:30:39Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
+					"verifiedAt": "2026-11-26T14:23:32Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1178,7 +1061,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:30:39Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
+					"verifiedAt": "2026-11-26T14:23:32Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1236,7 +1119,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:30:19Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
+					"verifiedAt": "2026-11-26T14:23:32Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1278,7 +1161,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:30:19Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
+					"verifiedAt": "2026-11-26T14:23:32Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1310,7 +1193,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.revmatiker.no/barn-og-unge",
 					"fetchedAt": "2026-11-18T13:30:19Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
+					"verifiedAt": "2026-11-26T14:23:32Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1350,7 +1233,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:30:19Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
+					"verifiedAt": "2026-11-26T14:23:32Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1397,45 +1280,6 @@
 				}
 			],
 			"fields": {
-				"phone": {
-					"status": "accepted",
-					"value": "61 18 95 00",
-					"role": "Sentralbord",
-					"origin": "register",
-					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/940155223",
-					"evidence": {
-						"kind": "register",
-						"register": "brreg",
-						"recordId": "940155223"
-					},
-					"fetchedAt": "2026-11-18T13:27:32Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true,
-							"reason": "register brreg (nlod)"
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "register brreg"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
 				"website": {
 					"status": "accepted",
 					"value": "https://vitensenter.no/",
@@ -1448,7 +1292,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:27:32Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
+					"verifiedAt": "2026-11-26T14:23:32Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1486,7 +1330,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:27:32Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
+					"verifiedAt": "2026-11-26T14:23:32Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1535,45 +1379,6 @@
 				}
 			],
 			"fields": {
-				"phone": {
-					"status": "accepted",
-					"value": "61 18 95 00",
-					"role": "Sentralbord",
-					"origin": "register",
-					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/940155223",
-					"evidence": {
-						"kind": "register",
-						"register": "brreg",
-						"recordId": "940155223"
-					},
-					"fetchedAt": "2026-11-18T13:23:44Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true,
-							"reason": "register brreg (nlod)"
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "register brreg"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
 				"website": {
 					"status": "accepted",
 					"value": "https://www.sanitetskvinnene.no/",
@@ -1586,7 +1391,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:23:44Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
+					"verifiedAt": "2026-11-26T14:23:32Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1625,7 +1430,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:23:44Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
+					"verifiedAt": "2026-11-26T14:23:32Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1674,45 +1479,6 @@
 				}
 			],
 			"fields": {
-				"phone": {
-					"status": "accepted",
-					"value": "61 18 95 00",
-					"role": "Sentralbord",
-					"origin": "register",
-					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/940155223",
-					"evidence": {
-						"kind": "register",
-						"register": "brreg",
-						"recordId": "940155223"
-					},
-					"fetchedAt": "2026-11-18T13:23:02Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true,
-							"reason": "register brreg (nlod)"
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "register brreg"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
 				"address": {
 					"status": "accepted",
 					"value": "Heimdals gate 3, 2821 GJØVIK",
@@ -1725,7 +1491,7 @@
 						"recordId": "924470283"
 					},
 					"fetchedAt": "2026-11-18T13:23:02Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
+					"verifiedAt": "2026-11-26T14:23:32Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1764,7 +1530,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:23:02Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
+					"verifiedAt": "2026-11-26T14:23:32Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1823,7 +1589,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:05:31Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
+					"verifiedAt": "2026-11-26T14:23:32Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1832,45 +1598,6 @@
 						{
 							"gate": "grounding",
 							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"phone": {
-					"status": "accepted",
-					"value": "61 18 95 00",
-					"role": "Sentralbord",
-					"origin": "register",
-					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/940155223",
-					"evidence": {
-						"kind": "register",
-						"register": "brreg",
-						"recordId": "940155223"
-					},
-					"fetchedAt": "2026-11-18T13:05:31Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true,
-							"reason": "register brreg (nlod)"
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "register brreg"
 						},
 						{
 							"gate": "validity",
@@ -1891,7 +1618,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://hodepinenorge.no/lokallag-og-nettverk/lokallag/innlandet/",
 					"fetchedAt": "2026-11-18T13:05:31Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
+					"verifiedAt": "2026-11-26T14:23:32Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1931,7 +1658,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:05:31Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
+					"verifiedAt": "2026-11-26T14:23:32Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1978,45 +1705,6 @@
 				}
 			],
 			"fields": {
-				"phone": {
-					"status": "accepted",
-					"value": "61 18 95 00",
-					"role": "Sentralbord",
-					"origin": "register",
-					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/940155223",
-					"evidence": {
-						"kind": "register",
-						"register": "brreg",
-						"recordId": "940155223"
-					},
-					"fetchedAt": "2026-11-18T13:30:19Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true,
-							"reason": "register brreg (nlod)"
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "register brreg"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
 				"address": {
 					"status": "accepted",
 					"value": "Teknologivegen 22, 2815 GJØVIK",
@@ -2029,7 +1717,7 @@
 						"recordId": "936120911"
 					},
 					"fetchedAt": "2026-11-18T13:30:19Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
+					"verifiedAt": "2026-11-26T14:23:32Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2068,7 +1756,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:30:19Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
+					"verifiedAt": "2026-11-26T14:23:32Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2127,7 +1815,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:04:58Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
+					"verifiedAt": "2026-11-26T14:23:32Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2153,45 +1841,6 @@
 					],
 					"reason": "the page is shared by 2 units"
 				},
-				"phone": {
-					"status": "accepted",
-					"value": "61 18 95 00",
-					"role": "Sentralbord",
-					"origin": "register",
-					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/940155223",
-					"evidence": {
-						"kind": "register",
-						"register": "brreg",
-						"recordId": "940155223"
-					},
-					"fetchedAt": "2026-11-18T13:04:58Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true,
-							"reason": "register brreg (nlod)"
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "register brreg"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
 				"address": {
 					"status": "accepted",
 					"value": "Glassverksgata 5, 2815 GJØVIK",
@@ -2204,7 +1853,7 @@
 						"recordId": "971299762"
 					},
 					"fetchedAt": "2026-11-18T13:04:58Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
+					"verifiedAt": "2026-11-26T14:23:32Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2243,7 +1892,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:04:58Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
+					"verifiedAt": "2026-11-26T14:23:32Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2290,45 +1939,6 @@
 				}
 			],
 			"fields": {
-				"phone": {
-					"status": "accepted",
-					"value": "61 18 95 00",
-					"role": "Sentralbord",
-					"origin": "register",
-					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/940155223",
-					"evidence": {
-						"kind": "register",
-						"register": "brreg",
-						"recordId": "940155223"
-					},
-					"fetchedAt": "2026-11-18T13:30:21Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true,
-							"reason": "register brreg (nlod)"
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "register brreg"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
 				"address": {
 					"status": "accepted",
 					"value": "Stenslivegen 50, 2817 GJØVIK",
@@ -2341,7 +1951,7 @@
 						"recordId": "983393829"
 					},
 					"fetchedAt": "2026-11-18T13:30:21Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
+					"verifiedAt": "2026-11-26T14:23:32Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2380,7 +1990,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:30:21Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
+					"verifiedAt": "2026-11-26T14:23:32Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2427,45 +2037,6 @@
 				}
 			],
 			"fields": {
-				"phone": {
-					"status": "accepted",
-					"value": "61 18 95 00",
-					"role": "Sentralbord",
-					"origin": "register",
-					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/940155223",
-					"evidence": {
-						"kind": "register",
-						"register": "brreg",
-						"recordId": "940155223"
-					},
-					"fetchedAt": "2026-11-18T13:19:28Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true,
-							"reason": "register brreg (nlod)"
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "register brreg"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
 				"address": {
 					"status": "accepted",
 					"value": "Glassverksgata 5, 2815 GJØVIK",
@@ -2478,7 +2049,7 @@
 						"recordId": "986888888"
 					},
 					"fetchedAt": "2026-11-18T13:19:28Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
+					"verifiedAt": "2026-11-26T14:23:32Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2509,7 +2080,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://nhf.no/nhf-der-du-bor/nhf-innlandet",
 					"fetchedAt": "2026-11-18T13:19:28Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
+					"verifiedAt": "2026-11-26T14:23:32Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2549,7 +2120,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:19:28Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
+					"verifiedAt": "2026-11-26T14:23:32Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2587,7 +2158,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:19:28Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
+					"verifiedAt": "2026-11-26T14:23:32Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2634,45 +2205,6 @@
 				}
 			],
 			"fields": {
-				"phone": {
-					"status": "accepted",
-					"value": "61 18 95 00",
-					"role": "Sentralbord",
-					"origin": "register",
-					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/940155223",
-					"evidence": {
-						"kind": "register",
-						"register": "brreg",
-						"recordId": "940155223"
-					},
-					"fetchedAt": "2026-11-18T13:30:32Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true,
-							"reason": "register brreg (nlod)"
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "register brreg"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
 				"address": {
 					"status": "review",
 					"value": "Bjørgevegen 219",
@@ -2684,7 +2216,7 @@
 						"recordId": "991659382"
 					},
 					"fetchedAt": "2026-11-18T13:30:32Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
+					"verifiedAt": "2026-11-26T14:23:32Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2726,7 +2258,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:30:32Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
+					"verifiedAt": "2026-11-26T14:23:32Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2784,7 +2316,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:04:58Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
+					"verifiedAt": "2026-11-26T14:23:32Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2810,45 +2342,6 @@
 					],
 					"reason": "the page is shared by 2 units"
 				},
-				"phone": {
-					"status": "accepted",
-					"value": "61 18 95 00",
-					"role": "Sentralbord",
-					"origin": "register",
-					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/940155223",
-					"evidence": {
-						"kind": "register",
-						"register": "brreg",
-						"recordId": "940155223"
-					},
-					"fetchedAt": "2026-11-18T13:04:58Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true,
-							"reason": "register brreg (nlod)"
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "register brreg"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
 				"address": {
 					"status": "accepted",
 					"value": "Glassverksgata 5, 2815 GJØVIK",
@@ -2861,7 +2354,7 @@
 						"recordId": "991934197"
 					},
 					"fetchedAt": "2026-11-18T13:04:58Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
+					"verifiedAt": "2026-11-26T14:23:32Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2900,7 +2393,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:04:58Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
+					"verifiedAt": "2026-11-26T14:23:32Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2947,50 +2440,11 @@
 				}
 			],
 			"fields": {
-				"phone": {
-					"status": "accepted",
-					"value": "61 18 95 00",
-					"role": "Sentralbord",
-					"origin": "register",
-					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/940155223",
-					"evidence": {
-						"kind": "register",
-						"register": "brreg",
-						"recordId": "940155223"
-					},
-					"fetchedAt": "2026-11-18T13:30:09Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true,
-							"reason": "register brreg (nlod)"
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "register brreg"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
 				"address": {
 					"status": "dropped",
 					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/underenheter/992348380",
 					"fetchedAt": "2026-11-18T13:30:09Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
+					"verifiedAt": "2026-11-26T14:23:32Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3032,7 +2486,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:30:09Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
+					"verifiedAt": "2026-11-26T14:23:32Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3062,7 +2516,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://noknorge.no/gjovik",
 					"fetchedAt": "2026-11-18T13:30:09Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
+					"verifiedAt": "2026-11-26T14:23:32Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3111,45 +2565,6 @@
 				}
 			],
 			"fields": {
-				"phone": {
-					"status": "accepted",
-					"value": "61 18 95 00",
-					"role": "Sentralbord",
-					"origin": "register",
-					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/940155223",
-					"evidence": {
-						"kind": "register",
-						"register": "brreg",
-						"recordId": "940155223"
-					},
-					"fetchedAt": "2026-11-18T13:26:19Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true,
-							"reason": "register brreg (nlod)"
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "register brreg"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
 				"address": {
 					"status": "review",
 					"value": "Biri Travbane",
@@ -3161,7 +2576,7 @@
 						"recordId": "992577398"
 					},
 					"fetchedAt": "2026-11-18T13:26:19Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
+					"verifiedAt": "2026-11-26T14:23:32Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3203,7 +2618,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:26:19Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
+					"verifiedAt": "2026-11-26T14:23:32Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3250,45 +2665,6 @@
 				}
 			],
 			"fields": {
-				"phone": {
-					"status": "accepted",
-					"value": "61 18 95 00",
-					"role": "Sentralbord",
-					"origin": "register",
-					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/940155223",
-					"evidence": {
-						"kind": "register",
-						"register": "brreg",
-						"recordId": "940155223"
-					},
-					"fetchedAt": "2026-11-18T13:06:25Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true,
-							"reason": "register brreg (nlod)"
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "register brreg"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
 				"email": {
 					"status": "accepted",
 					"value": "post@lions.no",
@@ -3301,7 +2677,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:06:25Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
+					"verifiedAt": "2026-11-26T14:23:32Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3338,7 +2714,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:06:25Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
+					"verifiedAt": "2026-11-26T14:23:32Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3376,7 +2752,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:06:25Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
+					"verifiedAt": "2026-11-26T14:23:32Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3435,7 +2811,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:24:08Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
+					"verifiedAt": "2026-11-26T14:23:32Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3444,45 +2820,6 @@
 						{
 							"gate": "grounding",
 							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"phone": {
-					"status": "accepted",
-					"value": "61 18 95 00",
-					"role": "Sentralbord",
-					"origin": "register",
-					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/940155223",
-					"evidence": {
-						"kind": "register",
-						"register": "brreg",
-						"recordId": "940155223"
-					},
-					"fetchedAt": "2026-11-18T13:24:08Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true,
-							"reason": "register brreg (nlod)"
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "register brreg"
 						},
 						{
 							"gate": "validity",
@@ -3503,7 +2840,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.seniornett.no/lokalforening/gjovik/",
 					"fetchedAt": "2026-11-18T13:24:08Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
+					"verifiedAt": "2026-11-26T14:23:32Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3543,7 +2880,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:24:08Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
+					"verifiedAt": "2026-11-26T14:23:32Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3590,45 +2927,6 @@
 				}
 			],
 			"fields": {
-				"phone": {
-					"status": "accepted",
-					"value": "61 18 95 00",
-					"role": "Sentralbord",
-					"origin": "register",
-					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/940155223",
-					"evidence": {
-						"kind": "register",
-						"register": "brreg",
-						"recordId": "940155223"
-					},
-					"fetchedAt": "2026-11-18T13:30:28Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true,
-							"reason": "register brreg (nlod)"
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "register brreg"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
 				"website": {
 					"status": "accepted",
 					"value": "https://www.nfss.no/",
@@ -3641,7 +2939,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:30:28Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
+					"verifiedAt": "2026-11-26T14:23:32Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3688,45 +2986,6 @@
 				}
 			],
 			"fields": {
-				"phone": {
-					"status": "accepted",
-					"value": "61 18 95 00",
-					"role": "Sentralbord",
-					"origin": "register",
-					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/940155223",
-					"evidence": {
-						"kind": "register",
-						"register": "brreg",
-						"recordId": "940155223"
-					},
-					"fetchedAt": "2026-11-18T13:30:16Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true,
-							"reason": "register brreg (nlod)"
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "register brreg"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
 				"address": {
 					"status": "accepted",
 					"value": "Storgata 10, 2815 GJØVIK",
@@ -3739,7 +2998,7 @@
 						"recordId": "994918125"
 					},
 					"fetchedAt": "2026-11-18T13:30:16Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
+					"verifiedAt": "2026-11-26T14:23:32Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3778,7 +3037,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:30:16Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
+					"verifiedAt": "2026-11-26T14:23:32Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3825,45 +3084,6 @@
 				}
 			],
 			"fields": {
-				"phone": {
-					"status": "accepted",
-					"value": "61 18 95 00",
-					"role": "Sentralbord",
-					"origin": "register",
-					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/940155223",
-					"evidence": {
-						"kind": "register",
-						"register": "brreg",
-						"recordId": "940155223"
-					},
-					"fetchedAt": "2026-11-18T13:30:37Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true,
-							"reason": "register brreg (nlod)"
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "register brreg"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
 				"address": {
 					"status": "accepted",
 					"value": "Niels Ødegaards gate 3, 2815 GJØVIK",
@@ -3876,7 +3096,7 @@
 						"recordId": "995663805"
 					},
 					"fetchedAt": "2026-11-18T13:30:37Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
+					"verifiedAt": "2026-11-26T14:23:32Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3907,7 +3127,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.skybergstua.info/",
 					"fetchedAt": "2026-11-18T13:30:37Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
+					"verifiedAt": "2026-11-26T14:23:32Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3948,7 +3168,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:30:37Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
+					"verifiedAt": "2026-11-26T14:23:32Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3995,45 +3215,6 @@
 				}
 			],
 			"fields": {
-				"phone": {
-					"status": "accepted",
-					"value": "61 18 95 00",
-					"role": "Sentralbord",
-					"origin": "register",
-					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/940155223",
-					"evidence": {
-						"kind": "register",
-						"register": "brreg",
-						"recordId": "940155223"
-					},
-					"fetchedAt": "2026-11-18T13:23:30Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true,
-							"reason": "register brreg (nlod)"
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "register brreg"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
 				"address": {
 					"status": "accepted",
 					"value": "Glassverksgata 5, 2815 GJØVIK",
@@ -4046,7 +3227,7 @@
 						"recordId": "995684209"
 					},
 					"fetchedAt": "2026-11-18T13:23:30Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
+					"verifiedAt": "2026-11-26T14:23:32Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4085,7 +3266,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:23:30Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
+					"verifiedAt": "2026-11-26T14:23:32Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4132,45 +3313,6 @@
 				}
 			],
 			"fields": {
-				"phone": {
-					"status": "accepted",
-					"value": "61 18 95 00",
-					"role": "Sentralbord",
-					"origin": "register",
-					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/940155223",
-					"evidence": {
-						"kind": "register",
-						"register": "brreg",
-						"recordId": "940155223"
-					},
-					"fetchedAt": "2026-11-18T13:06:36Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true,
-							"reason": "register brreg (nlod)"
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "register brreg"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
 				"website": {
 					"status": "accepted",
 					"value": "https://mentalhelse.no/",
@@ -4183,7 +3325,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:06:36Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
+					"verifiedAt": "2026-11-26T14:23:32Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4242,7 +3384,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:30:29Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
+					"verifiedAt": "2026-11-26T14:23:32Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4251,45 +3393,6 @@
 						{
 							"gate": "grounding",
 							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"phone": {
-					"status": "accepted",
-					"value": "61 18 95 00",
-					"role": "Sentralbord",
-					"origin": "register",
-					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/940155223",
-					"evidence": {
-						"kind": "register",
-						"register": "brreg",
-						"recordId": "940155223"
-					},
-					"fetchedAt": "2026-11-18T13:30:29Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true,
-							"reason": "register brreg (nlod)"
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "register brreg"
 						},
 						{
 							"gate": "validity",
@@ -4318,7 +3421,7 @@
 						"recordId": "998171989"
 					},
 					"fetchedAt": "2026-11-18T13:30:29Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
+					"verifiedAt": "2026-11-26T14:23:32Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4357,7 +3460,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:30:29Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
+					"verifiedAt": "2026-11-26T14:23:32Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4404,45 +3507,6 @@
 				}
 			],
 			"fields": {
-				"phone": {
-					"status": "accepted",
-					"value": "61 18 95 00",
-					"role": "Sentralbord",
-					"origin": "register",
-					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/940155223",
-					"evidence": {
-						"kind": "register",
-						"register": "brreg",
-						"recordId": "940155223"
-					},
-					"fetchedAt": "2026-11-18T13:30:31Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true,
-							"reason": "register brreg (nlod)"
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "register brreg"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
 				"lowThreshold": {
 					"status": "accepted",
 					"value": false,
@@ -4455,7 +3519,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:30:31Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
+					"verifiedAt": "2026-11-26T14:23:32Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4502,45 +3566,6 @@
 				}
 			],
 			"fields": {
-				"phone": {
-					"status": "accepted",
-					"value": "61 18 95 00",
-					"role": "Sentralbord",
-					"origin": "register",
-					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/940155223",
-					"evidence": {
-						"kind": "register",
-						"register": "brreg",
-						"recordId": "940155223"
-					},
-					"fetchedAt": "2026-11-18T13:30:22Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true,
-							"reason": "register brreg (nlod)"
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "register brreg"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
 				"website": {
 					"status": "accepted",
 					"value": "https://www.gjovikseilforening.no/",
@@ -4553,7 +3578,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:30:22Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
+					"verifiedAt": "2026-11-26T14:23:32Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4612,7 +3637,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:29:56Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
+					"verifiedAt": "2026-11-26T14:23:32Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4621,45 +3646,6 @@
 						{
 							"gate": "grounding",
 							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"phone": {
-					"status": "accepted",
-					"value": "61 18 95 00",
-					"role": "Sentralbord",
-					"origin": "register",
-					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/940155223",
-					"evidence": {
-						"kind": "register",
-						"register": "brreg",
-						"recordId": "940155223"
-					},
-					"fetchedAt": "2026-11-18T13:29:56Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true,
-							"reason": "register brreg (nlod)"
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "register brreg"
 						},
 						{
 							"gate": "validity",
@@ -4688,7 +3674,7 @@
 						"recordId": "999429343"
 					},
 					"fetchedAt": "2026-11-18T13:29:56Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
+					"verifiedAt": "2026-11-26T14:23:32Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4727,7 +3713,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:29:56Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
+					"verifiedAt": "2026-11-26T14:23:32Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4774,45 +3760,6 @@
 				}
 			],
 			"fields": {
-				"phone": {
-					"status": "accepted",
-					"value": "61 18 95 00",
-					"role": "Sentralbord",
-					"origin": "register",
-					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/940155223",
-					"evidence": {
-						"kind": "register",
-						"register": "brreg",
-						"recordId": "940155223"
-					},
-					"fetchedAt": "2026-11-18T13:30:42Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true,
-							"reason": "register brreg (nlod)"
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "register brreg"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
 				"address": {
 					"status": "review",
 					"value": "Rambekkveien 9",
@@ -4824,7 +3771,7 @@
 						"recordId": "999521886"
 					},
 					"fetchedAt": "2026-11-18T13:30:42Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
+					"verifiedAt": "2026-11-26T14:23:32Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4866,7 +3813,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:30:42Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
+					"verifiedAt": "2026-11-26T14:23:32Z",
 					"gates": [
 						{
 							"gate": "source",

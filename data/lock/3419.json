@@ -1,12 +1,12 @@
 {
 	"kommune": "3419",
 	"inputs": {
-		"extraction": "sha256:be90328a60abf4c711ebbb3f45911992e45d38be5274c476eecae64581d2fb12",
+		"extraction": "sha256:8b9782e39bd30cb12b312f858ac59e5f3f3b789e3c4c7af0350c1f7815b9f0d8",
 		"discover": "sha256:907a0e6a8cb9e5e32d4e3d680b60fbbed1690de1cf57d3b288ad0d4872edfb6f",
-		"national": "sha256:b1bcb011b48ab138a21e5201d5ec2438a79e8ee9386ece7cd4a52e5fba3e5a5c",
+		"national": "sha256:ec61647f5eacdbebf2f24cb693ce86701b59481a9675c3a07695779d89bb141e",
 		"curated": "sha256:20d3d62e4f3d1daf273df2d1bcf2ead19432c4c9a45b367442774aeff0df99a7",
 		"nklm": "2026-01-01",
-		"rules": 18
+		"rules": 19
 	},
 	"units": [
 		{
@@ -30,7 +30,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:34:14Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
+					"verifiedAt": "2026-11-26T14:23:32Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -67,7 +67,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:34:14Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
+					"verifiedAt": "2026-11-26T14:23:32Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -99,7 +99,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.vaaler-he.kommune.no/helse-omsorg/barn-unge-og-familie/barnekoordinator/",
 					"fetchedAt": "2026-11-18T13:34:14Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
+					"verifiedAt": "2026-11-26T14:23:32Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -131,7 +131,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.vaaler-he.kommune.no/helse-omsorg/barn-unge-og-familie/barnekoordinator/",
 					"fetchedAt": "2026-11-18T13:34:14Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
+					"verifiedAt": "2026-11-26T14:23:32Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -171,7 +171,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:34:14Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
+					"verifiedAt": "2026-11-26T14:23:32Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -226,7 +226,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:36:23Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
+					"verifiedAt": "2026-11-26T14:23:32Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -263,7 +263,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:36:23Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
+					"verifiedAt": "2026-11-26T14:23:32Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -294,7 +294,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.vaaler-he.kommune.no/helse-omsorg/tjenester-for-hjemmeboende/demens/dagsenter-for-hjemmeboende-med-demens-eller-kognitiv-svikt/",
 					"fetchedAt": "2026-11-18T13:36:23Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
+					"verifiedAt": "2026-11-26T14:23:32Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -326,7 +326,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.vaaler-he.kommune.no/helse-omsorg/tjenester-for-hjemmeboende/demens/dagsenter-for-hjemmeboende-med-demens-eller-kognitiv-svikt/",
 					"fetchedAt": "2026-11-18T13:36:23Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
+					"verifiedAt": "2026-11-26T14:23:32Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -366,7 +366,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:36:23Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
+					"verifiedAt": "2026-11-26T14:23:32Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -421,7 +421,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:34:51Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
+					"verifiedAt": "2026-11-26T14:23:32Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -458,7 +458,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:34:51Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
+					"verifiedAt": "2026-11-26T14:23:32Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -491,7 +491,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.vaaler-he.kommune.no/helse-omsorg/barn-unge-og-familie/skolehelsetjeneste/",
 					"fetchedAt": "2026-11-18T13:34:51Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
+					"verifiedAt": "2026-11-26T14:23:32Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -523,7 +523,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.vaaler-he.kommune.no/helse-omsorg/barn-unge-og-familie/skolehelsetjeneste/",
 					"fetchedAt": "2026-11-18T13:34:51Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
+					"verifiedAt": "2026-11-26T14:23:32Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -564,7 +564,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:34:51Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
+					"verifiedAt": "2026-11-26T14:23:32Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -603,7 +603,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:34:51Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
+					"verifiedAt": "2026-11-26T14:23:32Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -660,7 +660,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:34:35Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
+					"verifiedAt": "2026-11-26T14:23:32Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -697,7 +697,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:34:35Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
+					"verifiedAt": "2026-11-26T14:23:32Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -728,7 +728,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.vaaler-he.kommune.no/helse-omsorg/barn-unge-og-familie/helsestasjon/",
 					"fetchedAt": "2026-11-18T13:34:35Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
+					"verifiedAt": "2026-11-26T14:23:32Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -760,7 +760,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.vaaler-he.kommune.no/helse-omsorg/barn-unge-og-familie/helsestasjon/",
 					"fetchedAt": "2026-11-18T13:34:35Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
+					"verifiedAt": "2026-11-26T14:23:32Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -800,7 +800,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:34:35Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
+					"verifiedAt": "2026-11-26T14:23:32Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -830,7 +830,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.vaaler-he.kommune.no/helse-omsorg/barn-unge-og-familie/helsestasjon/",
 					"fetchedAt": "2026-11-18T13:34:35Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
+					"verifiedAt": "2026-11-26T14:23:32Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -872,7 +872,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:34:35Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
+					"verifiedAt": "2026-11-26T14:23:32Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -929,7 +929,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:34:41Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
+					"verifiedAt": "2026-11-26T14:23:32Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -966,7 +966,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:34:41Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
+					"verifiedAt": "2026-11-26T14:23:32Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -997,7 +997,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.vaaler-he.kommune.no/helse-omsorg/barn-unge-og-familie/jordmortjeneste/",
 					"fetchedAt": "2026-11-18T13:34:41Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
+					"verifiedAt": "2026-11-26T14:23:32Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1029,7 +1029,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.vaaler-he.kommune.no/helse-omsorg/barn-unge-og-familie/jordmortjeneste/",
 					"fetchedAt": "2026-11-18T13:34:41Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
+					"verifiedAt": "2026-11-26T14:23:32Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1069,7 +1069,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:34:41Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
+					"verifiedAt": "2026-11-26T14:23:32Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1099,7 +1099,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.vaaler-he.kommune.no/helse-omsorg/barn-unge-og-familie/jordmortjeneste/",
 					"fetchedAt": "2026-11-18T13:34:41Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
+					"verifiedAt": "2026-11-26T14:23:32Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1142,7 +1142,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:34:41Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
+					"verifiedAt": "2026-11-26T14:23:32Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1197,7 +1197,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:35:07Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
+					"verifiedAt": "2026-11-26T14:23:32Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1234,7 +1234,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:35:07Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
+					"verifiedAt": "2026-11-26T14:23:32Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1271,7 +1271,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:35:07Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
+					"verifiedAt": "2026-11-26T14:23:32Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1300,7 +1300,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.vaaler-he.kommune.no/helse-omsorg/psykisk-helse-og-avhengighet/informasjon-om-tilbud/",
 					"fetchedAt": "2026-11-18T13:35:07Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
+					"verifiedAt": "2026-11-26T14:23:32Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1340,7 +1340,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:35:07Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
+					"verifiedAt": "2026-11-26T14:23:32Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1384,7 +1384,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:35:07Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
+					"verifiedAt": "2026-11-26T14:23:32Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1433,45 +1433,6 @@
 				}
 			],
 			"fields": {
-				"phone": {
-					"status": "accepted",
-					"value": "62 42 40 00",
-					"role": "Sentralbord",
-					"origin": "register",
-					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/871034222",
-					"evidence": {
-						"kind": "register",
-						"register": "brreg",
-						"recordId": "871034222"
-					},
-					"fetchedAt": "2026-11-18T13:34:05Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true,
-							"reason": "register brreg (nlod)"
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "register brreg"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
 				"website": {
 					"status": "accepted",
 					"value": "https://www.lfps.no/",
@@ -1484,7 +1445,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:34:05Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
+					"verifiedAt": "2026-11-26T14:23:32Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1531,45 +1492,6 @@
 				}
 			],
 			"fields": {
-				"phone": {
-					"status": "accepted",
-					"value": "62 42 40 00",
-					"role": "Sentralbord",
-					"origin": "register",
-					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/871034222",
-					"evidence": {
-						"kind": "register",
-						"register": "brreg",
-						"recordId": "871034222"
-					},
-					"fetchedAt": "2026-11-18T13:34:24Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true,
-							"reason": "register brreg (nlod)"
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "register brreg"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
 				"address": {
 					"status": "accepted",
 					"value": "Tuvrønningsvegen 1, 2436 VÅLER I SOLØR",
@@ -1582,7 +1504,7 @@
 						"recordId": "973814559"
 					},
 					"fetchedAt": "2026-11-18T13:34:24Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
+					"verifiedAt": "2026-11-26T14:23:32Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1621,7 +1543,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:34:24Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
+					"verifiedAt": "2026-11-26T14:23:32Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1667,45 +1589,6 @@
 				}
 			],
 			"fields": {
-				"phone": {
-					"status": "accepted",
-					"value": "62 42 40 00",
-					"role": "Sentralbord",
-					"origin": "register",
-					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/871034222",
-					"evidence": {
-						"kind": "register",
-						"register": "brreg",
-						"recordId": "871034222"
-					},
-					"fetchedAt": "2026-11-18T13:33:51Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true,
-							"reason": "register brreg (nlod)"
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "register brreg"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
 				"website": {
 					"status": "accepted",
 					"value": "https://www.solormcklubb.no/",
@@ -1718,7 +1601,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:33:51Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
+					"verifiedAt": "2026-11-26T14:23:32Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1765,45 +1648,6 @@
 				}
 			],
 			"fields": {
-				"phone": {
-					"status": "accepted",
-					"value": "62 42 40 00",
-					"role": "Sentralbord",
-					"origin": "register",
-					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/871034222",
-					"evidence": {
-						"kind": "register",
-						"register": "brreg",
-						"recordId": "871034222"
-					},
-					"fetchedAt": "2026-11-18T13:20:20Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true,
-							"reason": "register brreg (nlod)"
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "register brreg"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
 				"address": {
 					"status": "review",
 					"value": "2435 BRASKEREIDFOSS",
@@ -1815,7 +1659,7 @@
 						"recordId": "993500038"
 					},
 					"fetchedAt": "2026-11-18T13:20:20Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
+					"verifiedAt": "2026-11-26T14:23:32Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1857,7 +1701,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:20:20Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
+					"verifiedAt": "2026-11-26T14:23:32Z",
 					"gates": [
 						{
 							"gate": "source",

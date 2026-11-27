@@ -6,82 +6,82 @@ I score the committed lock and curated files with `npm run score`, against the a
 
 | Rule | Measured | Target | Result |
 |---|---|---|---|
-| 1. Zero wrong values in the key kommuner | 24 wrong. Differ from the key: 62; ruled key stale or right by me: 38 | 0 | fail |
+| 1. Zero wrong values in the key kommuner | 4 wrong. Differ from the key: 42; ruled key stale or right by me: 38 | 0 | fail |
 | 2. At most 1 unit in 10 with a field in review, in all pilot kommuner | 5 of 6 units (83.3%). Waiting for their inclusion answer, not counted: 1703 | at most 1 in 10 | fail |
 | 3. At least 9 in 10 key rows found in the key kommuner | 29 of 121 (24%) | at least 109 of 121 | fail |
 | 4. Lavterskel badges match the key, apart from the rows I decide once | rows that differ: none | none | pass |
-| 5. Zero wrong values in the sample outside the key | 3 wrong. Fields checked by me: 7 of 7; units drawn: 2 of 20 | 0, with every sampled field checked by me | fail |
+| 5. Zero wrong values in the sample outside the key | 1 wrong. Fields checked by me: 5 of 5; units drawn: 2 of 20 | 0, with every sampled field checked by me | fail |
 
 Overall: **not passed yet**.
 
-Done when every disagreement has my ruling and every sampled field my check: disagreements ruled by me 62 of 62; sampled fields checked by me 7 of 7. Left to check by hand in the kommuner that block ClaudeBot: 0.
+Done when every disagreement has my ruling and every sampled field my check: disagreements ruled by me 42 of 42; sampled fields checked by me 5 of 5. Left to check by hand in the kommuner that block ClaudeBot: 0.
 
 ## 2. Per kommune
 
 | Kommune | Units | Waiting for inclusion | Units with review | Accepted fields | Review fields | Dropped fields | Note |
 |---|---|---|---|---|---|---|---|
-| 0301 Oslo | 1201 | 1199 | 2 | 3322 | 443 | 364 |  |
-| 3401 Kongsvinger | 40 | 39 | 1 | 113 | 27 | 46 |  |
-| 3403 Hamar | 50 | 49 | 1 | 141 | 30 | 38 |  |
-| 3405 Lillehammer | 42 | 42 | 0 | 115 | 13 | 9 |  |
-| 3407 Gjøvik | 31 | 31 | 0 | 89 | 12 | 11 |  |
-| 3411 Ringsaker | 35 | 35 | 0 | 100 | 12 | 9 |  |
-| 3412 Løten | 33 | 32 | 1 | 85 | 42 | 59 |  |
-| 3413 Stange | 35 | 35 | 0 | 96 | 26 | 35 |  |
-| 3414 Nord-Odal | 27 | 27 | 0 | 72 | 35 | 32 |  |
-| 3415 Sør-Odal | 8 | 8 | 0 | 25 | 3 | 8 |  |
-| 3416 Eidskog | 7 | 7 | 0 | 21 | 2 | 3 |  |
-| 3417 Grue | 6 | 6 | 0 | 15 | 4 | 0 |  |
-| 3418 Åsnes | 6 | 6 | 0 | 20 | 1 | 0 |  |
-| 3419 Våler (Innlandet) | 10 | 10 | 0 | 25 | 8 | 13 |  |
-| 3420 Elverum | 17 | 17 | 0 | 50 | 3 | 3 |  |
-| 3421 Trysil | 11 | 11 | 0 | 32 | 3 | 1 |  |
+| 0301 Oslo | 1201 | 1199 | 2 | 2303 | 443 | 364 |  |
+| 3401 Kongsvinger | 40 | 39 | 1 | 97 | 26 | 46 |  |
+| 3403 Hamar | 50 | 49 | 1 | 108 | 30 | 38 |  |
+| 3405 Lillehammer | 42 | 42 | 0 | 78 | 13 | 9 |  |
+| 3407 Gjøvik | 31 | 31 | 0 | 62 | 12 | 11 |  |
+| 3411 Ringsaker | 35 | 35 | 0 | 69 | 12 | 9 |  |
+| 3412 Løten | 33 | 32 | 1 | 84 | 41 | 59 |  |
+| 3413 Stange | 35 | 35 | 0 | 83 | 25 | 35 |  |
+| 3414 Nord-Odal | 27 | 27 | 0 | 70 | 35 | 32 |  |
+| 3415 Sør-Odal | 8 | 8 | 0 | 23 | 3 | 8 |  |
+| 3416 Eidskog | 7 | 7 | 0 | 17 | 2 | 3 |  |
+| 3417 Grue | 6 | 6 | 0 | 9 | 4 | 0 |  |
+| 3418 Åsnes | 6 | 6 | 0 | 16 | 1 | 0 |  |
+| 3419 Våler (Innlandet) | 10 | 10 | 0 | 21 | 8 | 13 |  |
+| 3420 Elverum | 17 | 17 | 0 | 35 | 3 | 3 |  |
+| 3421 Trysil | 11 | 11 | 0 | 24 | 3 | 1 |  |
 | 3422 Åmot | 2 | 2 | 0 | 6 | 1 | 0 |  |
-| 3423 Stor-Elvdal | 6 | 6 | 0 | 19 | 1 | 1 |  |
-| 3424 Rendalen | 6 | 6 | 0 | 13 | 0 | 0 |  |
-| 3425 Engerdal | 4 | 4 | 0 | 13 | 0 | 1 |  |
-| 3426 Tolga | 3 | 3 | 0 | 7 | 1 | 0 |  |
-| 3427 Tynset | 11 | 11 | 0 | 32 | 2 | 1 |  |
-| 3428 Alvdal | 1 | 1 | 0 | 3 | 0 | 0 |  |
+| 3423 Stor-Elvdal | 6 | 6 | 0 | 16 | 1 | 1 |  |
+| 3424 Rendalen | 6 | 6 | 0 | 7 | 0 | 0 |  |
+| 3425 Engerdal | 4 | 4 | 0 | 11 | 0 | 1 |  |
+| 3426 Tolga | 3 | 3 | 0 | 4 | 1 | 0 |  |
+| 3427 Tynset | 11 | 11 | 0 | 23 | 2 | 1 |  |
+| 3428 Alvdal | 1 | 1 | 0 | 2 | 0 | 0 |  |
 | 3429 Folldal | 0 | 0 | 0 | 0 | 0 | 0 |  |
-| 3430 Os | 4 | 4 | 0 | 10 | 5 | 5 |  |
-| 3431 Dovre | 6 | 6 | 0 | 11 | 1 | 1 |  |
-| 3432 Lesja | 1 | 1 | 0 | 4 | 1 | 0 |  |
-| 3433 Skjåk | 3 | 3 | 0 | 12 | 0 | 0 |  |
-| 3434 Lom | 2 | 2 | 0 | 5 | 0 | 1 |  |
-| 3435 Vågå | 7 | 7 | 0 | 21 | 1 | 0 |  |
-| 3436 Nord-Fron | 4 | 4 | 0 | 13 | 0 | 0 |  |
-| 3437 Sel | 10 | 10 | 0 | 26 | 4 | 2 |  |
-| 3438 Sør-Fron | 2 | 2 | 0 | 4 | 1 | 0 |  |
+| 3430 Os | 4 | 4 | 0 | 9 | 5 | 5 |  |
+| 3431 Dovre | 6 | 6 | 0 | 13 | 1 | 1 |  |
+| 3432 Lesja | 1 | 1 | 0 | 3 | 1 | 0 |  |
+| 3433 Skjåk | 3 | 3 | 0 | 11 | 0 | 0 |  |
+| 3434 Lom | 2 | 2 | 0 | 3 | 0 | 1 |  |
+| 3435 Vågå | 7 | 7 | 0 | 16 | 1 | 0 |  |
+| 3436 Nord-Fron | 4 | 4 | 0 | 11 | 0 | 0 |  |
+| 3437 Sel | 10 | 10 | 0 | 19 | 4 | 2 |  |
+| 3438 Sør-Fron | 2 | 2 | 0 | 2 | 1 | 0 |  |
 | 3439 Ringebu | 0 | 0 | 0 | 0 | 0 | 0 |  |
-| 3440 Øyer | 3 | 3 | 0 | 11 | 1 | 0 |  |
-| 3441 Gausdal | 8 | 8 | 0 | 24 | 6 | 5 |  |
-| 3442 Østre Toten | 11 | 11 | 0 | 34 | 4 | 1 |  |
-| 3443 Vestre Toten | 11 | 11 | 0 | 30 | 7 | 1 |  |
-| 3446 Gran | 20 | 19 | 0 | 53 | 2 | 5 |  |
-| 3447 Søndre Land | 3 | 3 | 0 | 8 | 0 | 1 |  |
-| 3448 Nordre Land | 3 | 3 | 0 | 12 | 0 | 0 |  |
-| 3449 Sør-Aurdal | 4 | 4 | 0 | 10 | 2 | 2 |  |
+| 3440 Øyer | 3 | 3 | 0 | 10 | 1 | 0 |  |
+| 3441 Gausdal | 8 | 8 | 0 | 19 | 6 | 5 |  |
+| 3442 Østre Toten | 11 | 11 | 0 | 26 | 4 | 1 |  |
+| 3443 Vestre Toten | 11 | 11 | 0 | 22 | 7 | 1 |  |
+| 3446 Gran | 20 | 19 | 0 | 36 | 2 | 5 |  |
+| 3447 Søndre Land | 3 | 3 | 0 | 5 | 0 | 1 |  |
+| 3448 Nordre Land | 3 | 3 | 0 | 11 | 0 | 0 |  |
+| 3449 Sør-Aurdal | 4 | 4 | 0 | 6 | 2 | 2 |  |
 | 3450 Etnedal | 0 | 0 | 0 | 0 | 0 | 0 |  |
-| 3451 Nord-Aurdal | 7 | 7 | 0 | 22 | 0 | 0 |  |
-| 3452 Vestre Slidre | 4 | 4 | 0 | 8 | 2 | 2 |  |
-| 3453 Øystre Slidre | 1 | 1 | 0 | 2 | 0 | 0 |  |
-| 3454 Vang | 3 | 3 | 0 | 7 | 2 | 0 |  |
+| 3451 Nord-Aurdal | 7 | 7 | 0 | 17 | 0 | 0 |  |
+| 3452 Vestre Slidre | 4 | 4 | 0 | 5 | 2 | 2 |  |
+| 3453 Øystre Slidre | 1 | 1 | 0 | 1 | 0 | 0 |  |
+| 3454 Vang | 3 | 3 | 0 | 4 | 2 | 0 |  |
 
 ## 3. Review reasons, ranked
 
-708 fields are in review. A field with more than one reason counts under each.
+705 fields are in review. A field with more than one reason counts under each.
 
 | Fields | Gate | Reason |
 |---|---|---|
-| 197 | safety | a mobile on the unit page needs its role label |
+| 195 | safety | a mobile on the unit page needs its role label |
 | 144 | validity | Kartverket does not know the address |
 | 102 | safety | no quote on referral |
 | 88 | safety | the referral quotes disagree or the negation is unclear |
 | 84 | agreement | 1 other source(s) disagree |
-| 77 | rule | a number next to a possible name, with no role word |
+| 75 | rule | a number next to a possible name, with no role word |
 | 30 | agreement | 2 other source(s) disagree |
-| 30 | rule | the page is shared by 2 units |
+| 29 | rule | the page is shared by 2 units |
 | 24 | safety | free and paid quotes together need my eye |
 | 19 | rule | the page is shared by 19 units |
 | 15 | rule | the hours are longer than 200 characters |
@@ -252,7 +252,7 @@ Found 29 of 121 key rows in the key kommuner. A row counts as found while its un
 
 ## 6. Disagreements
 
-62 accepted values differ from the key. 62 have my ruling, and 0 wait for a check by hand.
+42 accepted values differ from the key. 42 have my ruling, and 0 wait for a check by hand.
 
 ### Row 241, website, in 0301
 
@@ -325,17 +325,6 @@ Rask psykisk helsehjelp – Bydel Alna
 
 No quote: the value comes from a register.
 
-### Row 201, phone, in 0301
-
-- Unit: `org:892517002`
-- Key value: `55 55 33 33`
-- Pipeline value: `02 180`
-- Source: `https://data.brreg.no/enhetsregisteret/api/enheter/958935420`
-- Proposed ruling: none
-- My ruling: pipeline wrong. Brreg source is the Oslo kommune entity (main switchboard), not this Nav office. The live Nav office page gives 55 55 33 33 as the number to call.
-
-No quote: the value comes from a register.
-
 ### Row 201, website, in 0301
 
 - Unit: `org:892517002`
@@ -362,17 +351,6 @@ Nav Alna
 
 No quote: the value comes from a register.
 
-### Row 202, phone, in 0301
-
-- Unit: `org:892517142`
-- Key value: `55 55 33 33`
-- Pipeline value: `02 180`
-- Source: `https://data.brreg.no/enhetsregisteret/api/enheter/958935420`
-- Proposed ruling: none
-- My ruling: pipeline wrong. Brreg source is the Oslo kommune entity (main switchboard), not this Nav office. The live Nav office page gives 55 55 33 33 as the number to call.
-
-No quote: the value comes from a register.
-
 ### Row 202, website, in 0301
 
 - Unit: `org:892517142`
@@ -396,17 +374,6 @@ Nav Bjerke
 - Source: `https://www.nav.no/kontor/nav-sagene`
 - Proposed ruling: none
 - My ruling: pipeline wrong. Live page shows Mon-Fri 11.00-15.00 as in the pipeline, but also "every Wednesday drop-in for economy advice 9 to 11", which the key has and the pipeline misses (partial).
-
-No quote: the value comes from a register.
-
-### Row 209, phone, in 0301
-
-- Unit: `org:990228884`
-- Key value: `55 55 33 33`
-- Pipeline value: `02 180`
-- Source: `https://data.brreg.no/enhetsregisteret/api/enheter/958935420`
-- Proposed ruling: none
-- My ruling: pipeline wrong. Brreg source is the Oslo kommune entity (main switchboard), not this Nav office. The live Nav office page gives 55 55 33 33 as the number to call.
 
 No quote: the value comes from a register.
 
@@ -447,17 +414,6 @@ No quote: the value comes from a register.
 
 No quote: the value comes from a register.
 
-### Row 207, phone, in 0301
-
-- Unit: `org:990228949`
-- Key value: `55 55 33 33`
-- Pipeline value: `02 180`
-- Source: `https://data.brreg.no/enhetsregisteret/api/enheter/958935420`
-- Proposed ruling: none
-- My ruling: pipeline wrong. Brreg source is the Oslo kommune entity (main switchboard), not this Nav office. The live Nav office page gives 55 55 33 33 as the number to call.
-
-No quote: the value comes from a register.
-
 ### Row 207, website, in 0301
 
 - Unit: `org:990228949`
@@ -481,17 +437,6 @@ Nav Nordre Aker
 - Source: `https://www.nav.no/kontor/nav-frogner`
 - Proposed ruling: none
 - My ruling: right. Live page table "Åpningstider når du ikke har avtale" shows Mon-Fri 11.00-15.00, matching the pipeline. The key adds the national contact centre phone time (weekdays 9-15), which the page lists under the phone number, not as office hours.
-
-No quote: the value comes from a register.
-
-### Row 203, phone, in 0301
-
-- Unit: `org:991381163`
-- Key value: `55 55 33 33`
-- Pipeline value: `02 180`
-- Source: `https://data.brreg.no/enhetsregisteret/api/enheter/958935420`
-- Proposed ruling: none
-- My ruling: pipeline wrong. Brreg source is the Oslo kommune entity (main switchboard), not this Nav office. The live Nav office page gives 55 55 33 33 as the number to call.
 
 No quote: the value comes from a register.
 
@@ -532,17 +477,6 @@ No quote: the value comes from a register.
 
 No quote: the value comes from a register.
 
-### Row 214, phone, in 0301
-
-- Unit: `org:991381295`
-- Key value: `55 55 33 33`
-- Pipeline value: `02 180`
-- Source: `https://data.brreg.no/enhetsregisteret/api/enheter/958935420`
-- Proposed ruling: none
-- My ruling: pipeline wrong. 02 180 comes from the Brreg record of Oslo kommune (org 958935420), the kommune switchboard, not this Nav office. The live office page shows only 55 55 33 33 (4 times) and never 02 180.
-
-No quote: the value comes from a register.
-
 ### Row 214, website, in 0301
 
 - Unit: `org:991381295`
@@ -566,17 +500,6 @@ Nav Vestre Aker
 - Source: `https://www.nav.no/kontor/nav-ullern`
 - Proposed ruling: none
 - My ruling: right. Live page: Åpningstider når du ikke har avtale, Mandag to Fredag 11.00–15.00, matching the pipeline. The key adds telefontid 9–15, which belongs to the national Nav phone line, not drop-in hours. Same hours written differently.
-
-No quote: the value comes from a register.
-
-### Row 213, phone, in 0301
-
-- Unit: `org:992515422`
-- Key value: `55 55 33 33`
-- Pipeline value: `02 180`
-- Source: `https://data.brreg.no/enhetsregisteret/api/enheter/958935420`
-- Proposed ruling: none
-- My ruling: pipeline wrong. 02 180 comes from the Brreg record of Oslo kommune (org 958935420), the kommune switchboard, not this Nav office. The live office page shows only 55 55 33 33 (4 times) and never 02 180.
 
 No quote: the value comes from a register.
 
@@ -606,17 +529,6 @@ Nav Ullern
 
 No quote: the value comes from a register.
 
-### Row 205, phone, in 0301
-
-- Unit: `org:992516100`
-- Key value: `55 55 33 33`
-- Pipeline value: `02 180`
-- Source: `https://data.brreg.no/enhetsregisteret/api/enheter/958935420`
-- Proposed ruling: none
-- My ruling: pipeline wrong. 02 180 comes from the Brreg record of Oslo kommune (org 958935420), the kommune switchboard, not this Nav office. The live office page shows only 55 55 33 33 (4 times) and never 02 180.
-
-No quote: the value comes from a register.
-
 ### Row 205, website, in 0301
 
 - Unit: `org:992516100`
@@ -640,17 +552,6 @@ Nav Grorud
 - Source: `https://www.nav.no/kontor/nav-stovner`
 - Proposed ruling: none
 - My ruling: right. Live page: Åpningstider når du ikke har avtale, Mandag to Fredag 11.00–15.00, matching the pipeline. The key adds telefontid 9–15, which belongs to the national Nav phone line, not drop-in hours. Same hours written differently.
-
-No quote: the value comes from a register.
-
-### Row 211, phone, in 0301
-
-- Unit: `org:992517239`
-- Key value: `55 55 33 33`
-- Pipeline value: `02 180`
-- Source: `https://data.brreg.no/enhetsregisteret/api/enheter/958935420`
-- Proposed ruling: none
-- My ruling: pipeline wrong. 02 180 comes from the Brreg record of Oslo kommune (org 958935420), the kommune switchboard, not this Nav office. The live office page shows only 55 55 33 33 (4 times) and never 02 180.
 
 No quote: the value comes from a register.
 
@@ -680,17 +581,6 @@ Nav Stovner
 
 No quote: the value comes from a register.
 
-### Row 212, phone, in 0301
-
-- Unit: `org:992517301`
-- Key value: `55 55 33 33`
-- Pipeline value: `02 180`
-- Source: `https://data.brreg.no/enhetsregisteret/api/enheter/958935420`
-- Proposed ruling: none
-- My ruling: pipeline wrong. 02 180 comes from the Brreg record of Oslo kommune (org 958935420), the kommune switchboard, not this Nav office. The live office page shows only 55 55 33 33 (4 times) and never 02 180.
-
-No quote: the value comes from a register.
-
 ### Row 212, website, in 0301
 
 - Unit: `org:992517301`
@@ -714,17 +604,6 @@ Nav Søndre Nordstrand
 - Source: `https://www.nav.no/kontor/nav-ostensjo`
 - Proposed ruling: none
 - My ruling: right. Live page: Åpningstider når du ikke har avtale, Mandag to Fredag 11.00–15.00, matching the pipeline. The key adds telefontid 9–15, which belongs to the national Nav phone line, not drop-in hours. Same hours written differently.
-
-No quote: the value comes from a register.
-
-### Row 215, phone, in 0301
-
-- Unit: `org:992517379`
-- Key value: `55 55 33 33`
-- Pipeline value: `02 180`
-- Source: `https://data.brreg.no/enhetsregisteret/api/enheter/958935420`
-- Proposed ruling: none
-- My ruling: pipeline wrong. 02 180 comes from the Brreg record of Oslo kommune (org 958935420), the kommune switchboard, not this Nav office. The live office page shows only 55 55 33 33 (4 times) and never 02 180.
 
 No quote: the value comes from a register.
 
@@ -754,17 +633,6 @@ Nav Østensjø
 
 No quote: the value comes from a register.
 
-### Row 206, phone, in 0301
-
-- Unit: `org:994672851`
-- Key value: `55 55 33 33`
-- Pipeline value: `02 180`
-- Source: `https://data.brreg.no/enhetsregisteret/api/enheter/958935420`
-- Proposed ruling: none
-- My ruling: pipeline wrong. Pipeline value is Oslo kommune's switchboard from the parent Brreg record, not the Nav office. The live Nav Grunerlokka page (org number matches) gives Nav's national number, which is the key's value.
-
-No quote: the value comes from a register.
-
 ### Row 206, website, in 0301
 
 - Unit: `org:994672851`
@@ -788,17 +656,6 @@ Nav Grünerløkka
 - Source: `https://www.nav.no/kontor/nav-nordstrand`
 - Proposed ruling: none
 - My ruling: right. Live Nav Nordstrand page lists drop-in Monday to Friday 11.00-15.00, matching the pipeline. The key's phone time (weekdays 9-15) belongs to Nav's national phone line, so same hours written differently.
-
-No quote: the value comes from a register.
-
-### Row 208, phone, in 0301
-
-- Unit: `org:994753908`
-- Key value: `55 55 33 33`
-- Pipeline value: `02 180`
-- Source: `https://data.brreg.no/enhetsregisteret/api/enheter/958935420`
-- Proposed ruling: none
-- My ruling: pipeline wrong. Pipeline value is Oslo kommune's switchboard from the parent Brreg record. The live Nav Nordstrand page (org number matches) gives Nav's national number, the key's value.
 
 No quote: the value comes from a register.
 
@@ -828,17 +685,6 @@ Nav Nordstrand
 
 No quote: the value comes from a register.
 
-### Row 204, phone, in 0301
-
-- Unit: `org:994753924`
-- Key value: `55 55 33 33`
-- Pipeline value: `02 180`
-- Source: `https://data.brreg.no/enhetsregisteret/api/enheter/958935420`
-- Proposed ruling: none
-- My ruling: pipeline wrong. Pipeline value is Oslo kommune's switchboard from the parent Brreg record. The live Nav Gamle Oslo page (org number matches) gives Nav's national number, the key's value.
-
-No quote: the value comes from a register.
-
 ### Row 204, website, in 0301
 
 - Unit: `org:994753924`
@@ -853,17 +699,6 @@ Quotes:
 ```text
 Nav Gamle Oslo
 ```
-
-### Row 11, phone, in 3403
-
-- Unit: `org:933714829`
-- Key value: `55 55 33 33`
-- Pipeline value: `62 56 30 00`
-- Source: `https://data.brreg.no/enhetsregisteret/api/enheter/970540008`
-- Proposed ruling: none
-- My ruling: pipeline wrong. Pipeline wrong: Nav's number is 55 55 33 33 for every office in the country; the key has it right.
-
-No quote: the value comes from a register.
 
 ### Row 11, website, in 3403
 
@@ -896,17 +731,6 @@ Man-tor kl 10.00-15.00
 Fre kl 10.00-13.00
 ```
 
-### Row 302, phone, in 3403
-
-- Unit: `org:989425226`
-- Key value: `62 51 00 96`
-- Pipeline value: `62 56 30 00`
-- Source: `https://data.brreg.no/enhetsregisteret/api/enheter/970540008`
-- Proposed ruling: none
-- My ruling: pipeline wrong. Checked by hand in my browser: the source page does not show the pipeline value. The key value is right.
-
-No quote: the value comes from a register.
-
 ### Row 11, openingHours, in 3403
 
 - Unit: `org:990229023`
@@ -915,17 +739,6 @@ No quote: the value comes from a register.
 - Source: `https://www.nav.no/kontor/nav-hamar`
 - Proposed ruling: none
 - My ruling: right. Checked by hand in my browser: the source page shows the pipeline value, and the key value is right too.
-
-No quote: the value comes from a register.
-
-### Row 11, phone, in 3403
-
-- Unit: `org:990229023`
-- Key value: `55 55 33 33`
-- Pipeline value: `62 56 30 00`
-- Source: `https://data.brreg.no/enhetsregisteret/api/enheter/970540008`
-- Proposed ruling: none
-- My ruling: pipeline wrong. Checked by hand in my browser: the source page does not show the pipeline value. The key value is right.
 
 No quote: the value comes from a register.
 
@@ -955,17 +768,6 @@ Nav Hamar
 
 No quote: the value comes from a register.
 
-### Row 318, phone, in 3405
-
-- Unit: `org:973660853`
-- Key value: `415 80 011`
-- Pipeline value: `61 05 05 00`
-- Source: `https://data.brreg.no/enhetsregisteret/api/enheter/945578564`
-- Proposed ruling: none
-- My ruling: pipeline wrong. Pipeline value is Lillehammer kommune's switchboard, but this Red Cross branch's Brreg parent is not the kommune. The live branch page gives the key's mobile number as its contact number.
-
-No quote: the value comes from a register.
-
 ### Row 318, website, in 3405
 
 - Unit: `org:973660853`
@@ -992,17 +794,6 @@ Lillehammer Røde Kors
 
 No quote: the value comes from a register.
 
-### Row 101, phone, in 3411
-
-- Unit: `org:994011073`
-- Key value: `55 55 33 33`
-- Pipeline value: `62 33 50 00`
-- Source: `https://data.brreg.no/enhetsregisteret/api/enheter/864950582`
-- Proposed ruling: none
-- My ruling: pipeline wrong. Pipeline value is Ringsaker kommune's switchboard from the Brreg kommune record. The live Nav Ringsaker page gives Nav's national number, the key's value.
-
-No quote: the value comes from a register.
-
 ### Row 104, openingHours, in 3413
 
 - Unit: `org:992972831`
@@ -1014,20 +805,9 @@ No quote: the value comes from a register.
 
 No quote: the value comes from a register.
 
-### Row 113, phone, in 3420
-
-- Unit: `org:993500747`
-- Key value: `55 55 33 33`
-- Pipeline value: `62 43 30 00`
-- Source: `https://data.brreg.no/enhetsregisteret/api/enheter/952857991`
-- Proposed ruling: none
-- My ruling: pipeline wrong. Pipeline value is Elverum kommune's switchboard from the Brreg kommune record. The live Nav Elverum page (org number matches) gives Nav's national number, the key's value.
-
-No quote: the value comes from a register.
-
 ## 7. Sample outside the key
 
-The sample holds 2 of 20 accepted units from the pilot kommuner the key does not cover. Only 2 units could be drawn, so this is 2 of 20, not a full sample. Fields with my check: 7 of 7.
+The sample holds 2 of 20 accepted units from the pilot kommuner the key does not cover. Only 2 units could be drawn, so this is 2 of 20, not a full sample. Fields with my check: 5 of 5.
 
 ### 3401, `org:920585817`
 
@@ -1045,15 +825,6 @@ Quotes:
 ```text
 Kongsvinger SV
 ```
-
-#### phone
-
-- Value: `62 87 40 00`
-- Source: `https://data.brreg.no/enhetsregisteret/api/enheter/944117784`
-- Proposed check: none
-- My check: pipeline wrong. Pipeline value is Kongsvinger kommune's switchboard from the Brreg kommune record. The party branch is not a kommune unit; its live page gives no phone, only the county party email.
-
-No quote: the value comes from a register.
 
 #### website
 
@@ -1097,15 +868,6 @@ Quotes:
 ```text
 Legevakt
 ```
-
-#### phone
-
-- Value: `61 33 84 00`
-- Source: `https://data.brreg.no/enhetsregisteret/api/enheter/961381541`
-- Proposed check: none
-- My check: pipeline wrong. Pipeline value is Gran kommune's service desk number (in the page footer and the Brreg kommune record). The live page gives 116 117 for the legevakt, plus a separate number for callers outside the region.
-
-No quote: the value comes from a register.
 
 #### website
 

@@ -4,16 +4,6 @@
 			"kind": "disagreement",
 			"keyId": 11,
 			"unitId": "org:933714829",
-			"field": "phone",
-			"fingerprint": "sha256:5a0c63e1e16e55ee4b03913c8f8ae96390346ec80796cb197e936a9c53407499",
-			"ruling": "pipelineWrong",
-			"note": "Pipeline wrong: Nav's number is 55 55 33 33 for every office in the country; the key has it right.",
-			"by": "me"
-		},
-		{
-			"kind": "disagreement",
-			"keyId": 11,
-			"unitId": "org:933714829",
 			"field": "website",
 			"fingerprint": "sha256:200b24076c37e3da8cac53b600208b3ec326ba8f240035daf97912cc21d5b190",
 			"ruling": "pipelineWrong",
@@ -28,16 +18,6 @@
 			"fingerprint": "sha256:577be5ddf84d822899d39d26f17cc93cc43472cc52a222e590c6f8fdad279d59",
 			"ruling": "right",
 			"note": "Checked by hand in my browser: the source page shows the pipeline value, and the key value is right too.",
-			"by": "me"
-		},
-		{
-			"kind": "disagreement",
-			"keyId": 11,
-			"unitId": "org:990229023",
-			"field": "phone",
-			"fingerprint": "sha256:5a0c63e1e16e55ee4b03913c8f8ae96390346ec80796cb197e936a9c53407499",
-			"ruling": "pipelineWrong",
-			"note": "Checked by hand in my browser: the source page does not show the pipeline value. The key value is right.",
 			"by": "me"
 		},
 		{
@@ -62,16 +42,6 @@
 		},
 		{
 			"kind": "disagreement",
-			"keyId": 101,
-			"unitId": "org:994011073",
-			"field": "phone",
-			"fingerprint": "sha256:e8800b6ae16b6c2a835b3714c1e04b5ae1901828d8092e2e8c9ea91ef92642e1",
-			"ruling": "pipelineWrong",
-			"note": "Pipeline value is Ringsaker kommune's switchboard from the Brreg kommune record. The live Nav Ringsaker page gives Nav's national number, the key's value.",
-			"by": "me"
-		},
-		{
-			"kind": "disagreement",
 			"keyId": 104,
 			"unitId": "org:992972831",
 			"field": "openingHours",
@@ -82,32 +52,12 @@
 		},
 		{
 			"kind": "disagreement",
-			"keyId": 113,
-			"unitId": "org:993500747",
-			"field": "phone",
-			"fingerprint": "sha256:8d8748af59d752f61e26a6ab01b98bd941d34267edb6171c2e8e1390039e7c54",
-			"ruling": "pipelineWrong",
-			"note": "Pipeline value is Elverum kommune's switchboard from the Brreg kommune record. The live Nav Elverum page (org number matches) gives Nav's national number, the key's value.",
-			"by": "me"
-		},
-		{
-			"kind": "disagreement",
 			"keyId": 201,
 			"unitId": "org:892517002",
 			"field": "openingHours",
 			"fingerprint": "sha256:f1c3166aaf78cb197d3406d67b790eac5468e3d1718c592c15ee5477a484fe38",
 			"ruling": "right",
 			"note": "Live page table \"Åpningstider når du ikke har avtale\" shows Mon-Fri 11.00-15.00, matching the pipeline. The key adds the national contact centre phone time (weekdays 9-15), which the page lists under the phone number, not as office hours.",
-			"by": "me"
-		},
-		{
-			"kind": "disagreement",
-			"keyId": 201,
-			"unitId": "org:892517002",
-			"field": "phone",
-			"fingerprint": "sha256:d00853477875c095f8b6d54cc826c57474782c919aa79acee08b9e832d86b518",
-			"ruling": "pipelineWrong",
-			"note": "Brreg source is the Oslo kommune entity (main switchboard), not this Nav office. The live Nav office page gives 55 55 33 33 as the number to call.",
 			"by": "me"
 		},
 		{
@@ -134,16 +84,6 @@
 			"kind": "disagreement",
 			"keyId": 202,
 			"unitId": "org:892517142",
-			"field": "phone",
-			"fingerprint": "sha256:d00853477875c095f8b6d54cc826c57474782c919aa79acee08b9e832d86b518",
-			"ruling": "pipelineWrong",
-			"note": "Brreg source is the Oslo kommune entity (main switchboard), not this Nav office. The live Nav office page gives 55 55 33 33 as the number to call.",
-			"by": "me"
-		},
-		{
-			"kind": "disagreement",
-			"keyId": 202,
-			"unitId": "org:892517142",
 			"field": "website",
 			"fingerprint": "sha256:93690eeb2e543b6902763937ed5af7b46fb4a23e48b66c869c7d65c4750c00e6",
 			"ruling": "right",
@@ -158,16 +98,6 @@
 			"fingerprint": "sha256:f1c3166aaf78cb197d3406d67b790eac5468e3d1718c592c15ee5477a484fe38",
 			"ruling": "right",
 			"note": "Live page table \"Åpningstider når du ikke har avtale\" shows Mon-Fri 11.00-15.00, matching the pipeline. The key adds the national contact centre phone time (weekdays 9-15), which the page lists under the phone number, not as office hours.",
-			"by": "me"
-		},
-		{
-			"kind": "disagreement",
-			"keyId": 203,
-			"unitId": "org:991381163",
-			"field": "phone",
-			"fingerprint": "sha256:d00853477875c095f8b6d54cc826c57474782c919aa79acee08b9e832d86b518",
-			"ruling": "pipelineWrong",
-			"note": "Brreg source is the Oslo kommune entity (main switchboard), not this Nav office. The live Nav office page gives 55 55 33 33 as the number to call.",
 			"by": "me"
 		},
 		{
@@ -194,16 +124,6 @@
 			"kind": "disagreement",
 			"keyId": 204,
 			"unitId": "org:994753924",
-			"field": "phone",
-			"fingerprint": "sha256:d00853477875c095f8b6d54cc826c57474782c919aa79acee08b9e832d86b518",
-			"ruling": "pipelineWrong",
-			"note": "Pipeline value is Oslo kommune's switchboard from the parent Brreg record. The live Nav Gamle Oslo page (org number matches) gives Nav's national number, the key's value.",
-			"by": "me"
-		},
-		{
-			"kind": "disagreement",
-			"keyId": 204,
-			"unitId": "org:994753924",
 			"field": "website",
 			"fingerprint": "sha256:bd0b4b3c9bd05e2fd02273a1bdf7a25f4f23f20260d4f550eeb678cee170653e",
 			"ruling": "right",
@@ -224,16 +144,6 @@
 			"kind": "disagreement",
 			"keyId": 205,
 			"unitId": "org:992516100",
-			"field": "phone",
-			"fingerprint": "sha256:d00853477875c095f8b6d54cc826c57474782c919aa79acee08b9e832d86b518",
-			"ruling": "pipelineWrong",
-			"note": "02 180 comes from the Brreg record of Oslo kommune (org 958935420), the kommune switchboard, not this Nav office. The live office page shows only 55 55 33 33 (4 times) and never 02 180.",
-			"by": "me"
-		},
-		{
-			"kind": "disagreement",
-			"keyId": 205,
-			"unitId": "org:992516100",
 			"field": "website",
 			"fingerprint": "sha256:24cd5fbb95ada994f01494b6217fa590eb03a490c98c5cafd379e2305da20fb9",
 			"ruling": "right",
@@ -248,16 +158,6 @@
 			"fingerprint": "sha256:f1c3166aaf78cb197d3406d67b790eac5468e3d1718c592c15ee5477a484fe38",
 			"ruling": "right",
 			"note": "Live page: Åpningstider når du ikke har avtale, Mandag to Fredag 11.00–15.00, matching the pipeline. The key adds telefontid 9–15, which belongs to the national Nav phone line, not drop-in hours. Same hours written differently.",
-			"by": "me"
-		},
-		{
-			"kind": "disagreement",
-			"keyId": 206,
-			"unitId": "org:994672851",
-			"field": "phone",
-			"fingerprint": "sha256:d00853477875c095f8b6d54cc826c57474782c919aa79acee08b9e832d86b518",
-			"ruling": "pipelineWrong",
-			"note": "Pipeline value is Oslo kommune's switchboard from the parent Brreg record, not the Nav office. The live Nav Grunerlokka page (org number matches) gives Nav's national number, which is the key's value.",
 			"by": "me"
 		},
 		{
@@ -294,16 +194,6 @@
 			"kind": "disagreement",
 			"keyId": 207,
 			"unitId": "org:990228949",
-			"field": "phone",
-			"fingerprint": "sha256:d00853477875c095f8b6d54cc826c57474782c919aa79acee08b9e832d86b518",
-			"ruling": "pipelineWrong",
-			"note": "Brreg source is the Oslo kommune entity (main switchboard), not this Nav office. The live Nav office page gives 55 55 33 33 as the number to call.",
-			"by": "me"
-		},
-		{
-			"kind": "disagreement",
-			"keyId": 207,
-			"unitId": "org:990228949",
 			"field": "website",
 			"fingerprint": "sha256:96556e20db84899fbaffec9de70de1d660cc40f7ec1d4a71d8ff3e57ac473bdc",
 			"ruling": "right",
@@ -318,16 +208,6 @@
 			"fingerprint": "sha256:f1c3166aaf78cb197d3406d67b790eac5468e3d1718c592c15ee5477a484fe38",
 			"ruling": "right",
 			"note": "Live Nav Nordstrand page lists drop-in Monday to Friday 11.00-15.00, matching the pipeline. The key's phone time (weekdays 9-15) belongs to Nav's national phone line, so same hours written differently.",
-			"by": "me"
-		},
-		{
-			"kind": "disagreement",
-			"keyId": 208,
-			"unitId": "org:994753908",
-			"field": "phone",
-			"fingerprint": "sha256:d00853477875c095f8b6d54cc826c57474782c919aa79acee08b9e832d86b518",
-			"ruling": "pipelineWrong",
-			"note": "Pipeline value is Oslo kommune's switchboard from the parent Brreg record. The live Nav Nordstrand page (org number matches) gives Nav's national number, the key's value.",
 			"by": "me"
 		},
 		{
@@ -354,16 +234,6 @@
 			"kind": "disagreement",
 			"keyId": 209,
 			"unitId": "org:990228884",
-			"field": "phone",
-			"fingerprint": "sha256:d00853477875c095f8b6d54cc826c57474782c919aa79acee08b9e832d86b518",
-			"ruling": "pipelineWrong",
-			"note": "Brreg source is the Oslo kommune entity (main switchboard), not this Nav office. The live Nav office page gives 55 55 33 33 as the number to call.",
-			"by": "me"
-		},
-		{
-			"kind": "disagreement",
-			"keyId": 209,
-			"unitId": "org:990228884",
 			"field": "website",
 			"fingerprint": "sha256:498ce775d9d9342fd076dfb4f0fbbeb5c3857132ef4ed29528f46b754a916d0b",
 			"ruling": "right",
@@ -378,16 +248,6 @@
 			"fingerprint": "sha256:f1c3166aaf78cb197d3406d67b790eac5468e3d1718c592c15ee5477a484fe38",
 			"ruling": "right",
 			"note": "Live page: Åpningstider når du ikke har avtale, Mandag to Fredag 11.00–15.00, matching the pipeline. The key adds telefontid 9–15, which belongs to the national Nav phone line, not drop-in hours. Same hours written differently.",
-			"by": "me"
-		},
-		{
-			"kind": "disagreement",
-			"keyId": 211,
-			"unitId": "org:992517239",
-			"field": "phone",
-			"fingerprint": "sha256:d00853477875c095f8b6d54cc826c57474782c919aa79acee08b9e832d86b518",
-			"ruling": "pipelineWrong",
-			"note": "02 180 comes from the Brreg record of Oslo kommune (org 958935420), the kommune switchboard, not this Nav office. The live office page shows only 55 55 33 33 (4 times) and never 02 180.",
 			"by": "me"
 		},
 		{
@@ -414,16 +274,6 @@
 			"kind": "disagreement",
 			"keyId": 212,
 			"unitId": "org:992517301",
-			"field": "phone",
-			"fingerprint": "sha256:d00853477875c095f8b6d54cc826c57474782c919aa79acee08b9e832d86b518",
-			"ruling": "pipelineWrong",
-			"note": "02 180 comes from the Brreg record of Oslo kommune (org 958935420), the kommune switchboard, not this Nav office. The live office page shows only 55 55 33 33 (4 times) and never 02 180.",
-			"by": "me"
-		},
-		{
-			"kind": "disagreement",
-			"keyId": 212,
-			"unitId": "org:992517301",
 			"field": "website",
 			"fingerprint": "sha256:ce8ea267add6f27fa64f29a6f4b19638b7c760559a7ab50261054f7709b68829",
 			"ruling": "right",
@@ -438,16 +288,6 @@
 			"fingerprint": "sha256:f1c3166aaf78cb197d3406d67b790eac5468e3d1718c592c15ee5477a484fe38",
 			"ruling": "right",
 			"note": "Live page: Åpningstider når du ikke har avtale, Mandag to Fredag 11.00–15.00, matching the pipeline. The key adds telefontid 9–15, which belongs to the national Nav phone line, not drop-in hours. Same hours written differently.",
-			"by": "me"
-		},
-		{
-			"kind": "disagreement",
-			"keyId": 213,
-			"unitId": "org:992515422",
-			"field": "phone",
-			"fingerprint": "sha256:d00853477875c095f8b6d54cc826c57474782c919aa79acee08b9e832d86b518",
-			"ruling": "pipelineWrong",
-			"note": "02 180 comes from the Brreg record of Oslo kommune (org 958935420), the kommune switchboard, not this Nav office. The live office page shows only 55 55 33 33 (4 times) and never 02 180.",
 			"by": "me"
 		},
 		{
@@ -484,16 +324,6 @@
 			"kind": "disagreement",
 			"keyId": 214,
 			"unitId": "org:991381295",
-			"field": "phone",
-			"fingerprint": "sha256:d00853477875c095f8b6d54cc826c57474782c919aa79acee08b9e832d86b518",
-			"ruling": "pipelineWrong",
-			"note": "02 180 comes from the Brreg record of Oslo kommune (org 958935420), the kommune switchboard, not this Nav office. The live office page shows only 55 55 33 33 (4 times) and never 02 180.",
-			"by": "me"
-		},
-		{
-			"kind": "disagreement",
-			"keyId": 214,
-			"unitId": "org:991381295",
 			"field": "website",
 			"fingerprint": "sha256:44f1da7aabf7d6fa4718d585e32ab8a990c702ced6200fe278b0e703e13b7d1a",
 			"ruling": "right",
@@ -508,16 +338,6 @@
 			"fingerprint": "sha256:f1c3166aaf78cb197d3406d67b790eac5468e3d1718c592c15ee5477a484fe38",
 			"ruling": "right",
 			"note": "Live page: Åpningstider når du ikke har avtale, Mandag to Fredag 11.00–15.00, matching the pipeline. The key adds telefontid 9–15, which belongs to the national Nav phone line, not drop-in hours. Same hours written differently.",
-			"by": "me"
-		},
-		{
-			"kind": "disagreement",
-			"keyId": 215,
-			"unitId": "org:992517379",
-			"field": "phone",
-			"fingerprint": "sha256:d00853477875c095f8b6d54cc826c57474782c919aa79acee08b9e832d86b518",
-			"ruling": "pipelineWrong",
-			"note": "02 180 comes from the Brreg record of Oslo kommune (org 958935420), the kommune switchboard, not this Nav office. The live office page shows only 55 55 33 33 (4 times) and never 02 180.",
 			"by": "me"
 		},
 		{
@@ -582,32 +402,12 @@
 		},
 		{
 			"kind": "disagreement",
-			"keyId": 302,
-			"unitId": "org:989425226",
-			"field": "phone",
-			"fingerprint": "sha256:5a0c63e1e16e55ee4b03913c8f8ae96390346ec80796cb197e936a9c53407499",
-			"ruling": "pipelineWrong",
-			"note": "Checked by hand in my browser: the source page does not show the pipeline value. The key value is right.",
-			"by": "me"
-		},
-		{
-			"kind": "disagreement",
 			"keyId": 318,
 			"unitId": "org:973660853",
 			"field": "address",
 			"fingerprint": "sha256:cba9afe5af0753d5bc2d4836a8dd9cee1d10788aee5b1c7b1d2e6bed0bd37e1d",
 			"ruling": "right",
 			"note": "Same address. Brreg writes 10G in capitals; the live Red Cross page writes Anne Mouruds veg 10 G, 2615 Lillehammer. Only formatting differs.",
-			"by": "me"
-		},
-		{
-			"kind": "disagreement",
-			"keyId": 318,
-			"unitId": "org:973660853",
-			"field": "phone",
-			"fingerprint": "sha256:b16a2458da1614424057fc186061a5978b13bf6a0fc60c57b0ceef7a8797cbc6",
-			"ruling": "pipelineWrong",
-			"note": "Pipeline value is Lillehammer kommune's switchboard, but this Red Cross branch's Brreg parent is not the kommune. The live branch page gives the key's mobile number as its contact number.",
 			"by": "me"
 		},
 		{
@@ -641,15 +441,6 @@
 		{
 			"kind": "sample",
 			"unitId": "org:911665794",
-			"field": "phone",
-			"fingerprint": "sha256:5f6b8a7c923db60b2ed706054b4f394651c3f22e2d80459c060e2b01e2667bd1",
-			"ruling": "pipelineWrong",
-			"note": "Pipeline value is Gran kommune's service desk number (in the page footer and the Brreg kommune record). The live page gives 116 117 for the legevakt, plus a separate number for callers outside the region.",
-			"by": "me"
-		},
-		{
-			"kind": "sample",
-			"unitId": "org:911665794",
 			"field": "website",
 			"fingerprint": "sha256:332d2fb50d5c35820c8fc5783105b1b38336397d5bb00588d2e8f0848f393eeb",
 			"ruling": "right",
@@ -663,15 +454,6 @@
 			"fingerprint": "sha256:dafca0bd050d9d14e13497017e93bb9c984e7c72fae41aa7188a0789ee996c46",
 			"ruling": "right",
 			"note": "Live page heading and Brreg both name the unit Kongsvinger SV. Note: it is a political party branch with no active board, which may be out of scope for the directory.",
-			"by": "me"
-		},
-		{
-			"kind": "sample",
-			"unitId": "org:920585817",
-			"field": "phone",
-			"fingerprint": "sha256:0d4b34a8ead051e9da3e6ace0c9993c5f8ba9068d45dbd0b08954978d878f45f",
-			"ruling": "pipelineWrong",
-			"note": "Pipeline value is Kongsvinger kommune's switchboard from the Brreg kommune record. The party branch is not a kommune unit; its live page gives no phone, only the county party email.",
 			"by": "me"
 		},
 		{
