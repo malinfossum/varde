@@ -6,23 +6,23 @@ I score the committed lock and curated files with `npm run score`, against the a
 
 | Rule | Measured | Target | Result |
 |---|---|---|---|
-| 1. Zero wrong values in the key kommuner | 4 wrong. Differ from the key: 42; ruled key stale or right by me: 38 | 0 | fail |
-| 2. At most 1 unit in 10 with a field in review, in all pilot kommuner | 5 of 6 units (83.3%). Waiting for their inclusion answer, not counted: 1703 | at most 1 in 10 | fail |
+| 1. Zero wrong values in the key kommuner | 3 wrong. Differ from the key: 41; ruled key stale or right by me: 38 | 0 | fail |
+| 2. At most 1 unit in 10 with a field in review, in all pilot kommuner | 5 of 6 units (83.3%). Waiting for their inclusion answer, not counted: 1701 | at most 1 in 10 | fail |
 | 3. At least 9 in 10 key rows found in the key kommuner | 29 of 121 (24%) | at least 109 of 121 | fail |
 | 4. Lavterskel badges match the key, apart from the rows I decide once | rows that differ: none | none | pass |
 | 5. Zero wrong values in the sample outside the key | 1 wrong. Fields checked by me: 5 of 5; units drawn: 2 of 20 | 0, with every sampled field checked by me | fail |
 
 Overall: **not passed yet**.
 
-Done when every disagreement has my ruling and every sampled field my check: disagreements ruled by me 42 of 42; sampled fields checked by me 5 of 5. Left to check by hand in the kommuner that block ClaudeBot: 0.
+Done when every disagreement has my ruling and every sampled field my check: disagreements ruled by me 41 of 41; sampled fields checked by me 5 of 5. Left to check by hand in the kommuner that block ClaudeBot: 0.
 
 ## 2. Per kommune
 
 | Kommune | Units | Waiting for inclusion | Units with review | Accepted fields | Review fields | Dropped fields | Note |
 |---|---|---|---|---|---|---|---|
 | 0301 Oslo | 1201 | 1199 | 2 | 2305 | 443 | 364 |  |
-| 3401 Kongsvinger | 40 | 39 | 1 | 97 | 26 | 46 |  |
-| 3403 Hamar | 50 | 49 | 1 | 108 | 30 | 38 |  |
+| 3401 Kongsvinger | 39 | 38 | 1 | 95 | 23 | 45 |  |
+| 3403 Hamar | 49 | 48 | 1 | 107 | 28 | 36 |  |
 | 3405 Lillehammer | 42 | 42 | 0 | 78 | 13 | 9 |  |
 | 3407 Gjøvik | 31 | 31 | 0 | 62 | 12 | 11 |  |
 | 3411 Ringsaker | 35 | 35 | 0 | 69 | 12 | 9 |  |
@@ -70,18 +70,18 @@ Done when every disagreement has my ruling and every sampled field my check: dis
 
 ## 3. Review reasons, ranked
 
-705 fields are in review. A field with more than one reason counts under each.
+700 fields are in review. A field with more than one reason counts under each.
 
 | Fields | Gate | Reason |
 |---|---|---|
 | 195 | safety | a mobile on the unit page needs its role label |
 | 144 | validity | Kartverket does not know the address |
 | 102 | safety | no quote on referral |
-| 88 | safety | the referral quotes disagree or the negation is unclear |
+| 87 | safety | the referral quotes disagree or the negation is unclear |
 | 84 | agreement | 1 other source(s) disagree |
 | 75 | rule | a number next to a possible name, with no role word |
 | 30 | agreement | 2 other source(s) disagree |
-| 29 | rule | the page is shared by 2 units |
+| 25 | rule | the page is shared by 2 units |
 | 24 | safety | free and paid quotes together need my eye |
 | 19 | rule | the page is shared by 19 units |
 | 15 | rule | the hours are longer than 200 characters |
@@ -104,13 +104,13 @@ Done when every disagreement has my ruling and every sampled field my check: dis
 
 ## 4. Inclusion questions
 
-1703 units wait for my "include this unit?" answer. My time for them: about 852 minutes. That is an estimate at 30 seconds a question; each answer is saved in the curated file and never asked again.
+1701 units wait for my "include this unit?" answer. My time for them: about 851 minutes. That is an estimate at 30 seconds a question; each answer is saved in the curated file and never asked again.
 
 | Kommune | Questions |
 |---|---|
 | 0301 Oslo | 1199 |
-| 3401 Kongsvinger | 39 |
-| 3403 Hamar | 49 |
+| 3401 Kongsvinger | 38 |
+| 3403 Hamar | 48 |
 | 3405 Lillehammer | 42 |
 | 3407 Gjøvik | 31 |
 | 3411 Ringsaker | 35 |
@@ -252,7 +252,7 @@ Found 29 of 121 key rows in the key kommuner. A row counts as found while its un
 
 ## 6. Disagreements
 
-42 accepted values differ from the key. 42 have my ruling, and 0 wait for a check by hand.
+41 accepted values differ from the key. 41 have my ruling, and 0 wait for a check by hand.
 
 ### Row 241, website, in 0301
 
@@ -698,21 +698,6 @@ Quotes:
 
 ```text
 Nav Gamle Oslo
-```
-
-### Row 11, website, in 3403
-
-- Unit: `org:933714829`
-- Key value: `https://www.nav.no`
-- Pipeline value: `https://www.hamar.kommune.no/sosiale-tjenester-og-nav/nav-hamar/`
-- Source: `https://www.hamar.kommune.no/sosiale-tjenester-og-nav/nav-hamar/`
-- Proposed ruling: none
-- My ruling: pipeline wrong. Pipeline wrong: it gives Hamar kommune's page about Nav. The key is out of date too; the right page is https&#58;//www&#46;nav.no/kontor/nav-hamar.
-
-Quotes:
-
-```text
-NAV Hamar
 ```
 
 ### Row 302, openingHours, in 3403

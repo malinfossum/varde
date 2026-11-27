@@ -6,7 +6,7 @@
 		"national": "sha256:8328a4ca56a8a533da225bc68924404f2dc116bd04c23c4e03b1e78b980f042b",
 		"curated": "sha256:015857c9cb1aaae4ce8d920b99fbb79d7059eae3a02a87b6e7c63d3a7dbe712d",
 		"nklm": "2026-01-01",
-		"rules": 21
+		"rules": 25
 	},
 	"units": []
 }

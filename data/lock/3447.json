@@ -6,7 +6,7 @@
 		"national": "sha256:8328a4ca56a8a533da225bc68924404f2dc116bd04c23c4e03b1e78b980f042b",
 		"curated": "sha256:17478cc34ae2a8d718b0661a9411d209f39f6db42ed066713fb1bb37d6e8c19b",
 		"nklm": "2026-01-01",
-		"rules": 21
+		"rules": 25
 	},
 	"units": [
 		{
@@ -26,7 +26,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://naturvernforbundet.no/innlandet/",
 					"fetchedAt": "2026-11-18T13:07:40Z",
-					"verifiedAt": "2026-11-27T11:56:47Z",
+					"verifiedAt": "2026-11-27T13:39:05Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -66,7 +66,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:07:40Z",
-					"verifiedAt": "2026-11-27T11:56:47Z",
+					"verifiedAt": "2026-11-27T13:39:05Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -125,7 +125,7 @@
 						"recordId": "993928240"
 					},
 					"fetchedAt": "2026-11-18T13:48:27Z",
-					"verifiedAt": "2026-11-27T11:56:47Z",
+					"verifiedAt": "2026-11-27T13:39:05Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -164,7 +164,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:48:27Z",
-					"verifiedAt": "2026-11-27T11:56:47Z",
+					"verifiedAt": "2026-11-27T13:39:05Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -203,7 +203,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:48:27Z",
-					"verifiedAt": "2026-11-27T11:56:47Z",
+					"verifiedAt": "2026-11-27T13:39:05Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -262,7 +262,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:22:07Z",
-					"verifiedAt": "2026-11-27T11:56:47Z",
+					"verifiedAt": "2026-11-27T13:39:05Z",
 					"gates": [
 						{
 							"gate": "source",

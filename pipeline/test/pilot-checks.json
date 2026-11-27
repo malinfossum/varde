@@ -3,16 +3,6 @@
 		{
 			"kind": "disagreement",
 			"keyId": 11,
-			"unitId": "org:933714829",
-			"field": "website",
-			"fingerprint": "sha256:200b24076c37e3da8cac53b600208b3ec326ba8f240035daf97912cc21d5b190",
-			"ruling": "pipelineWrong",
-			"note": "Pipeline wrong: it gives Hamar kommune's page about Nav. The key is out of date too; the right page is https://www.nav.no/kontor/nav-hamar.",
-			"by": "me"
-		},
-		{
-			"kind": "disagreement",
-			"keyId": 11,
 			"unitId": "org:990229023",
 			"field": "openingHours",
 			"fingerprint": "sha256:577be5ddf84d822899d39d26f17cc93cc43472cc52a222e590c6f8fdad279d59",
