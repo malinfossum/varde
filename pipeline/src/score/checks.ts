@@ -188,7 +188,7 @@ export function goneSamples(known: KnownWrong, locks: readonly LockFile[]): Know
 	return known.entries.filter((e) => e.kind === "sample" && acceptedPrints(e, locks).length === 0)
 }
 
-// A listed sample whose field is still accepted, but with another value than I ruled pipeline
+// A listed sample whose field is accepted, in any lock, with another value than I ruled pipeline
 // wrong: the new value needs a ruling of its own.
 export function changedSamples(
 	known: KnownWrong,
@@ -199,9 +199,7 @@ export function changedSamples(
 	return known.entries.filter((e) => {
 		const ruledOn = ruled.get(identity(e))
 		const prints = acceptedPrints(e, locks)
-		return (
-			e.kind === "sample" && ruledOn !== undefined && prints.length > 0 && !prints.includes(ruledOn)
-		)
+		return e.kind === "sample" && ruledOn !== undefined && prints.some((p) => p !== ruledOn)
 	})
 }
 

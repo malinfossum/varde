@@ -129,15 +129,21 @@ describe("holdCache", () => {
 		held.release()
 	})
 
-	it("clears a guard file a crash left behind, once it is past its age, and takes the lock over", () => {
+	it("leaves an old guard file for me to delete: clearing it could let two takeovers in", () => {
 		const dir = pagesDir()
 		writeFileSync(lockOf(dir), "4242\n")
 		writeFileSync(join(dir, "run.lock.takeover"), "5151\n")
 		ageOut(join(dir, "run.lock.takeover"))
-		const held = holdCache(dir, () => false)
-		expect(readdirSync(dir)).toEqual(["run.lock"])
-		expect(readFileSync(lockOf(dir), "utf8")).toMatch(MINE)
+		expect(() => holdCache(dir, () => false)).toThrow("pages/run.lock.takeover")
+		expect(readFileSync(join(dir, "run.lock.takeover"), "utf8")).toBe("5151\n")
+	})
+
+	it("removes on release only the lock it wrote, never one another process holds now", () => {
+		const dir = pagesDir()
+		const held = holdCache(dir)
+		writeFileSync(lockOf(dir), "5151 another-hold\n")
 		held.release()
+		expect(readFileSync(lockOf(dir), "utf8")).toBe("5151 another-hold\n")
 	})
 
 	it("writes another text for each hold, so a reused process id never looks like the stale lock", () => {

@@ -209,6 +209,15 @@ describe("changedSamples", () => {
 		expect(changedSamples({ entries: [sample()] }, [later], mine)).toEqual([sample()])
 	})
 
+	it("gives it too when one lock keeps the ruled value and another holds a new one", () => {
+		const same = lockWith({ phone: acceptedField() })
+		const later = {
+			...lockWith({ phone: acceptedField({ value: "62 00 00 02" }) }),
+			kommune: "3401",
+		}
+		expect(changedSamples({ entries: [sample()] }, [same, later], mine)).toEqual([sample()])
+	})
+
 	it("keeps one with the value I ruled on, and leaves a gone field and a missing ruling to the others", () => {
 		const same = lockWith({ phone: acceptedField() })
 		expect(changedSamples({ entries: [sample()] }, [same], mine)).toEqual([])

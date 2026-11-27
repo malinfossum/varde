@@ -425,7 +425,7 @@ export function scorePilot(input: PilotInput): PilotScore | ScoreRefusal {
 			)
 		} else if (now !== c.fingerprint) {
 			problems.push(
-				`test/pilot-checks.json entry ${i + 1} (${entryText(c)}) no longer occurs with the value it was ruled on: the lock's value changed, so rule it again with its new fingerprint ${now}, and change its known-wrong entry if it has one`
+				`test/pilot-checks.json entry ${i + 1} (${entryText(c)}) no longer occurs with the value it was ruled on: the lock's value changed, so rule it again with its new fingerprint ${now}; if the new value is right, remove its known-wrong entry if it has one`
 			)
 		}
 	}
