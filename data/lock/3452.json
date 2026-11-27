@@ -6,7 +6,7 @@
 		"national": "sha256:8328a4ca56a8a533da225bc68924404f2dc116bd04c23c4e03b1e78b980f042b",
 		"curated": "sha256:dc8b0566d060ed98054c93ff73723ad1e5db2beab787fd6caa14374f506a0af4",
 		"nklm": "2026-01-01",
-		"rules": 21
+		"rules": 22
 	},
 	"units": [
 		{
@@ -34,7 +34,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:21:55Z",
-					"verifiedAt": "2026-11-27T11:56:47Z",
+					"verifiedAt": "2026-11-27T13:14:08Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -71,7 +71,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:21:55Z",
-					"verifiedAt": "2026-11-27T11:56:47Z",
+					"verifiedAt": "2026-11-27T13:14:08Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -122,7 +122,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.vs-hytteforening.no/",
 					"fetchedAt": "2026-11-18T13:50:16Z",
-					"verifiedAt": "2026-11-27T11:56:47Z",
+					"verifiedAt": "2026-11-27T13:14:08Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -162,7 +162,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:50:16Z",
-					"verifiedAt": "2026-11-27T11:56:47Z",
+					"verifiedAt": "2026-11-27T13:14:08Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -221,7 +221,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:49:59Z",
-					"verifiedAt": "2026-11-27T11:56:47Z",
+					"verifiedAt": "2026-11-27T13:14:08Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -260,7 +260,7 @@
 						"recordId": "913514866"
 					},
 					"fetchedAt": "2026-11-18T13:49:59Z",
-					"verifiedAt": "2026-11-27T11:56:47Z",
+					"verifiedAt": "2026-11-27T13:14:08Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -294,7 +294,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.syndinposten.no/",
 					"fetchedAt": "2026-11-18T13:49:59Z",
-					"verifiedAt": "2026-11-27T11:56:47Z",
+					"verifiedAt": "2026-11-27T13:14:08Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -334,7 +334,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:49:59Z",
-					"verifiedAt": "2026-11-27T11:56:47Z",
+					"verifiedAt": "2026-11-27T13:14:08Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -393,7 +393,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:07:08Z",
-					"verifiedAt": "2026-11-27T11:56:47Z",
+					"verifiedAt": "2026-11-27T13:14:08Z",
 					"gates": [
 						{
 							"gate": "source",
