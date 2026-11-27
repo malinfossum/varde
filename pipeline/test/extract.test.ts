@@ -147,6 +147,22 @@ describe("extractPage", () => {
 		}
 	})
 
+	it("sends Nav's phone hours to review when the line goes on past them with more than Nav's own text", () => {
+		const url = "https://www.nav.no/kontor/nav-eksempel"
+		const hoursLine = "Telefontid hverdager kl. 9–15. Fredag kl. 9–14."
+		const box =
+			'<div><h2>Telefonnummeret til Nav er</h2><p><a href="tel:+4762000009">62 00 00 09</a></p>' +
+			`<p>${hoursLine}</p></div><h2>Kontorinformasjon</h2><p>Mer om kontoret.</p>`
+		const html = page("nav-office.html").replace("</div>\n</div>", `${box}</div>\n</div>`)
+		const cache = cacheWith({ [url]: html })
+		const entry = cache.get(url)
+		if (entry === undefined) throw new Error("no entry")
+		const p = extractPage(entry, cache.read(entry), { places: ["Eksempel"] })
+		expect(p.candidates.find((c) => c.field === "phoneHours")?.review).toBe(
+			"Nav's phone hours go on past the first sentence"
+		)
+	})
+
 	it("reads no Nav phone box off a page that is not a Nav office page", () => {
 		const box =
 			'<h2>Telefonnummeret til Nav er</h2><p><a href="tel:+4762000009">62 00 00 09</a></p>'

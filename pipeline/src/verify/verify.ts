@@ -367,6 +367,7 @@ export async function verifyKommune(
 			group: g,
 			sharers,
 			...(k.switchboard === undefined ? {} : { switchboard: k.switchboard }),
+			...(k.kommuneOrg === undefined ? {} : { kommuneOrg: k.kommuneOrg }),
 			...(k.departments === undefined ? {} : { departments: k.departments }),
 			kommunePages,
 			...(answer?.categories === undefined ? {} : { categories: answer.categories }),

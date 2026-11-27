@@ -177,6 +177,15 @@ export function kommuneSwitchboards(
 	return boards
 }
 
+// Each kommune's own record (KOMM), by kommune number, whether or not it gives a switchboard: a
+// kommune page's "Sentralbord" line still goes to the units filed under it.
+export function kommuneRecords(units: readonly BrregUnit[]): Map<string, string> {
+	const records = new Map<string, string>()
+	for (const u of units)
+		if (u.orgForm === "KOMM" && u.kommune !== undefined) records.set(u.kommune, u.orgNumber)
+	return records
+}
+
 // The kommune's own departments: every ORGL whose parents lead up to the kommune's KOMM record,
 // sorted. A chain that ends anywhere else (the state, no parent, a loop) is not the kommune's.
 export function kommuneDepartments(kommuneOrg: string, units: readonly BrregUnit[]): string[] {

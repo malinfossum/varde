@@ -108,6 +108,20 @@ describe("unitCandidates: the switchboard goes to the kommune's own units only",
 		expect(phoneOf({ ...base, group: under, switchboard: SWITCHBOARD })).toBe(undefined)
 	})
 
+	it("gives a kommune page's switchboard to the kommune's Brreg units when its record has no phone", () => {
+		const p = page([phone("62 00 00 07", 3, 0, "Sentralbord")])
+		const under = group(p, { unit: brregUnit({ parent: "999999970" }) })
+		const input = {
+			...base,
+			kommuneOrg: "999999981",
+			departments: ["999999970"],
+			kommunePages: [p],
+		}
+		expect(phoneOf({ ...input, group: under })).toBe("62 00 00 07")
+		const other = group(p, { unit: brregUnit({ parent: "999999982" }) })
+		expect(phoneOf({ ...input, group: other })).toBe(undefined)
+	})
+
 	it("never gives it to a Nav office, even one Brreg lists under the kommune", () => {
 		const p = page([])
 		const byName = group(p, {

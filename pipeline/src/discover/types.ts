@@ -50,6 +50,13 @@ export const KommuneDiscovery = z.strictObject({
 	switchboard: z
 		.strictObject({ phone: NonBlank, orgNumber: z.string().regex(/^\d{9}$/) })
 		.optional(),
+	// The org number of the kommune's own Brreg record (KOMM), kept even when the record gives no
+	// switchboard. Optional, so an older discovery file still parses; without it the switchboard's
+	// org number stands in.
+	kommuneOrg: z
+		.string()
+		.regex(/^\d{9}$/)
+		.optional(),
 	// The kommune's own departments in Brreg (kommuneDepartments): a unit under one of them is the
 	// kommune's, so it may get the switchboard. Optional, so an older discovery file still parses;
 	// without it only a unit directly under the kommune's record gets it.

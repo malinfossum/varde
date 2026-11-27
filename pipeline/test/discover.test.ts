@@ -146,6 +146,18 @@ describe("discover", () => {
 		expect(k?.allSitemapUrls).toHaveLength(3)
 	})
 
+	it("keeps the kommune's record and departments when its record has no switchboard", async () => {
+		const komm = fixture("brreg/komm.json") as {
+			_embedded: { enheter: Array<Record<string, unknown>> }
+		}
+		for (const e of komm._embedded.enheter) delete e.telefon
+		const { result } = await run({ ...web(), [kommuneSitesQuery(0)]: json(komm) })
+		const k = result.kommuner[0]
+		expect(k?.switchboard).toBeUndefined()
+		expect(k?.kommuneOrg).toBe("999999981")
+		expect(k?.departments).toEqual(["999999972"])
+	})
+
 	it("lists Nav offices and catalogue findings nationally, and allow-lists their hosts", async () => {
 		const { result, allowList } = await run()
 		expect(result.national.navOffices).toBe(2)

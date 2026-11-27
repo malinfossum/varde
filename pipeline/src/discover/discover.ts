@@ -6,6 +6,7 @@ import {
 	type BrregUnit,
 	departmentsQuery,
 	kommuneDepartments,
+	kommuneRecords,
 	kommuneSites,
 	kommuneSitesQuery,
 	kommuneSwitchboards,
@@ -93,7 +94,8 @@ async function discoverKommune(
 	o: DiscoverOptions,
 	kommune: KlassKommune,
 	site: string | undefined,
-	board: { phone: string; orgNumber: string } | undefined
+	board: { phone: string; orgNumber: string } | undefined,
+	kommuneOrg: string | undefined
 ): Promise<KommuneDiscovery> {
 	const reads = await Promise.all([
 		readBrreg(o.get, "underenheter", unitsQuery("underenheter", kommune.code, UNIT_CODES)),
@@ -103,7 +105,7 @@ async function discoverKommune(
 	// The kommune's departments are read only to tell its own units from the rest: they never
 	// become units or pages of their own.
 	const departments =
-		board === undefined
+		kommuneOrg === undefined
 			? undefined
 			: await readBrreg(o.get, "enheter", departmentsQuery(kommune.code))
 	const units = sortUnits(reads.flatMap((r) => r.units))
@@ -152,8 +154,9 @@ async function discoverKommune(
 		}
 	}
 	if (board !== undefined) discovery.switchboard = board
-	if (board !== undefined && departments !== undefined)
-		discovery.departments = kommuneDepartments(board.orgNumber, departments.units)
+	if (kommuneOrg !== undefined) discovery.kommuneOrg = kommuneOrg
+	if (kommuneOrg !== undefined && departments !== undefined)
+		discovery.departments = kommuneDepartments(kommuneOrg, departments.units)
 	return discovery
 }
 
@@ -181,6 +184,7 @@ export async function discover(o: DiscoverOptions): Promise<DiscoverRun> {
 	if (!komm.complete) problems.push("the Brreg list of kommune sites is incomplete")
 	const sites = kommuneSites(komm.units)
 	const boards = kommuneSwitchboards(komm.units)
+	const records = kommuneRecords(komm.units)
 	for (const k of kommuner) {
 		const site = sites.get(k.code)
 		const host = site === undefined ? undefined : httpsHost(site)
@@ -202,7 +206,13 @@ export async function discover(o: DiscoverOptions): Promise<DiscoverRun> {
 	let done = 0
 	const results = await Promise.all(
 		kommuner.map(async (k) => {
-			const result = await discoverKommune(o, k, sites.get(k.code), boards.get(k.code))
+			const result = await discoverKommune(
+				o,
+				k,
+				sites.get(k.code),
+				boards.get(k.code),
+				records.get(k.code)
+			)
 			done++
 			o.onKommune?.(k.code, k.name, done, kommuner.length)
 			return result

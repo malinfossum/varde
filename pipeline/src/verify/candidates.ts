@@ -18,6 +18,8 @@ export type CandidateInput = {
 	// The units each page is a source for, by final URL.
 	sharers: ReadonlyMap<string, readonly UnitGroup[]>
 	switchboard?: { phone: string; orgNumber: string }
+	// The org number of the kommune's own Brreg record (KommuneDiscovery.kommuneOrg).
+	kommuneOrg?: string
 	// The kommune's own departments in Brreg (KommuneDiscovery.departments).
 	departments?: readonly string[]
 	// Pages on the kommune's own site: a "Sentralbord" line there is rank 3 for the kommune's units.
@@ -143,14 +145,15 @@ function headlineName(g: UnitGroup, page: ExtractedPage, c: ExtractedCandidate):
 // associations included, and 22 of 22 checked were wrong). A unit is the kommune's when Brreg lists
 // it under the kommune's own record or one of its departments, or, with no Brreg record, when every
 // page of it is on the kommune's site. Without the kommune's Brreg record no Brreg unit can be shown
-// to be the kommune's. An acute unit never gets it: someone in crisis needs the line itself, not a
-// switchboard. Nor does a Nav office, though Brreg files its kommune part under the kommune: Nav
+// to be the kommune's; a record with no switchboard of its own still counts (a kommune page's
+// "Sentralbord" line goes to its units). An acute unit never gets it: someone in crisis needs the
+// line itself, not a switchboard. Nor does a Nav office, though Brreg files its kommune part under the kommune: Nav
 // answers on its own number.
 function kommuneRuns(input: CandidateInput): boolean {
 	const g = input.group
 	if ((input.categories ?? g.categories).includes("nodtjenester")) return false
 	if (isNavOffice(g)) return false
-	const own = input.switchboard?.orgNumber
+	const own = input.kommuneOrg ?? input.switchboard?.orgNumber
 	if (g.unit !== undefined) {
 		if (own === undefined) return false
 		const kommunes = new Set([own, ...(input.departments ?? [])])

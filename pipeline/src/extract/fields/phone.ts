@@ -299,9 +299,11 @@ const NAV_PHONE_HEADING: ReadonlySet<string> = new Set(["telefonnummeret til nav
 // full stop after a digit, so the stop in "kl." stays inside them, or at the end of the line. A
 // colon may follow "Telefontid".
 const NAV_PHONE_TIME = /^telefontid:?\s+(.*?\d)(?:\.(?:\s|$)|$)/iu
+// After the hours, Nav's own sentence about its contact center ("Nav kontaktsenter kan hjelpe deg").
+const NAV_OWN_TEXT = /^nav\b/iu
 
 // Nav's phone box on an office page: the heading "Telefonnummeret til Nav er", the number alone
-// on the next line, then its "Telefontid" line. Nav's contact centre answers for every office
+// on the next line, then its "Telefontid" line. Nav's contact center answers for every office
 // and puts a caller through to it, so the number is the office's rank 1 (ruled 26.11.2026). The
 // general rule would read "Nav" beside it as a possible name and send the number to review. The
 // box becomes a contact block of its own, named by the office's heading, and its index is the
@@ -341,16 +343,30 @@ export function navPhoneBox(
 			block,
 		},
 	]
-	const time = timeLine === undefined ? undefined : NAV_PHONE_TIME.exec(timeLine)?.[1]
-	if (timeLine !== undefined && time !== undefined && timeLine.length <= MAX_QUOTE) {
+	const match = timeLine === undefined ? null : NAV_PHONE_TIME.exec(timeLine)
+	const time = match?.[1]
+	if (
+		timeLine !== undefined &&
+		match !== null &&
+		time !== undefined &&
+		timeLine.length <= MAX_QUOTE
+	) {
 		const formatted = formatHours(time)
+		// The hours stop at the first sentence. What follows must be Nav's own text about the
+		// contact center, or nothing: more hours there would be lost without a word.
+		const rest = timeLine.slice(match[0].length).trim()
+		const review = !formatted.ok
+			? "a time the formatter cannot read"
+			: rest === "" || NAV_OWN_TEXT.test(rest)
+				? undefined
+				: "Nav's phone hours go on past the first sentence"
 		candidates.push({
 			field: "phoneHours",
 			value: formatted.ok ? formatted.text : time,
 			evidence: quote([timeLine]),
 			origin: "unitContact",
 			block,
-			...(formatted.ok ? {} : { review: "a time the formatter cannot read" }),
+			...(review === undefined ? {} : { review }),
 		})
 	}
 	const lines = [title.text, ...body]

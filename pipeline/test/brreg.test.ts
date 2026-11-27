@@ -4,6 +4,7 @@ import {
 	brregRecordUrl,
 	departmentsQuery,
 	kommuneDepartments,
+	kommuneRecords,
 	kommuneSites,
 	kommuneSitesQuery,
 	kommuneSwitchboards,
@@ -170,6 +171,14 @@ describe("the kommune switchboard", () => {
 	it("refuses a mobile-shaped switchboard", () => {
 		const units = parseBrregPage(fixture("komm.json"), "enheter")?.units ?? []
 		expect(units.find((u) => u.kommune === "0301")?.switchboard).toBeUndefined()
+	})
+
+	it("lists every kommune's own record, with or without a switchboard", () => {
+		const units = parseBrregPage(fixture("komm.json"), "enheter")?.units ?? []
+		expect([...kommuneRecords(units)]).toEqual([
+			["3405", "999999981"],
+			["0301", "999999982"],
+		])
 	})
 
 	it("still reads no telefon for any other unit", () => {
