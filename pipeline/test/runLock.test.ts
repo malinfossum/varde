@@ -5,6 +5,7 @@ import {
 	readdirSync,
 	readFileSync,
 	rmSync,
+	statSync,
 	writeFileSync,
 } from "node:fs"
 import { tmpdir } from "node:os"
@@ -68,6 +69,49 @@ describe("holdCache", () => {
 		expect(() => holdCache(dir, isAlive)).toThrow(CacheBusyError)
 		expect(readFileSync(lockOf(dir), "utf8")).toBe("5151\n")
 		expect(readdirSync(dir)).toEqual(["run.lock"])
+	})
+
+	it("never moves a lock another process took over in between, so a third one cannot slip in", () => {
+		const dir = pagesDir()
+		writeFileSync(lockOf(dir), "4242\n")
+		let fileOf5151: bigint | undefined
+		const isAlive = (pid: number) => {
+			if (pid === 4242) {
+				rmSync(lockOf(dir))
+				writeFileSync(lockOf(dir), "5151\n")
+				fileOf5151 = statSync(lockOf(dir), { bigint: true }).ino
+				return false
+			}
+			return pid === 5151
+		}
+		expect(() => holdCache(dir, isAlive)).toThrow(CacheBusyError)
+		// The same file, never moved aside and put back: while it is away, a third process would
+		// find the place free and hold the cache beside 5151.
+		expect(statSync(lockOf(dir), { bigint: true }).ino).toBe(fileOf5151)
+	})
+
+	it("refuses while another process takes a stale lock over, and names its guard file", () => {
+		const dir = pagesDir()
+		writeFileSync(lockOf(dir), "4242\n")
+		writeFileSync(join(dir, "run.lock.takeover"), "5151\n")
+		expect(() => holdCache(dir, () => false)).toThrow("pages/run.lock.takeover")
+		expect(readFileSync(lockOf(dir), "utf8")).toBe("4242\n")
+		expect(readdirSync(dir).sort()).toEqual(["run.lock", "run.lock.takeover"])
+	})
+
+	it("removes its guard file after a takeover", () => {
+		const dir = pagesDir()
+		writeFileSync(lockOf(dir), "4242\n")
+		const held = holdCache(dir, () => false)
+		expect(readdirSync(dir)).toEqual(["run.lock"])
+		held.release()
+	})
+
+	it("refuses an empty lock: its process has made it and not yet written its id", () => {
+		const dir = pagesDir()
+		writeFileSync(lockOf(dir), "")
+		expect(() => holdCache(dir, () => false)).toThrow(CacheBusyError)
+		expect(readFileSync(lockOf(dir), "utf8")).toBe("")
 	})
 
 	it("takes over a lock it cannot read a process id from", () => {

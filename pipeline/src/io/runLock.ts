@@ -1,22 +1,15 @@
-import { randomUUID } from "node:crypto"
-import {
-	closeSync,
-	mkdirSync,
-	openSync,
-	readFileSync,
-	renameSync,
-	rmSync,
-	writeFileSync,
-} from "node:fs"
+import { closeSync, mkdirSync, openSync, readFileSync, rmSync, writeFileSync } from "node:fs"
 import { basename, join } from "node:path"
 
 export const RUN_LOCK = "run.lock"
+// Held for the few steps of a takeover, so only one process removes a stale lock.
+export const TAKEOVER = `${RUN_LOCK}.takeover`
 
 // The message names the lock file by its folder only, never a machine path: Actions logs are public.
 export class CacheBusyError extends Error {
-	constructor(dir: string) {
+	constructor(dir: string, file = RUN_LOCK) {
 		super(
-			`another discover, fetch, extract or verify is running on this cache: ${basename(dir)}/${RUN_LOCK} holds its process id. If none is running, delete that file and start again`
+			`another discover, fetch, extract or verify is running on this cache: ${basename(dir)}/${file} holds its process id. If none is running, delete that file and start again`
 		)
 		this.name = "CacheBusyError"
 	}
@@ -59,28 +52,24 @@ function create(path: string, text = `${process.pid}\n`): boolean {
 	return true
 }
 
-// Takes over the stale lock whose text I read. Two processes can find one lock stale at once, and
-// a remove followed by a create lets the slower one delete the lock the faster one just made. A
-// rename is one step, so the lock moves aside under a name of my own first, and then I look at
-// what moved: the stale text is removed and the place is mine to try; anything else is another
-// process's new lock, which goes back unless a third process took the place in the meantime.
-function takeOver(path: string, stale: string | undefined): boolean {
-	const aside = `${path}.stale-${process.pid}-${randomUUID()}`
+// Takes over the stale lock whose text I read. Two processes can find one lock stale at once,
+// and a remove followed by a create lets the slower one delete the lock the faster one just made.
+// Moving the lock aside to look at it first is no cure: while it is away, a third process finds
+// the place free and holds the cache beside the one whose lock is moved. So a takeover holds the
+// guard file, and only its holder removes a lock, after it reads the same stale text again. A
+// guard left by a crash in those few steps stays until I delete it, as its message says.
+function takeOver(dir: string, path: string, stale: string | undefined): void {
+	const guard = join(dir, TAKEOVER)
+	if (!create(guard)) throw new CacheBusyError(dir, TAKEOVER)
 	try {
-		renameSync(path, aside)
-	} catch (err) {
-		// Gone already: another process removed it, so the place is free to try.
-		if ((err as { code?: string }).code === "ENOENT") return create(path)
-		throw err
+		const now = readText(path)
+		if (now !== undefined && now !== stale) throw new CacheBusyError(dir)
+		if (now !== undefined) rmSync(path, { force: true })
+		// A process that found the place free in between holds it now.
+		if (!create(path)) throw new CacheBusyError(dir)
+	} finally {
+		rmSync(guard, { force: true })
 	}
-	const moved = readText(aside)
-	if (moved !== stale) {
-		if (moved !== undefined) create(path, moved)
-		rmSync(aside, { force: true })
-		return false
-	}
-	rmSync(aside, { force: true })
-	return create(path)
 }
 
 // One process per cache. Two fetch runs in two terminal tabs would interleave the journal and
@@ -95,10 +84,11 @@ export function holdCache(
 	const path = join(dir, RUN_LOCK)
 	if (!create(path)) {
 		const text = readText(path)
+		// Empty: its process has made it and not yet written its id.
+		if (text === "") throw new CacheBusyError(dir)
 		const pid = pidIn(text)
 		if (pid !== undefined && isAlive(pid)) throw new CacheBusyError(dir)
-		// Another process took it over in between: it is busy after all.
-		if (!takeOver(path, text)) throw new CacheBusyError(dir)
+		takeOver(dir, path, text)
 	}
 	let released = false
 	return {
