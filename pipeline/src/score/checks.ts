@@ -17,6 +17,10 @@ export const RULINGS = ["keyStale", "pipelineWrong", "unclear", "right"] as cons
 // holds for that value only: when the lock's value changes, the check no longer matches it. The
 // fingerprint stands in for the value because pilot-checks.json is reviewed and committed, and the
 // values of the kommuner that block ClaudeBot must never enter it.
+// It hides the value from view only. It is unsalted, so a value from a small space (an 8-digit
+// phone has 10^8) can be found again by hashing every candidate, which takes minutes. That is
+// enough here: the aim is that no session reads the value, and the lock files hold the values in
+// the open anyway. A keyed hash would need its key in CI, where the golden test recomputes it.
 export function valueFingerprint(field: FieldName, value: FieldValue): string {
 	return sha256Of(comparable(field, value))
 }
@@ -136,31 +140,57 @@ export function readKnownWrong(path: string): KnownWrong {
 	return readChecked(path, KnownWrong)
 }
 
-// The golden test's ratchet over disagreements: a wrong value the list lacks, and a listed one
-// that no longer occurs, both by key row, unit and field. Sample entries have no key row;
-// goneSamples checks them.
+// The fingerprints I ruled pipeline wrong, by place. known-wrong.json lists a place only, so a
+// listed value holds while the lock keeps the value I ruled on: a new wrong value there is unlisted.
+function ruledWrong(checks: PilotChecks): Set<string> {
+	return new Set(
+		checks.checks
+			.filter((c) => c.by === "me" && c.ruling === "pipelineWrong")
+			.map((c) => `${identity(c)}|${c.fingerprint}`)
+	)
+}
+
+// The golden test's ratchet over disagreements: a wrong value the list lacks, or holds for another
+// value than I ruled on, and a listed one that no longer occurs, by key row, unit and field.
+// Sample entries have no key row; goneSamples checks them.
 export function ratchet(
 	wrong: readonly Wrong[],
-	known: KnownWrong
+	known: KnownWrong,
+	checks: PilotChecks
 ): { unlisted: Wrong[]; gone: KnownWrongEntry[] } {
-	const at = (keyId: number | undefined, unitId: string, field: string) =>
-		`${keyId ?? ""}|${unitId}|${field}`
+	const place = (w: Wrong) => identity({ kind: "disagreement", ...w })
 	const listed = known.entries.filter((e) => e.kind === "disagreement")
-	const listedAt = new Set(listed.map((e) => at(e.keyId, e.unitId, e.field)))
-	const wrongAt = new Set(wrong.map((w) => at(w.keyId, w.unitId, w.field)))
+	const listedAt = new Set(listed.map(identity))
+	const ruled = ruledWrong(checks)
+	const wrongAt = new Set(wrong.map(place))
 	return {
-		unlisted: wrong.filter((w) => !listedAt.has(at(w.keyId, w.unitId, w.field))),
-		gone: listed.filter((e) => !wrongAt.has(at(e.keyId, e.unitId, e.field))),
+		unlisted: wrong.filter(
+			(w) => !listedAt.has(place(w)) || !ruled.has(`${place(w)}|${w.fingerprint}`)
+		),
+		gone: listed.filter((e) => !wrongAt.has(identity(e))),
 	}
 }
 
-// A listed sample is gone when no committed lock still holds that unit's field as accepted.
-export function goneSamples(known: KnownWrong, locks: readonly LockFile[]): KnownWrongEntry[] {
+// A listed sample is gone when no committed lock still holds that unit's field as accepted with
+// the value I ruled pipeline wrong.
+export function goneSamples(
+	known: KnownWrong,
+	locks: readonly LockFile[],
+	checks: PilotChecks
+): KnownWrongEntry[] {
+	const ruled = ruledWrong(checks)
 	return known.entries.filter(
 		(e) =>
 			e.kind === "sample" &&
 			!locks.some((l) =>
-				l.units.some((u) => u.unitId === e.unitId && u.fields[e.field]?.status === "accepted")
+				l.units.some((u) => {
+					const f = u.unitId === e.unitId ? u.fields[e.field] : undefined
+					return (
+						f?.status === "accepted" &&
+						f.value !== undefined &&
+						ruled.has(`${identity(e)}|${valueFingerprint(e.field, f.value)}`)
+					)
+				})
 			)
 	)
 }

@@ -66,12 +66,12 @@ describe("golden test", () => {
 	const wrong = [...result.wrong, ...result.badgeWrong].filter((w) => !keyIsWrong(checks, w))
 
 	it("finds no wrong value in the key kommuner that known-wrong.json does not list", () => {
-		expect(ratchet(wrong, known).unlisted).toEqual([])
+		expect(ratchet(wrong, known, checks).unlisted).toEqual([])
 	})
 
 	it("lists no wrong value that no longer occurs", () => {
-		expect(ratchet(wrong, known).gone).toEqual([])
-		expect(goneSamples(known, locks)).toEqual([])
+		expect(ratchet(wrong, known, checks).gone).toEqual([])
+		expect(goneSamples(known, locks, checks)).toEqual([])
 	})
 
 	it("lists exactly the values I ruled pipeline wrong in pilot-checks.json", () => {
@@ -88,18 +88,28 @@ describe("golden test", () => {
 				fingerprint: valueFingerprint("phone", wrongPhone),
 			},
 		])
-		expect(ratchet(r.wrong, { entries: [] }).unlisted).toEqual(r.wrong)
-		const listed = {
-			entries: [
+		expect(ratchet(r.wrong, { entries: [] }, { checks: [] }).unlisted).toEqual(r.wrong)
+		const place = {
+			kind: "disagreement" as const,
+			keyId: row.id,
+			unitId: "org:999999999",
+			field: "phone" as const,
+		}
+		const listed = { entries: [place] }
+		const ruledOn = (phone: string) => ({
+			checks: [
 				{
-					kind: "disagreement" as const,
-					keyId: row.id,
-					unitId: "org:999999999",
-					field: "phone" as const,
+					...place,
+					fingerprint: valueFingerprint("phone", phone),
+					ruling: "pipelineWrong" as const,
+					note: "The source page shows another number.",
+					by: "me" as const,
 				},
 			],
-		}
-		expect(ratchet(r.wrong, listed)).toEqual({ unlisted: [], gone: [] })
+		})
+		expect(ratchet(r.wrong, listed, ruledOn(wrongPhone))).toEqual({ unlisted: [], gone: [] })
+		// The list holds the place, but my ruling was on another value: the new one goes red.
+		expect(ratchet(r.wrong, listed, ruledOn("00 00 00 00")).unlisted).toEqual(r.wrong)
 	})
 
 	it("goes red on a listed wrong value that no longer occurs", () => {
@@ -110,9 +120,9 @@ describe("golden test", () => {
 			unitId: "org:999999999",
 			field: "phone" as const,
 		}
-		expect(ratchet([], { entries: [fixed] }).gone).toEqual([fixed])
+		expect(ratchet([], { entries: [fixed] }, { checks: [] }).gone).toEqual([fixed])
 		const sampled = { kind: "sample" as const, unitId: "org:999999998", field: "phone" as const }
-		expect(goneSamples({ entries: [sampled] }, [planted().lock])).toEqual([sampled])
+		expect(goneSamples({ entries: [sampled] }, [planted().lock], { checks: [] })).toEqual([sampled])
 	})
 
 	it("goes red when a pipeline wrong ruling of mine is missing from the list", () => {
