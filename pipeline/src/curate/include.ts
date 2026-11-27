@@ -172,14 +172,12 @@ export function matchUnits(input: MatchInput): MatchResult {
 	// address only, and its heading is exactly the name of one office, the page keeps only the units
 	// with exactly that name: the office, or its kommune part, which foldIntoNavOffices joins to the
 	// office or keeps apart when I answered no to it. With none of them, the page stands alone and
-	// the fold joins it to the office. An office I answered no to takes no page this way.
+	// the fold joins it to the office; a national page cannot stand alone, so it keeps its units.
+	// An office is a unit on a nav.no office page, as in foldIntoNavOffices. An office I answered no
+	// to takes no page this way.
 	const excluded = input.excluded ?? new Set<string>()
 	const offices = [
-		...new Set(
-			usable.flatMap((p) =>
-				isNavOfficeUrl(p.finalUrl) && !weakOnly.has(p) ? (unitsOf.get(p) ?? []) : []
-			)
-		),
+		...new Set(usable.flatMap((p) => (isNavOfficeUrl(p.finalUrl) ? (unitsOf.get(p) ?? []) : []))),
 	]
 	for (const p of weakOnly) {
 		const heading = pageName(p)
@@ -189,7 +187,8 @@ export function matchUnits(input: MatchInput): MatchResult {
 		if (office.length !== 1) continue
 		const o = office[0] as DiscoveredUnit
 		if (excluded.has(unitId({ orgNumber: o.orgNumber, name: o.name }))) continue
-		unitsOf.set(p, (unitsOf.get(p) ?? []).filter(exact))
+		const named = (unitsOf.get(p) ?? []).filter(exact)
+		if (named.length > 0 || !input.national.has(p.url)) unitsOf.set(p, named)
 	}
 	for (const p of usable)
 		for (const u of unitsOf.get(p) ?? []) pagesOf.set(u, [...(pagesOf.get(u) ?? []), p])

@@ -402,6 +402,30 @@ describe("matchUnits: the kommune's page about a Nav office", () => {
 		expect(result.groups[1]?.pages.map((p) => p.finalUrl)).toEqual([`${K}/nav/`])
 	})
 
+	it("knows the office by its nav.no page even when that page carries no org number", () => {
+		const result = matchUnits({
+			...base,
+			national,
+			units: [atStorgata, wider],
+			pages: [page(NAV_PAGE, {}, "Nav Eksempel"), page(`${K}/nav/`, {}, "Nav Eksempel")],
+		})
+		expect(result.groups.map((g) => g.unitId)).toEqual(["org:999999993"])
+	})
+
+	it("never takes a national page from the only unit that matches it", () => {
+		const OTHER = "https://www.eksempel.no/nav-eksempel"
+		const result = matchUnits({
+			...base,
+			national: new Set([NAV_PAGE, OTHER]),
+			units: [state, wider],
+			pages: [navPage, page(OTHER, {}, "Nav Eksempel")],
+		})
+		expect(result.nationalUnmatched).toBe(0)
+		expect(
+			result.groups.find((g) => g.unitId === "org:999999995")?.pages.map((p) => p.url)
+		).toEqual([OTHER])
+	})
+
 	it("still shares a page whose heading is not exactly the office's name", () => {
 		const result = matchUnits({
 			...base,
