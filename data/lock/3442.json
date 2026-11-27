@@ -1,12 +1,12 @@
 {
 	"kommune": "3442",
 	"inputs": {
-		"extraction": "sha256:d6b9bf95766167c3d147a8a29d0a7f59edcb95f533e100244d14c1bf4f95edbb",
-		"discover": "sha256:80fba183ba950667bd45b41563c51693f3cf36532360e2e34a6f6820f99558b8",
-		"national": "sha256:b1bcb011b48ab138a21e5201d5ec2438a79e8ee9386ece7cd4a52e5fba3e5a5c",
+		"extraction": "sha256:3987353a996a04806184f7d372194cddf6541dec5bd83853264e97a5d678e0b5",
+		"discover": "sha256:9bc337519ab75c1ac7649ae9d36e8448baf7ee5ee22756957335fb00b5d03332",
+		"national": "sha256:8328a4ca56a8a533da225bc68924404f2dc116bd04c23c4e03b1e78b980f042b",
 		"curated": "sha256:6ae0e7b08e4ce7450a759a13954ff104131785ae7dbb5798702cd8cbfe54e2da",
 		"nklm": "2026-01-01",
-		"rules": 18
+		"rules": 21
 	},
 	"units": [
 		{
@@ -22,45 +22,6 @@
 				}
 			],
 			"fields": {
-				"phone": {
-					"status": "accepted",
-					"value": "61 14 15 00",
-					"role": "Sentralbord",
-					"origin": "register",
-					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/964949859",
-					"evidence": {
-						"kind": "register",
-						"register": "brreg",
-						"recordId": "964949859"
-					},
-					"fetchedAt": "2026-11-18T13:45:52Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true,
-							"reason": "register brreg (nlod)"
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "register brreg"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
 				"address": {
 					"status": "review",
 					"value": "Bøverbrugata 5A",
@@ -72,7 +33,7 @@
 						"recordId": "819052662"
 					},
 					"fetchedAt": "2026-11-18T13:45:52Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
+					"verifiedAt": "2026-11-27T11:56:47Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -114,7 +75,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:45:52Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
+					"verifiedAt": "2026-11-27T11:56:47Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -161,45 +122,6 @@
 				}
 			],
 			"fields": {
-				"phone": {
-					"status": "accepted",
-					"value": "61 14 15 00",
-					"role": "Sentralbord",
-					"origin": "register",
-					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/964949859",
-					"evidence": {
-						"kind": "register",
-						"register": "brreg",
-						"recordId": "964949859"
-					},
-					"fetchedAt": "2026-11-18T13:43:10Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true,
-							"reason": "register brreg (nlod)"
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "register brreg"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
 				"website": {
 					"status": "accepted",
 					"value": "https://ostre-toten-idrettsraad.idrettenonline.no/access/websiteIsOffline",
@@ -212,7 +134,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:43:10Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
+					"verifiedAt": "2026-11-27T11:56:47Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -259,45 +181,6 @@
 				}
 			],
 			"fields": {
-				"phone": {
-					"status": "accepted",
-					"value": "61 14 15 00",
-					"role": "Sentralbord",
-					"origin": "register",
-					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/964949859",
-					"evidence": {
-						"kind": "register",
-						"register": "brreg",
-						"recordId": "964949859"
-					},
-					"fetchedAt": "2026-11-18T13:45:36Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true,
-							"reason": "register brreg (nlod)"
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "register brreg"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
 				"address": {
 					"status": "review",
 					"value": "2850 LENA",
@@ -309,7 +192,7 @@
 						"recordId": "872398392"
 					},
 					"fetchedAt": "2026-11-18T13:45:36Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
+					"verifiedAt": "2026-11-27T11:56:47Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -351,7 +234,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:45:36Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
+					"verifiedAt": "2026-11-27T11:56:47Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -389,7 +272,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:45:36Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
+					"verifiedAt": "2026-11-27T11:56:47Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -435,45 +318,6 @@
 				}
 			],
 			"fields": {
-				"phone": {
-					"status": "accepted",
-					"value": "61 14 15 00",
-					"role": "Sentralbord",
-					"origin": "register",
-					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/964949859",
-					"evidence": {
-						"kind": "register",
-						"register": "brreg",
-						"recordId": "964949859"
-					},
-					"fetchedAt": "2026-11-18T13:45:54Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true,
-							"reason": "register brreg (nlod)"
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "register brreg"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
 				"website": {
 					"status": "accepted",
 					"value": "https://nfl.no/",
@@ -486,7 +330,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:45:54Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
+					"verifiedAt": "2026-11-27T11:56:47Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -533,45 +377,6 @@
 				}
 			],
 			"fields": {
-				"phone": {
-					"status": "accepted",
-					"value": "61 14 15 00",
-					"role": "Sentralbord",
-					"origin": "register",
-					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/964949859",
-					"evidence": {
-						"kind": "register",
-						"register": "brreg",
-						"recordId": "964949859"
-					},
-					"fetchedAt": "2026-11-18T13:45:36Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true,
-							"reason": "register brreg (nlod)"
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "register brreg"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
 				"address": {
 					"status": "accepted",
 					"value": "Vågevegen 43, 2850 LENA",
@@ -584,7 +389,7 @@
 						"recordId": "926002910"
 					},
 					"fetchedAt": "2026-11-18T13:45:36Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
+					"verifiedAt": "2026-11-27T11:56:47Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -623,7 +428,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:45:36Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
+					"verifiedAt": "2026-11-27T11:56:47Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -661,7 +466,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:45:36Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
+					"verifiedAt": "2026-11-27T11:56:47Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -707,45 +512,6 @@
 				}
 			],
 			"fields": {
-				"phone": {
-					"status": "accepted",
-					"value": "61 14 15 00",
-					"role": "Sentralbord",
-					"origin": "register",
-					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/964949859",
-					"evidence": {
-						"kind": "register",
-						"register": "brreg",
-						"recordId": "964949859"
-					},
-					"fetchedAt": "2026-11-18T13:45:41Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true,
-							"reason": "register brreg (nlod)"
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "register brreg"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
 				"address": {
 					"status": "accepted",
 					"value": "Rådhusalleen 18, 2850 LENA",
@@ -758,7 +524,7 @@
 						"recordId": "929743032"
 					},
 					"fetchedAt": "2026-11-18T13:45:41Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
+					"verifiedAt": "2026-11-27T11:56:47Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -797,7 +563,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:45:41Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
+					"verifiedAt": "2026-11-27T11:56:47Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -837,7 +603,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:45:41Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
+					"verifiedAt": "2026-11-27T11:56:47Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -884,45 +650,6 @@
 				}
 			],
 			"fields": {
-				"phone": {
-					"status": "accepted",
-					"value": "61 14 15 00",
-					"role": "Sentralbord",
-					"origin": "register",
-					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/964949859",
-					"evidence": {
-						"kind": "register",
-						"register": "brreg",
-						"recordId": "964949859"
-					},
-					"fetchedAt": "2026-11-18T13:43:33Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true,
-							"reason": "register brreg (nlod)"
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "register brreg"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
 				"website": {
 					"status": "accepted",
 					"value": "https://www.glommen-mjosen.no/",
@@ -935,7 +662,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:43:33Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
+					"verifiedAt": "2026-11-27T11:56:47Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -982,45 +709,6 @@
 				}
 			],
 			"fields": {
-				"phone": {
-					"status": "accepted",
-					"value": "61 14 15 00",
-					"role": "Sentralbord",
-					"origin": "register",
-					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/964949859",
-					"evidence": {
-						"kind": "register",
-						"register": "brreg",
-						"recordId": "964949859"
-					},
-					"fetchedAt": "2026-11-18T13:15:00Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true,
-							"reason": "register brreg (nlod)"
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "register brreg"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
 				"website": {
 					"status": "accepted",
 					"value": "https://hudportalen.no/",
@@ -1033,7 +721,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:15:00Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
+					"verifiedAt": "2026-11-27T11:56:47Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1072,7 +760,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:15:00Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
+					"verifiedAt": "2026-11-27T11:56:47Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1135,7 +823,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:33:08Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
+					"verifiedAt": "2026-11-27T11:56:47Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1162,27 +850,63 @@
 				},
 				"phone": {
 					"status": "accepted",
-					"value": "61 14 15 00",
-					"role": "Sentralbord",
-					"origin": "register",
-					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/964949859",
+					"value": "55 55 33 33",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.nav.no/kontor/nav-ostre-toten",
 					"evidence": {
-						"kind": "register",
-						"register": "brreg",
-						"recordId": "964949859"
+						"kind": "quote",
+						"quotes": [
+							"Telefonnummeret til [navn] er",
+							"55 55 33 33"
+						]
 					},
 					"fetchedAt": "2026-11-18T13:33:08Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
+					"verifiedAt": "2026-11-27T11:56:47Z",
 					"gates": [
 						{
 							"gate": "source",
-							"pass": true,
-							"reason": "register brreg (nlod)"
+							"pass": true
 						},
 						{
 							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
 							"pass": true,
-							"reason": "register brreg"
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phoneHours": {
+					"status": "accepted",
+					"value": "hverdager kl. 09:00–15:00",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.nav.no/kontor/nav-ostre-toten",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Telefontid hverdager kl. 9–15. [navn] kontaktsenter kan hjelpe deg, eller sette deg i kontakt med [navn] ditt."
+						]
+					},
+					"fetchedAt": "2026-11-18T13:33:08Z",
+					"verifiedAt": "2026-11-27T11:56:47Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
 						},
 						{
 							"gate": "validity",
@@ -1211,7 +935,7 @@
 						"recordId": "0528"
 					},
 					"fetchedAt": "2026-11-18T13:33:08Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
+					"verifiedAt": "2026-11-27T11:56:47Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1252,7 +976,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:33:08Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
+					"verifiedAt": "2026-11-27T11:56:47Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1289,7 +1013,7 @@
 						"recordId": "0528"
 					},
 					"fetchedAt": "2026-11-18T13:33:08Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
+					"verifiedAt": "2026-11-27T11:56:47Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1328,7 +1052,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:33:08Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
+					"verifiedAt": "2026-11-27T11:56:47Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1375,45 +1099,6 @@
 				}
 			],
 			"fields": {
-				"phone": {
-					"status": "accepted",
-					"value": "61 14 15 00",
-					"role": "Sentralbord",
-					"origin": "register",
-					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/964949859",
-					"evidence": {
-						"kind": "register",
-						"register": "brreg",
-						"recordId": "964949859"
-					},
-					"fetchedAt": "2026-11-17T22:02:36Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true,
-							"reason": "register brreg (nlod)"
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "register brreg"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
 				"email": {
 					"status": "accepted",
 					"value": "post@lions.no",
@@ -1426,7 +1111,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-17T22:02:36Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
+					"verifiedAt": "2026-11-27T11:56:47Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1463,7 +1148,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-17T22:02:36Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
+					"verifiedAt": "2026-11-27T11:56:47Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1501,7 +1186,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-17T22:02:36Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
+					"verifiedAt": "2026-11-27T11:56:47Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1560,7 +1245,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:24:18Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
+					"verifiedAt": "2026-11-27T11:56:47Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1597,7 +1282,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:24:18Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
+					"verifiedAt": "2026-11-27T11:56:47Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1637,7 +1322,7 @@
 						"recordId": "993926515"
 					},
 					"fetchedAt": "2026-11-18T13:24:18Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
+					"verifiedAt": "2026-11-27T11:56:47Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1668,7 +1353,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.revmatiker.no/ditt-lokallag/oppland/ostre-toten-2/",
 					"fetchedAt": "2026-11-18T13:24:18Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
+					"verifiedAt": "2026-11-27T11:56:47Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1708,7 +1393,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:24:18Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
+					"verifiedAt": "2026-11-27T11:56:47Z",
 					"gates": [
 						{
 							"gate": "source",

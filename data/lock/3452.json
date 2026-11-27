@@ -1,12 +1,12 @@
 {
 	"kommune": "3452",
 	"inputs": {
-		"extraction": "sha256:ab3233cb81536658128a83be1687dafc240a2f7a10b0479576ef96365cab565d",
-		"discover": "sha256:50f18f19df423be7d18ea433763e7cc9d1cfb444ae374980f330322cd8915d91",
-		"national": "sha256:b1bcb011b48ab138a21e5201d5ec2438a79e8ee9386ece7cd4a52e5fba3e5a5c",
+		"extraction": "sha256:44deecd4a99a40e40ace0181ab4c8f0c0aae82a2f85a7656261eff6ded09a9c1",
+		"discover": "sha256:04ec7ea8c25e63ab44abc380c2857bee4dbdce494d5d9a0834537d28bf649085",
+		"national": "sha256:8328a4ca56a8a533da225bc68924404f2dc116bd04c23c4e03b1e78b980f042b",
 		"curated": "sha256:dc8b0566d060ed98054c93ff73723ad1e5db2beab787fd6caa14374f506a0af4",
 		"nklm": "2026-01-01",
-		"rules": 18
+		"rules": 21
 	},
 	"units": [
 		{
@@ -22,45 +22,6 @@
 				}
 			],
 			"fields": {
-				"phone": {
-					"status": "accepted",
-					"value": "61 34 50 00",
-					"role": "Sentralbord",
-					"origin": "register",
-					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/961382157",
-					"evidence": {
-						"kind": "register",
-						"register": "brreg",
-						"recordId": "961382157"
-					},
-					"fetchedAt": "2026-11-18T13:21:55Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true,
-							"reason": "register brreg (nlod)"
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "register brreg"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
 				"email": {
 					"status": "accepted",
 					"value": "post@valdres.nvio.no",
@@ -73,7 +34,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:21:55Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
+					"verifiedAt": "2026-11-27T11:56:47Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -110,7 +71,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:21:55Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
+					"verifiedAt": "2026-11-27T11:56:47Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -157,50 +118,11 @@
 				}
 			],
 			"fields": {
-				"phone": {
-					"status": "accepted",
-					"value": "61 34 50 00",
-					"role": "Sentralbord",
-					"origin": "register",
-					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/961382157",
-					"evidence": {
-						"kind": "register",
-						"register": "brreg",
-						"recordId": "961382157"
-					},
-					"fetchedAt": "2026-11-18T13:50:16Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true,
-							"reason": "register brreg (nlod)"
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "register brreg"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
 				"email": {
 					"status": "dropped",
 					"sourceUrl": "https://www.vs-hytteforening.no/",
 					"fetchedAt": "2026-11-18T13:50:16Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
+					"verifiedAt": "2026-11-27T11:56:47Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -240,7 +162,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:50:16Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
+					"verifiedAt": "2026-11-27T11:56:47Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -299,7 +221,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:49:59Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
+					"verifiedAt": "2026-11-27T11:56:47Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -338,7 +260,7 @@
 						"recordId": "913514866"
 					},
 					"fetchedAt": "2026-11-18T13:49:59Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
+					"verifiedAt": "2026-11-27T11:56:47Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -372,7 +294,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.syndinposten.no/",
 					"fetchedAt": "2026-11-18T13:49:59Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
+					"verifiedAt": "2026-11-27T11:56:47Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -412,7 +334,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:49:59Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
+					"verifiedAt": "2026-11-27T11:56:47Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -459,45 +381,6 @@
 				}
 			],
 			"fields": {
-				"phone": {
-					"status": "accepted",
-					"value": "61 34 50 00",
-					"role": "Sentralbord",
-					"origin": "register",
-					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/961382157",
-					"evidence": {
-						"kind": "register",
-						"register": "brreg",
-						"recordId": "961382157"
-					},
-					"fetchedAt": "2026-11-18T13:07:08Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true,
-							"reason": "register brreg (nlod)"
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "register brreg"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
 				"website": {
 					"status": "accepted",
 					"value": "https://mentalhelse.no/?person=oddrun-beyer-holm",
@@ -510,7 +393,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:07:08Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
+					"verifiedAt": "2026-11-27T11:56:47Z",
 					"gates": [
 						{
 							"gate": "source",

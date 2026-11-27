@@ -1,12 +1,12 @@
 {
 	"kommune": "3434",
 	"inputs": {
-		"extraction": "sha256:dff84d5ffbeb3f61e825964e4d25b8dd90a286b0e5ffa104c9eb102590406a1d",
-		"discover": "sha256:a1817321431d4974367a4cfca693b32dc9884b91e4cba84773b46de1193c3a36",
-		"national": "sha256:b1bcb011b48ab138a21e5201d5ec2438a79e8ee9386ece7cd4a52e5fba3e5a5c",
+		"extraction": "sha256:f7d7a4820781edfe3f58896dfdab61ed1e27d6d9747842dfce5cbd33a03fd78f",
+		"discover": "sha256:b963a98ad011e8bc5f969b64b0e5ef2b2040102fd274b30e894aa4c7a721ced3",
+		"national": "sha256:8328a4ca56a8a533da225bc68924404f2dc116bd04c23c4e03b1e78b980f042b",
 		"curated": "sha256:758303e3d1f15faf306c9d8de664377302a433cd3ca0373f9fefa3aeeee6ac26",
 		"nklm": "2026-01-01",
-		"rules": 18
+		"rules": 21
 	},
 	"units": [
 		{
@@ -22,50 +22,11 @@
 				}
 			],
 			"fields": {
-				"phone": {
-					"status": "accepted",
-					"value": "61 21 73 00",
-					"role": "Sentralbord",
-					"origin": "register",
-					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/959377677",
-					"evidence": {
-						"kind": "register",
-						"register": "brreg",
-						"recordId": "959377677"
-					},
-					"fetchedAt": "2026-11-18T13:42:36Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true,
-							"reason": "register brreg (nlod)"
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "register brreg"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
 				"email": {
 					"status": "dropped",
 					"sourceUrl": "https://torjonsson.no/",
 					"fetchedAt": "2026-11-18T13:42:36Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
+					"verifiedAt": "2026-11-27T11:56:47Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -105,7 +66,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:42:36Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
+					"verifiedAt": "2026-11-27T11:56:47Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -152,45 +113,6 @@
 				}
 			],
 			"fields": {
-				"phone": {
-					"status": "accepted",
-					"value": "61 21 73 00",
-					"role": "Sentralbord",
-					"origin": "register",
-					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/959377677",
-					"evidence": {
-						"kind": "register",
-						"register": "brreg",
-						"recordId": "959377677"
-					},
-					"fetchedAt": "2026-11-18T13:42:23Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true,
-							"reason": "register brreg (nlod)"
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "register brreg"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
 				"address": {
 					"status": "accepted",
 					"value": "Gamelvegen 7, 2686 LOM",
@@ -203,7 +125,7 @@
 						"recordId": "998333903"
 					},
 					"fetchedAt": "2026-11-18T13:42:23Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
+					"verifiedAt": "2026-11-27T11:56:47Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -242,7 +164,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:42:23Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
+					"verifiedAt": "2026-11-27T11:56:47Z",
 					"gates": [
 						{
 							"gate": "source",

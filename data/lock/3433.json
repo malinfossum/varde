@@ -1,12 +1,12 @@
 {
 	"kommune": "3433",
 	"inputs": {
-		"extraction": "sha256:388724d4289e14c3a5268a507f043e3d348600840fcbadf4ef9fbdf99509bd58",
-		"discover": "sha256:7a94a9e5255c283196cbc419efd8dcc4a91c223d56725f715ef6d4fed1a0f0cd",
-		"national": "sha256:b1bcb011b48ab138a21e5201d5ec2438a79e8ee9386ece7cd4a52e5fba3e5a5c",
+		"extraction": "sha256:99b4785b3050d7b98c67bd441220fce5414f4d3ee1d6b6ba7947633b07b83b24",
+		"discover": "sha256:b24195e3f61e61f0ab949bc579c683feeb788e70cbd8068908a347e2b9ca7cfc",
+		"national": "sha256:8328a4ca56a8a533da225bc68924404f2dc116bd04c23c4e03b1e78b980f042b",
 		"curated": "sha256:a0446597403434ab801cde39e9b63cb68481b1ad7c48fc100b0dc3305a601488",
 		"nklm": "2026-01-01",
-		"rules": 18
+		"rules": 21
 	},
 	"units": [
 		{
@@ -22,45 +22,6 @@
 				}
 			],
 			"fields": {
-				"phone": {
-					"status": "accepted",
-					"value": "61 21 70 00",
-					"role": "Sentralbord",
-					"origin": "register",
-					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/961381096",
-					"evidence": {
-						"kind": "register",
-						"register": "brreg",
-						"recordId": "961381096"
-					},
-					"fetchedAt": "2026-11-18T13:42:08Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true,
-							"reason": "register brreg (nlod)"
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "register brreg"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
 				"website": {
 					"status": "accepted",
 					"value": "https://www.janmagnusbruheim.no/",
@@ -73,7 +34,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:42:08Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
+					"verifiedAt": "2026-11-27T11:56:47Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -113,7 +74,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:42:08Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
+					"verifiedAt": "2026-11-27T11:56:47Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -176,7 +137,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:29:29Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
+					"verifiedAt": "2026-11-27T11:56:47Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -203,27 +164,63 @@
 				},
 				"phone": {
 					"status": "accepted",
-					"value": "61 21 70 00",
-					"role": "Sentralbord",
-					"origin": "register",
-					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/961381096",
+					"value": "55 55 33 33",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.nav.no/kontor/nav-lom-skjak",
 					"evidence": {
-						"kind": "register",
-						"register": "brreg",
-						"recordId": "961381096"
+						"kind": "quote",
+						"quotes": [
+							"Telefonnummeret til [navn] er",
+							"55 55 33 33"
+						]
 					},
 					"fetchedAt": "2026-11-18T13:29:29Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
+					"verifiedAt": "2026-11-27T11:56:47Z",
 					"gates": [
 						{
 							"gate": "source",
-							"pass": true,
-							"reason": "register brreg (nlod)"
+							"pass": true
 						},
 						{
 							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
 							"pass": true,
-							"reason": "register brreg"
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phoneHours": {
+					"status": "accepted",
+					"value": "kvardagar kl. 09:00–15:00",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.nav.no/kontor/nav-lom-skjak",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Telefontid kvardagar kl 9–15. [navn] kontaktsenter kan hjelpe deg, eller sette deg i kontakt med [navn] ditt."
+						]
+					},
+					"fetchedAt": "2026-11-18T13:29:29Z",
+					"verifiedAt": "2026-11-27T11:56:47Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
 						},
 						{
 							"gate": "validity",
@@ -252,7 +249,7 @@
 						"recordId": "0513"
 					},
 					"fetchedAt": "2026-11-18T13:29:29Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
+					"verifiedAt": "2026-11-27T11:56:47Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -291,7 +288,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:29:29Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
+					"verifiedAt": "2026-11-27T11:56:47Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -329,7 +326,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:29:29Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
+					"verifiedAt": "2026-11-27T11:56:47Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -388,7 +385,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:12:05Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
+					"verifiedAt": "2026-11-27T11:56:47Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -397,45 +394,6 @@
 						{
 							"gate": "grounding",
 							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"phone": {
-					"status": "accepted",
-					"value": "61 21 70 00",
-					"role": "Sentralbord",
-					"origin": "register",
-					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/961381096",
-					"evidence": {
-						"kind": "register",
-						"register": "brreg",
-						"recordId": "961381096"
-					},
-					"fetchedAt": "2026-11-18T13:12:05Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true,
-							"reason": "register brreg (nlod)"
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "register brreg"
 						},
 						{
 							"gate": "validity",
@@ -464,7 +422,7 @@
 						"recordId": "992660074"
 					},
 					"fetchedAt": "2026-11-18T13:12:05Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
+					"verifiedAt": "2026-11-27T11:56:47Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -503,7 +461,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:12:05Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
+					"verifiedAt": "2026-11-27T11:56:47Z",
 					"gates": [
 						{
 							"gate": "source",

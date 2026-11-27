@@ -1,12 +1,12 @@
 {
 	"kommune": "3428",
 	"inputs": {
-		"extraction": "sha256:f03e7d5bac68c37897d04560ef4058394ac1033cf65d0bef5153ba430592aa7a",
-		"discover": "sha256:355991d3b5f4f33fd2bb006011a16ea524bcc39c33d70c035e064d94826c26a8",
-		"national": "sha256:b1bcb011b48ab138a21e5201d5ec2438a79e8ee9386ece7cd4a52e5fba3e5a5c",
+		"extraction": "sha256:703ff7e759373d6e12659f1d71e2fe59dd49c7584575197b0d4c3375311d29fe",
+		"discover": "sha256:2765fd96eb4d8941c196ccdd87105aac54f03044a3e665ef03e6b46db42f566f",
+		"national": "sha256:8328a4ca56a8a533da225bc68924404f2dc116bd04c23c4e03b1e78b980f042b",
 		"curated": "sha256:f041d839f9ee26a64437a7bfe8706b603ad20d3203e4897938abd65c79c30dc4",
 		"nklm": "2026-01-01",
-		"rules": 18
+		"rules": 21
 	},
 	"units": [
 		{
@@ -22,45 +22,6 @@
 				}
 			],
 			"fields": {
-				"phone": {
-					"status": "accepted",
-					"value": "62 48 90 00",
-					"role": "Sentralbord",
-					"origin": "register",
-					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/939984194",
-					"evidence": {
-						"kind": "register",
-						"register": "brreg",
-						"recordId": "939984194"
-					},
-					"fetchedAt": "2026-11-18T13:40:36Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true,
-							"reason": "register brreg (nlod)"
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "register brreg"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
 				"address": {
 					"status": "accepted",
 					"value": "Folldalsvegen 6010, 2560 ALVDAL",
@@ -73,7 +34,7 @@
 						"recordId": "914550610"
 					},
 					"fetchedAt": "2026-11-18T13:40:36Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
+					"verifiedAt": "2026-11-27T11:56:47Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -112,7 +73,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:40:36Z",
-					"verifiedAt": "2026-11-25T13:59:46Z",
+					"verifiedAt": "2026-11-27T11:56:47Z",
 					"gates": [
 						{
 							"gate": "source",

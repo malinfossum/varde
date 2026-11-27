@@ -92,6 +92,96 @@ describe("extractPage", () => {
 		])
 	})
 
+	it("reads a Nav office's phone and phone hours from Nav's phone box, as rank 1", () => {
+		const url = "https://www.nav.no/kontor/nav-eksempel"
+		const hoursLine = "Telefontid hverdager kl. 9–15. Nav kontaktsenter kan hjelpe deg."
+		const box =
+			'<div><h2>Telefonnummeret til Nav er</h2><p><a href="tel:+4762000009">62 00 00 09</a></p>' +
+			`<p>${hoursLine}</p></div><h2>Kontorinformasjon</h2><p>Mer om kontoret.</p>`
+		const html = page("nav-office.html").replace("</div>\n</div>", `${box}</div>\n</div>`)
+		const cache = cacheWith({ [url]: html })
+		const entry = cache.get(url)
+		if (entry === undefined) throw new Error("no entry")
+		const p = extractPage(entry, cache.read(entry), { places: ["Eksempel"] })
+		const phones = p.candidates.filter((c) => c.field === "phone" || c.field === "phoneHours")
+		const hours = formatHours("hverdager kl. 9–15")
+		expect(phones).toEqual([
+			{
+				field: "phone",
+				value: "62 00 00 09",
+				evidence: { kind: "quote", quotes: ["Telefonnummeret til Nav er", "62 00 00 09"] },
+				origin: "unitContact",
+				rank: 1,
+				block: 0,
+			},
+			{
+				field: "phoneHours",
+				value: hours.ok ? hours.text : "",
+				evidence: { kind: "quote", quotes: [hoursLine] },
+				origin: "unitContact",
+				block: 0,
+			},
+		])
+		expect(p.blocks[0]).toEqual({
+			source: "heading",
+			heading: "Nav Eksempel",
+			lines: ["Telefonnummeret til Nav er", "62 00 00 09", hoursLine],
+		})
+	})
+
+	it("reads Nav's phone hours with a colon after Telefontid, or no full stop at the end", () => {
+		const url = "https://www.nav.no/kontor/nav-eksempel"
+		const hours = formatHours("hverdager kl. 9–15")
+		for (const hoursLine of [
+			"Telefontid: hverdager kl. 9–15.",
+			"Telefontid:hverdager kl. 9–15.",
+			"Telefontid hverdager kl. 9–15",
+		]) {
+			const box =
+				'<div><h2>Telefonnummeret til Nav er</h2><p><a href="tel:+4762000009">62 00 00 09</a></p>' +
+				`<p>${hoursLine}</p></div><h2>Kontorinformasjon</h2><p>Mer om kontoret.</p>`
+			const html = page("nav-office.html").replace("</div>\n</div>", `${box}</div>\n</div>`)
+			const cache = cacheWith({ [url]: html })
+			const entry = cache.get(url)
+			if (entry === undefined) throw new Error("no entry")
+			const p = extractPage(entry, cache.read(entry), { places: ["Eksempel"] })
+			expect(p.candidates.find((c) => c.field === "phoneHours")?.value).toBe(
+				hours.ok ? hours.text : ""
+			)
+		}
+	})
+
+	it("sends Nav's phone hours to review when the line goes on past them with more than Nav's own text", () => {
+		const url = "https://www.nav.no/kontor/nav-eksempel"
+		for (const hoursLine of [
+			"Telefontid hverdager kl. 9–15. Fredag kl. 9–14.",
+			"Telefontid hverdager kl. 9–15. Nav kontaktsenter har stengt fredag etter kl. 14:00.",
+		]) {
+			const box =
+				'<div><h2>Telefonnummeret til Nav er</h2><p><a href="tel:+4762000009">62 00 00 09</a></p>' +
+				`<p>${hoursLine}</p></div><h2>Kontorinformasjon</h2><p>Mer om kontoret.</p>`
+			const html = page("nav-office.html").replace("</div>\n</div>", `${box}</div>\n</div>`)
+			const cache = cacheWith({ [url]: html })
+			const entry = cache.get(url)
+			if (entry === undefined) throw new Error("no entry")
+			const p = extractPage(entry, cache.read(entry), { places: ["Eksempel"] })
+			expect(p.candidates.find((c) => c.field === "phoneHours")?.review).toBe(
+				"Nav's phone hours go on past the first sentence"
+			)
+		}
+	})
+
+	it("reads no Nav phone box off a page that is not a Nav office page", () => {
+		const box =
+			'<h2>Telefonnummeret til Nav er</h2><p><a href="tel:+4762000009">62 00 00 09</a></p>'
+		const html = `<html><body><main><h1>Eksempel helsestasjon</h1>${box}</main></body></html>`
+		const cache = cacheWith({ [A]: html })
+		const entry = cache.get(A)
+		if (entry === undefined) throw new Error("no entry")
+		const p = extractPage(entry, cache.read(entry), ctx)
+		expect(p.candidates.filter((c) => c.field === "phone")).toEqual([])
+	})
+
 	it("gives a page with no text the reason noText", () => {
 		const cache = cacheWith({ [A]: "<html><body><main></main></body></html>" })
 		const entry = cache.get(A)

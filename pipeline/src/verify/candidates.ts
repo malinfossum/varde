@@ -5,7 +5,7 @@ import { headingIsName, namesMatch } from "../recall/match.ts"
 import { brregRecordUrl } from "../registers/brreg.ts"
 import { isNavOfficeUrl } from "../registers/nav.ts"
 import { NKLM_PAGE, type NklmRow, nklmRecordId } from "../registers/nklm.ts"
-import { type Cost, FIELD_NAMES, type FieldName } from "../schema/common.ts"
+import { type CategorySlug, type Cost, FIELD_NAMES, type FieldName } from "../schema/common.ts"
 import type { ExtractedCandidate, ExtractedPage } from "../schema/extraction.ts"
 import { possibleNames } from "../text/names.ts"
 import { phoneDigits } from "../text/normalise.ts"
@@ -18,8 +18,14 @@ export type CandidateInput = {
 	// The units each page is a source for, by final URL.
 	sharers: ReadonlyMap<string, readonly UnitGroup[]>
 	switchboard?: { phone: string; orgNumber: string }
-	// Pages on the kommune's own site: a "Sentralbord" line there is rank 3 for every unit.
+	// The org number of the kommune's own Brreg record (KommuneDiscovery.kommuneOrg).
+	kommuneOrg?: string
+	// The kommune's own departments in Brreg (KommuneDiscovery.departments).
+	departments?: readonly string[]
+	// Pages on the kommune's own site: a "Sentralbord" line there is rank 3 for the kommune's units.
 	kommunePages: readonly ExtractedPage[]
+	// My answer's categories, when I gave the unit some: they decide whether it is acute.
+	categories?: readonly CategorySlug[]
 	nklm?: { date: string; rows: readonly NklmRow[] }
 	places: readonly string[]
 }
@@ -134,6 +140,36 @@ function headlineName(g: UnitGroup, page: ExtractedPage, c: ExtractedCandidate):
 	)
 }
 
+// The kommune switchboard can put a caller through to the kommune's own units only (ruled
+// 26.11.2026: in the pilot it went to every unit with no number of its own, Nav offices and
+// associations included, and 22 of 22 checked were wrong). A unit is the kommune's when Brreg lists
+// it under the kommune's own record or one of its departments, or, with no Brreg record, when every
+// page of it is on the kommune's site. Without the kommune's Brreg record no Brreg unit can be shown
+// to be the kommune's; a record with no switchboard of its own still counts (a kommune page's
+// "Sentralbord" line goes to its units). An acute unit never gets it: someone in crisis needs the
+// line itself, not a switchboard. Nor does a Nav office, though Brreg files its kommune part under the kommune: Nav
+// answers on its own number.
+function kommuneRuns(input: CandidateInput): boolean {
+	const g = input.group
+	if ((input.categories ?? g.categories).includes("nodtjenester")) return false
+	if (isNavOffice(g)) return false
+	const own = input.kommuneOrg ?? input.switchboard?.orgNumber
+	if (g.unit !== undefined) {
+		if (own === undefined) return false
+		const kommunes = new Set([own, ...(input.departments ?? [])])
+		return (
+			kommunes.has(g.unit.orgNumber) || (g.unit.parent !== undefined && kommunes.has(g.unit.parent))
+		)
+	}
+	const onSite = new Set(input.kommunePages.map((p) => p.finalUrl))
+	return g.pages.length > 0 && g.pages.every((p) => onSite.has(p.finalUrl))
+}
+
+// A Nav office by its name ("NAV Hamar", "Nav Hamar") or by a nav.no office page.
+const isNavOffice = (g: UnitGroup) =>
+	/^nav\b/i.test(g.name) ||
+	g.pages.some((p) => p.navOfficeId !== undefined || isNavOfficeUrl(p.finalUrl))
+
 // One proposal per field for the unit, and every candidate the agreement gate compares it with.
 export function unitCandidates(input: CandidateInput): { chosen: Proposal[]; peers: Candidate[] } {
 	const proposals: Proposal[] = []
@@ -188,7 +224,8 @@ export function unitCandidates(input: CandidateInput): { chosen: Proposal[]; pee
 	peers.push(...nklmPeers.filter((c) => c.field === "address"))
 
 	const chosen: Proposal[] = []
-	// The phone order: rank 1, else rank 2, else the switchboard (Brreg first, then a kommune page).
+	// The phone order: rank 1, else rank 2, else the switchboard (Brreg first, then a kommune page)
+	// for the kommune's own units.
 	const phones = proposals.filter((p) => p.candidate.field === "phone")
 	const top = ([1, 2] as const)
 		.map((r) => phones.filter((p) => p.rank === r))
@@ -197,6 +234,8 @@ export function unitCandidates(input: CandidateInput): { chosen: Proposal[]; pee
 	if (top !== undefined) {
 		peers.push(...top.map((p) => p.candidate))
 		if (phone?.rank === 1) peers.push(...nklmPeers.filter((c) => c.field === "phone"))
+	} else if (!kommuneRuns(input)) {
+		phone = undefined
 	} else if (input.switchboard !== undefined) {
 		const url = brregRecordUrl("enheter", input.switchboard.orgNumber)
 		phone = {

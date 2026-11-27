@@ -1,12 +1,14 @@
+import type { TextLine } from "../../adapters/clean.ts"
 import { comparable } from "../../gates/compare.ts"
 import { alwaysOpenQualifiedIn, plainlyAlwaysOpen, readAlwaysOpen } from "../../gates/phrases.ts"
 import { MAX_QUOTE } from "../../schema/common.ts"
 import type { ContactBlock, ExtractedCandidate } from "../../schema/extraction.ts"
 import { formatHours, hasTime } from "../../text/hours.ts"
 import { possibleNames } from "../../text/names.ts"
-import { MAX_LINE, quoteHasText } from "../../text/normalise.ts"
+import { MAX_LINE, normaliseText, quoteHasText } from "../../text/normalise.ts"
 import { findPhones, isMobileDigits, type PhoneHit } from "../../text/phone.ts"
 import { findRoleWord } from "../../text/roleWords.ts"
+import { headingIs } from "../contactBlock.ts"
 
 export type RuleContext = { unitName?: string; places: readonly string[]; onKommuneSite: boolean }
 
@@ -290,4 +292,88 @@ export function phoneCandidates(
 	ctx: RuleContext
 ): ExtractedCandidate[] {
 	return dedupe(blocks.flatMap((block, b) => inBlock(block, b, ctx)))
+}
+
+const NAV_PHONE_HEADING: ReadonlySet<string> = new Set(["telefonnummeret til nav er"])
+// "Telefontid hverdager kl. 9–15. Nav kontaktsenter kan hjelpe deg": the hours end at the first
+// full stop after a digit, so the stop in "kl." stays inside them, or at the end of the line. A
+// colon may follow "Telefontid".
+const NAV_PHONE_TIME = /^telefontid(?::\s*|\s+)(.*?\d)(?:\.(?:\s|$)|$)/iu
+// After the hours, Nav's own sentence about its contact center ("Nav kontaktsenter kan hjelpe deg"),
+// with no digit in it: a sentence with a number may hold more hours.
+const NAV_OWN_TEXT = /^nav\b\D*$/iu
+
+// Nav's phone box on an office page: the heading "Telefonnummeret til Nav er", the number alone
+// on the next line, then its "Telefontid" line. Nav's contact center answers for every office
+// and puts a caller through to it, so the number is the office's rank 1 (ruled 26.11.2026). The
+// general rule would read "Nav" beside it as a possible name and send the number to review. The
+// box becomes a contact block of its own, named by the office's heading, and its index is the
+// block the candidates point at.
+export function navPhoneBox(
+	main: readonly TextLine[],
+	heading: string | undefined,
+	block: number
+): { block: ContactBlock; candidates: ExtractedCandidate[] } | undefined {
+	const at = main.findIndex((l) => l.heading !== undefined && headingIs(l.text, NAV_PHONE_HEADING))
+	const title = main[at]
+	if (title === undefined) return undefined
+	const body: string[] = []
+	for (const line of main.slice(at + 1)) {
+		if (line.heading !== undefined) break
+		body.push(line.text)
+	}
+	const [numberLine, timeLine] = body
+	const hits = numberLine === undefined ? [] : findPhones(numberLine)
+	const hit = hits[0]
+	if (
+		numberLine === undefined ||
+		hits.length !== 1 ||
+		hit === undefined ||
+		hit.short ||
+		isMobileDigits(hit.digits) ||
+		normaliseText(numberLine) !== normaliseText(hit.text)
+	)
+		return undefined
+	const candidates: ExtractedCandidate[] = [
+		{
+			field: "phone",
+			value: hit.text,
+			evidence: quote([title.text, numberLine]),
+			origin: "unitContact",
+			rank: 1,
+			block,
+		},
+	]
+	const match = timeLine === undefined ? null : NAV_PHONE_TIME.exec(timeLine)
+	const time = match?.[1]
+	if (
+		timeLine !== undefined &&
+		match !== null &&
+		time !== undefined &&
+		timeLine.length <= MAX_QUOTE
+	) {
+		const formatted = formatHours(time)
+		// The hours stop at the first sentence. What follows must be Nav's own text about the
+		// contact center, or nothing: more hours there would be lost without a word.
+		const rest = timeLine.slice(match[0].length).trim()
+		const review = !formatted.ok
+			? "a time the formatter cannot read"
+			: rest === "" || NAV_OWN_TEXT.test(rest)
+				? undefined
+				: "Nav's phone hours go on past the first sentence"
+		candidates.push({
+			field: "phoneHours",
+			value: formatted.ok ? formatted.text : time,
+			evidence: quote([timeLine]),
+			origin: "unitContact",
+			block,
+			...(review === undefined ? {} : { review }),
+		})
+	}
+	const lines = [title.text, ...body]
+	return {
+		block:
+			heading === undefined ? { source: "heading", lines } : { source: "heading", heading, lines },
+		candidates,
+	}
 }

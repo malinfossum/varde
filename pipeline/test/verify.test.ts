@@ -236,7 +236,7 @@ describe("verifyKommune", () => {
 		const page = html(`${H1}<p>Vi har drop-in.</p>`)
 		const { input } = setup({
 			pages: { [BV]: page },
-			units: [unit({ address: undefined })],
+			units: [unit({ address: undefined, parent: "999999981" })],
 			switchboard: { phone: "62 00 00 05", orgNumber: "999999981" },
 		})
 		const { lock } = await verifyKommune(input)
@@ -247,6 +247,17 @@ describe("verifyKommune", () => {
 			evidence: { kind: "register", register: "brreg", recordId: "999999981" },
 			sourceUrl: "https://data.brreg.no/enhetsregisteret/api/enheter/999999981",
 		})
+	})
+
+	it("gives no switchboard to a unit the kommune does not run", async () => {
+		const page = html(`${H1}<p>Vi har drop-in.</p>`)
+		const { input } = setup({
+			pages: { [BV]: page },
+			units: [unit({ address: undefined, orgForm: "FLI", register: "enheter" })],
+			switchboard: { phone: "62 00 00 05", orgNumber: "999999981" },
+		})
+		const { lock } = await verifyKommune(input)
+		expect(lock.units[0]?.fields.phone).toBeUndefined()
 	})
 
 	it("never includes a page two register units match, and sends its contact values to review", async () => {
