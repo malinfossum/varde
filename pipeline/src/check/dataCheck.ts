@@ -9,6 +9,7 @@ import { FieldName, type FieldValue } from "../schema/common.ts"
 import { CuratedFile } from "../schema/curated.ts"
 import { type Evidence, evidenceQuotes, LockFile } from "../schema/lock.ts"
 import { ChecksFileError, type KnownWrong, readKnownWrong } from "../score/checks.ts"
+import { creditProblems, OwedCredits, readCredits } from "./credits.ts"
 
 // Runs in CI on every PR: the schemas, the file names, and the gate checks that need no
 // page (a quote still holds its value, the phone plan, the hours limit, no account
@@ -53,6 +54,9 @@ function strayFiles(root: string): string[] {
 export function checkData(root: string, options: { publish?: boolean } = {}): string[] {
 	const problems: string[] = [...strayFiles(root)]
 	const curatedOf = new Map<string, CuratedFile>()
+	const owed = new OwedCredits()
+	const credits = readCredits(join(root, "data", "credits.json"))
+	if (credits.kind === "broken") problems.push(...credits.problems)
 
 	for (const { file, data, valid } of readJsonDir(join(root, "data", "curated"))) {
 		if (!valid) {
@@ -67,6 +71,7 @@ export function checkData(root: string, options: { publish?: boolean } = {}): st
 			continue
 		}
 		if (!curatedOf.has(parsed.data.kommune)) curatedOf.set(parsed.data.kommune, parsed.data)
+		for (const unit of parsed.data.units) owed.curatedUnit(unit, `curated/${file}`)
 		const match = /^(\d{4})-[a-z0-9-]+\.json$/.exec(file)
 		if (match?.[1] !== parsed.data.kommune) {
 			problems.push(`curated/${file}: name must be <kommune number>-<slug>.json for its kommune`)
@@ -96,6 +101,7 @@ export function checkData(root: string, options: { publish?: boolean } = {}): st
 		if (ids.some((id, i) => i > 0 && (ids[i - 1] ?? "") > id)) {
 			problems.push(`lock/${file}: units must be sorted by unitId`)
 		}
+		let anyAccepted = false
 		for (const unit of parsed.data.units) {
 			for (const name of FieldName.options) {
 				const field = unit.fields[name]
@@ -115,6 +121,8 @@ export function checkData(root: string, options: { publish?: boolean } = {}): st
 				) {
 					problems.push(`${at}: no stored quote holds the value`)
 				}
+				if (field.status === "accepted") anyAccepted = true
+				owed.lockField(field, `lock/${file}`)
 				if (field.status !== "accepted" || typeof value !== "string") continue
 				if (name === "phone" && !fitsNumberPlan(value)) {
 					problems.push(`${at}: not a number in the Nkom plan`)
@@ -124,14 +132,18 @@ export function checkData(root: string, options: { publish?: boolean } = {}): st
 				}
 			}
 		}
+		owed.lockFile(anyAccepted, parsed.data.inputs.nklm, `lock/${file}`)
 	}
-	if (options.publish === true) problems.push(...publishProblems(root))
+	if (options.publish === true) {
+		problems.push(...publishProblems(root), ...creditProblems(credits, owed))
+	}
 	return problems
 }
 
-// The publish gate (spec B's publish step and PR 5's workflows run it). A value on the known-wrong
-// list is still an accepted field in a committed lock, so nothing may be published while the list
-// has an entry, even if a later PR forgets the pass mark. A missing or broken list fails too.
+// The publish gate (spec B's publish step and PR 5's workflows run it), part one; part two is
+// creditProblems in credits.ts. A value on the known-wrong list is still an accepted field in a
+// committed lock, so nothing may be published while the list has an entry, even if a later PR
+// forgets the pass mark. A missing or broken list fails too.
 function publishProblems(root: string): string[] {
 	let known: KnownWrong
 	try {
