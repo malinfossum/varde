@@ -1,9 +1,9 @@
 {
 	"kommune": "3449",
 	"inputs": {
-		"extraction": "sha256:f2a2f8fa41f4ee401f67b34d63f8d6c6015ab42df82f04ad30cabff0ced9e654",
+		"extraction": "sha256:617a0c87bc2ffedc829c4e98badf6fb82ed680f0db7f7da507cbdad8d6505248",
 		"discover": "sha256:fd60bd3db5beb0703bc6911fbe723c9b69c44aadda1549de71826d2285dc8b85",
-		"national": "sha256:2f4ea70761e1ae9becf8466cd5f01b83e4c4303b576bce0400842b9f93ee5d77",
+		"national": "sha256:8328a4ca56a8a533da225bc68924404f2dc116bd04c23c4e03b1e78b980f042b",
 		"curated": "sha256:b9ab07fc7b9dc36d15b0425166161befa173b748331cdcf94bb688be101012cf",
 		"nklm": "2026-01-01",
 		"rules": 21
@@ -33,7 +33,7 @@
 						"recordId": "913458893"
 					},
 					"fetchedAt": "2026-11-18T13:48:35Z",
-					"verifiedAt": "2026-11-27T11:24:05Z",
+					"verifiedAt": "2026-11-27T11:56:47Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -67,7 +67,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.mikkjelfonhus.no/",
 					"fetchedAt": "2026-11-18T13:48:35Z",
-					"verifiedAt": "2026-11-27T11:24:05Z",
+					"verifiedAt": "2026-11-27T11:56:47Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -107,7 +107,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:48:35Z",
-					"verifiedAt": "2026-11-27T11:24:05Z",
+					"verifiedAt": "2026-11-27T11:56:47Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -145,7 +145,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:48:35Z",
-					"verifiedAt": "2026-11-27T11:24:05Z",
+					"verifiedAt": "2026-11-27T11:56:47Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -204,7 +204,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:48:55Z",
-					"verifiedAt": "2026-11-27T11:24:05Z",
+					"verifiedAt": "2026-11-27T11:56:47Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -233,7 +233,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://hvek.com/",
 					"fetchedAt": "2026-11-18T13:48:55Z",
-					"verifiedAt": "2026-11-27T11:24:05Z",
+					"verifiedAt": "2026-11-27T11:56:47Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -273,7 +273,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:48:55Z",
-					"verifiedAt": "2026-11-27T11:24:05Z",
+					"verifiedAt": "2026-11-27T11:56:47Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -332,7 +332,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:48:28Z",
-					"verifiedAt": "2026-11-27T11:24:05Z",
+					"verifiedAt": "2026-11-27T11:56:47Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -390,7 +390,7 @@
 						"recordId": "996831280"
 					},
 					"fetchedAt": "2026-11-18T13:48:55Z",
-					"verifiedAt": "2026-11-27T11:24:05Z",
+					"verifiedAt": "2026-11-27T11:56:47Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -432,7 +432,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:48:55Z",
-					"verifiedAt": "2026-11-27T11:24:05Z",
+					"verifiedAt": "2026-11-27T11:56:47Z",
 					"gates": [
 						{
 							"gate": "source",

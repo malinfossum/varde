@@ -1,9 +1,9 @@
 {
 	"kommune": "3433",
 	"inputs": {
-		"extraction": "sha256:14c39eb0728ac7dda79a79f7561fcbd5c43713f78b4b5ace1b08a80a1bfd68f9",
+		"extraction": "sha256:99b4785b3050d7b98c67bd441220fce5414f4d3ee1d6b6ba7947633b07b83b24",
 		"discover": "sha256:b24195e3f61e61f0ab949bc579c683feeb788e70cbd8068908a347e2b9ca7cfc",
-		"national": "sha256:2f4ea70761e1ae9becf8466cd5f01b83e4c4303b576bce0400842b9f93ee5d77",
+		"national": "sha256:8328a4ca56a8a533da225bc68924404f2dc116bd04c23c4e03b1e78b980f042b",
 		"curated": "sha256:a0446597403434ab801cde39e9b63cb68481b1ad7c48fc100b0dc3305a601488",
 		"nklm": "2026-01-01",
 		"rules": 21
@@ -34,7 +34,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:42:08Z",
-					"verifiedAt": "2026-11-27T11:24:05Z",
+					"verifiedAt": "2026-11-27T11:56:47Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -74,7 +74,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:42:08Z",
-					"verifiedAt": "2026-11-27T11:24:05Z",
+					"verifiedAt": "2026-11-27T11:56:47Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -137,7 +137,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:29:29Z",
-					"verifiedAt": "2026-11-27T11:24:05Z",
+					"verifiedAt": "2026-11-27T11:56:47Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -175,7 +175,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:29:29Z",
-					"verifiedAt": "2026-11-27T11:24:05Z",
+					"verifiedAt": "2026-11-27T11:56:47Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -212,7 +212,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:29:29Z",
-					"verifiedAt": "2026-11-27T11:24:05Z",
+					"verifiedAt": "2026-11-27T11:56:47Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -249,7 +249,7 @@
 						"recordId": "0513"
 					},
 					"fetchedAt": "2026-11-18T13:29:29Z",
-					"verifiedAt": "2026-11-27T11:24:05Z",
+					"verifiedAt": "2026-11-27T11:56:47Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -288,7 +288,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:29:29Z",
-					"verifiedAt": "2026-11-27T11:24:05Z",
+					"verifiedAt": "2026-11-27T11:56:47Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -326,7 +326,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:29:29Z",
-					"verifiedAt": "2026-11-27T11:24:05Z",
+					"verifiedAt": "2026-11-27T11:56:47Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -385,7 +385,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:12:05Z",
-					"verifiedAt": "2026-11-27T11:24:05Z",
+					"verifiedAt": "2026-11-27T11:56:47Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -422,7 +422,7 @@
 						"recordId": "992660074"
 					},
 					"fetchedAt": "2026-11-18T13:12:05Z",
-					"verifiedAt": "2026-11-27T11:24:05Z",
+					"verifiedAt": "2026-11-27T11:56:47Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -461,7 +461,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:12:05Z",
-					"verifiedAt": "2026-11-27T11:24:05Z",
+					"verifiedAt": "2026-11-27T11:56:47Z",
 					"gates": [
 						{
 							"gate": "source",

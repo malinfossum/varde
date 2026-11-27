@@ -1,9 +1,9 @@
 {
 	"kommune": "3439",
 	"inputs": {
-		"extraction": "sha256:3a51c83fa5d9eaabc0b13fd608dd602281caaf6950e73fc4f04e02bca989f420",
+		"extraction": "sha256:8e0979b866cf1f3bdc02b4eea49fe29c1e95e8957a673512b4fc1038d644ef4c",
 		"discover": "sha256:014db8e93f1f39be25583161a87833bb0ab8633740e3c6382ca5e766227a8324",
-		"national": "sha256:2f4ea70761e1ae9becf8466cd5f01b83e4c4303b576bce0400842b9f93ee5d77",
+		"national": "sha256:8328a4ca56a8a533da225bc68924404f2dc116bd04c23c4e03b1e78b980f042b",
 		"curated": "sha256:015857c9cb1aaae4ce8d920b99fbb79d7059eae3a02a87b6e7c63d3a7dbe712d",
 		"nklm": "2026-01-01",
 		"rules": 21
