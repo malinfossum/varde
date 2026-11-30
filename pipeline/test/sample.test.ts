@@ -4,6 +4,9 @@ import { drawSample, SAMPLE_SEED, SAMPLE_SIZE } from "../src/score/sample.ts"
 import { curatedUnit } from "./helpers.ts"
 import { baseLocks, INCLUDE_REVIEW, lock, named, reviewField, unitIdOf } from "./pilotFixture.ts"
 
+const rankOf = (kommune: string, unitId: string) =>
+	createHash("sha256").update(`${SAMPLE_SEED}:${kommune}:${unitId}`).digest("hex")
+
 describe("drawSample", () => {
 	const many = lock(
 		"3401",
@@ -23,7 +26,7 @@ describe("drawSample", () => {
 		const lowest = many.units
 			.map((u) => ({
 				unitId: u.unitId,
-				rank: createHash("sha256").update(`${SAMPLE_SEED}:3401:${u.unitId}`).digest("hex"),
+				rank: rankOf("3401", u.unitId),
 			}))
 			.sort((a, b) => (a.rank < b.rank ? -1 : 1))
 			.slice(0, SAMPLE_SIZE)
@@ -61,10 +64,11 @@ describe("drawSample", () => {
 	it("draws a unit in two kommuners' locks once, from the kommune where it ranks lowest", () => {
 		const shared = named(400, "Tilbud 400")
 		const drawn = drawSample([lock("3401", [shared]), lock("3403", [shared])], [], ["3401", "3403"])
-		const rank = (kommune: string) =>
-			createHash("sha256").update(`${SAMPLE_SEED}:${kommune}:${shared.unitId}`).digest("hex")
 		expect(drawn).toEqual([
-			{ kommune: rank("3401") < rank("3403") ? "3401" : "3403", unitId: shared.unitId },
+			{
+				kommune: rankOf("3401", shared.unitId) < rankOf("3403", shared.unitId) ? "3401" : "3403",
+				unitId: shared.unitId,
+			},
 		])
 	})
 

@@ -1,7 +1,7 @@
 import { randomUUID } from "node:crypto"
 import { linkSync, mkdirSync, readFileSync, rmSync, writeFileSync } from "node:fs"
 import { basename, join } from "node:path"
-import { pause } from "./files.ts"
+import { pause, RETRYABLE } from "./files.ts"
 
 export const RUN_LOCK = "run.lock"
 // Held for the few steps of a takeover, so only one process removes a stale lock.
@@ -31,7 +31,7 @@ export function pidAlive(pid: number): boolean {
 		process.kill(pid, 0)
 		return true
 	} catch (err) {
-		return (err as { code?: string }).code === "EPERM"
+		return codeOf(err) === "EPERM"
 	}
 }
 
@@ -51,9 +51,11 @@ function pidIn(text: string | undefined): number | undefined {
 
 // On Windows a removed file can linger for a moment while another process still reads it, and a
 // new file of its name then fails with EPERM. A virus scan that holds the draft makes its link fail
-// with EBUSY or EACCES. A few short waits let it go; a failure that stays is a real one.
+// with EBUSY or EACCES. A few short waits let it go (RETRYABLE in files.ts names the three codes);
+// a failure that stays is a real one.
 const HELD_TRIES = 5
-const HELD_CODES = ["EPERM", "EBUSY", "EACCES"]
+const HARD_LINK_ADVICE =
+	"the cache must sit on a drive that takes hard links, such as NTFS, ext4 or APFS"
 
 // The link failures that mean the drive takes no hard links: ENOTSUP and EOPNOTSUPP, EISDIR (FAT
 // and exFAT on Windows), EINVAL, ENOSYS (a FUSE mount with no link), and EPERM off Windows (vfat on
@@ -77,14 +79,14 @@ function codeOf(err: unknown): string {
 function create(dir: string, name: string): string | undefined {
 	const text = `${process.pid} ${randomUUID()}\n`
 	const draft = join(dir, `${name}.${randomUUID()}.draft`)
+	const shown = `${basename(dir)}/${name}`
 	try {
-		try {
-			writeFileSync(draft, text, { flag: "wx" })
-		} catch (err) {
-			throw new CacheLockError(
-				`could not write a draft of ${basename(dir)}/${name} (${codeOf(err)})`
-			)
-		}
+		writeFileSync(draft, text, { flag: "wx" })
+	} catch (err) {
+		removeOrLeave(draft)
+		throw new CacheLockError(`could not write a draft of ${shown} (${codeOf(err)})`)
+	}
+	try {
 		for (let tries = 1; ; tries++) {
 			try {
 				linkSync(draft, join(dir, name))
@@ -92,12 +94,10 @@ function create(dir: string, name: string): string | undefined {
 			} catch (err) {
 				const code = codeOf(err)
 				if (code === "EEXIST") return undefined
-				const held = process.platform === "win32" && HELD_CODES.includes(code)
+				const held = process.platform === "win32" && RETRYABLE.has(code)
 				if (!held || tries === HELD_TRIES)
 					throw new CacheLockError(
-						noHardLinks(code)
-							? `could not make ${basename(dir)}/${name} (${code}): the cache must sit on a drive that takes hard links, such as NTFS, ext4 or APFS`
-							: `could not make ${basename(dir)}/${name} (${code})`
+						`could not make ${shown} (${code})${noHardLinks(code) ? `: ${HARD_LINK_ADVICE}` : ""}`
 					)
 				pause(20)
 			}
@@ -146,9 +146,11 @@ function takeOver(dir: string, path: string, stale: string | undefined): string 
 		const now = readText(path)
 		if (now !== undefined) {
 			if (now !== stale) throw new CacheBusyError(dir)
-			// A virus scan can hold the stale lock for a moment. One that stays held is still there
-			// for create below, which then names it.
-			removeOrLeave(path)
+			// A virus scan can hold the stale lock for a moment, so the remove takes a few tries.
+			if (!removeOrLeave(path))
+				throw new CacheLockError(
+					`${basename(dir)}/${RUN_LOCK} is left by a process that is gone, and could not be removed: delete it and start again`
+				)
 		}
 		// A process that found the place free in between holds it now.
 		const mine = create(dir, RUN_LOCK)
