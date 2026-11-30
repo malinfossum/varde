@@ -69,17 +69,18 @@ function create(dir: string, name: string): string | undefined {
 			}
 		}
 	} finally {
-		dropDraft(draft)
+		removeOrLeave(draft)
 	}
 }
 
-// A draft is spent once the link is made or refused, and a leftover one does no harm. So a remove
-// that fails (a virus scan on Windows can hold a new file for a moment) is tried a few times and
-// then let go: it must never hide a lock I took, or leave the takeover guard behind.
-function dropDraft(draft: string): void {
+// A virus scan on Windows can hold a new file for a moment, and a hard link shares the hold with
+// its draft. So a file I am done with is removed with a few tries, and then let go: a remove that
+// fails must never hide a lock I took. A leftover draft does no harm. A leftover guard makes the
+// next takeover refuse with its name, and a leftover lock of mine is taken over once I am gone.
+function removeOrLeave(path: string): void {
 	for (let tries = 1; tries <= EPERM_TRIES; tries++) {
 		try {
-			rmSync(draft, { force: true })
+			rmSync(path, { force: true })
 			return
 		} catch {
 			if (tries < EPERM_TRIES) pause(20)
@@ -109,7 +110,7 @@ function takeOver(dir: string, path: string, stale: string | undefined): string 
 		if (mine === undefined) throw new CacheBusyError(dir)
 		return mine
 	} finally {
-		rmSync(guard, { force: true })
+		removeOrLeave(guard)
 	}
 }
 
@@ -137,7 +138,7 @@ export function holdCache(
 		release: () => {
 			if (released) return
 			released = true
-			if (readText(path) === text) rmSync(path, { force: true })
+			if (readText(path) === text) removeOrLeave(path)
 		},
 	}
 }
