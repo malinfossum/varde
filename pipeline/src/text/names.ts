@@ -130,12 +130,18 @@ function staticWord(folded: string): boolean {
 		.every((p) => p !== "" && (one(p) || DAY_WORDS.has(p) || MONTH_WORDS.has(p)))
 }
 
-// A word Varde knows is no name: a day, month, label or role word, or a place (a kommune name or
-// one of its parts). The name sweep lists every other capitalised word that does not open a
-// sentence.
+// Public bodies whose name is a capitalized word that is never a person: "Nav kontaktsenter" on
+// every Nav office's phone box. The genitive "Navs" too. capitalisedRuns leaves them out on
+// purpose, so a body word stays inside a run there.
+const BODY_WORDS: ReadonlySet<string> = new Set(["nav", "navs"])
+const nameFreeWord = (folded: string) => staticWord(folded) || BODY_WORDS.has(folded)
+
+// A word Varde knows is no name: a day, month, label, role or body word, or a place (a kommune
+// name or one of its parts). The name sweep lists every other capitalised word that does not
+// open a sentence.
 export function isKnownWord(word: string, places: readonly string[]): boolean {
 	const folded = fold(word)
-	return staticWord(folded) || placeWords(places).has(folded)
+	return nameFreeWord(folded) || placeWords(places).has(folded)
 }
 
 type Word = { text: string; folded: string }
@@ -175,7 +181,7 @@ export function possibleNames(text: string, ctx: NameContext): string[] {
 		const inUnit = run.map((w) => unitWords.has(w.folded))
 		const exempt = run.map(
 			(w, i) =>
-				staticWord(w.folded) ||
+				nameFreeWord(w.folded) ||
 				places.has(w.folded) ||
 				(inUnit[i] === true && (inUnit[i - 1] === true || inUnit[i + 1] === true))
 		)
@@ -185,7 +191,8 @@ export function possibleNames(text: string, ctx: NameContext): string[] {
 }
 
 // Two or more capitalised words in a row that are not days, months, labels or roles: the shape
-// of "Kari Nordmann". The hours name guard in runGates uses it on a value it cannot redact.
+// of "Kari Nordmann". The hours name guard in runGates uses it on a value it cannot redact, so a
+// body word stays in the run: "Kari Nav" is reported whole.
 export function capitalisedRuns(text: string): string[] {
 	const out: string[] = []
 	for (const run of runs(text)) {

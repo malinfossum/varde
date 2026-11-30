@@ -6,7 +6,7 @@
 		"national": "sha256:8328a4ca56a8a533da225bc68924404f2dc116bd04c23c4e03b1e78b980f042b",
 		"curated": "sha256:191c4a50a6d5134eb08daf138fd03f960e0c8464c2f17fd0bbbdd12f60bb8667",
 		"nklm": "2026-01-01",
-		"rules": 25
+		"rules": 27
 	},
 	"units": [
 		{
@@ -30,7 +30,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:40:39Z",
-					"verifiedAt": "2026-11-27T13:39:05Z",
+					"verifiedAt": "2026-11-30T13:42:52Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -67,7 +67,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:40:39Z",
-					"verifiedAt": "2026-11-27T13:39:05Z",
+					"verifiedAt": "2026-11-30T13:42:52Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -108,7 +108,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:40:39Z",
-					"verifiedAt": "2026-11-27T13:39:05Z",
+					"verifiedAt": "2026-11-30T13:42:52Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -137,7 +137,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.stor-elvdal.kommune.no/tjenester/helse-og-mestring/tildelerenheten/",
 					"fetchedAt": "2026-11-18T13:40:39Z",
-					"verifiedAt": "2026-11-27T13:39:05Z",
+					"verifiedAt": "2026-11-30T13:42:52Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -177,7 +177,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:40:39Z",
-					"verifiedAt": "2026-11-27T13:39:05Z",
+					"verifiedAt": "2026-11-30T13:42:52Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -216,7 +216,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:40:39Z",
-					"verifiedAt": "2026-11-27T13:39:05Z",
+					"verifiedAt": "2026-11-30T13:42:52Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -275,7 +275,7 @@
 						"recordId": "893969152"
 					},
 					"fetchedAt": "2026-11-18T13:36:59Z",
-					"verifiedAt": "2026-11-27T13:39:05Z",
+					"verifiedAt": "2026-11-30T13:42:52Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -314,7 +314,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:36:59Z",
-					"verifiedAt": "2026-11-27T13:39:05Z",
+					"verifiedAt": "2026-11-30T13:42:52Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -373,7 +373,7 @@
 						"recordId": "972340065"
 					},
 					"fetchedAt": "2026-11-18T13:37:19Z",
-					"verifiedAt": "2026-11-27T13:39:05Z",
+					"verifiedAt": "2026-11-30T13:42:52Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -412,7 +412,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:37:19Z",
-					"verifiedAt": "2026-11-27T13:39:05Z",
+					"verifiedAt": "2026-11-30T13:42:52Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -470,7 +470,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:37:04Z",
-					"verifiedAt": "2026-11-27T13:39:05Z",
+					"verifiedAt": "2026-11-30T13:42:52Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -533,7 +533,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:37:08Z",
-					"verifiedAt": "2026-11-27T13:39:05Z",
+					"verifiedAt": "2026-11-30T13:42:52Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -566,12 +566,12 @@
 					"evidence": {
 						"kind": "quote",
 						"quotes": [
-							"Telefonnummeret til [navn] er",
+							"Telefonnummeret til Nav er",
 							"55 55 33 33"
 						]
 					},
 					"fetchedAt": "2026-11-18T13:37:08Z",
-					"verifiedAt": "2026-11-27T13:39:05Z",
+					"verifiedAt": "2026-11-30T13:42:52Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -608,7 +608,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:37:08Z",
-					"verifiedAt": "2026-11-27T13:39:05Z",
+					"verifiedAt": "2026-11-30T13:42:52Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -645,7 +645,7 @@
 						"recordId": "0430"
 					},
 					"fetchedAt": "2026-11-18T13:37:08Z",
-					"verifiedAt": "2026-11-27T13:39:05Z",
+					"verifiedAt": "2026-11-30T13:42:52Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -684,7 +684,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:37:08Z",
-					"verifiedAt": "2026-11-27T13:39:05Z",
+					"verifiedAt": "2026-11-30T13:42:52Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -722,7 +722,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:37:08Z",
-					"verifiedAt": "2026-11-27T13:39:05Z",
+					"verifiedAt": "2026-11-30T13:42:52Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -781,7 +781,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:36:58Z",
-					"verifiedAt": "2026-11-27T13:39:05Z",
+					"verifiedAt": "2026-11-30T13:42:52Z",
 					"gates": [
 						{
 							"gate": "source",

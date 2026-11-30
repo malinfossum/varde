@@ -52,6 +52,17 @@ describe("possibleNames", () => {
 		expect(possibleNames("Tor-Erik svarer", ctx)).toEqual(["Tor-Erik"])
 	})
 
+	it("reads Nav as a public body, never a name, but keeps a run with a name in it whole", () => {
+		for (const line of [
+			"Nav kontaktsenter: 55 55 33 33",
+			"Ring NAV på 55 55 33 33",
+			"Navs kontaktsenter svarer",
+		]) {
+			expect(possibleNames(line, ctx), line).toEqual([])
+		}
+		expect(possibleNames("Kontakt Kari Nav i dag", ctx)).toEqual(["Kari Nav"])
+	})
+
 	it("redacts too much on purpose: any other capitalised word counts", () => {
 		expect(possibleNames("Tilbudet er gratis.", ctx)).toEqual(["Tilbudet"])
 	})
@@ -73,6 +84,14 @@ describe("capitalisedRuns", () => {
 		expect(capitalisedRuns("Mandag Tirsdag kl. 10:00\u201312:00")).toEqual([])
 		expect(capitalisedRuns("Mandag kl. 10:00\u201312:00 hos Tor Nordmann")).toEqual([
 			"Tor Nordmann",
+		])
+	})
+
+	it("keeps Nav inside a run: the hours guard cannot redact, so it splits only at known words", () => {
+		expect(capitalisedRuns("Kari Nav svarer man-fre kl. 09:00\u201315:00")).toEqual(["Kari Nav"])
+		// Too much on purpose, as before Nav became a body word: the guard drops this hours text.
+		expect(capitalisedRuns("Nav Kontaktsenter man-fre kl. 09:00\u201315:00")).toEqual([
+			"Nav Kontaktsenter",
 		])
 	})
 })

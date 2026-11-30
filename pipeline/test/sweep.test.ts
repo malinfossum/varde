@@ -83,13 +83,16 @@ const BLOCKED = { kommuner: ["3403"], hosts: ["proveby.eksempel.kommune.no"] }
 const BLOCKED_URL = "https://www.proveby.eksempel.kommune.no/tilbud/"
 
 describe("isKnownWord", () => {
-	it("knows days, months, labels, roles and places, and not a name", () => {
+	it("knows days, months, labels, roles, bodies and places, and not a name", () => {
 		const places = ["Eksempelby", "Nord-Eksempel"]
 		for (const word of [
 			"Mandag",
 			"Januar",
 			"Telefonnummer",
 			"Avdelingsleder",
+			"Nav",
+			"NAV",
+			"Navs",
 			"Eksempelby",
 			"Nord-Eksempel",
 			"Eksempel",
