@@ -119,10 +119,16 @@ const GIVEN_NAMES_TOO: ReadonlySet<string> = new Set(["tor", "mai", "august"])
 const calendarWord = (folded: string) =>
 	(DAY_WORDS.has(folded) || MONTH_WORDS.has(folded)) && !GIVEN_NAMES_TOO.has(folded)
 
+// Public bodies whose name is a capitalised word that is never a person: "Nav kontaktsenter" on
+// every Nav office's phone box. The genitive "Navs" too. A run like "Kari Nav" is still redacted
+// whole, as with any exempt word.
+const BODY_WORDS: ReadonlySet<string> = new Set(["nav", "navs"])
+
 // A word Varde knows is no name. A hyphenated word counts when every part does: "Mandag-fredag"
 // and "Man-fre" are day ranges, "Tor-Erik" is a name.
 function staticWord(folded: string): boolean {
-	const one = (w: string) => calendarWord(w) || isLabelWord(w) || ROLE_WORD_PARTS.has(w)
+	const one = (w: string) =>
+		calendarWord(w) || isLabelWord(w) || ROLE_WORD_PARTS.has(w) || BODY_WORDS.has(w)
 	if (one(folded)) return true
 	if (!folded.includes("-")) return false
 	return folded
@@ -130,9 +136,9 @@ function staticWord(folded: string): boolean {
 		.every((p) => p !== "" && (one(p) || DAY_WORDS.has(p) || MONTH_WORDS.has(p)))
 }
 
-// A word Varde knows is no name: a day, month, label or role word, or a place (a kommune name or
-// one of its parts). The name sweep lists every other capitalised word that does not open a
-// sentence.
+// A word Varde knows is no name: a day, month, label, role or body word, or a place (a kommune
+// name or one of its parts). The name sweep lists every other capitalised word that does not
+// open a sentence.
 export function isKnownWord(word: string, places: readonly string[]): boolean {
 	const folded = fold(word)
 	return staticWord(folded) || placeWords(places).has(folded)

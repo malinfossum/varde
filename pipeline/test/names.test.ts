@@ -52,6 +52,18 @@ describe("possibleNames", () => {
 		expect(possibleNames("Tor-Erik svarer", ctx)).toEqual(["Tor-Erik"])
 	})
 
+	it("reads Nav as a public body, never a name, but keeps a run with a name in it whole", () => {
+		for (const line of [
+			"Nav kontaktsenter: 55 55 33 33",
+			"Ring NAV på 55 55 33 33",
+			"Navs kontaktsenter svarer",
+		]) {
+			expect(possibleNames(line, ctx), line).toEqual([])
+		}
+		expect(possibleNames("Kontakt Kari Nav i dag", ctx)).toEqual(["Kari Nav"])
+		expect(capitalisedRuns("Nav Mandag")).toEqual([])
+	})
+
 	it("redacts too much on purpose: any other capitalised word counts", () => {
 		expect(possibleNames("Tilbudet er gratis.", ctx)).toEqual(["Tilbudet"])
 	})
