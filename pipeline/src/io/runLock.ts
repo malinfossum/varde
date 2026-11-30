@@ -64,7 +64,10 @@ function create(dir: string, name: string): string | undefined {
 			} catch (err) {
 				const code = (err as { code?: string }).code
 				if (code === "EEXIST") return undefined
-				if (code !== "EPERM" || process.platform !== "win32" || tries === EPERM_TRIES) throw err
+				if (code !== "EPERM" || process.platform !== "win32" || tries === EPERM_TRIES)
+					throw new Error(
+						`could not make ${basename(dir)}/${name} (${code ?? "no code"}): the cache must sit on a drive that takes hard links, such as NTFS, ext4 or APFS`
+					)
 				pause(20)
 			}
 		}
@@ -76,16 +79,26 @@ function create(dir: string, name: string): string | undefined {
 // A virus scan on Windows can hold a new file for a moment, and a hard link shares the hold with
 // its draft. So a file I am done with is removed with a few tries, and then let go: a remove that
 // fails must never hide a lock I took. A leftover draft does no harm. A leftover guard makes the
-// next takeover refuse with its name, and a leftover lock of mine is taken over once I am gone.
-function removeOrLeave(path: string): void {
+// next takeover refuse with its name, and a leftover lock of mine is taken over once I am gone;
+// both are named on the way out, so the refusal later has a cause. false: it was left.
+function removeOrLeave(path: string): boolean {
 	for (let tries = 1; tries <= EPERM_TRIES; tries++) {
 		try {
 			rmSync(path, { force: true })
-			return
+			return true
 		} catch {
 			if (tries < EPERM_TRIES) pause(20)
 		}
 	}
+	return false
+}
+
+// The folder and file only, never a machine path, as CacheBusyError does.
+function removeOrWarn(dir: string, file: string): void {
+	if (!removeOrLeave(join(dir, file)))
+		console.warn(
+			`${basename(dir)}/${file} could not be removed: delete it if no discover, fetch, extract or verify is running`
+		)
 }
 
 // Takes over the stale lock whose text I read, and gives back the text of mine. Two processes can
@@ -96,7 +109,6 @@ function removeOrLeave(path: string): void {
 // the same stale text again. A guard a crash left in those few steps stays until I delete it, as
 // its message says: clearing it by its age is a remove followed by a create again.
 function takeOver(dir: string, path: string, stale: string | undefined): string {
-	const guard = join(dir, TAKEOVER)
 	if (create(dir, TAKEOVER) === undefined) throw new CacheBusyError(dir, TAKEOVER)
 	try {
 		// Every hold writes a text of its own, so the same text is the same stale lock.
@@ -110,7 +122,7 @@ function takeOver(dir: string, path: string, stale: string | undefined): string 
 		if (mine === undefined) throw new CacheBusyError(dir)
 		return mine
 	} finally {
-		removeOrLeave(guard)
+		removeOrWarn(dir, TAKEOVER)
 	}
 }
 
@@ -138,7 +150,7 @@ export function holdCache(
 		release: () => {
 			if (released) return
 			released = true
-			if (readText(path) === text) removeOrLeave(path)
+			if (readText(path) === text) removeOrWarn(dir, RUN_LOCK)
 		},
 	}
 }

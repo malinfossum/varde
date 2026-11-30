@@ -206,12 +206,17 @@ export type StaleCheck = { entry: number; check: PilotCheck; now?: string }
 
 // A ruling holds for the value it was ruled on only, so a check of a value the lock no longer
 // holds is stale, a proposal as much as a ruling of mine. Each gap PR removes its own entries.
+// A place can occur twice: the sample can draw one unit from two kommuner's locks, and a check
+// names no kommune. Then every value there must be the one it was ruled on, so two that differ
+// keep the check stale until the sample or the check tells them apart. It never passes on one.
 export function staleChecks(checks: PilotChecks, live: readonly LiveValue[]): StaleCheck[] {
-	const now = new Map(live.map((v) => [identity(v), v.fingerprint] as const))
+	const now = new Map<string, string[]>()
+	for (const v of live) now.set(identity(v), [...(now.get(identity(v)) ?? []), v.fingerprint])
 	return checks.checks.flatMap((check, i) => {
-		const print = now.get(identity(check))
-		if (print === check.fingerprint) return []
-		return [{ entry: i + 1, check, ...(print === undefined ? {} : { now: print }) }]
+		const prints = now.get(identity(check))
+		if (prints === undefined) return [{ entry: i + 1, check }]
+		const other = prints.find((p) => p !== check.fingerprint)
+		return other === undefined ? [] : [{ entry: i + 1, check, now: other }]
 	})
 }
 

@@ -232,15 +232,14 @@ describe("liveValues", () => {
 })
 
 describe("staleChecks", () => {
-	const live = [
-		{
-			kind: "disagreement" as const,
-			keyId: 12,
-			unitId: "org:999999999",
-			field: "phone",
-			fingerprint: RULED,
-		},
-	]
+	const place = {
+		kind: "disagreement" as const,
+		keyId: 12,
+		unitId: "org:999999999",
+		field: "phone",
+		fingerprint: RULED,
+	}
+	const live = [place]
 
 	it("passes a check of the value the lock holds now", () => {
 		expect(staleChecks({ checks: [check()] }, live)).toEqual([])
@@ -254,6 +253,19 @@ describe("staleChecks", () => {
 		const later = valueFingerprint("phone", "62 00 00 02")
 		const old = check({ fingerprint: later })
 		expect(staleChecks({ checks: [old] }, live)).toEqual([{ entry: 1, check: old, now: RULED }])
+	})
+
+	it("holds a place that occurs twice to every value there, so one changed copy goes red", () => {
+		const later = valueFingerprint("phone", "62 00 00 02")
+		const twice = [...live, { ...place, fingerprint: later }]
+		expect(staleChecks({ checks: [check()] }, twice)).toEqual([
+			{ entry: 1, check: check(), now: later },
+		])
+		const twiceTheOtherWay = [{ ...place, fingerprint: later }, ...live]
+		expect(staleChecks({ checks: [check()] }, twiceTheOtherWay)).toEqual([
+			{ entry: 1, check: check(), now: later },
+		])
+		expect(staleChecks({ checks: [check()] }, [...live, ...live])).toEqual([])
 	})
 
 	it("holds a proposal and every ruling to the value it was ruled on, and counts entries from 1", () => {
