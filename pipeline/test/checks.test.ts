@@ -5,17 +5,18 @@ import { describe, expect, it } from "vitest"
 import type { LockFile, LockUnit } from "../src/schema/lock.ts"
 import {
 	ChecksFileError,
-	changedSamples,
 	checksAgree,
 	goneSamples,
 	KnownWrong,
 	type KnownWrongEntry,
 	keyIsWrong,
+	liveValues,
 	type PilotCheck,
 	PilotChecks,
 	ratchet,
 	readKnownWrong,
 	readPilotChecks,
+	staleChecks,
 	valueFingerprint,
 } from "../src/score/checks.ts"
 import { acceptedField, lockUnit, testInputs } from "./helpers.ts"
@@ -140,37 +141,26 @@ describe("readPilotChecks and readKnownWrong", () => {
 
 describe("ratchet", () => {
 	const wrong = { keyId: 12, unitId: "org:999999999", field: "phone", fingerprint: RULED }
-	const mine = { checks: [check()] }
 
 	it("passes a wrong value the list holds", () => {
-		expect(ratchet([wrong], { entries: [entry()] }, mine)).toEqual({ unlisted: [], gone: [] })
+		expect(ratchet([wrong], { entries: [entry()] })).toEqual({ unlisted: [], gone: [] })
 	})
 
 	it("gives a wrong value the list lacks, and a listed one that no longer occurs", () => {
-		expect(ratchet([wrong], { entries: [] }, mine).unlisted).toEqual([wrong])
-		expect(ratchet([], { entries: [entry()] }, mine).gone).toEqual([entry()])
+		expect(ratchet([wrong], { entries: [] }).unlisted).toEqual([wrong])
+		expect(ratchet([], { entries: [entry()] }).gone).toEqual([entry()])
 	})
 
 	it("matches on key row, unit and field together", () => {
 		const other = entry({ keyId: 13 })
-		expect(ratchet([wrong], { entries: [other] }, mine)).toEqual({
+		expect(ratchet([wrong], { entries: [other] })).toEqual({
 			unlisted: [wrong],
 			gone: [other],
 		})
 	})
 
-	it("holds a listed value only while the lock has the value I ruled pipeline wrong", () => {
-		const later = { ...wrong, fingerprint: valueFingerprint("phone", "62 00 00 02") }
-		expect(ratchet([later], { entries: [entry()] }, mine)).toEqual({ unlisted: [later], gone: [] })
-	})
-
-	it("leaves a listed value with no ruling of mine to checksAgree, so it is named once", () => {
-		const proposed = { checks: [check({ by: "proposed" })] }
-		expect(ratchet([wrong], { entries: [entry()] }, proposed)).toEqual({ unlisted: [], gone: [] })
-	})
-
-	it("leaves sample entries to goneSamples and changedSamples", () => {
-		expect(ratchet([], { entries: [sample()] }, mine)).toEqual({ unlisted: [], gone: [] })
+	it("leaves sample entries to goneSamples", () => {
+		expect(ratchet([], { entries: [sample()] })).toEqual({ unlisted: [], gone: [] })
 	})
 })
 
@@ -197,12 +187,8 @@ describe("goneSamples", () => {
 	})
 })
 
-describe("changedSamples", () => {
-	const { keyId: _keyId, ...ruledSample } = check({
-		kind: "sample",
-		fingerprint: valueFingerprint("phone", "62 00 00 00"),
-	})
-	const mine = { checks: [ruledSample] }
+describe("liveValues", () => {
+	const wrong = { keyId: 12, unitId: "org:999999999", field: "phone", fingerprint: RULED }
 	// lockWith gives kommune 3405; the sample drew the unit from there.
 	const drawn = [{ kommune: "3405", unitId: "org:999999999" }]
 	const in3401 = (phone: string) => ({
@@ -210,30 +196,77 @@ describe("changedSamples", () => {
 		kommune: "3401",
 	})
 
-	it("gives a sample entry whose accepted value is no longer the one I ruled pipeline wrong", () => {
-		const later = lockWith({ phone: acceptedField({ value: "62 00 00 02" }) })
-		expect(changedSamples({ entries: [sample()] }, [later], mine, drawn)).toEqual([sample()])
+	it("gives each wrong value as a disagreement, and each accepted field of a drawn unit as a sample", () => {
+		const lock = lockWith({
+			phone: acceptedField({ value: "62 00 00 02" }),
+			email: acceptedField({
+				status: "review",
+				value: "post@example.no",
+				reason: "agreement: 1 other source(s) disagree",
+			}),
+		})
+		expect(liveValues([wrong], [lock], drawn)).toEqual([
+			{ kind: "disagreement", ...wrong },
+			{
+				kind: "sample",
+				unitId: "org:999999999",
+				field: "phone",
+				fingerprint: valueFingerprint("phone", "62 00 00 02"),
+			},
+		])
 	})
 
 	it("reads the lock of the kommune the unit was drawn from only, as score does", () => {
 		// A unit in two kommuners' locks: one ruling per place covers the sampled one's value.
-		const same = lockWith({ phone: acceptedField() })
-		const later = lockWith({ phone: acceptedField({ value: "62 00 00 02" }) })
-		expect(
-			changedSamples({ entries: [sample()] }, [same, in3401("62 00 00 02")], mine, drawn)
-		).toEqual([])
-		expect(
-			changedSamples({ entries: [sample()] }, [later, in3401("62 00 00 00")], mine, drawn)
-		).toEqual([sample()])
+		const live = liveValues(
+			[],
+			[in3401("62 00 00 09"), lockWith({ phone: acceptedField() })],
+			drawn
+		)
+		expect(live.map((v) => v.fingerprint)).toEqual([valueFingerprint("phone", "62 00 00 00")])
 	})
 
-	it("keeps one with the value I ruled on, and leaves a gone field, a missing ruling and an undrawn unit to the others", () => {
-		const same = lockWith({ phone: acceptedField() })
-		expect(changedSamples({ entries: [sample()] }, [same], mine, drawn)).toEqual([])
-		expect(changedSamples({ entries: [sample()] }, [lockWith({})], mine, drawn)).toEqual([])
-		const later = lockWith({ phone: acceptedField({ value: "62 00 00 02" }) })
-		expect(changedSamples({ entries: [sample()] }, [later], { checks: [] }, drawn)).toEqual([])
-		expect(changedSamples({ entries: [sample()] }, [later], mine, [])).toEqual([])
+	it("gives nothing for a unit the sample did not draw", () => {
+		expect(liveValues([], [lockWith({ phone: acceptedField() })], [])).toEqual([])
+	})
+})
+
+describe("staleChecks", () => {
+	const live = [
+		{
+			kind: "disagreement" as const,
+			keyId: 12,
+			unitId: "org:999999999",
+			field: "phone",
+			fingerprint: RULED,
+		},
+	]
+
+	it("passes a check of the value the lock holds now", () => {
+		expect(staleChecks({ checks: [check()] }, live)).toEqual([])
+	})
+
+	it("gives a check whose place no longer occurs, with no new fingerprint", () => {
+		expect(staleChecks({ checks: [check()] }, [])).toEqual([{ entry: 1, check: check() }])
+	})
+
+	it("gives a check of another value than the lock holds now, with the new fingerprint", () => {
+		const later = valueFingerprint("phone", "62 00 00 02")
+		const old = check({ fingerprint: later })
+		expect(staleChecks({ checks: [old] }, live)).toEqual([{ entry: 1, check: old, now: RULED }])
+	})
+
+	it("holds a proposal and every ruling to the value it was ruled on, and counts entries from 1", () => {
+		const proposal = check({
+			by: "proposed",
+			ruling: "keyStale",
+			fingerprint: valueFingerprint("phone", "1"),
+		})
+		const { keyId: _keyId, ...sampled } = check({ kind: "sample", ruling: "right" })
+		expect(staleChecks({ checks: [check(), proposal, sampled] }, live)).toEqual([
+			{ entry: 2, check: proposal, now: RULED },
+			{ entry: 3, check: sampled },
+		])
 	})
 })
 

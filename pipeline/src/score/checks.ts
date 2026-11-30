@@ -4,7 +4,7 @@ import { z } from "zod"
 import type { Wrong } from "../answerKey/score.ts"
 import { comparable } from "../gates/compare.ts"
 import { sha256Of } from "../io/files.ts"
-import { FieldName, type FieldValue, NonBlank } from "../schema/common.ts"
+import { FIELD_NAMES, FieldName, type FieldValue, NonBlank } from "../schema/common.ts"
 import { UnitId } from "../schema/ids.ts"
 import { type LockFile, Sha256 } from "../schema/lock.ts"
 
@@ -140,51 +140,21 @@ export function readKnownWrong(path: string): KnownWrong {
 	return readChecked(path, KnownWrong)
 }
 
-// The fingerprint I ruled pipeline wrong, by place. known-wrong.json lists a place only, so a
-// listed value holds while the lock keeps the value I ruled on. PilotChecks allows one ruling of
-// mine per place. A listed place with no ruling of mine is checksAgree's to name.
-function ruledWrong(checks: PilotChecks): Map<string, string> {
-	return new Map(
-		checks.checks
-			.filter((c) => c.by === "me" && c.ruling === "pipelineWrong")
-			.map((c) => [identity(c), c.fingerprint] as const)
-	)
-}
-
-// The golden test's ratchet over disagreements: a wrong value the list lacks, or holds for another
-// value than I ruled on, and a listed one that no longer occurs, by key row, unit and field.
-// Sample entries have no key row; goneSamples and changedSamples check them.
+// The golden test's ratchet over disagreements: a wrong value the list lacks, and a listed one that
+// no longer occurs, by key row, unit and field. Sample entries have no key row; goneSamples checks
+// them. A listed value that changed since I ruled on it is staleChecks' to name.
 export function ratchet(
 	wrong: readonly Wrong[],
-	known: KnownWrong,
-	checks: PilotChecks
+	known: KnownWrong
 ): { unlisted: Wrong[]; gone: KnownWrongEntry[] } {
 	const place = (w: Wrong) => identity({ kind: "disagreement", ...w })
 	const listed = known.entries.filter((e) => e.kind === "disagreement")
 	const listedAt = new Set(listed.map(identity))
-	const ruled = ruledWrong(checks)
 	const wrongAt = new Set(wrong.map(place))
 	return {
-		// A listed place with no ruling of mine is left to checksAgree.
-		unlisted: wrong.filter((w) => {
-			const at = place(w)
-			const ruledOn = ruled.get(at)
-			return !listedAt.has(at) || (ruledOn !== undefined && ruledOn !== w.fingerprint)
-		}),
+		unlisted: wrong.filter((w) => !listedAt.has(place(w))),
 		gone: listed.filter((e) => !wrongAt.has(identity(e))),
 	}
-}
-
-// The accepted values of one unit's field in the given locks, as fingerprints.
-function acceptedPrints(e: KnownWrongEntry, locks: readonly LockFile[]): string[] {
-	return locks.flatMap((l) =>
-		l.units.flatMap((u) => {
-			const f = u.unitId === e.unitId ? u.fields[e.field] : undefined
-			return f?.status === "accepted" && f.value !== undefined
-				? [valueFingerprint(e.field, f.value)]
-				: []
-		})
-	)
 }
 
 // A listed sample is gone when no committed lock still holds that unit's field as accepted.
@@ -198,27 +168,50 @@ export function goneSamples(known: KnownWrong, locks: readonly LockFile[]): Know
 	)
 }
 
-// A listed sample whose field, in the lock of the kommune the sample drew the unit from, is
-// accepted with another value than I ruled pipeline wrong: the new value needs a ruling of its
-// own. That lock alone, as score reads it: a unit in two kommuners' locks can hold two values,
-// and one ruling per place covers the drawn one. drawn is drawSample's answer. A unit it no
-// longer draws, a gone field and a place with no ruling of mine are for the other checks.
-export function changedSamples(
-	known: KnownWrong,
+// A place a check can rule on, with the fingerprint of the value the lock holds there now.
+export type LiveValue = Identity & { fingerprint: string }
+
+// Every place a check can rule on, as score finds it: each value in the key kommuner that differs
+// from the key (badges included), and each accepted field of each unit the sample drew. A drawn
+// unit's fields come from the lock of the kommune the sample drew it from only: a unit in two
+// kommuners' locks can hold two values, and one ruling per place covers the drawn one. drawn is
+// drawSample's answer. scorePilot and the golden test both read it, so the two never part ways.
+export function liveValues(
+	wrong: readonly Wrong[],
 	locks: readonly LockFile[],
-	checks: PilotChecks,
 	drawn: readonly { kommune: string; unitId: string }[]
-): KnownWrongEntry[] {
-	const ruled = ruledWrong(checks)
-	return known.entries.filter((e) => {
-		const ruledOn = ruled.get(identity(e))
-		if (e.kind !== "sample" || ruledOn === undefined) return false
-		const from = new Set(drawn.filter((d) => d.unitId === e.unitId).map((d) => d.kommune))
-		const prints = acceptedPrints(
-			e,
-			locks.filter((l) => from.has(l.kommune))
-		)
-		return prints.some((p) => p !== ruledOn)
+): LiveValue[] {
+	const sampled = drawn.flatMap(({ kommune, unitId }) => {
+		const unit = locks.find((l) => l.kommune === kommune)?.units.find((u) => u.unitId === unitId)
+		return FIELD_NAMES.flatMap((field) => {
+			const f = unit?.fields[field]
+			return f?.status === "accepted" && f.value !== undefined
+				? [
+						{
+							kind: "sample" as const,
+							unitId,
+							field,
+							fingerprint: valueFingerprint(field, f.value),
+						},
+					]
+				: []
+		})
+	})
+	return [...wrong.map((w) => ({ kind: "disagreement" as const, ...w })), ...sampled]
+}
+
+// A check whose place no longer occurs (now is missing), or holds another value than the one it
+// was ruled on (now is the new value's fingerprint). entry counts from 1, as a person reads the file.
+export type StaleCheck = { entry: number; check: PilotCheck; now?: string }
+
+// A ruling holds for the value it was ruled on only, so a check of a value the lock no longer
+// holds is stale, a proposal as much as a ruling of mine. Each gap PR removes its own entries.
+export function staleChecks(checks: PilotChecks, live: readonly LiveValue[]): StaleCheck[] {
+	const now = new Map(live.map((v) => [identity(v), v.fingerprint] as const))
+	return checks.checks.flatMap((check, i) => {
+		const print = now.get(identity(check))
+		if (print === check.fingerprint) return []
+		return [{ entry: i + 1, check, ...(print === undefined ? {} : { now: print }) }]
 	})
 }
 
@@ -231,7 +224,7 @@ const label = (e: Identity) =>
 // there has one. A proposal does not count until I make it mine.
 export function checksAgree(checks: PilotChecks, known: KnownWrong): string[] {
 	const mine = checks.checks.filter((c) => c.ruling === "pipelineWrong" && c.by === "me")
-	const ruled = ruledWrong(checks)
+	const ruled = new Set(mine.map(identity))
 	const listed = new Set(known.entries.map(identity))
 	return [
 		...mine

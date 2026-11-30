@@ -12,8 +12,10 @@ import { TRANSIENT_KINDS } from "../verify/failed.ts"
 import {
 	checksAgree,
 	type KnownWrong,
+	liveValues,
 	type PilotChecks,
 	type RULINGS,
+	staleChecks,
 	valueFingerprint,
 } from "./checks.ts"
 import { onSiteOf } from "./load.ts"
@@ -405,29 +407,15 @@ export function scorePilot(input: PilotInput): PilotScore | ScoreRefusal {
 	}
 
 	// A check whose disagreement or sampled field no longer occurs fails the score, as a stale
-	// known-wrong entry fails the golden test. Each gap PR removes its own entries.
-	// A check of a value the lock no longer holds is stale too: my ruling was on the old value.
-	const live = new Map<string, string>([
-		...disagreements.map(
-			(d) => [targetOf("disagreement", d.keyId, d.unitId, d.field), d.fingerprint] as const
-		),
-		...sample.flatMap((u) =>
-			u.fields.map(
-				(f) => [targetOf("sample", undefined, u.unitId, f.field), f.fingerprint] as const
-			)
-		),
-	])
-	for (const [i, c] of input.checks.checks.entries()) {
-		const now = live.get(targetOf(c.kind, c.keyId, c.unitId, c.field))
-		if (now === undefined) {
-			problems.push(
-				`test/pilot-checks.json entry ${i + 1} (${entryText(c)}) no longer occurs: remove it, and its known-wrong entry if it has one`
-			)
-		} else if (now !== c.fingerprint) {
-			problems.push(
-				`test/pilot-checks.json entry ${i + 1} (${entryText(c)}) no longer occurs with the value it was ruled on: the lock's value changed, so rule it again with its new fingerprint ${now}; if the new value is right, remove its known-wrong entry if it has one`
-			)
-		}
+	// known-wrong entry fails the golden test, and so does a check of a value the lock no longer
+	// holds: my ruling was on the old value.
+	const live = liveValues([...keyed.wrong, ...keyed.badgeWrong], locks, drawn)
+	for (const { entry, check: c, now } of staleChecks(input.checks, live)) {
+		problems.push(
+			now === undefined
+				? `test/pilot-checks.json entry ${entry} (${entryText(c)}) no longer occurs: remove it, and its known-wrong entry if it has one`
+				: `test/pilot-checks.json entry ${entry} (${entryText(c)}) no longer occurs with the value it was ruled on: the lock's value changed, so rule it again with its new fingerprint ${now}; if the new value is right, remove its known-wrong entry if it has one`
+		)
 	}
 	if (problems.length > 0) return { refused: true, problems }
 
