@@ -7,8 +7,16 @@ export const RUN_LOCK = "run.lock"
 // Held for the few steps of a takeover, so only one process removes a stale lock.
 const TAKEOVER = `${RUN_LOCK}.takeover`
 
-// The message names the lock file by its folder only, never a machine path: Actions logs are public.
-export class CacheBusyError extends Error {
+// Every error holdCache throws on purpose, so each stage prints its message. The message names
+// the lock file by its folder only, never a machine path: Actions logs are public.
+export class CacheLockError extends Error {
+	constructor(message: string) {
+		super(message)
+		this.name = "CacheLockError"
+	}
+}
+
+export class CacheBusyError extends CacheLockError {
 	constructor(dir: string, file = RUN_LOCK) {
 		super(
 			`another discover, fetch, extract or verify is running on this cache: ${basename(dir)}/${file} holds its process id. If none is running, delete that file and start again`
@@ -47,15 +55,12 @@ function pidIn(text: string | undefined): number | undefined {
 const HELD_TRIES = 5
 const HELD_CODES = ["EPERM", "EBUSY", "EACCES"]
 
-// The link failures that mean the drive takes no hard links: ENOTSUP, EISDIR (FAT and exFAT on
-// Windows), EINVAL, and EPERM off Windows (vfat on Linux). On Windows EPERM is a file held too long.
-function noHardLinks(code: string | undefined): boolean {
-	return (
-		code === "ENOTSUP" ||
-		code === "EISDIR" ||
-		code === "EINVAL" ||
-		(code === "EPERM" && process.platform !== "win32")
-	)
+// The link failures that mean the drive takes no hard links: ENOTSUP and EOPNOTSUPP, EISDIR (FAT
+// and exFAT on Windows), EINVAL, ENOSYS (a FUSE mount with no link), and EPERM off Windows (vfat on
+// Linux). On Windows EPERM is a file held too long.
+const NO_LINK_CODES = ["ENOTSUP", "EOPNOTSUPP", "EISDIR", "EINVAL", "ENOSYS"]
+function noHardLinks(code: string): boolean {
+	return NO_LINK_CODES.includes(code) || (code === "EPERM" && process.platform !== "win32")
 }
 
 // An error's code, never its message: the message holds a machine path, and Actions logs are public.
@@ -76,7 +81,9 @@ function create(dir: string, name: string): string | undefined {
 		try {
 			writeFileSync(draft, text, { flag: "wx" })
 		} catch (err) {
-			throw new Error(`could not write a draft of ${basename(dir)}/${name} (${codeOf(err)})`)
+			throw new CacheLockError(
+				`could not write a draft of ${basename(dir)}/${name} (${codeOf(err)})`
+			)
 		}
 		for (let tries = 1; ; tries++) {
 			try {
@@ -87,7 +94,7 @@ function create(dir: string, name: string): string | undefined {
 				if (code === "EEXIST") return undefined
 				const held = process.platform === "win32" && HELD_CODES.includes(code)
 				if (!held || tries === HELD_TRIES)
-					throw new Error(
+					throw new CacheLockError(
 						noHardLinks(code)
 							? `could not make ${basename(dir)}/${name} (${code}): the cache must sit on a drive that takes hard links, such as NTFS, ext4 or APFS`
 							: `could not make ${basename(dir)}/${name} (${code})`
@@ -139,7 +146,9 @@ function takeOver(dir: string, path: string, stale: string | undefined): string 
 		const now = readText(path)
 		if (now !== undefined) {
 			if (now !== stale) throw new CacheBusyError(dir)
-			rmSync(path, { force: true })
+			// A virus scan can hold the stale lock for a moment. One that stays held is still there
+			// for create below, which then names it.
+			removeOrLeave(path)
 		}
 		// A process that found the place free in between holds it now.
 		const mine = create(dir, RUN_LOCK)

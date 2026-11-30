@@ -8,7 +8,7 @@ import { writeDiscovery } from "../discover/files.ts"
 import type { DiscoverReport } from "../discover/types.ts"
 import { AddressCache } from "../io/addressCache.ts"
 import { DEFAULT_CACHE_DIR, PageCache } from "../io/pageCache.ts"
-import { CacheBusyError, holdCache } from "../io/runLock.ts"
+import { CacheLockError, holdCache } from "../io/runLock.ts"
 import { recordTiming } from "../io/timings.ts"
 import { AllowList } from "../net/allowList.ts"
 import { isoSeconds, systemClock } from "../net/clock.ts"
@@ -81,7 +81,7 @@ try {
 } catch (err) {
 	// The message only: an unexpected error's text could quote a response.
 	console.error(
-		err instanceof DiscoverError || err instanceof CacheBusyError
+		err instanceof DiscoverError || err instanceof CacheLockError
 			? err.message
 			: "discover stopped on an unexpected error"
 	)

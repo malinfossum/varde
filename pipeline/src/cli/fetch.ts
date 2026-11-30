@@ -29,7 +29,7 @@ import {
 	readRunId,
 	writeRunId,
 } from "../io/pageCache.ts"
-import { CacheBusyError, holdCache } from "../io/runLock.ts"
+import { CacheLockError, holdCache } from "../io/runLock.ts"
 import { readTimings, recordTiming } from "../io/timings.ts"
 import { AllowList } from "../net/allowList.ts"
 import { systemClock } from "../net/clock.ts"
@@ -160,7 +160,7 @@ try {
 } catch (err) {
 	// The message only: an unexpected error's text could quote a response.
 	console.error(
-		err instanceof DiscoverError || err instanceof CacheBusyError
+		err instanceof DiscoverError || err instanceof CacheLockError
 			? err.message
 			: "fetch stopped on an unexpected error"
 	)
