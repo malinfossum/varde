@@ -42,9 +42,26 @@ function pidIn(text: string | undefined): number | undefined {
 }
 
 // On Windows a removed file can linger for a moment while another process still reads it, and a
-// new file of its name then fails with EPERM. A few short waits let it go; an EPERM that stays is
-// a real one.
-const EPERM_TRIES = 5
+// new file of its name then fails with EPERM. A virus scan that holds the draft makes its link fail
+// with EBUSY or EACCES. A few short waits let it go; a failure that stays is a real one.
+const HELD_TRIES = 5
+const HELD_CODES = ["EPERM", "EBUSY", "EACCES"]
+
+// The link failures that mean the drive takes no hard links: ENOTSUP, EISDIR (FAT and exFAT on
+// Windows), EINVAL, and EPERM off Windows (vfat on Linux). On Windows EPERM is a file held too long.
+function noHardLinks(code: string | undefined): boolean {
+	return (
+		code === "ENOTSUP" ||
+		code === "EISDIR" ||
+		code === "EINVAL" ||
+		(code === "EPERM" && process.platform !== "win32")
+	)
+}
+
+// An error's code, never its message: the message holds a machine path, and Actions logs are public.
+function codeOf(err: unknown): string {
+	return (err as { code?: string }).code ?? "no code"
+}
 
 // A lock is born whole: its text goes into a draft file of its own first, and a hard link then
 // gives the draft the lock's name in one step, which fails when the name is taken. So no process
@@ -56,17 +73,24 @@ function create(dir: string, name: string): string | undefined {
 	const text = `${process.pid} ${randomUUID()}\n`
 	const draft = join(dir, `${name}.${randomUUID()}.draft`)
 	try {
-		writeFileSync(draft, text, { flag: "wx" })
+		try {
+			writeFileSync(draft, text, { flag: "wx" })
+		} catch (err) {
+			throw new Error(`could not write a draft of ${basename(dir)}/${name} (${codeOf(err)})`)
+		}
 		for (let tries = 1; ; tries++) {
 			try {
 				linkSync(draft, join(dir, name))
 				return text
 			} catch (err) {
-				const code = (err as { code?: string }).code
+				const code = codeOf(err)
 				if (code === "EEXIST") return undefined
-				if (code !== "EPERM" || process.platform !== "win32" || tries === EPERM_TRIES)
+				const held = process.platform === "win32" && HELD_CODES.includes(code)
+				if (!held || tries === HELD_TRIES)
 					throw new Error(
-						`could not make ${basename(dir)}/${name} (${code ?? "no code"}): the cache must sit on a drive that takes hard links, such as NTFS, ext4 or APFS`
+						noHardLinks(code)
+							? `could not make ${basename(dir)}/${name} (${code}): the cache must sit on a drive that takes hard links, such as NTFS, ext4 or APFS`
+							: `could not make ${basename(dir)}/${name} (${code})`
 					)
 				pause(20)
 			}
@@ -82,12 +106,12 @@ function create(dir: string, name: string): string | undefined {
 // next takeover refuse with its name, and a leftover lock of mine is taken over once I am gone;
 // both are named on the way out, so the refusal later has a cause. false: it was left.
 function removeOrLeave(path: string): boolean {
-	for (let tries = 1; tries <= EPERM_TRIES; tries++) {
+	for (let tries = 1; tries <= HELD_TRIES; tries++) {
 		try {
 			rmSync(path, { force: true })
 			return true
 		} catch {
-			if (tries < EPERM_TRIES) pause(20)
+			if (tries < HELD_TRIES) pause(20)
 		}
 	}
 	return false

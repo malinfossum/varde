@@ -4,16 +4,28 @@ import { join } from "node:path"
 import { describe, expect, it, vi } from "vitest"
 
 // A draft and a takeover guard that cannot be removed, as when a virus scan holds a new file on
-// Windows: a hard link shares the hold with its draft. noLinks: a drive that takes no hard links.
-const drive = vi.hoisted(() => ({ noLinks: false }))
+// Windows: a hard link shares the hold with its draft. linkFails: the code each of the next links
+// fails with, in turn. draftFails: the code the draft's write fails with.
+const drive = vi.hoisted(() => ({
+	linkFails: [] as string[],
+	draftFails: undefined as string | undefined,
+}))
 vi.mock("node:fs", async (original) => {
 	const fs = await original<typeof import("node:fs")>()
 	return {
 		...fs,
 		linkSync: (from: string, to: string) => {
-			if (drive.noLinks)
-				throw Object.assign(new Error(`ENOTSUP: link ${from}`), { code: "ENOTSUP" })
+			const code = drive.linkFails.shift()
+			if (code !== undefined) throw Object.assign(new Error(`${code}: link ${from}`), { code })
 			fs.linkSync(from, to)
+		},
+		writeFileSync: (...args: Parameters<typeof fs.writeFileSync>) => {
+			const path = String(args[0])
+			if (drive.draftFails !== undefined && path.endsWith(".draft"))
+				throw Object.assign(new Error(`${drive.draftFails}: open ${path}`), {
+					code: drive.draftFails,
+				})
+			fs.writeFileSync(...args)
 		},
 		rmSync: (path: string, options?: Parameters<typeof fs.rmSync>[1]) => {
 			const name = String(path)
@@ -57,14 +69,79 @@ describe("holdCache with files that will not go", () => {
 	})
 
 	it("names the folder and the need for hard links, never a machine path, on a drive without them", () => {
-		const dir = pagesDir()
-		drive.noLinks = true
+		for (const code of ["ENOTSUP", "EISDIR", "EINVAL"]) {
+			drive.linkFails = [code]
+			expect(() => holdCache(pagesDir())).toThrow(
+				`could not make pages/run.lock (${code}): the cache must sit on a drive that takes hard links, such as NTFS, ext4 or APFS`
+			)
+		}
+		drive.linkFails = []
+	})
+
+	it("names the folder and the code only for a link failure that says nothing of hard links", () => {
+		drive.linkFails = ["EIO"]
+		expect(() => holdCache(pagesDir())).toThrow(/^could not make pages\/run\.lock \(EIO\)$/)
+		drive.linkFails = []
+	})
+
+	it("names the folder and the code only, never a machine path, when the draft cannot be written", () => {
+		drive.draftFails = "ENOSPC"
 		try {
-			expect(() => holdCache(dir)).toThrow(
-				"could not make pages/run.lock (ENOTSUP): the cache must sit on a drive that takes hard links, such as NTFS, ext4 or APFS"
+			expect(() => holdCache(pagesDir())).toThrow(
+				/^could not write a draft of pages\/run\.lock \(ENOSPC\)$/
 			)
 		} finally {
-			drive.noLinks = false
+			drive.draftFails = undefined
+		}
+	})
+})
+
+describe("holdCache on a platform", () => {
+	const platform = process.platform
+	const on = (name: NodeJS.Platform) => Object.defineProperty(process, "platform", { value: name })
+
+	it("waits out a link that a virus scan holds on Windows, whatever code it gives", () => {
+		on("win32")
+		try {
+			for (const code of ["EPERM", "EBUSY", "EACCES"]) {
+				drive.linkFails = [code, code]
+				const dir = pagesDir()
+				const held = holdCache(dir)
+				expect(readFileSync(join(dir, "run.lock"), "utf8")).toMatch(new RegExp(`^${process.pid} `))
+				held.release()
+			}
+		} finally {
+			drive.linkFails = []
+			on(platform)
+		}
+	})
+
+	it("gives up on a link Windows still holds after a few waits, with no hard-link advice", () => {
+		on("win32")
+		try {
+			drive.linkFails = Array(5).fill("EBUSY")
+			expect(() => holdCache(pagesDir())).toThrow(/^could not make pages\/run\.lock \(EBUSY\)$/)
+			drive.linkFails = Array(5).fill("EPERM")
+			expect(() => holdCache(pagesDir())).toThrow(/^could not make pages\/run\.lock \(EPERM\)$/)
+		} finally {
+			drive.linkFails = []
+			on(platform)
+		}
+	})
+
+	it("reads EPERM off Windows as a drive without hard links, and never waits for it", () => {
+		on("linux")
+		try {
+			drive.linkFails = ["EPERM"]
+			expect(() => holdCache(pagesDir())).toThrow(
+				"could not make pages/run.lock (EPERM): the cache must sit on a drive that takes hard links, such as NTFS, ext4 or APFS"
+			)
+			expect(drive.linkFails).toEqual([])
+			drive.linkFails = ["EBUSY"]
+			expect(() => holdCache(pagesDir())).toThrow(/^could not make pages\/run\.lock \(EBUSY\)$/)
+		} finally {
+			drive.linkFails = []
+			on(platform)
 		}
 	})
 })
