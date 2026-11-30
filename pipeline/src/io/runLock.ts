@@ -69,7 +69,21 @@ function create(dir: string, name: string): string | undefined {
 			}
 		}
 	} finally {
-		rmSync(draft, { force: true })
+		dropDraft(draft)
+	}
+}
+
+// A draft is spent once the link is made or refused, and a leftover one does no harm. So a remove
+// that fails (a virus scan on Windows can hold a new file for a moment) is tried a few times and
+// then let go: it must never hide a lock I took, or leave the takeover guard behind.
+function dropDraft(draft: string): void {
+	for (let tries = 1; tries <= EPERM_TRIES; tries++) {
+		try {
+			rmSync(draft, { force: true })
+			return
+		} catch {
+			if (tries < EPERM_TRIES) pause(20)
+		}
 	}
 }
 
