@@ -69,7 +69,7 @@ export async function verifyOne(o: {
 	try {
 		verified = await verifyKommune(input)
 	} catch (err) {
-		// This message names no search: the miss's own text holds one built from page text.
+		// This message, like the miss's own text, names the kommune only: the search is page text.
 		if (ownEmpty && err instanceof OfflineMissError) {
 			throw new VerifyError(
 				`${k.kommune}: offline: a lookup for a kommune with no pages of its own is not in the cache: run verify without --offline for it`

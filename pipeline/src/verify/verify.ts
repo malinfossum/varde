@@ -461,8 +461,8 @@ export type Unfinished = { kommune: string; reason: string }
 export function unfinishedReason(kommune: string, err: unknown): string {
 	if (err instanceof VerifyError) return err.message
 	if (err instanceof SaveError) return `${kommune}: ${err.message}`
-	// An offline miss names the URL or the search it missed: --offline runs on my PC only. A stopped
-	// Kartverket names no search.
+	// An offline miss names the URL it missed, or for an address search its kommune only, since the
+	// search is page text: --offline runs on my PC only. A stopped Kartverket names no search.
 	if (err instanceof OfflineMissError || err instanceof AddressLookupError) {
 		return `${kommune}: ${err.message}`
 	}
