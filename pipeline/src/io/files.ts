@@ -36,13 +36,14 @@ export type RenameIo = {
 }
 
 // Another program can hold a file for a moment on Windows (an editor, a virus scanner).
-const RETRYABLE = new Set(["EPERM", "EBUSY", "EACCES"])
+export const RETRYABLE = new Set(["EPERM", "EBUSY", "EACCES"])
 export const pause = (ms: number) =>
 	Atomics.wait(new Int32Array(new SharedArrayBuffer(4)), 0, 0, ms)
 
 // Renames temp onto path. A busy rename is retried, five attempts 200 ms apart; one that keeps
 // failing, or fails for another reason, throws its error with the temporary file kept. The lock,
-// curated, page, report and timing writes all go through this one loop.
+// curated, page, report and timing writes all go through this one loop; run.lock's link waits for
+// the same codes in a loop of its own, since it ends on EEXIST.
 export function renameRetrying(temp: string, path: string, io: RenameIo = {}): void {
 	const rename = io.rename ?? renameSync
 	const sleep = io.sleep ?? pause

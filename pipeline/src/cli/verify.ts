@@ -12,7 +12,7 @@ import { readCrawlReport } from "../fetch/fetchPages.ts"
 import { AddressCache } from "../io/addressCache.ts"
 import { offlineGet } from "../io/offline.ts"
 import { DEFAULT_CACHE_DIR, FETCH_UNFINISHED, fetchUnfinished, PageCache } from "../io/pageCache.ts"
-import { CacheBusyError, holdCache } from "../io/runLock.ts"
+import { CacheLockError, holdCache } from "../io/runLock.ts"
 import { recordVerifyRun } from "../io/timings.ts"
 import { AllowList } from "../net/allowList.ts"
 import { systemClock } from "../net/clock.ts"
@@ -75,7 +75,7 @@ try {
 } catch (err) {
 	releaseAll()
 	console.error(
-		err instanceof DataBusyError || err instanceof CacheBusyError
+		err instanceof DataBusyError || err instanceof CacheLockError
 			? err.message
 			: "verify could not take the data folder or the page cache"
 	)

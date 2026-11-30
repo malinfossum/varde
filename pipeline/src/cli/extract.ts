@@ -7,7 +7,7 @@ import { readDiscovery } from "../discover/files.ts"
 import { formatExtractSummary, runExtract, type ScopeInput } from "../extract/extract.ts"
 import { readCrawlReport } from "../fetch/fetchPages.ts"
 import { DEFAULT_CACHE_DIR, PageCache } from "../io/pageCache.ts"
-import { CacheBusyError, holdCache } from "../io/runLock.ts"
+import { CacheLockError, holdCache } from "../io/runLock.ts"
 import { recordTiming } from "../io/timings.ts"
 import { parseOnly, selects } from "../pilot/list.ts"
 import { isNavOfficeUrl } from "../registers/nav.ts"
@@ -39,7 +39,7 @@ try {
 	held = holdCache(join(root, "pages"))
 } catch (err) {
 	console.error(
-		err instanceof CacheBusyError ? err.message : "extract could not take the page cache"
+		err instanceof CacheLockError ? err.message : "extract could not take the page cache"
 	)
 	process.exit(2)
 }

@@ -1,29 +1,25 @@
 import { randomUUID } from "node:crypto"
-import {
-	closeSync,
-	mkdirSync,
-	openSync,
-	readFileSync,
-	rmSync,
-	statSync,
-	writeFileSync,
-} from "node:fs"
+import { linkSync, mkdirSync, readFileSync, rmSync, writeFileSync } from "node:fs"
 import { basename, join } from "node:path"
-import { pause } from "./files.ts"
+import { pause, RETRYABLE } from "./files.ts"
 
 export const RUN_LOCK = "run.lock"
 // Held for the few steps of a takeover, so only one process removes a stale lock.
 const TAKEOVER = `${RUN_LOCK}.takeover`
 
-// The message names the lock file by its folder only, never a machine path: Actions logs are public.
-// An empty lock gets its own advice: its process is writing it, so deleting it by hand could let
-// a second process in, and one a crash left is taken over by itself.
-export class CacheBusyError extends Error {
-	constructor(dir: string, file = RUN_LOCK, empty = false) {
+// Every error holdCache throws on purpose, so each stage prints its message. The message names
+// the lock file by its folder only, never a machine path: Actions logs are public.
+export class CacheLockError extends Error {
+	constructor(message: string) {
+		super(message)
+		this.name = "CacheLockError"
+	}
+}
+
+export class CacheBusyError extends CacheLockError {
+	constructor(dir: string, file = RUN_LOCK) {
 		super(
-			empty
-				? `${basename(dir)}/${file} is empty: another discover, fetch, extract or verify is starting. Try again in a few seconds: one a crash left is taken over after 10 seconds`
-				: `another discover, fetch, extract or verify is running on this cache: ${basename(dir)}/${file} holds its process id. If none is running, delete that file and start again`
+			`another discover, fetch, extract or verify is running on this cache: ${basename(dir)}/${file} holds its process id. If none is running, delete that file and start again`
 		)
 		this.name = "CacheBusyError"
 	}
@@ -35,7 +31,7 @@ export function pidAlive(pid: number): boolean {
 		process.kill(pid, 0)
 		return true
 	} catch (err) {
-		return (err as { code?: string }).code === "EPERM"
+		return codeOf(err) === "EPERM"
 	}
 }
 
@@ -53,51 +49,87 @@ function pidIn(text: string | undefined): number | undefined {
 	return /^\d{1,10}$/.test(t) && Number(t) > 0 ? Number(t) : undefined
 }
 
-// An empty lock lives for the few steps between its creation and its text. Older than this, a
-// crash left it. One I cannot read the age of is gone already, so it is not young either, and nor
-// is one whose time lies ahead of the clock (a clock set back): it would never age.
-const EMPTY_MS = 10_000
-function young(path: string): boolean {
+// On Windows a removed file can linger for a moment while another process still reads it, and a
+// new file of its name then fails with EPERM. A virus scan that holds the draft makes its link fail
+// with EBUSY or EACCES. A few short waits let it go (RETRYABLE in files.ts names the three codes);
+// a failure that stays is a real one.
+const HELD_TRIES = 5
+const HARD_LINK_ADVICE =
+	"the cache must sit on a drive that takes hard links, such as NTFS, ext4 or APFS"
+
+// The link failures that mean the drive takes no hard links: ENOTSUP and EOPNOTSUPP, EISDIR (FAT
+// and exFAT on Windows), EINVAL, ENOSYS (a FUSE mount with no link), and EPERM off Windows (vfat on
+// Linux). On Windows EPERM is a file held too long.
+const NO_LINK_CODES = ["ENOTSUP", "EOPNOTSUPP", "EISDIR", "EINVAL", "ENOSYS"]
+function noHardLinks(code: string): boolean {
+	return NO_LINK_CODES.includes(code) || (code === "EPERM" && process.platform !== "win32")
+}
+
+// An error's code, never its message: the message holds a machine path, and Actions logs are public.
+function codeOf(err: unknown): string {
+	return (err as { code?: string }).code ?? "no code"
+}
+
+// A lock is born whole: its text goes into a draft file of its own first, and a hard link then
+// gives the draft the lock's name in one step, which fails when the name is taken. So no process
+// ever reads a lock that is empty or half written. undefined: the name is taken. The text, which
+// this gives back, is my process id and a token of this hold, so a later process that gets the
+// same id from the system never writes the text of the stale lock it takes over. The draft never
+// ends in .tmp: the page cache's purge removes those, and could take one from under me.
+function create(dir: string, name: string): string | undefined {
+	const text = `${process.pid} ${randomUUID()}\n`
+	const draft = join(dir, `${name}.${randomUUID()}.draft`)
+	const shown = `${basename(dir)}/${name}`
 	try {
-		const age = Date.now() - statSync(path).mtimeMs
-		return age >= 0 && age <= EMPTY_MS
-	} catch {
-		return false
+		writeFileSync(draft, text, { flag: "wx" })
+	} catch (err) {
+		removeOrLeave(draft)
+		throw new CacheLockError(`could not write a draft of ${shown} (${codeOf(err)})`)
+	}
+	try {
+		for (let tries = 1; ; tries++) {
+			try {
+				linkSync(draft, join(dir, name))
+				return text
+			} catch (err) {
+				const code = codeOf(err)
+				if (code === "EEXIST") return undefined
+				const held = process.platform === "win32" && RETRYABLE.has(code)
+				if (!held || tries === HELD_TRIES)
+					throw new CacheLockError(
+						`could not make ${shown} (${code})${noHardLinks(code) ? `: ${HARD_LINK_ADVICE}` : ""}`
+					)
+				pause(20)
+			}
+		}
+	} finally {
+		removeOrLeave(draft)
 	}
 }
 
-// A young empty lock: its process is writing it.
-function refuseEmpty(dir: string, path: string, text: string | undefined): void {
-	if (text === "" && young(path)) throw new CacheBusyError(dir, RUN_LOCK, true)
-}
-
-// On Windows a removed file can linger for a moment while another process still reads it, and
-// "wx" then fails with EPERM. A few short waits let it go; an EPERM that stays is a real one.
-const EPERM_TRIES = 5
-
-// The "wx" flag creates the file only when it does not exist yet, in one step. undefined: it
-// exists. The text, which this gives back, is my process id and a token of this hold, so a later
-// process that gets the same id from the system never writes the text of the stale lock it takes
-// over.
-function create(path: string): string | undefined {
-	let fd: number | undefined
-	for (let tries = 1; fd === undefined; tries++) {
+// A virus scan on Windows can hold a new file for a moment, and a hard link shares the hold with
+// its draft. So a file I am done with is removed with a few tries, and then let go: a remove that
+// fails must never hide a lock I took. A leftover draft does no harm. A leftover guard makes the
+// next takeover refuse with its name, and a leftover lock of mine is taken over once I am gone;
+// both are named on the way out, so the refusal later has a cause. false: it was left.
+function removeOrLeave(path: string): boolean {
+	for (let tries = 1; tries <= HELD_TRIES; tries++) {
 		try {
-			fd = openSync(path, "wx")
-		} catch (err) {
-			const code = (err as { code?: string }).code
-			if (code === "EEXIST") return undefined
-			if (code !== "EPERM" || process.platform !== "win32" || tries === EPERM_TRIES) throw err
-			pause(20)
+			rmSync(path, { force: true })
+			return true
+		} catch {
+			if (tries < HELD_TRIES) pause(20)
 		}
 	}
-	const text = `${process.pid} ${randomUUID()}\n`
-	try {
-		writeFileSync(fd, text)
-	} finally {
-		closeSync(fd)
-	}
-	return text
+	return false
+}
+
+// The folder and file only, never a machine path, as CacheBusyError does.
+function removeOrWarn(dir: string, file: string): void {
+	if (!removeOrLeave(join(dir, file)))
+		console.warn(
+			`${basename(dir)}/${file} could not be removed: delete it if no discover, fetch, extract or verify is running`
+		)
 }
 
 // Takes over the stale lock whose text I read, and gives back the text of mine. Two processes can
@@ -108,40 +140,40 @@ function create(path: string): string | undefined {
 // the same stale text again. A guard a crash left in those few steps stays until I delete it, as
 // its message says: clearing it by its age is a remove followed by a create again.
 function takeOver(dir: string, path: string, stale: string | undefined): string {
-	const guard = join(dir, TAKEOVER)
-	if (create(guard) === undefined) throw new CacheBusyError(dir, TAKEOVER)
+	if (create(dir, TAKEOVER) === undefined) throw new CacheBusyError(dir, TAKEOVER)
 	try {
+		// Every hold writes a text of its own, so the same text is the same stale lock.
 		const now = readText(path)
-		// The same empty text can be a new process's lock, made since I read the old one.
-		refuseEmpty(dir, path, now)
 		if (now !== undefined) {
 			if (now !== stale) throw new CacheBusyError(dir)
-			rmSync(path, { force: true })
+			// A virus scan can hold the stale lock for a moment, so the remove takes a few tries.
+			if (!removeOrLeave(path))
+				throw new CacheLockError(
+					`${basename(dir)}/${RUN_LOCK} is left by a process that is gone, and could not be removed: delete it and start again`
+				)
 		}
 		// A process that found the place free in between holds it now.
-		const mine = create(path)
+		const mine = create(dir, RUN_LOCK)
 		if (mine === undefined) throw new CacheBusyError(dir)
 		return mine
 	} finally {
-		rmSync(guard, { force: true })
+		removeOrWarn(dir, TAKEOVER)
 	}
 }
 
 // One process per cache. Two fetch runs in two terminal tabs would interleave the journal and
 // both write manifest.json at the end, so each stage holds run.lock in the cache folder while it
 // runs. A lock whose process is gone (a closed tab, a crash) is taken over, and so is one with no
-// process id I can read. An empty one is still being written, unless it is past its age.
+// process id I can read: an empty one included, since a lock is never empty while it is made.
 export function holdCache(
 	dir: string,
 	isAlive: (pid: number) => boolean = pidAlive
 ): { release: () => void } {
 	mkdirSync(dir, { recursive: true })
 	const path = join(dir, RUN_LOCK)
-	let mine = create(path)
+	let mine = create(dir, RUN_LOCK)
 	if (mine === undefined) {
 		const text = readText(path)
-		// Empty: its process has made it and not yet written its id, unless a crash left it.
-		refuseEmpty(dir, path, text)
 		const pid = pidIn(text)
 		if (pid !== undefined && isAlive(pid)) throw new CacheBusyError(dir)
 		mine = takeOver(dir, path, text)
@@ -153,7 +185,7 @@ export function holdCache(
 		release: () => {
 			if (released) return
 			released = true
-			if (readText(path) === text) rmSync(path, { force: true })
+			if (readText(path) === text) removeOrWarn(dir, RUN_LOCK)
 		},
 	}
 }
