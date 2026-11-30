@@ -51,8 +51,9 @@ for discover's and extract's output, and `review --kommune 3405` walks one kommu
 
 `fetch`, `extract` and `verify` each hold `<cache>/pages/run.lock` while they run, and
 `discover` holds it while it writes its files and purges, so two of them never share a cache.
-A lock left by a process that is gone is taken over, and so is an empty `run.lock` older than
-10 seconds. A takeover holds `pages/run.lock.takeover` for a moment, so only one process
+A lock is written in full before it gets its name (a draft file, then a hard link), so it is
+never empty. A lock left by a process that is gone is taken over, and so is one with no process
+id in it. A takeover holds `pages/run.lock.takeover` for a moment, so only one process
 removes a stale lock. If a crash leaves `run.lock.takeover` behind, it stays until I delete it,
 as the error says. `score` and `sweep` only read and take neither lock. Run while `verify` or
 `review` writes to `data/`, they would read a mix of old and new locks, so I start them only

@@ -23,7 +23,7 @@ function pagesDir(): string {
 const lockOf = (dir: string) => join(dir, "run.lock")
 // My process id, then a token of this hold, so a later holder with the same id never writes the same text.
 const MINE = new RegExp(`^${process.pid} [0-9a-f-]{36}\\n$`)
-// Past the age at which an empty lock or a guard file counts as left by a crash.
+// Old enough that an age rule, if there were one, would call it left by a crash.
 const ageOut = (path: string) =>
 	utimesSync(path, new Date(Date.now() - 60_000), new Date(Date.now() - 60_000))
 
@@ -113,34 +113,21 @@ describe("holdCache", () => {
 		held.release()
 	})
 
-	it("refuses an empty lock: its process has made it and not yet written its id", () => {
+	it("takes over an empty lock at once: a lock is never empty while it is made", () => {
 		const dir = pagesDir()
 		writeFileSync(lockOf(dir), "")
-		expect(() => holdCache(dir, () => false)).toThrow(CacheBusyError)
-		// Not the usual advice: deleting it now would let a second process in.
-		expect(() => holdCache(dir, () => false)).toThrow(
-			"pages/run.lock is empty: another discover, fetch, extract or verify is starting. Try again in a few seconds: one a crash left is taken over after 10 seconds"
-		)
-		expect(readFileSync(lockOf(dir), "utf8")).toBe("")
-	})
-
-	it("takes over an empty lock its process left behind, once it is past its age", () => {
-		const dir = pagesDir()
-		writeFileSync(lockOf(dir), "")
-		ageOut(lockOf(dir))
 		const held = holdCache(dir, () => false)
 		expect(readFileSync(lockOf(dir), "utf8")).toMatch(MINE)
 		held.release()
 	})
 
-	it("takes over an empty lock whose time lies ahead of the clock, which can never age", () => {
+	it("leaves no draft file behind, whether it gets the lock or not", () => {
 		const dir = pagesDir()
-		writeFileSync(lockOf(dir), "")
-		const ahead = new Date(Date.now() + 3_600_000)
-		utimesSync(lockOf(dir), ahead, ahead)
-		const held = holdCache(dir, () => false)
-		expect(readFileSync(lockOf(dir), "utf8")).toMatch(MINE)
+		const held = holdCache(dir)
+		expect(() => holdCache(dir)).toThrow(CacheBusyError)
+		expect(readdirSync(dir)).toEqual(["run.lock"])
 		held.release()
+		expect(readdirSync(dir)).toEqual([])
 	})
 
 	it("leaves an old guard file for me to delete: clearing it could let two takeovers in", () => {
