@@ -119,17 +119,10 @@ const GIVEN_NAMES_TOO: ReadonlySet<string> = new Set(["tor", "mai", "august"])
 const calendarWord = (folded: string) =>
 	(DAY_WORDS.has(folded) || MONTH_WORDS.has(folded)) && !GIVEN_NAMES_TOO.has(folded)
 
-// Public bodies whose name is a capitalized word that is never a person: "Nav kontaktsenter" on
-// every Nav office's phone box. The genitive "Navs" too. A run like "Kari Nav" is still redacted
-// whole, as with any exempt word.
-const BODY_WORDS: ReadonlySet<string> = new Set(["nav", "navs"])
-
 // A word Varde knows is no name. A hyphenated word counts when every part does: "Mandag-fredag"
-// and "Man-fre" are day ranges, "Tor-Erik" is a name. bodies: false leaves body words out, for
-// capitalisedRuns, which splits a run at a known word.
-function staticWord(folded: string, bodies = true): boolean {
-	const one = (w: string) =>
-		calendarWord(w) || isLabelWord(w) || ROLE_WORD_PARTS.has(w) || (bodies && BODY_WORDS.has(w))
+// and "Man-fre" are day ranges, "Tor-Erik" is a name.
+function staticWord(folded: string): boolean {
+	const one = (w: string) => calendarWord(w) || isLabelWord(w) || ROLE_WORD_PARTS.has(w)
 	if (one(folded)) return true
 	if (!folded.includes("-")) return false
 	return folded
@@ -137,12 +130,18 @@ function staticWord(folded: string, bodies = true): boolean {
 		.every((p) => p !== "" && (one(p) || DAY_WORDS.has(p) || MONTH_WORDS.has(p)))
 }
 
+// Public bodies whose name is a capitalized word that is never a person: "Nav kontaktsenter" on
+// every Nav office's phone box. The genitive "Navs" too. capitalisedRuns leaves them out on
+// purpose, so a body word stays inside a run there.
+const BODY_WORDS: ReadonlySet<string> = new Set(["nav", "navs"])
+const nameFreeWord = (folded: string) => staticWord(folded) || BODY_WORDS.has(folded)
+
 // A word Varde knows is no name: a day, month, label, role or body word, or a place (a kommune
 // name or one of its parts). The name sweep lists every other capitalised word that does not
 // open a sentence.
 export function isKnownWord(word: string, places: readonly string[]): boolean {
 	const folded = fold(word)
-	return staticWord(folded) || placeWords(places).has(folded)
+	return nameFreeWord(folded) || placeWords(places).has(folded)
 }
 
 type Word = { text: string; folded: string }
@@ -182,7 +181,7 @@ export function possibleNames(text: string, ctx: NameContext): string[] {
 		const inUnit = run.map((w) => unitWords.has(w.folded))
 		const exempt = run.map(
 			(w, i) =>
-				staticWord(w.folded) ||
+				nameFreeWord(w.folded) ||
 				places.has(w.folded) ||
 				(inUnit[i] === true && (inUnit[i - 1] === true || inUnit[i + 1] === true))
 		)
@@ -199,7 +198,7 @@ export function capitalisedRuns(text: string): string[] {
 	for (const run of runs(text)) {
 		let part: string[] = []
 		for (const w of [...run, undefined]) {
-			if (w === undefined || staticWord(w.folded, false)) {
+			if (w === undefined || staticWord(w.folded)) {
 				if (part.length >= 2) out.push(part.join(" "))
 				part = []
 			} else {

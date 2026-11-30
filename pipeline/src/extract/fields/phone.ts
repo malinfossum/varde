@@ -306,7 +306,6 @@ const NAV_OWN_TEXT = /^nav\b\D*$/iu
 // Nav's phone box on an office page: the heading "Telefonnummeret til Nav er", the number alone
 // on the next line, then its "Telefontid" line. Nav's contact center answers for every office
 // and puts a caller through to it, so the number is the office's rank 1 (ruled 26.11.2026). The
-// general rule would read "Nav" beside it as a possible name and send the number to review. The
 // box becomes a contact block of its own, named by the office's heading, and its index is the
 // block the candidates point at.
 export function navPhoneBox(
