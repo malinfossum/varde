@@ -1077,8 +1077,9 @@ workflows from them and none of them belongs in a deterministic report:
 **Gap PRs score offline.** The Kartverket cache expires after 30 days and the page cache after
 90. A gap PR scored after an expiry would mix its rule change with changes on the source pages.
 `extract`, `verify` and `score` take `--offline`: nothing expires, nothing is fetched, and a
-cache miss is an error that names the URL or the search. The report states the date of the
-oldest cached page, so a re-baseline after the 90-day purge is visible as one.
+cache miss is an error that names the URL it missed, or for an address search its kommune only,
+since the search is page text. The report states the date of the oldest cached page, so a
+re-baseline after the 90-day purge is visible as one.
 
 The report has seven parts:
 
