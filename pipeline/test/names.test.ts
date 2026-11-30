@@ -88,9 +88,9 @@ describe("capitalisedRuns", () => {
 	})
 
 	it("keeps Nav inside a run: the hours guard cannot redact, so it splits only at known words", () => {
-		expect(capitalisedRuns("Kari Nav svarer man-fre kl. 09:00–15:00")).toEqual(["Kari Nav"])
+		expect(capitalisedRuns("Kari Nav svarer man-fre kl. 09:00\u201315:00")).toEqual(["Kari Nav"])
 		// Too much on purpose, as before Nav became a body word: the guard drops this hours text.
-		expect(capitalisedRuns("Nav Kontaktsenter man-fre kl. 09:00–15:00")).toEqual([
+		expect(capitalisedRuns("Nav Kontaktsenter man-fre kl. 09:00\u201315:00")).toEqual([
 			"Nav Kontaktsenter",
 		])
 	})
