@@ -34,7 +34,9 @@ export function waitsForInclusion(unit: LockUnit, ids: ReadonlySet<string> | und
 // by sha256("<seed>:<kommune>:<unit id>") and the lowest ranks are drawn, so the same locks give
 // the same sample, and a gap PR that adds or drops a few units moves it only at its margin. A
 // candidate is a unit in one of the given kommuner, not waiting for its inclusion answer, with at
-// least one accepted field. Fewer than 20 candidates means all of them. Sorted by kommune, then id.
+// least one accepted field. A unit in two kommuners' locks is drawn once, from the kommune where it
+// ranks lowest: a check names no kommune, so one ruling must cover the one value drawn. Fewer than
+// 20 candidates means all of them. Sorted by kommune, then id.
 export function drawSample(
 	locks: readonly LockFile[],
 	curated: readonly CuratedFile[],
@@ -53,6 +55,7 @@ export function drawSample(
 			candidates.push({ kommune: lock.kommune, unitId: unit.unitId, rank })
 		}
 	}
+	const seen = new Set<string>()
 	return candidates
 		.sort(
 			(a, b) =>
@@ -60,6 +63,11 @@ export function drawSample(
 				compareText(a.kommune, b.kommune) ||
 				compareText(a.unitId, b.unitId)
 		)
+		.filter(({ unitId }) => {
+			if (seen.has(unitId)) return false
+			seen.add(unitId)
+			return true
+		})
 		.slice(0, SAMPLE_SIZE)
 		.map(({ kommune, unitId }) => ({ kommune, unitId }))
 		.sort((a, b) => compareText(a.kommune, b.kommune) || compareText(a.unitId, b.unitId))

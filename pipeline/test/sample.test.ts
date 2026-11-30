@@ -58,6 +58,16 @@ describe("drawSample", () => {
 		])
 	})
 
+	it("draws a unit in two kommuners' locks once, from the kommune where it ranks lowest", () => {
+		const shared = named(400, "Tilbud 400")
+		const drawn = drawSample([lock("3401", [shared]), lock("3403", [shared])], [], ["3401", "3403"])
+		const rank = (kommune: string) =>
+			createHash("sha256").update(`${SAMPLE_SEED}:${kommune}:${shared.unitId}`).digest("hex")
+		expect(drawn).toEqual([
+			{ kommune: rank("3401") < rank("3403") ? "3401" : "3403", unitId: shared.unitId },
+		])
+	})
+
 	it("changes only at its margin when one unit is added", () => {
 		const before = drawSample([many], [], ["3401"])
 		const after = drawSample(

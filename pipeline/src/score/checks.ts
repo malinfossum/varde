@@ -174,8 +174,9 @@ export type LiveValue = Identity & { fingerprint: string }
 // Every place a check can rule on, as score finds it: each value in the key kommuner that differs
 // from the key (badges included), and each accepted field of each unit the sample drew. A drawn
 // unit's fields come from the lock of the kommune the sample drew it from only: a unit in two
-// kommuners' locks can hold two values, and one ruling per place covers the drawn one. drawn is
-// drawSample's answer. scorePilot and the golden test both read it, so the two never part ways.
+// kommuners' locks can hold two values, and drawSample draws it once, so one ruling per place
+// covers the drawn one. drawn is drawSample's answer. scorePilot and the golden test both read
+// it, so the two never part ways.
 export function liveValues(
 	wrong: readonly Wrong[],
 	locks: readonly LockFile[],
@@ -206,9 +207,8 @@ export type StaleCheck = { entry: number; check: PilotCheck; now?: string }
 
 // A ruling holds for the value it was ruled on only, so a check of a value the lock no longer
 // holds is stale, a proposal as much as a ruling of mine. Each gap PR removes its own entries.
-// A place can occur twice: the sample can draw one unit from two kommuner's locks, and a check
-// names no kommune. Then every value there must be the one it was ruled on, so two that differ
-// keep the check stale until the sample or the check tells them apart. It never passes on one.
+// drawSample draws a unit once, so a place occurs once. Should one ever occur twice, every value
+// there must be the one it was ruled on: a check never passes on one of two that differ.
 export function staleChecks(checks: PilotChecks, live: readonly LiveValue[]): StaleCheck[] {
 	const now = new Map<string, string[]>()
 	for (const v of live) now.set(identity(v), [...(now.get(identity(v)) ?? []), v.fingerprint])
