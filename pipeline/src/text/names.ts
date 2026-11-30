@@ -119,16 +119,17 @@ const GIVEN_NAMES_TOO: ReadonlySet<string> = new Set(["tor", "mai", "august"])
 const calendarWord = (folded: string) =>
 	(DAY_WORDS.has(folded) || MONTH_WORDS.has(folded)) && !GIVEN_NAMES_TOO.has(folded)
 
-// Public bodies whose name is a capitalised word that is never a person: "Nav kontaktsenter" on
+// Public bodies whose name is a capitalized word that is never a person: "Nav kontaktsenter" on
 // every Nav office's phone box. The genitive "Navs" too. A run like "Kari Nav" is still redacted
 // whole, as with any exempt word.
 const BODY_WORDS: ReadonlySet<string> = new Set(["nav", "navs"])
 
 // A word Varde knows is no name. A hyphenated word counts when every part does: "Mandag-fredag"
-// and "Man-fre" are day ranges, "Tor-Erik" is a name.
-function staticWord(folded: string): boolean {
+// and "Man-fre" are day ranges, "Tor-Erik" is a name. bodies: false leaves body words out, for
+// capitalisedRuns, which splits a run at a known word.
+function staticWord(folded: string, bodies = true): boolean {
 	const one = (w: string) =>
-		calendarWord(w) || isLabelWord(w) || ROLE_WORD_PARTS.has(w) || BODY_WORDS.has(w)
+		calendarWord(w) || isLabelWord(w) || ROLE_WORD_PARTS.has(w) || (bodies && BODY_WORDS.has(w))
 	if (one(folded)) return true
 	if (!folded.includes("-")) return false
 	return folded
@@ -191,13 +192,14 @@ export function possibleNames(text: string, ctx: NameContext): string[] {
 }
 
 // Two or more capitalised words in a row that are not days, months, labels or roles: the shape
-// of "Kari Nordmann". The hours name guard in runGates uses it on a value it cannot redact.
+// of "Kari Nordmann". The hours name guard in runGates uses it on a value it cannot redact, so a
+// body word stays in the run: "Kari Nav" is reported whole.
 export function capitalisedRuns(text: string): string[] {
 	const out: string[] = []
 	for (const run of runs(text)) {
 		let part: string[] = []
 		for (const w of [...run, undefined]) {
-			if (w === undefined || staticWord(w.folded)) {
+			if (w === undefined || staticWord(w.folded, false)) {
 				if (part.length >= 2) out.push(part.join(" "))
 				part = []
 			} else {

@@ -61,7 +61,6 @@ describe("possibleNames", () => {
 			expect(possibleNames(line, ctx), line).toEqual([])
 		}
 		expect(possibleNames("Kontakt Kari Nav i dag", ctx)).toEqual(["Kari Nav"])
-		expect(capitalisedRuns("Nav Mandag")).toEqual([])
 	})
 
 	it("redacts too much on purpose: any other capitalised word counts", () => {
@@ -86,6 +85,10 @@ describe("capitalisedRuns", () => {
 		expect(capitalisedRuns("Mandag kl. 10:00\u201312:00 hos Tor Nordmann")).toEqual([
 			"Tor Nordmann",
 		])
+	})
+
+	it("keeps Nav inside a run: the hours guard cannot redact, so it splits only at known words", () => {
+		expect(capitalisedRuns("Kari Nav svarer man-fre kl. 09:00–15:00")).toEqual(["Kari Nav"])
 	})
 })
 
