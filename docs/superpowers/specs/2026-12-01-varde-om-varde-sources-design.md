@@ -38,6 +38,18 @@ covers it for the repository. This change puts the same facts on the site, in nb
    «Personvern» text. `data/README.md` keeps my dev address for the repository.
 6. **US spelling in the English about text:** "MIT licence" becomes "MIT license" and "Crisis
    centres" becomes "Crisis centers", in the same change, since the about text date moves anyway.
+7. **US spelling in `data/README.md` (spec review 01.12.2026):** the heading "Sources and
+   licences" becomes "Sources and licenses", and its table's "Licence" column becomes "License",
+   in the same change.
+8. **The notice names the hosts (spec review 01.12.2026):** a «Lagring / Storage» row names
+   Cloudflare (the site) and GitHub (the code and data files) as US companies and gives the
+   transfer basis, the EU-US Data Privacy Framework. GDPR Art. 4(9) counts processors as
+   recipients, and the EDPB transparency guidelines (WP260 rev.01) make named recipients the
+   default for Art. 14(1)(e). Art. 14(1)(f) asks for the transfer basis. The Commission's adequacy
+   decision (EU) 2023/1795 applies in Norway through the EEA. Both companies are on the DPF list
+   (https://www.dataprivacyframework.gov/participant/6174 for GitHub,
+   https://www.dataprivacyframework.gov/participant/5666 for Cloudflare), checked again before
+   the PR.
 
 ## Page order
 
@@ -210,6 +222,7 @@ What backs each claim, checked 01.12.2026:
 | Rettslig grunnlag | Berettiget interesse (personvernforordningen artikkel 6 nr. 1 bokstav f). Nummeret er det kommunen eller tjenesten selv oppgir for at folk skal nå tjenesten. |
 | Kilde | Kommunens eller tjenestens egen nettside. Lenken står ved siden av nummeret. |
 | Hvem ser det | Alle. Varde og datafilene på GitHub er offentlige. |
+| Lagring | Nettsiden ligger hos Cloudflare, og koden og datafilene hos GitHub. Begge er amerikanske selskaper. Overføringen til USA bygger på EU-kommisjonens beslutning om at Data Privacy Framework gir godt nok vern, og begge selskapene er med i det. |
 | Hvor lenge | Så lenge kommunen eller tjenesten oppgir nummeret, og senest en måned etter at de fjerner det. |
 | Rettighetene dine | Du kan be om innsyn, retting, sletting og begrensning av behandlingen. Du kan også klage til [Datatilsynet](https://www.datatilsynet.no/). |
 | Protestere | Du kan når som helst protestere mot at nummeret ditt står i Varde (artikkel 21). Skriv til {address}. |
@@ -230,13 +243,14 @@ What backs each claim, checked 01.12.2026:
 | Legal basis | Legitimate interest (GDPR Article 6(1)(f)). The number is the one the kommune or the service itself gives so people can reach the service. |
 | Source | The kommune's or the service's own website, linked beside the number. |
 | Who can see it | Everyone. Varde and its data files on GitHub are public. |
+| Storage | The site is hosted by Cloudflare, and the code and data files by GitHub. Both are US companies. The transfer to the US rests on the European Commission's decision that the Data Privacy Framework gives adequate protection, and both companies take part in it. |
 | How long | As long as the kommune or the service gives the number, and at most a month after they remove it. |
 | Your rights | You can ask to see, correct or erase it, or to restrict how it is used. You can also complain to [Datatilsynet](https://www.datatilsynet.no/en/), the Norwegian Data Protection Authority. |
 | Object | You can object to your number being in Varde at any time (Article 21). Write to {address}. |
 | Removal | Write to {address}. I take the number out of Varde and out of every later run. Older versions of the site and the GitHub history keep it until I delete them, which I do if you ask. I cannot remove copies others have made. |
 
 The facts come from `data/README.md`, "Personal data (Art. 14 notice)", which I wrote for the
-repository. Three things are new here, and `data/README.md` gets them in the same change:
+repository. Four things are new here, and `data/README.md` gets them in the same change:
 
 - **Source:** a role number can come from a service's own site, not only a kommune's.
   `pipeline/src/extract/fields/phone.ts` accepts a role number on any site (only the
@@ -246,6 +260,7 @@ repository. Three things are new here, and `data/README.md` gets them in the sam
   rank 2), which rests on the monthly quote check (go-live check 6).
 - **Rights:** restriction (Art. 18) is named, objection (Art. 21(4)) has its own row, and the
   controller row carries the contact address (Art. 14(1)(a)).
+- **Storage:** the hosts and the transfer basis (Art. 14(1)(e) and (f)), decision 8.
 
 **Removal steps** (written as a runbook in `data/README.md`, under the notice): rebuild without
 the value; delete older Cloudflare Pages deployments that hold it
@@ -329,8 +344,8 @@ every width. Text pages don't get extra columns.
 - `data/README.md`: the paragraph that says the file is empty until the section ships becomes
   past tense; the KLASS "confirm" gets the SSB source above (the quotation-right "confirm",
   åndsverkloven § 29, stays open); the Brreg link becomes the `dokumentasjon/no` URL; the notice
-  gets the three changes, the removal runbook and the opt-out rule above. Its heading "Sources and
-  licences" is British spelling: offered as a change, not made silently.
+  gets the four changes, the removal runbook and the opt-out rule above. The heading becomes
+  "Sources and licenses" and the "Licence" column "License" (decision 7).
 - `docs/licence-requests/README.md`: "That section does not exist yet" becomes a note that the
   section shipped, with the PR number.
 
@@ -343,7 +358,7 @@ every width. Text pages don't get extra columns.
   `line` exactly and a link with its `link` as `href`, in file order. The list has `lang="nb"` on
   both language pages.
 - **License links:** the nb page links the nb NLOD and CC BY pages, the en page the en ones.
-- **Notice:** the Personvern section has the two h3s, the `dl` has nine pairs, and the
+- **Notice:** the Personvern section has the two h3s, the `dl` has ten pairs, and the
   controller, objection and removal pairs show `REPORT_ADDRESS`.
 - **Empty file:** with an empty `credits` array stubbed, there is no `#kilder-og-lisenser`.
 - **Pin scope:** a fixture copy of `credits.json` that changes only `hosts` gives the same hash.
@@ -385,10 +400,12 @@ These are true today and must stay true, or change in the PR that would break th
 6. **The notice promises removal at most a month after a number leaves its page.** The monthly
    quote check runs on a schedule (national design, "Schedule", PR 5) before the first row
    publishes, or the copy changes.
-7. **Hosting and transfers (confirm):** whether the notice must name GitHub and Cloudflare as
-   recipients (Art. 14(1)(e) and (f)), and on what transfer basis.
+7. **The «Lagring» row names Cloudflare and GitHub under the Data Privacy Framework.** Both
+   must still be on the DPF list, and the adequacy decision must still stand. If either changes,
+   or Varde moves host, the row changes in the same PR.
 
-These checks are copied into the national design's go-live step in the build PR, so the go-live
-PR finds them where it looks.
+These checks are copied into the national design's "Delivery" section, so the go-live PR finds
+them where it looks. The national design lives on `docs/national-data-spec`, not on `main`, so
+the copy is its own commit on that branch, and the build PR links it.
 
 > Stress-tested 2026-12-01 (skill 264e9f0): 12 applied, 2 adapted, 0 decided by me.
