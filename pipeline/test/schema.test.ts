@@ -264,6 +264,22 @@ describe("unitId", () => {
 		expect(() => unitId({ name: "X" })).toThrow()
 	})
 
+	it("falls back to the page URL last, normalised, query kept", () => {
+		expect(
+			unitId({ pageUrl: "https://www.Eksempel.kommune.no/Helse/Rus/?id=7", name: "Rusteamet" })
+		).toBe("url:eksempel.kommune.no/helse/rus?id=7")
+		expect(unitId({ addressId: "100000001", pageUrl: "https://x.no/a", name: "Rusteamet" })).toBe(
+			"adr:100000001:rusteamet"
+		)
+		expect(unitId({ orgNumber: "999999999", pageUrl: "https://x.no/a", name: "X" })).toBe(
+			"org:999999999"
+		)
+	})
+
+	it("refuses a page URL that does not parse", () => {
+		expect(() => unitId({ pageUrl: "not a url", name: "Rusteamet" })).toThrow()
+	})
+
 	it("refuses a malformed org number", () => {
 		expect(() => unitId({ orgNumber: "12345", name: "X" })).toThrow()
 	})

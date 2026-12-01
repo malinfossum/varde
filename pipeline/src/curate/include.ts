@@ -49,6 +49,13 @@ const candidateValue = (page: ExtractedPage, field: "name" | "address") => {
 export const pageName = (page: ExtractedPage) => candidateValue(page, "name")
 export const pageAddress = (page: ExtractedPage) => candidateValue(page, "address")
 
+// A page with no register unit and no address becomes a unit by its URL only when it looks like
+// a service: its own phone, email or opening hours (a register value does not count), or a known
+// category. Every other kommune info page would be one more inclusion question (ruled 01.12.2026).
+const OWN_CONTACT = new Set(["phone", "email", "openingHours"])
+const hasOwnContact = (page: ExtractedPage) =>
+	page.candidates.some((c) => OWN_CONTACT.has(c.field) && c.origin !== "register")
+
 // A Brreg main unit and its only sub-unit in the list are one service: Brreg lists an
 // association and its branch with one name and one address, and both would match its page,
 // which turns one service into two questions and, with two yes answers, two listings. The
@@ -258,14 +265,25 @@ export function matchUnits(input: MatchInput): MatchResult {
 		const name = pageName(p)
 		const address = pageAddress(p)
 		const addressId = address === undefined ? undefined : input.addressId(address)
+		const cat =
+			name === undefined
+				? undefined
+				: categoriesFor({
+						urls: [p.finalUrl],
+						names: [name],
+						nklmLegevakt: input.nklmLegevakt(name),
+					})
 		let id: string | undefined
 		try {
-			id = name === undefined || addressId === undefined ? undefined : unitId({ addressId, name })
+			if (name !== undefined && addressId !== undefined) id = unitId({ addressId, name })
+			else if (name !== undefined && (hasOwnContact(p) || cat?.known === true))
+				id = unitId({ pageUrl: p.finalUrl, name })
 		} catch {
 			id = undefined
 		}
-		if (id === undefined || name === undefined) {
-			// No org number and no resolvable address: no unit id, so nothing is stored. PR 4 measures it.
+		if (id === undefined || name === undefined || cat === undefined) {
+			// No heading, or no org number, no resolvable address and nothing that marks the page as a
+			// service: no unit id, so nothing is stored. PR 4 measures it.
 			noUnitId++
 			continue
 		}
@@ -274,11 +292,6 @@ export function matchUnits(input: MatchInput): MatchResult {
 			existing.pages.push(p)
 			continue
 		}
-		const cat = categoriesFor({
-			urls: [p.finalUrl],
-			names: [name],
-			nklmLegevakt: input.nklmLegevakt(name),
-		})
 		const providerType = providerTypeFor({
 			urls: [p.finalUrl],
 			...(input.kommuneHost === undefined ? {} : { kommuneHost: input.kommuneHost }),
