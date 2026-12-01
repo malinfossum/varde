@@ -172,7 +172,7 @@ test("with no credit lines the whole section is left out", () => {
 // fails: set ABOUT_UPDATED in AboutPage.tsx to today, then copy the new hash and that date
 // into ABOUT_TEXT_PIN below.
 const ABOUT_TEXT_PIN = {
-	hash: "4f3985a84343978a405639d35d78f7b52d36d7180d55c658a2e231755e769586",
+	hash: "e272ed3765bde459e146f2cbae1c6a677fe99a92b35950a54cf455d262b8a059",
 	date: "2026-12-01",
 }
 
@@ -214,3 +214,48 @@ test("a credit's hosts don't move the date, its line does", () => {
 	const otherLine = CREDITS.map((c, i) => (i === 0 ? { ...c, line: `${c.line} ` } : c))
 	expect(aboutTextHash(otherLine)).not.toBe(hash)
 })
+
+test.each([
+	[
+		"/om",
+		"Personvern",
+		["Når du bruker Varde", "Telefonnumre til ledere"],
+		["Ansvarlig", "Protestere", "Fjerning"],
+		"https://www.datatilsynet.no/",
+	],
+	[
+		"/en/om",
+		"Privacy",
+		["When you use Varde", "Managers' phone numbers"],
+		["Controller", "Object", "Removal"],
+		"https://www.datatilsynet.no/en/",
+	],
+] as const)(
+	"%s gives the managers' notice under Personvern",
+	async (path, name, subheadings, addressTerms, datatilsynet) => {
+		stubDataFiles()
+		window.history.replaceState(null, "", path)
+		render(<App />)
+		const heading = await screen.findByRole("heading", { level: 2, name })
+		const section = heading.closest("section") as HTMLElement
+		const h3s = within(section).getAllByRole("heading", { level: 3 })
+		expect(h3s.map((h) => h.textContent)).toEqual(subheadings)
+		expect(h3s[1]).toHaveAttribute("id", "personvern-ledere")
+		const dl = section.querySelector("dl") as HTMLDListElement
+		const pairs = [...dl.querySelectorAll(":scope > div")]
+		expect(pairs).toHaveLength(10)
+		for (const pair of pairs) {
+			expect(pair.querySelectorAll("dt")).toHaveLength(1)
+			expect(pair.querySelectorAll("dd")).toHaveLength(1)
+		}
+		for (const term of addressTerms) {
+			const pair = pairs.find((p) => p.querySelector("dt")?.textContent === term) as HTMLElement
+			expect(within(pair).getByText(REPORT_ADDRESS).tagName).toBe("STRONG")
+		}
+		expect(within(section).getByText("avdelingsleder")).toHaveAttribute("lang", "nb")
+		expect(within(dl).getByRole("link", { name: "Datatilsynet" })).toHaveAttribute(
+			"href",
+			datatilsynet
+		)
+	}
+)
