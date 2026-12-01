@@ -52,11 +52,12 @@ export const pageAddress = (page: ExtractedPage) => candidateValue(page, "addres
 // A page with no register unit and no address becomes a unit by its URL only when it looks like
 // a service: its own phone, email or opening hours (a register value does not count), or a known
 // category. Every other kommune info page would be one more inclusion question (ruled 01.12.2026).
-// The kommune switchboard is never the page's own phone, and an email counts only from a contact
-// block: one read from body text is as often the kommune's postmottak (ruled 01.12.2026).
+// The kommune switchboard (phone rank 3) is never the page's own phone, and an email counts only
+// from a contact block: one read from body text is as often the kommune's postmottak (ruled
+// 01.12.2026).
 const hasOwnContact = (page: ExtractedPage) =>
 	page.candidates.some((c) => {
-		if (c.field === "phone") return c.origin !== "register" && c.role !== "Sentralbord"
+		if (c.field === "phone") return c.origin !== "register" && c.rank !== 3
 		if (c.field === "email") return c.origin === "unitContact"
 		return c.field === "openingHours" && c.origin !== "register"
 	})
@@ -267,28 +268,26 @@ export function matchUnits(input: MatchInput): MatchResult {
 			nationalUnmatched++
 			continue
 		}
+		// No heading, or no org number, no resolvable address and nothing that marks the page as a
+		// service: no unit id, so nothing is stored. PR 4 measures it.
 		const name = pageName(p)
+		if (name === undefined) {
+			noUnitId++
+			continue
+		}
 		const address = pageAddress(p)
 		const addressId = address === undefined ? undefined : input.addressId(address)
-		const cat =
-			name === undefined
-				? undefined
-				: categoriesFor({
-						urls: [p.finalUrl],
-						names: [name],
-						nklmLegevakt: input.nklmLegevakt(name),
-					})
+		const cat = categoriesFor({
+			urls: [p.finalUrl],
+			names: [name],
+			nklmLegevakt: input.nklmLegevakt(name),
+		})
 		let id: string | undefined
 		try {
-			if (name !== undefined && addressId !== undefined) id = unitId({ addressId, name })
-			else if (name !== undefined && (hasOwnContact(p) || cat?.known === true))
-				id = unitId({ pageUrl: p.finalUrl, name })
-		} catch {
-			id = undefined
-		}
-		if (id === undefined || name === undefined || cat === undefined) {
-			// No heading, or no org number, no resolvable address and nothing that marks the page as a
-			// service: no unit id, so nothing is stored. PR 4 measures it.
+			if (addressId !== undefined) id = unitId({ addressId, name })
+			else if (hasOwnContact(p) || cat.known) id = unitId({ pageUrl: p.finalUrl, name })
+		} catch {}
+		if (id === undefined) {
 			noUnitId++
 			continue
 		}
