@@ -201,6 +201,22 @@ describe("readDepartments", () => {
 		})
 	})
 
+	it("reads every page of a level", async () => {
+		const page = (row: ReturnType<typeof orgl>, totalPages: number) => ({
+			body: JSON.stringify({ _embedded: { enheter: [row] }, page: { totalPages } }),
+		})
+		const get = fakeGet({
+			[departmentsQuery(K)(0)]: page(orgl("999999972", K), 2),
+			[departmentsQuery(K)(1)]: page(orgl("999999971", K), 2),
+			[departmentsQuery("999999972")(0)]: none,
+			[departmentsQuery("999999971")(0)]: none,
+		})
+		expect(await readDepartments(get, K)).toEqual({
+			departments: ["999999971", "999999972"],
+			complete: true,
+		})
+	})
+
 	it("keeps what it found and says so when a level could not be read", async () => {
 		const get = fakeGet({
 			[departmentsQuery(K)(0)]: under(orgl("999999972", K), orgl("999999971", K)),
