@@ -6,7 +6,7 @@
 		"national": "sha256:8328a4ca56a8a533da225bc68924404f2dc116bd04c23c4e03b1e78b980f042b",
 		"curated": "sha256:3d33cb9c882375745629132b6f0a12c33ca53b9543c896c15523f043383af215",
 		"nklm": "2026-01-01",
-		"rules": 29
+		"rules": 30
 	},
 	"units": [
 		{
@@ -34,7 +34,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:24:05Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -73,7 +73,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:24:05Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -134,7 +134,7 @@
 						"recordId": "915477135"
 					},
 					"fetchedAt": "2026-11-18T13:38:29Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -173,7 +173,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:38:29Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -232,7 +232,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:11:59Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -287,7 +287,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:38:32Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -324,7 +324,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:38:32Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -364,7 +364,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:38:32Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -403,7 +403,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:38:32Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -458,7 +458,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:39:04Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -495,7 +495,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:39:04Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -536,7 +536,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:39:04Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -576,7 +576,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:39:04Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -615,174 +615,6 @@
 			}
 		},
 		{
-			"unitId": "url:tolga.kommune.no/tjenester/helse-omsorg-sosiale-tjenester-og-barnevern/helse/kreftkoordinator",
-			"sources": [
-				{
-					"kind": "page",
-					"ref": "https://www.tolga.kommune.no/tjenester/helse-omsorg-sosiale-tjenester-og-barnevern/helse/kreftkoordinator/"
-				},
-				{
-					"kind": "page",
-					"ref": "https://www.tolga.kommune.no/tjenester/helse-omsorg-sosiale-tjenester-og-barnevern/helse/kreftkoordinator/"
-				}
-			],
-			"fields": {
-				"name": {
-					"status": "review",
-					"value": "Kreftkoordinator",
-					"origin": "unitPage",
-					"sourceUrl": "https://www.tolga.kommune.no/tjenester/helse-omsorg-sosiale-tjenester-og-barnevern/helse/kreftkoordinator/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"Kreftkoordinator"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:39:21Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					],
-					"reason": "the page is shared by 2 units"
-				},
-				"phone": {
-					"status": "accepted",
-					"value": "62 49 65 00",
-					"role": "Sentralbord",
-					"origin": "register",
-					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/940192404",
-					"evidence": {
-						"kind": "register",
-						"register": "brreg",
-						"recordId": "940192404"
-					},
-					"fetchedAt": "2026-11-18T13:39:21Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true,
-							"reason": "register brreg (nlod)"
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "register brreg"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"email": {
-					"status": "dropped",
-					"sourceUrl": "https://www.tolga.kommune.no/tjenester/helse-omsorg-sosiale-tjenester-og-barnevern/helse/kreftkoordinator/",
-					"fetchedAt": "2026-11-18T13:39:21Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": false,
-							"onFail": "drop",
-							"reason": "the email may be a person's own"
-						}
-					],
-					"reason": "safety: the email may be a person's own"
-				},
-				"website": {
-					"status": "accepted",
-					"value": "https://www.tolga.kommune.no/tjenester/helse-omsorg-sosiale-tjenester-og-barnevern/helse/kreftkoordinator/",
-					"origin": "unitPage",
-					"sourceUrl": "https://www.tolga.kommune.no/tjenester/helse-omsorg-sosiale-tjenester-og-barnevern/helse/kreftkoordinator/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"Kreftkoordinator"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:39:21Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "the source page itself"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				}
-			},
-			"inclusion": {
-				"status": "review",
-				"reason": "no register unit matches the page",
-				"suggestedCategories": [],
-				"providerType": "offentlig"
-			}
-		},
-		{
 			"unitId": "url:tolga.kommune.no/tjenester/helse-omsorg-sosiale-tjenester-og-barnevern/helse/krisesenter",
 			"sources": [
 				{
@@ -811,7 +643,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:39:26Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -849,7 +681,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:39:26Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -887,7 +719,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:39:26Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -930,7 +762,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:39:26Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -990,7 +822,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:39:32Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1027,7 +859,7 @@
 						"recordId": "940192404"
 					},
 					"fetchedAt": "2026-11-18T13:39:32Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1066,7 +898,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:39:32Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1096,7 +928,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.tolga.kommune.no/tjenester/helse-omsorg-sosiale-tjenester-og-barnevern/helse/legekontor/",
 					"fetchedAt": "2026-11-18T13:39:32Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1134,7 +966,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:39:32Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1169,169 +1001,6 @@
 			}
 		},
 		{
-			"unitId": "url:tolga.kommune.no/tjenester/helse-omsorg-sosiale-tjenester-og-barnevern/helse/tannlege",
-			"sources": [
-				{
-					"kind": "page",
-					"ref": "https://www.tolga.kommune.no/tjenester/helse-omsorg-sosiale-tjenester-og-barnevern/helse/tannlege/"
-				}
-			],
-			"fields": {
-				"name": {
-					"status": "accepted",
-					"value": "Tannlege",
-					"origin": "unitPage",
-					"sourceUrl": "https://www.tolga.kommune.no/tjenester/helse-omsorg-sosiale-tjenester-og-barnevern/helse/tannlege/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"Tannlege"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:39:58Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"phone": {
-					"status": "accepted",
-					"value": "62 49 65 00",
-					"role": "Sentralbord",
-					"origin": "register",
-					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/940192404",
-					"evidence": {
-						"kind": "register",
-						"register": "brreg",
-						"recordId": "940192404"
-					},
-					"fetchedAt": "2026-11-18T13:39:58Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true,
-							"reason": "register brreg (nlod)"
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "register brreg"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"email": {
-					"status": "dropped",
-					"sourceUrl": "https://www.tolga.kommune.no/tjenester/helse-omsorg-sosiale-tjenester-og-barnevern/helse/tannlege/",
-					"fetchedAt": "2026-11-18T13:39:58Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": false,
-							"onFail": "drop",
-							"reason": "the email may be a person's own"
-						}
-					],
-					"reason": "safety: the email may be a person's own"
-				},
-				"website": {
-					"status": "accepted",
-					"value": "https://www.tolga.kommune.no/tjenester/helse-omsorg-sosiale-tjenester-og-barnevern/helse/tannlege/",
-					"origin": "unitPage",
-					"sourceUrl": "https://www.tolga.kommune.no/tjenester/helse-omsorg-sosiale-tjenester-og-barnevern/helse/tannlege/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"Tannlege"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:39:58Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "the source page itself"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				}
-			},
-			"inclusion": {
-				"status": "review",
-				"reason": "no register unit matches the page",
-				"suggestedCategories": [],
-				"providerType": "offentlig"
-			}
-		},
-		{
 			"unitId": "url:tolga.kommune.no/tjenester/helse-omsorg-sosiale-tjenester-og-barnevern/obs-team",
 			"sources": [
 				{
@@ -1352,7 +1021,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:40:20Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1389,7 +1058,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:40:20Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1422,7 +1091,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.tolga.kommune.no/tjenester/helse-omsorg-sosiale-tjenester-og-barnevern/obs-team/",
 					"fetchedAt": "2026-11-18T13:40:20Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1463,7 +1132,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:40:20Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1518,7 +1187,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:40:36Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1555,7 +1224,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:40:36Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1596,7 +1265,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:40:36Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1651,7 +1320,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:40:41Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1688,7 +1357,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:40:41Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1728,7 +1397,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:40:41Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1760,7 +1429,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.tolga.kommune.no/tjenester/helse-omsorg-sosiale-tjenester-og-barnevern/omsorgstjenester/hukommelsesteamet-i-tolga-kommune/",
 					"fetchedAt": "2026-11-18T13:40:41Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1800,7 +1469,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:40:41Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1855,7 +1524,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:40:47Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1892,7 +1561,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:40:47Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1934,7 +1603,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:40:47Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1974,7 +1643,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:40:47Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2014,209 +1683,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:40:47Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true,
-							"reason": "needs a vedtak or a referral"
-						}
-					]
-				}
-			},
-			"inclusion": {
-				"status": "review",
-				"reason": "no register unit matches the page",
-				"suggestedCategories": [],
-				"providerType": "offentlig"
-			}
-		},
-		{
-			"unitId": "url:tolga.kommune.no/tjenester/helse-omsorg-sosiale-tjenester-og-barnevern/sosiale-tjenester-og-barnevern/bosetting-og-inkludering",
-			"sources": [
-				{
-					"kind": "page",
-					"ref": "https://www.tolga.kommune.no/tjenester/helse-omsorg-sosiale-tjenester-og-barnevern/sosiale-tjenester-og-barnevern/bosetting-og-inkludering/"
-				}
-			],
-			"fields": {
-				"name": {
-					"status": "accepted",
-					"value": "Bosetting og inkludering (flyktningtjenesten)",
-					"origin": "unitPage",
-					"sourceUrl": "https://www.tolga.kommune.no/tjenester/helse-omsorg-sosiale-tjenester-og-barnevern/sosiale-tjenester-og-barnevern/bosetting-og-inkludering/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"Bosetting og inkludering (flyktningtjenesten)"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:41:35Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"phone": {
-					"status": "accepted",
-					"value": "62 49 65 00",
-					"role": "Sentralbord",
-					"origin": "register",
-					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/940192404",
-					"evidence": {
-						"kind": "register",
-						"register": "brreg",
-						"recordId": "940192404"
-					},
-					"fetchedAt": "2026-11-18T13:41:35Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true,
-							"reason": "register brreg (nlod)"
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "register brreg"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"email": {
-					"status": "dropped",
-					"sourceUrl": "https://www.tolga.kommune.no/tjenester/helse-omsorg-sosiale-tjenester-og-barnevern/sosiale-tjenester-og-barnevern/bosetting-og-inkludering/",
-					"fetchedAt": "2026-11-18T13:41:35Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": false,
-							"onFail": "review",
-							"reason": "2 other source(s) disagree"
-						},
-						{
-							"gate": "safety",
-							"pass": false,
-							"onFail": "drop",
-							"reason": "the email may be a person's own"
-						}
-					],
-					"reason": "safety: the email may be a person's own"
-				},
-				"website": {
-					"status": "accepted",
-					"value": "https://www.tolga.kommune.no/tjenester/helse-omsorg-sosiale-tjenester-og-barnevern/sosiale-tjenester-og-barnevern/bosetting-og-inkludering/",
-					"origin": "unitPage",
-					"sourceUrl": "https://www.tolga.kommune.no/tjenester/helse-omsorg-sosiale-tjenester-og-barnevern/sosiale-tjenester-og-barnevern/bosetting-og-inkludering/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"Bosetting og inkludering (flyktningtjenesten)"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:41:35Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "the source page itself"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"lowThreshold": {
-					"status": "accepted",
-					"value": false,
-					"origin": "unitPage",
-					"sourceUrl": "https://www.tolga.kommune.no/tjenester/helse-omsorg-sosiale-tjenester-og-barnevern/sosiale-tjenester-og-barnevern/bosetting-og-inkludering/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"[navn] for bosetting og inkludering gjennomfører bosettinger i henhold til kommunestyrets vedtak, og i samarbeid med [navn]."
-						]
-					},
-					"fetchedAt": "2026-11-18T13:41:35Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",

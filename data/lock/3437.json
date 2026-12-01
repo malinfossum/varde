@@ -6,7 +6,7 @@
 		"national": "sha256:8328a4ca56a8a533da225bc68924404f2dc116bd04c23c4e03b1e78b980f042b",
 		"curated": "sha256:f2a5b40602955b92b529d7cde1cd91504581c0f3381610c66e72e82ad6ce3412",
 		"nklm": "2026-01-01",
-		"rules": 29
+		"rules": 30
 	},
 	"units": [
 		{
@@ -34,7 +34,7 @@
 						"recordId": "817985572"
 					},
 					"fetchedAt": "2026-11-18T13:43:35Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -73,7 +73,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:43:35Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -132,7 +132,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:11:14Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -191,7 +191,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:14:48Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -228,7 +228,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:14:48Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -260,7 +260,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://folkehjelp.no/lokallag/nord-gudbrandsdalen",
 					"fetchedAt": "2026-11-18T13:14:48Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -300,7 +300,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:14:48Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -338,7 +338,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:14:48Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -399,7 +399,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:07:49Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -437,7 +437,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:07:49Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -498,7 +498,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:21:16Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -561,7 +561,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:35:21Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -599,7 +599,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:35:21Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -636,7 +636,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:35:21Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -673,7 +673,7 @@
 						"recordId": "0517"
 					},
 					"fetchedAt": "2026-11-18T13:35:21Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -712,7 +712,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:35:21Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -749,7 +749,7 @@
 						"recordId": "0517"
 					},
 					"fetchedAt": "2026-11-18T13:35:21Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -788,7 +788,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:35:21Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -846,7 +846,7 @@
 						"recordId": "991349588"
 					},
 					"fetchedAt": "2026-11-18T13:43:27Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -888,7 +888,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:43:27Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -926,7 +926,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:43:27Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -985,7 +985,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:44:00Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1036,7 +1036,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://neitileu.no/",
 					"fetchedAt": "2026-11-18T13:19:57Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1076,7 +1076,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:19:57Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1135,7 +1135,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:43:33Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1190,7 +1190,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:43:47Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1227,7 +1227,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:43:47Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1284,7 +1284,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:44:03Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1321,7 +1321,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:44:03Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1358,371 +1358,6 @@
 			}
 		},
 		{
-			"unitId": "url:sel.kommune.no/tjenester/bolig-og-eiendom/eiendomsskatt/retaksering-av-eiendommer-eiendomsskatt-2025-sporsmal-og-svar",
-			"sources": [
-				{
-					"kind": "page",
-					"ref": "https://www.sel.kommune.no/tjenester/bolig-og-eiendom/eiendomsskatt/retaksering-av-eiendommer-eiendomsskatt-2025-sporsmal-og-svar/"
-				}
-			],
-			"fields": {
-				"name": {
-					"status": "accepted",
-					"value": "Retaksering av eiendommer - eiendomsskatt 2025 - spørsmål og svar",
-					"origin": "unitPage",
-					"sourceUrl": "https://www.sel.kommune.no/tjenester/bolig-og-eiendom/eiendomsskatt/retaksering-av-eiendommer-eiendomsskatt-2025-sporsmal-og-svar/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"Retaksering av eiendommer - eiendomsskatt 2025 - spørsmål og svar"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:45:19Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"phone": {
-					"status": "accepted",
-					"value": "61 70 07 00",
-					"role": "Sentralbord",
-					"origin": "register",
-					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/939617671",
-					"evidence": {
-						"kind": "register",
-						"register": "brreg",
-						"recordId": "939617671"
-					},
-					"fetchedAt": "2026-11-18T13:45:19Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true,
-							"reason": "register brreg (nlod)"
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "register brreg"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"email": {
-					"status": "dropped",
-					"sourceUrl": "https://www.sel.kommune.no/tjenester/bolig-og-eiendom/eiendomsskatt/retaksering-av-eiendommer-eiendomsskatt-2025-sporsmal-og-svar/",
-					"fetchedAt": "2026-11-18T13:45:19Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": false,
-							"onFail": "drop",
-							"reason": "the email may be a person's own"
-						}
-					],
-					"reason": "safety: the email may be a person's own"
-				},
-				"website": {
-					"status": "accepted",
-					"value": "https://www.sel.kommune.no/tjenester/bolig-og-eiendom/eiendomsskatt/retaksering-av-eiendommer-eiendomsskatt-2025-sporsmal-og-svar/",
-					"origin": "unitPage",
-					"sourceUrl": "https://www.sel.kommune.no/tjenester/bolig-og-eiendom/eiendomsskatt/retaksering-av-eiendommer-eiendomsskatt-2025-sporsmal-og-svar/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"Retaksering av eiendommer - eiendomsskatt 2025 - spørsmål og svar"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:45:19Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "the source page itself"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				}
-			},
-			"inclusion": {
-				"status": "review",
-				"reason": "no register unit matches the page",
-				"suggestedCategories": [],
-				"providerType": "offentlig"
-			}
-		},
-		{
-			"unitId": "url:sel.kommune.no/tjenester/bolig-og-eiendom/eiendomsskatt/utleggslister",
-			"sources": [
-				{
-					"kind": "page",
-					"ref": "https://www.sel.kommune.no/tjenester/bolig-og-eiendom/eiendomsskatt/utleggslister/"
-				}
-			],
-			"fields": {
-				"name": {
-					"status": "accepted",
-					"value": "Eiendomsskattelister 2026 til offentlig ettersyn",
-					"origin": "unitPage",
-					"sourceUrl": "https://www.sel.kommune.no/tjenester/bolig-og-eiendom/eiendomsskatt/utleggslister/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"Eiendomsskattelister 2026 til offentlig ettersyn"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:45:30Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"phone": {
-					"status": "accepted",
-					"value": "61 70 07 00",
-					"role": "Sentralbord",
-					"origin": "register",
-					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/939617671",
-					"evidence": {
-						"kind": "register",
-						"register": "brreg",
-						"recordId": "939617671"
-					},
-					"fetchedAt": "2026-11-18T13:45:30Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true,
-							"reason": "register brreg (nlod)"
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "register brreg"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"email": {
-					"status": "dropped",
-					"sourceUrl": "https://www.sel.kommune.no/tjenester/bolig-og-eiendom/eiendomsskatt/utleggslister/",
-					"fetchedAt": "2026-11-18T13:45:30Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": false,
-							"onFail": "drop",
-							"reason": "the email may be a person's own"
-						}
-					],
-					"reason": "safety: the email may be a person's own"
-				},
-				"website": {
-					"status": "accepted",
-					"value": "https://www.sel.kommune.no/tjenester/bolig-og-eiendom/eiendomsskatt/utleggslister/",
-					"origin": "unitPage",
-					"sourceUrl": "https://www.sel.kommune.no/tjenester/bolig-og-eiendom/eiendomsskatt/utleggslister/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"[navn] 2026 til offentlig ettersyn"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:45:30Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "the source page itself"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"lowThreshold": {
-					"status": "accepted",
-					"value": false,
-					"origin": "unitPage",
-					"sourceUrl": "https://www.sel.kommune.no/tjenester/bolig-og-eiendom/eiendomsskatt/utleggslister/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"[navn] bakgrunn av kommunestyres vedtak om utskriving av eiendomsskatt for 2026, og med hjemmel i eiendomsskatteloven § 15, legges en eiendomsskatteliste ut til offentlig gjennomsyn i tre uker fra i dag.",
-							"[navn] gjorde 15.12.2025 vedtak om eiendomsskatten for 2025 , jf [navn] av 6.juni 1975 nr."
-						]
-					},
-					"fetchedAt": "2026-11-18T13:45:30Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true,
-							"reason": "needs a vedtak or a referral"
-						}
-					]
-				}
-			},
-			"inclusion": {
-				"status": "review",
-				"reason": "no register unit matches the page",
-				"suggestedCategories": [],
-				"providerType": "offentlig"
-			}
-		},
-		{
 			"unitId": "url:sel.kommune.no/tjenester/helse-og-mestring/barnevern",
 			"sources": [
 				{
@@ -1743,7 +1378,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:46:52Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1780,7 +1415,7 @@
 						"recordId": "939617671"
 					},
 					"fetchedAt": "2026-11-18T13:46:52Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1819,7 +1454,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:46:52Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1876,7 +1511,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:47:08Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1913,7 +1548,7 @@
 						"recordId": "939617671"
 					},
 					"fetchedAt": "2026-11-18T13:47:08Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1952,7 +1587,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:47:08Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1990,7 +1625,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:47:08Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2029,903 +1664,6 @@
 			}
 		},
 		{
-			"unitId": "url:sel.kommune.no/tjenester/helse-og-mestring/barnevern/besokshjem-og-stottekontakt/besokshjem",
-			"sources": [
-				{
-					"kind": "page",
-					"ref": "https://www.sel.kommune.no/tjenester/helse-og-mestring/barnevern/besokshjem-og-stottekontakt/besokshjem/"
-				}
-			],
-			"fields": {
-				"name": {
-					"status": "accepted",
-					"value": "Sel og Vågå barneverntjeneste søker etter besøkshjem",
-					"origin": "unitPage",
-					"sourceUrl": "https://www.sel.kommune.no/tjenester/helse-og-mestring/barnevern/besokshjem-og-stottekontakt/besokshjem/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"Sel og Vågå barneverntjeneste søker etter besøkshjem"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:47:29Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"phone": {
-					"status": "accepted",
-					"value": "61 70 07 00",
-					"role": "Sentralbord",
-					"origin": "register",
-					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/939617671",
-					"evidence": {
-						"kind": "register",
-						"register": "brreg",
-						"recordId": "939617671"
-					},
-					"fetchedAt": "2026-11-18T13:47:29Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true,
-							"reason": "register brreg (nlod)"
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "register brreg"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"email": {
-					"status": "dropped",
-					"sourceUrl": "https://www.sel.kommune.no/tjenester/helse-og-mestring/barnevern/besokshjem-og-stottekontakt/besokshjem/",
-					"fetchedAt": "2026-11-18T13:47:29Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": false,
-							"onFail": "drop",
-							"reason": "the email may be a person's own"
-						}
-					],
-					"reason": "safety: the email may be a person's own"
-				},
-				"website": {
-					"status": "accepted",
-					"value": "https://www.sel.kommune.no/tjenester/helse-og-mestring/barnevern/besokshjem-og-stottekontakt/besokshjem/",
-					"origin": "unitPage",
-					"sourceUrl": "https://www.sel.kommune.no/tjenester/helse-og-mestring/barnevern/besokshjem-og-stottekontakt/besokshjem/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"Sel og Vågå barneverntjeneste søker etter besøkshjem"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:47:29Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "the source page itself"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				}
-			},
-			"inclusion": {
-				"status": "review",
-				"reason": "no register unit matches the page",
-				"suggestedCategories": [],
-				"providerType": "offentlig"
-			}
-		},
-		{
-			"unitId": "url:sel.kommune.no/tjenester/helse-og-mestring/barnevern/kontakt-oss",
-			"sources": [
-				{
-					"kind": "page",
-					"ref": "https://www.sel.kommune.no/tjenester/helse-og-mestring/barnevern/kontakt-oss/"
-				}
-			],
-			"fields": {
-				"name": {
-					"status": "accepted",
-					"value": "Kontaktinformasjon for Sel, Vågå, Lom og Skjåk barnevernteneste",
-					"origin": "unitPage",
-					"sourceUrl": "https://www.sel.kommune.no/tjenester/helse-og-mestring/barnevern/kontakt-oss/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"Kontaktinformasjon for Sel, Vågå, Lom og Skjåk barnevernteneste"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:47:51Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"phone": {
-					"status": "accepted",
-					"value": "61 70 07 00",
-					"role": "Sentralbord",
-					"origin": "register",
-					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/939617671",
-					"evidence": {
-						"kind": "register",
-						"register": "brreg",
-						"recordId": "939617671"
-					},
-					"fetchedAt": "2026-11-18T13:47:51Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true,
-							"reason": "register brreg (nlod)"
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "register brreg"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"email": {
-					"status": "dropped",
-					"sourceUrl": "https://www.sel.kommune.no/tjenester/helse-og-mestring/barnevern/kontakt-oss/",
-					"fetchedAt": "2026-11-18T13:47:51Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": false,
-							"onFail": "review",
-							"reason": "16 other source(s) disagree"
-						},
-						{
-							"gate": "safety",
-							"pass": false,
-							"onFail": "drop",
-							"reason": "the email may be a person's own"
-						}
-					],
-					"reason": "safety: the email may be a person's own"
-				},
-				"website": {
-					"status": "accepted",
-					"value": "https://www.sel.kommune.no/tjenester/helse-og-mestring/barnevern/kontakt-oss/",
-					"origin": "unitPage",
-					"sourceUrl": "https://www.sel.kommune.no/tjenester/helse-og-mestring/barnevern/kontakt-oss/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"Kontaktinformasjon for Sel, Vågå, Lom og Skjåk barnevernteneste"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:47:51Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "the source page itself"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				}
-			},
-			"inclusion": {
-				"status": "review",
-				"reason": "no register unit matches the page",
-				"suggestedCategories": [],
-				"providerType": "offentlig"
-			}
-		},
-		{
-			"unitId": "url:sel.kommune.no/tjenester/helse-og-mestring/folk-og-samfunn/ung-i-sel/helse-og-mestring/tanker-og-folelser/hjerterom-en-trygg-moteplass",
-			"sources": [
-				{
-					"kind": "page",
-					"ref": "https://www.sel.kommune.no/tjenester/helse-og-mestring/folk-og-samfunn/ung-i-sel/helse-og-mestring/tanker-og-folelser/hjerterom-en-trygg-moteplass/"
-				}
-			],
-			"fields": {
-				"name": {
-					"status": "accepted",
-					"value": "Hjerterom: en trygg møteplass",
-					"origin": "unitPage",
-					"sourceUrl": "https://www.sel.kommune.no/tjenester/helse-og-mestring/folk-og-samfunn/ung-i-sel/helse-og-mestring/tanker-og-folelser/hjerterom-en-trygg-moteplass/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"Hjerterom: en trygg møteplass"
-						]
-					},
-					"fetchedAt": "2026-11-18T20:04:43Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"phone": {
-					"status": "accepted",
-					"value": "61 70 07 00",
-					"role": "Sentralbord",
-					"origin": "register",
-					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/939617671",
-					"evidence": {
-						"kind": "register",
-						"register": "brreg",
-						"recordId": "939617671"
-					},
-					"fetchedAt": "2026-11-18T20:04:43Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true,
-							"reason": "register brreg (nlod)"
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "register brreg"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"email": {
-					"status": "dropped",
-					"sourceUrl": "https://www.sel.kommune.no/tjenester/helse-og-mestring/folk-og-samfunn/ung-i-sel/helse-og-mestring/tanker-og-folelser/hjerterom-en-trygg-moteplass/",
-					"fetchedAt": "2026-11-18T20:04:43Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": false,
-							"onFail": "drop",
-							"reason": "the email may be a person's own"
-						}
-					],
-					"reason": "safety: the email may be a person's own"
-				},
-				"website": {
-					"status": "accepted",
-					"value": "https://www.sel.kommune.no/tjenester/helse-og-mestring/folk-og-samfunn/ung-i-sel/helse-og-mestring/tanker-og-folelser/hjerterom-en-trygg-moteplass/",
-					"origin": "unitPage",
-					"sourceUrl": "https://www.sel.kommune.no/tjenester/helse-og-mestring/folk-og-samfunn/ung-i-sel/helse-og-mestring/tanker-og-folelser/hjerterom-en-trygg-moteplass/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"Hjerterom: en trygg møteplass"
-						]
-					},
-					"fetchedAt": "2026-11-18T20:04:43Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "the source page itself"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"lowThreshold": {
-					"status": "review",
-					"value": false,
-					"origin": "unitPage",
-					"sourceUrl": "https://www.sel.kommune.no/tjenester/helse-og-mestring/folk-og-samfunn/ung-i-sel/helse-og-mestring/tanker-og-folelser/hjerterom-en-trygg-moteplass/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"[navn] er gratis"
-						]
-					},
-					"fetchedAt": "2026-11-18T20:04:43Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": false,
-							"onFail": "review",
-							"reason": "no quote on referral"
-						}
-					],
-					"reason": "safety: no quote on referral"
-				}
-			},
-			"inclusion": {
-				"status": "review",
-				"reason": "no register unit matches the page",
-				"suggestedCategories": [],
-				"providerType": "offentlig"
-			}
-		},
-		{
-			"unitId": "url:sel.kommune.no/tjenester/helse-og-mestring/folk-og-samfunn/ung-i-sel/helse-og-mestring/tanker-og-folelser/sykdom-i-familien/stotte-for-personer-med-kreft-og-deres-familie",
-			"sources": [
-				{
-					"kind": "page",
-					"ref": "https://www.sel.kommune.no/tjenester/helse-og-mestring/folk-og-samfunn/ung-i-sel/helse-og-mestring/tanker-og-folelser/sykdom-i-familien/stotte-for-personer-med-kreft-og-deres-familie/"
-				}
-			],
-			"fields": {
-				"name": {
-					"status": "accepted",
-					"value": "Støtte for personer med kreft og deres familie",
-					"origin": "unitPage",
-					"sourceUrl": "https://www.sel.kommune.no/tjenester/helse-og-mestring/folk-og-samfunn/ung-i-sel/helse-og-mestring/tanker-og-folelser/sykdom-i-familien/stotte-for-personer-med-kreft-og-deres-familie/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"Støtte for personer med kreft og deres familie"
-						]
-					},
-					"fetchedAt": "2026-11-18T20:04:54Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"phone": {
-					"status": "accepted",
-					"value": "61 70 07 00",
-					"role": "Sentralbord",
-					"origin": "register",
-					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/939617671",
-					"evidence": {
-						"kind": "register",
-						"register": "brreg",
-						"recordId": "939617671"
-					},
-					"fetchedAt": "2026-11-18T20:04:54Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true,
-							"reason": "register brreg (nlod)"
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "register brreg"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"email": {
-					"status": "dropped",
-					"sourceUrl": "https://www.sel.kommune.no/tjenester/helse-og-mestring/folk-og-samfunn/ung-i-sel/helse-og-mestring/tanker-og-folelser/sykdom-i-familien/stotte-for-personer-med-kreft-og-deres-familie/",
-					"fetchedAt": "2026-11-18T20:04:54Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": false,
-							"onFail": "drop",
-							"reason": "the email may be a person's own"
-						}
-					],
-					"reason": "safety: the email may be a person's own"
-				},
-				"website": {
-					"status": "accepted",
-					"value": "https://www.sel.kommune.no/tjenester/helse-og-mestring/folk-og-samfunn/ung-i-sel/helse-og-mestring/tanker-og-folelser/sykdom-i-familien/stotte-for-personer-med-kreft-og-deres-familie/",
-					"origin": "unitPage",
-					"sourceUrl": "https://www.sel.kommune.no/tjenester/helse-og-mestring/folk-og-samfunn/ung-i-sel/helse-og-mestring/tanker-og-folelser/sykdom-i-familien/stotte-for-personer-med-kreft-og-deres-familie/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"Støtte for personer med kreft og deres familie"
-						]
-					},
-					"fetchedAt": "2026-11-18T20:04:54Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "the source page itself"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"lowThreshold": {
-					"status": "review",
-					"value": false,
-					"origin": "unitPage",
-					"sourceUrl": "https://www.sel.kommune.no/tjenester/helse-og-mestring/folk-og-samfunn/ung-i-sel/helse-og-mestring/tanker-og-folelser/sykdom-i-familien/stotte-for-personer-med-kreft-og-deres-familie/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"[navn] lavterskeltilbud for personer som har, eller er nær noen med kreft",
-							"[navn] er gratis"
-						]
-					},
-					"fetchedAt": "2026-11-18T20:04:54Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": false,
-							"onFail": "review",
-							"reason": "the referral quotes disagree or the negation is unclear"
-						}
-					],
-					"reason": "safety: the referral quotes disagree or the negation is unclear"
-				}
-			},
-			"inclusion": {
-				"status": "review",
-				"reason": "no register unit matches the page",
-				"suggestedCategories": [],
-				"providerType": "offentlig"
-			}
-		},
-		{
-			"unitId": "url:sel.kommune.no/tjenester/helse-og-mestring/folk-og-samfunn/velkommen-til-sel/flyktning-og-inkludering/sprakkafe",
-			"sources": [
-				{
-					"kind": "page",
-					"ref": "https://www.sel.kommune.no/tjenester/helse-og-mestring/folk-og-samfunn/velkommen-til-sel/flyktning-og-inkludering/sprakkafe/"
-				}
-			],
-			"fields": {
-				"name": {
-					"status": "accepted",
-					"value": "Språkkafé",
-					"origin": "unitPage",
-					"sourceUrl": "https://www.sel.kommune.no/tjenester/helse-og-mestring/folk-og-samfunn/velkommen-til-sel/flyktning-og-inkludering/sprakkafe/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"Språkkafé"
-						]
-					},
-					"fetchedAt": "2026-11-18T20:05:11Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"phone": {
-					"status": "accepted",
-					"value": "61 70 07 00",
-					"role": "Sentralbord",
-					"origin": "register",
-					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/939617671",
-					"evidence": {
-						"kind": "register",
-						"register": "brreg",
-						"recordId": "939617671"
-					},
-					"fetchedAt": "2026-11-18T20:05:11Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true,
-							"reason": "register brreg (nlod)"
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "register brreg"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"email": {
-					"status": "dropped",
-					"sourceUrl": "https://www.sel.kommune.no/tjenester/helse-og-mestring/folk-og-samfunn/velkommen-til-sel/flyktning-og-inkludering/sprakkafe/",
-					"fetchedAt": "2026-11-18T20:05:11Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": false,
-							"onFail": "drop",
-							"reason": "the email may be a person's own"
-						}
-					],
-					"reason": "safety: the email may be a person's own"
-				},
-				"website": {
-					"status": "accepted",
-					"value": "https://www.sel.kommune.no/tjenester/helse-og-mestring/folk-og-samfunn/velkommen-til-sel/flyktning-og-inkludering/sprakkafe/",
-					"origin": "unitPage",
-					"sourceUrl": "https://www.sel.kommune.no/tjenester/helse-og-mestring/folk-og-samfunn/velkommen-til-sel/flyktning-og-inkludering/sprakkafe/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"Språkkafé"
-						]
-					},
-					"fetchedAt": "2026-11-18T20:05:11Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "the source page itself"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				}
-			},
-			"inclusion": {
-				"status": "review",
-				"reason": "no register unit matches the page",
-				"suggestedCategories": [],
-				"providerType": "offentlig"
-			}
-		},
-		{
 			"unitId": "url:sel.kommune.no/tjenester/helse-og-mestring/gudbrandsdal-krisesenter",
 			"sources": [
 				{
@@ -2946,7 +1684,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T20:05:16Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2983,7 +1721,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T20:05:16Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3041,7 +1779,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T20:05:32Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3078,7 +1816,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T20:05:32Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3140,7 +1878,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T20:07:25Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3178,7 +1916,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T20:07:25Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3239,7 +1977,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T20:04:38Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3277,7 +2015,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T20:04:38Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3334,7 +2072,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T20:08:36Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3371,7 +2109,7 @@
 						"recordId": "939617671"
 					},
 					"fetchedAt": "2026-11-18T20:08:36Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3410,7 +2148,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T20:08:36Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3447,377 +2185,6 @@
 			}
 		},
 		{
-			"unitId": "url:sel.kommune.no/tjenester/helse-og-mestring/okonomiske-ytelser-og-stotteordninger/stipend-og-legater-i-sel",
-			"sources": [
-				{
-					"kind": "page",
-					"ref": "https://www.sel.kommune.no/tjenester/helse-og-mestring/okonomiske-ytelser-og-stotteordninger/stipend-og-legater-i-sel/"
-				}
-			],
-			"fields": {
-				"name": {
-					"status": "accepted",
-					"value": "Stipend og legater i Sel",
-					"origin": "unitPage",
-					"sourceUrl": "https://www.sel.kommune.no/tjenester/helse-og-mestring/okonomiske-ytelser-og-stotteordninger/stipend-og-legater-i-sel/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"Stipend og legater i Sel"
-						]
-					},
-					"fetchedAt": "2026-11-18T20:08:52Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"phone": {
-					"status": "accepted",
-					"value": "61 70 07 00",
-					"role": "Sentralbord",
-					"origin": "register",
-					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/939617671",
-					"evidence": {
-						"kind": "register",
-						"register": "brreg",
-						"recordId": "939617671"
-					},
-					"fetchedAt": "2026-11-18T20:08:52Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true,
-							"reason": "register brreg (nlod)"
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "register brreg"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"email": {
-					"status": "accepted",
-					"value": "postmottak@sel.kommune.no",
-					"origin": "unitPage",
-					"sourceUrl": "https://www.sel.kommune.no/tjenester/helse-og-mestring/okonomiske-ytelser-og-stotteordninger/stipend-og-legater-i-sel/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"eller på e-post til postmottak@sel.kommune.no"
-						]
-					},
-					"fetchedAt": "2026-11-18T20:08:52Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"website": {
-					"status": "accepted",
-					"value": "https://www.sel.kommune.no/tjenester/helse-og-mestring/okonomiske-ytelser-og-stotteordninger/stipend-og-legater-i-sel/",
-					"origin": "unitPage",
-					"sourceUrl": "https://www.sel.kommune.no/tjenester/helse-og-mestring/okonomiske-ytelser-og-stotteordninger/stipend-og-legater-i-sel/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"Stipend og legater i Sel"
-						]
-					},
-					"fetchedAt": "2026-11-18T20:08:52Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "the source page itself"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				}
-			},
-			"inclusion": {
-				"status": "review",
-				"reason": "no register unit matches the page",
-				"suggestedCategories": [],
-				"providerType": "offentlig"
-			}
-		},
-		{
-			"unitId": "url:sel.kommune.no/tjenester/helse-og-mestring/rehabilitering-ergoterapi-og-fysioterapi/frisklivssentralen",
-			"sources": [
-				{
-					"kind": "page",
-					"ref": "https://www.sel.kommune.no/tjenester/helse-og-mestring/rehabilitering-ergoterapi-og-fysioterapi/frisklivssentralen/"
-				}
-			],
-			"fields": {
-				"name": {
-					"status": "accepted",
-					"value": "Frisklivssentralen",
-					"origin": "unitPage",
-					"sourceUrl": "https://www.sel.kommune.no/tjenester/helse-og-mestring/rehabilitering-ergoterapi-og-fysioterapi/frisklivssentralen/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"Frisklivssentralen"
-						]
-					},
-					"fetchedAt": "2026-11-18T20:09:24Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"phone": {
-					"status": "accepted",
-					"value": "61 70 07 00",
-					"role": "Sentralbord",
-					"origin": "register",
-					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/939617671",
-					"evidence": {
-						"kind": "register",
-						"register": "brreg",
-						"recordId": "939617671"
-					},
-					"fetchedAt": "2026-11-18T20:09:24Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true,
-							"reason": "register brreg (nlod)"
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "register brreg"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"email": {
-					"status": "dropped",
-					"sourceUrl": "https://www.sel.kommune.no/tjenester/helse-og-mestring/rehabilitering-ergoterapi-og-fysioterapi/frisklivssentralen/",
-					"fetchedAt": "2026-11-18T20:09:24Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": false,
-							"onFail": "review",
-							"reason": "1 other source(s) disagree"
-						},
-						{
-							"gate": "safety",
-							"pass": false,
-							"onFail": "drop",
-							"reason": "the email may be a person's own"
-						}
-					],
-					"reason": "safety: the email may be a person's own"
-				},
-				"website": {
-					"status": "accepted",
-					"value": "https://www.sel.kommune.no/tjenester/helse-og-mestring/rehabilitering-ergoterapi-og-fysioterapi/frisklivssentralen/",
-					"origin": "unitPage",
-					"sourceUrl": "https://www.sel.kommune.no/tjenester/helse-og-mestring/rehabilitering-ergoterapi-og-fysioterapi/frisklivssentralen/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"Frisklivssentralen"
-						]
-					},
-					"fetchedAt": "2026-11-18T20:09:24Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "the source page itself"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"lowThreshold": {
-					"status": "accepted",
-					"value": false,
-					"origin": "unitPage",
-					"sourceUrl": "https://www.sel.kommune.no/tjenester/helse-og-mestring/rehabilitering-ergoterapi-og-fysioterapi/frisklivssentralen/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"[navn] kan ta kontakt selv, eller få henvisning fra lege eller annet helsepersonell",
-							"[navn] er gratis"
-						]
-					},
-					"fetchedAt": "2026-11-18T20:09:24Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true,
-							"reason": "needs a vedtak or a referral"
-						}
-					]
-				}
-			},
-			"inclusion": {
-				"status": "review",
-				"reason": "no register unit matches the page",
-				"suggestedCategories": [],
-				"providerType": "offentlig"
-			}
-		},
-		{
 			"unitId": "url:sel.kommune.no/tjenester/helse-og-mestring/rus-og-psykisk-helse",
 			"sources": [
 				{
@@ -3838,7 +2205,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T20:09:29Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3875,7 +2242,7 @@
 						"recordId": "939617671"
 					},
 					"fetchedAt": "2026-11-18T20:09:29Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3914,7 +2281,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T20:09:29Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3944,7 +2311,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.sel.kommune.no/tjenester/helse-og-mestring/rus-og-psykisk-helse/",
 					"fetchedAt": "2026-11-18T20:09:29Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3985,211 +2352,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T20:09:29Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": false,
-							"onFail": "review",
-							"reason": "the referral quotes disagree or the negation is unclear"
-						}
-					],
-					"reason": "safety: the referral quotes disagree or the negation is unclear"
-				}
-			},
-			"inclusion": {
-				"status": "review",
-				"reason": "no register unit matches the page",
-				"suggestedCategories": [],
-				"providerType": "offentlig"
-			}
-		},
-		{
-			"unitId": "url:sel.kommune.no/tjenester/helse-og-mestring/rus-og-psykisk-helse/hjerterom",
-			"sources": [
-				{
-					"kind": "page",
-					"ref": "https://www.sel.kommune.no/tjenester/helse-og-mestring/rus-og-psykisk-helse/hjerterom/"
-				}
-			],
-			"fields": {
-				"name": {
-					"status": "accepted",
-					"value": "Hjerterom",
-					"origin": "unitPage",
-					"sourceUrl": "https://www.sel.kommune.no/tjenester/helse-og-mestring/rus-og-psykisk-helse/hjerterom/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"Hjerterom"
-						]
-					},
-					"fetchedAt": "2026-11-18T20:09:34Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"phone": {
-					"status": "accepted",
-					"value": "61 70 07 00",
-					"role": "Sentralbord",
-					"origin": "register",
-					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/939617671",
-					"evidence": {
-						"kind": "register",
-						"register": "brreg",
-						"recordId": "939617671"
-					},
-					"fetchedAt": "2026-11-18T20:09:34Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true,
-							"reason": "register brreg (nlod)"
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "register brreg"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"email": {
-					"status": "dropped",
-					"sourceUrl": "https://www.sel.kommune.no/tjenester/helse-og-mestring/rus-og-psykisk-helse/hjerterom/",
-					"fetchedAt": "2026-11-18T20:09:34Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": false,
-							"onFail": "drop",
-							"reason": "the email may be a person's own"
-						}
-					],
-					"reason": "safety: the email may be a person's own"
-				},
-				"website": {
-					"status": "accepted",
-					"value": "https://www.sel.kommune.no/tjenester/helse-og-mestring/rus-og-psykisk-helse/hjerterom/",
-					"origin": "unitPage",
-					"sourceUrl": "https://www.sel.kommune.no/tjenester/helse-og-mestring/rus-og-psykisk-helse/hjerterom/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"Hjerterom"
-						]
-					},
-					"fetchedAt": "2026-11-18T20:09:34Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "the source page itself"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"lowThreshold": {
-					"status": "review",
-					"value": false,
-					"origin": "unitPage",
-					"sourceUrl": "https://www.sel.kommune.no/tjenester/helse-og-mestring/rus-og-psykisk-helse/hjerterom/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"[navn] lavterskel aktivitetstilbud for personer som har psykiske utfordringer, rusproblemer og/eller føler seg ensomme",
-							"[navn] er gratis"
-						]
-					},
-					"fetchedAt": "2026-11-18T20:09:34Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4246,7 +2409,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T20:09:50Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4283,7 +2446,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T20:09:50Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4324,7 +2487,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T20:09:50Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4347,616 +2510,6 @@
 						{
 							"gate": "safety",
 							"pass": true
-						}
-					]
-				}
-			},
-			"inclusion": {
-				"status": "review",
-				"reason": "no register unit matches the page",
-				"suggestedCategories": [],
-				"providerType": "offentlig"
-			}
-		},
-		{
-			"unitId": "url:sel.kommune.no/tjenester/kultur-og-fritid/frivilligsentral/bli-frivillig",
-			"sources": [
-				{
-					"kind": "page",
-					"ref": "https://www.sel.kommune.no/tjenester/kultur-og-fritid/frivilligsentral/bli-frivillig/"
-				}
-			],
-			"fields": {
-				"name": {
-					"status": "accepted",
-					"value": "Bli frivillig",
-					"origin": "unitPage",
-					"sourceUrl": "https://www.sel.kommune.no/tjenester/kultur-og-fritid/frivilligsentral/bli-frivillig/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"Bli frivillig"
-						]
-					},
-					"fetchedAt": "2026-11-18T20:10:23Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"phone": {
-					"status": "accepted",
-					"value": "61 70 07 00",
-					"role": "Sentralbord",
-					"origin": "register",
-					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/939617671",
-					"evidence": {
-						"kind": "register",
-						"register": "brreg",
-						"recordId": "939617671"
-					},
-					"fetchedAt": "2026-11-18T20:10:23Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true,
-							"reason": "register brreg (nlod)"
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "register brreg"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"email": {
-					"status": "dropped",
-					"sourceUrl": "https://www.sel.kommune.no/tjenester/kultur-og-fritid/frivilligsentral/bli-frivillig/",
-					"fetchedAt": "2026-11-18T20:10:23Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": false,
-							"onFail": "review",
-							"reason": "1 other source(s) disagree"
-						},
-						{
-							"gate": "safety",
-							"pass": false,
-							"onFail": "drop",
-							"reason": "the email may be a person's own"
-						}
-					],
-					"reason": "safety: the email may be a person's own"
-				},
-				"website": {
-					"status": "accepted",
-					"value": "https://www.sel.kommune.no/tjenester/kultur-og-fritid/frivilligsentral/bli-frivillig/",
-					"origin": "unitPage",
-					"sourceUrl": "https://www.sel.kommune.no/tjenester/kultur-og-fritid/frivilligsentral/bli-frivillig/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"Bli frivillig"
-						]
-					},
-					"fetchedAt": "2026-11-18T20:10:23Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "the source page itself"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"lowThreshold": {
-					"status": "review",
-					"value": false,
-					"origin": "unitPage",
-					"sourceUrl": "https://www.sel.kommune.no/tjenester/kultur-og-fritid/frivilligsentral/bli-frivillig/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"[navn] oss får du den opplæringen du trenger gratis."
-						]
-					},
-					"fetchedAt": "2026-11-18T20:10:23Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": false,
-							"onFail": "review",
-							"reason": "no quote on referral"
-						}
-					],
-					"reason": "safety: no quote on referral"
-				}
-			},
-			"inclusion": {
-				"status": "review",
-				"reason": "no register unit matches the page",
-				"suggestedCategories": [],
-				"providerType": "offentlig"
-			}
-		},
-		{
-			"unitId": "url:sel.kommune.no/tjenester/kultur-og-fritid/frivilligsentral/hjerterom",
-			"sources": [
-				{
-					"kind": "page",
-					"ref": "https://www.sel.kommune.no/tjenester/kultur-og-fritid/frivilligsentral/hjerterom/"
-				}
-			],
-			"fields": {
-				"name": {
-					"status": "accepted",
-					"value": "Hjerterom",
-					"origin": "unitPage",
-					"sourceUrl": "https://www.sel.kommune.no/tjenester/kultur-og-fritid/frivilligsentral/hjerterom/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"Hjerterom"
-						]
-					},
-					"fetchedAt": "2026-11-18T20:10:28Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"phone": {
-					"status": "accepted",
-					"value": "61 70 07 00",
-					"role": "Sentralbord",
-					"origin": "register",
-					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/939617671",
-					"evidence": {
-						"kind": "register",
-						"register": "brreg",
-						"recordId": "939617671"
-					},
-					"fetchedAt": "2026-11-18T20:10:28Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true,
-							"reason": "register brreg (nlod)"
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "register brreg"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"email": {
-					"status": "dropped",
-					"sourceUrl": "https://www.sel.kommune.no/tjenester/kultur-og-fritid/frivilligsentral/hjerterom/",
-					"fetchedAt": "2026-11-18T20:10:28Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": false,
-							"onFail": "drop",
-							"reason": "the email may be a person's own"
-						}
-					],
-					"reason": "safety: the email may be a person's own"
-				},
-				"website": {
-					"status": "accepted",
-					"value": "https://www.sel.kommune.no/tjenester/kultur-og-fritid/frivilligsentral/hjerterom/",
-					"origin": "unitPage",
-					"sourceUrl": "https://www.sel.kommune.no/tjenester/kultur-og-fritid/frivilligsentral/hjerterom/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"Hjerterom"
-						]
-					},
-					"fetchedAt": "2026-11-18T20:10:28Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "the source page itself"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"lowThreshold": {
-					"status": "review",
-					"value": false,
-					"origin": "unitPage",
-					"sourceUrl": "https://www.sel.kommune.no/tjenester/kultur-og-fritid/frivilligsentral/hjerterom/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"[navn] lavterskel aktivitetstilbud for personer som har psykiske utfordringer, rusproblemer og/eller føler seg ensomme",
-							"[navn] er gratis"
-						]
-					},
-					"fetchedAt": "2026-11-18T20:10:28Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": false,
-							"onFail": "review",
-							"reason": "the referral quotes disagree or the negation is unclear"
-						}
-					],
-					"reason": "safety: the referral quotes disagree or the negation is unclear"
-				}
-			},
-			"inclusion": {
-				"status": "review",
-				"reason": "no register unit matches the page",
-				"suggestedCategories": [],
-				"providerType": "offentlig"
-			}
-		},
-		{
-			"unitId": "url:sel.kommune.no/tjenester/kultur-og-fritid/frivilligsentral/tyleheite-frivillighetssentralen-i-heidal",
-			"sources": [
-				{
-					"kind": "page",
-					"ref": "https://www.sel.kommune.no/tjenester/kultur-og-fritid/frivilligsentral/tyleheite-frivillighetssentralen-i-heidal/"
-				}
-			],
-			"fields": {
-				"name": {
-					"status": "accepted",
-					"value": "Tyleheit \"sjå innum\"",
-					"origin": "unitPage",
-					"sourceUrl": "https://www.sel.kommune.no/tjenester/kultur-og-fritid/frivilligsentral/tyleheite-frivillighetssentralen-i-heidal/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"Tyleheit \"sjå innum\""
-						]
-					},
-					"fetchedAt": "2026-11-18T20:10:39Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"phone": {
-					"status": "accepted",
-					"value": "61 70 07 00",
-					"role": "Sentralbord",
-					"origin": "register",
-					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/939617671",
-					"evidence": {
-						"kind": "register",
-						"register": "brreg",
-						"recordId": "939617671"
-					},
-					"fetchedAt": "2026-11-18T20:10:39Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true,
-							"reason": "register brreg (nlod)"
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "register brreg"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"email": {
-					"status": "dropped",
-					"sourceUrl": "https://www.sel.kommune.no/tjenester/kultur-og-fritid/frivilligsentral/tyleheite-frivillighetssentralen-i-heidal/",
-					"fetchedAt": "2026-11-18T20:10:39Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": false,
-							"onFail": "drop",
-							"reason": "the email may be a person's own"
-						}
-					],
-					"reason": "safety: the email may be a person's own"
-				},
-				"website": {
-					"status": "accepted",
-					"value": "https://www.sel.kommune.no/tjenester/kultur-og-fritid/frivilligsentral/tyleheite-frivillighetssentralen-i-heidal/",
-					"origin": "unitPage",
-					"sourceUrl": "https://www.sel.kommune.no/tjenester/kultur-og-fritid/frivilligsentral/tyleheite-frivillighetssentralen-i-heidal/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"[navn] \"sjå innum\""
-						]
-					},
-					"fetchedAt": "2026-11-18T20:10:39Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "the source page itself"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"lowThreshold": {
-					"status": "accepted",
-					"value": false,
-					"origin": "unitPage",
-					"sourceUrl": "https://www.sel.kommune.no/tjenester/kultur-og-fritid/frivilligsentral/tyleheite-frivillighetssentralen-i-heidal/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"[navn] lavterskeltilbud for pensjonister i [navn] i \"gamle barnehagen\"",
-							"[navn] kr 80,- [navn] kr 120,-"
-						]
-					},
-					"fetchedAt": "2026-11-18T20:10:39Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true,
-							"reason": "the service itself costs money"
 						}
 					]
 				}
@@ -4989,7 +2542,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T20:11:26Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5026,7 +2579,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T20:11:26Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",

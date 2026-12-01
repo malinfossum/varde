@@ -6,7 +6,7 @@
 		"national": "sha256:8328a4ca56a8a533da225bc68924404f2dc116bd04c23c4e03b1e78b980f042b",
 		"curated": "sha256:8df42941cdbf3773a779a28a35405421b67a05170d7796a3d5fadfbc5db5ab99",
 		"nklm": "2026-01-01",
-		"rules": 29
+		"rules": 30
 	},
 	"units": [
 		{
@@ -34,7 +34,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:49:28Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -71,7 +71,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:49:28Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -130,7 +130,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:49:23Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -189,7 +189,7 @@
 						"recordId": "970157077"
 					},
 					"fetchedAt": "2026-11-18T13:49:26Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -228,7 +228,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:49:26Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -287,7 +287,7 @@
 						"recordId": "972255033"
 					},
 					"fetchedAt": "2026-11-18T13:50:14Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -326,7 +326,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:50:14Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -384,7 +384,7 @@
 						"recordId": "983944809"
 					},
 					"fetchedAt": "2026-11-18T13:49:46Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -423,7 +423,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:49:46Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -486,7 +486,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:39:10Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -524,7 +524,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:39:10Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -561,7 +561,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:39:10Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -598,7 +598,7 @@
 						"recordId": "0542"
 					},
 					"fetchedAt": "2026-11-18T13:39:10Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -637,7 +637,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:39:10Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -675,7 +675,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:39:10Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -734,7 +734,7 @@
 						"recordId": "994431811"
 					},
 					"fetchedAt": "2026-11-18T13:49:00Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -773,7 +773,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:49:00Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -828,7 +828,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:49:47Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -865,7 +865,7 @@
 						"recordId": "961381908"
 					},
 					"fetchedAt": "2026-11-18T13:49:47Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -904,7 +904,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:49:47Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -941,535 +941,6 @@
 			}
 		},
 		{
-			"unitId": "url:nord-aurdal.kommune.no/tjenester/familie-helse-og-omsorg/folkehelse/sommervandring",
-			"sources": [
-				{
-					"kind": "page",
-					"ref": "https://www.nord-aurdal.kommune.no/tjenester/familie-helse-og-omsorg/folkehelse/sommervandring/"
-				}
-			],
-			"fields": {
-				"name": {
-					"status": "accepted",
-					"value": "Sommervandring i Nord-Aurdal kommune",
-					"origin": "unitPage",
-					"sourceUrl": "https://www.nord-aurdal.kommune.no/tjenester/familie-helse-og-omsorg/folkehelse/sommervandring/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"Sommervandring i Nord-Aurdal kommune"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:50:40Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"phone": {
-					"status": "accepted",
-					"value": "61 35 90 00",
-					"role": "Sentralbord",
-					"origin": "register",
-					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/961381908",
-					"evidence": {
-						"kind": "register",
-						"register": "brreg",
-						"recordId": "961381908"
-					},
-					"fetchedAt": "2026-11-18T13:50:40Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true,
-							"reason": "register brreg (nlod)"
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "register brreg"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"email": {
-					"status": "dropped",
-					"sourceUrl": "https://www.nord-aurdal.kommune.no/tjenester/familie-helse-og-omsorg/folkehelse/sommervandring/",
-					"fetchedAt": "2026-11-18T13:50:40Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": false,
-							"onFail": "drop",
-							"reason": "the email may be a person's own"
-						}
-					],
-					"reason": "safety: the email may be a person's own"
-				},
-				"website": {
-					"status": "accepted",
-					"value": "https://www.nord-aurdal.kommune.no/tjenester/familie-helse-og-omsorg/folkehelse/sommervandring/",
-					"origin": "unitPage",
-					"sourceUrl": "https://www.nord-aurdal.kommune.no/tjenester/familie-helse-og-omsorg/folkehelse/sommervandring/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"Sommervandring i Nord-Aurdal kommune"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:50:40Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "the source page itself"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				}
-			},
-			"inclusion": {
-				"status": "review",
-				"reason": "no register unit matches the page",
-				"suggestedCategories": [],
-				"providerType": "offentlig"
-			}
-		},
-		{
-			"unitId": "url:nord-aurdal.kommune.no/tjenester/familie-helse-og-omsorg/legetjeneste",
-			"sources": [
-				{
-					"kind": "page",
-					"ref": "https://www.nord-aurdal.kommune.no/tjenester/familie-helse-og-omsorg/legetjeneste/"
-				}
-			],
-			"fields": {
-				"name": {
-					"status": "accepted",
-					"value": "Legetjeneste",
-					"origin": "unitPage",
-					"sourceUrl": "https://www.nord-aurdal.kommune.no/tjenester/familie-helse-og-omsorg/legetjeneste/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"Legetjeneste"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:53:37Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"phone": {
-					"status": "accepted",
-					"value": "61 35 90 00",
-					"role": "Sentralbord",
-					"origin": "register",
-					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/961381908",
-					"evidence": {
-						"kind": "register",
-						"register": "brreg",
-						"recordId": "961381908"
-					},
-					"fetchedAt": "2026-11-18T13:53:37Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true,
-							"reason": "register brreg (nlod)"
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "register brreg"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"email": {
-					"status": "dropped",
-					"sourceUrl": "https://www.nord-aurdal.kommune.no/tjenester/familie-helse-og-omsorg/legetjeneste/",
-					"fetchedAt": "2026-11-18T13:53:37Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": false,
-							"onFail": "drop",
-							"reason": "the email may be a person's own"
-						}
-					],
-					"reason": "safety: the email may be a person's own"
-				},
-				"website": {
-					"status": "accepted",
-					"value": "https://www.nord-aurdal.kommune.no/tjenester/familie-helse-og-omsorg/legetjeneste/",
-					"origin": "unitPage",
-					"sourceUrl": "https://www.nord-aurdal.kommune.no/tjenester/familie-helse-og-omsorg/legetjeneste/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"Legetjeneste"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:53:37Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "the source page itself"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				}
-			},
-			"inclusion": {
-				"status": "review",
-				"reason": "no register unit matches the page",
-				"suggestedCategories": [],
-				"providerType": "offentlig"
-			}
-		},
-		{
-			"unitId": "url:nord-aurdal.kommune.no/tjenester/familie-helse-og-omsorg/tilrettelagte-tjenester/boligutredning",
-			"sources": [
-				{
-					"kind": "page",
-					"ref": "https://www.nord-aurdal.kommune.no/tjenester/familie-helse-og-omsorg/tilrettelagte-tjenester/boligutredning/"
-				}
-			],
-			"fields": {
-				"name": {
-					"status": "accepted",
-					"value": "Boligutredning for tilrettelagte tjenester",
-					"origin": "unitPage",
-					"sourceUrl": "https://www.nord-aurdal.kommune.no/tjenester/familie-helse-og-omsorg/tilrettelagte-tjenester/boligutredning/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"Boligutredning for tilrettelagte tjenester"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:55:15Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"phone": {
-					"status": "accepted",
-					"value": "61 35 90 00",
-					"role": "Sentralbord",
-					"origin": "register",
-					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/961381908",
-					"evidence": {
-						"kind": "register",
-						"register": "brreg",
-						"recordId": "961381908"
-					},
-					"fetchedAt": "2026-11-18T13:55:15Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true,
-							"reason": "register brreg (nlod)"
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "register brreg"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"email": {
-					"status": "dropped",
-					"sourceUrl": "https://www.nord-aurdal.kommune.no/tjenester/familie-helse-og-omsorg/tilrettelagte-tjenester/boligutredning/",
-					"fetchedAt": "2026-11-18T13:55:15Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": false,
-							"onFail": "drop",
-							"reason": "the email may be a person's own"
-						}
-					],
-					"reason": "safety: the email may be a person's own"
-				},
-				"website": {
-					"status": "accepted",
-					"value": "https://www.nord-aurdal.kommune.no/tjenester/familie-helse-og-omsorg/tilrettelagte-tjenester/boligutredning/",
-					"origin": "unitPage",
-					"sourceUrl": "https://www.nord-aurdal.kommune.no/tjenester/familie-helse-og-omsorg/tilrettelagte-tjenester/boligutredning/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"Boligutredning for tilrettelagte tjenester"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:55:15Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "the source page itself"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"lowThreshold": {
-					"status": "accepted",
-					"value": false,
-					"origin": "unitPage",
-					"sourceUrl": "https://www.nord-aurdal.kommune.no/tjenester/familie-helse-og-omsorg/tilrettelagte-tjenester/boligutredning/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"[navn] fra [navn] og mot sommeren 2025 ble brukt til å forberede et kunnskapsgrunnlag som ble brukt til ny sak i kommunestyret 23.oktober 2025.",
-							"[navn] gjort oktober 2025 for 2026 ga administrasjonen videre mandat til å fortsette konkrete utredninger for behovet som [navn] tjenester ([navn]) har for nye boliger og se mot framtida.",
-							"[navn] for 2025, gikk utpå at tjenesten skulle utrede dagens utfordringer og behov for boliger til innbyggere med funksjonsnedsettelser, samt hva innbyggerne våre vil ha behov for i fremtiden."
-						]
-					},
-					"fetchedAt": "2026-11-18T13:55:15Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true,
-							"reason": "needs a vedtak or a referral"
-						}
-					]
-				}
-			},
-			"inclusion": {
-				"status": "review",
-				"reason": "no register unit matches the page",
-				"suggestedCategories": [],
-				"providerType": "offentlig"
-			}
-		},
-		{
 			"unitId": "url:nord-aurdal.kommune.no/tjenester/familie-helse-og-omsorg/vlms-valdres-lokalmedisinske-senter",
 			"sources": [
 				{
@@ -1494,7 +965,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:53:47Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1532,7 +1003,7 @@
 						"recordId": "961381908"
 					},
 					"fetchedAt": "2026-11-18T13:53:47Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1571,7 +1042,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:53:47Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1601,7 +1072,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.nord-aurdal.kommune.no/tjenester/familie-helse-og-omsorg/vlms-valdres-lokalmedisinske-senter/",
 					"fetchedAt": "2026-11-18T13:53:47Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",

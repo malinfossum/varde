@@ -6,7 +6,7 @@
 		"national": "sha256:8328a4ca56a8a533da225bc68924404f2dc116bd04c23c4e03b1e78b980f042b",
 		"curated": "sha256:b41a2e7daa943d788b70e6d1e5dbfeddc3863666d96ce723045cdaf8b776155a",
 		"nklm": "2026-01-01",
-		"rules": 29
+		"rules": 30
 	},
 	"units": [
 		{
@@ -30,7 +30,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:32:40Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -67,7 +67,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:32:40Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -107,7 +107,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:32:40Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -136,7 +136,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.gjovik.kommune.no/tjenester/barn-ungdom-og-familie/helsestasjonen/helsestasjon-for-ungdom/",
 					"fetchedAt": "2026-11-18T13:32:40Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -176,7 +176,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:32:40Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -215,7 +215,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:32:40Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -274,7 +274,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:30:52Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -311,7 +311,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:30:52Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -349,7 +349,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:30:52Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -378,7 +378,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.gjovik.kommune.no/tjenester/barn-ungdom-og-familie/barn-og-unge-med-ekstra-behov/logopedtjenesten/",
 					"fetchedAt": "2026-11-18T13:30:52Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -418,7 +418,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:30:52Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -458,7 +458,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:30:52Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -513,7 +513,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:31:08Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -550,7 +550,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:31:08Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -588,7 +588,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:31:08Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -617,7 +617,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.gjovik.kommune.no/tjenester/barn-ungdom-og-familie/barn-og-unge-med-ekstra-behov/spesialundervisning-og-ppt/",
 					"fetchedAt": "2026-11-18T13:31:08Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -657,7 +657,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:31:08Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -696,7 +696,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:31:08Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -754,7 +754,7 @@
 						"recordId": "811940372"
 					},
 					"fetchedAt": "2026-11-18T13:30:08Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -796,7 +796,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:30:08Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -855,7 +855,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:08:24Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -892,7 +892,7 @@
 						"recordId": "825736662"
 					},
 					"fetchedAt": "2026-11-18T13:08:24Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -923,7 +923,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://parkinson.no/fylkes-og-lokalforeninger/innlandet-parkinsonforening/",
 					"fetchedAt": "2026-11-18T13:08:24Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -963,7 +963,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:08:24Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1022,7 +1022,7 @@
 						"recordId": "899219872"
 					},
 					"fetchedAt": "2026-11-18T13:30:39Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1061,7 +1061,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:30:39Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1119,7 +1119,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:30:19Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1161,7 +1161,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:30:19Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1193,7 +1193,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.revmatiker.no/barn-og-unge",
 					"fetchedAt": "2026-11-18T13:30:19Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1233,7 +1233,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:30:19Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1292,7 +1292,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:27:32Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1330,7 +1330,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:27:32Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1391,7 +1391,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:23:44Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1430,7 +1430,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:23:44Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1491,7 +1491,7 @@
 						"recordId": "924470283"
 					},
 					"fetchedAt": "2026-11-18T13:23:02Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1530,7 +1530,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:23:02Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1589,7 +1589,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:05:31Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1618,7 +1618,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://hodepinenorge.no/lokallag-og-nettverk/lokallag/innlandet/",
 					"fetchedAt": "2026-11-18T13:05:31Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1658,7 +1658,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:05:31Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1717,7 +1717,7 @@
 						"recordId": "936120911"
 					},
 					"fetchedAt": "2026-11-18T13:30:19Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1756,7 +1756,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:30:19Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1815,7 +1815,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:04:58Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1853,7 +1853,7 @@
 						"recordId": "971299762"
 					},
 					"fetchedAt": "2026-11-18T13:04:58Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1892,7 +1892,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:04:58Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1951,7 +1951,7 @@
 						"recordId": "983393829"
 					},
 					"fetchedAt": "2026-11-18T13:30:21Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1990,7 +1990,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:30:21Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2049,7 +2049,7 @@
 						"recordId": "986888888"
 					},
 					"fetchedAt": "2026-11-18T13:19:28Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2080,7 +2080,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://nhf.no/nhf-der-du-bor/nhf-innlandet",
 					"fetchedAt": "2026-11-18T13:19:28Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2120,7 +2120,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:19:28Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2158,7 +2158,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:19:28Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2216,7 +2216,7 @@
 						"recordId": "991659382"
 					},
 					"fetchedAt": "2026-11-18T13:30:32Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2258,7 +2258,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:30:32Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2316,7 +2316,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:04:58Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2354,7 +2354,7 @@
 						"recordId": "991934197"
 					},
 					"fetchedAt": "2026-11-18T13:04:58Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2393,7 +2393,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:04:58Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2444,7 +2444,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/underenheter/992348380",
 					"fetchedAt": "2026-11-18T13:30:09Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2486,7 +2486,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:30:09Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2516,7 +2516,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://noknorge.no/gjovik",
 					"fetchedAt": "2026-11-18T13:30:09Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2576,7 +2576,7 @@
 						"recordId": "992577398"
 					},
 					"fetchedAt": "2026-11-18T13:26:19Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2618,7 +2618,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:26:19Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2677,7 +2677,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:06:25Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2714,7 +2714,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:06:25Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2752,7 +2752,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:06:25Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2811,7 +2811,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:24:08Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2840,7 +2840,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.seniornett.no/lokalforening/gjovik/",
 					"fetchedAt": "2026-11-18T13:24:08Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2880,7 +2880,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:24:08Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2939,7 +2939,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:30:28Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2998,7 +2998,7 @@
 						"recordId": "994918125"
 					},
 					"fetchedAt": "2026-11-18T13:30:16Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3037,7 +3037,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:30:16Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3096,7 +3096,7 @@
 						"recordId": "995663805"
 					},
 					"fetchedAt": "2026-11-18T13:30:37Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3127,7 +3127,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.skybergstua.info/",
 					"fetchedAt": "2026-11-18T13:30:37Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3168,7 +3168,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:30:37Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3227,7 +3227,7 @@
 						"recordId": "995684209"
 					},
 					"fetchedAt": "2026-11-18T13:23:30Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3266,7 +3266,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:23:30Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3325,7 +3325,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:06:36Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3384,7 +3384,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:30:29Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3421,7 +3421,7 @@
 						"recordId": "998171989"
 					},
 					"fetchedAt": "2026-11-18T13:30:29Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3460,7 +3460,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:30:29Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3519,7 +3519,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:30:31Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3578,7 +3578,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:30:22Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3637,7 +3637,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:29:56Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3674,7 +3674,7 @@
 						"recordId": "999429343"
 					},
 					"fetchedAt": "2026-11-18T13:29:56Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3713,7 +3713,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:29:56Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3771,7 +3771,7 @@
 						"recordId": "999521886"
 					},
 					"fetchedAt": "2026-11-18T13:30:42Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3813,7 +3813,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:30:42Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3848,497 +3848,6 @@
 			}
 		},
 		{
-			"unitId": "url:gjovik.kommune.no/satsningsomrader-og-pagaende-prosjekter/by-og-stedsutvikling/hunndalen/narmiljo-idrett-og-frivillighet",
-			"sources": [
-				{
-					"kind": "page",
-					"ref": "https://www.gjovik.kommune.no/satsningsomrader-og-pagaende-prosjekter/by-og-stedsutvikling/hunndalen/narmiljo-idrett-og-frivillighet/"
-				}
-			],
-			"fields": {
-				"name": {
-					"status": "accepted",
-					"value": "Nærmiljøtiltak, idrett og frivillighet i Hunndalen",
-					"origin": "unitPage",
-					"sourceUrl": "https://www.gjovik.kommune.no/satsningsomrader-og-pagaende-prosjekter/by-og-stedsutvikling/hunndalen/narmiljo-idrett-og-frivillighet/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"Nærmiljøtiltak, idrett og frivillighet i Hunndalen"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:30:16Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"phone": {
-					"status": "accepted",
-					"value": "61 18 95 00",
-					"role": "Sentralbord",
-					"origin": "register",
-					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/940155223",
-					"evidence": {
-						"kind": "register",
-						"register": "brreg",
-						"recordId": "940155223"
-					},
-					"fetchedAt": "2026-11-18T13:30:16Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true,
-							"reason": "register brreg (nlod)"
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "register brreg"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"email": {
-					"status": "dropped",
-					"sourceUrl": "https://www.gjovik.kommune.no/satsningsomrader-og-pagaende-prosjekter/by-og-stedsutvikling/hunndalen/narmiljo-idrett-og-frivillighet/",
-					"fetchedAt": "2026-11-18T13:30:16Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": false,
-							"onFail": "review",
-							"reason": "1 other source(s) disagree"
-						},
-						{
-							"gate": "safety",
-							"pass": false,
-							"onFail": "drop",
-							"reason": "the email may be a person's own"
-						}
-					],
-					"reason": "safety: the email may be a person's own"
-				},
-				"website": {
-					"status": "accepted",
-					"value": "https://www.gjovik.kommune.no/satsningsomrader-og-pagaende-prosjekter/by-og-stedsutvikling/hunndalen/narmiljo-idrett-og-frivillighet/",
-					"origin": "unitPage",
-					"sourceUrl": "https://www.gjovik.kommune.no/satsningsomrader-og-pagaende-prosjekter/by-og-stedsutvikling/hunndalen/narmiljo-idrett-og-frivillighet/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"[navn], idrett og frivillighet i Hunndalen"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:30:16Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "the source page itself"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				}
-			},
-			"inclusion": {
-				"status": "review",
-				"reason": "no register unit matches the page",
-				"suggestedCategories": [],
-				"providerType": "offentlig"
-			}
-		},
-		{
-			"unitId": "url:gjovik.kommune.no/satsningsomrader-og-pagaende-prosjekter/by-og-stedsutvikling/hunndalen/parker-og-moteplasser",
-			"sources": [
-				{
-					"kind": "page",
-					"ref": "https://www.gjovik.kommune.no/satsningsomrader-og-pagaende-prosjekter/by-og-stedsutvikling/hunndalen/parker-og-moteplasser/"
-				}
-			],
-			"fields": {
-				"name": {
-					"status": "accepted",
-					"value": "Parker og møteplasser i Hunndalen",
-					"origin": "unitPage",
-					"sourceUrl": "https://www.gjovik.kommune.no/satsningsomrader-og-pagaende-prosjekter/by-og-stedsutvikling/hunndalen/parker-og-moteplasser/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"Parker og møteplasser i Hunndalen"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:30:21Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"phone": {
-					"status": "accepted",
-					"value": "61 18 95 00",
-					"role": "Sentralbord",
-					"origin": "register",
-					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/940155223",
-					"evidence": {
-						"kind": "register",
-						"register": "brreg",
-						"recordId": "940155223"
-					},
-					"fetchedAt": "2026-11-18T13:30:21Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true,
-							"reason": "register brreg (nlod)"
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "register brreg"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"email": {
-					"status": "dropped",
-					"sourceUrl": "https://www.gjovik.kommune.no/satsningsomrader-og-pagaende-prosjekter/by-og-stedsutvikling/hunndalen/parker-og-moteplasser/",
-					"fetchedAt": "2026-11-18T13:30:21Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": false,
-							"onFail": "drop",
-							"reason": "the email may be a person's own"
-						}
-					],
-					"reason": "safety: the email may be a person's own"
-				},
-				"website": {
-					"status": "accepted",
-					"value": "https://www.gjovik.kommune.no/satsningsomrader-og-pagaende-prosjekter/by-og-stedsutvikling/hunndalen/parker-og-moteplasser/",
-					"origin": "unitPage",
-					"sourceUrl": "https://www.gjovik.kommune.no/satsningsomrader-og-pagaende-prosjekter/by-og-stedsutvikling/hunndalen/parker-og-moteplasser/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"Parker og møteplasser i Hunndalen"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:30:21Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "the source page itself"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				}
-			},
-			"inclusion": {
-				"status": "review",
-				"reason": "no register unit matches the page",
-				"suggestedCategories": [],
-				"providerType": "offentlig"
-			}
-		},
-		{
-			"unitId": "url:gjovik.kommune.no/tjenester/barn-ungdom-og-familie/barn-og-unge-med-ekstra-behov/barnekoordinator",
-			"sources": [
-				{
-					"kind": "page",
-					"ref": "https://www.gjovik.kommune.no/tjenester/barn-ungdom-og-familie/barn-og-unge-med-ekstra-behov/barnekoordinator/"
-				}
-			],
-			"fields": {
-				"name": {
-					"status": "accepted",
-					"value": "Koordinator, barnekoordinator og individuell plan",
-					"origin": "unitPage",
-					"sourceUrl": "https://www.gjovik.kommune.no/tjenester/barn-ungdom-og-familie/barn-og-unge-med-ekstra-behov/barnekoordinator/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"Koordinator, barnekoordinator og individuell plan"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:30:37Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"phone": {
-					"status": "accepted",
-					"value": "61 18 95 00",
-					"role": "Sentralbord",
-					"origin": "register",
-					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/940155223",
-					"evidence": {
-						"kind": "register",
-						"register": "brreg",
-						"recordId": "940155223"
-					},
-					"fetchedAt": "2026-11-18T13:30:37Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true,
-							"reason": "register brreg (nlod)"
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "register brreg"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"email": {
-					"status": "dropped",
-					"sourceUrl": "https://www.gjovik.kommune.no/tjenester/barn-ungdom-og-familie/barn-og-unge-med-ekstra-behov/barnekoordinator/",
-					"fetchedAt": "2026-11-18T13:30:37Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": false,
-							"onFail": "review",
-							"reason": "1 other source(s) disagree"
-						},
-						{
-							"gate": "safety",
-							"pass": false,
-							"onFail": "drop",
-							"reason": "the email may be a person's own"
-						}
-					],
-					"reason": "safety: the email may be a person's own"
-				},
-				"website": {
-					"status": "accepted",
-					"value": "https://www.gjovik.kommune.no/tjenester/barn-ungdom-og-familie/barn-og-unge-med-ekstra-behov/barnekoordinator/",
-					"origin": "unitPage",
-					"sourceUrl": "https://www.gjovik.kommune.no/tjenester/barn-ungdom-og-familie/barn-og-unge-med-ekstra-behov/barnekoordinator/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"[navn], barnekoordinator og individuell plan"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:30:37Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "the source page itself"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				}
-			},
-			"inclusion": {
-				"status": "review",
-				"reason": "no register unit matches the page",
-				"suggestedCategories": [],
-				"providerType": "offentlig"
-			}
-		},
-		{
 			"unitId": "url:gjovik.kommune.no/tjenester/barn-ungdom-og-familie/barn-og-unge-med-ekstra-behov/enslige-mindrearige-flyktninger",
 			"sources": [
 				{
@@ -4359,7 +3868,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:30:42Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4396,7 +3905,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:30:42Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4428,7 +3937,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.gjovik.kommune.no/tjenester/barn-ungdom-og-familie/barn-og-unge-med-ekstra-behov/enslige-mindrearige-flyktninger/",
 					"fetchedAt": "2026-11-18T13:30:42Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4468,7 +3977,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:30:42Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4523,7 +4032,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:31:03Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4560,7 +4069,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:31:03Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4592,7 +4101,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.gjovik.kommune.no/tjenester/barn-ungdom-og-familie/barn-og-unge-med-ekstra-behov/spesialpedagogisk-hjelp-0-6-ar/",
 					"fetchedAt": "2026-11-18T13:31:03Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4632,7 +4141,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:31:03Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4671,7 +4180,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:31:03Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4726,7 +4235,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:31:28Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4763,7 +4272,7 @@
 						"recordId": "940155223"
 					},
 					"fetchedAt": "2026-11-18T13:31:28Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4802,7 +4311,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:31:28Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4859,7 +4368,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:31:33Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4896,7 +4405,7 @@
 						"recordId": "940155223"
 					},
 					"fetchedAt": "2026-11-18T13:31:33Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4935,7 +4444,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:31:33Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4973,7 +4482,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:31:33Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5032,7 +4541,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:31:44Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5069,7 +4578,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:31:44Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5107,7 +4616,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:31:44Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5144,7 +4653,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:31:44Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5181,333 +4690,6 @@
 			}
 		},
 		{
-			"unitId": "url:gjovik.kommune.no/tjenester/barn-ungdom-og-familie/barnevern/send-en-bekymringsmelding",
-			"sources": [
-				{
-					"kind": "page",
-					"ref": "https://www.gjovik.kommune.no/tjenester/barn-ungdom-og-familie/barnevern/send-en-bekymringsmelding/"
-				}
-			],
-			"fields": {
-				"name": {
-					"status": "accepted",
-					"value": "Send en bekymringsmelding",
-					"origin": "unitPage",
-					"sourceUrl": "https://www.gjovik.kommune.no/tjenester/barn-ungdom-og-familie/barnevern/send-en-bekymringsmelding/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"Send en bekymringsmelding"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:31:49Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"phone": {
-					"status": "accepted",
-					"value": "61 18 95 00",
-					"role": "Sentralbord",
-					"origin": "register",
-					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/940155223",
-					"evidence": {
-						"kind": "register",
-						"register": "brreg",
-						"recordId": "940155223"
-					},
-					"fetchedAt": "2026-11-18T13:31:49Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true,
-							"reason": "register brreg (nlod)"
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "register brreg"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"email": {
-					"status": "dropped",
-					"sourceUrl": "https://www.gjovik.kommune.no/tjenester/barn-ungdom-og-familie/barnevern/send-en-bekymringsmelding/",
-					"fetchedAt": "2026-11-18T13:31:49Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": false,
-							"onFail": "drop",
-							"reason": "the email may be a person's own"
-						}
-					],
-					"reason": "safety: the email may be a person's own"
-				},
-				"website": {
-					"status": "accepted",
-					"value": "https://www.gjovik.kommune.no/tjenester/barn-ungdom-og-familie/barnevern/send-en-bekymringsmelding/",
-					"origin": "unitPage",
-					"sourceUrl": "https://www.gjovik.kommune.no/tjenester/barn-ungdom-og-familie/barnevern/send-en-bekymringsmelding/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"Send en bekymringsmelding"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:31:49Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "the source page itself"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				}
-			},
-			"inclusion": {
-				"status": "review",
-				"reason": "no register unit matches the page",
-				"suggestedCategories": [],
-				"providerType": "offentlig"
-			}
-		},
-		{
-			"unitId": "url:gjovik.kommune.no/tjenester/barn-ungdom-og-familie/barnevern/vil-du-gjore-noe-ekstra-for-barn-og-unge/besokshjem-og-fritidskontakter",
-			"sources": [
-				{
-					"kind": "page",
-					"ref": "https://www.gjovik.kommune.no/tjenester/barn-ungdom-og-familie/barnevern/vil-du-gjore-noe-ekstra-for-barn-og-unge/besokshjem-og-fritidskontakter/"
-				}
-			],
-			"fields": {
-				"name": {
-					"status": "accepted",
-					"value": "Barneverntjenesten søker besøkshjem og fritidskontakter",
-					"origin": "unitPage",
-					"sourceUrl": "https://www.gjovik.kommune.no/tjenester/barn-ungdom-og-familie/barnevern/vil-du-gjore-noe-ekstra-for-barn-og-unge/besokshjem-og-fritidskontakter/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"Barneverntjenesten søker besøkshjem og fritidskontakter"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:31:59Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"phone": {
-					"status": "accepted",
-					"value": "61 18 95 00",
-					"role": "Sentralbord",
-					"origin": "register",
-					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/940155223",
-					"evidence": {
-						"kind": "register",
-						"register": "brreg",
-						"recordId": "940155223"
-					},
-					"fetchedAt": "2026-11-18T13:31:59Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true,
-							"reason": "register brreg (nlod)"
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "register brreg"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"email": {
-					"status": "dropped",
-					"sourceUrl": "https://www.gjovik.kommune.no/tjenester/barn-ungdom-og-familie/barnevern/vil-du-gjore-noe-ekstra-for-barn-og-unge/besokshjem-og-fritidskontakter/",
-					"fetchedAt": "2026-11-18T13:31:59Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": false,
-							"onFail": "review",
-							"reason": "1 other source(s) disagree"
-						},
-						{
-							"gate": "safety",
-							"pass": false,
-							"onFail": "drop",
-							"reason": "the email may be a person's own"
-						}
-					],
-					"reason": "safety: the email may be a person's own"
-				},
-				"website": {
-					"status": "accepted",
-					"value": "https://www.gjovik.kommune.no/tjenester/barn-ungdom-og-familie/barnevern/vil-du-gjore-noe-ekstra-for-barn-og-unge/besokshjem-og-fritidskontakter/",
-					"origin": "unitPage",
-					"sourceUrl": "https://www.gjovik.kommune.no/tjenester/barn-ungdom-og-familie/barnevern/vil-du-gjore-noe-ekstra-for-barn-og-unge/besokshjem-og-fritidskontakter/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"[navn] søker besøkshjem og fritidskontakter"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:31:59Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "the source page itself"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				}
-			},
-			"inclusion": {
-				"status": "review",
-				"reason": "no register unit matches the page",
-				"suggestedCategories": [],
-				"providerType": "offentlig"
-			}
-		},
-		{
 			"unitId": "url:gjovik.kommune.no/tjenester/barn-ungdom-og-familie/familieteam",
 			"sources": [
 				{
@@ -5528,7 +4710,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:32:15Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5567,7 +4749,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:32:15Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5597,7 +4779,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.gjovik.kommune.no/tjenester/barn-ungdom-og-familie/familieteam/",
 					"fetchedAt": "2026-11-18T13:32:15Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5638,7 +4820,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:32:15Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5677,7 +4859,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:32:15Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5714,171 +4896,6 @@
 			}
 		},
 		{
-			"unitId": "url:gjovik.kommune.no/tjenester/barn-ungdom-og-familie/helsestasjonen/kontakt-oss-pa-helsestasjonen",
-			"sources": [
-				{
-					"kind": "page",
-					"ref": "https://www.gjovik.kommune.no/tjenester/barn-ungdom-og-familie/helsestasjonen/kontakt-oss-pa-helsestasjonen/"
-				}
-			],
-			"fields": {
-				"name": {
-					"status": "accepted",
-					"value": "Kontakt helsestasjonen",
-					"origin": "unitPage",
-					"sourceUrl": "https://www.gjovik.kommune.no/tjenester/barn-ungdom-og-familie/helsestasjonen/kontakt-oss-pa-helsestasjonen/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"Kontakt helsestasjonen"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:32:51Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"phone": {
-					"status": "accepted",
-					"value": "61 18 95 00",
-					"role": "Sentralbord",
-					"origin": "register",
-					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/940155223",
-					"evidence": {
-						"kind": "register",
-						"register": "brreg",
-						"recordId": "940155223"
-					},
-					"fetchedAt": "2026-11-18T13:32:51Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true,
-							"reason": "register brreg (nlod)"
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "register brreg"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"email": {
-					"status": "dropped",
-					"sourceUrl": "https://www.gjovik.kommune.no/tjenester/barn-ungdom-og-familie/helsestasjonen/kontakt-oss-pa-helsestasjonen/",
-					"fetchedAt": "2026-11-18T13:32:51Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": false,
-							"onFail": "drop",
-							"reason": "the email may be a person's own"
-						}
-					],
-					"reason": "safety: the email may be a person's own"
-				},
-				"website": {
-					"status": "accepted",
-					"value": "https://www.gjovik.kommune.no/tjenester/barn-ungdom-og-familie/helsestasjonen/kontakt-oss-pa-helsestasjonen/",
-					"origin": "unitPage",
-					"sourceUrl": "https://www.gjovik.kommune.no/tjenester/barn-ungdom-og-familie/helsestasjonen/kontakt-oss-pa-helsestasjonen/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"Kontakt helsestasjonen"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:32:51Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "the source page itself"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				}
-			},
-			"inclusion": {
-				"status": "review",
-				"reason": "no register unit matches the page",
-				"suggestedCategories": [
-					"familie-og-barn"
-				],
-				"providerType": "offentlig"
-			}
-		},
-		{
 			"unitId": "url:gjovik.kommune.no/tjenester/barn-ungdom-og-familie/helsestasjonen/skolehelsetjenesten",
 			"sources": [
 				{
@@ -5899,7 +4916,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:33:01Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5936,7 +4953,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:33:01Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5974,7 +4991,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:33:01Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -6012,419 +5029,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:33:01Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": false,
-							"onFail": "review",
-							"reason": "no quote on referral"
-						}
-					],
-					"reason": "safety: no quote on referral"
-				}
-			},
-			"inclusion": {
-				"status": "review",
-				"reason": "no register unit matches the page",
-				"suggestedCategories": [],
-				"providerType": "offentlig"
-			}
-		},
-		{
-			"unitId": "url:gjovik.kommune.no/tjenester/barn-ungdom-og-familie/home-start-gjovik",
-			"sources": [
-				{
-					"kind": "page",
-					"ref": "https://www.gjovik.kommune.no/tjenester/barn-ungdom-og-familie/home-start-gjovik/"
-				}
-			],
-			"fields": {
-				"name": {
-					"status": "accepted",
-					"value": "Home-Start: Støtte til småbarnsfamilier",
-					"origin": "unitPage",
-					"sourceUrl": "https://www.gjovik.kommune.no/tjenester/barn-ungdom-og-familie/home-start-gjovik/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"Home-Start: Støtte til småbarnsfamilier"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:33:12Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"phone": {
-					"status": "accepted",
-					"value": "61 18 95 00",
-					"role": "Sentralbord",
-					"origin": "register",
-					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/940155223",
-					"evidence": {
-						"kind": "register",
-						"register": "brreg",
-						"recordId": "940155223"
-					},
-					"fetchedAt": "2026-11-18T13:33:12Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true,
-							"reason": "register brreg (nlod)"
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "register brreg"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"email": {
-					"status": "dropped",
-					"sourceUrl": "https://www.gjovik.kommune.no/tjenester/barn-ungdom-og-familie/home-start-gjovik/",
-					"fetchedAt": "2026-11-18T13:33:12Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": false,
-							"onFail": "drop",
-							"reason": "the email may be a person's own"
-						}
-					],
-					"reason": "safety: the email may be a person's own"
-				},
-				"website": {
-					"status": "accepted",
-					"value": "https://www.gjovik.kommune.no/tjenester/barn-ungdom-og-familie/home-start-gjovik/",
-					"origin": "unitPage",
-					"sourceUrl": "https://www.gjovik.kommune.no/tjenester/barn-ungdom-og-familie/home-start-gjovik/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"Home-Start: [navn] til småbarnsfamilier"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:33:12Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "the source page itself"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"lowThreshold": {
-					"status": "review",
-					"value": false,
-					"origin": "unitPage",
-					"sourceUrl": "https://www.gjovik.kommune.no/tjenester/barn-ungdom-og-familie/home-start-gjovik/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"[navn] er et lavterskeltilbud for familier som trenger en hjelpende hånd for å få hverdagen til å gå opp.",
-							"[navn] blir godt forberedt til oppdraget gjennom et gratis forberedelseskurs som holdes av ansatte koordinatorer i [navn]."
-						]
-					},
-					"fetchedAt": "2026-11-18T13:33:12Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": false,
-							"onFail": "review",
-							"reason": "the referral quotes disagree or the negation is unclear"
-						}
-					],
-					"reason": "safety: the referral quotes disagree or the negation is unclear"
-				}
-			},
-			"inclusion": {
-				"status": "review",
-				"reason": "no register unit matches the page",
-				"suggestedCategories": [],
-				"providerType": "offentlig"
-			}
-		},
-		{
-			"unitId": "url:gjovik.kommune.no/tjenester/barn-ungdom-og-familie/skal-du-gifte-deg",
-			"sources": [
-				{
-					"kind": "page",
-					"ref": "https://www.gjovik.kommune.no/tjenester/barn-ungdom-og-familie/skal-du-gifte-deg/"
-				}
-			],
-			"fields": {
-				"name": {
-					"status": "accepted",
-					"value": "Skal du gifte deg?",
-					"origin": "unitPage",
-					"sourceUrl": "https://www.gjovik.kommune.no/tjenester/barn-ungdom-og-familie/skal-du-gifte-deg/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"Skal du gifte deg?"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:33:17Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"phone": {
-					"status": "accepted",
-					"value": "61 18 95 00",
-					"role": "Sentralbord",
-					"origin": "register",
-					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/940155223",
-					"evidence": {
-						"kind": "register",
-						"register": "brreg",
-						"recordId": "940155223"
-					},
-					"fetchedAt": "2026-11-18T13:33:17Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true,
-							"reason": "register brreg (nlod)"
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "register brreg"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"email": {
-					"status": "accepted",
-					"value": "postmottak@gjovik.kommune.no",
-					"origin": "unitPage",
-					"sourceUrl": "https://www.gjovik.kommune.no/tjenester/barn-ungdom-og-familie/skal-du-gifte-deg/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"[navn] kontakt med oss på e-post postmottak@gjovik.kommune.no."
-						]
-					},
-					"fetchedAt": "2026-11-18T13:33:17Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"website": {
-					"status": "accepted",
-					"value": "https://www.gjovik.kommune.no/tjenester/barn-ungdom-og-familie/skal-du-gifte-deg/",
-					"origin": "unitPage",
-					"sourceUrl": "https://www.gjovik.kommune.no/tjenester/barn-ungdom-og-familie/skal-du-gifte-deg/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"Skal du gifte deg?"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:33:17Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "the source page itself"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"lowThreshold": {
-					"status": "review",
-					"value": false,
-					"origin": "unitPage",
-					"sourceUrl": "https://www.gjovik.kommune.no/tjenester/barn-ungdom-og-familie/skal-du-gifte-deg/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"[navn] er helt gratis."
-						]
-					},
-					"fetchedAt": "2026-11-18T13:33:17Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -6489,7 +5094,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:33:22Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -6527,7 +5132,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:33:22Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -6559,7 +5164,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.gjovik.kommune.no/tjenester/barn-ungdom-og-familie/team-ung/",
 					"fetchedAt": "2026-11-18T13:33:22Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -6599,7 +5204,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:33:22Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -6639,7 +5244,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:33:22Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -6696,7 +5301,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:33:27Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -6733,7 +5338,7 @@
 						"recordId": "940155223"
 					},
 					"fetchedAt": "2026-11-18T13:33:27Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -6764,7 +5369,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.gjovik.kommune.no/tjenester/barn-ungdom-og-familie/ung-i-gjovik/",
 					"fetchedAt": "2026-11-18T13:33:27Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -6805,7 +5410,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:33:27Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -6835,7 +5440,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.gjovik.kommune.no/tjenester/barn-ungdom-og-familie/ung-i-gjovik/",
 					"fetchedAt": "2026-11-18T13:33:27Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -6892,7 +5497,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:33:43Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -6929,7 +5534,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:33:43Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -6966,7 +5571,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:33:43Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -7003,7 +5608,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:33:43Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -7042,7 +5647,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:33:43Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -7097,7 +5702,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:34:09Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -7134,7 +5739,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:34:09Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -7172,7 +5777,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:34:09Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -7227,7 +5832,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:35:00Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -7264,7 +5869,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:35:00Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -7297,7 +5902,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.gjovik.kommune.no/tjenester/helse-og-omsorg/tjenester-i-helse-og-omsorg/helsetjenester/fysio-og-ergoterapi/tilpasning-av-egen-bolig/",
 					"fetchedAt": "2026-11-18T13:35:00Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -7338,7 +5943,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:35:00Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -7378,7 +5983,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:35:00Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -7433,7 +6038,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:35:05Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -7470,7 +6075,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:35:05Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -7500,7 +6105,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.gjovik.kommune.no/tjenester/helse-og-omsorg/tjenester-i-helse-og-omsorg/helsetjenester/legevakt/",
 					"fetchedAt": "2026-11-18T13:35:05Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -7559,7 +6164,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:36:23Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -7596,7 +6201,7 @@
 						"recordId": "940155223"
 					},
 					"fetchedAt": "2026-11-18T13:36:23Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -7635,7 +6240,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:36:23Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -7665,7 +6270,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.gjovik.kommune.no/tjenester/helse-og-omsorg/tjenester-i-helse-og-omsorg/psykisk-helse-og-rus/rusomsorg/",
 					"fetchedAt": "2026-11-18T13:36:23Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -7704,7 +6309,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:36:23Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -7759,7 +6364,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:36:44Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -7796,7 +6401,7 @@
 						"recordId": "940155223"
 					},
 					"fetchedAt": "2026-11-18T13:36:44Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -7835,7 +6440,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:36:44Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -7865,7 +6470,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.gjovik.kommune.no/tjenester/kultur-idrett-og-fritid/fritidstilbud-for-barn-og-unge/moteplassen-pa-cc/",
 					"fetchedAt": "2026-11-18T13:36:44Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -7900,1206 +6505,6 @@
 			}
 		},
 		{
-			"unitId": "url:gjovik.kommune.no/tjenester/kultur-idrett-og-fritid/tilskudd-priser-og-stipend/tilskuddsordninger/aktivitetsmidler-til-lag-og-foreninger/sok-stotte-til-nye-moteplasser-og-aktiviteter",
-			"sources": [
-				{
-					"kind": "page",
-					"ref": "https://www.gjovik.kommune.no/tjenester/kultur-idrett-og-fritid/tilskudd-priser-og-stipend/tilskuddsordninger/aktivitetsmidler-til-lag-og-foreninger/sok-stotte-til-nye-moteplasser-og-aktiviteter/"
-				}
-			],
-			"fields": {
-				"name": {
-					"status": "accepted",
-					"value": "Søk støtte til nye møteplasser og aktiviteter",
-					"origin": "unitPage",
-					"sourceUrl": "https://www.gjovik.kommune.no/tjenester/kultur-idrett-og-fritid/tilskudd-priser-og-stipend/tilskuddsordninger/aktivitetsmidler-til-lag-og-foreninger/sok-stotte-til-nye-moteplasser-og-aktiviteter/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"Søk støtte til nye møteplasser og aktiviteter"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:36:49Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"phone": {
-					"status": "accepted",
-					"value": "61 18 95 00",
-					"role": "Sentralbord",
-					"origin": "register",
-					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/940155223",
-					"evidence": {
-						"kind": "register",
-						"register": "brreg",
-						"recordId": "940155223"
-					},
-					"fetchedAt": "2026-11-18T13:36:49Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true,
-							"reason": "register brreg (nlod)"
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "register brreg"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"email": {
-					"status": "dropped",
-					"sourceUrl": "https://www.gjovik.kommune.no/tjenester/kultur-idrett-og-fritid/tilskudd-priser-og-stipend/tilskuddsordninger/aktivitetsmidler-til-lag-og-foreninger/sok-stotte-til-nye-moteplasser-og-aktiviteter/",
-					"fetchedAt": "2026-11-18T13:36:49Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": false,
-							"onFail": "drop",
-							"reason": "the email may be a person's own"
-						}
-					],
-					"reason": "safety: the email may be a person's own"
-				},
-				"website": {
-					"status": "accepted",
-					"value": "https://www.gjovik.kommune.no/tjenester/kultur-idrett-og-fritid/tilskudd-priser-og-stipend/tilskuddsordninger/aktivitetsmidler-til-lag-og-foreninger/sok-stotte-til-nye-moteplasser-og-aktiviteter/",
-					"origin": "unitPage",
-					"sourceUrl": "https://www.gjovik.kommune.no/tjenester/kultur-idrett-og-fritid/tilskudd-priser-og-stipend/tilskuddsordninger/aktivitetsmidler-til-lag-og-foreninger/sok-stotte-til-nye-moteplasser-og-aktiviteter/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"Søk støtte til nye møteplasser og aktiviteter"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:36:49Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "the source page itself"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"lowThreshold": {
-					"status": "review",
-					"value": false,
-					"origin": "unitPage",
-					"sourceUrl": "https://www.gjovik.kommune.no/tjenester/kultur-idrett-og-fritid/tilskudd-priser-og-stipend/tilskuddsordninger/aktivitetsmidler-til-lag-og-foreninger/sok-stotte-til-nye-moteplasser-og-aktiviteter/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"[navn] og foreninger som ønsker å starte en ny gratis møteplass eller aktivitet for barn og unge i Gjøvik kommune kan søke om støtte.",
-							"være gratis å delta på",
-							"[navn] på mindre enn 20 000 kroner har ingen søknadsfrist.",
-							"[navn] på over 20 000 kroner har fire frister i året:",
-							"[navn] å søke i god tid før tilbudet starter opp, da behandlingen på [navn] over 20 000 kroner kan ta opptil fire uker.",
-							"[navn] (kommunalsjef for samfunnsutvikling og kultursjef) behandler [navn] hvor søknadssummen er 20 000 kroner eller høyere.",
-							"[navn] på mindre enn 20 000 kroner behandles fortløpende av kommunens saksbehandler."
-						]
-					},
-					"fetchedAt": "2026-11-18T13:36:49Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": false,
-							"onFail": "review",
-							"reason": "free and paid quotes together need my eye"
-						}
-					],
-					"reason": "safety: free and paid quotes together need my eye"
-				}
-			},
-			"inclusion": {
-				"status": "review",
-				"reason": "no register unit matches the page",
-				"suggestedCategories": [],
-				"providerType": "offentlig"
-			}
-		},
-		{
-			"unitId": "url:gjovik.kommune.no/tjenester/kultur-idrett-og-fritid/tilskudd-priser-og-stipend/tilskuddsordninger/stimuleringsmidler-til-frivillige-lag-og-organisasjoner",
-			"sources": [
-				{
-					"kind": "page",
-					"ref": "https://www.gjovik.kommune.no/tjenester/kultur-idrett-og-fritid/tilskudd-priser-og-stipend/tilskuddsordninger/stimuleringsmidler-til-frivillige-lag-og-organisasjoner/"
-				}
-			],
-			"fields": {
-				"name": {
-					"status": "accepted",
-					"value": "Stimuleringsmidler til frivillige lag og organisasjoner",
-					"origin": "unitPage",
-					"sourceUrl": "https://www.gjovik.kommune.no/tjenester/kultur-idrett-og-fritid/tilskudd-priser-og-stipend/tilskuddsordninger/stimuleringsmidler-til-frivillige-lag-og-organisasjoner/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"Stimuleringsmidler til frivillige lag og organisasjoner"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:36:54Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"phone": {
-					"status": "accepted",
-					"value": "61 18 95 00",
-					"role": "Sentralbord",
-					"origin": "register",
-					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/940155223",
-					"evidence": {
-						"kind": "register",
-						"register": "brreg",
-						"recordId": "940155223"
-					},
-					"fetchedAt": "2026-11-18T13:36:54Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true,
-							"reason": "register brreg (nlod)"
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "register brreg"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"email": {
-					"status": "dropped",
-					"sourceUrl": "https://www.gjovik.kommune.no/tjenester/kultur-idrett-og-fritid/tilskudd-priser-og-stipend/tilskuddsordninger/stimuleringsmidler-til-frivillige-lag-og-organisasjoner/",
-					"fetchedAt": "2026-11-18T13:36:54Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": false,
-							"onFail": "review",
-							"reason": "1 other source(s) disagree"
-						},
-						{
-							"gate": "safety",
-							"pass": false,
-							"onFail": "drop",
-							"reason": "the email may be a person's own"
-						}
-					],
-					"reason": "safety: the email may be a person's own"
-				},
-				"website": {
-					"status": "accepted",
-					"value": "https://www.gjovik.kommune.no/tjenester/kultur-idrett-og-fritid/tilskudd-priser-og-stipend/tilskuddsordninger/stimuleringsmidler-til-frivillige-lag-og-organisasjoner/",
-					"origin": "unitPage",
-					"sourceUrl": "https://www.gjovik.kommune.no/tjenester/kultur-idrett-og-fritid/tilskudd-priser-og-stipend/tilskuddsordninger/stimuleringsmidler-til-frivillige-lag-og-organisasjoner/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"Stimuleringsmidler til frivillige lag og organisasjoner"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:36:54Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "the source page itself"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"lowThreshold": {
-					"status": "accepted",
-					"value": false,
-					"origin": "unitPage",
-					"sourceUrl": "https://www.gjovik.kommune.no/tjenester/kultur-idrett-og-fritid/tilskudd-priser-og-stipend/tilskuddsordninger/stimuleringsmidler-til-frivillige-lag-og-organisasjoner/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"[navn] er [navn] støtten fra andre kommunale tilskuddsordninger er under 20 000 kroner til den samme aktiviteten, prosjektet eller tiltaket.",
-							"[navn] vi har behandlet søknaden, får dere tilsendt et vedtaksbrev og eventuelt tilskudd blir utbetalt.",
-							"[navn] er mulig å [navn] på vedtaket.",
-							"[navn] på vedtak",
-							"[navn] du ønsker å [navn] på vedtaket, sender du en e-post til postmottak@gjovik.kommune, og merker den med hva klagen gjelder."
-						]
-					},
-					"fetchedAt": "2026-11-18T13:36:54Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true,
-							"reason": "needs a vedtak or a referral"
-						}
-					]
-				}
-			},
-			"inclusion": {
-				"status": "review",
-				"reason": "no register unit matches the page",
-				"suggestedCategories": [],
-				"providerType": "offentlig"
-			}
-		},
-		{
-			"unitId": "url:gjovik.kommune.no/tjenester/kultur-idrett-og-fritid/tilskudd-priser-og-stipend/tilskuddsordninger/tilskudd-til-moteplasser-og-aktiviteter-i-hunndalen",
-			"sources": [
-				{
-					"kind": "page",
-					"ref": "https://www.gjovik.kommune.no/tjenester/kultur-idrett-og-fritid/tilskudd-priser-og-stipend/tilskuddsordninger/tilskudd-til-moteplasser-og-aktiviteter-i-hunndalen/"
-				}
-			],
-			"fields": {
-				"name": {
-					"status": "accepted",
-					"value": "Tilskudd til møteplasser og aktiviteter i Hunndalen",
-					"origin": "unitPage",
-					"sourceUrl": "https://www.gjovik.kommune.no/tjenester/kultur-idrett-og-fritid/tilskudd-priser-og-stipend/tilskuddsordninger/tilskudd-til-moteplasser-og-aktiviteter-i-hunndalen/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"Tilskudd til møteplasser og aktiviteter i Hunndalen"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:37:00Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"phone": {
-					"status": "accepted",
-					"value": "61 18 95 00",
-					"role": "Sentralbord",
-					"origin": "register",
-					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/940155223",
-					"evidence": {
-						"kind": "register",
-						"register": "brreg",
-						"recordId": "940155223"
-					},
-					"fetchedAt": "2026-11-18T13:37:00Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true,
-							"reason": "register brreg (nlod)"
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "register brreg"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"email": {
-					"status": "dropped",
-					"sourceUrl": "https://www.gjovik.kommune.no/tjenester/kultur-idrett-og-fritid/tilskudd-priser-og-stipend/tilskuddsordninger/tilskudd-til-moteplasser-og-aktiviteter-i-hunndalen/",
-					"fetchedAt": "2026-11-18T13:37:00Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": false,
-							"onFail": "review",
-							"reason": "1 other source(s) disagree"
-						},
-						{
-							"gate": "safety",
-							"pass": false,
-							"onFail": "drop",
-							"reason": "the email may be a person's own"
-						}
-					],
-					"reason": "safety: the email may be a person's own"
-				},
-				"website": {
-					"status": "accepted",
-					"value": "https://www.gjovik.kommune.no/tjenester/kultur-idrett-og-fritid/tilskudd-priser-og-stipend/tilskuddsordninger/tilskudd-til-moteplasser-og-aktiviteter-i-hunndalen/",
-					"origin": "unitPage",
-					"sourceUrl": "https://www.gjovik.kommune.no/tjenester/kultur-idrett-og-fritid/tilskudd-priser-og-stipend/tilskuddsordninger/tilskudd-til-moteplasser-og-aktiviteter-i-hunndalen/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"Tilskudd til møteplasser og aktiviteter i Hunndalen"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:37:00Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "the source page itself"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"lowThreshold": {
-					"status": "accepted",
-					"value": false,
-					"origin": "unitPage",
-					"sourceUrl": "https://www.gjovik.kommune.no/tjenester/kultur-idrett-og-fritid/tilskudd-priser-og-stipend/tilskuddsordninger/tilskudd-til-moteplasser-og-aktiviteter-i-hunndalen/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"[navn] på inntil 20 000 kroner har ingen søknadsfrist.",
-							"[navn] på inntil 200 000 kroner har søknadsfrist 30.",
-							"[navn] behandler [navn] på 20 000 kroner fortløpende.",
-							"[navn] på inntil 200 000 kroner behandles etter søknadsfristene.",
-							"[navn] på vedtak",
-							"[navn] du ønsker å [navn] på vedtaket, sender du en e-post til postmottak@gjovik.kommune, og merker den med hva klagen gjelder.",
-							"[navn] for å [navn] er tre uker etter vedtaket er mottatt.",
-							"[navn] skal bidra til økt inkludering gjennom etablering og videreutvikling av møteplasser og lavterskeltilbud."
-						]
-					},
-					"fetchedAt": "2026-11-18T13:37:00Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true,
-							"reason": "the service itself costs money"
-						}
-					]
-				}
-			},
-			"inclusion": {
-				"status": "review",
-				"reason": "no register unit matches the page",
-				"suggestedCategories": [],
-				"providerType": "offentlig"
-			}
-		},
-		{
-			"unitId": "url:gjovik.kommune.no/tjenester/kultur-idrett-og-fritid/tilskudd-priser-og-stipend/vare-priser-og-stipender/frivilligprisen",
-			"sources": [
-				{
-					"kind": "page",
-					"ref": "https://www.gjovik.kommune.no/tjenester/kultur-idrett-og-fritid/tilskudd-priser-og-stipend/vare-priser-og-stipender/frivilligprisen/"
-				}
-			],
-			"fields": {
-				"name": {
-					"status": "accepted",
-					"value": "Frivilligprisen",
-					"origin": "unitPage",
-					"sourceUrl": "https://www.gjovik.kommune.no/tjenester/kultur-idrett-og-fritid/tilskudd-priser-og-stipend/vare-priser-og-stipender/frivilligprisen/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"Frivilligprisen"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:37:05Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"phone": {
-					"status": "accepted",
-					"value": "61 18 95 00",
-					"role": "Sentralbord",
-					"origin": "register",
-					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/940155223",
-					"evidence": {
-						"kind": "register",
-						"register": "brreg",
-						"recordId": "940155223"
-					},
-					"fetchedAt": "2026-11-18T13:37:05Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true,
-							"reason": "register brreg (nlod)"
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "register brreg"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"email": {
-					"status": "dropped",
-					"sourceUrl": "https://www.gjovik.kommune.no/tjenester/kultur-idrett-og-fritid/tilskudd-priser-og-stipend/vare-priser-og-stipender/frivilligprisen/",
-					"fetchedAt": "2026-11-18T13:37:05Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": false,
-							"onFail": "drop",
-							"reason": "the email may be a person's own"
-						}
-					],
-					"reason": "safety: the email may be a person's own"
-				},
-				"website": {
-					"status": "accepted",
-					"value": "https://www.gjovik.kommune.no/tjenester/kultur-idrett-og-fritid/tilskudd-priser-og-stipend/vare-priser-og-stipender/frivilligprisen/",
-					"origin": "unitPage",
-					"sourceUrl": "https://www.gjovik.kommune.no/tjenester/kultur-idrett-og-fritid/tilskudd-priser-og-stipend/vare-priser-og-stipender/frivilligprisen/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"Frivilligprisen"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:37:05Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "the source page itself"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				}
-			},
-			"inclusion": {
-				"status": "review",
-				"reason": "no register unit matches the page",
-				"suggestedCategories": [],
-				"providerType": "offentlig"
-			}
-		},
-		{
-			"unitId": "url:gjovik.kommune.no/ungigjovik/for-foreldre/parenthood-rus",
-			"sources": [
-				{
-					"kind": "page",
-					"ref": "https://www.gjovik.kommune.no/ungigjovik/for-foreldre/parenthood-rus/"
-				}
-			],
-			"fields": {
-				"name": {
-					"status": "accepted",
-					"value": "Parenthood - Rus i ungdomstiden",
-					"origin": "unitPage",
-					"sourceUrl": "https://www.gjovik.kommune.no/ungigjovik/for-foreldre/parenthood-rus/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"Parenthood - Rus i ungdomstiden"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:37:16Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"phone": {
-					"status": "accepted",
-					"value": "61 18 95 00",
-					"role": "Sentralbord",
-					"origin": "register",
-					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/940155223",
-					"evidence": {
-						"kind": "register",
-						"register": "brreg",
-						"recordId": "940155223"
-					},
-					"fetchedAt": "2026-11-18T13:37:16Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true,
-							"reason": "register brreg (nlod)"
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "register brreg"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"email": {
-					"status": "dropped",
-					"sourceUrl": "https://www.gjovik.kommune.no/ungigjovik/for-foreldre/parenthood-rus/",
-					"fetchedAt": "2026-11-18T13:37:16Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": false,
-							"onFail": "drop",
-							"reason": "the email may be a person's own"
-						}
-					],
-					"reason": "safety: the email may be a person's own"
-				},
-				"website": {
-					"status": "accepted",
-					"value": "https://www.gjovik.kommune.no/ungigjovik/for-foreldre/parenthood-rus/",
-					"origin": "unitPage",
-					"sourceUrl": "https://www.gjovik.kommune.no/ungigjovik/for-foreldre/parenthood-rus/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"Parenthood - Rus i ungdomstiden"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:37:16Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "the source page itself"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"lowThreshold": {
-					"status": "review",
-					"value": false,
-					"origin": "unitPage",
-					"sourceUrl": "https://www.gjovik.kommune.no/ungigjovik/for-foreldre/parenthood-rus/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"[navn] er gratis og krever ingen forhåndskunnskaper."
-						]
-					},
-					"fetchedAt": "2026-11-18T13:37:16Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": false,
-							"onFail": "review",
-							"reason": "no quote on referral"
-						}
-					],
-					"reason": "safety: no quote on referral"
-				}
-			},
-			"inclusion": {
-				"status": "review",
-				"reason": "no register unit matches the page",
-				"suggestedCategories": [],
-				"providerType": "offentlig"
-			}
-		},
-		{
-			"unitId": "url:gjovik.kommune.no/ungigjovik/ungdomskontakt",
-			"sources": [
-				{
-					"kind": "page",
-					"ref": "https://www.gjovik.kommune.no/ungigjovik/ungdomskontakt/"
-				}
-			],
-			"fields": {
-				"name": {
-					"status": "accepted",
-					"value": "Ungdomskontaktene",
-					"origin": "unitPage",
-					"sourceUrl": "https://www.gjovik.kommune.no/ungigjovik/ungdomskontakt/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"Ungdomskontaktene"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:37:26Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"phone": {
-					"status": "accepted",
-					"value": "61 18 95 00",
-					"role": "Sentralbord",
-					"origin": "register",
-					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/940155223",
-					"evidence": {
-						"kind": "register",
-						"register": "brreg",
-						"recordId": "940155223"
-					},
-					"fetchedAt": "2026-11-18T13:37:26Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true,
-							"reason": "register brreg (nlod)"
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "register brreg"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"email": {
-					"status": "review",
-					"value": "ungdom@gjovik.kommune.no",
-					"origin": "unitPage",
-					"sourceUrl": "https://www.gjovik.kommune.no/ungigjovik/ungdomskontakt/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"[navn] i kontakt med oss ved å sende en e-post til ungdom@gjovik.kommune.no."
-						]
-					},
-					"fetchedAt": "2026-11-18T13:37:26Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": false,
-							"onFail": "review",
-							"reason": "8 other source(s) disagree"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					],
-					"reason": "agreement: 8 other source(s) disagree"
-				},
-				"website": {
-					"status": "accepted",
-					"value": "https://www.gjovik.kommune.no/ungigjovik/ungdomskontakt/",
-					"origin": "unitPage",
-					"sourceUrl": "https://www.gjovik.kommune.no/ungigjovik/ungdomskontakt/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"[navn]"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:37:26Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "the source page itself"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"lowThreshold": {
-					"status": "review",
-					"value": false,
-					"origin": "unitPage",
-					"sourceUrl": "https://www.gjovik.kommune.no/ungigjovik/ungdomskontakt/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"[navn] har taushetsplikt og hjelper deg helt gratis."
-						]
-					},
-					"fetchedAt": "2026-11-18T13:37:26Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": false,
-							"onFail": "review",
-							"reason": "no quote on referral"
-						}
-					],
-					"reason": "safety: no quote on referral"
-				}
-			},
-			"inclusion": {
-				"status": "review",
-				"reason": "no register unit matches the page",
-				"suggestedCategories": [],
-				"providerType": "offentlig"
-			}
-		},
-		{
 			"unitId": "url:gjovik.kommune.no/ungigjovik/var-meny/moteplasser",
 			"sources": [
 				{
@@ -9120,7 +6525,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:37:32Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -9157,7 +6562,7 @@
 						"recordId": "940155223"
 					},
 					"fetchedAt": "2026-11-18T13:37:32Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -9196,7 +6601,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:37:32Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -9226,7 +6631,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.gjovik.kommune.no/ungigjovik/var-meny/moteplasser/",
 					"fetchedAt": "2026-11-18T13:37:32Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -9264,7 +6669,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:37:32Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -9291,169 +6696,6 @@
 						}
 					],
 					"reason": "safety: no quote on referral"
-				}
-			},
-			"inclusion": {
-				"status": "review",
-				"reason": "no register unit matches the page",
-				"suggestedCategories": [],
-				"providerType": "offentlig"
-			}
-		},
-		{
-			"unitId": "url:gjovik.kommune.no/utviklebiri/narmiljo-og-moteplasser",
-			"sources": [
-				{
-					"kind": "page",
-					"ref": "https://www.gjovik.kommune.no/utviklebiri/narmiljo-og-moteplasser/"
-				}
-			],
-			"fields": {
-				"name": {
-					"status": "accepted",
-					"value": "Nærmiljø og møteplasser",
-					"origin": "unitPage",
-					"sourceUrl": "https://www.gjovik.kommune.no/utviklebiri/narmiljo-og-moteplasser/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"Nærmiljø og møteplasser"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:37:37Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"phone": {
-					"status": "accepted",
-					"value": "61 18 95 00",
-					"role": "Sentralbord",
-					"origin": "register",
-					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/940155223",
-					"evidence": {
-						"kind": "register",
-						"register": "brreg",
-						"recordId": "940155223"
-					},
-					"fetchedAt": "2026-11-18T13:37:37Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true,
-							"reason": "register brreg (nlod)"
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "register brreg"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"email": {
-					"status": "dropped",
-					"sourceUrl": "https://www.gjovik.kommune.no/utviklebiri/narmiljo-og-moteplasser/",
-					"fetchedAt": "2026-11-18T13:37:37Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": false,
-							"onFail": "drop",
-							"reason": "the email may be a person's own"
-						}
-					],
-					"reason": "safety: the email may be a person's own"
-				},
-				"website": {
-					"status": "accepted",
-					"value": "https://www.gjovik.kommune.no/utviklebiri/narmiljo-og-moteplasser/",
-					"origin": "unitPage",
-					"sourceUrl": "https://www.gjovik.kommune.no/utviklebiri/narmiljo-og-moteplasser/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"[navn] og møteplasser"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:37:37Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "the source page itself"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
 				}
 			},
 			"inclusion": {

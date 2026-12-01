@@ -6,7 +6,7 @@
 		"national": "sha256:8328a4ca56a8a533da225bc68924404f2dc116bd04c23c4e03b1e78b980f042b",
 		"curated": "sha256:561e7ce553508109fc510785d469f84ea8fd8ef3cfe3fc1348bfdf43949b87d7",
 		"nklm": "2026-01-01",
-		"rules": 29
+		"rules": 30
 	},
 	"units": [
 		{
@@ -34,7 +34,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:33:43Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -73,7 +73,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:33:43Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -133,7 +133,7 @@
 						"recordId": "914867746"
 					},
 					"fetchedAt": "2026-11-18T13:33:17Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -175,7 +175,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:33:17Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -215,7 +215,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:33:17Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -274,7 +274,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:33:17Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -314,7 +314,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:33:17Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -373,7 +373,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:11:54Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -409,7 +409,7 @@
 						"recordId": "971294647"
 					},
 					"fetchedAt": "2026-11-18T13:11:54Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -451,7 +451,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:11:54Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -509,7 +509,7 @@
 						"recordId": "982852900"
 					},
 					"fetchedAt": "2026-11-18T13:33:33Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -551,7 +551,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:33:33Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -610,7 +610,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:33:11Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -665,7 +665,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:33:12Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -702,7 +702,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:33:12Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -742,7 +742,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:33:12Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -783,7 +783,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:33:12Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -840,7 +840,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:33:22Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -877,7 +877,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:33:22Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -906,7 +906,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.grue.kommune.no/helse-omsorg/barn-unge-familie/familiestotte/tilskuddsordning-for-barn-og-unge/",
 					"fetchedAt": "2026-11-18T13:33:22Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -946,7 +946,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:33:22Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1001,7 +1001,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:33:28Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1038,7 +1038,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:33:28Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1070,7 +1070,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.grue.kommune.no/helse-omsorg/barn-unge-familie/fysioterapi-for-barn/",
 					"fetchedAt": "2026-11-18T13:33:28Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1110,7 +1110,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:33:28Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1165,7 +1165,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:33:33Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1202,7 +1202,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:33:33Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1234,7 +1234,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.grue.kommune.no/helse-omsorg/barn-unge-familie/helsestasjon-0-5-ar/",
 					"fetchedAt": "2026-11-18T13:33:33Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1274,7 +1274,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:33:33Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1313,7 +1313,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:33:33Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1372,7 +1372,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:33:38Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1409,7 +1409,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:33:38Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1449,7 +1449,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:33:38Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1489,7 +1489,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:33:38Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1544,7 +1544,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:33:43Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1581,7 +1581,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:33:43Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1621,7 +1621,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:33:43Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1662,7 +1662,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:33:43Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1719,7 +1719,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:33:49Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1756,7 +1756,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:33:49Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1789,7 +1789,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.grue.kommune.no/helse-omsorg/fysioterapi-ergoterapi/frivillige-til-sterk-stodig-treningsgrupper/",
 					"fetchedAt": "2026-11-18T13:33:49Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1830,7 +1830,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:33:49Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1865,172 +1865,6 @@
 			}
 		},
 		{
-			"unitId": "url:grue.kommune.no/helse-omsorg/kontaktinformasjon-for-ahus/helsestasjonen",
-			"sources": [
-				{
-					"kind": "page",
-					"ref": "https://www.grue.kommune.no/helse-omsorg/kontaktinformasjon-for-ahus/helsestasjonen"
-				}
-			],
-			"fields": {
-				"name": {
-					"status": "accepted",
-					"value": "Helsestasjonen",
-					"origin": "unitPage",
-					"sourceUrl": "https://www.grue.kommune.no/helse-omsorg/kontaktinformasjon-for-ahus/helsestasjonen",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"Helsestasjonen"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:33:54Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"phone": {
-					"status": "accepted",
-					"value": "62 94 20 00",
-					"role": "Sentralbord",
-					"origin": "register",
-					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/964948143",
-					"evidence": {
-						"kind": "register",
-						"register": "brreg",
-						"recordId": "964948143"
-					},
-					"fetchedAt": "2026-11-18T13:33:54Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true,
-							"reason": "register brreg (nlod)"
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "register brreg"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"email": {
-					"status": "dropped",
-					"sourceUrl": "https://www.grue.kommune.no/helse-omsorg/kontaktinformasjon-for-ahus/helsestasjonen",
-					"fetchedAt": "2026-11-18T13:33:54Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": false,
-							"onFail": "review",
-							"reason": "3 other source(s) disagree"
-						},
-						{
-							"gate": "safety",
-							"pass": false,
-							"onFail": "drop",
-							"reason": "the email may be a person's own"
-						}
-					],
-					"reason": "safety: the email may be a person's own"
-				},
-				"website": {
-					"status": "accepted",
-					"value": "https://www.grue.kommune.no/helse-omsorg/kontaktinformasjon-for-ahus/helsestasjonen",
-					"origin": "unitPage",
-					"sourceUrl": "https://www.grue.kommune.no/helse-omsorg/kontaktinformasjon-for-ahus/helsestasjonen",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"Helsestasjonen"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:33:54Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "the source page itself"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				}
-			},
-			"inclusion": {
-				"status": "review",
-				"reason": "no register unit matches the page",
-				"suggestedCategories": [
-					"familie-og-barn"
-				],
-				"providerType": "offentlig"
-			}
-		},
-		{
 			"unitId": "url:grue.kommune.no/helse-omsorg/kontaktinformasjon-for-ahus/kongsvinger-interkommunale-legevakt",
 			"sources": [
 				{
@@ -2051,7 +1885,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:34:04Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2088,7 +1922,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:34:04Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2145,7 +1979,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:34:09Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2182,7 +2016,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:34:09Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2222,7 +2056,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:34:09Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2259,7 +2093,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:34:09Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2299,7 +2133,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:34:09Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2359,7 +2193,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:34:15Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2396,7 +2230,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:34:15Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2428,7 +2262,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.grue.kommune.no/helse-omsorg/legevakt-fastleger/",
 					"fetchedAt": "2026-11-18T13:34:15Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2468,7 +2302,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:34:15Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2525,7 +2359,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:34:35Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2562,7 +2396,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:34:35Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2599,7 +2433,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:34:35Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2636,7 +2470,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:34:35Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2673,7 +2507,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:34:35Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2728,7 +2562,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:34:40Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2765,7 +2599,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:34:40Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2802,7 +2636,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:34:40Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2842,7 +2676,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:34:40Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2899,7 +2733,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:34:45Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2936,7 +2770,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:34:45Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2973,7 +2807,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:34:45Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3010,7 +2844,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:34:45Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3047,7 +2881,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:34:45Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3085,7 +2919,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:34:45Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3140,7 +2974,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:34:55Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3177,7 +3011,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:34:55Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3214,7 +3048,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:34:55Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3251,7 +3085,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:34:55Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3288,7 +3122,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:34:55Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3331,7 +3165,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:34:55Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3386,7 +3220,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:35:01Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3423,7 +3257,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:35:01Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3460,7 +3294,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:35:01Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3497,7 +3331,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:35:01Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3536,7 +3370,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:35:01Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3593,7 +3427,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:35:06Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3630,7 +3464,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:35:06Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3670,7 +3504,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:35:06Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3707,7 +3541,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:35:06Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3762,7 +3596,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:35:11Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3799,7 +3633,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:35:11Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3836,7 +3670,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:35:11Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3873,7 +3707,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:35:11Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3912,7 +3746,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:35:11Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3969,7 +3803,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:35:21Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4006,7 +3840,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:35:21Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4043,7 +3877,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:35:21Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4080,7 +3914,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:35:21Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4120,7 +3954,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:35:21Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4177,7 +4011,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:35:26Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4214,7 +4048,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:35:26Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4251,7 +4085,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:35:26Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4288,7 +4122,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:35:26Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4328,7 +4162,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:35:26Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4385,7 +4219,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:35:42Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4422,7 +4256,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:35:42Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4459,7 +4293,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:35:42Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4496,7 +4330,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:35:42Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4535,7 +4369,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:35:42Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4592,7 +4426,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:35:52Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4629,7 +4463,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:35:52Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4666,7 +4500,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:35:52Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4703,7 +4537,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:35:52Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4740,7 +4574,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:35:52Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4778,7 +4612,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:35:52Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4813,210 +4647,6 @@
 			}
 		},
 		{
-			"unitId": "url:grue.kommune.no/helse-omsorg/psykisk-helse-rus/her-kan-du-fa-hjelp-nar-livet-er-vanskelig",
-			"sources": [
-				{
-					"kind": "page",
-					"ref": "https://www.grue.kommune.no/helse-omsorg/psykisk-helse-rus/her-kan-du-fa-hjelp-nar-livet-er-vanskelig/"
-				}
-			],
-			"fields": {
-				"name": {
-					"status": "accepted",
-					"value": "Her kan du få hjelp når livet er vanskelig",
-					"origin": "unitPage",
-					"sourceUrl": "https://www.grue.kommune.no/helse-omsorg/psykisk-helse-rus/her-kan-du-fa-hjelp-nar-livet-er-vanskelig/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"Her kan du få hjelp når livet er vanskelig"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:35:57Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"phone": {
-					"status": "accepted",
-					"value": "62 94 20 00",
-					"role": "Sentralbord",
-					"origin": "register",
-					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/964948143",
-					"evidence": {
-						"kind": "register",
-						"register": "brreg",
-						"recordId": "964948143"
-					},
-					"fetchedAt": "2026-11-18T13:35:57Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true,
-							"reason": "register brreg (nlod)"
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "register brreg"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"email": {
-					"status": "dropped",
-					"sourceUrl": "https://www.grue.kommune.no/helse-omsorg/psykisk-helse-rus/her-kan-du-fa-hjelp-nar-livet-er-vanskelig/",
-					"fetchedAt": "2026-11-18T13:35:57Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": false,
-							"onFail": "drop",
-							"reason": "the email may be a person's own"
-						}
-					],
-					"reason": "safety: the email may be a person's own"
-				},
-				"website": {
-					"status": "accepted",
-					"value": "https://www.grue.kommune.no/helse-omsorg/psykisk-helse-rus/her-kan-du-fa-hjelp-nar-livet-er-vanskelig/",
-					"origin": "unitPage",
-					"sourceUrl": "https://www.grue.kommune.no/helse-omsorg/psykisk-helse-rus/her-kan-du-fa-hjelp-nar-livet-er-vanskelig/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"Her kan du få hjelp når livet er vanskelig"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:35:57Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "the source page itself"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"lowThreshold": {
-					"status": "review",
-					"value": false,
-					"origin": "unitPage",
-					"sourceUrl": "https://www.grue.kommune.no/helse-omsorg/psykisk-helse-rus/her-kan-du-fa-hjelp-nar-livet-er-vanskelig/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"[navn] er gratis, og du kan være anonym.",
-							"[navn] er gratis, og du kan være anonym."
-						]
-					},
-					"fetchedAt": "2026-11-18T13:35:57Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": false,
-							"onFail": "review",
-							"reason": "no quote on referral"
-						}
-					],
-					"reason": "safety: no quote on referral"
-				}
-			},
-			"inclusion": {
-				"status": "review",
-				"reason": "no register unit matches the page",
-				"suggestedCategories": [],
-				"providerType": "offentlig"
-			}
-		},
-		{
 			"unitId": "url:grue.kommune.no/helse-omsorg/psykisk-helse-rus/kurs-i-depresjonsmestring-kid",
 			"sources": [
 				{
@@ -5037,7 +4667,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:36:02Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5074,7 +4704,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:36:02Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5103,7 +4733,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.grue.kommune.no/helse-omsorg/psykisk-helse-rus/kurs-i-depresjonsmestring-kid/",
 					"fetchedAt": "2026-11-18T13:36:02Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5144,7 +4774,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:36:02Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5186,7 +4816,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:36:02Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5241,7 +4871,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:36:07Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5278,7 +4908,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:36:07Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5315,7 +4945,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:36:07Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5354,7 +4984,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:36:07Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5392,7 +5022,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:36:07Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5427,382 +5057,6 @@
 			}
 		},
 		{
-			"unitId": "url:grue.kommune.no/helse-omsorg/psykisk-helse-rus/trenger-du-noen-a-snakke-med",
-			"sources": [
-				{
-					"kind": "page",
-					"ref": "https://www.grue.kommune.no/helse-omsorg/psykisk-helse-rus/trenger-du-noen-a-snakke-med/"
-				}
-			],
-			"fields": {
-				"name": {
-					"status": "accepted",
-					"value": "Trenger du noen å snakke med?",
-					"origin": "unitPage",
-					"sourceUrl": "https://www.grue.kommune.no/helse-omsorg/psykisk-helse-rus/trenger-du-noen-a-snakke-med/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"Trenger du noen å snakke med?"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:36:13Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"phone": {
-					"status": "accepted",
-					"value": "62 94 20 00",
-					"role": "Sentralbord",
-					"origin": "register",
-					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/964948143",
-					"evidence": {
-						"kind": "register",
-						"register": "brreg",
-						"recordId": "964948143"
-					},
-					"fetchedAt": "2026-11-18T13:36:13Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true,
-							"reason": "register brreg (nlod)"
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "register brreg"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"email": {
-					"status": "accepted",
-					"value": "post@grue.kommune.no",
-					"origin": "unitPage",
-					"sourceUrl": "https://www.grue.kommune.no/helse-omsorg/psykisk-helse-rus/trenger-du-noen-a-snakke-med/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"[navn] du i karantene eller isolasjon og trenger hjelp til innkjøp av mat og medisiner? Grue kommune koordinerer frivillige med innbyggere som ikke har familie eller andre rundt seg. [navn] har også registrert frivillige som vil være ringevenn eller gå en tur. Kontakt Servicetorget på post@grue.kommune.no eller telefon 62942000, så prøver [navn] å matche deg med en frivillig!"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:36:13Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"website": {
-					"status": "accepted",
-					"value": "https://www.grue.kommune.no/helse-omsorg/psykisk-helse-rus/trenger-du-noen-a-snakke-med/",
-					"origin": "unitPage",
-					"sourceUrl": "https://www.grue.kommune.no/helse-omsorg/psykisk-helse-rus/trenger-du-noen-a-snakke-med/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"Trenger du noen å snakke med?"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:36:13Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "the source page itself"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"lowThreshold": {
-					"status": "review",
-					"value": false,
-					"origin": "unitPage",
-					"sourceUrl": "https://www.grue.kommune.no/helse-omsorg/psykisk-helse-rus/trenger-du-noen-a-snakke-med/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"[navn] nødtelefon og chat for barn og unge."
-						]
-					},
-					"fetchedAt": "2026-11-18T13:36:13Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": false,
-							"onFail": "review",
-							"reason": "no quote on referral"
-						}
-					],
-					"reason": "safety: no quote on referral"
-				}
-			},
-			"inclusion": {
-				"status": "review",
-				"reason": "no register unit matches the page",
-				"suggestedCategories": [],
-				"providerType": "offentlig"
-			}
-		},
-		{
-			"unitId": "url:grue.kommune.no/helse-omsorg/vil-du-vare-frivillig-pa-gjennomfore-brukerundersokelser",
-			"sources": [
-				{
-					"kind": "page",
-					"ref": "https://www.grue.kommune.no/helse-omsorg/vil-du-vare-frivillig-pa-gjennomfore-brukerundersokelser/"
-				}
-			],
-			"fields": {
-				"name": {
-					"status": "accepted",
-					"value": "Vil du være frivillig på gjennomføring av brukerundersøkelser?",
-					"origin": "unitPage",
-					"sourceUrl": "https://www.grue.kommune.no/helse-omsorg/vil-du-vare-frivillig-pa-gjennomfore-brukerundersokelser/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"Vil du være frivillig på gjennomføring av brukerundersøkelser?"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:36:18Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"phone": {
-					"status": "accepted",
-					"value": "62 94 20 00",
-					"role": "Sentralbord",
-					"origin": "register",
-					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/964948143",
-					"evidence": {
-						"kind": "register",
-						"register": "brreg",
-						"recordId": "964948143"
-					},
-					"fetchedAt": "2026-11-18T13:36:18Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true,
-							"reason": "register brreg (nlod)"
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "register brreg"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"email": {
-					"status": "accepted",
-					"value": "post@grue.kommune.no",
-					"origin": "unitPage",
-					"sourceUrl": "https://www.grue.kommune.no/helse-omsorg/vil-du-vare-frivillig-pa-gjennomfore-brukerundersokelser/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"[navn] du har anledning til å bistå fyll inn opplysningene under og send til Grue kommune, [navn] 2, 2260 [navn] eller post@grue.kommune.no."
-						]
-					},
-					"fetchedAt": "2026-11-18T13:36:18Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"website": {
-					"status": "accepted",
-					"value": "https://www.grue.kommune.no/helse-omsorg/vil-du-vare-frivillig-pa-gjennomfore-brukerundersokelser/",
-					"origin": "unitPage",
-					"sourceUrl": "https://www.grue.kommune.no/helse-omsorg/vil-du-vare-frivillig-pa-gjennomfore-brukerundersokelser/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"Vil du være frivillig på gjennomføring av brukerundersøkelser?"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:36:18Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "the source page itself"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				}
-			},
-			"inclusion": {
-				"status": "review",
-				"reason": "no register unit matches the page",
-				"suggestedCategories": [],
-				"providerType": "offentlig"
-			}
-		},
-		{
 			"unitId": "url:grue.kommune.no/kultur-informasjon/tur-friluftsliv/frivillige-lag-foreninger",
 			"sources": [
 				{
@@ -5823,7 +5077,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:36:33Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5860,7 +5114,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:36:33Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5897,7 +5151,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:36:33Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5934,7 +5188,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:36:33Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5971,7 +5225,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:36:33Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -6026,7 +5280,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:37:36Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -6064,7 +5318,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:37:36Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -6102,7 +5356,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:37:36Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -6142,7 +5396,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:37:36Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -6175,207 +5429,6 @@
 				"suggestedCategories": [
 					"familie-og-barn"
 				],
-				"providerType": "offentlig"
-			}
-		},
-		{
-			"unitId": "url:grue.kommune.no/politikk-organisasjon/organisasjon/beredskap/informasjon-om-ukraina-flyktningesituasjonen",
-			"sources": [
-				{
-					"kind": "page",
-					"ref": "https://www.grue.kommune.no/politikk-organisasjon/organisasjon/beredskap/informasjon-om-ukraina-flyktningesituasjonen/"
-				}
-			],
-			"fields": {
-				"name": {
-					"status": "accepted",
-					"value": "Informasjon om Ukraina og flyktningesituasjonen",
-					"origin": "unitPage",
-					"sourceUrl": "https://www.grue.kommune.no/politikk-organisasjon/organisasjon/beredskap/informasjon-om-ukraina-flyktningesituasjonen/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"Informasjon om Ukraina og flyktningesituasjonen"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:37:47Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"phone": {
-					"status": "accepted",
-					"value": "62 94 20 00",
-					"role": "Sentralbord",
-					"origin": "register",
-					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/964948143",
-					"evidence": {
-						"kind": "register",
-						"register": "brreg",
-						"recordId": "964948143"
-					},
-					"fetchedAt": "2026-11-18T13:37:47Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true,
-							"reason": "register brreg (nlod)"
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "register brreg"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"email": {
-					"status": "dropped",
-					"sourceUrl": "https://www.grue.kommune.no/politikk-organisasjon/organisasjon/beredskap/informasjon-om-ukraina-flyktningesituasjonen/",
-					"fetchedAt": "2026-11-18T13:37:47Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": false,
-							"onFail": "drop",
-							"reason": "the email may be a person's own"
-						}
-					],
-					"reason": "safety: the email may be a person's own"
-				},
-				"website": {
-					"status": "accepted",
-					"value": "https://www.grue.kommune.no/politikk-organisasjon/organisasjon/beredskap/informasjon-om-ukraina-flyktningesituasjonen/",
-					"origin": "unitPage",
-					"sourceUrl": "https://www.grue.kommune.no/politikk-organisasjon/organisasjon/beredskap/informasjon-om-ukraina-flyktningesituasjonen/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"Informasjon om Ukraina og flyktningesituasjonen"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:37:47Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "the source page itself"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"lowThreshold": {
-					"status": "accepted",
-					"value": false,
-					"origin": "unitPage",
-					"sourceUrl": "https://www.grue.kommune.no/politikk-organisasjon/organisasjon/beredskap/informasjon-om-ukraina-flyktningesituasjonen/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"[navn] du får individuelt vedtak om opphold fra [navn] vil du kunne inngå avtale om selvbosetting i kommunen."
-						]
-					},
-					"fetchedAt": "2026-11-18T13:37:47Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true,
-							"reason": "needs a vedtak or a referral"
-						}
-					]
-				}
-			},
-			"inclusion": {
-				"status": "review",
-				"reason": "no register unit matches the page",
-				"suggestedCategories": [],
 				"providerType": "offentlig"
 			}
 		}

@@ -6,7 +6,7 @@
 		"national": "sha256:8328a4ca56a8a533da225bc68924404f2dc116bd04c23c4e03b1e78b980f042b",
 		"curated": "sha256:936a08fcd32f549f245c28ab7cb9051823444b1443c6a972cb2b2831efaac505",
 		"nklm": "2026-01-01",
-		"rules": 29
+		"rules": 30
 	},
 	"units": [
 		{
@@ -34,7 +34,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:36:32Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -97,7 +97,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:18:51Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -135,7 +135,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:18:51Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -172,7 +172,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:18:51Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -209,7 +209,7 @@
 						"recordId": "0429"
 					},
 					"fetchedAt": "2026-11-18T13:18:51Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -250,7 +250,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:18:51Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -288,7 +288,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:18:51Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -343,7 +343,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:36:46Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -380,7 +380,7 @@
 						"recordId": "940152496"
 					},
 					"fetchedAt": "2026-11-18T13:36:46Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -419,7 +419,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:36:46Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -476,7 +476,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:36:52Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -513,7 +513,7 @@
 						"recordId": "940152496"
 					},
 					"fetchedAt": "2026-11-18T13:36:52Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -552,7 +552,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:36:52Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -596,7 +596,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:36:52Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -635,169 +635,6 @@
 			}
 		},
 		{
-			"unitId": "url:amot.kommune.no/tjenester/helse-og-velferd/barn-og-familie/barnevern/send-en-bekymringsmelding",
-			"sources": [
-				{
-					"kind": "page",
-					"ref": "https://www.amot.kommune.no/tjenester/helse-og-velferd/barn-og-familie/barnevern/send-en-bekymringsmelding/"
-				}
-			],
-			"fields": {
-				"name": {
-					"status": "accepted",
-					"value": "Send en bekymringsmelding",
-					"origin": "unitPage",
-					"sourceUrl": "https://www.amot.kommune.no/tjenester/helse-og-velferd/barn-og-familie/barnevern/send-en-bekymringsmelding/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"Send en bekymringsmelding"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:36:57Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"phone": {
-					"status": "accepted",
-					"value": "62 43 40 00",
-					"role": "Sentralbord",
-					"origin": "register",
-					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/940152496",
-					"evidence": {
-						"kind": "register",
-						"register": "brreg",
-						"recordId": "940152496"
-					},
-					"fetchedAt": "2026-11-18T13:36:57Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true,
-							"reason": "register brreg (nlod)"
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "register brreg"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"email": {
-					"status": "dropped",
-					"sourceUrl": "https://www.amot.kommune.no/tjenester/helse-og-velferd/barn-og-familie/barnevern/send-en-bekymringsmelding/",
-					"fetchedAt": "2026-11-18T13:36:57Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": false,
-							"onFail": "drop",
-							"reason": "the email may be a person's own"
-						}
-					],
-					"reason": "safety: the email may be a person's own"
-				},
-				"website": {
-					"status": "accepted",
-					"value": "https://www.amot.kommune.no/tjenester/helse-og-velferd/barn-og-familie/barnevern/send-en-bekymringsmelding/",
-					"origin": "unitPage",
-					"sourceUrl": "https://www.amot.kommune.no/tjenester/helse-og-velferd/barn-og-familie/barnevern/send-en-bekymringsmelding/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"Send en bekymringsmelding"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:36:57Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "the source page itself"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				}
-			},
-			"inclusion": {
-				"status": "review",
-				"reason": "no register unit matches the page",
-				"suggestedCategories": [],
-				"providerType": "offentlig"
-			}
-		},
-		{
 			"unitId": "url:amot.kommune.no/tjenester/helse-og-velferd/lege/legevakt",
 			"sources": [
 				{
@@ -818,7 +655,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:38:56Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -855,7 +692,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:38:56Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -885,7 +722,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.amot.kommune.no/tjenester/helse-og-velferd/lege/legevakt/",
 					"fetchedAt": "2026-11-18T13:38:56Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -942,7 +779,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:39:16Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -979,7 +816,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:39:16Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1019,7 +856,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:39:16Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1079,7 +916,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:40:24Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1116,7 +953,7 @@
 						"recordId": "940152496"
 					},
 					"fetchedAt": "2026-11-18T13:40:24Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1155,7 +992,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:40:24Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1185,7 +1022,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.amot.kommune.no/tjenester/kultur-idrett-og-fritid/frivilligsentralen/byttesentralen/",
 					"fetchedAt": "2026-11-18T13:40:24Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1225,7 +1062,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:40:24Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",

@@ -6,7 +6,7 @@
 		"national": "sha256:8328a4ca56a8a533da225bc68924404f2dc116bd04c23c4e03b1e78b980f042b",
 		"curated": "sha256:66f5128de81b91e73f340178dd5edc126467e63adcf9b122e8688bbd0b306508",
 		"nklm": "2026-01-01",
-		"rules": 29
+		"rules": 30
 	},
 	"units": [
 		{
@@ -34,7 +34,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:21:27Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -92,7 +92,7 @@
 						"recordId": "921411529"
 					},
 					"fetchedAt": "2026-11-18T13:43:51Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -134,7 +134,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:43:51Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -169,667 +169,6 @@
 			}
 		},
 		{
-			"unitId": "url:sor-fron.kommune.no/tjenester/barnehage-skole-og-oppvekst/flyktningetjenesten",
-			"sources": [
-				{
-					"kind": "page",
-					"ref": "https://www.sor-fron.kommune.no/tjenester/barnehage-skole-og-oppvekst/flyktningetjenesten/"
-				}
-			],
-			"fields": {
-				"name": {
-					"status": "accepted",
-					"value": "Midt-Gudbrandsdal Flyktningetjeneste",
-					"origin": "unitPage",
-					"sourceUrl": "https://www.sor-fron.kommune.no/tjenester/barnehage-skole-og-oppvekst/flyktningetjenesten/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"Midt-Gudbrandsdal Flyktningetjeneste"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:44:01Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"phone": {
-					"status": "accepted",
-					"value": "61 29 93 30",
-					"role": "Sentralbord",
-					"origin": "register",
-					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/941827195",
-					"evidence": {
-						"kind": "register",
-						"register": "brreg",
-						"recordId": "941827195"
-					},
-					"fetchedAt": "2026-11-18T13:44:01Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true,
-							"reason": "register brreg (nlod)"
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "register brreg"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"email": {
-					"status": "dropped",
-					"sourceUrl": "https://www.sor-fron.kommune.no/tjenester/barnehage-skole-og-oppvekst/flyktningetjenesten/",
-					"fetchedAt": "2026-11-18T13:44:01Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": false,
-							"onFail": "review",
-							"reason": "5 other source(s) disagree"
-						},
-						{
-							"gate": "safety",
-							"pass": false,
-							"onFail": "drop",
-							"reason": "the email may be a person's own"
-						}
-					],
-					"reason": "safety: the email may be a person's own"
-				},
-				"website": {
-					"status": "accepted",
-					"value": "https://www.sor-fron.kommune.no/tjenester/barnehage-skole-og-oppvekst/flyktningetjenesten/",
-					"origin": "unitPage",
-					"sourceUrl": "https://www.sor-fron.kommune.no/tjenester/barnehage-skole-og-oppvekst/flyktningetjenesten/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"Midt-Gudbrandsdal Flyktningetjeneste"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:44:01Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "the source page itself"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				}
-			},
-			"inclusion": {
-				"status": "review",
-				"reason": "no register unit matches the page",
-				"suggestedCategories": [],
-				"providerType": "offentlig"
-			}
-		},
-		{
-			"unitId": "url:sor-fron.kommune.no/tjenester/barnehage-skole-og-oppvekst/helsestasjonen/familieteam",
-			"sources": [
-				{
-					"kind": "page",
-					"ref": "https://www.sor-fron.kommune.no/tjenester/barnehage-skole-og-oppvekst/helsestasjonen/familieteam/"
-				}
-			],
-			"fields": {
-				"name": {
-					"status": "accepted",
-					"value": "Familieteam",
-					"origin": "unitPage",
-					"sourceUrl": "https://www.sor-fron.kommune.no/tjenester/barnehage-skole-og-oppvekst/helsestasjonen/familieteam/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"Familieteam"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:44:32Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"phone": {
-					"status": "accepted",
-					"value": "61 29 93 30",
-					"role": "Sentralbord",
-					"origin": "register",
-					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/941827195",
-					"evidence": {
-						"kind": "register",
-						"register": "brreg",
-						"recordId": "941827195"
-					},
-					"fetchedAt": "2026-11-18T13:44:32Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true,
-							"reason": "register brreg (nlod)"
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "register brreg"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"email": {
-					"status": "dropped",
-					"sourceUrl": "https://www.sor-fron.kommune.no/tjenester/barnehage-skole-og-oppvekst/helsestasjonen/familieteam/",
-					"fetchedAt": "2026-11-18T13:44:32Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": false,
-							"onFail": "drop",
-							"reason": "the email may be a person's own"
-						}
-					],
-					"reason": "safety: the email may be a person's own"
-				},
-				"website": {
-					"status": "accepted",
-					"value": "https://www.sor-fron.kommune.no/tjenester/barnehage-skole-og-oppvekst/helsestasjonen/familieteam/",
-					"origin": "unitPage",
-					"sourceUrl": "https://www.sor-fron.kommune.no/tjenester/barnehage-skole-og-oppvekst/helsestasjonen/familieteam/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"Familieteam"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:44:32Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "the source page itself"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				}
-			},
-			"inclusion": {
-				"status": "review",
-				"reason": "no register unit matches the page",
-				"suggestedCategories": [],
-				"providerType": "offentlig"
-			}
-		},
-		{
-			"unitId": "url:sor-fron.kommune.no/tjenester/barnehage-skole-og-oppvekst/helsestasjonen/kontaktinformasjon-helsestasjon-og-skolehelsetjenesten",
-			"sources": [
-				{
-					"kind": "page",
-					"ref": "https://www.sor-fron.kommune.no/tjenester/barnehage-skole-og-oppvekst/helsestasjonen/kontaktinformasjon-helsestasjon-og-skolehelsetjenesten/"
-				}
-			],
-			"fields": {
-				"name": {
-					"status": "accepted",
-					"value": "Kontaktinformasjon helsestasjonen og skolehelsetjenesten",
-					"origin": "unitPage",
-					"sourceUrl": "https://www.sor-fron.kommune.no/tjenester/barnehage-skole-og-oppvekst/helsestasjonen/kontaktinformasjon-helsestasjon-og-skolehelsetjenesten/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"Kontaktinformasjon helsestasjonen og skolehelsetjenesten"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:45:04Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"phone": {
-					"status": "accepted",
-					"value": "61 29 93 30",
-					"role": "Sentralbord",
-					"origin": "register",
-					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/941827195",
-					"evidence": {
-						"kind": "register",
-						"register": "brreg",
-						"recordId": "941827195"
-					},
-					"fetchedAt": "2026-11-18T13:45:04Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true,
-							"reason": "register brreg (nlod)"
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "register brreg"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"email": {
-					"status": "dropped",
-					"sourceUrl": "https://www.sor-fron.kommune.no/tjenester/barnehage-skole-og-oppvekst/helsestasjonen/kontaktinformasjon-helsestasjon-og-skolehelsetjenesten/",
-					"fetchedAt": "2026-11-18T13:45:04Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": false,
-							"onFail": "review",
-							"reason": "7 other source(s) disagree"
-						},
-						{
-							"gate": "safety",
-							"pass": false,
-							"onFail": "drop",
-							"reason": "the email may be a person's own"
-						}
-					],
-					"reason": "safety: the email may be a person's own"
-				},
-				"website": {
-					"status": "accepted",
-					"value": "https://www.sor-fron.kommune.no/tjenester/barnehage-skole-og-oppvekst/helsestasjonen/kontaktinformasjon-helsestasjon-og-skolehelsetjenesten/",
-					"origin": "unitPage",
-					"sourceUrl": "https://www.sor-fron.kommune.no/tjenester/barnehage-skole-og-oppvekst/helsestasjonen/kontaktinformasjon-helsestasjon-og-skolehelsetjenesten/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"Kontaktinformasjon helsestasjonen og skolehelsetjenesten"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:45:04Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "the source page itself"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				}
-			},
-			"inclusion": {
-				"status": "review",
-				"reason": "no register unit matches the page",
-				"suggestedCategories": [
-					"familie-og-barn"
-				],
-				"providerType": "offentlig"
-			}
-		},
-		{
-			"unitId": "url:sor-fron.kommune.no/tjenester/bolig-eiendom-naring-kart-og-planarbeid/bolig-og-eiendom/tilskudd-til-boligbygging",
-			"sources": [
-				{
-					"kind": "page",
-					"ref": "https://www.sor-fron.kommune.no/tjenester/bolig-eiendom-naring-kart-og-planarbeid/bolig-og-eiendom/tilskudd-til-boligbygging/"
-				}
-			],
-			"fields": {
-				"name": {
-					"status": "accepted",
-					"value": "Søk tilskudd til boligbygging",
-					"origin": "unitPage",
-					"sourceUrl": "https://www.sor-fron.kommune.no/tjenester/bolig-eiendom-naring-kart-og-planarbeid/bolig-og-eiendom/tilskudd-til-boligbygging/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"Søk tilskudd til boligbygging"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:45:56Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"phone": {
-					"status": "accepted",
-					"value": "61 29 93 30",
-					"role": "Sentralbord",
-					"origin": "register",
-					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/941827195",
-					"evidence": {
-						"kind": "register",
-						"register": "brreg",
-						"recordId": "941827195"
-					},
-					"fetchedAt": "2026-11-18T13:45:56Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true,
-							"reason": "register brreg (nlod)"
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "register brreg"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"email": {
-					"status": "accepted",
-					"value": "postmottak@sor-fron.kommune.no",
-					"origin": "unitPage",
-					"sourceUrl": "https://www.sor-fron.kommune.no/tjenester/bolig-eiendom-naring-kart-og-planarbeid/bolig-og-eiendom/tilskudd-til-boligbygging/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"E-post: postmottak@sor-fron.kommune.no"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:45:56Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"website": {
-					"status": "accepted",
-					"value": "https://www.sor-fron.kommune.no/tjenester/bolig-eiendom-naring-kart-og-planarbeid/bolig-og-eiendom/tilskudd-til-boligbygging/",
-					"origin": "unitPage",
-					"sourceUrl": "https://www.sor-fron.kommune.no/tjenester/bolig-eiendom-naring-kart-og-planarbeid/bolig-og-eiendom/tilskudd-til-boligbygging/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"[navn] tilskudd til boligbygging"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:45:56Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "the source page itself"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				}
-			},
-			"inclusion": {
-				"status": "review",
-				"reason": "no register unit matches the page",
-				"suggestedCategories": [],
-				"providerType": "offentlig"
-			}
-		},
-		{
 			"unitId": "url:sor-fron.kommune.no/tjenester/bolig-eiendom-naring-kart-og-planarbeid/bolig-og-eiendom/tomter-til-salgs-i-sor-fron",
 			"sources": [
 				{
@@ -850,7 +189,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:46:01Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -887,7 +226,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:46:01Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -927,7 +266,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:46:01Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -959,7 +298,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.sor-fron.kommune.no/tjenester/bolig-eiendom-naring-kart-og-planarbeid/bolig-og-eiendom/tomter-til-salgs-i-sor-fron/",
 					"fetchedAt": "2026-11-18T13:46:01Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -999,175 +338,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:46:01Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "the source page itself"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				}
-			},
-			"inclusion": {
-				"status": "review",
-				"reason": "no register unit matches the page",
-				"suggestedCategories": [],
-				"providerType": "offentlig"
-			}
-		},
-		{
-			"unitId": "url:sor-fron.kommune.no/tjenester/bolig-eiendom-naring-kart-og-planarbeid/naring/kommunalt-naringsfond",
-			"sources": [
-				{
-					"kind": "page",
-					"ref": "https://www.sor-fron.kommune.no/tjenester/bolig-eiendom-naring-kart-og-planarbeid/naring/kommunalt-naringsfond/"
-				}
-			],
-			"fields": {
-				"name": {
-					"status": "accepted",
-					"value": "Kommunalt næringsfond",
-					"origin": "unitPage",
-					"sourceUrl": "https://www.sor-fron.kommune.no/tjenester/bolig-eiendom-naring-kart-og-planarbeid/naring/kommunalt-naringsfond/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"Kommunalt næringsfond"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:47:29Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"phone": {
-					"status": "accepted",
-					"value": "61 29 93 30",
-					"role": "Sentralbord",
-					"origin": "register",
-					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/941827195",
-					"evidence": {
-						"kind": "register",
-						"register": "brreg",
-						"recordId": "941827195"
-					},
-					"fetchedAt": "2026-11-18T13:47:29Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true,
-							"reason": "register brreg (nlod)"
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "register brreg"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"email": {
-					"status": "accepted",
-					"value": "postmottak@sor-fron.kommune.no",
-					"origin": "unitPage",
-					"sourceUrl": "https://www.sor-fron.kommune.no/tjenester/bolig-eiendom-naring-kart-og-planarbeid/naring/kommunalt-naringsfond/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"[navn] om støtte fra næringsfondet sendes til postmottak@sor-fron.kommune.no."
-						]
-					},
-					"fetchedAt": "2026-11-18T13:47:29Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"website": {
-					"status": "accepted",
-					"value": "https://www.sor-fron.kommune.no/tjenester/bolig-eiendom-naring-kart-og-planarbeid/naring/kommunalt-naringsfond/",
-					"origin": "unitPage",
-					"sourceUrl": "https://www.sor-fron.kommune.no/tjenester/bolig-eiendom-naring-kart-og-planarbeid/naring/kommunalt-naringsfond/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"Kommunalt næringsfond"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:47:29Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1222,7 +393,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:49:07Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1259,7 +430,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:49:07Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1291,7 +462,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.sor-fron.kommune.no/tjenester/helse-og-omsorg/helsetjenester/fysioterapi-og-ergoterapitjenesten/frisklivssentralen/",
 					"fetchedAt": "2026-11-18T13:49:07Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1331,7 +502,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:49:07Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1371,7 +542,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:49:07Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1426,7 +597,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:49:12Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1463,7 +634,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:49:12Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1500,170 +671,6 @@
 			}
 		},
 		{
-			"unitId": "url:sor-fron.kommune.no/tjenester/helse-og-omsorg/psykisk-helse/kontaktinformasjon-psykisk-helse",
-			"sources": [
-				{
-					"kind": "page",
-					"ref": "https://www.sor-fron.kommune.no/tjenester/helse-og-omsorg/psykisk-helse/kontaktinformasjon-psykisk-helse/"
-				}
-			],
-			"fields": {
-				"name": {
-					"status": "accepted",
-					"value": "Kontaktinformasjon psykisk helse",
-					"origin": "unitPage",
-					"sourceUrl": "https://www.sor-fron.kommune.no/tjenester/helse-og-omsorg/psykisk-helse/kontaktinformasjon-psykisk-helse/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"Kontaktinformasjon psykisk helse"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:49:33Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"phone": {
-					"status": "accepted",
-					"value": "61 29 93 30",
-					"role": "Sentralbord",
-					"origin": "register",
-					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/941827195",
-					"evidence": {
-						"kind": "register",
-						"register": "brreg",
-						"recordId": "941827195"
-					},
-					"fetchedAt": "2026-11-18T13:49:33Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true,
-							"reason": "register brreg (nlod)"
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "register brreg"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"email": {
-					"status": "dropped",
-					"sourceUrl": "https://www.sor-fron.kommune.no/tjenester/helse-og-omsorg/psykisk-helse/kontaktinformasjon-psykisk-helse/",
-					"fetchedAt": "2026-11-18T13:49:33Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": false,
-							"onFail": "review",
-							"reason": "2 other source(s) disagree"
-						},
-						{
-							"gate": "safety",
-							"pass": false,
-							"onFail": "drop",
-							"reason": "the email may be a person's own"
-						}
-					],
-					"reason": "safety: the email may be a person's own"
-				},
-				"website": {
-					"status": "accepted",
-					"value": "https://www.sor-fron.kommune.no/tjenester/helse-og-omsorg/psykisk-helse/kontaktinformasjon-psykisk-helse/",
-					"origin": "unitPage",
-					"sourceUrl": "https://www.sor-fron.kommune.no/tjenester/helse-og-omsorg/psykisk-helse/kontaktinformasjon-psykisk-helse/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"Kontaktinformasjon psykisk helse"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:49:33Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "the source page itself"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				}
-			},
-			"inclusion": {
-				"status": "review",
-				"reason": "no register unit matches the page",
-				"suggestedCategories": [],
-				"providerType": "offentlig"
-			}
-		},
-		{
 			"unitId": "url:sor-fron.kommune.no/tjenester/helse-og-omsorg/psykisk-helse/pakkeforlop-for-psykisk-helse-og-rus",
 			"sources": [
 				{
@@ -1684,7 +691,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:49:49Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1721,7 +728,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:49:49Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1761,333 +768,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:49:49Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "the source page itself"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				}
-			},
-			"inclusion": {
-				"status": "review",
-				"reason": "no register unit matches the page",
-				"suggestedCategories": [],
-				"providerType": "offentlig"
-			}
-		},
-		{
-			"unitId": "url:sor-fron.kommune.no/tjenester/kultur-natur-og-fritid/frivilligsentral",
-			"sources": [
-				{
-					"kind": "page",
-					"ref": "https://www.sor-fron.kommune.no/tjenester/kultur-natur-og-fritid/frivilligsentral/"
-				}
-			],
-			"fields": {
-				"name": {
-					"status": "accepted",
-					"value": "Frivilligsentral",
-					"origin": "unitPage",
-					"sourceUrl": "https://www.sor-fron.kommune.no/tjenester/kultur-natur-og-fritid/frivilligsentral/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"Frivilligsentral"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:50:09Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"phone": {
-					"status": "accepted",
-					"value": "61 29 93 30",
-					"role": "Sentralbord",
-					"origin": "register",
-					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/941827195",
-					"evidence": {
-						"kind": "register",
-						"register": "brreg",
-						"recordId": "941827195"
-					},
-					"fetchedAt": "2026-11-18T13:50:09Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true,
-							"reason": "register brreg (nlod)"
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "register brreg"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"email": {
-					"status": "dropped",
-					"sourceUrl": "https://www.sor-fron.kommune.no/tjenester/kultur-natur-og-fritid/frivilligsentral/",
-					"fetchedAt": "2026-11-18T13:50:09Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": false,
-							"onFail": "drop",
-							"reason": "the email may be a person's own"
-						}
-					],
-					"reason": "safety: the email may be a person's own"
-				},
-				"website": {
-					"status": "accepted",
-					"value": "https://www.sor-fron.kommune.no/tjenester/kultur-natur-og-fritid/frivilligsentral/",
-					"origin": "unitPage",
-					"sourceUrl": "https://www.sor-fron.kommune.no/tjenester/kultur-natur-og-fritid/frivilligsentral/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"Frivilligsentral"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:50:09Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "the source page itself"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				}
-			},
-			"inclusion": {
-				"status": "review",
-				"reason": "no register unit matches the page",
-				"suggestedCategories": [],
-				"providerType": "offentlig"
-			}
-		},
-		{
-			"unitId": "url:sor-fron.kommune.no/tjenester/kultur-natur-og-fritid/sok-tilskot/fritidsstipend",
-			"sources": [
-				{
-					"kind": "page",
-					"ref": "https://www.sor-fron.kommune.no/tjenester/kultur-natur-og-fritid/sok-tilskot/fritidsstipend/"
-				}
-			],
-			"fields": {
-				"name": {
-					"status": "accepted",
-					"value": "Fritidsstipend for barn og unge i Sør-Fron",
-					"origin": "unitPage",
-					"sourceUrl": "https://www.sor-fron.kommune.no/tjenester/kultur-natur-og-fritid/sok-tilskot/fritidsstipend/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"Fritidsstipend for barn og unge i Sør-Fron"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:50:25Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"phone": {
-					"status": "accepted",
-					"value": "61 29 93 30",
-					"role": "Sentralbord",
-					"origin": "register",
-					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/941827195",
-					"evidence": {
-						"kind": "register",
-						"register": "brreg",
-						"recordId": "941827195"
-					},
-					"fetchedAt": "2026-11-18T13:50:25Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true,
-							"reason": "register brreg (nlod)"
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "register brreg"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"email": {
-					"status": "dropped",
-					"sourceUrl": "https://www.sor-fron.kommune.no/tjenester/kultur-natur-og-fritid/sok-tilskot/fritidsstipend/",
-					"fetchedAt": "2026-11-18T13:50:25Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": false,
-							"onFail": "drop",
-							"reason": "the email may be a person's own"
-						}
-					],
-					"reason": "safety: the email may be a person's own"
-				},
-				"website": {
-					"status": "accepted",
-					"value": "https://www.sor-fron.kommune.no/tjenester/kultur-natur-og-fritid/sok-tilskot/fritidsstipend/",
-					"origin": "unitPage",
-					"sourceUrl": "https://www.sor-fron.kommune.no/tjenester/kultur-natur-og-fritid/sok-tilskot/fritidsstipend/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"Fritidsstipend for barn og unge i Sør-Fron"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:50:25Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2142,7 +823,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:46:11Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2179,7 +860,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:46:11Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2216,7 +897,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:46:11Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2253,7 +934,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:46:11Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2291,7 +972,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:46:11Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2346,7 +1027,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:51:01Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2383,7 +1064,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:51:01Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2421,7 +1102,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:51:01Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2460,7 +1141,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:51:01Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2515,7 +1196,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:51:06Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2552,7 +1233,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:51:06Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2590,7 +1271,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:51:06Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2629,7 +1310,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:51:06Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2684,7 +1365,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:51:11Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2721,7 +1402,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:51:11Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2759,7 +1440,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:51:11Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2798,7 +1479,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:51:11Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2857,7 +1538,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:51:27Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2895,7 +1576,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:51:27Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2934,7 +1615,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:51:27Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2993,7 +1674,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:51:32Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3030,7 +1711,7 @@
 						"recordId": "941827195"
 					},
 					"fetchedAt": "2026-11-18T13:51:32Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3069,7 +1750,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:51:32Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3102,373 +1783,6 @@
 				"suggestedCategories": [
 					"okonomi"
 				],
-				"providerType": "offentlig"
-			}
-		},
-		{
-			"unitId": "url:sor-fron.kommune.no/tjenester/sosiale-tjenester-og-stotteordninger/tilrettelagt-arbeids-og-aktivitetstilbud",
-			"sources": [
-				{
-					"kind": "page",
-					"ref": "https://www.sor-fron.kommune.no/tjenester/sosiale-tjenester-og-stotteordninger/tilrettelagt-arbeids-og-aktivitetstilbud/"
-				}
-			],
-			"fields": {
-				"name": {
-					"status": "accepted",
-					"value": "Tilrettelagte tjenester - arbeid",
-					"origin": "unitPage",
-					"sourceUrl": "https://www.sor-fron.kommune.no/tjenester/sosiale-tjenester-og-stotteordninger/tilrettelagt-arbeids-og-aktivitetstilbud/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"Tilrettelagte tjenester - arbeid"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:52:19Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"phone": {
-					"status": "accepted",
-					"value": "61 29 93 30",
-					"role": "Sentralbord",
-					"origin": "register",
-					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/941827195",
-					"evidence": {
-						"kind": "register",
-						"register": "brreg",
-						"recordId": "941827195"
-					},
-					"fetchedAt": "2026-11-18T13:52:19Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true,
-							"reason": "register brreg (nlod)"
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "register brreg"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"email": {
-					"status": "dropped",
-					"sourceUrl": "https://www.sor-fron.kommune.no/tjenester/sosiale-tjenester-og-stotteordninger/tilrettelagt-arbeids-og-aktivitetstilbud/",
-					"fetchedAt": "2026-11-18T13:52:19Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": false,
-							"onFail": "review",
-							"reason": "1 other source(s) disagree"
-						},
-						{
-							"gate": "safety",
-							"pass": false,
-							"onFail": "drop",
-							"reason": "the email may be a person's own"
-						}
-					],
-					"reason": "safety: the email may be a person's own"
-				},
-				"website": {
-					"status": "accepted",
-					"value": "https://www.sor-fron.kommune.no/tjenester/sosiale-tjenester-og-stotteordninger/tilrettelagt-arbeids-og-aktivitetstilbud/",
-					"origin": "unitPage",
-					"sourceUrl": "https://www.sor-fron.kommune.no/tjenester/sosiale-tjenester-og-stotteordninger/tilrettelagt-arbeids-og-aktivitetstilbud/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"[navn] tjenester - arbeid"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:52:19Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "the source page itself"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"lowThreshold": {
-					"status": "review",
-					"value": false,
-					"origin": "unitPage",
-					"sourceUrl": "https://www.sor-fron.kommune.no/tjenester/sosiale-tjenester-og-stotteordninger/tilrettelagt-arbeids-og-aktivitetstilbud/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"[navn] er gratis."
-						]
-					},
-					"fetchedAt": "2026-11-18T13:52:19Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": false,
-							"onFail": "review",
-							"reason": "no quote on referral"
-						}
-					],
-					"reason": "safety: no quote on referral"
-				}
-			},
-			"inclusion": {
-				"status": "review",
-				"reason": "no register unit matches the page",
-				"suggestedCategories": [],
-				"providerType": "offentlig"
-			}
-		},
-		{
-			"unitId": "url:sor-fron.kommune.no/tjenester/sosiale-tjenester-og-stotteordninger/veteranarbeid",
-			"sources": [
-				{
-					"kind": "page",
-					"ref": "https://www.sor-fron.kommune.no/tjenester/sosiale-tjenester-og-stotteordninger/veteranarbeid/"
-				}
-			],
-			"fields": {
-				"name": {
-					"status": "accepted",
-					"value": "Veteranarbeid",
-					"origin": "unitPage",
-					"sourceUrl": "https://www.sor-fron.kommune.no/tjenester/sosiale-tjenester-og-stotteordninger/veteranarbeid/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"Veteranarbeid"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:52:30Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"phone": {
-					"status": "accepted",
-					"value": "61 29 93 30",
-					"role": "Sentralbord",
-					"origin": "register",
-					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/941827195",
-					"evidence": {
-						"kind": "register",
-						"register": "brreg",
-						"recordId": "941827195"
-					},
-					"fetchedAt": "2026-11-18T13:52:30Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true,
-							"reason": "register brreg (nlod)"
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "register brreg"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"email": {
-					"status": "dropped",
-					"sourceUrl": "https://www.sor-fron.kommune.no/tjenester/sosiale-tjenester-og-stotteordninger/veteranarbeid/",
-					"fetchedAt": "2026-11-18T13:52:30Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": false,
-							"onFail": "drop",
-							"reason": "the email may be a person's own"
-						}
-					],
-					"reason": "safety: the email may be a person's own"
-				},
-				"website": {
-					"status": "accepted",
-					"value": "https://www.sor-fron.kommune.no/tjenester/sosiale-tjenester-og-stotteordninger/veteranarbeid/",
-					"origin": "unitPage",
-					"sourceUrl": "https://www.sor-fron.kommune.no/tjenester/sosiale-tjenester-og-stotteordninger/veteranarbeid/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"Veteranarbeid"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:52:30Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "the source page itself"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				}
-			},
-			"inclusion": {
-				"status": "review",
-				"reason": "no register unit matches the page",
-				"suggestedCategories": [],
 				"providerType": "offentlig"
 			}
 		}

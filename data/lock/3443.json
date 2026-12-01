@@ -6,7 +6,7 @@
 		"national": "sha256:8328a4ca56a8a533da225bc68924404f2dc116bd04c23c4e03b1e78b980f042b",
 		"curated": "sha256:466dc316699327e58dae1c855bc08de18ab8c895273d8980a32ada79824ec9fe",
 		"nklm": "2026-01-01",
-		"rules": 29
+		"rules": 30
 	},
 	"units": [
 		{
@@ -34,7 +34,7 @@
 						"recordId": "819052662"
 					},
 					"fetchedAt": "2026-11-18T13:45:52Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -73,7 +73,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:45:52Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -131,7 +131,7 @@
 						"recordId": "892436592"
 					},
 					"fetchedAt": "2026-11-18T13:46:26Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -173,7 +173,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:46:26Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -232,7 +232,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:06:36Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -291,7 +291,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:46:38Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -342,7 +342,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://husflid.no/lag/oppland-husflidslag/vestre-toten-husflidslag/",
 					"fetchedAt": "2026-11-18T13:06:36Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -383,7 +383,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:06:36Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -421,7 +421,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:06:36Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -482,7 +482,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:17:48Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -520,7 +520,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:17:48Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -579,7 +579,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:46:49Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -621,7 +621,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:46:49Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -662,7 +662,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:46:49Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -721,7 +721,7 @@
 						"recordId": "988834750"
 					},
 					"fetchedAt": "2026-11-18T13:46:26Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -760,7 +760,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:46:26Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -818,7 +818,7 @@
 						"recordId": "989970429"
 					},
 					"fetchedAt": "2026-11-18T13:09:02Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -860,7 +860,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:09:02Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -897,7 +897,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:09:02Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -935,7 +935,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:09:02Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -996,7 +996,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:20:59Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1033,7 +1033,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:20:59Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1074,7 +1074,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:20:59Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1139,7 +1139,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:39:56Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1177,7 +1177,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:39:56Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1214,7 +1214,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:39:56Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1251,7 +1251,7 @@
 						"recordId": "0529"
 					},
 					"fetchedAt": "2026-11-18T13:39:56Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1290,7 +1290,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:39:56Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1327,7 +1327,7 @@
 						"recordId": "0529"
 					},
 					"fetchedAt": "2026-11-18T13:39:56Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1366,7 +1366,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:39:56Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1421,7 +1421,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:46:43Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1458,7 +1458,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:46:43Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1498,7 +1498,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:46:43Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1537,7 +1537,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:46:43Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1592,7 +1592,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:46:54Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1629,7 +1629,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:46:54Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1669,7 +1669,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:46:54Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1708,7 +1708,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:46:54Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1763,7 +1763,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:46:59Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1800,7 +1800,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:46:59Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1837,7 +1837,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:46:59Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1874,7 +1874,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:46:59Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1915,7 +1915,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:46:59Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1972,7 +1972,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:47:04Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2009,7 +2009,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:47:04Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2047,7 +2047,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:47:04Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2084,7 +2084,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:47:04Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2123,7 +2123,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:47:04Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2158,664 +2158,6 @@
 			}
 		},
 		{
-			"unitId": "url:vestre-toten.kommune.no/fyrverkerietkultur/barn-og-unge/bekymret-for-et-barn-en-ungdom-eller-en-venn",
-			"sources": [
-				{
-					"kind": "page",
-					"ref": "https://vestre-toten.kommune.no/fyrverkerietkultur/barn-og-unge/bekymret-for-et-barn-en-ungdom-eller-en-venn/"
-				}
-			],
-			"fields": {
-				"name": {
-					"status": "accepted",
-					"value": "Bekymret for et barn, en ungdom eller en venn?",
-					"origin": "unitPage",
-					"sourceUrl": "https://vestre-toten.kommune.no/fyrverkerietkultur/barn-og-unge/bekymret-for-et-barn-en-ungdom-eller-en-venn/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"Bekymret for et barn, en ungdom eller en venn?"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:47:35Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"phone": {
-					"status": "accepted",
-					"value": "61 15 33 00",
-					"role": "Sentralbord",
-					"origin": "register",
-					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/971028300",
-					"evidence": {
-						"kind": "register",
-						"register": "brreg",
-						"recordId": "971028300"
-					},
-					"fetchedAt": "2026-11-18T13:47:35Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true,
-							"reason": "register brreg (nlod)"
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "register brreg"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"email": {
-					"status": "dropped",
-					"sourceUrl": "https://vestre-toten.kommune.no/fyrverkerietkultur/barn-og-unge/bekymret-for-et-barn-en-ungdom-eller-en-venn/",
-					"fetchedAt": "2026-11-18T13:47:35Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": false,
-							"onFail": "drop",
-							"reason": "the email may be a person's own"
-						}
-					],
-					"reason": "safety: the email may be a person's own"
-				},
-				"website": {
-					"status": "accepted",
-					"value": "https://vestre-toten.kommune.no/fyrverkerietkultur/barn-og-unge/bekymret-for-et-barn-en-ungdom-eller-en-venn/",
-					"origin": "unitPage",
-					"sourceUrl": "https://vestre-toten.kommune.no/fyrverkerietkultur/barn-og-unge/bekymret-for-et-barn-en-ungdom-eller-en-venn/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"Bekymret for et barn, en ungdom eller en venn?"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:47:35Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "the source page itself"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				}
-			},
-			"inclusion": {
-				"status": "review",
-				"reason": "no register unit matches the page",
-				"suggestedCategories": [],
-				"providerType": "offentlig"
-			}
-		},
-		{
-			"unitId": "url:vestre-toten.kommune.no/fyrverkerietkultur/barn-og-unge/ungdomskontakt",
-			"sources": [
-				{
-					"kind": "page",
-					"ref": "https://vestre-toten.kommune.no/fyrverkerietkultur/barn-og-unge/ungdomskontakt/"
-				}
-			],
-			"fields": {
-				"name": {
-					"status": "accepted",
-					"value": "Ungdomskontakt",
-					"origin": "unitPage",
-					"sourceUrl": "https://vestre-toten.kommune.no/fyrverkerietkultur/barn-og-unge/ungdomskontakt/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"Ungdomskontakt"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:47:40Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"phone": {
-					"status": "accepted",
-					"value": "61 15 33 00",
-					"role": "Sentralbord",
-					"origin": "register",
-					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/971028300",
-					"evidence": {
-						"kind": "register",
-						"register": "brreg",
-						"recordId": "971028300"
-					},
-					"fetchedAt": "2026-11-18T13:47:40Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true,
-							"reason": "register brreg (nlod)"
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "register brreg"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"email": {
-					"status": "dropped",
-					"sourceUrl": "https://vestre-toten.kommune.no/fyrverkerietkultur/barn-og-unge/ungdomskontakt/",
-					"fetchedAt": "2026-11-18T13:47:40Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": false,
-							"onFail": "drop",
-							"reason": "the email may be a person's own"
-						}
-					],
-					"reason": "safety: the email may be a person's own"
-				},
-				"website": {
-					"status": "accepted",
-					"value": "https://vestre-toten.kommune.no/fyrverkerietkultur/barn-og-unge/ungdomskontakt/",
-					"origin": "unitPage",
-					"sourceUrl": "https://vestre-toten.kommune.no/fyrverkerietkultur/barn-og-unge/ungdomskontakt/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"Ungdomskontakt"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:47:40Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "the source page itself"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				}
-			},
-			"inclusion": {
-				"status": "review",
-				"reason": "no register unit matches the page",
-				"suggestedCategories": [],
-				"providerType": "offentlig"
-			}
-		},
-		{
-			"unitId": "url:vestre-toten.kommune.no/fyrverkerietkultur/frivillighet-lag-og-foreninger/bli-frivillig-eller-trenger-du-en-frivillig",
-			"sources": [
-				{
-					"kind": "page",
-					"ref": "https://vestre-toten.kommune.no/fyrverkerietkultur/frivillighet-lag-og-foreninger/bli-frivillig-eller-trenger-du-en-frivillig/"
-				}
-			],
-			"fields": {
-				"name": {
-					"status": "accepted",
-					"value": "Bli frivillig eller trenger du en frivillig?",
-					"origin": "unitPage",
-					"sourceUrl": "https://vestre-toten.kommune.no/fyrverkerietkultur/frivillighet-lag-og-foreninger/bli-frivillig-eller-trenger-du-en-frivillig/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"Bli frivillig eller trenger du en frivillig?"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:47:56Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"phone": {
-					"status": "accepted",
-					"value": "61 15 33 00",
-					"role": "Sentralbord",
-					"origin": "register",
-					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/971028300",
-					"evidence": {
-						"kind": "register",
-						"register": "brreg",
-						"recordId": "971028300"
-					},
-					"fetchedAt": "2026-11-18T13:47:56Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true,
-							"reason": "register brreg (nlod)"
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "register brreg"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"email": {
-					"status": "dropped",
-					"sourceUrl": "https://vestre-toten.kommune.no/fyrverkerietkultur/frivillighet-lag-og-foreninger/bli-frivillig-eller-trenger-du-en-frivillig/",
-					"fetchedAt": "2026-11-18T13:47:56Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": false,
-							"onFail": "review",
-							"reason": "1 other source(s) disagree"
-						},
-						{
-							"gate": "safety",
-							"pass": false,
-							"onFail": "drop",
-							"reason": "the email may be a person's own"
-						}
-					],
-					"reason": "safety: the email may be a person's own"
-				},
-				"website": {
-					"status": "accepted",
-					"value": "https://vestre-toten.kommune.no/fyrverkerietkultur/frivillighet-lag-og-foreninger/bli-frivillig-eller-trenger-du-en-frivillig/",
-					"origin": "unitPage",
-					"sourceUrl": "https://vestre-toten.kommune.no/fyrverkerietkultur/frivillighet-lag-og-foreninger/bli-frivillig-eller-trenger-du-en-frivillig/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"Bli frivillig eller trenger du en frivillig?"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:47:56Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "the source page itself"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				}
-			},
-			"inclusion": {
-				"status": "review",
-				"reason": "no register unit matches the page",
-				"suggestedCategories": [],
-				"providerType": "offentlig"
-			}
-		},
-		{
-			"unitId": "url:vestre-toten.kommune.no/fyrverkerietkultur/frivillighet-lag-og-foreninger/utstyrsbanken-i-vestre-toten",
-			"sources": [
-				{
-					"kind": "page",
-					"ref": "https://vestre-toten.kommune.no/fyrverkerietkultur/frivillighet-lag-og-foreninger/utstyrsbanken-i-vestre-toten/"
-				}
-			],
-			"fields": {
-				"name": {
-					"status": "accepted",
-					"value": "Utstyrsbanken i Vestre Toten kommune",
-					"origin": "unitPage",
-					"sourceUrl": "https://vestre-toten.kommune.no/fyrverkerietkultur/frivillighet-lag-og-foreninger/utstyrsbanken-i-vestre-toten/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"Utstyrsbanken i Vestre Toten kommune"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:48:06Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"phone": {
-					"status": "accepted",
-					"value": "61 15 33 00",
-					"role": "Sentralbord",
-					"origin": "register",
-					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/971028300",
-					"evidence": {
-						"kind": "register",
-						"register": "brreg",
-						"recordId": "971028300"
-					},
-					"fetchedAt": "2026-11-18T13:48:06Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true,
-							"reason": "register brreg (nlod)"
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "register brreg"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"email": {
-					"status": "accepted",
-					"value": "post@vestretoten.frivilligsentral.no",
-					"origin": "unitPage",
-					"sourceUrl": "https://vestre-toten.kommune.no/fyrverkerietkultur/frivillighet-lag-og-foreninger/utstyrsbanken-i-vestre-toten/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"Epost: post@vestretoten.frivilligsentral.no http://post@vestretoten.frivilligsentral.no/"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:48:06Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"website": {
-					"status": "accepted",
-					"value": "https://vestre-toten.kommune.no/fyrverkerietkultur/frivillighet-lag-og-foreninger/utstyrsbanken-i-vestre-toten/",
-					"origin": "unitPage",
-					"sourceUrl": "https://vestre-toten.kommune.no/fyrverkerietkultur/frivillighet-lag-og-foreninger/utstyrsbanken-i-vestre-toten/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"Utstyrsbanken i Vestre Toten kommune"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:48:06Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "the source page itself"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				}
-			},
-			"inclusion": {
-				"status": "review",
-				"reason": "no register unit matches the page",
-				"suggestedCategories": [],
-				"providerType": "offentlig"
-			}
-		},
-		{
 			"unitId": "url:vestre-toten.kommune.no/fyrverkerietkultur/tilrettelagt-fritid/slipp-kulturen-inn",
 			"sources": [
 				{
@@ -2836,7 +2178,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:53:26Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2873,7 +2215,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:53:26Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2905,7 +2247,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://vestre-toten.kommune.no/fyrverkerietkultur/tilrettelagt-fritid/slipp-kulturen-inn/",
 					"fetchedAt": "2026-11-18T13:53:26Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2945,7 +2287,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:53:26Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2970,216 +2312,6 @@
 							"pass": true
 						}
 					]
-				}
-			},
-			"inclusion": {
-				"status": "review",
-				"reason": "no register unit matches the page",
-				"suggestedCategories": [],
-				"providerType": "offentlig"
-			}
-		},
-		{
-			"unitId": "url:vestre-toten.kommune.no/fyrverkerietkultur/voksen-og-senior/liste-med-lavterskel-tilbud",
-			"sources": [
-				{
-					"kind": "page",
-					"ref": "https://vestre-toten.kommune.no/fyrverkerietkultur/voksen-og-senior/liste-med-lavterskel-tilbud/"
-				}
-			],
-			"fields": {
-				"name": {
-					"status": "accepted",
-					"value": "Lavterskel tilbud",
-					"origin": "unitPage",
-					"sourceUrl": "https://vestre-toten.kommune.no/fyrverkerietkultur/voksen-og-senior/liste-med-lavterskel-tilbud/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"Lavterskel tilbud"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:48:22Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"phone": {
-					"status": "accepted",
-					"value": "61 15 33 00",
-					"role": "Sentralbord",
-					"origin": "register",
-					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/971028300",
-					"evidence": {
-						"kind": "register",
-						"register": "brreg",
-						"recordId": "971028300"
-					},
-					"fetchedAt": "2026-11-18T13:48:22Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true,
-							"reason": "register brreg (nlod)"
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "register brreg"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"email": {
-					"status": "accepted",
-					"value": "frivillig@vestre-toten.kommune.no",
-					"origin": "unitPage",
-					"sourceUrl": "https://vestre-toten.kommune.no/fyrverkerietkultur/voksen-og-senior/liste-med-lavterskel-tilbud/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"[navn] finner du eksisterende tilbud i Vestre Toten og omegn. [navn] du en lavterskel aktivitet som ikke ligger [navn]? [navn] oss info til frivillig@vestre-toten.kommune.no"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:48:22Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"website": {
-					"status": "accepted",
-					"value": "https://vestre-toten.kommune.no/fyrverkerietkultur/voksen-og-senior/liste-med-lavterskel-tilbud/",
-					"origin": "unitPage",
-					"sourceUrl": "https://vestre-toten.kommune.no/fyrverkerietkultur/voksen-og-senior/liste-med-lavterskel-tilbud/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"Lavterskel tilbud"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:48:22Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "the source page itself"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"lowThreshold": {
-					"status": "review",
-					"value": false,
-					"origin": "unitPage",
-					"sourceUrl": "https://vestre-toten.kommune.no/fyrverkerietkultur/voksen-og-senior/liste-med-lavterskel-tilbud/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"[navn] tilbud",
-							"[navn] du en [navn] aktivitet som ikke ligger under?",
-							"[navn]: [navn]/ en slant for bevertning"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:48:22Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": false,
-							"onFail": "review",
-							"reason": "the referral quotes disagree or the negation is unclear"
-						}
-					],
-					"reason": "safety: the referral quotes disagree or the negation is unclear"
 				}
 			},
 			"inclusion": {
@@ -3210,7 +2342,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:48:43Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3247,7 +2379,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:48:43Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3279,7 +2411,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://vestre-toten.kommune.no/helse-omsorg-og-sosiale-tjenester/demens-og-kreftomsorg/demens-og-demensomsorg/",
 					"fetchedAt": "2026-11-18T13:48:43Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3319,7 +2451,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:48:43Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3359,7 +2491,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:48:43Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3414,7 +2546,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:48:48Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3451,7 +2583,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:48:48Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3483,7 +2615,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://vestre-toten.kommune.no/helse-omsorg-og-sosiale-tjenester/demens-og-kreftomsorg/kreft-og-kreftomsorg/",
 					"fetchedAt": "2026-11-18T13:48:48Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3523,7 +2655,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:48:48Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3562,7 +2694,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:48:48Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3599,500 +2731,6 @@
 			}
 		},
 		{
-			"unitId": "url:vestre-toten.kommune.no/helse-omsorg-og-sosiale-tjenester/for-deg-som-bor-hjemme/fysio-og-ergoterapi",
-			"sources": [
-				{
-					"kind": "page",
-					"ref": "https://vestre-toten.kommune.no/helse-omsorg-og-sosiale-tjenester/for-deg-som-bor-hjemme/fysio-og-ergoterapi/"
-				}
-			],
-			"fields": {
-				"name": {
-					"status": "accepted",
-					"value": "Fysioterapi og ergoterapi",
-					"origin": "unitPage",
-					"sourceUrl": "https://vestre-toten.kommune.no/helse-omsorg-og-sosiale-tjenester/for-deg-som-bor-hjemme/fysio-og-ergoterapi/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"Fysioterapi og ergoterapi"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:49:08Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"phone": {
-					"status": "accepted",
-					"value": "61 15 33 00",
-					"role": "Sentralbord",
-					"origin": "register",
-					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/971028300",
-					"evidence": {
-						"kind": "register",
-						"register": "brreg",
-						"recordId": "971028300"
-					},
-					"fetchedAt": "2026-11-18T13:49:08Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true,
-							"reason": "register brreg (nlod)"
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "register brreg"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"email": {
-					"status": "dropped",
-					"sourceUrl": "https://vestre-toten.kommune.no/helse-omsorg-og-sosiale-tjenester/for-deg-som-bor-hjemme/fysio-og-ergoterapi/",
-					"fetchedAt": "2026-11-18T13:49:08Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": false,
-							"onFail": "drop",
-							"reason": "the email may be a person's own"
-						}
-					],
-					"reason": "safety: the email may be a person's own"
-				},
-				"website": {
-					"status": "accepted",
-					"value": "https://vestre-toten.kommune.no/helse-omsorg-og-sosiale-tjenester/for-deg-som-bor-hjemme/fysio-og-ergoterapi/",
-					"origin": "unitPage",
-					"sourceUrl": "https://vestre-toten.kommune.no/helse-omsorg-og-sosiale-tjenester/for-deg-som-bor-hjemme/fysio-og-ergoterapi/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"[navn] og ergoterapi"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:49:08Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "the source page itself"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				}
-			},
-			"inclusion": {
-				"status": "review",
-				"reason": "no register unit matches the page",
-				"suggestedCategories": [],
-				"providerType": "offentlig"
-			}
-		},
-		{
-			"unitId": "url:vestre-toten.kommune.no/helse-omsorg-og-sosiale-tjenester/for-deg-som-har-utfordringer-knyttet-til-psykisk-helse-eller-rus/frihet-fra-vold-vold-i-nare-relasjoner",
-			"sources": [
-				{
-					"kind": "page",
-					"ref": "https://vestre-toten.kommune.no/helse-omsorg-og-sosiale-tjenester/for-deg-som-har-utfordringer-knyttet-til-psykisk-helse-eller-rus/frihet-fra-vold-vold-i-nare-relasjoner/"
-				}
-			],
-			"fields": {
-				"name": {
-					"status": "accepted",
-					"value": "Frihet fra vold / vold i nære relasjoner",
-					"origin": "unitPage",
-					"sourceUrl": "https://vestre-toten.kommune.no/helse-omsorg-og-sosiale-tjenester/for-deg-som-har-utfordringer-knyttet-til-psykisk-helse-eller-rus/frihet-fra-vold-vold-i-nare-relasjoner/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"Frihet fra vold / vold i nære relasjoner"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:50:16Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"phone": {
-					"status": "accepted",
-					"value": "61 15 33 00",
-					"role": "Sentralbord",
-					"origin": "register",
-					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/971028300",
-					"evidence": {
-						"kind": "register",
-						"register": "brreg",
-						"recordId": "971028300"
-					},
-					"fetchedAt": "2026-11-18T13:50:16Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true,
-							"reason": "register brreg (nlod)"
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "register brreg"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"email": {
-					"status": "dropped",
-					"sourceUrl": "https://vestre-toten.kommune.no/helse-omsorg-og-sosiale-tjenester/for-deg-som-har-utfordringer-knyttet-til-psykisk-helse-eller-rus/frihet-fra-vold-vold-i-nare-relasjoner/",
-					"fetchedAt": "2026-11-18T13:50:16Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": false,
-							"onFail": "drop",
-							"reason": "the email may be a person's own"
-						}
-					],
-					"reason": "safety: the email may be a person's own"
-				},
-				"website": {
-					"status": "accepted",
-					"value": "https://vestre-toten.kommune.no/helse-omsorg-og-sosiale-tjenester/for-deg-som-har-utfordringer-knyttet-til-psykisk-helse-eller-rus/frihet-fra-vold-vold-i-nare-relasjoner/",
-					"origin": "unitPage",
-					"sourceUrl": "https://vestre-toten.kommune.no/helse-omsorg-og-sosiale-tjenester/for-deg-som-har-utfordringer-knyttet-til-psykisk-helse-eller-rus/frihet-fra-vold-vold-i-nare-relasjoner/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"Frihet fra vold / vold i nære relasjoner"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:50:16Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "the source page itself"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				}
-			},
-			"inclusion": {
-				"status": "review",
-				"reason": "no register unit matches the page",
-				"suggestedCategories": [],
-				"providerType": "offentlig"
-			}
-		},
-		{
-			"unitId": "url:vestre-toten.kommune.no/helse-omsorg-og-sosiale-tjenester/for-deg-som-har-utfordringer-knyttet-til-psykisk-helse-eller-rus/radgivende-enhet-for-russaker",
-			"sources": [
-				{
-					"kind": "page",
-					"ref": "https://vestre-toten.kommune.no/helse-omsorg-og-sosiale-tjenester/for-deg-som-har-utfordringer-knyttet-til-psykisk-helse-eller-rus/radgivende-enhet-for-russaker/"
-				}
-			],
-			"fields": {
-				"name": {
-					"status": "accepted",
-					"value": "Rådgivende enhet for russaker",
-					"origin": "unitPage",
-					"sourceUrl": "https://vestre-toten.kommune.no/helse-omsorg-og-sosiale-tjenester/for-deg-som-har-utfordringer-knyttet-til-psykisk-helse-eller-rus/radgivende-enhet-for-russaker/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"Rådgivende enhet for russaker"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:50:36Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"phone": {
-					"status": "accepted",
-					"value": "61 15 33 00",
-					"role": "Sentralbord",
-					"origin": "register",
-					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/971028300",
-					"evidence": {
-						"kind": "register",
-						"register": "brreg",
-						"recordId": "971028300"
-					},
-					"fetchedAt": "2026-11-18T13:50:36Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true,
-							"reason": "register brreg (nlod)"
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "register brreg"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"email": {
-					"status": "accepted",
-					"value": "postmottak@vestre-toten.kommune.no",
-					"origin": "unitPage",
-					"sourceUrl": "https://vestre-toten.kommune.no/helse-omsorg-og-sosiale-tjenester/for-deg-som-har-utfordringer-knyttet-til-psykisk-helse-eller-rus/radgivende-enhet-for-russaker/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"E-post: postmottak@vestre-toten.kommune.no"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:50:36Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"website": {
-					"status": "accepted",
-					"value": "https://vestre-toten.kommune.no/helse-omsorg-og-sosiale-tjenester/for-deg-som-har-utfordringer-knyttet-til-psykisk-helse-eller-rus/radgivende-enhet-for-russaker/",
-					"origin": "unitPage",
-					"sourceUrl": "https://vestre-toten.kommune.no/helse-omsorg-og-sosiale-tjenester/for-deg-som-har-utfordringer-knyttet-til-psykisk-helse-eller-rus/radgivende-enhet-for-russaker/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"Rådgivende enhet for russaker"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:50:36Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "the source page itself"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				}
-			},
-			"inclusion": {
-				"status": "review",
-				"reason": "no register unit matches the page",
-				"suggestedCategories": [],
-				"providerType": "offentlig"
-			}
-		},
-		{
 			"unitId": "url:vestre-toten.kommune.no/helse-omsorg-og-sosiale-tjenester/friskliv-mestring-og-aktivitet/frisklivssentralen",
 			"sources": [
 				{
@@ -4113,7 +2751,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:53:01Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4150,7 +2788,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:53:01Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4183,7 +2821,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://vestre-toten.kommune.no/helse-omsorg-og-sosiale-tjenester/friskliv-mestring-og-aktivitet/frisklivssentralen/",
 					"fetchedAt": "2026-11-18T13:53:01Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4223,7 +2861,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:53:01Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4261,7 +2899,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:53:01Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4296,178 +2934,6 @@
 			}
 		},
 		{
-			"unitId": "url:vestre-toten.kommune.no/helse-omsorg-og-sosiale-tjenester/friskliv-mestring-og-aktivitet/fysioterapi-og-ergoterapi",
-			"sources": [
-				{
-					"kind": "page",
-					"ref": "https://vestre-toten.kommune.no/helse-omsorg-og-sosiale-tjenester/friskliv-mestring-og-aktivitet/fysioterapi-og-ergoterapi/"
-				},
-				{
-					"kind": "page",
-					"ref": "https://vestre-toten.kommune.no/helse-omsorg-og-sosiale-tjenester/friskliv-mestring-og-aktivitet/fysioterapi-og-ergoterapi/"
-				},
-				{
-					"kind": "page",
-					"ref": "https://vestre-toten.kommune.no/helse-omsorg-og-sosiale-tjenester/friskliv-mestring-og-aktivitet/fysioterapi-og-ergoterapi/"
-				}
-			],
-			"fields": {
-				"name": {
-					"status": "review",
-					"value": "Fysioterapi og ergoterapi",
-					"origin": "unitPage",
-					"sourceUrl": "https://vestre-toten.kommune.no/helse-omsorg-og-sosiale-tjenester/friskliv-mestring-og-aktivitet/fysioterapi-og-ergoterapi/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"Fysioterapi og ergoterapi"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:46:17Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					],
-					"reason": "the page is shared by 3 units"
-				},
-				"phone": {
-					"status": "accepted",
-					"value": "61 15 33 00",
-					"role": "Sentralbord",
-					"origin": "register",
-					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/971028300",
-					"evidence": {
-						"kind": "register",
-						"register": "brreg",
-						"recordId": "971028300"
-					},
-					"fetchedAt": "2026-11-18T13:46:17Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true,
-							"reason": "register brreg (nlod)"
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "register brreg"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"email": {
-					"status": "dropped",
-					"sourceUrl": "https://vestre-toten.kommune.no/helse-omsorg-og-sosiale-tjenester/friskliv-mestring-og-aktivitet/fysioterapi-og-ergoterapi/",
-					"fetchedAt": "2026-11-18T13:46:17Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": false,
-							"onFail": "drop",
-							"reason": "the email may be a person's own"
-						}
-					],
-					"reason": "safety: the email may be a person's own"
-				},
-				"website": {
-					"status": "accepted",
-					"value": "https://vestre-toten.kommune.no/helse-omsorg-og-sosiale-tjenester/friskliv-mestring-og-aktivitet/fysioterapi-og-ergoterapi/",
-					"origin": "unitPage",
-					"sourceUrl": "https://vestre-toten.kommune.no/helse-omsorg-og-sosiale-tjenester/friskliv-mestring-og-aktivitet/fysioterapi-og-ergoterapi/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"Fysioterapi og ergoterapi"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:46:17Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "the source page itself"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				}
-			},
-			"inclusion": {
-				"status": "review",
-				"reason": "no register unit matches the page",
-				"suggestedCategories": [],
-				"providerType": "offentlig"
-			}
-		},
-		{
 			"unitId": "url:vestre-toten.kommune.no/helse-omsorg-og-sosiale-tjenester/legetjenester-og-legekontor/legevakt",
 			"sources": [
 				{
@@ -4488,7 +2954,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:54:13Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4525,7 +2991,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:54:13Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4582,7 +3048,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:54:28Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4619,7 +3085,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:54:28Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4651,7 +3117,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://vestre-toten.kommune.no/helse-omsorg-og-sosiale-tjenester/sosiale-tjenester-bostotte-sosialhjelp-integrering/har-du-ledig-husrom-til-flyktninger/",
 					"fetchedAt": "2026-11-18T13:54:28Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4691,7 +3157,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:54:28Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4746,7 +3212,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:54:44Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4783,7 +3249,7 @@
 						"recordId": "971028300"
 					},
 					"fetchedAt": "2026-11-18T13:54:44Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4822,7 +3288,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:54:44Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4862,7 +3328,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:54:44Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4901,174 +3367,6 @@
 			}
 		},
 		{
-			"unitId": "url:vestre-toten.kommune.no/helse-omsorg-og-sosiale-tjenester/sosiale-tjenester-bostotte-sosialhjelp-integrering/parkeringstillatelse-for-forflytningshemmede",
-			"sources": [
-				{
-					"kind": "page",
-					"ref": "https://vestre-toten.kommune.no/helse-omsorg-og-sosiale-tjenester/sosiale-tjenester-bostotte-sosialhjelp-integrering/parkeringstillatelse-for-forflytningshemmede/"
-				}
-			],
-			"fields": {
-				"name": {
-					"status": "accepted",
-					"value": "Parkeringstillatelse for forflytningshemmede",
-					"origin": "unitPage",
-					"sourceUrl": "https://vestre-toten.kommune.no/helse-omsorg-og-sosiale-tjenester/sosiale-tjenester-bostotte-sosialhjelp-integrering/parkeringstillatelse-for-forflytningshemmede/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"Parkeringstillatelse for forflytningshemmede"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:54:49Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"phone": {
-					"status": "accepted",
-					"value": "61 15 33 00",
-					"role": "Sentralbord",
-					"origin": "register",
-					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/971028300",
-					"evidence": {
-						"kind": "register",
-						"register": "brreg",
-						"recordId": "971028300"
-					},
-					"fetchedAt": "2026-11-18T13:54:49Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true,
-							"reason": "register brreg (nlod)"
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "register brreg"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"email": {
-					"status": "accepted",
-					"value": "post@vestre-toten.kommune.no",
-					"origin": "unitPage",
-					"sourceUrl": "https://vestre-toten.kommune.no/helse-omsorg-og-sosiale-tjenester/sosiale-tjenester-bostotte-sosialhjelp-integrering/parkeringstillatelse-for-forflytningshemmede/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"Epost: post@vestre-toten.kommune.no"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:54:49Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"website": {
-					"status": "accepted",
-					"value": "https://vestre-toten.kommune.no/helse-omsorg-og-sosiale-tjenester/sosiale-tjenester-bostotte-sosialhjelp-integrering/parkeringstillatelse-for-forflytningshemmede/",
-					"origin": "unitPage",
-					"sourceUrl": "https://vestre-toten.kommune.no/helse-omsorg-og-sosiale-tjenester/sosiale-tjenester-bostotte-sosialhjelp-integrering/parkeringstillatelse-for-forflytningshemmede/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"Parkeringstillatelse for forflytningshemmede"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:54:49Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "the source page itself"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				}
-			},
-			"inclusion": {
-				"status": "review",
-				"reason": "no register unit matches the page",
-				"suggestedCategories": [],
-				"providerType": "offentlig"
-			}
-		},
-		{
 			"unitId": "url:vestre-toten.kommune.no/helse-omsorg-og-sosiale-tjenester/sosiale-tjenester-bostotte-sosialhjelp-integrering/skjema-for-arbeidsgivere-arbeid-eller-sprakpraksisplasser",
 			"sources": [
 				{
@@ -5089,7 +3387,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:54:54Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5126,7 +3424,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:54:54Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5158,7 +3456,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://vestre-toten.kommune.no/helse-omsorg-og-sosiale-tjenester/sosiale-tjenester-bostotte-sosialhjelp-integrering/skjema-for-arbeidsgivere-arbeid-eller-sprakpraksisplasser/",
 					"fetchedAt": "2026-11-18T13:54:54Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5198,373 +3496,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:54:54Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "the source page itself"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				}
-			},
-			"inclusion": {
-				"status": "review",
-				"reason": "no register unit matches the page",
-				"suggestedCategories": [],
-				"providerType": "offentlig"
-			}
-		},
-		{
-			"unitId": "url:vestre-toten.kommune.no/helse-omsorg-og-sosiale-tjenester/sosiale-tjenester-bostotte-sosialhjelp-integrering/startlan",
-			"sources": [
-				{
-					"kind": "page",
-					"ref": "https://vestre-toten.kommune.no/helse-omsorg-og-sosiale-tjenester/sosiale-tjenester-bostotte-sosialhjelp-integrering/startlan/"
-				}
-			],
-			"fields": {
-				"name": {
-					"status": "accepted",
-					"value": "Startlån",
-					"origin": "unitPage",
-					"sourceUrl": "https://vestre-toten.kommune.no/helse-omsorg-og-sosiale-tjenester/sosiale-tjenester-bostotte-sosialhjelp-integrering/startlan/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"Startlån"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:55:04Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"phone": {
-					"status": "accepted",
-					"value": "61 15 33 00",
-					"role": "Sentralbord",
-					"origin": "register",
-					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/971028300",
-					"evidence": {
-						"kind": "register",
-						"register": "brreg",
-						"recordId": "971028300"
-					},
-					"fetchedAt": "2026-11-18T13:55:04Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true,
-							"reason": "register brreg (nlod)"
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "register brreg"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"email": {
-					"status": "dropped",
-					"sourceUrl": "https://vestre-toten.kommune.no/helse-omsorg-og-sosiale-tjenester/sosiale-tjenester-bostotte-sosialhjelp-integrering/startlan/",
-					"fetchedAt": "2026-11-18T13:55:04Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": false,
-							"onFail": "drop",
-							"reason": "the email may be a person's own"
-						}
-					],
-					"reason": "safety: the email may be a person's own"
-				},
-				"website": {
-					"status": "accepted",
-					"value": "https://vestre-toten.kommune.no/helse-omsorg-og-sosiale-tjenester/sosiale-tjenester-bostotte-sosialhjelp-integrering/startlan/",
-					"origin": "unitPage",
-					"sourceUrl": "https://vestre-toten.kommune.no/helse-omsorg-og-sosiale-tjenester/sosiale-tjenester-bostotte-sosialhjelp-integrering/startlan/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"Startlån"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:55:04Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "the source page itself"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"lowThreshold": {
-					"status": "accepted",
-					"value": false,
-					"origin": "unitPage",
-					"sourceUrl": "https://vestre-toten.kommune.no/helse-omsorg-og-sosiale-tjenester/sosiale-tjenester-bostotte-sosialhjelp-integrering/startlan/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"[navn] skal samtidig få opplyst når det antas at vedtaket blir fattet.",
-							"[navn] [navn] er misfornøyd med vedtaket, kan [navn] klage til kommunen innen en frist på tre uker fra den datoen [navn] mottok vedtaket.",
-							"[navn] hva [navn] er misfornøyd med og hvorfor [navn] mener vedtaket bør endres."
-						]
-					},
-					"fetchedAt": "2026-11-18T13:55:04Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true,
-							"reason": "needs a vedtak or a referral"
-						}
-					]
-				}
-			},
-			"inclusion": {
-				"status": "review",
-				"reason": "no register unit matches the page",
-				"suggestedCategories": [],
-				"providerType": "offentlig"
-			}
-		},
-		{
-			"unitId": "url:vestre-toten.kommune.no/helse-omsorg-og-sosiale-tjenester/vare-avdelinger-informasjon-og-kontaktopplysninger/fysioterapi-og-ergoterapi",
-			"sources": [
-				{
-					"kind": "page",
-					"ref": "https://vestre-toten.kommune.no/helse-omsorg-og-sosiale-tjenester/vare-avdelinger-informasjon-og-kontaktopplysninger/fysioterapi-og-ergoterapi/"
-				}
-			],
-			"fields": {
-				"name": {
-					"status": "accepted",
-					"value": "Fysioterapi og ergoterapi",
-					"origin": "unitPage",
-					"sourceUrl": "https://vestre-toten.kommune.no/helse-omsorg-og-sosiale-tjenester/vare-avdelinger-informasjon-og-kontaktopplysninger/fysioterapi-og-ergoterapi/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"Fysioterapi og ergoterapi"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:55:51Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"phone": {
-					"status": "accepted",
-					"value": "61 15 33 00",
-					"role": "Sentralbord",
-					"origin": "register",
-					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/971028300",
-					"evidence": {
-						"kind": "register",
-						"register": "brreg",
-						"recordId": "971028300"
-					},
-					"fetchedAt": "2026-11-18T13:55:51Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true,
-							"reason": "register brreg (nlod)"
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "register brreg"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"email": {
-					"status": "dropped",
-					"sourceUrl": "https://vestre-toten.kommune.no/helse-omsorg-og-sosiale-tjenester/vare-avdelinger-informasjon-og-kontaktopplysninger/fysioterapi-og-ergoterapi/",
-					"fetchedAt": "2026-11-18T13:55:51Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": false,
-							"onFail": "drop",
-							"reason": "the email may be a person's own"
-						}
-					],
-					"reason": "safety: the email may be a person's own"
-				},
-				"website": {
-					"status": "accepted",
-					"value": "https://vestre-toten.kommune.no/helse-omsorg-og-sosiale-tjenester/vare-avdelinger-informasjon-og-kontaktopplysninger/fysioterapi-og-ergoterapi/",
-					"origin": "unitPage",
-					"sourceUrl": "https://vestre-toten.kommune.no/helse-omsorg-og-sosiale-tjenester/vare-avdelinger-informasjon-og-kontaktopplysninger/fysioterapi-og-ergoterapi/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"Fysioterapi og ergoterapi"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:55:51Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5619,7 +3551,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:56:57Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5656,7 +3588,7 @@
 						"recordId": "971028300"
 					},
 					"fetchedAt": "2026-11-18T13:56:57Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5695,7 +3627,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:56:57Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5725,7 +3657,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://vestre-toten.kommune.no/politikk-innsyn-planverk-og-samfunn/innsyn/retningslinjer-for-sosiale-medier/",
 					"fetchedAt": "2026-11-18T13:56:57Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",

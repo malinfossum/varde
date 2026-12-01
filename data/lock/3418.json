@@ -6,7 +6,7 @@
 		"national": "sha256:8328a4ca56a8a533da225bc68924404f2dc116bd04c23c4e03b1e78b980f042b",
 		"curated": "sha256:86e9c98015b9fe7161f984e3089533a900d2e17cf8daeabcf9f009fa5cc58021",
 		"nklm": "2026-01-01",
-		"rules": 29
+		"rules": 30
 	},
 	"units": [
 		{
@@ -34,7 +34,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:06:36Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -93,7 +93,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:16:24Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -130,7 +130,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:16:24Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -168,7 +168,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:16:24Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -227,7 +227,7 @@
 						"recordId": "966604433"
 					},
 					"fetchedAt": "2026-11-18T13:33:53Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -266,7 +266,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:33:53Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -329,7 +329,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:36:17Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -367,7 +367,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:36:17Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -404,7 +404,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:36:17Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -441,7 +441,7 @@
 						"recordId": "0425"
 					},
 					"fetchedAt": "2026-11-18T13:36:17Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -482,7 +482,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:36:17Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -519,7 +519,7 @@
 						"recordId": "0425"
 					},
 					"fetchedAt": "2026-11-18T13:36:17Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -558,7 +558,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:36:17Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -617,7 +617,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:30:01Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -676,7 +676,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:33:43Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -713,7 +713,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:33:43Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -751,7 +751,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:33:43Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -810,7 +810,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:33:28Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -848,7 +848,7 @@
 						"recordId": "964948232"
 					},
 					"fetchedAt": "2026-11-18T13:33:28Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -887,7 +887,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:33:28Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -925,7 +925,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:33:28Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -962,1653 +962,6 @@
 			}
 		},
 		{
-			"unitId": "url:asnes.kommune.no/tjenester/helse-omsorg-og-velferd/frisklivssentralen",
-			"sources": [
-				{
-					"kind": "page",
-					"ref": "https://www.asnes.kommune.no/tjenester/helse-omsorg-og-velferd/frisklivssentralen/"
-				}
-			],
-			"fields": {
-				"name": {
-					"status": "accepted",
-					"value": "Frisklivssentralen",
-					"origin": "unitPage",
-					"sourceUrl": "https://www.asnes.kommune.no/tjenester/helse-omsorg-og-velferd/frisklivssentralen/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"Frisklivssentralen"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:34:32Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"phone": {
-					"status": "accepted",
-					"value": "62 95 66 00",
-					"role": "Sentralbord",
-					"origin": "register",
-					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/964948232",
-					"evidence": {
-						"kind": "register",
-						"register": "brreg",
-						"recordId": "964948232"
-					},
-					"fetchedAt": "2026-11-18T13:34:32Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true,
-							"reason": "register brreg (nlod)"
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "register brreg"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"email": {
-					"status": "dropped",
-					"sourceUrl": "https://www.asnes.kommune.no/tjenester/helse-omsorg-og-velferd/frisklivssentralen/",
-					"fetchedAt": "2026-11-18T13:34:32Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": false,
-							"onFail": "drop",
-							"reason": "the email may be a person's own"
-						}
-					],
-					"reason": "safety: the email may be a person's own"
-				},
-				"website": {
-					"status": "accepted",
-					"value": "https://www.asnes.kommune.no/tjenester/helse-omsorg-og-velferd/frisklivssentralen/",
-					"origin": "unitPage",
-					"sourceUrl": "https://www.asnes.kommune.no/tjenester/helse-omsorg-og-velferd/frisklivssentralen/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"Frisklivssentralen"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:34:32Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "the source page itself"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"lowThreshold": {
-					"status": "review",
-					"value": false,
-					"origin": "unitPage",
-					"sourceUrl": "https://www.asnes.kommune.no/tjenester/helse-omsorg-og-velferd/frisklivssentralen/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"[navn] kan skje via fastlege, annet helsepersonell eller NAV.",
-							"[navn] kan også henvise deg selv ved å ta direkte kontakt med oss.",
-							"[navn] er et lavterskeltilbud som passer for [navn] som ønsker en endring, uansett fysisk form eller forutsetning.",
-							"[navn] kan henvise seg selv, eller man kan henvises fra lege eller annet helsepersonell."
-						]
-					},
-					"fetchedAt": "2026-11-18T13:34:32Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": false,
-							"onFail": "review",
-							"reason": "the referral quotes disagree or the negation is unclear"
-						}
-					],
-					"reason": "safety: the referral quotes disagree or the negation is unclear"
-				}
-			},
-			"inclusion": {
-				"status": "review",
-				"reason": "no register unit matches the page",
-				"suggestedCategories": [],
-				"providerType": "offentlig"
-			}
-		},
-		{
-			"unitId": "url:asnes.kommune.no/tjenester/helse-omsorg-og-velferd/frisklivssentralen/kurs-og-arrangement/a-leve-med-diabetes",
-			"sources": [
-				{
-					"kind": "page",
-					"ref": "https://www.asnes.kommune.no/tjenester/helse-omsorg-og-velferd/frisklivssentralen/kurs-og-arrangement/a-leve-med-diabetes/"
-				}
-			],
-			"fields": {
-				"name": {
-					"status": "accepted",
-					"value": "\"Å leve med diabetes\"",
-					"origin": "unitPage",
-					"sourceUrl": "https://www.asnes.kommune.no/tjenester/helse-omsorg-og-velferd/frisklivssentralen/kurs-og-arrangement/a-leve-med-diabetes/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"\"Å leve med diabetes\""
-						]
-					},
-					"fetchedAt": "2026-11-18T13:34:48Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"phone": {
-					"status": "accepted",
-					"value": "62 95 66 00",
-					"role": "Sentralbord",
-					"origin": "register",
-					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/964948232",
-					"evidence": {
-						"kind": "register",
-						"register": "brreg",
-						"recordId": "964948232"
-					},
-					"fetchedAt": "2026-11-18T13:34:48Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true,
-							"reason": "register brreg (nlod)"
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "register brreg"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"email": {
-					"status": "dropped",
-					"sourceUrl": "https://www.asnes.kommune.no/tjenester/helse-omsorg-og-velferd/frisklivssentralen/kurs-og-arrangement/a-leve-med-diabetes/",
-					"fetchedAt": "2026-11-18T13:34:48Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": false,
-							"onFail": "drop",
-							"reason": "the email may be a person's own"
-						}
-					],
-					"reason": "safety: the email may be a person's own"
-				},
-				"website": {
-					"status": "accepted",
-					"value": "https://www.asnes.kommune.no/tjenester/helse-omsorg-og-velferd/frisklivssentralen/kurs-og-arrangement/a-leve-med-diabetes/",
-					"origin": "unitPage",
-					"sourceUrl": "https://www.asnes.kommune.no/tjenester/helse-omsorg-og-velferd/frisklivssentralen/kurs-og-arrangement/a-leve-med-diabetes/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"\"Å leve med diabetes\""
-						]
-					},
-					"fetchedAt": "2026-11-18T13:34:48Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "the source page itself"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				}
-			},
-			"inclusion": {
-				"status": "review",
-				"reason": "no register unit matches the page",
-				"suggestedCategories": [],
-				"providerType": "offentlig"
-			}
-		},
-		{
-			"unitId": "url:asnes.kommune.no/tjenester/helse-omsorg-og-velferd/frisklivssentralen/kurs-og-arrangement/a-leve-med-kols-og-andre-lungelidelser",
-			"sources": [
-				{
-					"kind": "page",
-					"ref": "https://www.asnes.kommune.no/tjenester/helse-omsorg-og-velferd/frisklivssentralen/kurs-og-arrangement/a-leve-med-kols-og-andre-lungelidelser/"
-				}
-			],
-			"fields": {
-				"name": {
-					"status": "accepted",
-					"value": "Å leve med KOLS og andre lungelidelser",
-					"origin": "unitPage",
-					"sourceUrl": "https://www.asnes.kommune.no/tjenester/helse-omsorg-og-velferd/frisklivssentralen/kurs-og-arrangement/a-leve-med-kols-og-andre-lungelidelser/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"Å leve med KOLS og andre lungelidelser"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:34:54Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"phone": {
-					"status": "accepted",
-					"value": "62 95 66 00",
-					"role": "Sentralbord",
-					"origin": "register",
-					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/964948232",
-					"evidence": {
-						"kind": "register",
-						"register": "brreg",
-						"recordId": "964948232"
-					},
-					"fetchedAt": "2026-11-18T13:34:54Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true,
-							"reason": "register brreg (nlod)"
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "register brreg"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"email": {
-					"status": "dropped",
-					"sourceUrl": "https://www.asnes.kommune.no/tjenester/helse-omsorg-og-velferd/frisklivssentralen/kurs-og-arrangement/a-leve-med-kols-og-andre-lungelidelser/",
-					"fetchedAt": "2026-11-18T13:34:54Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": false,
-							"onFail": "drop",
-							"reason": "the email may be a person's own"
-						}
-					],
-					"reason": "safety: the email may be a person's own"
-				},
-				"website": {
-					"status": "accepted",
-					"value": "https://www.asnes.kommune.no/tjenester/helse-omsorg-og-velferd/frisklivssentralen/kurs-og-arrangement/a-leve-med-kols-og-andre-lungelidelser/",
-					"origin": "unitPage",
-					"sourceUrl": "https://www.asnes.kommune.no/tjenester/helse-omsorg-og-velferd/frisklivssentralen/kurs-og-arrangement/a-leve-med-kols-og-andre-lungelidelser/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"Å leve med KOLS og andre lungelidelser"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:34:54Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "the source page itself"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				}
-			},
-			"inclusion": {
-				"status": "review",
-				"reason": "no register unit matches the page",
-				"suggestedCategories": [],
-				"providerType": "offentlig"
-			}
-		},
-		{
-			"unitId": "url:asnes.kommune.no/tjenester/helse-omsorg-og-velferd/frisklivssentralen/kurs-og-arrangement/bramat-kurs",
-			"sources": [
-				{
-					"kind": "page",
-					"ref": "https://www.asnes.kommune.no/tjenester/helse-omsorg-og-velferd/frisklivssentralen/kurs-og-arrangement/bramat-kurs/"
-				}
-			],
-			"fields": {
-				"name": {
-					"status": "accepted",
-					"value": "BraMat-kurs",
-					"origin": "unitPage",
-					"sourceUrl": "https://www.asnes.kommune.no/tjenester/helse-omsorg-og-velferd/frisklivssentralen/kurs-og-arrangement/bramat-kurs/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"BraMat-kurs"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:34:59Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"phone": {
-					"status": "accepted",
-					"value": "62 95 66 00",
-					"role": "Sentralbord",
-					"origin": "register",
-					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/964948232",
-					"evidence": {
-						"kind": "register",
-						"register": "brreg",
-						"recordId": "964948232"
-					},
-					"fetchedAt": "2026-11-18T13:34:59Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true,
-							"reason": "register brreg (nlod)"
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "register brreg"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"email": {
-					"status": "dropped",
-					"sourceUrl": "https://www.asnes.kommune.no/tjenester/helse-omsorg-og-velferd/frisklivssentralen/kurs-og-arrangement/bramat-kurs/",
-					"fetchedAt": "2026-11-18T13:34:59Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": false,
-							"onFail": "drop",
-							"reason": "the email may be a person's own"
-						}
-					],
-					"reason": "safety: the email may be a person's own"
-				},
-				"website": {
-					"status": "accepted",
-					"value": "https://www.asnes.kommune.no/tjenester/helse-omsorg-og-velferd/frisklivssentralen/kurs-og-arrangement/bramat-kurs/",
-					"origin": "unitPage",
-					"sourceUrl": "https://www.asnes.kommune.no/tjenester/helse-omsorg-og-velferd/frisklivssentralen/kurs-og-arrangement/bramat-kurs/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"BraMat-kurs"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:34:59Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "the source page itself"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				}
-			},
-			"inclusion": {
-				"status": "review",
-				"reason": "no register unit matches the page",
-				"suggestedCategories": [],
-				"providerType": "offentlig"
-			}
-		},
-		{
-			"unitId": "url:asnes.kommune.no/tjenester/helse-omsorg-og-velferd/frisklivssentralen/kurs-og-arrangement/sov-godt-sovnkurs",
-			"sources": [
-				{
-					"kind": "page",
-					"ref": "https://www.asnes.kommune.no/tjenester/helse-omsorg-og-velferd/frisklivssentralen/kurs-og-arrangement/sov-godt-sovnkurs/"
-				}
-			],
-			"fields": {
-				"name": {
-					"status": "accepted",
-					"value": "\"Sov godt\" - søvnkurs",
-					"origin": "unitPage",
-					"sourceUrl": "https://www.asnes.kommune.no/tjenester/helse-omsorg-og-velferd/frisklivssentralen/kurs-og-arrangement/sov-godt-sovnkurs/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"\"Sov godt\" - søvnkurs"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:35:15Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"phone": {
-					"status": "accepted",
-					"value": "62 95 66 00",
-					"role": "Sentralbord",
-					"origin": "register",
-					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/964948232",
-					"evidence": {
-						"kind": "register",
-						"register": "brreg",
-						"recordId": "964948232"
-					},
-					"fetchedAt": "2026-11-18T13:35:15Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true,
-							"reason": "register brreg (nlod)"
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "register brreg"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"email": {
-					"status": "dropped",
-					"sourceUrl": "https://www.asnes.kommune.no/tjenester/helse-omsorg-og-velferd/frisklivssentralen/kurs-og-arrangement/sov-godt-sovnkurs/",
-					"fetchedAt": "2026-11-18T13:35:15Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": false,
-							"onFail": "drop",
-							"reason": "the email may be a person's own"
-						}
-					],
-					"reason": "safety: the email may be a person's own"
-				},
-				"website": {
-					"status": "accepted",
-					"value": "https://www.asnes.kommune.no/tjenester/helse-omsorg-og-velferd/frisklivssentralen/kurs-og-arrangement/sov-godt-sovnkurs/",
-					"origin": "unitPage",
-					"sourceUrl": "https://www.asnes.kommune.no/tjenester/helse-omsorg-og-velferd/frisklivssentralen/kurs-og-arrangement/sov-godt-sovnkurs/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"\"Sov godt\" - søvnkurs"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:35:15Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "the source page itself"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				}
-			},
-			"inclusion": {
-				"status": "review",
-				"reason": "no register unit matches the page",
-				"suggestedCategories": [],
-				"providerType": "offentlig"
-			}
-		},
-		{
-			"unitId": "url:asnes.kommune.no/tjenester/helse-omsorg-og-velferd/frisklivssentralen/sterk-stodig-seniortrening",
-			"sources": [
-				{
-					"kind": "page",
-					"ref": "https://www.asnes.kommune.no/tjenester/helse-omsorg-og-velferd/frisklivssentralen/sterk-stodig-seniortrening/"
-				}
-			],
-			"fields": {
-				"name": {
-					"status": "accepted",
-					"value": "\"Sterk & stødig\" seniortrening",
-					"origin": "unitPage",
-					"sourceUrl": "https://www.asnes.kommune.no/tjenester/helse-omsorg-og-velferd/frisklivssentralen/sterk-stodig-seniortrening/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"\"Sterk & stødig\" seniortrening"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:35:21Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"phone": {
-					"status": "accepted",
-					"value": "62 95 66 00",
-					"role": "Sentralbord",
-					"origin": "register",
-					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/964948232",
-					"evidence": {
-						"kind": "register",
-						"register": "brreg",
-						"recordId": "964948232"
-					},
-					"fetchedAt": "2026-11-18T13:35:21Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true,
-							"reason": "register brreg (nlod)"
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "register brreg"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"email": {
-					"status": "dropped",
-					"sourceUrl": "https://www.asnes.kommune.no/tjenester/helse-omsorg-og-velferd/frisklivssentralen/sterk-stodig-seniortrening/",
-					"fetchedAt": "2026-11-18T13:35:21Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": false,
-							"onFail": "drop",
-							"reason": "the email may be a person's own"
-						}
-					],
-					"reason": "safety: the email may be a person's own"
-				},
-				"website": {
-					"status": "accepted",
-					"value": "https://www.asnes.kommune.no/tjenester/helse-omsorg-og-velferd/frisklivssentralen/sterk-stodig-seniortrening/",
-					"origin": "unitPage",
-					"sourceUrl": "https://www.asnes.kommune.no/tjenester/helse-omsorg-og-velferd/frisklivssentralen/sterk-stodig-seniortrening/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"\"Sterk & stødig\" seniortrening"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:35:21Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "the source page itself"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"lowThreshold": {
-					"status": "accepted",
-					"value": false,
-					"origin": "unitPage",
-					"sourceUrl": "https://www.asnes.kommune.no/tjenester/helse-omsorg-og-velferd/frisklivssentralen/sterk-stodig-seniortrening/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"[navn] å delta på \"[navn] og stødig\" betaler man en egenandel på kr.",
-							"200,- pr."
-						]
-					},
-					"fetchedAt": "2026-11-18T13:35:21Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true,
-							"reason": "the service itself costs money"
-						}
-					]
-				}
-			},
-			"inclusion": {
-				"status": "review",
-				"reason": "no register unit matches the page",
-				"suggestedCategories": [],
-				"providerType": "offentlig"
-			}
-		},
-		{
-			"unitId": "url:asnes.kommune.no/tjenester/helse-omsorg-og-velferd/helsestasjon/helsetilbud-for-ungdom",
-			"sources": [
-				{
-					"kind": "page",
-					"ref": "https://www.asnes.kommune.no/tjenester/helse-omsorg-og-velferd/helsestasjon/helsetilbud-for-ungdom/"
-				},
-				{
-					"kind": "page",
-					"ref": "https://www.asnes.kommune.no/tjenester/helse-omsorg-og-velferd/helsestasjon/helsetilbud-for-ungdom/"
-				}
-			],
-			"fields": {
-				"name": {
-					"status": "review",
-					"value": "Helsetilbud for ungdom",
-					"origin": "unitPage",
-					"sourceUrl": "https://www.asnes.kommune.no/tjenester/helse-omsorg-og-velferd/helsestasjon/helsetilbud-for-ungdom/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"Helsetilbud for ungdom"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:35:53Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					],
-					"reason": "the page is shared by 2 units"
-				},
-				"phone": {
-					"status": "accepted",
-					"value": "62 95 66 00",
-					"role": "Sentralbord",
-					"origin": "register",
-					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/964948232",
-					"evidence": {
-						"kind": "register",
-						"register": "brreg",
-						"recordId": "964948232"
-					},
-					"fetchedAt": "2026-11-18T13:35:53Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true,
-							"reason": "register brreg (nlod)"
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "register brreg"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"email": {
-					"status": "dropped",
-					"sourceUrl": "https://www.asnes.kommune.no/tjenester/helse-omsorg-og-velferd/helsestasjon/helsetilbud-for-ungdom/",
-					"fetchedAt": "2026-11-18T13:35:53Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": false,
-							"onFail": "review",
-							"reason": "12 other source(s) disagree"
-						},
-						{
-							"gate": "safety",
-							"pass": false,
-							"onFail": "drop",
-							"reason": "the email may be a person's own"
-						}
-					],
-					"reason": "safety: the email may be a person's own"
-				},
-				"website": {
-					"status": "accepted",
-					"value": "https://www.asnes.kommune.no/tjenester/helse-omsorg-og-velferd/helsestasjon/helsetilbud-for-ungdom/",
-					"origin": "unitPage",
-					"sourceUrl": "https://www.asnes.kommune.no/tjenester/helse-omsorg-og-velferd/helsestasjon/helsetilbud-for-ungdom/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"Helsetilbud for ungdom"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:35:53Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "the source page itself"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"lowThreshold": {
-					"status": "review",
-					"value": false,
-					"origin": "unitPage",
-					"sourceUrl": "https://www.asnes.kommune.no/tjenester/helse-omsorg-og-velferd/helsestasjon/helsetilbud-for-ungdom/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"[navn] er lavterskeltilbud til kommunens ungdom.",
-							"[navn] for ungdom ([navn]) og [navn] arena er gratis, og [navn] kan ta kontakt uten henvisning eller timeavtale.",
-							"[navn] oss kan [navn] komme [navn] drop-in-besøk eller [navn] kan bestille time [navn] forhånd.",
-							"[navn] er gratis!",
-							"[navn] kan [navn] hente gratis kondomer og informasjonsmateriell/brosjyrer.",
-							"[navn] arena er et lavterskeltilbud innen psykisk helse og rus for ungdom mellom 13 og 25 år.",
-							"[navn] betyr det er enkelt å bli med eller få hjelp.",
-							"[navn] trenger ingen henvisning, og vi hjelper deg å finne ut hva som passer best for deg."
-						]
-					},
-					"fetchedAt": "2026-11-18T13:35:53Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": false,
-							"onFail": "review",
-							"reason": "the referral quotes disagree or the negation is unclear"
-						}
-					],
-					"reason": "safety: the referral quotes disagree or the negation is unclear"
-				}
-			},
-			"inclusion": {
-				"status": "review",
-				"reason": "no register unit matches the page",
-				"suggestedCategories": [],
-				"providerType": "offentlig"
-			}
-		},
-		{
-			"unitId": "url:asnes.kommune.no/tjenester/helse-omsorg-og-velferd/helsestasjon/icdp",
-			"sources": [
-				{
-					"kind": "page",
-					"ref": "https://www.asnes.kommune.no/tjenester/helse-omsorg-og-velferd/helsestasjon/icdp/"
-				}
-			],
-			"fields": {
-				"name": {
-					"status": "accepted",
-					"value": "ICDP i Åsnes våren 2026",
-					"origin": "unitPage",
-					"sourceUrl": "https://www.asnes.kommune.no/tjenester/helse-omsorg-og-velferd/helsestasjon/icdp/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"ICDP i Åsnes våren 2026"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:35:58Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"phone": {
-					"status": "accepted",
-					"value": "62 95 66 00",
-					"role": "Sentralbord",
-					"origin": "register",
-					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/964948232",
-					"evidence": {
-						"kind": "register",
-						"register": "brreg",
-						"recordId": "964948232"
-					},
-					"fetchedAt": "2026-11-18T13:35:58Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true,
-							"reason": "register brreg (nlod)"
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "register brreg"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"email": {
-					"status": "dropped",
-					"sourceUrl": "https://www.asnes.kommune.no/tjenester/helse-omsorg-og-velferd/helsestasjon/icdp/",
-					"fetchedAt": "2026-11-18T13:35:58Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": false,
-							"onFail": "drop",
-							"reason": "the email may be a person's own"
-						}
-					],
-					"reason": "safety: the email may be a person's own"
-				},
-				"website": {
-					"status": "accepted",
-					"value": "https://www.asnes.kommune.no/tjenester/helse-omsorg-og-velferd/helsestasjon/icdp/",
-					"origin": "unitPage",
-					"sourceUrl": "https://www.asnes.kommune.no/tjenester/helse-omsorg-og-velferd/helsestasjon/icdp/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"ICDP i Åsnes våren 2026"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:35:58Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "the source page itself"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				}
-			},
-			"inclusion": {
-				"status": "review",
-				"reason": "no register unit matches the page",
-				"suggestedCategories": [],
-				"providerType": "offentlig"
-			}
-		},
-		{
-			"unitId": "url:asnes.kommune.no/tjenester/helse-omsorg-og-velferd/helsestasjon/nok-misbruk-og-overgrep",
-			"sources": [
-				{
-					"kind": "page",
-					"ref": "https://www.asnes.kommune.no/tjenester/helse-omsorg-og-velferd/helsestasjon/nok-misbruk-og-overgrep/"
-				}
-			],
-			"fields": {
-				"name": {
-					"status": "accepted",
-					"value": "NOK: Misbruk og overgrep",
-					"origin": "unitPage",
-					"sourceUrl": "https://www.asnes.kommune.no/tjenester/helse-omsorg-og-velferd/helsestasjon/nok-misbruk-og-overgrep/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"NOK: Misbruk og overgrep"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:36:09Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"phone": {
-					"status": "accepted",
-					"value": "62 95 66 00",
-					"role": "Sentralbord",
-					"origin": "register",
-					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/964948232",
-					"evidence": {
-						"kind": "register",
-						"register": "brreg",
-						"recordId": "964948232"
-					},
-					"fetchedAt": "2026-11-18T13:36:09Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true,
-							"reason": "register brreg (nlod)"
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "register brreg"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"email": {
-					"status": "accepted",
-					"value": "post@nokelverum.no",
-					"origin": "unitPage",
-					"sourceUrl": "https://www.asnes.kommune.no/tjenester/helse-omsorg-og-velferd/helsestasjon/nok-misbruk-og-overgrep/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"E-post: post@nokelverum.no"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:36:09Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"website": {
-					"status": "accepted",
-					"value": "https://www.asnes.kommune.no/tjenester/helse-omsorg-og-velferd/helsestasjon/nok-misbruk-og-overgrep/",
-					"origin": "unitPage",
-					"sourceUrl": "https://www.asnes.kommune.no/tjenester/helse-omsorg-og-velferd/helsestasjon/nok-misbruk-og-overgrep/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"NOK: Misbruk og overgrep"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:36:09Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "the source page itself"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"lowThreshold": {
-					"status": "review",
-					"value": false,
-					"origin": "unitPage",
-					"sourceUrl": "https://www.asnes.kommune.no/tjenester/helse-omsorg-og-velferd/helsestasjon/nok-misbruk-og-overgrep/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"[navn] trengs ikke henvisning eller anmeldelse for å få hjelp."
-						]
-					},
-					"fetchedAt": "2026-11-18T13:36:09Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": false,
-							"onFail": "review",
-							"reason": "the referral quotes disagree or the negation is unclear"
-						}
-					],
-					"reason": "safety: the referral quotes disagree or the negation is unclear"
-				}
-			},
-			"inclusion": {
-				"status": "review",
-				"reason": "no register unit matches the page",
-				"suggestedCategories": [],
-				"providerType": "offentlig"
-			}
-		},
-		{
 			"unitId": "url:asnes.kommune.no/tjenester/helse-omsorg-og-velferd/helsestasjon/pip-klubben",
 			"sources": [
 				{
@@ -2629,7 +982,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:36:15Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2666,7 +1019,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:36:15Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2695,7 +1048,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.asnes.kommune.no/tjenester/helse-omsorg-og-velferd/helsestasjon/pip-klubben/",
 					"fetchedAt": "2026-11-18T13:36:15Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2736,7 +1089,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:36:15Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2774,7 +1127,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:36:15Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2811,170 +1164,6 @@
 			}
 		},
 		{
-			"unitId": "url:asnes.kommune.no/tjenester/helse-omsorg-og-velferd/helsestasjon/slt-koordinator",
-			"sources": [
-				{
-					"kind": "page",
-					"ref": "https://www.asnes.kommune.no/tjenester/helse-omsorg-og-velferd/helsestasjon/slt-koordinator/"
-				}
-			],
-			"fields": {
-				"name": {
-					"status": "accepted",
-					"value": "SLT-koordinator",
-					"origin": "unitPage",
-					"sourceUrl": "https://www.asnes.kommune.no/tjenester/helse-omsorg-og-velferd/helsestasjon/slt-koordinator/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"SLT-koordinator"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:36:36Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"phone": {
-					"status": "accepted",
-					"value": "62 95 66 00",
-					"role": "Sentralbord",
-					"origin": "register",
-					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/964948232",
-					"evidence": {
-						"kind": "register",
-						"register": "brreg",
-						"recordId": "964948232"
-					},
-					"fetchedAt": "2026-11-18T13:36:36Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true,
-							"reason": "register brreg (nlod)"
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "register brreg"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"email": {
-					"status": "dropped",
-					"sourceUrl": "https://www.asnes.kommune.no/tjenester/helse-omsorg-og-velferd/helsestasjon/slt-koordinator/",
-					"fetchedAt": "2026-11-18T13:36:36Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": false,
-							"onFail": "review",
-							"reason": "1 other source(s) disagree"
-						},
-						{
-							"gate": "safety",
-							"pass": false,
-							"onFail": "drop",
-							"reason": "the email may be a person's own"
-						}
-					],
-					"reason": "safety: the email may be a person's own"
-				},
-				"website": {
-					"status": "accepted",
-					"value": "https://www.asnes.kommune.no/tjenester/helse-omsorg-og-velferd/helsestasjon/slt-koordinator/",
-					"origin": "unitPage",
-					"sourceUrl": "https://www.asnes.kommune.no/tjenester/helse-omsorg-og-velferd/helsestasjon/slt-koordinator/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"SLT-koordinator"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:36:36Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "the source page itself"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				}
-			},
-			"inclusion": {
-				"status": "review",
-				"reason": "no register unit matches the page",
-				"suggestedCategories": [],
-				"providerType": "offentlig"
-			}
-		},
-		{
 			"unitId": "url:asnes.kommune.no/tjenester/helse-omsorg-og-velferd/krise-og-helsehjelp/krisesenter",
 			"sources": [
 				{
@@ -2995,7 +1184,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:37:20Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3032,7 +1221,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:37:20Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3074,7 +1263,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:37:20Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3115,7 +1304,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:37:20Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3152,7 +1341,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:37:20Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3192,7 +1381,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:37:20Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3232,377 +1421,6 @@
 			}
 		},
 		{
-			"unitId": "url:asnes.kommune.no/tjenester/helse-omsorg-og-velferd/krise-og-helsehjelp/nok-misbruk-og-overgrep",
-			"sources": [
-				{
-					"kind": "page",
-					"ref": "https://www.asnes.kommune.no/tjenester/helse-omsorg-og-velferd/krise-og-helsehjelp/nok-misbruk-og-overgrep/"
-				}
-			],
-			"fields": {
-				"name": {
-					"status": "accepted",
-					"value": "NOK: Misbruk og overgrep",
-					"origin": "unitPage",
-					"sourceUrl": "https://www.asnes.kommune.no/tjenester/helse-omsorg-og-velferd/krise-og-helsehjelp/nok-misbruk-og-overgrep/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"NOK: Misbruk og overgrep"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:37:31Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"phone": {
-					"status": "accepted",
-					"value": "62 95 66 00",
-					"role": "Sentralbord",
-					"origin": "register",
-					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/964948232",
-					"evidence": {
-						"kind": "register",
-						"register": "brreg",
-						"recordId": "964948232"
-					},
-					"fetchedAt": "2026-11-18T13:37:31Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true,
-							"reason": "register brreg (nlod)"
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "register brreg"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"email": {
-					"status": "accepted",
-					"value": "post@nokelverum.no",
-					"origin": "unitPage",
-					"sourceUrl": "https://www.asnes.kommune.no/tjenester/helse-omsorg-og-velferd/krise-og-helsehjelp/nok-misbruk-og-overgrep/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"E-post: post@nokelverum.no"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:37:31Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"website": {
-					"status": "accepted",
-					"value": "https://www.asnes.kommune.no/tjenester/helse-omsorg-og-velferd/krise-og-helsehjelp/nok-misbruk-og-overgrep/",
-					"origin": "unitPage",
-					"sourceUrl": "https://www.asnes.kommune.no/tjenester/helse-omsorg-og-velferd/krise-og-helsehjelp/nok-misbruk-og-overgrep/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"NOK: Misbruk og overgrep"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:37:31Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "the source page itself"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"lowThreshold": {
-					"status": "review",
-					"value": false,
-					"origin": "unitPage",
-					"sourceUrl": "https://www.asnes.kommune.no/tjenester/helse-omsorg-og-velferd/krise-og-helsehjelp/nok-misbruk-og-overgrep/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"[navn] trengs ikke henvisning eller anmeldelse for å få hjelp."
-						]
-					},
-					"fetchedAt": "2026-11-18T13:37:31Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": false,
-							"onFail": "review",
-							"reason": "the referral quotes disagree or the negation is unclear"
-						}
-					],
-					"reason": "safety: the referral quotes disagree or the negation is unclear"
-				}
-			},
-			"inclusion": {
-				"status": "review",
-				"reason": "no register unit matches the page",
-				"suggestedCategories": [],
-				"providerType": "offentlig"
-			}
-		},
-		{
-			"unitId": "url:asnes.kommune.no/tjenester/helse-omsorg-og-velferd/nav/brukerutvalg",
-			"sources": [
-				{
-					"kind": "page",
-					"ref": "https://www.asnes.kommune.no/tjenester/helse-omsorg-og-velferd/nav/brukerutvalg/"
-				}
-			],
-			"fields": {
-				"name": {
-					"status": "accepted",
-					"value": "Brukerutvalg NAV Kongsvingerregionen",
-					"origin": "unitPage",
-					"sourceUrl": "https://www.asnes.kommune.no/tjenester/helse-omsorg-og-velferd/nav/brukerutvalg/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"Brukerutvalg NAV Kongsvingerregionen"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:37:47Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"phone": {
-					"status": "accepted",
-					"value": "62 95 66 00",
-					"role": "Sentralbord",
-					"origin": "register",
-					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/964948232",
-					"evidence": {
-						"kind": "register",
-						"register": "brreg",
-						"recordId": "964948232"
-					},
-					"fetchedAt": "2026-11-18T13:37:47Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true,
-							"reason": "register brreg (nlod)"
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "register brreg"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"email": {
-					"status": "dropped",
-					"sourceUrl": "https://www.asnes.kommune.no/tjenester/helse-omsorg-og-velferd/nav/brukerutvalg/",
-					"fetchedAt": "2026-11-18T13:37:47Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": false,
-							"onFail": "drop",
-							"reason": "the email may be a person's own"
-						}
-					],
-					"reason": "safety: the email may be a person's own"
-				},
-				"website": {
-					"status": "accepted",
-					"value": "https://www.asnes.kommune.no/tjenester/helse-omsorg-og-velferd/nav/brukerutvalg/",
-					"origin": "unitPage",
-					"sourceUrl": "https://www.asnes.kommune.no/tjenester/helse-omsorg-og-velferd/nav/brukerutvalg/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"Brukerutvalg NAV Kongsvingerregionen"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:37:47Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "the source page itself"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				}
-			},
-			"inclusion": {
-				"status": "review",
-				"reason": "no register unit matches the page",
-				"suggestedCategories": [],
-				"providerType": "offentlig"
-			}
-		},
-		{
 			"unitId": "url:asnes.kommune.no/tjenester/helse-omsorg-og-velferd/nav/gjeldsradgiving",
 			"sources": [
 				{
@@ -3623,7 +1441,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:38:03Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3660,7 +1478,7 @@
 						"recordId": "964948232"
 					},
 					"fetchedAt": "2026-11-18T13:38:03Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3699,7 +1517,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:38:03Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3740,7 +1558,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:38:03Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3799,7 +1617,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:38:20Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3836,7 +1654,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:38:20Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3866,7 +1684,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.asnes.kommune.no/tjenester/helse-omsorg-og-velferd/nav/nav-solor/",
 					"fetchedAt": "2026-11-18T13:38:20Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3907,211 +1725,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:38:20Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": false,
-							"onFail": "review",
-							"reason": "the referral quotes disagree or the negation is unclear"
-						}
-					],
-					"reason": "safety: the referral quotes disagree or the negation is unclear"
-				}
-			},
-			"inclusion": {
-				"status": "review",
-				"reason": "no register unit matches the page",
-				"suggestedCategories": [],
-				"providerType": "offentlig"
-			}
-		},
-		{
-			"unitId": "url:asnes.kommune.no/tjenester/kultur-idrett-og-fritid/flisa-ungdomshus",
-			"sources": [
-				{
-					"kind": "page",
-					"ref": "https://www.asnes.kommune.no/tjenester/kultur-idrett-og-fritid/flisa-ungdomshus/"
-				}
-			],
-			"fields": {
-				"name": {
-					"status": "accepted",
-					"value": "Flisa ungdomshus",
-					"origin": "unitPage",
-					"sourceUrl": "https://www.asnes.kommune.no/tjenester/kultur-idrett-og-fritid/flisa-ungdomshus/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"Flisa ungdomshus"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:39:52Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"phone": {
-					"status": "accepted",
-					"value": "62 95 66 00",
-					"role": "Sentralbord",
-					"origin": "register",
-					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/964948232",
-					"evidence": {
-						"kind": "register",
-						"register": "brreg",
-						"recordId": "964948232"
-					},
-					"fetchedAt": "2026-11-18T13:39:52Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true,
-							"reason": "register brreg (nlod)"
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "register brreg"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"email": {
-					"status": "dropped",
-					"sourceUrl": "https://www.asnes.kommune.no/tjenester/kultur-idrett-og-fritid/flisa-ungdomshus/",
-					"fetchedAt": "2026-11-18T13:39:52Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": false,
-							"onFail": "review",
-							"reason": "1 other source(s) disagree"
-						},
-						{
-							"gate": "safety",
-							"pass": false,
-							"onFail": "drop",
-							"reason": "the email may be a person's own"
-						}
-					],
-					"reason": "safety: the email may be a person's own"
-				},
-				"website": {
-					"status": "accepted",
-					"value": "https://www.asnes.kommune.no/tjenester/kultur-idrett-og-fritid/flisa-ungdomshus/",
-					"origin": "unitPage",
-					"sourceUrl": "https://www.asnes.kommune.no/tjenester/kultur-idrett-og-fritid/flisa-ungdomshus/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"Flisa ungdomshus"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:39:52Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "the source page itself"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"lowThreshold": {
-					"status": "review",
-					"value": false,
-					"origin": "unitPage",
-					"sourceUrl": "https://www.asnes.kommune.no/tjenester/kultur-idrett-og-fritid/flisa-ungdomshus/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"[navn] ungdomshus er et gratis ungdomsstyrt og rusfritt lavterskeltilbud til barn og unge i Åsnes."
-						]
-					},
-					"fetchedAt": "2026-11-18T13:39:52Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",

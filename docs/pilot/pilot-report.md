@@ -7,7 +7,7 @@ I score the committed lock and curated files with `npm run score`, against the a
 | Rule | Measured | Target | Result |
 |---|---|---|---|
 | 1. Zero wrong values in the key kommuner | 3 wrong. Differ from the key: 43; ruled key stale or right by me: 40 | 0 | fail |
-| 2. At most 1 unit in 10 with a field in review, in all pilot kommuner | 5 of 6 units (83.3%). Waiting for their inclusion answer, not counted: 2685 | at most 1 in 10 | fail |
+| 2. At most 1 unit in 10 with a field in review, in all pilot kommuner | 5 of 6 units (83.3%). Waiting for their inclusion answer, not counted: 2246 | at most 1 in 10 | fail |
 | 3. At least 9 in 10 key rows found in the key kommuner | 34 of 121 (28.1%) | at least 109 of 121 | fail |
 | 4. Lavterskel badges match the key, apart from the rows I decide once | rows that differ: none | none | pass |
 | 5. Zero wrong values in the sample outside the key | 1 wrong. Fields checked by me: 5 of 5; units drawn: 2 of 20 | 0, with every sampled field checked by me | fail |
@@ -20,87 +20,87 @@ Done when every disagreement has my ruling and every sampled field my check: dis
 
 | Kommune | Units | Waiting for inclusion | Units with review | Accepted fields | Review fields | Dropped fields | Note |
 |---|---|---|---|---|---|---|---|
-| 0301 Oslo | 1308 | 1306 | 2 | 2590 | 623 | 435 |  |
-| 3401 Kongsvinger | 134 | 133 | 1 | 386 | 58 | 107 |  |
-| 3403 Hamar | 91 | 90 | 1 | 237 | 57 | 67 |  |
-| 3405 Lillehammer | 71 | 71 | 0 | 162 | 33 | 33 |  |
-| 3407 Gjøvik | 62 | 62 | 0 | 155 | 31 | 35 |  |
+| 0301 Oslo | 1302 | 1300 | 2 | 2568 | 621 | 431 |  |
+| 3401 Kongsvinger | 73 | 72 | 1 | 183 | 47 | 56 |  |
+| 3403 Hamar | 73 | 72 | 1 | 177 | 50 | 54 |  |
+| 3405 Lillehammer | 52 | 52 | 0 | 104 | 26 | 14 |  |
+| 3407 Gjøvik | 47 | 47 | 0 | 107 | 25 | 22 |  |
 | 3411 Ringsaker | 35 | 35 | 0 | 69 | 12 | 9 |  |
-| 3412 Løten | 76 | 75 | 1 | 203 | 86 | 92 |  |
-| 3413 Stange | 106 | 106 | 0 | 268 | 100 | 68 |  |
-| 3414 Nord-Odal | 39 | 39 | 0 | 105 | 50 | 37 |  |
-| 3415 Sør-Odal | 49 | 49 | 0 | 135 | 53 | 22 |  |
-| 3416 Eidskog | 11 | 11 | 0 | 30 | 2 | 5 |  |
-| 3417 Grue | 36 | 36 | 0 | 115 | 27 | 9 |  |
-| 3418 Åsnes | 24 | 24 | 0 | 71 | 14 | 13 |  |
-| 3419 Våler (Innlandet) | 37 | 37 | 0 | 95 | 34 | 32 |  |
-| 3420 Elverum | 100 | 100 | 0 | 295 | 61 | 61 |  |
-| 3421 Trysil | 30 | 30 | 0 | 83 | 19 | 10 |  |
-| 3422 Åmot | 8 | 8 | 0 | 22 | 4 | 3 |  |
-| 3423 Stor-Elvdal | 26 | 26 | 0 | 88 | 9 | 5 |  |
-| 3424 Rendalen | 11 | 11 | 0 | 23 | 0 | 4 |  |
-| 3425 Engerdal | 16 | 16 | 0 | 46 | 6 | 9 |  |
-| 3426 Tolga | 14 | 14 | 0 | 32 | 14 | 6 |  |
+| 3412 Løten | 68 | 67 | 1 | 177 | 83 | 85 |  |
+| 3413 Stange | 91 | 91 | 0 | 215 | 98 | 61 |  |
+| 3414 Nord-Odal | 37 | 37 | 0 | 97 | 48 | 37 |  |
+| 3415 Sør-Odal | 45 | 45 | 0 | 123 | 50 | 18 |  |
+| 3416 Eidskog | 9 | 9 | 0 | 23 | 2 | 3 |  |
+| 3417 Grue | 31 | 31 | 0 | 97 | 25 | 6 |  |
+| 3418 Åsnes | 11 | 11 | 0 | 30 | 8 | 2 |  |
+| 3419 Våler (Innlandet) | 30 | 30 | 0 | 74 | 33 | 25 |  |
+| 3420 Elverum | 27 | 27 | 0 | 59 | 18 | 10 |  |
+| 3421 Trysil | 21 | 21 | 0 | 51 | 16 | 4 |  |
+| 3422 Åmot | 7 | 7 | 0 | 19 | 4 | 2 |  |
+| 3423 Stor-Elvdal | 11 | 11 | 0 | 30 | 6 | 1 |  |
+| 3424 Rendalen | 6 | 6 | 0 | 7 | 0 | 0 |  |
+| 3425 Engerdal | 9 | 9 | 0 | 23 | 3 | 3 |  |
+| 3426 Tolga | 11 | 11 | 0 | 23 | 13 | 3 |  |
 | 3427 Tynset | 13 | 13 | 0 | 27 | 5 | 1 |  |
-| 3428 Alvdal | 8 | 8 | 0 | 21 | 5 | 2 |  |
-| 3429 Folldal | 11 | 11 | 0 | 36 | 2 | 8 |  |
-| 3430 Os | 12 | 12 | 0 | 33 | 9 | 8 |  |
+| 3428 Alvdal | 6 | 6 | 0 | 15 | 3 | 0 |  |
+| 3429 Folldal | 2 | 2 | 0 | 6 | 1 | 0 |  |
+| 3430 Os | 8 | 8 | 0 | 18 | 8 | 6 |  |
 | 3431 Dovre | 13 | 13 | 0 | 34 | 4 | 1 |  |
-| 3432 Lesja | 8 | 8 | 0 | 23 | 4 | 3 |  |
+| 3432 Lesja | 7 | 7 | 0 | 20 | 4 | 2 |  |
 | 3433 Skjåk | 6 | 6 | 0 | 17 | 2 | 1 |  |
 | 3434 Lom | 7 | 7 | 0 | 14 | 3 | 1 |  |
-| 3435 Vågå | 13 | 13 | 0 | 31 | 4 | 1 |  |
-| 3436 Nord-Fron | 14 | 14 | 0 | 42 | 3 | 8 |  |
-| 3437 Sel | 35 | 35 | 0 | 88 | 14 | 15 |  |
-| 3438 Sør-Fron | 22 | 22 | 0 | 61 | 11 | 10 |  |
-| 3439 Ringebu | 8 | 8 | 0 | 24 | 1 | 2 |  |
-| 3440 Øyer | 26 | 26 | 0 | 83 | 13 | 15 |  |
-| 3441 Gausdal | 36 | 36 | 0 | 99 | 31 | 23 |  |
+| 3435 Vågå | 11 | 11 | 0 | 24 | 4 | 0 |  |
+| 3436 Nord-Fron | 5 | 5 | 0 | 13 | 0 | 0 |  |
+| 3437 Sel | 22 | 22 | 0 | 45 | 9 | 3 |  |
+| 3438 Sør-Fron | 12 | 12 | 0 | 29 | 10 | 2 |  |
+| 3439 Ringebu | 7 | 7 | 0 | 21 | 1 | 1 |  |
+| 3440 Øyer | 12 | 12 | 0 | 36 | 11 | 4 |  |
+| 3441 Gausdal | 22 | 22 | 0 | 54 | 23 | 11 |  |
 | 3442 Østre Toten | 11 | 11 | 0 | 26 | 4 | 1 |  |
-| 3443 Vestre Toten | 36 | 36 | 0 | 98 | 21 | 16 |  |
-| 3446 Gran | 76 | 75 | 0 | 229 | 23 | 50 |  |
+| 3443 Vestre Toten | 24 | 24 | 0 | 58 | 19 | 8 |  |
+| 3446 Gran | 33 | 32 | 0 | 76 | 11 | 13 |  |
 | 3447 Søndre Land | 3 | 3 | 0 | 5 | 0 | 1 |  |
 | 3448 Nordre Land | 3 | 3 | 0 | 11 | 0 | 0 |  |
-| 3449 Sør-Aurdal | 6 | 6 | 0 | 12 | 2 | 4 |  |
-| 3450 Etnedal | 9 | 9 | 0 | 28 | 3 | 8 |  |
-| 3451 Nord-Aurdal | 12 | 12 | 0 | 32 | 1 | 4 |  |
-| 3452 Vestre Slidre | 8 | 8 | 0 | 18 | 3 | 4 |  |
-| 3453 Øystre Slidre | 7 | 7 | 0 | 16 | 3 | 3 |  |
-| 3454 Vang | 4 | 4 | 0 | 7 | 2 | 1 |  |
+| 3449 Sør-Aurdal | 4 | 4 | 0 | 6 | 2 | 2 |  |
+| 3450 Etnedal | 1 | 1 | 0 | 3 | 1 | 0 |  |
+| 3451 Nord-Aurdal | 9 | 9 | 0 | 22 | 1 | 1 |  |
+| 3452 Vestre Slidre | 7 | 7 | 0 | 15 | 3 | 3 |  |
+| 3453 Øystre Slidre | 5 | 5 | 0 | 10 | 3 | 1 |  |
+| 3454 Vang | 3 | 3 | 0 | 4 | 2 | 0 |  |
 
 ## 3. Review reasons, ranked
 
-1466 fields are in review. A field with more than one reason counts under each.
+1322 fields are in review. A field with more than one reason counts under each.
 
 | Fields | Gate | Reason |
 |---|---|---|
 | 429 | safety | a mobile on the unit page needs its role label |
-| 254 | safety | the referral quotes disagree or the negation is unclear |
-| 242 | validity | Kartverket does not know the address |
-| 202 | safety | no quote on referral |
+| 241 | validity | Kartverket does not know the address |
+| 208 | safety | the referral quotes disagree or the negation is unclear |
 | 194 | rule | a number next to a possible name, with no role word |
-| 160 | agreement | 1 other source(s) disagree |
-| 61 | rule | the page is shared by 2 units |
-| 58 | agreement | 2 other source(s) disagree |
-| 44 | safety | free and paid quotes together need my eye |
+| 161 | safety | no quote on referral |
+| 133 | agreement | 1 other source(s) disagree |
+| 55 | agreement | 2 other source(s) disagree |
+| 51 | rule | the page is shared by 2 units |
+| 35 | safety | free and paid quotes together need my eye |
 | 25 | rule | the hours are longer than 200 characters |
 | 25 | validity | hours are longer than 200 characters |
 | 19 | rule | the page is shared by 19 units |
-| 18 | agreement | 3 other source(s) disagree |
+| 17 | agreement | 3 other source(s) disagree |
 | 16 | rule | the page is shared by 4 units |
-| 12 | rule | the page is shared by 3 units |
+| 10 | rule | the page is shared by 3 units |
 | 7 | rule | the page is shared by 6 units |
-| 6 | agreement | 4 other source(s) disagree |
+| 4 | agreement | 4 other source(s) disagree |
 | 4 | agreement | 5 other source(s) disagree |
 | 3 | agreement | 6 other source(s) disagree |
 | 3 | rule | place part does not match Kartverket |
-| 3 | safety | no quote on cost |
 | 2 | agreement | 7 other source(s) disagree |
-| 2 | agreement | 8 other source(s) disagree |
 | 2 | rule | a short number with only "ring" beside it |
 | 2 | rule | a time the formatter cannot read |
 | 2 | rule | the page is shared by 8 units |
+| 2 | safety | no quote on cost |
 | 1 | agreement | 12 other source(s) disagree |
+| 1 | agreement | 8 other source(s) disagree |
 | 1 | grounding | the always-open quotes are not a plain claim with clean neighbours |
 | 1 | rule | Nav lists a note on the hours |
 | 1 | rule | Nav lists appointment-only hours |
@@ -109,57 +109,57 @@ Done when every disagreement has my ruling and every sampled field my check: dis
 
 ## 4. Inclusion questions
 
-2685 units wait for my "include this unit?" answer. My time for them: about 1343 minutes. That is an estimate at 30 seconds a question; each answer is saved in the curated file and never asked again.
+2246 units wait for my "include this unit?" answer. My time for them: about 1123 minutes. That is an estimate at 30 seconds a question; each answer is saved in the curated file and never asked again.
 
 | Kommune | Questions |
 |---|---|
-| 0301 Oslo | 1306 |
-| 3401 Kongsvinger | 133 |
-| 3403 Hamar | 90 |
-| 3405 Lillehammer | 71 |
-| 3407 Gjøvik | 62 |
+| 0301 Oslo | 1300 |
+| 3401 Kongsvinger | 72 |
+| 3403 Hamar | 72 |
+| 3405 Lillehammer | 52 |
+| 3407 Gjøvik | 47 |
 | 3411 Ringsaker | 35 |
-| 3412 Løten | 75 |
-| 3413 Stange | 106 |
-| 3414 Nord-Odal | 39 |
-| 3415 Sør-Odal | 49 |
-| 3416 Eidskog | 11 |
-| 3417 Grue | 36 |
-| 3418 Åsnes | 24 |
-| 3419 Våler (Innlandet) | 37 |
-| 3420 Elverum | 100 |
-| 3421 Trysil | 30 |
-| 3422 Åmot | 8 |
-| 3423 Stor-Elvdal | 26 |
-| 3424 Rendalen | 11 |
-| 3425 Engerdal | 16 |
-| 3426 Tolga | 14 |
+| 3412 Løten | 67 |
+| 3413 Stange | 91 |
+| 3414 Nord-Odal | 37 |
+| 3415 Sør-Odal | 45 |
+| 3416 Eidskog | 9 |
+| 3417 Grue | 31 |
+| 3418 Åsnes | 11 |
+| 3419 Våler (Innlandet) | 30 |
+| 3420 Elverum | 27 |
+| 3421 Trysil | 21 |
+| 3422 Åmot | 7 |
+| 3423 Stor-Elvdal | 11 |
+| 3424 Rendalen | 6 |
+| 3425 Engerdal | 9 |
+| 3426 Tolga | 11 |
 | 3427 Tynset | 13 |
-| 3428 Alvdal | 8 |
-| 3429 Folldal | 11 |
-| 3430 Os | 12 |
+| 3428 Alvdal | 6 |
+| 3429 Folldal | 2 |
+| 3430 Os | 8 |
 | 3431 Dovre | 13 |
-| 3432 Lesja | 8 |
+| 3432 Lesja | 7 |
 | 3433 Skjåk | 6 |
 | 3434 Lom | 7 |
-| 3435 Vågå | 13 |
-| 3436 Nord-Fron | 14 |
-| 3437 Sel | 35 |
-| 3438 Sør-Fron | 22 |
-| 3439 Ringebu | 8 |
-| 3440 Øyer | 26 |
-| 3441 Gausdal | 36 |
+| 3435 Vågå | 11 |
+| 3436 Nord-Fron | 5 |
+| 3437 Sel | 22 |
+| 3438 Sør-Fron | 12 |
+| 3439 Ringebu | 7 |
+| 3440 Øyer | 12 |
+| 3441 Gausdal | 22 |
 | 3442 Østre Toten | 11 |
-| 3443 Vestre Toten | 36 |
-| 3446 Gran | 75 |
+| 3443 Vestre Toten | 24 |
+| 3446 Gran | 32 |
 | 3447 Søndre Land | 3 |
 | 3448 Nordre Land | 3 |
-| 3449 Sør-Aurdal | 6 |
-| 3450 Etnedal | 9 |
-| 3451 Nord-Aurdal | 12 |
-| 3452 Vestre Slidre | 8 |
-| 3453 Øystre Slidre | 7 |
-| 3454 Vang | 4 |
+| 3449 Sør-Aurdal | 4 |
+| 3450 Etnedal | 1 |
+| 3451 Nord-Aurdal | 9 |
+| 3452 Vestre Slidre | 7 |
+| 3453 Øystre Slidre | 5 |
+| 3454 Vang | 3 |
 
 ## 5. Recall
 
@@ -209,7 +209,7 @@ Found 34 of 121 key rows in the key kommuner. A row counts as found while its un
 - Row 314 in 3403, Parkrun Ankerskogen. Lost at discover: parkrun.no was not found by any register, sitemap or catalogue. Website: `https://www.parkrun.no/ankerskogen/`
 - Row 15 in 3405, Rask psykisk helsehjelp, Lillehammer kommune. Lost at verify (no unit): fetched, no unit id. Website: `https://lillehammer.kommune.no/helse-og-velferd/psykisk-helse-og-rus/`
 - Row 16 in 3405, Gudbrandsdal Krisesenter IKS. Lost at extract: no values extracted. Website: `https://gudbrandsdal-krisesenter.no`
-- Row 17 in 3405, Housing First, Lillehammer kommune. Lost at verify (no match): a unit was built from its page, but no lock unit matches it by name, or by address and phone. Website: `https://lillehammer.kommune.no/helse-og-velferd/psykisk-helse-og-rus/housing-first/`
+- Row 17 in 3405, Housing First, Lillehammer kommune. Lost at verify (no unit): fetched, no unit id. Website: `https://lillehammer.kommune.no/helse-og-velferd/psykisk-helse-og-rus/housing-first/`
 - Row 18 in 3405, Oppfølgingsteamet, Lillehammer kommune. Lost at verify (no unit): fetched, no unit id. Website: `https://lillehammer.kommune.no/helse-og-velferd/psykisk-helse-og-rus/`
 - Row 19 in 3405, Mottak for seksuelle overgrep, Lillehammer. Lost at discover: in the sitemap, but the path words filtered it out. Website: `https://lillehammer.kommune.no/om-kommunen/kontakt-oss/nod-og-vakttelefoner/`
 - Row 316 in 3405, Lavterskeltilbud Gamlevegen 101. Lost at verify (no unit): fetched, no unit id. Website: `https://lillehammer.kommune.no/helse-og-velferd/psykisk-helse-og-rus/lavterskeltilbud-for-personer-med-rusutfordringer/`
@@ -246,7 +246,7 @@ Found 34 of 121 key rows in the key kommuner. A row counts as found while its un
 - Row 337 in 3413, Ungdomshuset i Ottestad. Lost at verify (no match): a unit was built from its page, but no lock unit matches it by name, or by address and phone. Website: `https://www.stange.kommune.no/kultur-og-frivillighet/aktiviteter-for-ungdom/`
 - Row 338 in 3413, Stange musikkverksted. Lost at verify (no match): a unit was built from its page, but no lock unit matches it by name, or by address and phone. Website: `https://www.stange.kommune.no/kultur-og-frivillighet/aktiviteter-for-ungdom/`
 - Row 114 in 3420, Barneverntjenesten i Elverum. Lost at verify (no match): a unit was built from its page, but no lock unit matches it by name, or by address and phone. Website: `https://www.elverum.kommune.no/vare-tjenester/barnehage-og-skole/barnevern/kontakt-barnevernet/`
-- Row 115 in 3420, Lavterskel rus- og psykisk helsehjelp (Annekset og Grip), Elverum kommune. Lost at verify (no match): a unit was built from its page, but no lock unit matches it by name, or by address and phone. Website: `https://www.elverum.kommune.no/vare-tjenester/helse-omsorg-og-sosiale-tjenester/rus-og-psykisk-helsetjenester/lavterskel-rus-og-psykisk-helsehjelp/`
+- Row 115 in 3420, Lavterskel rus- og psykisk helsehjelp (Annekset og Grip), Elverum kommune. Lost at verify (no unit): fetched, no unit id. Website: `https://www.elverum.kommune.no/vare-tjenester/helse-omsorg-og-sosiale-tjenester/rus-og-psykisk-helsetjenester/lavterskel-rus-og-psykisk-helsehjelp/`
 - Row 116 in 3420, Ambulant akutt enhet (AAE), DPS Elverum-Hamar. Lost at verify (no unit): fetched, no unit id. Website: `https://www.elverum.kommune.no/vare-tjenester/helse-omsorg-og-sosiale-tjenester/rus-og-psykisk-helsetjenester/er-du-i-en-krisesituasjon-og-trenger-akutt-hjelp/`
 - Row 117 in 3420, Nok. Elverum Ressurssenter. Lost at extract: no values extracted. Website: `https://nokelverum.no`
 - Row 343 in 3420, Elverum frivilligsentral. Lost at fetch: not fetched. Website: `https://elverum.frivilligsentral.no/`

@@ -6,7 +6,7 @@
 		"national": "sha256:8328a4ca56a8a533da225bc68924404f2dc116bd04c23c4e03b1e78b980f042b",
 		"curated": "sha256:c1503a6012bbca225535d4b6519ae80e95c4b11f69b4134010a8ec6032ef0a2e",
 		"nklm": "2026-01-01",
-		"rules": 29
+		"rules": 30
 	},
 	"units": [
 		{
@@ -34,7 +34,7 @@
 						"recordId": "826639512"
 					},
 					"fetchedAt": "2026-11-18T13:29:55Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -73,7 +73,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:29:55Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -111,7 +111,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:29:55Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -170,7 +170,7 @@
 						"recordId": "875555642"
 					},
 					"fetchedAt": "2026-11-18T13:06:24Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -201,7 +201,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://husflid.no/lag/oppland-husflidslag/lillehammer-husflidslag/",
 					"fetchedAt": "2026-11-18T13:06:24Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -263,7 +263,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:24:08Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -300,7 +300,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:24:08Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -333,7 +333,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.revmatiker.no/ditt-lokallag/oppland/lillehammer-2/",
 					"fetchedAt": "2026-11-18T13:24:08Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -373,7 +373,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:24:08Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -431,7 +431,7 @@
 						"recordId": "889584092"
 					},
 					"fetchedAt": "2026-11-18T13:29:26Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -473,7 +473,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:29:26Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -532,7 +532,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:23:44Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -571,7 +571,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:23:44Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -632,7 +632,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:29:57Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -691,7 +691,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:25:08Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -728,7 +728,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:25:08Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -787,7 +787,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:06:49Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -846,7 +846,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:21:14Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -883,7 +883,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:21:14Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -942,7 +942,7 @@
 						"recordId": "912093921"
 					},
 					"fetchedAt": "2026-11-18T13:05:17Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -981,7 +981,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:05:17Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1040,7 +1040,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:18:41Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1098,7 +1098,7 @@
 						"recordId": "912777049"
 					},
 					"fetchedAt": "2026-11-18T13:30:01Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1140,7 +1140,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:30:01Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1191,7 +1191,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://telepensjonistene.no/",
 					"fetchedAt": "2026-11-18T13:26:15Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1231,7 +1231,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:26:15Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1269,7 +1269,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:26:15Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1328,7 +1328,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:29:35Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1387,7 +1387,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:29:45Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1446,7 +1446,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:18:30Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1504,7 +1504,7 @@
 						"recordId": "916556063"
 					},
 					"fetchedAt": "2026-11-18T13:29:55Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1546,7 +1546,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:29:55Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1605,7 +1605,7 @@
 						"recordId": "924895039"
 					},
 					"fetchedAt": "2026-11-18T13:29:30Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1644,7 +1644,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:29:30Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1703,7 +1703,7 @@
 						"recordId": "925518220"
 					},
 					"fetchedAt": "2026-11-18T13:29:36Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1742,7 +1742,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:29:36Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1801,7 +1801,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:24:03Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1830,7 +1830,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.seniornett.no/lokalforening/lillehammer/",
 					"fetchedAt": "2026-11-18T13:24:03Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1870,7 +1870,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:24:03Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1929,7 +1929,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:29:19Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1966,7 +1966,7 @@
 						"recordId": "936722385"
 					},
 					"fetchedAt": "2026-11-18T13:29:19Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2005,7 +2005,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:29:19Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2064,7 +2064,7 @@
 						"recordId": "956204860"
 					},
 					"fetchedAt": "2026-11-18T13:29:58Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2103,7 +2103,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:29:58Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2143,7 +2143,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:29:58Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2203,7 +2203,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:29:51Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2240,7 +2240,7 @@
 						"recordId": "973660853"
 					},
 					"fetchedAt": "2026-11-18T13:29:51Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2271,7 +2271,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.rodekors.no/lillehammer",
 					"fetchedAt": "2026-11-18T13:29:51Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2312,7 +2312,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:29:51Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2350,7 +2350,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:29:51Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2411,7 +2411,7 @@
 						"recordId": "980111369"
 					},
 					"fetchedAt": "2026-11-18T13:23:57Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2450,7 +2450,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:23:57Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2509,7 +2509,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:11:38Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2546,7 +2546,7 @@
 						"recordId": "980727106"
 					},
 					"fetchedAt": "2026-11-18T13:11:38Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2585,7 +2585,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:11:38Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2644,7 +2644,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:18:56Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2703,7 +2703,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:29:49Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2762,7 +2762,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:29:14Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2820,7 +2820,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:18:14Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2857,7 +2857,7 @@
 						"recordId": "982726174"
 					},
 					"fetchedAt": "2026-11-18T13:18:14Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2888,7 +2888,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.naf.no/her-finner-du-naf/lokalavdelinger/lokalavdeling-lillehammer-og-omegn",
 					"fetchedAt": "2026-11-18T13:18:14Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2928,7 +2928,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:18:14Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2987,7 +2987,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:19:36Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3025,7 +3025,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:19:36Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3084,7 +3084,7 @@
 						"recordId": "983138772"
 					},
 					"fetchedAt": "2026-11-18T13:29:30Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3123,7 +3123,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:29:30Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3162,7 +3162,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:29:30Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3223,7 +3223,7 @@
 						"recordId": "984124201"
 					},
 					"fetchedAt": "2026-11-18T13:30:21Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3262,7 +3262,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:30:21Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3321,7 +3321,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:06:49Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3380,7 +3380,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:30:08Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3421,7 +3421,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:30:08Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3450,7 +3450,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.ungaktiv.com/",
 					"fetchedAt": "2026-11-18T13:30:08Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3490,7 +3490,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:30:08Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3550,7 +3550,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:29:27Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3608,7 +3608,7 @@
 						"recordId": "988098531"
 					},
 					"fetchedAt": "2026-11-18T13:30:10Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3650,7 +3650,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:30:10Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3709,7 +3709,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:29:38Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3746,7 +3746,7 @@
 						"recordId": "990675414"
 					},
 					"fetchedAt": "2026-11-18T13:29:38Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3785,7 +3785,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:29:38Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3815,7 +3815,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.lillehammerswingklubb.no/",
 					"fetchedAt": "2026-11-18T13:29:38Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3878,7 +3878,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:28:54Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3916,7 +3916,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:28:54Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3953,7 +3953,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:28:54Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3990,7 +3990,7 @@
 						"recordId": "0501"
 					},
 					"fetchedAt": "2026-11-18T13:28:54Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4029,7 +4029,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:28:54Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4066,7 +4066,7 @@
 						"recordId": "0501"
 					},
 					"fetchedAt": "2026-11-18T13:28:54Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4105,7 +4105,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:28:54Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4164,7 +4164,7 @@
 						"recordId": "994786903"
 					},
 					"fetchedAt": "2026-11-18T13:30:19Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4203,7 +4203,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:30:19Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4242,7 +4242,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:30:19Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4301,7 +4301,7 @@
 						"recordId": "995520974"
 					},
 					"fetchedAt": "2026-11-18T13:29:28Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4340,7 +4340,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:29:28Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4403,7 +4403,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:33:25Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4442,7 +4442,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:33:25Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4473,7 +4473,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://lillehammer.kommune.no/helse-og-velferd/helsetilbud/legetjenester/legevakt/",
 					"fetchedAt": "2026-11-18T13:33:25Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4513,7 +4513,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:33:25Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4551,7 +4551,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:33:25Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4612,7 +4612,7 @@
 						"recordId": "998668328"
 					},
 					"fetchedAt": "2026-11-18T13:29:15Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4651,7 +4651,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:29:15Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4706,7 +4706,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:29:35Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4743,7 +4743,7 @@
 						"recordId": "945578564"
 					},
 					"fetchedAt": "2026-11-18T13:29:35Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4782,7 +4782,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:29:35Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4847,7 +4847,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:29:14Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4885,7 +4885,7 @@
 						"recordId": "945578564"
 					},
 					"fetchedAt": "2026-11-18T13:29:14Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4924,7 +4924,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:29:14Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4961,169 +4961,6 @@
 			}
 		},
 		{
-			"unitId": "url:lillehammer.kommune.no/helse-og-velferd/barnevern/fosterhjem-beredskapshjem-og-adopsjon",
-			"sources": [
-				{
-					"kind": "page",
-					"ref": "https://lillehammer.kommune.no/helse-og-velferd/barnevern/fosterhjem-beredskapshjem-og-adopsjon/"
-				}
-			],
-			"fields": {
-				"name": {
-					"status": "accepted",
-					"value": "Fosterhjem, besøkshjem og vertsfamilie",
-					"origin": "unitPage",
-					"sourceUrl": "https://lillehammer.kommune.no/helse-og-velferd/barnevern/fosterhjem-beredskapshjem-og-adopsjon/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"Fosterhjem, besøkshjem og vertsfamilie"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:31:35Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"phone": {
-					"status": "accepted",
-					"value": "61 05 05 00",
-					"role": "Sentralbord",
-					"origin": "register",
-					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/945578564",
-					"evidence": {
-						"kind": "register",
-						"register": "brreg",
-						"recordId": "945578564"
-					},
-					"fetchedAt": "2026-11-18T13:31:35Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true,
-							"reason": "register brreg (nlod)"
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "register brreg"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"email": {
-					"status": "dropped",
-					"sourceUrl": "https://lillehammer.kommune.no/helse-og-velferd/barnevern/fosterhjem-beredskapshjem-og-adopsjon/",
-					"fetchedAt": "2026-11-18T13:31:35Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": false,
-							"onFail": "drop",
-							"reason": "the email may be a person's own"
-						}
-					],
-					"reason": "safety: the email may be a person's own"
-				},
-				"website": {
-					"status": "accepted",
-					"value": "https://lillehammer.kommune.no/helse-og-velferd/barnevern/fosterhjem-beredskapshjem-og-adopsjon/",
-					"origin": "unitPage",
-					"sourceUrl": "https://lillehammer.kommune.no/helse-og-velferd/barnevern/fosterhjem-beredskapshjem-og-adopsjon/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"Fosterhjem, besøkshjem og vertsfamilie"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:31:35Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "the source page itself"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				}
-			},
-			"inclusion": {
-				"status": "review",
-				"reason": "no register unit matches the page",
-				"suggestedCategories": [],
-				"providerType": "offentlig"
-			}
-		},
-		{
 			"unitId": "url:lillehammer.kommune.no/helse-og-velferd/barnevern/til-deg-som-er-barn-eller-ung",
 			"sources": [
 				{
@@ -5144,7 +4981,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:31:56Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5181,7 +5018,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:31:56Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5221,546 +5058,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:31:56Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "the source page itself"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				}
-			},
-			"inclusion": {
-				"status": "review",
-				"reason": "no register unit matches the page",
-				"suggestedCategories": [],
-				"providerType": "offentlig"
-			}
-		},
-		{
-			"unitId": "url:lillehammer.kommune.no/helse-og-velferd/helsehus-og-botilbud/lillehammer-helsehus/vil-du-bli-frivillig",
-			"sources": [
-				{
-					"kind": "page",
-					"ref": "https://lillehammer.kommune.no/helse-og-velferd/helsehus-og-botilbud/lillehammer-helsehus/vil-du-bli-frivillig/"
-				}
-			],
-			"fields": {
-				"name": {
-					"status": "accepted",
-					"value": "Vil du bli frivillig?",
-					"origin": "unitPage",
-					"sourceUrl": "https://lillehammer.kommune.no/helse-og-velferd/helsehus-og-botilbud/lillehammer-helsehus/vil-du-bli-frivillig/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"Vil du bli frivillig?"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:32:06Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"phone": {
-					"status": "accepted",
-					"value": "61 05 05 00",
-					"role": "Sentralbord",
-					"origin": "register",
-					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/945578564",
-					"evidence": {
-						"kind": "register",
-						"register": "brreg",
-						"recordId": "945578564"
-					},
-					"fetchedAt": "2026-11-18T13:32:06Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true,
-							"reason": "register brreg (nlod)"
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "register brreg"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"email": {
-					"status": "dropped",
-					"sourceUrl": "https://lillehammer.kommune.no/helse-og-velferd/helsehus-og-botilbud/lillehammer-helsehus/vil-du-bli-frivillig/",
-					"fetchedAt": "2026-11-18T13:32:06Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": false,
-							"onFail": "review",
-							"reason": "1 other source(s) disagree"
-						},
-						{
-							"gate": "safety",
-							"pass": false,
-							"onFail": "drop",
-							"reason": "the email may be a person's own"
-						}
-					],
-					"reason": "safety: the email may be a person's own"
-				},
-				"website": {
-					"status": "accepted",
-					"value": "https://lillehammer.kommune.no/helse-og-velferd/helsehus-og-botilbud/lillehammer-helsehus/vil-du-bli-frivillig/",
-					"origin": "unitPage",
-					"sourceUrl": "https://lillehammer.kommune.no/helse-og-velferd/helsehus-og-botilbud/lillehammer-helsehus/vil-du-bli-frivillig/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"Vil du bli frivillig?"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:32:06Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "the source page itself"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				}
-			},
-			"inclusion": {
-				"status": "review",
-				"reason": "no register unit matches the page",
-				"suggestedCategories": [],
-				"providerType": "offentlig"
-			}
-		},
-		{
-			"unitId": "url:lillehammer.kommune.no/helse-og-velferd/helsetilbud/helsestasjonen/ergo-og-fysioterapi-for-barn-og-unge",
-			"sources": [
-				{
-					"kind": "page",
-					"ref": "https://lillehammer.kommune.no/helse-og-velferd/helsetilbud/helsestasjonen/ergo-og-fysioterapi-for-barn-og-unge/"
-				}
-			],
-			"fields": {
-				"name": {
-					"status": "accepted",
-					"value": "Ergo- og fysioterapi for barn og unge",
-					"origin": "unitPage",
-					"sourceUrl": "https://lillehammer.kommune.no/helse-og-velferd/helsetilbud/helsestasjonen/ergo-og-fysioterapi-for-barn-og-unge/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"Ergo- og fysioterapi for barn og unge"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:32:22Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"phone": {
-					"status": "accepted",
-					"value": "61 05 05 00",
-					"role": "Sentralbord",
-					"origin": "register",
-					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/945578564",
-					"evidence": {
-						"kind": "register",
-						"register": "brreg",
-						"recordId": "945578564"
-					},
-					"fetchedAt": "2026-11-18T13:32:22Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true,
-							"reason": "register brreg (nlod)"
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "register brreg"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"email": {
-					"status": "dropped",
-					"sourceUrl": "https://lillehammer.kommune.no/helse-og-velferd/helsetilbud/helsestasjonen/ergo-og-fysioterapi-for-barn-og-unge/",
-					"fetchedAt": "2026-11-18T13:32:22Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": false,
-							"onFail": "review",
-							"reason": "2 other source(s) disagree"
-						},
-						{
-							"gate": "safety",
-							"pass": false,
-							"onFail": "drop",
-							"reason": "the email may be a person's own"
-						}
-					],
-					"reason": "safety: the email may be a person's own"
-				},
-				"website": {
-					"status": "accepted",
-					"value": "https://lillehammer.kommune.no/helse-og-velferd/helsetilbud/helsestasjonen/ergo-og-fysioterapi-for-barn-og-unge/",
-					"origin": "unitPage",
-					"sourceUrl": "https://lillehammer.kommune.no/helse-og-velferd/helsetilbud/helsestasjonen/ergo-og-fysioterapi-for-barn-og-unge/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"Ergo- og fysioterapi for barn og unge"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:32:22Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "the source page itself"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"lowThreshold": {
-					"status": "accepted",
-					"value": false,
-					"origin": "unitPage",
-					"sourceUrl": "https://lillehammer.kommune.no/helse-og-velferd/helsetilbud/helsestasjonen/ergo-og-fysioterapi-for-barn-og-unge/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"[navn] https://lillehammer.kommune.no/helse-og-velferd/helsetilbud/helsestasjonen/ergo-og-fysioterapi-[navn]-barn-og-unge/#[navn]",
-							"[navn]",
-							"[navn] [navn], benytter du vårt henvisningsskjema ([navn], 245 kB) https://lillehammer.kommune.no/_f/p1/i293d03db-cea6-4308-b101-fc7e92baca93/[navn]-til-ergo-og-fysioterapitjenesten-[navn]-barn-og-unge-samt-samtykke.[navn].",
-							"[navn] til oss sender du skriftlig per post til:",
-							"[navn] spørsmål vedrørende [navn] og timebestilling, kontakt sentralbordet til Lillehammer helsestasjon på tlf.: 61 22 17 70, eller teamleder [navn] Ringen [navn] på tlf.: 95 28 48 52."
-						]
-					},
-					"fetchedAt": "2026-11-18T13:32:22Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true,
-							"reason": "needs a vedtak or a referral"
-						}
-					]
-				}
-			},
-			"inclusion": {
-				"status": "review",
-				"reason": "no register unit matches the page",
-				"suggestedCategories": [],
-				"providerType": "offentlig"
-			}
-		},
-		{
-			"unitId": "url:lillehammer.kommune.no/helse-og-velferd/helsetilbud/helsestasjonen/flyktninghelsetjenesten",
-			"sources": [
-				{
-					"kind": "page",
-					"ref": "https://lillehammer.kommune.no/helse-og-velferd/helsetilbud/helsestasjonen/flyktninghelsetjenesten/"
-				},
-				{
-					"kind": "page",
-					"ref": "https://lillehammer.kommune.no/helse-og-velferd/helsetilbud/helsestasjonen/flyktninghelsetjenesten/"
-				}
-			],
-			"fields": {
-				"name": {
-					"status": "review",
-					"value": "Flyktninghelsetjenesten",
-					"origin": "unitPage",
-					"sourceUrl": "https://lillehammer.kommune.no/helse-og-velferd/helsetilbud/helsestasjonen/flyktninghelsetjenesten/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"Flyktninghelsetjenesten"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:30:21Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					],
-					"reason": "the page is shared by 2 units"
-				},
-				"phone": {
-					"status": "accepted",
-					"value": "61 05 05 00",
-					"role": "Sentralbord",
-					"origin": "register",
-					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/945578564",
-					"evidence": {
-						"kind": "register",
-						"register": "brreg",
-						"recordId": "945578564"
-					},
-					"fetchedAt": "2026-11-18T13:30:21Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true,
-							"reason": "register brreg (nlod)"
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "register brreg"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"email": {
-					"status": "dropped",
-					"sourceUrl": "https://lillehammer.kommune.no/helse-og-velferd/helsetilbud/helsestasjonen/flyktninghelsetjenesten/",
-					"fetchedAt": "2026-11-18T13:30:21Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": false,
-							"onFail": "review",
-							"reason": "8 other source(s) disagree"
-						},
-						{
-							"gate": "safety",
-							"pass": false,
-							"onFail": "drop",
-							"reason": "the email may be a person's own"
-						}
-					],
-					"reason": "safety: the email may be a person's own"
-				},
-				"website": {
-					"status": "accepted",
-					"value": "https://lillehammer.kommune.no/helse-og-velferd/helsetilbud/helsestasjonen/flyktninghelsetjenesten/",
-					"origin": "unitPage",
-					"sourceUrl": "https://lillehammer.kommune.no/helse-og-velferd/helsetilbud/helsestasjonen/flyktninghelsetjenesten/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"Flyktninghelsetjenesten"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:30:21Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5815,7 +5113,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:32:32Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5852,7 +5150,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:32:32Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5891,7 +5189,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:32:32Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5921,7 +5219,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://lillehammer.kommune.no/helse-og-velferd/helsetilbud/helsestasjonen/helsestasjon-0-5-ar/",
 					"fetchedAt": "2026-11-18T13:32:32Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5960,7 +5258,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:32:32Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -6019,7 +5317,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:32:37Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -6056,7 +5354,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:32:37Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -6095,7 +5393,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:32:37Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -6134,7 +5432,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:32:37Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -6177,7 +5475,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:32:37Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -6216,901 +5514,6 @@
 			}
 		},
 		{
-			"unitId": "url:lillehammer.kommune.no/helse-og-velferd/helsetilbud/helsestasjonen/vaksinering/koronavaksine",
-			"sources": [
-				{
-					"kind": "page",
-					"ref": "https://lillehammer.kommune.no/helse-og-velferd/helsetilbud/helsestasjonen/vaksinering/koronavaksine/"
-				}
-			],
-			"fields": {
-				"name": {
-					"status": "accepted",
-					"value": "Anbefalte vaksiner tilgjengelige",
-					"origin": "unitPage",
-					"sourceUrl": "https://lillehammer.kommune.no/helse-og-velferd/helsetilbud/helsestasjonen/vaksinering/koronavaksine/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"Anbefalte vaksiner tilgjengelige"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:33:09Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"phone": {
-					"status": "accepted",
-					"value": "61 05 05 00",
-					"role": "Sentralbord",
-					"origin": "register",
-					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/945578564",
-					"evidence": {
-						"kind": "register",
-						"register": "brreg",
-						"recordId": "945578564"
-					},
-					"fetchedAt": "2026-11-18T13:33:09Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true,
-							"reason": "register brreg (nlod)"
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "register brreg"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"email": {
-					"status": "dropped",
-					"sourceUrl": "https://lillehammer.kommune.no/helse-og-velferd/helsetilbud/helsestasjonen/vaksinering/koronavaksine/",
-					"fetchedAt": "2026-11-18T13:33:09Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": false,
-							"onFail": "drop",
-							"reason": "the email may be a person's own"
-						}
-					],
-					"reason": "safety: the email may be a person's own"
-				},
-				"website": {
-					"status": "accepted",
-					"value": "https://lillehammer.kommune.no/helse-og-velferd/helsetilbud/helsestasjonen/vaksinering/koronavaksine/",
-					"origin": "unitPage",
-					"sourceUrl": "https://lillehammer.kommune.no/helse-og-velferd/helsetilbud/helsestasjonen/vaksinering/koronavaksine/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"[navn] vaksiner tilgjengelige"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:33:09Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "the source page itself"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"lowThreshold": {
-					"status": "accepted",
-					"value": false,
-					"origin": "unitPage",
-					"sourceUrl": "https://lillehammer.kommune.no/helse-og-velferd/helsetilbud/helsestasjonen/vaksinering/koronavaksine/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"[navn]: 308 kroner",
-							"[navn]: 85 eller 110 kroner, avhengig av om du tar en eller flere vaksiner samtidig."
-						]
-					},
-					"fetchedAt": "2026-11-18T13:33:09Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true,
-							"reason": "the service itself costs money"
-						}
-					]
-				}
-			},
-			"inclusion": {
-				"status": "review",
-				"reason": "no register unit matches the page",
-				"suggestedCategories": [],
-				"providerType": "offentlig"
-			}
-		},
-		{
-			"unitId": "url:lillehammer.kommune.no/helse-og-velferd/psykisk-helse-og-rus/arbeid-og-aktivitetstilbud/brukerorganisasjoner/brukerforum",
-			"sources": [
-				{
-					"kind": "page",
-					"ref": "https://lillehammer.kommune.no/helse-og-velferd/psykisk-helse-og-rus/arbeid-og-aktivitetstilbud/brukerorganisasjoner/brukerforum/"
-				}
-			],
-			"fields": {
-				"name": {
-					"status": "accepted",
-					"value": "Brukerforum",
-					"origin": "unitPage",
-					"sourceUrl": "https://lillehammer.kommune.no/helse-og-velferd/psykisk-helse-og-rus/arbeid-og-aktivitetstilbud/brukerorganisasjoner/brukerforum/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"Brukerforum"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:34:53Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"phone": {
-					"status": "accepted",
-					"value": "61 05 05 00",
-					"role": "Sentralbord",
-					"origin": "register",
-					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/945578564",
-					"evidence": {
-						"kind": "register",
-						"register": "brreg",
-						"recordId": "945578564"
-					},
-					"fetchedAt": "2026-11-18T13:34:53Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true,
-							"reason": "register brreg (nlod)"
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "register brreg"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"email": {
-					"status": "dropped",
-					"sourceUrl": "https://lillehammer.kommune.no/helse-og-velferd/psykisk-helse-og-rus/arbeid-og-aktivitetstilbud/brukerorganisasjoner/brukerforum/",
-					"fetchedAt": "2026-11-18T13:34:53Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": false,
-							"onFail": "drop",
-							"reason": "the email may be a person's own"
-						}
-					],
-					"reason": "safety: the email may be a person's own"
-				},
-				"website": {
-					"status": "accepted",
-					"value": "https://lillehammer.kommune.no/helse-og-velferd/psykisk-helse-og-rus/arbeid-og-aktivitetstilbud/brukerorganisasjoner/brukerforum/",
-					"origin": "unitPage",
-					"sourceUrl": "https://lillehammer.kommune.no/helse-og-velferd/psykisk-helse-og-rus/arbeid-og-aktivitetstilbud/brukerorganisasjoner/brukerforum/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"Brukerforum"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:34:53Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "the source page itself"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				}
-			},
-			"inclusion": {
-				"status": "review",
-				"reason": "no register unit matches the page",
-				"suggestedCategories": [],
-				"providerType": "offentlig"
-			}
-		},
-		{
-			"unitId": "url:lillehammer.kommune.no/helse-og-velferd/psykisk-helse-og-rus/arbeid-og-aktivitetstilbud/brukerorganisasjoner/brukerrepresentasjon",
-			"sources": [
-				{
-					"kind": "page",
-					"ref": "https://lillehammer.kommune.no/helse-og-velferd/psykisk-helse-og-rus/arbeid-og-aktivitetstilbud/brukerorganisasjoner/brukerrepresentasjon/"
-				}
-			],
-			"fields": {
-				"name": {
-					"status": "accepted",
-					"value": "Brukerrepresentasjon",
-					"origin": "unitPage",
-					"sourceUrl": "https://lillehammer.kommune.no/helse-og-velferd/psykisk-helse-og-rus/arbeid-og-aktivitetstilbud/brukerorganisasjoner/brukerrepresentasjon/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"Brukerrepresentasjon"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:34:58Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"phone": {
-					"status": "accepted",
-					"value": "61 05 05 00",
-					"role": "Sentralbord",
-					"origin": "register",
-					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/945578564",
-					"evidence": {
-						"kind": "register",
-						"register": "brreg",
-						"recordId": "945578564"
-					},
-					"fetchedAt": "2026-11-18T13:34:58Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true,
-							"reason": "register brreg (nlod)"
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "register brreg"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"email": {
-					"status": "dropped",
-					"sourceUrl": "https://lillehammer.kommune.no/helse-og-velferd/psykisk-helse-og-rus/arbeid-og-aktivitetstilbud/brukerorganisasjoner/brukerrepresentasjon/",
-					"fetchedAt": "2026-11-18T13:34:58Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": false,
-							"onFail": "drop",
-							"reason": "the email may be a person's own"
-						}
-					],
-					"reason": "safety: the email may be a person's own"
-				},
-				"website": {
-					"status": "accepted",
-					"value": "https://lillehammer.kommune.no/helse-og-velferd/psykisk-helse-og-rus/arbeid-og-aktivitetstilbud/brukerorganisasjoner/brukerrepresentasjon/",
-					"origin": "unitPage",
-					"sourceUrl": "https://lillehammer.kommune.no/helse-og-velferd/psykisk-helse-og-rus/arbeid-og-aktivitetstilbud/brukerorganisasjoner/brukerrepresentasjon/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"Brukerrepresentasjon"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:34:58Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "the source page itself"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				}
-			},
-			"inclusion": {
-				"status": "review",
-				"reason": "no register unit matches the page",
-				"suggestedCategories": [],
-				"providerType": "offentlig"
-			}
-		},
-		{
-			"unitId": "url:lillehammer.kommune.no/helse-og-velferd/psykisk-helse-og-rus/arbeid-og-aktivitetstilbud/brukerorganisasjoner/lane-lokaler",
-			"sources": [
-				{
-					"kind": "page",
-					"ref": "https://lillehammer.kommune.no/helse-og-velferd/psykisk-helse-og-rus/arbeid-og-aktivitetstilbud/brukerorganisasjoner/lane-lokaler/"
-				}
-			],
-			"fields": {
-				"name": {
-					"status": "accepted",
-					"value": "Låne lokaler",
-					"origin": "unitPage",
-					"sourceUrl": "https://lillehammer.kommune.no/helse-og-velferd/psykisk-helse-og-rus/arbeid-og-aktivitetstilbud/brukerorganisasjoner/lane-lokaler/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"Låne lokaler"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:35:03Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"phone": {
-					"status": "accepted",
-					"value": "61 05 05 00",
-					"role": "Sentralbord",
-					"origin": "register",
-					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/945578564",
-					"evidence": {
-						"kind": "register",
-						"register": "brreg",
-						"recordId": "945578564"
-					},
-					"fetchedAt": "2026-11-18T13:35:03Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true,
-							"reason": "register brreg (nlod)"
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "register brreg"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"email": {
-					"status": "dropped",
-					"sourceUrl": "https://lillehammer.kommune.no/helse-og-velferd/psykisk-helse-og-rus/arbeid-og-aktivitetstilbud/brukerorganisasjoner/lane-lokaler/",
-					"fetchedAt": "2026-11-18T13:35:03Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": false,
-							"onFail": "drop",
-							"reason": "the email may be a person's own"
-						}
-					],
-					"reason": "safety: the email may be a person's own"
-				},
-				"website": {
-					"status": "accepted",
-					"value": "https://lillehammer.kommune.no/helse-og-velferd/psykisk-helse-og-rus/arbeid-og-aktivitetstilbud/brukerorganisasjoner/lane-lokaler/",
-					"origin": "unitPage",
-					"sourceUrl": "https://lillehammer.kommune.no/helse-og-velferd/psykisk-helse-og-rus/arbeid-og-aktivitetstilbud/brukerorganisasjoner/lane-lokaler/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"Låne lokaler"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:35:03Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "the source page itself"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"lowThreshold": {
-					"status": "review",
-					"value": false,
-					"origin": "unitPage",
-					"sourceUrl": "https://lillehammer.kommune.no/helse-og-velferd/psykisk-helse-og-rus/arbeid-og-aktivitetstilbud/brukerorganisasjoner/lane-lokaler/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"[navn] utlån av lokale til kurs, tilbud, styremøter og lignende",
-							"[navn]"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:35:03Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": false,
-							"onFail": "review",
-							"reason": "no quote on referral"
-						}
-					],
-					"reason": "safety: no quote on referral"
-				}
-			},
-			"inclusion": {
-				"status": "review",
-				"reason": "no register unit matches the page",
-				"suggestedCategories": [],
-				"providerType": "offentlig"
-			}
-		},
-		{
-			"unitId": "url:lillehammer.kommune.no/helse-og-velferd/psykisk-helse-og-rus/arbeid-og-aktivitetstilbud/brukerorganisasjoner/tilbud-i-storgata-9b",
-			"sources": [
-				{
-					"kind": "page",
-					"ref": "https://lillehammer.kommune.no/helse-og-velferd/psykisk-helse-og-rus/arbeid-og-aktivitetstilbud/brukerorganisasjoner/tilbud-i-storgata-9b/"
-				}
-			],
-			"fields": {
-				"name": {
-					"status": "accepted",
-					"value": "Tilbud i Storgata 9B",
-					"origin": "unitPage",
-					"sourceUrl": "https://lillehammer.kommune.no/helse-og-velferd/psykisk-helse-og-rus/arbeid-og-aktivitetstilbud/brukerorganisasjoner/tilbud-i-storgata-9b/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"Tilbud i Storgata 9B"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:35:09Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"phone": {
-					"status": "accepted",
-					"value": "61 05 05 00",
-					"role": "Sentralbord",
-					"origin": "register",
-					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/945578564",
-					"evidence": {
-						"kind": "register",
-						"register": "brreg",
-						"recordId": "945578564"
-					},
-					"fetchedAt": "2026-11-18T13:35:09Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true,
-							"reason": "register brreg (nlod)"
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "register brreg"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"email": {
-					"status": "dropped",
-					"sourceUrl": "https://lillehammer.kommune.no/helse-og-velferd/psykisk-helse-og-rus/arbeid-og-aktivitetstilbud/brukerorganisasjoner/tilbud-i-storgata-9b/",
-					"fetchedAt": "2026-11-18T13:35:09Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": false,
-							"onFail": "drop",
-							"reason": "the email may be a person's own"
-						}
-					],
-					"reason": "safety: the email may be a person's own"
-				},
-				"website": {
-					"status": "accepted",
-					"value": "https://lillehammer.kommune.no/helse-og-velferd/psykisk-helse-og-rus/arbeid-og-aktivitetstilbud/brukerorganisasjoner/tilbud-i-storgata-9b/",
-					"origin": "unitPage",
-					"sourceUrl": "https://lillehammer.kommune.no/helse-og-velferd/psykisk-helse-og-rus/arbeid-og-aktivitetstilbud/brukerorganisasjoner/tilbud-i-storgata-9b/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"Tilbud i Storgata 9B"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:35:09Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "the source page itself"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				}
-			},
-			"inclusion": {
-				"status": "review",
-				"reason": "no register unit matches the page",
-				"suggestedCategories": [],
-				"providerType": "offentlig"
-			}
-		},
-		{
 			"unitId": "url:lillehammer.kommune.no/helse-og-velferd/psykisk-helse-og-rus/arbeid-og-aktivitetstilbud/lavterskeltilbud-storgata-9b",
 			"sources": [
 				{
@@ -7131,7 +5534,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:35:24Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -7168,7 +5571,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:35:24Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -7200,7 +5603,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://lillehammer.kommune.no/helse-og-velferd/psykisk-helse-og-rus/arbeid-og-aktivitetstilbud/lavterskeltilbud-storgata-9b/",
 					"fetchedAt": "2026-11-18T13:35:24Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -7240,7 +5643,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:35:24Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -7270,7 +5673,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://lillehammer.kommune.no/helse-og-velferd/psykisk-helse-og-rus/arbeid-og-aktivitetstilbud/lavterskeltilbud-storgata-9b/",
 					"fetchedAt": "2026-11-18T13:35:24Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -7316,7 +5719,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:35:24Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -7343,1839 +5746,6 @@
 						}
 					],
 					"reason": "safety: the referral quotes disagree or the negation is unclear"
-				}
-			},
-			"inclusion": {
-				"status": "review",
-				"reason": "no register unit matches the page",
-				"suggestedCategories": [],
-				"providerType": "offentlig"
-			}
-		},
-		{
-			"unitId": "url:lillehammer.kommune.no/helse-og-velferd/psykisk-helse-og-rus/housing-first",
-			"sources": [
-				{
-					"kind": "page",
-					"ref": "https://lillehammer.kommune.no/helse-og-velferd/psykisk-helse-og-rus/housing-first/"
-				}
-			],
-			"fields": {
-				"name": {
-					"status": "accepted",
-					"value": "Housing First",
-					"origin": "unitPage",
-					"sourceUrl": "https://lillehammer.kommune.no/helse-og-velferd/psykisk-helse-og-rus/housing-first/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"Housing First"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:35:30Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"phone": {
-					"status": "accepted",
-					"value": "61 05 05 00",
-					"role": "Sentralbord",
-					"origin": "register",
-					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/945578564",
-					"evidence": {
-						"kind": "register",
-						"register": "brreg",
-						"recordId": "945578564"
-					},
-					"fetchedAt": "2026-11-18T13:35:30Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true,
-							"reason": "register brreg (nlod)"
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "register brreg"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"email": {
-					"status": "dropped",
-					"sourceUrl": "https://lillehammer.kommune.no/helse-og-velferd/psykisk-helse-og-rus/housing-first/",
-					"fetchedAt": "2026-11-18T13:35:30Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": false,
-							"onFail": "drop",
-							"reason": "the email may be a person's own"
-						}
-					],
-					"reason": "safety: the email may be a person's own"
-				},
-				"website": {
-					"status": "accepted",
-					"value": "https://lillehammer.kommune.no/helse-og-velferd/psykisk-helse-og-rus/housing-first/",
-					"origin": "unitPage",
-					"sourceUrl": "https://lillehammer.kommune.no/helse-og-velferd/psykisk-helse-og-rus/housing-first/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"Housing First"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:35:30Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "the source page itself"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				}
-			},
-			"inclusion": {
-				"status": "review",
-				"reason": "no register unit matches the page",
-				"suggestedCategories": [],
-				"providerType": "offentlig"
-			}
-		},
-		{
-			"unitId": "url:lillehammer.kommune.no/helse-og-velferd/psykisk-helse-og-rus/kurs-og-grupper/parorendekurs",
-			"sources": [
-				{
-					"kind": "page",
-					"ref": "https://lillehammer.kommune.no/helse-og-velferd/psykisk-helse-og-rus/kurs-og-grupper/parorendekurs/"
-				}
-			],
-			"fields": {
-				"name": {
-					"status": "accepted",
-					"value": "Pårørendekurs",
-					"origin": "unitPage",
-					"sourceUrl": "https://lillehammer.kommune.no/helse-og-velferd/psykisk-helse-og-rus/kurs-og-grupper/parorendekurs/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"Pårørendekurs"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:36:01Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"phone": {
-					"status": "accepted",
-					"value": "61 05 05 00",
-					"role": "Sentralbord",
-					"origin": "register",
-					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/945578564",
-					"evidence": {
-						"kind": "register",
-						"register": "brreg",
-						"recordId": "945578564"
-					},
-					"fetchedAt": "2026-11-18T13:36:01Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true,
-							"reason": "register brreg (nlod)"
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "register brreg"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"email": {
-					"status": "dropped",
-					"sourceUrl": "https://lillehammer.kommune.no/helse-og-velferd/psykisk-helse-og-rus/kurs-og-grupper/parorendekurs/",
-					"fetchedAt": "2026-11-18T13:36:01Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": false,
-							"onFail": "drop",
-							"reason": "the email may be a person's own"
-						}
-					],
-					"reason": "safety: the email may be a person's own"
-				},
-				"website": {
-					"status": "accepted",
-					"value": "https://lillehammer.kommune.no/helse-og-velferd/psykisk-helse-og-rus/kurs-og-grupper/parorendekurs/",
-					"origin": "unitPage",
-					"sourceUrl": "https://lillehammer.kommune.no/helse-og-velferd/psykisk-helse-og-rus/kurs-og-grupper/parorendekurs/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"Pårørendekurs"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:36:01Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "the source page itself"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"lowThreshold": {
-					"status": "review",
-					"value": false,
-					"origin": "unitPage",
-					"sourceUrl": "https://lillehammer.kommune.no/helse-og-velferd/psykisk-helse-og-rus/kurs-og-grupper/parorendekurs/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"[navn] bruker verktøyet assistert selvhjelp https://assistertselvhjelp.no/ og kurset er gratis."
-						]
-					},
-					"fetchedAt": "2026-11-18T13:36:01Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": false,
-							"onFail": "review",
-							"reason": "no quote on referral"
-						}
-					],
-					"reason": "safety: no quote on referral"
-				}
-			},
-			"inclusion": {
-				"status": "review",
-				"reason": "no register unit matches the page",
-				"suggestedCategories": [],
-				"providerType": "offentlig"
-			}
-		},
-		{
-			"unitId": "url:lillehammer.kommune.no/helse-og-velferd/psykisk-helse-og-rus/om-psykisk-helse-og-rus/brukerundersokelser",
-			"sources": [
-				{
-					"kind": "page",
-					"ref": "https://lillehammer.kommune.no/helse-og-velferd/psykisk-helse-og-rus/om-psykisk-helse-og-rus/brukerundersokelser/"
-				}
-			],
-			"fields": {
-				"name": {
-					"status": "accepted",
-					"value": "Gi din tilbakemelding",
-					"origin": "unitPage",
-					"sourceUrl": "https://lillehammer.kommune.no/helse-og-velferd/psykisk-helse-og-rus/om-psykisk-helse-og-rus/brukerundersokelser/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"Gi din tilbakemelding"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:36:27Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"phone": {
-					"status": "accepted",
-					"value": "61 05 05 00",
-					"role": "Sentralbord",
-					"origin": "register",
-					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/945578564",
-					"evidence": {
-						"kind": "register",
-						"register": "brreg",
-						"recordId": "945578564"
-					},
-					"fetchedAt": "2026-11-18T13:36:27Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true,
-							"reason": "register brreg (nlod)"
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "register brreg"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"email": {
-					"status": "dropped",
-					"sourceUrl": "https://lillehammer.kommune.no/helse-og-velferd/psykisk-helse-og-rus/om-psykisk-helse-og-rus/brukerundersokelser/",
-					"fetchedAt": "2026-11-18T13:36:27Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": false,
-							"onFail": "drop",
-							"reason": "the email may be a person's own"
-						}
-					],
-					"reason": "safety: the email may be a person's own"
-				},
-				"website": {
-					"status": "accepted",
-					"value": "https://lillehammer.kommune.no/helse-og-velferd/psykisk-helse-og-rus/om-psykisk-helse-og-rus/brukerundersokelser/",
-					"origin": "unitPage",
-					"sourceUrl": "https://lillehammer.kommune.no/helse-og-velferd/psykisk-helse-og-rus/om-psykisk-helse-og-rus/brukerundersokelser/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"[navn] din tilbakemelding"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:36:27Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "the source page itself"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				}
-			},
-			"inclusion": {
-				"status": "review",
-				"reason": "no register unit matches the page",
-				"suggestedCategories": [],
-				"providerType": "offentlig"
-			}
-		},
-		{
-			"unitId": "url:lillehammer.kommune.no/helse-og-velferd/psykisk-helse-og-rus/om-psykisk-helse-og-rus/interkommunalt-samarbeid",
-			"sources": [
-				{
-					"kind": "page",
-					"ref": "https://lillehammer.kommune.no/helse-og-velferd/psykisk-helse-og-rus/om-psykisk-helse-og-rus/interkommunalt-samarbeid/"
-				}
-			],
-			"fields": {
-				"name": {
-					"status": "accepted",
-					"value": "Interkommunalt samarbeid",
-					"origin": "unitPage",
-					"sourceUrl": "https://lillehammer.kommune.no/helse-og-velferd/psykisk-helse-og-rus/om-psykisk-helse-og-rus/interkommunalt-samarbeid/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"Interkommunalt samarbeid"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:36:43Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"phone": {
-					"status": "accepted",
-					"value": "61 05 05 00",
-					"role": "Sentralbord",
-					"origin": "register",
-					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/945578564",
-					"evidence": {
-						"kind": "register",
-						"register": "brreg",
-						"recordId": "945578564"
-					},
-					"fetchedAt": "2026-11-18T13:36:43Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true,
-							"reason": "register brreg (nlod)"
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "register brreg"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"email": {
-					"status": "dropped",
-					"sourceUrl": "https://lillehammer.kommune.no/helse-og-velferd/psykisk-helse-og-rus/om-psykisk-helse-og-rus/interkommunalt-samarbeid/",
-					"fetchedAt": "2026-11-18T13:36:43Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": false,
-							"onFail": "drop",
-							"reason": "the email may be a person's own"
-						}
-					],
-					"reason": "safety: the email may be a person's own"
-				},
-				"website": {
-					"status": "accepted",
-					"value": "https://lillehammer.kommune.no/helse-og-velferd/psykisk-helse-og-rus/om-psykisk-helse-og-rus/interkommunalt-samarbeid/",
-					"origin": "unitPage",
-					"sourceUrl": "https://lillehammer.kommune.no/helse-og-velferd/psykisk-helse-og-rus/om-psykisk-helse-og-rus/interkommunalt-samarbeid/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"Interkommunalt samarbeid"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:36:43Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "the source page itself"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				}
-			},
-			"inclusion": {
-				"status": "review",
-				"reason": "no register unit matches the page",
-				"suggestedCategories": [],
-				"providerType": "offentlig"
-			}
-		},
-		{
-			"unitId": "url:lillehammer.kommune.no/helse-og-velferd/psykisk-helse-og-rus/om-psykisk-helse-og-rus/kontaktinformasjon",
-			"sources": [
-				{
-					"kind": "page",
-					"ref": "https://lillehammer.kommune.no/helse-og-velferd/psykisk-helse-og-rus/om-psykisk-helse-og-rus/kontaktinformasjon/"
-				}
-			],
-			"fields": {
-				"name": {
-					"status": "accepted",
-					"value": "Kontaktinformasjon avdelinger",
-					"origin": "unitPage",
-					"sourceUrl": "https://lillehammer.kommune.no/helse-og-velferd/psykisk-helse-og-rus/om-psykisk-helse-og-rus/kontaktinformasjon/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"Kontaktinformasjon avdelinger"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:36:48Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"phone": {
-					"status": "accepted",
-					"value": "61 05 05 00",
-					"role": "Sentralbord",
-					"origin": "register",
-					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/945578564",
-					"evidence": {
-						"kind": "register",
-						"register": "brreg",
-						"recordId": "945578564"
-					},
-					"fetchedAt": "2026-11-18T13:36:48Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true,
-							"reason": "register brreg (nlod)"
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "register brreg"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"email": {
-					"status": "dropped",
-					"sourceUrl": "https://lillehammer.kommune.no/helse-og-velferd/psykisk-helse-og-rus/om-psykisk-helse-og-rus/kontaktinformasjon/",
-					"fetchedAt": "2026-11-18T13:36:48Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": false,
-							"onFail": "review",
-							"reason": "1 other source(s) disagree"
-						},
-						{
-							"gate": "safety",
-							"pass": false,
-							"onFail": "drop",
-							"reason": "the email may be a person's own"
-						}
-					],
-					"reason": "safety: the email may be a person's own"
-				},
-				"website": {
-					"status": "accepted",
-					"value": "https://lillehammer.kommune.no/helse-og-velferd/psykisk-helse-og-rus/om-psykisk-helse-og-rus/kontaktinformasjon/",
-					"origin": "unitPage",
-					"sourceUrl": "https://lillehammer.kommune.no/helse-og-velferd/psykisk-helse-og-rus/om-psykisk-helse-og-rus/kontaktinformasjon/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"Kontaktinformasjon avdelinger"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:36:48Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "the source page itself"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"lowThreshold": {
-					"status": "review",
-					"value": false,
-					"origin": "unitPage",
-					"sourceUrl": "https://lillehammer.kommune.no/helse-og-velferd/psykisk-helse-og-rus/om-psykisk-helse-og-rus/kontaktinformasjon/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"[navn] er kort ventetid og du kan selv ta kontakt uten henvisning fra fastlege.",
-							"[navn] tjenester er gratis."
-						]
-					},
-					"fetchedAt": "2026-11-18T13:36:48Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": false,
-							"onFail": "review",
-							"reason": "the referral quotes disagree or the negation is unclear"
-						}
-					],
-					"reason": "safety: the referral quotes disagree or the negation is unclear"
-				}
-			},
-			"inclusion": {
-				"status": "review",
-				"reason": "no register unit matches the page",
-				"suggestedCategories": [],
-				"providerType": "offentlig"
-			}
-		},
-		{
-			"unitId": "url:lillehammer.kommune.no/helse-og-velferd/psykisk-helse-og-rus/parorendetilbud/barn-som-parorende",
-			"sources": [
-				{
-					"kind": "page",
-					"ref": "https://lillehammer.kommune.no/helse-og-velferd/psykisk-helse-og-rus/parorendetilbud/barn-som-parorende/"
-				}
-			],
-			"fields": {
-				"name": {
-					"status": "accepted",
-					"value": "Barn som pårørende",
-					"origin": "unitPage",
-					"sourceUrl": "https://lillehammer.kommune.no/helse-og-velferd/psykisk-helse-og-rus/parorendetilbud/barn-som-parorende/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"Barn som pårørende"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:37:13Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"phone": {
-					"status": "accepted",
-					"value": "61 05 05 00",
-					"role": "Sentralbord",
-					"origin": "register",
-					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/945578564",
-					"evidence": {
-						"kind": "register",
-						"register": "brreg",
-						"recordId": "945578564"
-					},
-					"fetchedAt": "2026-11-18T13:37:13Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true,
-							"reason": "register brreg (nlod)"
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "register brreg"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"email": {
-					"status": "dropped",
-					"sourceUrl": "https://lillehammer.kommune.no/helse-og-velferd/psykisk-helse-og-rus/parorendetilbud/barn-som-parorende/",
-					"fetchedAt": "2026-11-18T13:37:13Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": false,
-							"onFail": "drop",
-							"reason": "the email may be a person's own"
-						}
-					],
-					"reason": "safety: the email may be a person's own"
-				},
-				"website": {
-					"status": "accepted",
-					"value": "https://lillehammer.kommune.no/helse-og-velferd/psykisk-helse-og-rus/parorendetilbud/barn-som-parorende/",
-					"origin": "unitPage",
-					"sourceUrl": "https://lillehammer.kommune.no/helse-og-velferd/psykisk-helse-og-rus/parorendetilbud/barn-som-parorende/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"Barn som pårørende"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:37:13Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "the source page itself"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				}
-			},
-			"inclusion": {
-				"status": "review",
-				"reason": "no register unit matches the page",
-				"suggestedCategories": [],
-				"providerType": "offentlig"
-			}
-		},
-		{
-			"unitId": "url:lillehammer.kommune.no/helse-og-velferd/psykisk-helse-og-rus/parorendetilbud/kurs",
-			"sources": [
-				{
-					"kind": "page",
-					"ref": "https://lillehammer.kommune.no/helse-og-velferd/psykisk-helse-og-rus/parorendetilbud/kurs/"
-				}
-			],
-			"fields": {
-				"name": {
-					"status": "accepted",
-					"value": "Pårørendekurs",
-					"origin": "unitPage",
-					"sourceUrl": "https://lillehammer.kommune.no/helse-og-velferd/psykisk-helse-og-rus/parorendetilbud/kurs/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"Pårørendekurs"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:37:19Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"phone": {
-					"status": "accepted",
-					"value": "61 05 05 00",
-					"role": "Sentralbord",
-					"origin": "register",
-					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/945578564",
-					"evidence": {
-						"kind": "register",
-						"register": "brreg",
-						"recordId": "945578564"
-					},
-					"fetchedAt": "2026-11-18T13:37:19Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true,
-							"reason": "register brreg (nlod)"
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "register brreg"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"email": {
-					"status": "dropped",
-					"sourceUrl": "https://lillehammer.kommune.no/helse-og-velferd/psykisk-helse-og-rus/parorendetilbud/kurs/",
-					"fetchedAt": "2026-11-18T13:37:19Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": false,
-							"onFail": "drop",
-							"reason": "the email may be a person's own"
-						}
-					],
-					"reason": "safety: the email may be a person's own"
-				},
-				"website": {
-					"status": "accepted",
-					"value": "https://lillehammer.kommune.no/helse-og-velferd/psykisk-helse-og-rus/parorendetilbud/kurs/",
-					"origin": "unitPage",
-					"sourceUrl": "https://lillehammer.kommune.no/helse-og-velferd/psykisk-helse-og-rus/parorendetilbud/kurs/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"[navn]"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:37:19Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "the source page itself"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"lowThreshold": {
-					"status": "review",
-					"value": false,
-					"origin": "unitPage",
-					"sourceUrl": "https://lillehammer.kommune.no/helse-og-velferd/psykisk-helse-og-rus/parorendetilbud/kurs/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"[navn] bruker verktøyet assistert selvhjelp https://assistertselvhjelp.no/ og kurset er gratis."
-						]
-					},
-					"fetchedAt": "2026-11-18T13:37:19Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": false,
-							"onFail": "review",
-							"reason": "no quote on referral"
-						}
-					],
-					"reason": "safety: no quote on referral"
-				}
-			},
-			"inclusion": {
-				"status": "review",
-				"reason": "no register unit matches the page",
-				"suggestedCategories": [],
-				"providerType": "offentlig"
-			}
-		},
-		{
-			"unitId": "url:lillehammer.kommune.no/helse-og-velferd/psykisk-helse-og-rus/parorendetilbud/parorendetreff",
-			"sources": [
-				{
-					"kind": "page",
-					"ref": "https://lillehammer.kommune.no/helse-og-velferd/psykisk-helse-og-rus/parorendetilbud/parorendetreff/"
-				}
-			],
-			"fields": {
-				"name": {
-					"status": "accepted",
-					"value": "Pårørendetreff",
-					"origin": "unitPage",
-					"sourceUrl": "https://lillehammer.kommune.no/helse-og-velferd/psykisk-helse-og-rus/parorendetilbud/parorendetreff/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"Pårørendetreff"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:37:25Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"phone": {
-					"status": "accepted",
-					"value": "61 05 05 00",
-					"role": "Sentralbord",
-					"origin": "register",
-					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/945578564",
-					"evidence": {
-						"kind": "register",
-						"register": "brreg",
-						"recordId": "945578564"
-					},
-					"fetchedAt": "2026-11-18T13:37:25Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true,
-							"reason": "register brreg (nlod)"
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "register brreg"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"email": {
-					"status": "dropped",
-					"sourceUrl": "https://lillehammer.kommune.no/helse-og-velferd/psykisk-helse-og-rus/parorendetilbud/parorendetreff/",
-					"fetchedAt": "2026-11-18T13:37:25Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": false,
-							"onFail": "drop",
-							"reason": "the email may be a person's own"
-						}
-					],
-					"reason": "safety: the email may be a person's own"
-				},
-				"website": {
-					"status": "accepted",
-					"value": "https://lillehammer.kommune.no/helse-og-velferd/psykisk-helse-og-rus/parorendetilbud/parorendetreff/",
-					"origin": "unitPage",
-					"sourceUrl": "https://lillehammer.kommune.no/helse-og-velferd/psykisk-helse-og-rus/parorendetilbud/parorendetreff/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"Pårørendetreff"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:37:25Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "the source page itself"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"lowThreshold": {
-					"status": "review",
-					"value": false,
-					"origin": "unitPage",
-					"sourceUrl": "https://lillehammer.kommune.no/helse-og-velferd/psykisk-helse-og-rus/parorendetilbud/parorendetreff/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"[navn] er gratis."
-						]
-					},
-					"fetchedAt": "2026-11-18T13:37:25Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": false,
-							"onFail": "review",
-							"reason": "no quote on referral"
-						}
-					],
-					"reason": "safety: no quote on referral"
-				}
-			},
-			"inclusion": {
-				"status": "review",
-				"reason": "no register unit matches the page",
-				"suggestedCategories": [],
-				"providerType": "offentlig"
-			}
-		},
-		{
-			"unitId": "url:lillehammer.kommune.no/helse-og-velferd/psykisk-helse-og-rus/parorendetilbud/rad-og-veiledning",
-			"sources": [
-				{
-					"kind": "page",
-					"ref": "https://lillehammer.kommune.no/helse-og-velferd/psykisk-helse-og-rus/parorendetilbud/rad-og-veiledning/"
-				}
-			],
-			"fields": {
-				"name": {
-					"status": "accepted",
-					"value": "Pårørendesamtaler",
-					"origin": "unitPage",
-					"sourceUrl": "https://lillehammer.kommune.no/helse-og-velferd/psykisk-helse-og-rus/parorendetilbud/rad-og-veiledning/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"Pårørendesamtaler"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:37:30Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"phone": {
-					"status": "accepted",
-					"value": "61 05 05 00",
-					"role": "Sentralbord",
-					"origin": "register",
-					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/945578564",
-					"evidence": {
-						"kind": "register",
-						"register": "brreg",
-						"recordId": "945578564"
-					},
-					"fetchedAt": "2026-11-18T13:37:30Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true,
-							"reason": "register brreg (nlod)"
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "register brreg"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"email": {
-					"status": "dropped",
-					"sourceUrl": "https://lillehammer.kommune.no/helse-og-velferd/psykisk-helse-og-rus/parorendetilbud/rad-og-veiledning/",
-					"fetchedAt": "2026-11-18T13:37:30Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": false,
-							"onFail": "drop",
-							"reason": "the email may be a person's own"
-						}
-					],
-					"reason": "safety: the email may be a person's own"
-				},
-				"website": {
-					"status": "accepted",
-					"value": "https://lillehammer.kommune.no/helse-og-velferd/psykisk-helse-og-rus/parorendetilbud/rad-og-veiledning/",
-					"origin": "unitPage",
-					"sourceUrl": "https://lillehammer.kommune.no/helse-og-velferd/psykisk-helse-og-rus/parorendetilbud/rad-og-veiledning/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"[navn]"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:37:30Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "the source page itself"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"lowThreshold": {
-					"status": "review",
-					"value": false,
-					"origin": "unitPage",
-					"sourceUrl": "https://lillehammer.kommune.no/helse-og-velferd/psykisk-helse-og-rus/parorendetilbud/rad-og-veiledning/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"[navn] krever ingen henvisning, og er ikke journalpliktig",
-							"[navn] er gratis"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:37:30Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": false,
-							"onFail": "review",
-							"reason": "the referral quotes disagree or the negation is unclear"
-						}
-					],
-					"reason": "safety: the referral quotes disagree or the negation is unclear"
-				}
-			},
-			"inclusion": {
-				"status": "review",
-				"reason": "no register unit matches the page",
-				"suggestedCategories": [],
-				"providerType": "offentlig"
-			}
-		},
-		{
-			"unitId": "url:lillehammer.kommune.no/helse-og-velferd/psykisk-helse-og-rus/parorendetilbud/rom-for-medvirkning",
-			"sources": [
-				{
-					"kind": "page",
-					"ref": "https://lillehammer.kommune.no/helse-og-velferd/psykisk-helse-og-rus/parorendetilbud/rom-for-medvirkning/"
-				}
-			],
-			"fields": {
-				"name": {
-					"status": "accepted",
-					"value": "ROM for medvirkning",
-					"origin": "unitPage",
-					"sourceUrl": "https://lillehammer.kommune.no/helse-og-velferd/psykisk-helse-og-rus/parorendetilbud/rom-for-medvirkning/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"ROM for medvirkning"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:37:39Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"phone": {
-					"status": "accepted",
-					"value": "61 05 05 00",
-					"role": "Sentralbord",
-					"origin": "register",
-					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/945578564",
-					"evidence": {
-						"kind": "register",
-						"register": "brreg",
-						"recordId": "945578564"
-					},
-					"fetchedAt": "2026-11-18T13:37:39Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true,
-							"reason": "register brreg (nlod)"
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "register brreg"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"email": {
-					"status": "dropped",
-					"sourceUrl": "https://lillehammer.kommune.no/helse-og-velferd/psykisk-helse-og-rus/parorendetilbud/rom-for-medvirkning/",
-					"fetchedAt": "2026-11-18T13:37:39Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": false,
-							"onFail": "drop",
-							"reason": "the email may be a person's own"
-						}
-					],
-					"reason": "safety: the email may be a person's own"
-				},
-				"website": {
-					"status": "accepted",
-					"value": "https://lillehammer.kommune.no/helse-og-velferd/psykisk-helse-og-rus/parorendetilbud/rom-for-medvirkning/",
-					"origin": "unitPage",
-					"sourceUrl": "https://lillehammer.kommune.no/helse-og-velferd/psykisk-helse-og-rus/parorendetilbud/rom-for-medvirkning/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"ROM for medvirkning"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:37:39Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "the source page itself"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
 				}
 			},
 			"inclusion": {
@@ -9206,7 +5776,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:38:05Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -9243,7 +5813,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:38:05Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -9283,7 +5853,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:38:05Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -9322,7 +5892,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:38:05Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -9379,7 +5949,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:38:36Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -9416,7 +5986,7 @@
 						"recordId": "945578564"
 					},
 					"fetchedAt": "2026-11-18T13:38:36Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -9455,7 +6025,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:38:36Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -9493,7 +6063,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:38:36Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -9531,7 +6101,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:38:36Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -9588,7 +6158,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:39:17Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -9625,7 +6195,7 @@
 						"recordId": "945578564"
 					},
 					"fetchedAt": "2026-11-18T13:39:17Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -9664,7 +6234,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:39:17Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -9694,7 +6264,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://lillehammer.kommune.no/kultur-idrett-og-fritid/barn-og-ungdom/lilleboxn/",
 					"fetchedAt": "2026-11-18T13:39:17Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -9736,7 +6306,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:39:17Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -9793,7 +6363,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:38:47Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -9830,7 +6400,7 @@
 						"recordId": "945578564"
 					},
 					"fetchedAt": "2026-11-18T13:38:47Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -9869,7 +6439,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:38:47Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -9899,7 +6469,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://lillehammer.kommune.no/kultur-idrett-og-fritid/idrett-og-friluftsliv/utlan-og-fritidsutstyr-bua/",
 					"fetchedAt": "2026-11-18T13:38:47Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -9941,7 +6511,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:38:47Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",

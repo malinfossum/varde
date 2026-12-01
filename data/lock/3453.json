@@ -6,7 +6,7 @@
 		"national": "sha256:8328a4ca56a8a533da225bc68924404f2dc116bd04c23c4e03b1e78b980f042b",
 		"curated": "sha256:6b105bdbd62c7cf6004b3c756422140072fea070080c07f276ad70e684d98e8b",
 		"nklm": "2026-01-01",
-		"rules": 29
+		"rules": 30
 	},
 	"units": [
 		{
@@ -34,7 +34,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:06:49Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -89,7 +89,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:52:19Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -126,7 +126,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:52:19Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -162,170 +162,6 @@
 			}
 		},
 		{
-			"unitId": "url:oystre-slidre.kommune.no/tjenester/familie-helse-og-omsorg/bolig-for-velferd",
-			"sources": [
-				{
-					"kind": "page",
-					"ref": "https://www.oystre-slidre.kommune.no/tjenester/familie-helse-og-omsorg/bolig-for-velferd/"
-				}
-			],
-			"fields": {
-				"name": {
-					"status": "accepted",
-					"value": "Bolig for Velferd Innlandet",
-					"origin": "unitPage",
-					"sourceUrl": "https://www.oystre-slidre.kommune.no/tjenester/familie-helse-og-omsorg/bolig-for-velferd/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"Bolig for Velferd Innlandet"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:50:25Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"phone": {
-					"status": "accepted",
-					"value": "61 35 25 00",
-					"role": "Sentralbord",
-					"origin": "register",
-					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/961382068",
-					"evidence": {
-						"kind": "register",
-						"register": "brreg",
-						"recordId": "961382068"
-					},
-					"fetchedAt": "2026-11-18T13:50:25Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true,
-							"reason": "register brreg (nlod)"
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "register brreg"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"email": {
-					"status": "dropped",
-					"sourceUrl": "https://www.oystre-slidre.kommune.no/tjenester/familie-helse-og-omsorg/bolig-for-velferd/",
-					"fetchedAt": "2026-11-18T13:50:25Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": false,
-							"onFail": "review",
-							"reason": "1 other source(s) disagree"
-						},
-						{
-							"gate": "safety",
-							"pass": false,
-							"onFail": "drop",
-							"reason": "the email may be a person's own"
-						}
-					],
-					"reason": "safety: the email may be a person's own"
-				},
-				"website": {
-					"status": "accepted",
-					"value": "https://www.oystre-slidre.kommune.no/tjenester/familie-helse-og-omsorg/bolig-for-velferd/",
-					"origin": "unitPage",
-					"sourceUrl": "https://www.oystre-slidre.kommune.no/tjenester/familie-helse-og-omsorg/bolig-for-velferd/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"Bolig for Velferd Innlandet"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:50:25Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "the source page itself"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				}
-			},
-			"inclusion": {
-				"status": "review",
-				"reason": "no register unit matches the page",
-				"suggestedCategories": [],
-				"providerType": "offentlig"
-			}
-		},
-		{
 			"unitId": "url:oystre-slidre.kommune.no/tjenester/familie-helse-og-omsorg/familie/krisesenter",
 			"sources": [
 				{
@@ -346,7 +182,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:53:11Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -383,7 +219,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:53:11Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -441,7 +277,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:56:31Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -478,7 +314,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:56:31Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -518,7 +354,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:56:31Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -557,7 +393,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:56:31Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -616,7 +452,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:53:47Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -654,7 +490,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:53:47Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -686,7 +522,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.oystre-slidre.kommune.no/tjenester/familie-helse-og-omsorg/helsetenester/frisklivssentralen/",
 					"fetchedAt": "2026-11-18T13:53:47Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -726,7 +562,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:53:47Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -767,7 +603,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:53:47Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -790,169 +626,6 @@
 							"gate": "safety",
 							"pass": true,
 							"reason": "needs a vedtak or a referral"
-						}
-					]
-				}
-			},
-			"inclusion": {
-				"status": "review",
-				"reason": "no register unit matches the page",
-				"suggestedCategories": [],
-				"providerType": "offentlig"
-			}
-		},
-		{
-			"unitId": "url:oystre-slidre.kommune.no/tjenester/kultur-idrett-og-fritid/idrett-og-friluftsliv/treningsrommet-pa-heggenes",
-			"sources": [
-				{
-					"kind": "page",
-					"ref": "https://www.oystre-slidre.kommune.no/tjenester/kultur-idrett-og-fritid/idrett-og-friluftsliv/treningsrommet-pa-heggenes/"
-				}
-			],
-			"fields": {
-				"name": {
-					"status": "accepted",
-					"value": "Treningsrommet på Heggenes",
-					"origin": "unitPage",
-					"sourceUrl": "https://www.oystre-slidre.kommune.no/tjenester/kultur-idrett-og-fritid/idrett-og-friluftsliv/treningsrommet-pa-heggenes/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"Treningsrommet på Heggenes"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:57:43Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"phone": {
-					"status": "accepted",
-					"value": "61 35 25 00",
-					"role": "Sentralbord",
-					"origin": "register",
-					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/961382068",
-					"evidence": {
-						"kind": "register",
-						"register": "brreg",
-						"recordId": "961382068"
-					},
-					"fetchedAt": "2026-11-18T13:57:43Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true,
-							"reason": "register brreg (nlod)"
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "register brreg"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"email": {
-					"status": "dropped",
-					"sourceUrl": "https://www.oystre-slidre.kommune.no/tjenester/kultur-idrett-og-fritid/idrett-og-friluftsliv/treningsrommet-pa-heggenes/",
-					"fetchedAt": "2026-11-18T13:57:43Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": false,
-							"onFail": "drop",
-							"reason": "the email may be a person's own"
-						}
-					],
-					"reason": "safety: the email may be a person's own"
-				},
-				"website": {
-					"status": "accepted",
-					"value": "https://www.oystre-slidre.kommune.no/tjenester/kultur-idrett-og-fritid/idrett-og-friluftsliv/treningsrommet-pa-heggenes/",
-					"origin": "unitPage",
-					"sourceUrl": "https://www.oystre-slidre.kommune.no/tjenester/kultur-idrett-og-fritid/idrett-og-friluftsliv/treningsrommet-pa-heggenes/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"Treningsrommet på Heggenes"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:57:43Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "the source page itself"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
 						}
 					]
 				}

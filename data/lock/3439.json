@@ -6,7 +6,7 @@
 		"national": "sha256:8328a4ca56a8a533da225bc68924404f2dc116bd04c23c4e03b1e78b980f042b",
 		"curated": "sha256:015857c9cb1aaae4ce8d920b99fbb79d7059eae3a02a87b6e7c63d3a7dbe712d",
 		"nklm": "2026-01-01",
-		"rules": 29
+		"rules": 30
 	},
 	"units": [
 		{
@@ -34,7 +34,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:45:19Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -72,7 +72,7 @@
 						"recordId": "939864970"
 					},
 					"fetchedAt": "2026-11-18T13:45:19Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -111,7 +111,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:45:19Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -168,7 +168,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:45:24Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -205,7 +205,7 @@
 						"recordId": "939864970"
 					},
 					"fetchedAt": "2026-11-18T13:45:24Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -244,7 +244,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:45:24Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -301,7 +301,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:45:55Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -338,7 +338,7 @@
 						"recordId": "939864970"
 					},
 					"fetchedAt": "2026-11-18T13:45:55Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -377,7 +377,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:45:55Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -434,7 +434,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:46:00Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -471,7 +471,7 @@
 						"recordId": "939864970"
 					},
 					"fetchedAt": "2026-11-18T13:46:00Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -510,7 +510,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:46:00Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -567,7 +567,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:46:11Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -604,7 +604,7 @@
 						"recordId": "939864970"
 					},
 					"fetchedAt": "2026-11-18T13:46:11Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -643,7 +643,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:46:11Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -700,7 +700,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T14:14:37Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -737,7 +737,7 @@
 						"recordId": "939864970"
 					},
 					"fetchedAt": "2026-11-18T14:14:37Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -776,7 +776,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T14:14:37Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -806,7 +806,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.ringebu.kommune.no/kultur-ungdom-og-fritid/ringebu-bibliotek/apningstider/",
 					"fetchedAt": "2026-11-18T14:14:37Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -843,170 +843,6 @@
 			}
 		},
 		{
-			"unitId": "url:ringebu.kommune.no/kultur-ungdom-og-fritid/ringebu-kulturskole/kontaktinformasjon-larere",
-			"sources": [
-				{
-					"kind": "page",
-					"ref": "https://www.ringebu.kommune.no/kultur-ungdom-og-fritid/ringebu-kulturskole/kontaktinformasjon-larere/"
-				}
-			],
-			"fields": {
-				"name": {
-					"status": "accepted",
-					"value": "Kontaktinformasjon lærere",
-					"origin": "unitPage",
-					"sourceUrl": "https://www.ringebu.kommune.no/kultur-ungdom-og-fritid/ringebu-kulturskole/kontaktinformasjon-larere/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"Kontaktinformasjon lærere"
-						]
-					},
-					"fetchedAt": "2026-11-18T14:15:34Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"phone": {
-					"status": "accepted",
-					"value": "61 28 30 00",
-					"role": "Sentralbord",
-					"origin": "register",
-					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/939864970",
-					"evidence": {
-						"kind": "register",
-						"register": "brreg",
-						"recordId": "939864970"
-					},
-					"fetchedAt": "2026-11-18T14:15:34Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true,
-							"reason": "register brreg (nlod)"
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "register brreg"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"email": {
-					"status": "dropped",
-					"sourceUrl": "https://www.ringebu.kommune.no/kultur-ungdom-og-fritid/ringebu-kulturskole/kontaktinformasjon-larere/",
-					"fetchedAt": "2026-11-18T14:15:34Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": false,
-							"onFail": "review",
-							"reason": "10 other source(s) disagree"
-						},
-						{
-							"gate": "safety",
-							"pass": false,
-							"onFail": "drop",
-							"reason": "the email may be a person's own"
-						}
-					],
-					"reason": "safety: the email may be a person's own"
-				},
-				"website": {
-					"status": "accepted",
-					"value": "https://www.ringebu.kommune.no/kultur-ungdom-og-fritid/ringebu-kulturskole/kontaktinformasjon-larere/",
-					"origin": "unitPage",
-					"sourceUrl": "https://www.ringebu.kommune.no/kultur-ungdom-og-fritid/ringebu-kulturskole/kontaktinformasjon-larere/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"Kontaktinformasjon lærere"
-						]
-					},
-					"fetchedAt": "2026-11-18T14:15:34Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "the source page itself"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				}
-			},
-			"inclusion": {
-				"status": "review",
-				"reason": "no register unit matches the page",
-				"suggestedCategories": [],
-				"providerType": "offentlig"
-			}
-		},
-		{
 			"unitId": "url:sykehuset-innlandet.no/avdelinger/bup-innlandet",
 			"sources": [
 				{
@@ -1027,7 +863,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:47:13Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1064,7 +900,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:47:13Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1101,7 +937,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:47:13Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1139,7 +975,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:47:13Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",

@@ -6,7 +6,7 @@
 		"national": "sha256:8328a4ca56a8a533da225bc68924404f2dc116bd04c23c4e03b1e78b980f042b",
 		"curated": "sha256:20d3d62e4f3d1daf273df2d1bcf2ead19432c4c9a45b367442774aeff0df99a7",
 		"nklm": "2026-01-01",
-		"rules": 29
+		"rules": 30
 	},
 	"units": [
 		{
@@ -30,7 +30,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:34:14Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -67,7 +67,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:34:14Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -99,7 +99,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.vaaler-he.kommune.no/helse-omsorg/barn-unge-og-familie/barnekoordinator/",
 					"fetchedAt": "2026-11-18T13:34:14Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -131,7 +131,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.vaaler-he.kommune.no/helse-omsorg/barn-unge-og-familie/barnekoordinator/",
 					"fetchedAt": "2026-11-18T13:34:14Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -171,7 +171,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:34:14Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -226,7 +226,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:36:23Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -263,7 +263,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:36:23Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -294,7 +294,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.vaaler-he.kommune.no/helse-omsorg/tjenester-for-hjemmeboende/demens/dagsenter-for-hjemmeboende-med-demens-eller-kognitiv-svikt/",
 					"fetchedAt": "2026-11-18T13:36:23Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -326,7 +326,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.vaaler-he.kommune.no/helse-omsorg/tjenester-for-hjemmeboende/demens/dagsenter-for-hjemmeboende-med-demens-eller-kognitiv-svikt/",
 					"fetchedAt": "2026-11-18T13:36:23Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -366,7 +366,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:36:23Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -421,7 +421,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:34:51Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -458,7 +458,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:34:51Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -491,7 +491,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.vaaler-he.kommune.no/helse-omsorg/barn-unge-og-familie/skolehelsetjeneste/",
 					"fetchedAt": "2026-11-18T13:34:51Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -523,7 +523,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.vaaler-he.kommune.no/helse-omsorg/barn-unge-og-familie/skolehelsetjeneste/",
 					"fetchedAt": "2026-11-18T13:34:51Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -564,7 +564,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:34:51Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -603,7 +603,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:34:51Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -660,7 +660,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:34:35Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -697,7 +697,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:34:35Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -728,7 +728,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.vaaler-he.kommune.no/helse-omsorg/barn-unge-og-familie/helsestasjon/",
 					"fetchedAt": "2026-11-18T13:34:35Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -760,7 +760,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.vaaler-he.kommune.no/helse-omsorg/barn-unge-og-familie/helsestasjon/",
 					"fetchedAt": "2026-11-18T13:34:35Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -800,7 +800,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:34:35Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -830,7 +830,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.vaaler-he.kommune.no/helse-omsorg/barn-unge-og-familie/helsestasjon/",
 					"fetchedAt": "2026-11-18T13:34:35Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -872,7 +872,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:34:35Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -929,7 +929,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:34:41Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -966,7 +966,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:34:41Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -997,7 +997,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.vaaler-he.kommune.no/helse-omsorg/barn-unge-og-familie/jordmortjeneste/",
 					"fetchedAt": "2026-11-18T13:34:41Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1029,7 +1029,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.vaaler-he.kommune.no/helse-omsorg/barn-unge-og-familie/jordmortjeneste/",
 					"fetchedAt": "2026-11-18T13:34:41Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1069,7 +1069,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:34:41Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1099,7 +1099,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.vaaler-he.kommune.no/helse-omsorg/barn-unge-og-familie/jordmortjeneste/",
 					"fetchedAt": "2026-11-18T13:34:41Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1142,7 +1142,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:34:41Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1197,7 +1197,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:35:07Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1234,7 +1234,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:35:07Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1271,7 +1271,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:35:07Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1300,7 +1300,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.vaaler-he.kommune.no/helse-omsorg/psykisk-helse-og-avhengighet/informasjon-om-tilbud/",
 					"fetchedAt": "2026-11-18T13:35:07Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1340,7 +1340,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:35:07Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1384,7 +1384,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:35:07Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1445,7 +1445,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:34:05Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1504,7 +1504,7 @@
 						"recordId": "973814559"
 					},
 					"fetchedAt": "2026-11-18T13:34:24Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1543,7 +1543,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:34:24Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1601,7 +1601,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:33:51Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1659,7 +1659,7 @@
 						"recordId": "993500038"
 					},
 					"fetchedAt": "2026-11-18T13:20:20Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1701,7 +1701,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:20:20Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1756,7 +1756,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:33:58Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1793,7 +1793,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:33:58Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1833,7 +1833,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:33:58Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1873,7 +1873,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:33:58Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1930,7 +1930,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:34:09Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1967,7 +1967,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:34:09Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2004,7 +2004,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:34:09Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2036,7 +2036,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.vaaler-he.kommune.no/helse-omsorg/barn-unge-og-familie/akutthjelp-ved-vold-og-overgrep/",
 					"fetchedAt": "2026-11-18T13:34:09Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2076,7 +2076,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:34:09Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2106,7 +2106,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.vaaler-he.kommune.no/helse-omsorg/barn-unge-og-familie/akutthjelp-ved-vold-og-overgrep/",
 					"fetchedAt": "2026-11-18T13:34:09Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2147,7 +2147,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:34:09Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2204,7 +2204,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:34:19Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2241,7 +2241,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:34:19Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2280,7 +2280,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:34:19Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2337,7 +2337,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:34:25Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2374,7 +2374,7 @@
 						"recordId": "871034222"
 					},
 					"fetchedAt": "2026-11-18T13:34:25Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2413,7 +2413,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:34:25Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2453,7 +2453,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:34:25Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2512,7 +2512,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:34:30Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2549,7 +2549,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:34:30Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2591,7 +2591,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:34:30Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2623,7 +2623,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.vaaler-he.kommune.no/helse-omsorg/barn-unge-og-familie/helsestasjon-for-ungdom/",
 					"fetchedAt": "2026-11-18T13:34:30Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2664,7 +2664,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:34:30Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2706,7 +2706,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:34:30Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2765,7 +2765,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:34:46Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2802,7 +2802,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:34:46Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2841,7 +2841,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:34:46Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2881,7 +2881,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:34:46Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2936,7 +2936,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:35:18Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2973,7 +2973,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:35:18Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3010,7 +3010,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:35:18Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3042,7 +3042,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.vaaler-he.kommune.no/helse-omsorg/sosiale-tjenester-og-nav/akutthjelp/",
 					"fetchedAt": "2026-11-18T13:35:18Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3082,7 +3082,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:35:18Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3112,7 +3112,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.vaaler-he.kommune.no/helse-omsorg/sosiale-tjenester-og-nav/akutthjelp/",
 					"fetchedAt": "2026-11-18T13:35:18Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3153,7 +3153,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:35:18Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3210,7 +3210,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:35:24Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3247,7 +3247,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:35:24Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3286,7 +3286,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:35:24Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3343,7 +3343,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:35:29Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3380,7 +3380,7 @@
 						"recordId": "871034222"
 					},
 					"fetchedAt": "2026-11-18T13:35:29Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3419,7 +3419,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:35:29Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3476,7 +3476,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:35:34Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3513,7 +3513,7 @@
 						"recordId": "871034222"
 					},
 					"fetchedAt": "2026-11-18T13:35:34Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3552,7 +3552,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:35:34Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3592,7 +3592,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:35:34Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3631,169 +3631,6 @@
 			}
 		},
 		{
-			"unitId": "url:vaaler-he.kommune.no/helse-omsorg/sosiale-tjenester-og-nav/konfliktradet",
-			"sources": [
-				{
-					"kind": "page",
-					"ref": "https://www.vaaler-he.kommune.no/helse-omsorg/sosiale-tjenester-og-nav/konfliktradet/"
-				}
-			],
-			"fields": {
-				"name": {
-					"status": "accepted",
-					"value": "Konfliktrådet",
-					"origin": "unitPage",
-					"sourceUrl": "https://www.vaaler-he.kommune.no/helse-omsorg/sosiale-tjenester-og-nav/konfliktradet/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"Konfliktrådet"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:35:40Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"phone": {
-					"status": "accepted",
-					"value": "62 42 40 00",
-					"role": "Sentralbord",
-					"origin": "register",
-					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/871034222",
-					"evidence": {
-						"kind": "register",
-						"register": "brreg",
-						"recordId": "871034222"
-					},
-					"fetchedAt": "2026-11-18T13:35:40Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true,
-							"reason": "register brreg (nlod)"
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "register brreg"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"email": {
-					"status": "dropped",
-					"sourceUrl": "https://www.vaaler-he.kommune.no/helse-omsorg/sosiale-tjenester-og-nav/konfliktradet/",
-					"fetchedAt": "2026-11-18T13:35:40Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": false,
-							"onFail": "drop",
-							"reason": "the email may be a person's own"
-						}
-					],
-					"reason": "safety: the email may be a person's own"
-				},
-				"website": {
-					"status": "accepted",
-					"value": "https://www.vaaler-he.kommune.no/helse-omsorg/sosiale-tjenester-og-nav/konfliktradet/",
-					"origin": "unitPage",
-					"sourceUrl": "https://www.vaaler-he.kommune.no/helse-omsorg/sosiale-tjenester-og-nav/konfliktradet/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"Konfliktrådet"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:35:40Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "the source page itself"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				}
-			},
-			"inclusion": {
-				"status": "review",
-				"reason": "no register unit matches the page",
-				"suggestedCategories": [],
-				"providerType": "offentlig"
-			}
-		},
-		{
 			"unitId": "url:vaaler-he.kommune.no/helse-omsorg/sosiale-tjenester-og-nav/nav/gjeldsradgivning",
 			"sources": [
 				{
@@ -3814,7 +3651,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:35:56Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3851,7 +3688,7 @@
 						"recordId": "871034222"
 					},
 					"fetchedAt": "2026-11-18T13:35:56Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3890,7 +3727,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:35:56Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3947,7 +3784,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:36:01Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3984,7 +3821,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:36:01Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4021,7 +3858,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:36:01Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4050,7 +3887,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.vaaler-he.kommune.no/helse-omsorg/sosiale-tjenester-og-nav/nav/hjelp-til-a-bo/",
 					"fetchedAt": "2026-11-18T13:36:01Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4090,7 +3927,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:36:01Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4130,7 +3967,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:36:01Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4185,7 +4022,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:36:06Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4222,7 +4059,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:36:06Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4261,7 +4098,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:36:06Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4301,7 +4138,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:36:06Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4356,7 +4193,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:36:33Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4393,7 +4230,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:36:33Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4430,7 +4267,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:36:33Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4462,7 +4299,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.vaaler-he.kommune.no/helse-omsorg/vold-og-overgrep/akutthjelp/",
 					"fetchedAt": "2026-11-18T13:36:33Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4502,7 +4339,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:36:33Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4532,7 +4369,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.vaaler-he.kommune.no/helse-omsorg/vold-og-overgrep/akutthjelp/",
 					"fetchedAt": "2026-11-18T13:36:33Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4573,7 +4410,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:36:33Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4630,7 +4467,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:36:39Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4667,7 +4504,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:36:39Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4706,7 +4543,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:36:39Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4763,7 +4600,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:36:44Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4800,7 +4637,7 @@
 						"recordId": "871034222"
 					},
 					"fetchedAt": "2026-11-18T13:36:44Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4839,7 +4676,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:36:44Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4869,7 +4706,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.vaaler-he.kommune.no/helse-omsorg/vold-og-overgrep/krisetelefon/",
 					"fetchedAt": "2026-11-18T13:36:44Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4910,7 +4747,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:36:44Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4967,7 +4804,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:36:49Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5004,7 +4841,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:36:49Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5044,7 +4881,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:36:49Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5099,7 +4936,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:48:14Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5136,7 +4973,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:48:14Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5168,7 +5005,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.vaaler-he.kommune.no/kultur-idrett-fritid/frivillighet/smajobbsentral/",
 					"fetchedAt": "2026-11-18T13:48:14Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5208,7 +5045,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:48:14Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5247,7 +5084,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:48:14Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5302,7 +5139,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:48:19Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5339,7 +5176,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:48:19Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5369,7 +5206,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.vaaler-he.kommune.no/kultur-idrett-fritid/frivillighet/stottekontakt-besoksvenn/",
 					"fetchedAt": "2026-11-18T13:48:19Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5409,7 +5246,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:48:19Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5448,7 +5285,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:48:19Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5503,7 +5340,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:48:24Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5540,7 +5377,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:48:24Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5572,7 +5409,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.vaaler-he.kommune.no/kultur-idrett-fritid/frivillighet/valer-frivilligsentral/",
 					"fetchedAt": "2026-11-18T13:48:24Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5612,7 +5449,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:48:24Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5637,1026 +5474,6 @@
 							"pass": true
 						}
 					]
-				}
-			},
-			"inclusion": {
-				"status": "review",
-				"reason": "no register unit matches the page",
-				"suggestedCategories": [],
-				"providerType": "offentlig"
-			}
-		},
-		{
-			"unitId": "url:vaaler-he.kommune.no/nyhetsarkiv/invitasjon-til-frivillighetens-dag-7-desember-kl-14-16-pa-biblioteket",
-			"sources": [
-				{
-					"kind": "page",
-					"ref": "https://www.vaaler-he.kommune.no/nyhetsarkiv/invitasjon-til-frivillighetens-dag-7-desember-kl-14-16-pa-biblioteket"
-				}
-			],
-			"fields": {
-				"name": {
-					"status": "accepted",
-					"value": "Invitasjon til Frivillighetens dag 7. desember kl. 14-16 på biblioteket!",
-					"origin": "unitPage",
-					"sourceUrl": "https://www.vaaler-he.kommune.no/nyhetsarkiv/invitasjon-til-frivillighetens-dag-7-desember-kl-14-16-pa-biblioteket",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"Invitasjon til Frivillighetens dag 7. desember kl. 14-16 på biblioteket!"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:48:35Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"phone": {
-					"status": "accepted",
-					"value": "62 42 40 00",
-					"role": "Sentralbord",
-					"origin": "register",
-					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/871034222",
-					"evidence": {
-						"kind": "register",
-						"register": "brreg",
-						"recordId": "871034222"
-					},
-					"fetchedAt": "2026-11-18T13:48:35Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true,
-							"reason": "register brreg (nlod)"
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "register brreg"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"email": {
-					"status": "dropped",
-					"sourceUrl": "https://www.vaaler-he.kommune.no/nyhetsarkiv/invitasjon-til-frivillighetens-dag-7-desember-kl-14-16-pa-biblioteket",
-					"fetchedAt": "2026-11-18T13:48:35Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": false,
-							"onFail": "drop",
-							"reason": "the email may be a person's own"
-						}
-					],
-					"reason": "safety: the email may be a person's own"
-				},
-				"website": {
-					"status": "accepted",
-					"value": "https://www.vaaler-he.kommune.no/nyhetsarkiv/invitasjon-til-frivillighetens-dag-7-desember-kl-14-16-pa-biblioteket",
-					"origin": "unitPage",
-					"sourceUrl": "https://www.vaaler-he.kommune.no/nyhetsarkiv/invitasjon-til-frivillighetens-dag-7-desember-kl-14-16-pa-biblioteket",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"Invitasjon til Frivillighetens dag 7. desember kl. 14-16 på biblioteket!"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:48:35Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "the source page itself"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				}
-			},
-			"inclusion": {
-				"status": "review",
-				"reason": "no register unit matches the page",
-				"suggestedCategories": [],
-				"providerType": "offentlig"
-			}
-		},
-		{
-			"unitId": "url:vaaler-he.kommune.no/plan-bygg-eiendom/aktuelt-fra-bolig-eiendom-og-utbygging/leie-av-valer-aktivitetshus-2026-2027",
-			"sources": [
-				{
-					"kind": "page",
-					"ref": "https://www.vaaler-he.kommune.no/plan-bygg-eiendom/aktuelt-fra-bolig-eiendom-og-utbygging/leie-av-valer-aktivitetshus-2026-2027"
-				}
-			],
-			"fields": {
-				"name": {
-					"status": "accepted",
-					"value": "Leie av Våler aktivitetshus 2026/2027",
-					"origin": "unitPage",
-					"sourceUrl": "https://www.vaaler-he.kommune.no/plan-bygg-eiendom/aktuelt-fra-bolig-eiendom-og-utbygging/leie-av-valer-aktivitetshus-2026-2027",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"Leie av Våler aktivitetshus 2026/2027"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:48:45Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"phone": {
-					"status": "accepted",
-					"value": "62 42 40 00",
-					"role": "Sentralbord",
-					"origin": "register",
-					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/871034222",
-					"evidence": {
-						"kind": "register",
-						"register": "brreg",
-						"recordId": "871034222"
-					},
-					"fetchedAt": "2026-11-18T13:48:45Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true,
-							"reason": "register brreg (nlod)"
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "register brreg"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"email": {
-					"status": "dropped",
-					"sourceUrl": "https://www.vaaler-he.kommune.no/plan-bygg-eiendom/aktuelt-fra-bolig-eiendom-og-utbygging/leie-av-valer-aktivitetshus-2026-2027",
-					"fetchedAt": "2026-11-18T13:48:45Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": false,
-							"onFail": "drop",
-							"reason": "the email may be a person's own"
-						}
-					],
-					"reason": "safety: the email may be a person's own"
-				},
-				"website": {
-					"status": "accepted",
-					"value": "https://www.vaaler-he.kommune.no/plan-bygg-eiendom/aktuelt-fra-bolig-eiendom-og-utbygging/leie-av-valer-aktivitetshus-2026-2027",
-					"origin": "unitPage",
-					"sourceUrl": "https://www.vaaler-he.kommune.no/plan-bygg-eiendom/aktuelt-fra-bolig-eiendom-og-utbygging/leie-av-valer-aktivitetshus-2026-2027",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"Leie av Våler aktivitetshus 2026/2027"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:48:45Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "the source page itself"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				}
-			},
-			"inclusion": {
-				"status": "review",
-				"reason": "no register unit matches the page",
-				"suggestedCategories": [],
-				"providerType": "offentlig"
-			}
-		},
-		{
-			"unitId": "url:vaaler-he.kommune.no/plan-bygg-eiendom/aktuelt-fra-bolig-eiendom-og-utbygging/leie-av-valer-aktivitetshus-2026-2027-2",
-			"sources": [
-				{
-					"kind": "page",
-					"ref": "https://www.vaaler-he.kommune.no/plan-bygg-eiendom/aktuelt-fra-bolig-eiendom-og-utbygging/leie-av-valer-aktivitetshus-2026-2027-2"
-				}
-			],
-			"fields": {
-				"name": {
-					"status": "accepted",
-					"value": "Leie av Våler aktivitetshus 2026/2027",
-					"origin": "unitPage",
-					"sourceUrl": "https://www.vaaler-he.kommune.no/plan-bygg-eiendom/aktuelt-fra-bolig-eiendom-og-utbygging/leie-av-valer-aktivitetshus-2026-2027-2",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"Leie av Våler aktivitetshus 2026/2027"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:48:51Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"phone": {
-					"status": "accepted",
-					"value": "62 42 40 00",
-					"role": "Sentralbord",
-					"origin": "register",
-					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/871034222",
-					"evidence": {
-						"kind": "register",
-						"register": "brreg",
-						"recordId": "871034222"
-					},
-					"fetchedAt": "2026-11-18T13:48:51Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true,
-							"reason": "register brreg (nlod)"
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "register brreg"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"email": {
-					"status": "dropped",
-					"sourceUrl": "https://www.vaaler-he.kommune.no/plan-bygg-eiendom/aktuelt-fra-bolig-eiendom-og-utbygging/leie-av-valer-aktivitetshus-2026-2027-2",
-					"fetchedAt": "2026-11-18T13:48:51Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": false,
-							"onFail": "drop",
-							"reason": "the email may be a person's own"
-						}
-					],
-					"reason": "safety: the email may be a person's own"
-				},
-				"website": {
-					"status": "accepted",
-					"value": "https://www.vaaler-he.kommune.no/plan-bygg-eiendom/aktuelt-fra-bolig-eiendom-og-utbygging/leie-av-valer-aktivitetshus-2026-2027-2",
-					"origin": "unitPage",
-					"sourceUrl": "https://www.vaaler-he.kommune.no/plan-bygg-eiendom/aktuelt-fra-bolig-eiendom-og-utbygging/leie-av-valer-aktivitetshus-2026-2027-2",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"Leie av Våler aktivitetshus 2026/2027"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:48:51Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "the source page itself"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				}
-			},
-			"inclusion": {
-				"status": "review",
-				"reason": "no register unit matches the page",
-				"suggestedCategories": [],
-				"providerType": "offentlig"
-			}
-		},
-		{
-			"unitId": "url:vaaler-he.kommune.no/plan-bygg-eiendom/bolig-og-leie-av-lokaler/kjope-og-leie-av-tomter-lokaler-og-boliger-i-valer",
-			"sources": [
-				{
-					"kind": "page",
-					"ref": "https://www.vaaler-he.kommune.no/plan-bygg-eiendom/bolig-og-leie-av-lokaler/kjope-og-leie-av-tomter-lokaler-og-boliger-i-valer/"
-				}
-			],
-			"fields": {
-				"name": {
-					"status": "accepted",
-					"value": "Kjøpe og leie av tomter, lokaler og boliger i Våler",
-					"origin": "unitPage",
-					"sourceUrl": "https://www.vaaler-he.kommune.no/plan-bygg-eiendom/bolig-og-leie-av-lokaler/kjope-og-leie-av-tomter-lokaler-og-boliger-i-valer/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"Kjøpe og leie av tomter, lokaler og boliger i Våler"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:49:12Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"phone": {
-					"status": "accepted",
-					"value": "62 42 40 00",
-					"role": "Sentralbord",
-					"origin": "register",
-					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/871034222",
-					"evidence": {
-						"kind": "register",
-						"register": "brreg",
-						"recordId": "871034222"
-					},
-					"fetchedAt": "2026-11-18T13:49:12Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true,
-							"reason": "register brreg (nlod)"
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "register brreg"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"email": {
-					"status": "dropped",
-					"sourceUrl": "https://www.vaaler-he.kommune.no/plan-bygg-eiendom/bolig-og-leie-av-lokaler/kjope-og-leie-av-tomter-lokaler-og-boliger-i-valer/",
-					"fetchedAt": "2026-11-18T13:49:12Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": false,
-							"onFail": "drop",
-							"reason": "the email may be a person's own"
-						}
-					],
-					"reason": "safety: the email may be a person's own"
-				},
-				"website": {
-					"status": "accepted",
-					"value": "https://www.vaaler-he.kommune.no/plan-bygg-eiendom/bolig-og-leie-av-lokaler/kjope-og-leie-av-tomter-lokaler-og-boliger-i-valer/",
-					"origin": "unitPage",
-					"sourceUrl": "https://www.vaaler-he.kommune.no/plan-bygg-eiendom/bolig-og-leie-av-lokaler/kjope-og-leie-av-tomter-lokaler-og-boliger-i-valer/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"Kjøpe og leie av tomter, lokaler og boliger i Våler"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:49:12Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "the source page itself"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				}
-			},
-			"inclusion": {
-				"status": "review",
-				"reason": "no register unit matches the page",
-				"suggestedCategories": [],
-				"providerType": "offentlig"
-			}
-		},
-		{
-			"unitId": "url:vaaler-he.kommune.no/politikk-organisasjon/krise-og-beredskap/kriseledelse-i-valer-kommune",
-			"sources": [
-				{
-					"kind": "page",
-					"ref": "https://www.vaaler-he.kommune.no/politikk-organisasjon/krise-og-beredskap/kriseledelse-i-valer-kommune/"
-				}
-			],
-			"fields": {
-				"name": {
-					"status": "accepted",
-					"value": "Kriseledelse i Våler kommune",
-					"origin": "unitPage",
-					"sourceUrl": "https://www.vaaler-he.kommune.no/politikk-organisasjon/krise-og-beredskap/kriseledelse-i-valer-kommune/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"Kriseledelse i Våler kommune"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:49:49Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"phone": {
-					"status": "accepted",
-					"value": "62 42 40 00",
-					"role": "Sentralbord",
-					"origin": "register",
-					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/871034222",
-					"evidence": {
-						"kind": "register",
-						"register": "brreg",
-						"recordId": "871034222"
-					},
-					"fetchedAt": "2026-11-18T13:49:49Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true,
-							"reason": "register brreg (nlod)"
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "register brreg"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"email": {
-					"status": "dropped",
-					"sourceUrl": "https://www.vaaler-he.kommune.no/politikk-organisasjon/krise-og-beredskap/kriseledelse-i-valer-kommune/",
-					"fetchedAt": "2026-11-18T13:49:49Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": false,
-							"onFail": "review",
-							"reason": "9 other source(s) disagree"
-						},
-						{
-							"gate": "safety",
-							"pass": false,
-							"onFail": "drop",
-							"reason": "the email may be a person's own"
-						}
-					],
-					"reason": "safety: the email may be a person's own"
-				},
-				"website": {
-					"status": "accepted",
-					"value": "https://www.vaaler-he.kommune.no/politikk-organisasjon/krise-og-beredskap/kriseledelse-i-valer-kommune/",
-					"origin": "unitPage",
-					"sourceUrl": "https://www.vaaler-he.kommune.no/politikk-organisasjon/krise-og-beredskap/kriseledelse-i-valer-kommune/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"Kriseledelse i Våler kommune"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:49:49Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "the source page itself"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				}
-			},
-			"inclusion": {
-				"status": "review",
-				"reason": "no register unit matches the page",
-				"suggestedCategories": [],
-				"providerType": "offentlig"
-			}
-		},
-		{
-			"unitId": "url:vaaler-he.kommune.no/politikk-organisasjon/krise-og-beredskap/psykososial-beredskapsgruppe",
-			"sources": [
-				{
-					"kind": "page",
-					"ref": "https://www.vaaler-he.kommune.no/politikk-organisasjon/krise-og-beredskap/psykososial-beredskapsgruppe/"
-				}
-			],
-			"fields": {
-				"name": {
-					"status": "accepted",
-					"value": "Psykososial beredskapsgruppe",
-					"origin": "unitPage",
-					"sourceUrl": "https://www.vaaler-he.kommune.no/politikk-organisasjon/krise-og-beredskap/psykososial-beredskapsgruppe/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"Psykososial beredskapsgruppe"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:50:06Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"phone": {
-					"status": "accepted",
-					"value": "62 42 40 00",
-					"role": "Sentralbord",
-					"origin": "register",
-					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/871034222",
-					"evidence": {
-						"kind": "register",
-						"register": "brreg",
-						"recordId": "871034222"
-					},
-					"fetchedAt": "2026-11-18T13:50:06Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true,
-							"reason": "register brreg (nlod)"
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "register brreg"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"email": {
-					"status": "dropped",
-					"sourceUrl": "https://www.vaaler-he.kommune.no/politikk-organisasjon/krise-og-beredskap/psykososial-beredskapsgruppe/",
-					"fetchedAt": "2026-11-18T13:50:06Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": false,
-							"onFail": "review",
-							"reason": "7 other source(s) disagree"
-						},
-						{
-							"gate": "safety",
-							"pass": false,
-							"onFail": "drop",
-							"reason": "the email may be a person's own"
-						}
-					],
-					"reason": "safety: the email may be a person's own"
-				},
-				"website": {
-					"status": "accepted",
-					"value": "https://www.vaaler-he.kommune.no/politikk-organisasjon/krise-og-beredskap/psykososial-beredskapsgruppe/",
-					"origin": "unitPage",
-					"sourceUrl": "https://www.vaaler-he.kommune.no/politikk-organisasjon/krise-og-beredskap/psykososial-beredskapsgruppe/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"Psykososial beredskapsgruppe"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:50:06Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "the source page itself"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"lowThreshold": {
-					"status": "review",
-					"value": false,
-					"origin": "unitPage",
-					"sourceUrl": "https://www.vaaler-he.kommune.no/politikk-organisasjon/krise-og-beredskap/psykososial-beredskapsgruppe/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"[navn] beredskapsgruppe tilbyr gratis hjelp og støtte etter spesielt vanskelige hendelser."
-						]
-					},
-					"fetchedAt": "2026-11-18T13:50:06Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": false,
-							"onFail": "review",
-							"reason": "no quote on referral"
-						}
-					],
-					"reason": "safety: no quote on referral"
 				}
 			},
 			"inclusion": {

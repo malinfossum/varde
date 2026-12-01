@@ -6,7 +6,7 @@
 		"national": "sha256:8328a4ca56a8a533da225bc68924404f2dc116bd04c23c4e03b1e78b980f042b",
 		"curated": "sha256:06e7e9b446ea93869685d40990d7a9fa401d4c9cbd0622394a2bee85c0abfc81",
 		"nklm": "2026-01-01",
-		"rules": 29
+		"rules": 30
 	},
 	"units": [
 		{
@@ -34,7 +34,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:27:31Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -93,7 +93,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:06:25Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -130,7 +130,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:06:25Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -168,7 +168,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:06:25Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -231,7 +231,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:33:19Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -269,7 +269,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:33:19Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -306,7 +306,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:33:19Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -343,7 +343,7 @@
 						"recordId": "0521"
 					},
 					"fetchedAt": "2026-11-18T13:33:19Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -382,7 +382,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:33:19Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -419,7 +419,7 @@
 						"recordId": "0521"
 					},
 					"fetchedAt": "2026-11-18T13:33:19Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -459,7 +459,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:33:19Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -494,372 +494,6 @@
 			}
 		},
 		{
-			"unitId": "url:oyer.kommune.no/helse-og-velferd/aktivitetstilbud-og-frivillighet/oyer-arbeidssenter-og-tilrettelagt-arbeidstrening",
-			"sources": [
-				{
-					"kind": "page",
-					"ref": "https://oyer.kommune.no/helse-og-velferd/aktivitetstilbud-og-frivillighet/oyer-arbeidssenter-og-tilrettelagt-arbeidstrening/"
-				}
-			],
-			"fields": {
-				"name": {
-					"status": "accepted",
-					"value": "Øyer arbeidssenter",
-					"origin": "unitPage",
-					"sourceUrl": "https://oyer.kommune.no/helse-og-velferd/aktivitetstilbud-og-frivillighet/oyer-arbeidssenter-og-tilrettelagt-arbeidstrening/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"Øyer arbeidssenter"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:44:55Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"phone": {
-					"status": "accepted",
-					"value": "61 26 81 00",
-					"role": "Sentralbord",
-					"origin": "register",
-					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/961381185",
-					"evidence": {
-						"kind": "register",
-						"register": "brreg",
-						"recordId": "961381185"
-					},
-					"fetchedAt": "2026-11-18T13:44:55Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true,
-							"reason": "register brreg (nlod)"
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "register brreg"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"email": {
-					"status": "dropped",
-					"sourceUrl": "https://oyer.kommune.no/helse-og-velferd/aktivitetstilbud-og-frivillighet/oyer-arbeidssenter-og-tilrettelagt-arbeidstrening/",
-					"fetchedAt": "2026-11-18T13:44:55Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": false,
-							"onFail": "drop",
-							"reason": "the email may be a person's own"
-						}
-					],
-					"reason": "safety: the email may be a person's own"
-				},
-				"website": {
-					"status": "accepted",
-					"value": "https://oyer.kommune.no/helse-og-velferd/aktivitetstilbud-og-frivillighet/oyer-arbeidssenter-og-tilrettelagt-arbeidstrening/",
-					"origin": "unitPage",
-					"sourceUrl": "https://oyer.kommune.no/helse-og-velferd/aktivitetstilbud-og-frivillighet/oyer-arbeidssenter-og-tilrettelagt-arbeidstrening/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"Øyer arbeidssenter"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:44:55Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "the source page itself"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				}
-			},
-			"inclusion": {
-				"status": "review",
-				"reason": "no register unit matches the page",
-				"suggestedCategories": [],
-				"providerType": "offentlig"
-			}
-		},
-		{
-			"unitId": "url:oyer.kommune.no/helse-og-velferd/aktivitetstilbud-og-frivillighet/treningstilbud-for-eldre",
-			"sources": [
-				{
-					"kind": "page",
-					"ref": "https://oyer.kommune.no/helse-og-velferd/aktivitetstilbud-og-frivillighet/treningstilbud-for-eldre/"
-				}
-			],
-			"fields": {
-				"name": {
-					"status": "accepted",
-					"value": "Treningstilbud for eldre",
-					"origin": "unitPage",
-					"sourceUrl": "https://oyer.kommune.no/helse-og-velferd/aktivitetstilbud-og-frivillighet/treningstilbud-for-eldre/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"Treningstilbud for eldre"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:45:05Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"phone": {
-					"status": "accepted",
-					"value": "61 26 81 00",
-					"role": "Sentralbord",
-					"origin": "register",
-					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/961381185",
-					"evidence": {
-						"kind": "register",
-						"register": "brreg",
-						"recordId": "961381185"
-					},
-					"fetchedAt": "2026-11-18T13:45:05Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true,
-							"reason": "register brreg (nlod)"
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "register brreg"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"email": {
-					"status": "dropped",
-					"sourceUrl": "https://oyer.kommune.no/helse-og-velferd/aktivitetstilbud-og-frivillighet/treningstilbud-for-eldre/",
-					"fetchedAt": "2026-11-18T13:45:05Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": false,
-							"onFail": "drop",
-							"reason": "the email may be a person's own"
-						}
-					],
-					"reason": "safety: the email may be a person's own"
-				},
-				"website": {
-					"status": "accepted",
-					"value": "https://oyer.kommune.no/helse-og-velferd/aktivitetstilbud-og-frivillighet/treningstilbud-for-eldre/",
-					"origin": "unitPage",
-					"sourceUrl": "https://oyer.kommune.no/helse-og-velferd/aktivitetstilbud-og-frivillighet/treningstilbud-for-eldre/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"Treningstilbud for eldre"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:45:05Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "the source page itself"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"lowThreshold": {
-					"status": "review",
-					"value": false,
-					"origin": "unitPage",
-					"sourceUrl": "https://oyer.kommune.no/helse-og-velferd/aktivitetstilbud-og-frivillighet/treningstilbud-for-eldre/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"[navn] og stødig er et lavterskeltilbud med trening for eldre."
-						]
-					},
-					"fetchedAt": "2026-11-18T13:45:05Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": false,
-							"onFail": "review",
-							"reason": "the referral quotes disagree or the negation is unclear"
-						}
-					],
-					"reason": "safety: the referral quotes disagree or the negation is unclear"
-				}
-			},
-			"inclusion": {
-				"status": "review",
-				"reason": "no register unit matches the page",
-				"suggestedCategories": [],
-				"providerType": "offentlig"
-			}
-		},
-		{
 			"unitId": "url:oyer.kommune.no/helse-og-velferd/barnevern",
 			"sources": [
 				{
@@ -880,7 +514,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:45:10Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -917,7 +551,7 @@
 						"recordId": "961381185"
 					},
 					"fetchedAt": "2026-11-18T13:45:10Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -956,7 +590,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:45:10Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -993,536 +627,6 @@
 			}
 		},
 		{
-			"unitId": "url:oyer.kommune.no/helse-og-velferd/flyktning-og-integrering/flerkulturelt-utvalg",
-			"sources": [
-				{
-					"kind": "page",
-					"ref": "https://oyer.kommune.no/helse-og-velferd/flyktning-og-integrering/flerkulturelt-utvalg/"
-				}
-			],
-			"fields": {
-				"name": {
-					"status": "accepted",
-					"value": "Flerkulturelt utvalg",
-					"origin": "unitPage",
-					"sourceUrl": "https://oyer.kommune.no/helse-og-velferd/flyktning-og-integrering/flerkulturelt-utvalg/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"Flerkulturelt utvalg"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:45:21Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"phone": {
-					"status": "accepted",
-					"value": "61 26 81 00",
-					"role": "Sentralbord",
-					"origin": "register",
-					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/961381185",
-					"evidence": {
-						"kind": "register",
-						"register": "brreg",
-						"recordId": "961381185"
-					},
-					"fetchedAt": "2026-11-18T13:45:21Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true,
-							"reason": "register brreg (nlod)"
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "register brreg"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"email": {
-					"status": "dropped",
-					"sourceUrl": "https://oyer.kommune.no/helse-og-velferd/flyktning-og-integrering/flerkulturelt-utvalg/",
-					"fetchedAt": "2026-11-18T13:45:21Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": false,
-							"onFail": "review",
-							"reason": "1 other source(s) disagree"
-						},
-						{
-							"gate": "safety",
-							"pass": false,
-							"onFail": "drop",
-							"reason": "the email may be a person's own"
-						}
-					],
-					"reason": "safety: the email may be a person's own"
-				},
-				"website": {
-					"status": "accepted",
-					"value": "https://oyer.kommune.no/helse-og-velferd/flyktning-og-integrering/flerkulturelt-utvalg/",
-					"origin": "unitPage",
-					"sourceUrl": "https://oyer.kommune.no/helse-og-velferd/flyktning-og-integrering/flerkulturelt-utvalg/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"Flerkulturelt utvalg"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:45:21Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "the source page itself"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				}
-			},
-			"inclusion": {
-				"status": "review",
-				"reason": "no register unit matches the page",
-				"suggestedCategories": [],
-				"providerType": "offentlig"
-			}
-		},
-		{
-			"unitId": "url:oyer.kommune.no/helse-og-velferd/flyktning-og-integrering/flyktningtjenesten",
-			"sources": [
-				{
-					"kind": "page",
-					"ref": "https://oyer.kommune.no/helse-og-velferd/flyktning-og-integrering/flyktningtjenesten/"
-				}
-			],
-			"fields": {
-				"name": {
-					"status": "accepted",
-					"value": "Flyktningtjenesten",
-					"origin": "unitPage",
-					"sourceUrl": "https://oyer.kommune.no/helse-og-velferd/flyktning-og-integrering/flyktningtjenesten/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"Flyktningtjenesten"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:45:36Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"phone": {
-					"status": "accepted",
-					"value": "61 26 81 00",
-					"role": "Sentralbord",
-					"origin": "register",
-					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/961381185",
-					"evidence": {
-						"kind": "register",
-						"register": "brreg",
-						"recordId": "961381185"
-					},
-					"fetchedAt": "2026-11-18T13:45:36Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true,
-							"reason": "register brreg (nlod)"
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "register brreg"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"email": {
-					"status": "dropped",
-					"sourceUrl": "https://oyer.kommune.no/helse-og-velferd/flyktning-og-integrering/flyktningtjenesten/",
-					"fetchedAt": "2026-11-18T13:45:36Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": false,
-							"onFail": "review",
-							"reason": "2 other source(s) disagree"
-						},
-						{
-							"gate": "safety",
-							"pass": false,
-							"onFail": "drop",
-							"reason": "the email may be a person's own"
-						}
-					],
-					"reason": "safety: the email may be a person's own"
-				},
-				"website": {
-					"status": "accepted",
-					"value": "https://oyer.kommune.no/helse-og-velferd/flyktning-og-integrering/flyktningtjenesten/",
-					"origin": "unitPage",
-					"sourceUrl": "https://oyer.kommune.no/helse-og-velferd/flyktning-og-integrering/flyktningtjenesten/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"Flyktningtjenesten"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:45:36Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "the source page itself"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"lowThreshold": {
-					"status": "accepted",
-					"value": false,
-					"origin": "unitPage",
-					"sourceUrl": "https://oyer.kommune.no/helse-og-velferd/flyktning-og-integrering/flyktningtjenesten/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"[navn] utgangspunkt i [navn] forespørsel, fatter kommunestyret vedtak om å bosette flyktninger.",
-							"bosetting av flyktninger i tråd [navn] kommunestyrets vedtak"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:45:36Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true,
-							"reason": "needs a vedtak or a referral"
-						}
-					]
-				}
-			},
-			"inclusion": {
-				"status": "review",
-				"reason": "no register unit matches the page",
-				"suggestedCategories": [],
-				"providerType": "offentlig"
-			}
-		},
-		{
-			"unitId": "url:oyer.kommune.no/helse-og-velferd/helsetilbud/fysio-og-ergoterapi/fysioterapi-for-barn-og-unge",
-			"sources": [
-				{
-					"kind": "page",
-					"ref": "https://oyer.kommune.no/helse-og-velferd/helsetilbud/fysio-og-ergoterapi/fysioterapi-for-barn-og-unge/"
-				}
-			],
-			"fields": {
-				"name": {
-					"status": "accepted",
-					"value": "Fysioterapi for barn og unge",
-					"origin": "unitPage",
-					"sourceUrl": "https://oyer.kommune.no/helse-og-velferd/helsetilbud/fysio-og-ergoterapi/fysioterapi-for-barn-og-unge/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"Fysioterapi for barn og unge"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:45:57Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"phone": {
-					"status": "accepted",
-					"value": "61 26 81 00",
-					"role": "Sentralbord",
-					"origin": "register",
-					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/961381185",
-					"evidence": {
-						"kind": "register",
-						"register": "brreg",
-						"recordId": "961381185"
-					},
-					"fetchedAt": "2026-11-18T13:45:57Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true,
-							"reason": "register brreg (nlod)"
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "register brreg"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"email": {
-					"status": "dropped",
-					"sourceUrl": "https://oyer.kommune.no/helse-og-velferd/helsetilbud/fysio-og-ergoterapi/fysioterapi-for-barn-og-unge/",
-					"fetchedAt": "2026-11-18T13:45:57Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": false,
-							"onFail": "drop",
-							"reason": "the email may be a person's own"
-						}
-					],
-					"reason": "safety: the email may be a person's own"
-				},
-				"website": {
-					"status": "accepted",
-					"value": "https://oyer.kommune.no/helse-og-velferd/helsetilbud/fysio-og-ergoterapi/fysioterapi-for-barn-og-unge/",
-					"origin": "unitPage",
-					"sourceUrl": "https://oyer.kommune.no/helse-og-velferd/helsetilbud/fysio-og-ergoterapi/fysioterapi-for-barn-og-unge/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"Fysioterapi for barn og unge"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:45:57Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "the source page itself"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				}
-			},
-			"inclusion": {
-				"status": "review",
-				"reason": "no register unit matches the page",
-				"suggestedCategories": [],
-				"providerType": "offentlig"
-			}
-		},
-		{
 			"unitId": "url:oyer.kommune.no/helse-og-velferd/helsetilbud/helsestasjonen/helsestasjon-for-ungdom",
 			"sources": [
 				{
@@ -1547,7 +651,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:46:12Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1585,7 +689,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:46:12Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1625,7 +729,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:46:12Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1655,7 +759,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://oyer.kommune.no/helse-og-velferd/helsetilbud/helsestasjonen/helsestasjon-for-ungdom/",
 					"fetchedAt": "2026-11-18T13:46:12Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1697,7 +801,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:46:12Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1756,7 +860,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:46:28Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1793,7 +897,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:46:28Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1834,7 +938,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:46:28Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1874,7 +978,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:46:28Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1929,7 +1033,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:46:59Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1967,7 +1071,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:46:59Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2008,7 +1112,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:46:59Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2048,7 +1152,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:46:59Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2085,7 +1189,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:46:59Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2122,500 +1226,6 @@
 			}
 		},
 		{
-			"unitId": "url:oyer.kommune.no/helse-og-velferd/kriminalitetsforebygging-slt",
-			"sources": [
-				{
-					"kind": "page",
-					"ref": "https://oyer.kommune.no/helse-og-velferd/kriminalitetsforebygging-slt/"
-				}
-			],
-			"fields": {
-				"name": {
-					"status": "accepted",
-					"value": "Kriminalitetsforebygging (SLT)",
-					"origin": "unitPage",
-					"sourceUrl": "https://oyer.kommune.no/helse-og-velferd/kriminalitetsforebygging-slt/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"Kriminalitetsforebygging (SLT)"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:51:28Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"phone": {
-					"status": "accepted",
-					"value": "61 26 81 00",
-					"role": "Sentralbord",
-					"origin": "register",
-					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/961381185",
-					"evidence": {
-						"kind": "register",
-						"register": "brreg",
-						"recordId": "961381185"
-					},
-					"fetchedAt": "2026-11-18T13:51:28Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true,
-							"reason": "register brreg (nlod)"
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "register brreg"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"email": {
-					"status": "dropped",
-					"sourceUrl": "https://oyer.kommune.no/helse-og-velferd/kriminalitetsforebygging-slt/",
-					"fetchedAt": "2026-11-18T13:51:28Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": false,
-							"onFail": "drop",
-							"reason": "the email may be a person's own"
-						}
-					],
-					"reason": "safety: the email may be a person's own"
-				},
-				"website": {
-					"status": "accepted",
-					"value": "https://oyer.kommune.no/helse-og-velferd/kriminalitetsforebygging-slt/",
-					"origin": "unitPage",
-					"sourceUrl": "https://oyer.kommune.no/helse-og-velferd/kriminalitetsforebygging-slt/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"Kriminalitetsforebygging (SLT)"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:51:28Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "the source page itself"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				}
-			},
-			"inclusion": {
-				"status": "review",
-				"reason": "no register unit matches the page",
-				"suggestedCategories": [],
-				"providerType": "offentlig"
-			}
-		},
-		{
-			"unitId": "url:oyer.kommune.no/helse-og-velferd/okonomi-bolig-og-sosiale-tjenester/andelsleiligheter",
-			"sources": [
-				{
-					"kind": "page",
-					"ref": "https://oyer.kommune.no/helse-og-velferd/okonomi-bolig-og-sosiale-tjenester/andelsleiligheter/"
-				}
-			],
-			"fields": {
-				"name": {
-					"status": "accepted",
-					"value": "Andelsleiligheter",
-					"origin": "unitPage",
-					"sourceUrl": "https://oyer.kommune.no/helse-og-velferd/okonomi-bolig-og-sosiale-tjenester/andelsleiligheter/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"Andelsleiligheter"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:47:20Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"phone": {
-					"status": "accepted",
-					"value": "61 26 81 00",
-					"role": "Sentralbord",
-					"origin": "register",
-					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/961381185",
-					"evidence": {
-						"kind": "register",
-						"register": "brreg",
-						"recordId": "961381185"
-					},
-					"fetchedAt": "2026-11-18T13:47:20Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true,
-							"reason": "register brreg (nlod)"
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "register brreg"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"email": {
-					"status": "accepted",
-					"value": "postmottak@oyer.kommune.no",
-					"origin": "unitPage",
-					"sourceUrl": "https://oyer.kommune.no/helse-og-velferd/okonomi-bolig-og-sosiale-tjenester/andelsleiligheter/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"E-post: postmottak@oyer.kommune.no"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:47:20Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"website": {
-					"status": "accepted",
-					"value": "https://oyer.kommune.no/helse-og-velferd/okonomi-bolig-og-sosiale-tjenester/andelsleiligheter/",
-					"origin": "unitPage",
-					"sourceUrl": "https://oyer.kommune.no/helse-og-velferd/okonomi-bolig-og-sosiale-tjenester/andelsleiligheter/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"Andelsleiligheter"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:47:20Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "the source page itself"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				}
-			},
-			"inclusion": {
-				"status": "review",
-				"reason": "no register unit matches the page",
-				"suggestedCategories": [],
-				"providerType": "offentlig"
-			}
-		},
-		{
-			"unitId": "url:oyer.kommune.no/helse-og-velferd/okonomi-bolig-og-sosiale-tjenester/kommunale-boliger/praktisk-informasjon",
-			"sources": [
-				{
-					"kind": "page",
-					"ref": "https://oyer.kommune.no/helse-og-velferd/okonomi-bolig-og-sosiale-tjenester/kommunale-boliger/praktisk-informasjon/"
-				}
-			],
-			"fields": {
-				"name": {
-					"status": "accepted",
-					"value": "Praktisk informasjon om kommunal bolig",
-					"origin": "unitPage",
-					"sourceUrl": "https://oyer.kommune.no/helse-og-velferd/okonomi-bolig-og-sosiale-tjenester/kommunale-boliger/praktisk-informasjon/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"Praktisk informasjon om kommunal bolig"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:47:45Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"phone": {
-					"status": "accepted",
-					"value": "61 26 81 00",
-					"role": "Sentralbord",
-					"origin": "register",
-					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/961381185",
-					"evidence": {
-						"kind": "register",
-						"register": "brreg",
-						"recordId": "961381185"
-					},
-					"fetchedAt": "2026-11-18T13:47:45Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true,
-							"reason": "register brreg (nlod)"
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "register brreg"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"email": {
-					"status": "dropped",
-					"sourceUrl": "https://oyer.kommune.no/helse-og-velferd/okonomi-bolig-og-sosiale-tjenester/kommunale-boliger/praktisk-informasjon/",
-					"fetchedAt": "2026-11-18T13:47:45Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": false,
-							"onFail": "drop",
-							"reason": "the email may be a person's own"
-						}
-					],
-					"reason": "safety: the email may be a person's own"
-				},
-				"website": {
-					"status": "accepted",
-					"value": "https://oyer.kommune.no/helse-og-velferd/okonomi-bolig-og-sosiale-tjenester/kommunale-boliger/praktisk-informasjon/",
-					"origin": "unitPage",
-					"sourceUrl": "https://oyer.kommune.no/helse-og-velferd/okonomi-bolig-og-sosiale-tjenester/kommunale-boliger/praktisk-informasjon/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"Praktisk informasjon om kommunal bolig"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:47:45Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "the source page itself"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				}
-			},
-			"inclusion": {
-				"status": "review",
-				"reason": "no register unit matches the page",
-				"suggestedCategories": [],
-				"providerType": "offentlig"
-			}
-		},
-		{
 			"unitId": "url:oyer.kommune.no/helse-og-velferd/okonomi-bolig-og-sosiale-tjenester/nav-oyer/apningstider",
 			"sources": [
 				{
@@ -2636,7 +1246,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:48:27Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2673,7 +1283,7 @@
 						"recordId": "961381185"
 					},
 					"fetchedAt": "2026-11-18T13:48:27Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2712,7 +1322,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:48:27Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2742,7 +1352,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://oyer.kommune.no/helse-og-velferd/okonomi-bolig-og-sosiale-tjenester/nav-oyer/apningstider/",
 					"fetchedAt": "2026-11-18T13:48:27Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2783,7 +1393,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:48:27Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2820,337 +1430,6 @@
 			}
 		},
 		{
-			"unitId": "url:oyer.kommune.no/helse-og-velferd/okonomi-bolig-og-sosiale-tjenester/omsorgsstonad",
-			"sources": [
-				{
-					"kind": "page",
-					"ref": "https://oyer.kommune.no/helse-og-velferd/okonomi-bolig-og-sosiale-tjenester/omsorgsstonad/"
-				}
-			],
-			"fields": {
-				"name": {
-					"status": "accepted",
-					"value": "Omsorgsstønad",
-					"origin": "unitPage",
-					"sourceUrl": "https://oyer.kommune.no/helse-og-velferd/okonomi-bolig-og-sosiale-tjenester/omsorgsstonad/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"Omsorgsstønad"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:48:48Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"phone": {
-					"status": "accepted",
-					"value": "61 26 81 00",
-					"role": "Sentralbord",
-					"origin": "register",
-					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/961381185",
-					"evidence": {
-						"kind": "register",
-						"register": "brreg",
-						"recordId": "961381185"
-					},
-					"fetchedAt": "2026-11-18T13:48:48Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true,
-							"reason": "register brreg (nlod)"
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "register brreg"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"email": {
-					"status": "accepted",
-					"value": "postmottak@oyer.kommune.no",
-					"origin": "unitPage",
-					"sourceUrl": "https://oyer.kommune.no/helse-og-velferd/okonomi-bolig-og-sosiale-tjenester/omsorgsstonad/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"[navn] utfylt skjema på e-post til postmottak@oyer.kommune.no eller [navn] per post:"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:48:48Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"website": {
-					"status": "accepted",
-					"value": "https://oyer.kommune.no/helse-og-velferd/okonomi-bolig-og-sosiale-tjenester/omsorgsstonad/",
-					"origin": "unitPage",
-					"sourceUrl": "https://oyer.kommune.no/helse-og-velferd/okonomi-bolig-og-sosiale-tjenester/omsorgsstonad/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"Omsorgsstønad"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:48:48Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "the source page itself"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				}
-			},
-			"inclusion": {
-				"status": "review",
-				"reason": "no register unit matches the page",
-				"suggestedCategories": [],
-				"providerType": "offentlig"
-			}
-		},
-		{
-			"unitId": "url:oyer.kommune.no/helse-og-velferd/okonomi-bolig-og-sosiale-tjenester/startlan",
-			"sources": [
-				{
-					"kind": "page",
-					"ref": "https://oyer.kommune.no/helse-og-velferd/okonomi-bolig-og-sosiale-tjenester/startlan/"
-				}
-			],
-			"fields": {
-				"name": {
-					"status": "accepted",
-					"value": "Startlån og boligtilskudd",
-					"origin": "unitPage",
-					"sourceUrl": "https://oyer.kommune.no/helse-og-velferd/okonomi-bolig-og-sosiale-tjenester/startlan/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"Startlån og boligtilskudd"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:48:53Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"phone": {
-					"status": "accepted",
-					"value": "61 26 81 00",
-					"role": "Sentralbord",
-					"origin": "register",
-					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/961381185",
-					"evidence": {
-						"kind": "register",
-						"register": "brreg",
-						"recordId": "961381185"
-					},
-					"fetchedAt": "2026-11-18T13:48:53Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true,
-							"reason": "register brreg (nlod)"
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "register brreg"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"email": {
-					"status": "dropped",
-					"sourceUrl": "https://oyer.kommune.no/helse-og-velferd/okonomi-bolig-og-sosiale-tjenester/startlan/",
-					"fetchedAt": "2026-11-18T13:48:53Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": false,
-							"onFail": "drop",
-							"reason": "the email may be a person's own"
-						}
-					],
-					"reason": "safety: the email may be a person's own"
-				},
-				"website": {
-					"status": "accepted",
-					"value": "https://oyer.kommune.no/helse-og-velferd/okonomi-bolig-og-sosiale-tjenester/startlan/",
-					"origin": "unitPage",
-					"sourceUrl": "https://oyer.kommune.no/helse-og-velferd/okonomi-bolig-og-sosiale-tjenester/startlan/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"Startlån og boligtilskudd"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:48:53Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "the source page itself"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				}
-			},
-			"inclusion": {
-				"status": "review",
-				"reason": "no register unit matches the page",
-				"suggestedCategories": [],
-				"providerType": "offentlig"
-			}
-		},
-		{
 			"unitId": "url:oyer.kommune.no/helse-og-velferd/psykisk-helse-og-rus/fact-sor-gudbrandsdal",
 			"sources": [
 				{
@@ -3171,7 +1450,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:49:23Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3208,7 +1487,7 @@
 						"recordId": "961381185"
 					},
 					"fetchedAt": "2026-11-18T13:49:23Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3247,7 +1526,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:49:23Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3285,7 +1564,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:49:23Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3329,210 +1608,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:49:23Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true,
-							"reason": "needs a vedtak or a referral"
-						}
-					]
-				}
-			},
-			"inclusion": {
-				"status": "review",
-				"reason": "no register unit matches the page",
-				"suggestedCategories": [],
-				"providerType": "offentlig"
-			}
-		},
-		{
-			"unitId": "url:oyer.kommune.no/helse-og-velferd/psykisk-helse-og-rus/pakkeforlop",
-			"sources": [
-				{
-					"kind": "page",
-					"ref": "https://oyer.kommune.no/helse-og-velferd/psykisk-helse-og-rus/pakkeforlop/"
-				}
-			],
-			"fields": {
-				"name": {
-					"status": "accepted",
-					"value": "Pakkeforløp",
-					"origin": "unitPage",
-					"sourceUrl": "https://oyer.kommune.no/helse-og-velferd/psykisk-helse-og-rus/pakkeforlop/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"Pakkeforløp"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:49:59Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"phone": {
-					"status": "accepted",
-					"value": "61 26 81 00",
-					"role": "Sentralbord",
-					"origin": "register",
-					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/961381185",
-					"evidence": {
-						"kind": "register",
-						"register": "brreg",
-						"recordId": "961381185"
-					},
-					"fetchedAt": "2026-11-18T13:49:59Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true,
-							"reason": "register brreg (nlod)"
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "register brreg"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"email": {
-					"status": "dropped",
-					"sourceUrl": "https://oyer.kommune.no/helse-og-velferd/psykisk-helse-og-rus/pakkeforlop/",
-					"fetchedAt": "2026-11-18T13:49:59Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": false,
-							"onFail": "drop",
-							"reason": "the email may be a person's own"
-						}
-					],
-					"reason": "safety: the email may be a person's own"
-				},
-				"website": {
-					"status": "accepted",
-					"value": "https://oyer.kommune.no/helse-og-velferd/psykisk-helse-og-rus/pakkeforlop/",
-					"origin": "unitPage",
-					"sourceUrl": "https://oyer.kommune.no/helse-og-velferd/psykisk-helse-og-rus/pakkeforlop/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"Pakkeforløp"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:49:59Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "the source page itself"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"lowThreshold": {
-					"status": "accepted",
-					"value": false,
-					"origin": "unitPage",
-					"sourceUrl": "https://oyer.kommune.no/helse-og-velferd/psykisk-helse-og-rus/pakkeforlop/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"[navn]",
-							"[navn] starter når fastlegen eller andre henviser deg til sykehus.",
-							"[navn] bør inneholde viktige opplysninger, og du kan be om en kopi."
-						]
-					},
-					"fetchedAt": "2026-11-18T13:49:59Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3587,7 +1663,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:50:31Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3624,7 +1700,7 @@
 						"recordId": "961381185"
 					},
 					"fetchedAt": "2026-11-18T13:50:31Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3663,7 +1739,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:50:31Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3693,7 +1769,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://oyer.kommune.no/helse-og-velferd/psykisk-helse-og-rus/utlevering-av-brukerutstyr/",
 					"fetchedAt": "2026-11-18T13:50:31Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3730,210 +1806,6 @@
 			}
 		},
 		{
-			"unitId": "url:oyer.kommune.no/kultur-idrett-og-fritid/barn-og-ungdom/ferietilbud",
-			"sources": [
-				{
-					"kind": "page",
-					"ref": "https://oyer.kommune.no/kultur-idrett-og-fritid/barn-og-ungdom/ferietilbud/"
-				}
-			],
-			"fields": {
-				"name": {
-					"status": "accepted",
-					"value": "Ferietilbud",
-					"origin": "unitPage",
-					"sourceUrl": "https://oyer.kommune.no/kultur-idrett-og-fritid/barn-og-ungdom/ferietilbud/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"Ferietilbud"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:50:46Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"phone": {
-					"status": "accepted",
-					"value": "61 26 81 00",
-					"role": "Sentralbord",
-					"origin": "register",
-					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/961381185",
-					"evidence": {
-						"kind": "register",
-						"register": "brreg",
-						"recordId": "961381185"
-					},
-					"fetchedAt": "2026-11-18T13:50:46Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true,
-							"reason": "register brreg (nlod)"
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "register brreg"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"email": {
-					"status": "dropped",
-					"sourceUrl": "https://oyer.kommune.no/kultur-idrett-og-fritid/barn-og-ungdom/ferietilbud/",
-					"fetchedAt": "2026-11-18T13:50:46Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": false,
-							"onFail": "drop",
-							"reason": "the email may be a person's own"
-						}
-					],
-					"reason": "safety: the email may be a person's own"
-				},
-				"website": {
-					"status": "accepted",
-					"value": "https://oyer.kommune.no/kultur-idrett-og-fritid/barn-og-ungdom/ferietilbud/",
-					"origin": "unitPage",
-					"sourceUrl": "https://oyer.kommune.no/kultur-idrett-og-fritid/barn-og-ungdom/ferietilbud/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"Ferietilbud"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:50:46Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "the source page itself"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"lowThreshold": {
-					"status": "review",
-					"value": false,
-					"origin": "unitPage",
-					"sourceUrl": "https://oyer.kommune.no/kultur-idrett-og-fritid/barn-og-ungdom/ferietilbud/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"[navn] inneholder tilbudene vi kjenner til, både [navn] tilbud og tilbud med deltakeravgift.",
-							"[navn] aktivitetsuke https://oyer.kommune.no/kultur-idrett-og-fritid/barn-og-ungdom/ferietilbud/[navn]-aktivitetsuke/"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:50:46Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": false,
-							"onFail": "review",
-							"reason": "no quote on referral"
-						}
-					],
-					"reason": "safety: no quote on referral"
-				}
-			},
-			"inclusion": {
-				"status": "review",
-				"reason": "no register unit matches the page",
-				"suggestedCategories": [],
-				"providerType": "offentlig"
-			}
-		},
-		{
 			"unitId": "url:oyer.kommune.no/kultur-idrett-og-fritid/barn-og-ungdom/opplevelseskortet",
 			"sources": [
 				{
@@ -3954,7 +1826,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:51:44Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3991,7 +1863,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:51:44Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4032,7 +1904,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:51:44Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4070,7 +1942,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:51:44Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4127,7 +1999,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:51:49Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4164,7 +2036,7 @@
 						"recordId": "961381185"
 					},
 					"fetchedAt": "2026-11-18T13:51:49Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4203,7 +2075,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:51:49Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4233,7 +2105,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://oyer.kommune.no/kultur-idrett-og-fritid/barn-og-ungdom/ungdomsklubb/",
 					"fetchedAt": "2026-11-18T13:51:49Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4271,7 +2143,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:51:49Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4298,337 +2170,6 @@
 						}
 					],
 					"reason": "safety: no quote on referral"
-				}
-			},
-			"inclusion": {
-				"status": "review",
-				"reason": "no register unit matches the page",
-				"suggestedCategories": [],
-				"providerType": "offentlig"
-			}
-		},
-		{
-			"unitId": "url:oyer.kommune.no/kultur-idrett-og-fritid/barn-og-ungdom/ungdomsrad",
-			"sources": [
-				{
-					"kind": "page",
-					"ref": "https://oyer.kommune.no/kultur-idrett-og-fritid/barn-og-ungdom/ungdomsrad/"
-				}
-			],
-			"fields": {
-				"name": {
-					"status": "accepted",
-					"value": "Ungdomsråd",
-					"origin": "unitPage",
-					"sourceUrl": "https://oyer.kommune.no/kultur-idrett-og-fritid/barn-og-ungdom/ungdomsrad/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"Ungdomsråd"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:51:54Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"phone": {
-					"status": "accepted",
-					"value": "61 26 81 00",
-					"role": "Sentralbord",
-					"origin": "register",
-					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/961381185",
-					"evidence": {
-						"kind": "register",
-						"register": "brreg",
-						"recordId": "961381185"
-					},
-					"fetchedAt": "2026-11-18T13:51:54Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true,
-							"reason": "register brreg (nlod)"
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "register brreg"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"email": {
-					"status": "accepted",
-					"value": "postmottak@oyer.kommune.no",
-					"origin": "unitPage",
-					"sourceUrl": "https://oyer.kommune.no/kultur-idrett-og-fritid/barn-og-ungdom/ungdomsrad/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"[navn] en henvendelse til ungdomsrådet postmottak@oyer.kommune.no"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:51:54Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"website": {
-					"status": "accepted",
-					"value": "https://oyer.kommune.no/kultur-idrett-og-fritid/barn-og-ungdom/ungdomsrad/",
-					"origin": "unitPage",
-					"sourceUrl": "https://oyer.kommune.no/kultur-idrett-og-fritid/barn-og-ungdom/ungdomsrad/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"Ungdomsråd"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:51:54Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "the source page itself"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				}
-			},
-			"inclusion": {
-				"status": "review",
-				"reason": "no register unit matches the page",
-				"suggestedCategories": [],
-				"providerType": "offentlig"
-			}
-		},
-		{
-			"unitId": "url:oyer.kommune.no/kultur-idrett-og-fritid/frivillighet-lag-og-foreninger/lag-og-foreninger/tilskuddsportalen",
-			"sources": [
-				{
-					"kind": "page",
-					"ref": "https://oyer.kommune.no/kultur-idrett-og-fritid/frivillighet-lag-og-foreninger/lag-og-foreninger/tilskuddsportalen/"
-				}
-			],
-			"fields": {
-				"name": {
-					"status": "accepted",
-					"value": "Tilskuddsportalen for lag og foreninger",
-					"origin": "unitPage",
-					"sourceUrl": "https://oyer.kommune.no/kultur-idrett-og-fritid/frivillighet-lag-og-foreninger/lag-og-foreninger/tilskuddsportalen/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"Tilskuddsportalen for lag og foreninger"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:52:54Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"phone": {
-					"status": "accepted",
-					"value": "61 26 81 00",
-					"role": "Sentralbord",
-					"origin": "register",
-					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/961381185",
-					"evidence": {
-						"kind": "register",
-						"register": "brreg",
-						"recordId": "961381185"
-					},
-					"fetchedAt": "2026-11-18T13:52:54Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true,
-							"reason": "register brreg (nlod)"
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "register brreg"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"email": {
-					"status": "dropped",
-					"sourceUrl": "https://oyer.kommune.no/kultur-idrett-og-fritid/frivillighet-lag-og-foreninger/lag-og-foreninger/tilskuddsportalen/",
-					"fetchedAt": "2026-11-18T13:52:54Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": false,
-							"onFail": "drop",
-							"reason": "the email may be a person's own"
-						}
-					],
-					"reason": "safety: the email may be a person's own"
-				},
-				"website": {
-					"status": "accepted",
-					"value": "https://oyer.kommune.no/kultur-idrett-og-fritid/frivillighet-lag-og-foreninger/lag-og-foreninger/tilskuddsportalen/",
-					"origin": "unitPage",
-					"sourceUrl": "https://oyer.kommune.no/kultur-idrett-og-fritid/frivillighet-lag-og-foreninger/lag-og-foreninger/tilskuddsportalen/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"Tilskuddsportalen for lag og foreninger"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:52:54Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "the source page itself"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
 				}
 			},
 			"inclusion": {

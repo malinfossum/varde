@@ -6,7 +6,7 @@
 		"national": "sha256:8328a4ca56a8a533da225bc68924404f2dc116bd04c23c4e03b1e78b980f042b",
 		"curated": "sha256:c2d6e1f3b34750601954ae5c1ddcefd019ec065fb37c5a826250bccac92274c8",
 		"nklm": "2026-01-01",
-		"rules": 29
+		"rules": 30
 	},
 	"units": [
 		{
@@ -30,7 +30,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:46:04Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -67,7 +67,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:46:04Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -99,7 +99,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://gausdal.kommune.no/helse-og-velferd/helsehus-og-botilbud/dagsenter/aktivitetsenteret/",
 					"fetchedAt": "2026-11-18T13:46:04Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -139,7 +139,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:46:04Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -177,7 +177,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:46:04Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -234,7 +234,7 @@
 						"recordId": "889584092"
 					},
 					"fetchedAt": "2026-11-18T13:29:26Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -276,7 +276,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:29:26Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -335,7 +335,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:46:30Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -372,7 +372,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:46:30Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -404,7 +404,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://gausdal.kommune.no/helse-og-velferd/helsehus-og-botilbud/dagsenter/krysset-gjenbruk/",
 					"fetchedAt": "2026-11-18T13:46:30Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -444,7 +444,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:46:30Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -503,7 +503,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:49:43Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -540,7 +540,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:49:43Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -572,7 +572,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://gausdal.kommune.no/helse-og-velferd/helsetilbud/helsestasjons-og-skolehelsetjenesten-i-gausdal/helsestasjon-0-5-ar/",
 					"fetchedAt": "2026-11-18T13:49:43Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -604,7 +604,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://gausdal.kommune.no/helse-og-velferd/helsetilbud/helsestasjons-og-skolehelsetjenesten-i-gausdal/helsestasjon-0-5-ar/",
 					"fetchedAt": "2026-11-18T13:49:43Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -645,7 +645,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:49:43Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -684,7 +684,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:49:43Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -747,7 +747,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:30:11Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -784,7 +784,7 @@
 						"recordId": "991774009"
 					},
 					"fetchedAt": "2026-11-18T13:30:11Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -815,7 +815,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.rodekors.no/lokalforeninger/oppland/gausdal/",
 					"fetchedAt": "2026-11-18T13:30:11Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -856,7 +856,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:30:11Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -894,7 +894,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:30:11Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -955,7 +955,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:07:47Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -992,7 +992,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:07:47Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1030,7 +1030,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:07:47Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1089,7 +1089,7 @@
 						"recordId": "996007987"
 					},
 					"fetchedAt": "2026-11-18T13:44:57Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1128,7 +1128,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:44:57Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1168,7 +1168,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:44:57Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1227,7 +1227,7 @@
 						"recordId": "997654005"
 					},
 					"fetchedAt": "2026-11-18T13:45:15Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1266,7 +1266,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:45:15Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1325,7 +1325,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:44:51Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1363,7 +1363,7 @@
 						"recordId": "961381274"
 					},
 					"fetchedAt": "2026-11-18T13:44:51Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1402,7 +1402,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:44:51Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1439,174 +1439,6 @@
 			}
 		},
 		{
-			"unitId": "url:gausdal.kommune.no/helse-og-velferd/barnevern/fosterhjem-beredskapshjem-og-adopsjon",
-			"sources": [
-				{
-					"kind": "page",
-					"ref": "https://gausdal.kommune.no/helse-og-velferd/barnevern/fosterhjem-beredskapshjem-og-adopsjon/"
-				}
-			],
-			"fields": {
-				"name": {
-					"status": "accepted",
-					"value": "Fosterhjem, besøkshjem og vertsfamilie",
-					"origin": "unitPage",
-					"sourceUrl": "https://gausdal.kommune.no/helse-og-velferd/barnevern/fosterhjem-beredskapshjem-og-adopsjon/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"Fosterhjem, besøkshjem og vertsfamilie"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:45:27Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"phone": {
-					"status": "accepted",
-					"value": "61 22 44 00",
-					"role": "Sentralbord",
-					"origin": "register",
-					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/961381274",
-					"evidence": {
-						"kind": "register",
-						"register": "brreg",
-						"recordId": "961381274"
-					},
-					"fetchedAt": "2026-11-18T13:45:27Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true,
-							"reason": "register brreg (nlod)"
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "register brreg"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"email": {
-					"status": "accepted",
-					"value": "postmottak@gausdal.kommune.no",
-					"origin": "unitPage",
-					"sourceUrl": "https://gausdal.kommune.no/helse-og-velferd/barnevern/fosterhjem-beredskapshjem-og-adopsjon/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"[navn] du ønsker du å være besøkshjem sender du en e-post til barneverntjenesten, postmottak@gausdal.kommune.no merket med “[navn] om å bli besøkshjem for barneverntjenesten” sammen med politiattest https://www.politiet.no/tjenester/politiattest/."
-						]
-					},
-					"fetchedAt": "2026-11-18T13:45:27Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"website": {
-					"status": "accepted",
-					"value": "https://gausdal.kommune.no/helse-og-velferd/barnevern/fosterhjem-beredskapshjem-og-adopsjon/",
-					"origin": "unitPage",
-					"sourceUrl": "https://gausdal.kommune.no/helse-og-velferd/barnevern/fosterhjem-beredskapshjem-og-adopsjon/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"Fosterhjem, besøkshjem og vertsfamilie"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:45:27Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "the source page itself"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				}
-			},
-			"inclusion": {
-				"status": "review",
-				"reason": "no register unit matches the page",
-				"suggestedCategories": [],
-				"providerType": "offentlig"
-			}
-		},
-		{
 			"unitId": "url:gausdal.kommune.no/helse-og-velferd/barnevern/til-deg-som-er-barn-eller-ung",
 			"sources": [
 				{
@@ -1627,7 +1459,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:45:43Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1664,7 +1496,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:45:43Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1705,7 +1537,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:45:43Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1745,7 +1577,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:45:43Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1800,7 +1632,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:46:09Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1837,7 +1669,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:46:09Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1877,7 +1709,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:46:09Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1915,7 +1747,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:46:09Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1970,7 +1802,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:46:14Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2007,7 +1839,7 @@
 						"recordId": "961381274"
 					},
 					"fetchedAt": "2026-11-18T13:46:14Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2046,7 +1878,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:46:14Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2076,7 +1908,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://gausdal.kommune.no/helse-og-velferd/helsehus-og-botilbud/dagsenter/dagsro-dagsenter/",
 					"fetchedAt": "2026-11-18T13:46:14Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2114,7 +1946,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:46:14Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2149,414 +1981,6 @@
 			}
 		},
 		{
-			"unitId": "url:gausdal.kommune.no/helse-og-velferd/helsetilbud/frisklivssentralen/henvisning-til-frisklivssentralen",
-			"sources": [
-				{
-					"kind": "page",
-					"ref": "https://gausdal.kommune.no/helse-og-velferd/helsetilbud/frisklivssentralen/henvisning-til-frisklivssentralen/"
-				}
-			],
-			"fields": {
-				"name": {
-					"status": "accepted",
-					"value": "Henvise pasient/deltager",
-					"origin": "unitPage",
-					"sourceUrl": "https://gausdal.kommune.no/helse-og-velferd/helsetilbud/frisklivssentralen/henvisning-til-frisklivssentralen/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"Henvise pasient/deltager"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:46:50Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"phone": {
-					"status": "accepted",
-					"value": "61 22 44 00",
-					"role": "Sentralbord",
-					"origin": "register",
-					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/961381274",
-					"evidence": {
-						"kind": "register",
-						"register": "brreg",
-						"recordId": "961381274"
-					},
-					"fetchedAt": "2026-11-18T13:46:50Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true,
-							"reason": "register brreg (nlod)"
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "register brreg"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"email": {
-					"status": "dropped",
-					"sourceUrl": "https://gausdal.kommune.no/helse-og-velferd/helsetilbud/frisklivssentralen/henvisning-til-frisklivssentralen/",
-					"fetchedAt": "2026-11-18T13:46:50Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": false,
-							"onFail": "drop",
-							"reason": "the email may be a person's own"
-						}
-					],
-					"reason": "safety: the email may be a person's own"
-				},
-				"website": {
-					"status": "accepted",
-					"value": "https://gausdal.kommune.no/helse-og-velferd/helsetilbud/frisklivssentralen/henvisning-til-frisklivssentralen/",
-					"origin": "unitPage",
-					"sourceUrl": "https://gausdal.kommune.no/helse-og-velferd/helsetilbud/frisklivssentralen/henvisning-til-frisklivssentralen/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"[navn] pasient/deltager"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:46:50Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "the source page itself"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"lowThreshold": {
-					"status": "review",
-					"value": false,
-					"origin": "unitPage",
-					"sourceUrl": "https://gausdal.kommune.no/helse-og-velferd/helsetilbud/frisklivssentralen/henvisning-til-frisklivssentralen/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"[navn] pasient/deltager",
-							"[navn] du å [navn] en pasient/deltaker til [navn]?",
-							"[navn] kan [navn] via [navn] melding/elektronisk meldingsutveksling.",
-							"[navn] helse og annet helsepersonell med tilgang til [navn] kan [navn] til [navn] i journaltype 331.",
-							"[navn] med navn og sensitiv informasjon skal ikke sendes per e-post eller sms."
-						]
-					},
-					"fetchedAt": "2026-11-18T13:46:50Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": false,
-							"onFail": "review",
-							"reason": "the referral quotes disagree or the negation is unclear"
-						}
-					],
-					"reason": "safety: the referral quotes disagree or the negation is unclear"
-				}
-			},
-			"inclusion": {
-				"status": "review",
-				"reason": "no register unit matches the page",
-				"suggestedCategories": [],
-				"providerType": "offentlig"
-			}
-		},
-		{
-			"unitId": "url:gausdal.kommune.no/helse-og-velferd/helsetilbud/frisklivssentralen/kontakt-frisklivssentralen",
-			"sources": [
-				{
-					"kind": "page",
-					"ref": "https://gausdal.kommune.no/helse-og-velferd/helsetilbud/frisklivssentralen/kontakt-frisklivssentralen/"
-				}
-			],
-			"fields": {
-				"name": {
-					"status": "accepted",
-					"value": "Kontakt Frisklivssentralen",
-					"origin": "unitPage",
-					"sourceUrl": "https://gausdal.kommune.no/helse-og-velferd/helsetilbud/frisklivssentralen/kontakt-frisklivssentralen/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"Kontakt Frisklivssentralen"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:46:55Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"phone": {
-					"status": "accepted",
-					"value": "61 22 44 00",
-					"role": "Sentralbord",
-					"origin": "register",
-					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/961381274",
-					"evidence": {
-						"kind": "register",
-						"register": "brreg",
-						"recordId": "961381274"
-					},
-					"fetchedAt": "2026-11-18T13:46:55Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true,
-							"reason": "register brreg (nlod)"
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "register brreg"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"email": {
-					"status": "dropped",
-					"sourceUrl": "https://gausdal.kommune.no/helse-og-velferd/helsetilbud/frisklivssentralen/kontakt-frisklivssentralen/",
-					"fetchedAt": "2026-11-18T13:46:55Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": false,
-							"onFail": "drop",
-							"reason": "the email may be a person's own"
-						}
-					],
-					"reason": "safety: the email may be a person's own"
-				},
-				"website": {
-					"status": "accepted",
-					"value": "https://gausdal.kommune.no/helse-og-velferd/helsetilbud/frisklivssentralen/kontakt-frisklivssentralen/",
-					"origin": "unitPage",
-					"sourceUrl": "https://gausdal.kommune.no/helse-og-velferd/helsetilbud/frisklivssentralen/kontakt-frisklivssentralen/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"Kontakt Frisklivssentralen"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:46:55Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "the source page itself"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"lowThreshold": {
-					"status": "accepted",
-					"value": false,
-					"origin": "unitPage",
-					"sourceUrl": "https://gausdal.kommune.no/helse-og-velferd/helsetilbud/frisklivssentralen/kontakt-frisklivssentralen/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"[navn] kan ta kontakt selv eller bli henvist av fastlege, NAV eller annet helsepersonell."
-						]
-					},
-					"fetchedAt": "2026-11-18T13:46:55Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true,
-							"reason": "needs a vedtak or a referral"
-						}
-					]
-				}
-			},
-			"inclusion": {
-				"status": "review",
-				"reason": "no register unit matches the page",
-				"suggestedCategories": [],
-				"providerType": "offentlig"
-			}
-		},
-		{
 			"unitId": "url:gausdal.kommune.no/helse-og-velferd/helsetilbud/frisklivssentralen/kurs/mestringskurs-for-kreftrammede",
 			"sources": [
 				{
@@ -2577,7 +2001,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:47:27Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2614,7 +2038,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:47:27Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2647,7 +2071,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://gausdal.kommune.no/helse-og-velferd/helsetilbud/frisklivssentralen/kurs/mestringskurs-for-kreftrammede/",
 					"fetchedAt": "2026-11-18T13:47:27Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2688,7 +2112,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:47:27Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2726,7 +2150,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:47:27Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2761,211 +2185,6 @@
 			}
 		},
 		{
-			"unitId": "url:gausdal.kommune.no/helse-og-velferd/helsetilbud/frisklivssentralen/om-frisklivssentralen",
-			"sources": [
-				{
-					"kind": "page",
-					"ref": "https://gausdal.kommune.no/helse-og-velferd/helsetilbud/frisklivssentralen/om-frisklivssentralen/"
-				}
-			],
-			"fields": {
-				"name": {
-					"status": "accepted",
-					"value": "Om Frisklivssentralen",
-					"origin": "unitPage",
-					"sourceUrl": "https://gausdal.kommune.no/helse-og-velferd/helsetilbud/frisklivssentralen/om-frisklivssentralen/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"Om Frisklivssentralen"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:47:53Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"phone": {
-					"status": "accepted",
-					"value": "61 22 44 00",
-					"role": "Sentralbord",
-					"origin": "register",
-					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/961381274",
-					"evidence": {
-						"kind": "register",
-						"register": "brreg",
-						"recordId": "961381274"
-					},
-					"fetchedAt": "2026-11-18T13:47:53Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true,
-							"reason": "register brreg (nlod)"
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "register brreg"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"email": {
-					"status": "dropped",
-					"sourceUrl": "https://gausdal.kommune.no/helse-og-velferd/helsetilbud/frisklivssentralen/om-frisklivssentralen/",
-					"fetchedAt": "2026-11-18T13:47:53Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": false,
-							"onFail": "review",
-							"reason": "2 other source(s) disagree"
-						},
-						{
-							"gate": "safety",
-							"pass": false,
-							"onFail": "drop",
-							"reason": "the email may be a person's own"
-						}
-					],
-					"reason": "safety: the email may be a person's own"
-				},
-				"website": {
-					"status": "accepted",
-					"value": "https://gausdal.kommune.no/helse-og-velferd/helsetilbud/frisklivssentralen/om-frisklivssentralen/",
-					"origin": "unitPage",
-					"sourceUrl": "https://gausdal.kommune.no/helse-og-velferd/helsetilbud/frisklivssentralen/om-frisklivssentralen/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"Om Frisklivssentralen"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:47:53Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "the source page itself"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"lowThreshold": {
-					"status": "review",
-					"value": false,
-					"origin": "unitPage",
-					"sourceUrl": "https://gausdal.kommune.no/helse-og-velferd/helsetilbud/frisklivssentralen/om-frisklivssentralen/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"[navn] lavterskeltilbud for alle i Gausdal, Øyer og Lillehammer",
-							"Man kan selv ta kontakt med [navn] eller bli henvist f.eks fra fastlege."
-						]
-					},
-					"fetchedAt": "2026-11-18T13:47:53Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": false,
-							"onFail": "review",
-							"reason": "the referral quotes disagree or the negation is unclear"
-						}
-					],
-					"reason": "safety: the referral quotes disagree or the negation is unclear"
-				}
-			},
-			"inclusion": {
-				"status": "review",
-				"reason": "no register unit matches the page",
-				"suggestedCategories": [],
-				"providerType": "offentlig"
-			}
-		},
-		{
 			"unitId": "url:gausdal.kommune.no/helse-og-velferd/helsetilbud/fysio-og-ergoterapi/fysioterapi-for-barn-og-unge",
 			"sources": [
 				{
@@ -2986,7 +2205,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:48:55Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3023,7 +2242,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:48:55Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3055,7 +2274,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://gausdal.kommune.no/helse-og-velferd/helsetilbud/fysio-og-ergoterapi/fysioterapi-for-barn-og-unge/",
 					"fetchedAt": "2026-11-18T13:48:55Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3095,7 +2314,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:48:55Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3133,7 +2352,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:48:55Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3168,947 +2387,6 @@
 			}
 		},
 		{
-			"unitId": "url:gausdal.kommune.no/helse-og-velferd/helsetilbud/helsestasjon-for-seniorer/om-helsestasjon-for-seniorer",
-			"sources": [
-				{
-					"kind": "page",
-					"ref": "https://gausdal.kommune.no/helse-og-velferd/helsetilbud/helsestasjon-for-seniorer/om-helsestasjon-for-seniorer/"
-				}
-			],
-			"fields": {
-				"name": {
-					"status": "accepted",
-					"value": "Om helsestasjon for seniorer",
-					"origin": "unitPage",
-					"sourceUrl": "https://gausdal.kommune.no/helse-og-velferd/helsetilbud/helsestasjon-for-seniorer/om-helsestasjon-for-seniorer/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"Om helsestasjon for seniorer"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:48:08Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"phone": {
-					"status": "accepted",
-					"value": "61 22 44 00",
-					"role": "Sentralbord",
-					"origin": "register",
-					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/961381274",
-					"evidence": {
-						"kind": "register",
-						"register": "brreg",
-						"recordId": "961381274"
-					},
-					"fetchedAt": "2026-11-18T13:48:08Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true,
-							"reason": "register brreg (nlod)"
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "register brreg"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"email": {
-					"status": "dropped",
-					"sourceUrl": "https://gausdal.kommune.no/helse-og-velferd/helsetilbud/helsestasjon-for-seniorer/om-helsestasjon-for-seniorer/",
-					"fetchedAt": "2026-11-18T13:48:08Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": false,
-							"onFail": "drop",
-							"reason": "the email may be a person's own"
-						}
-					],
-					"reason": "safety: the email may be a person's own"
-				},
-				"website": {
-					"status": "accepted",
-					"value": "https://gausdal.kommune.no/helse-og-velferd/helsetilbud/helsestasjon-for-seniorer/om-helsestasjon-for-seniorer/",
-					"origin": "unitPage",
-					"sourceUrl": "https://gausdal.kommune.no/helse-og-velferd/helsetilbud/helsestasjon-for-seniorer/om-helsestasjon-for-seniorer/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"Om helsestasjon for seniorer"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:48:08Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "the source page itself"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"lowThreshold": {
-					"status": "review",
-					"value": false,
-					"origin": "unitPage",
-					"sourceUrl": "https://gausdal.kommune.no/helse-og-velferd/helsetilbud/helsestasjon-for-seniorer/om-helsestasjon-for-seniorer/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"Gausdal kommune starter pilotprosjektet “[navn] for seniorer” – et nytt lavterskeltilbud for voksne som ønsker råd og veiledning om helse, aktivitet og trivsel."
-						]
-					},
-					"fetchedAt": "2026-11-18T13:48:08Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": false,
-							"onFail": "review",
-							"reason": "the referral quotes disagree or the negation is unclear"
-						}
-					],
-					"reason": "safety: the referral quotes disagree or the negation is unclear"
-				}
-			},
-			"inclusion": {
-				"status": "review",
-				"reason": "no register unit matches the page",
-				"suggestedCategories": [
-					"familie-og-barn"
-				],
-				"providerType": "offentlig"
-			}
-		},
-		{
-			"unitId": "url:gausdal.kommune.no/helse-og-velferd/helsetilbud/helsestasjons-og-skolehelsetjenesten-i-gausdal/barnekoordinator",
-			"sources": [
-				{
-					"kind": "page",
-					"ref": "https://gausdal.kommune.no/helse-og-velferd/helsetilbud/helsestasjons-og-skolehelsetjenesten-i-gausdal/barnekoordinator/"
-				}
-			],
-			"fields": {
-				"name": {
-					"status": "accepted",
-					"value": "Barnekoordinator",
-					"origin": "unitPage",
-					"sourceUrl": "https://gausdal.kommune.no/helse-og-velferd/helsetilbud/helsestasjons-og-skolehelsetjenesten-i-gausdal/barnekoordinator/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"Barnekoordinator"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:48:39Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"phone": {
-					"status": "accepted",
-					"value": "61 22 44 00",
-					"role": "Sentralbord",
-					"origin": "register",
-					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/961381274",
-					"evidence": {
-						"kind": "register",
-						"register": "brreg",
-						"recordId": "961381274"
-					},
-					"fetchedAt": "2026-11-18T13:48:39Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true,
-							"reason": "register brreg (nlod)"
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "register brreg"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"email": {
-					"status": "dropped",
-					"sourceUrl": "https://gausdal.kommune.no/helse-og-velferd/helsetilbud/helsestasjons-og-skolehelsetjenesten-i-gausdal/barnekoordinator/",
-					"fetchedAt": "2026-11-18T13:48:39Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": false,
-							"onFail": "drop",
-							"reason": "the email may be a person's own"
-						}
-					],
-					"reason": "safety: the email may be a person's own"
-				},
-				"website": {
-					"status": "accepted",
-					"value": "https://gausdal.kommune.no/helse-og-velferd/helsetilbud/helsestasjons-og-skolehelsetjenesten-i-gausdal/barnekoordinator/",
-					"origin": "unitPage",
-					"sourceUrl": "https://gausdal.kommune.no/helse-og-velferd/helsetilbud/helsestasjons-og-skolehelsetjenesten-i-gausdal/barnekoordinator/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"Barnekoordinator"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:48:39Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "the source page itself"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				}
-			},
-			"inclusion": {
-				"status": "review",
-				"reason": "no register unit matches the page",
-				"suggestedCategories": [],
-				"providerType": "offentlig"
-			}
-		},
-		{
-			"unitId": "url:gausdal.kommune.no/helse-og-velferd/helsetilbud/helsestasjons-og-skolehelsetjenesten-i-gausdal/flyktningehelsetjenesten",
-			"sources": [
-				{
-					"kind": "page",
-					"ref": "https://gausdal.kommune.no/helse-og-velferd/helsetilbud/helsestasjons-og-skolehelsetjenesten-i-gausdal/flyktningehelsetjenesten/"
-				}
-			],
-			"fields": {
-				"name": {
-					"status": "accepted",
-					"value": "Flyktningehelsetjenesten",
-					"origin": "unitPage",
-					"sourceUrl": "https://gausdal.kommune.no/helse-og-velferd/helsetilbud/helsestasjons-og-skolehelsetjenesten-i-gausdal/flyktningehelsetjenesten/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"Flyktningehelsetjenesten"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:48:45Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"phone": {
-					"status": "accepted",
-					"value": "61 22 44 00",
-					"role": "Sentralbord",
-					"origin": "register",
-					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/961381274",
-					"evidence": {
-						"kind": "register",
-						"register": "brreg",
-						"recordId": "961381274"
-					},
-					"fetchedAt": "2026-11-18T13:48:45Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true,
-							"reason": "register brreg (nlod)"
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "register brreg"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"email": {
-					"status": "dropped",
-					"sourceUrl": "https://gausdal.kommune.no/helse-og-velferd/helsetilbud/helsestasjons-og-skolehelsetjenesten-i-gausdal/flyktningehelsetjenesten/",
-					"fetchedAt": "2026-11-18T13:48:45Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": false,
-							"onFail": "drop",
-							"reason": "the email may be a person's own"
-						}
-					],
-					"reason": "safety: the email may be a person's own"
-				},
-				"website": {
-					"status": "accepted",
-					"value": "https://gausdal.kommune.no/helse-og-velferd/helsetilbud/helsestasjons-og-skolehelsetjenesten-i-gausdal/flyktningehelsetjenesten/",
-					"origin": "unitPage",
-					"sourceUrl": "https://gausdal.kommune.no/helse-og-velferd/helsetilbud/helsestasjons-og-skolehelsetjenesten-i-gausdal/flyktningehelsetjenesten/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"Flyktningehelsetjenesten"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:48:45Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "the source page itself"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				}
-			},
-			"inclusion": {
-				"status": "review",
-				"reason": "no register unit matches the page",
-				"suggestedCategories": [],
-				"providerType": "offentlig"
-			}
-		},
-		{
-			"unitId": "url:gausdal.kommune.no/helse-og-velferd/helsetilbud/helsestasjons-og-skolehelsetjenesten-i-gausdal/helsestasjon-for-ungdom",
-			"sources": [
-				{
-					"kind": "page",
-					"ref": "https://gausdal.kommune.no/helse-og-velferd/helsetilbud/helsestasjons-og-skolehelsetjenesten-i-gausdal/helsestasjon-for-ungdom/"
-				}
-			],
-			"fields": {
-				"name": {
-					"status": "accepted",
-					"value": "Helsestasjon for ungdom (HFU)",
-					"origin": "unitPage",
-					"sourceUrl": "https://gausdal.kommune.no/helse-og-velferd/helsetilbud/helsestasjons-og-skolehelsetjenesten-i-gausdal/helsestasjon-for-ungdom/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"Helsestasjon for ungdom (HFU)"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:49:49Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"phone": {
-					"status": "accepted",
-					"value": "61 22 44 00",
-					"role": "Sentralbord",
-					"origin": "register",
-					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/961381274",
-					"evidence": {
-						"kind": "register",
-						"register": "brreg",
-						"recordId": "961381274"
-					},
-					"fetchedAt": "2026-11-18T13:49:49Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true,
-							"reason": "register brreg (nlod)"
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "register brreg"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"email": {
-					"status": "dropped",
-					"sourceUrl": "https://gausdal.kommune.no/helse-og-velferd/helsetilbud/helsestasjons-og-skolehelsetjenesten-i-gausdal/helsestasjon-for-ungdom/",
-					"fetchedAt": "2026-11-18T13:49:49Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": false,
-							"onFail": "review",
-							"reason": "2 other source(s) disagree"
-						},
-						{
-							"gate": "safety",
-							"pass": false,
-							"onFail": "drop",
-							"reason": "the email may be a person's own"
-						}
-					],
-					"reason": "safety: the email may be a person's own"
-				},
-				"website": {
-					"status": "accepted",
-					"value": "https://gausdal.kommune.no/helse-og-velferd/helsetilbud/helsestasjons-og-skolehelsetjenesten-i-gausdal/helsestasjon-for-ungdom/",
-					"origin": "unitPage",
-					"sourceUrl": "https://gausdal.kommune.no/helse-og-velferd/helsetilbud/helsestasjons-og-skolehelsetjenesten-i-gausdal/helsestasjon-for-ungdom/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"Helsestasjon for ungdom ([navn])"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:49:49Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "the source page itself"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"lowThreshold": {
-					"status": "review",
-					"value": false,
-					"origin": "unitPage",
-					"sourceUrl": "https://gausdal.kommune.no/helse-og-velferd/helsetilbud/helsestasjons-og-skolehelsetjenesten-i-gausdal/helsestasjon-for-ungdom/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"[navn];",
-							"[navn] deler også ut gratis kondomer."
-						]
-					},
-					"fetchedAt": "2026-11-18T13:49:49Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": false,
-							"onFail": "review",
-							"reason": "the referral quotes disagree or the negation is unclear"
-						}
-					],
-					"reason": "safety: the referral quotes disagree or the negation is unclear"
-				}
-			},
-			"inclusion": {
-				"status": "review",
-				"reason": "no register unit matches the page",
-				"suggestedCategories": [
-					"familie-og-barn"
-				],
-				"providerType": "offentlig"
-			}
-		},
-		{
-			"unitId": "url:gausdal.kommune.no/helse-og-velferd/helsetilbud/helsestasjons-og-skolehelsetjenesten-i-gausdal/jordmortjenesten",
-			"sources": [
-				{
-					"kind": "page",
-					"ref": "https://gausdal.kommune.no/helse-og-velferd/helsetilbud/helsestasjons-og-skolehelsetjenesten-i-gausdal/jordmortjenesten/"
-				}
-			],
-			"fields": {
-				"name": {
-					"status": "accepted",
-					"value": "Jordmortjenesten",
-					"origin": "unitPage",
-					"sourceUrl": "https://gausdal.kommune.no/helse-og-velferd/helsetilbud/helsestasjons-og-skolehelsetjenesten-i-gausdal/jordmortjenesten/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"Jordmortjenesten"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:49:54Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"phone": {
-					"status": "accepted",
-					"value": "61 22 44 00",
-					"role": "Sentralbord",
-					"origin": "register",
-					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/961381274",
-					"evidence": {
-						"kind": "register",
-						"register": "brreg",
-						"recordId": "961381274"
-					},
-					"fetchedAt": "2026-11-18T13:49:54Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true,
-							"reason": "register brreg (nlod)"
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "register brreg"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"email": {
-					"status": "dropped",
-					"sourceUrl": "https://gausdal.kommune.no/helse-og-velferd/helsetilbud/helsestasjons-og-skolehelsetjenesten-i-gausdal/jordmortjenesten/",
-					"fetchedAt": "2026-11-18T13:49:54Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": false,
-							"onFail": "drop",
-							"reason": "the email may be a person's own"
-						}
-					],
-					"reason": "safety: the email may be a person's own"
-				},
-				"website": {
-					"status": "accepted",
-					"value": "https://gausdal.kommune.no/helse-og-velferd/helsetilbud/helsestasjons-og-skolehelsetjenesten-i-gausdal/jordmortjenesten/",
-					"origin": "unitPage",
-					"sourceUrl": "https://gausdal.kommune.no/helse-og-velferd/helsetilbud/helsestasjons-og-skolehelsetjenesten-i-gausdal/jordmortjenesten/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"Jordmortjenesten"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:49:54Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "the source page itself"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"lowThreshold": {
-					"status": "review",
-					"value": false,
-					"origin": "unitPage",
-					"sourceUrl": "https://gausdal.kommune.no/helse-og-velferd/helsetilbud/helsestasjons-og-skolehelsetjenesten-i-gausdal/jordmortjenesten/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"[navn] er gratis for alle."
-						]
-					},
-					"fetchedAt": "2026-11-18T13:49:54Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": false,
-							"onFail": "review",
-							"reason": "no quote on referral"
-						}
-					],
-					"reason": "safety: no quote on referral"
-				}
-			},
-			"inclusion": {
-				"status": "review",
-				"reason": "no register unit matches the page",
-				"suggestedCategories": [],
-				"providerType": "offentlig"
-			}
-		},
-		{
 			"unitId": "url:gausdal.kommune.no/helse-og-velferd/helsetilbud/helsestasjons-og-skolehelsetjenesten-i-gausdal/kontakt-helsestasjonen",
 			"sources": [
 				{
@@ -4129,7 +2407,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:49:59Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4166,7 +2444,7 @@
 						"recordId": "961381274"
 					},
 					"fetchedAt": "2026-11-18T13:49:59Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4205,7 +2483,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:49:59Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4235,7 +2513,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://gausdal.kommune.no/helse-og-velferd/helsetilbud/helsestasjons-og-skolehelsetjenesten-i-gausdal/kontakt-helsestasjonen/",
 					"fetchedAt": "2026-11-18T13:49:59Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4272,375 +2550,6 @@
 			}
 		},
 		{
-			"unitId": "url:gausdal.kommune.no/helse-og-velferd/helsetilbud/helsestasjons-og-skolehelsetjenesten-i-gausdal/nettverk-for-foreldre-til-barn-med-funksjonsnedsettelse",
-			"sources": [
-				{
-					"kind": "page",
-					"ref": "https://gausdal.kommune.no/helse-og-velferd/helsetilbud/helsestasjons-og-skolehelsetjenesten-i-gausdal/nettverk-for-foreldre-til-barn-med-funksjonsnedsettelse/"
-				}
-			],
-			"fields": {
-				"name": {
-					"status": "accepted",
-					"value": "Nettverk for foreldre til barn med funksjonsnedsettelse",
-					"origin": "unitPage",
-					"sourceUrl": "https://gausdal.kommune.no/helse-og-velferd/helsetilbud/helsestasjons-og-skolehelsetjenesten-i-gausdal/nettverk-for-foreldre-til-barn-med-funksjonsnedsettelse/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"Nettverk for foreldre til barn med funksjonsnedsettelse"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:50:06Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"phone": {
-					"status": "accepted",
-					"value": "61 22 44 00",
-					"role": "Sentralbord",
-					"origin": "register",
-					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/961381274",
-					"evidence": {
-						"kind": "register",
-						"register": "brreg",
-						"recordId": "961381274"
-					},
-					"fetchedAt": "2026-11-18T13:50:06Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true,
-							"reason": "register brreg (nlod)"
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "register brreg"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"email": {
-					"status": "dropped",
-					"sourceUrl": "https://gausdal.kommune.no/helse-og-velferd/helsetilbud/helsestasjons-og-skolehelsetjenesten-i-gausdal/nettverk-for-foreldre-til-barn-med-funksjonsnedsettelse/",
-					"fetchedAt": "2026-11-18T13:50:06Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": false,
-							"onFail": "review",
-							"reason": "1 other source(s) disagree"
-						},
-						{
-							"gate": "safety",
-							"pass": false,
-							"onFail": "drop",
-							"reason": "the email may be a person's own"
-						}
-					],
-					"reason": "safety: the email may be a person's own"
-				},
-				"website": {
-					"status": "accepted",
-					"value": "https://gausdal.kommune.no/helse-og-velferd/helsetilbud/helsestasjons-og-skolehelsetjenesten-i-gausdal/nettverk-for-foreldre-til-barn-med-funksjonsnedsettelse/",
-					"origin": "unitPage",
-					"sourceUrl": "https://gausdal.kommune.no/helse-og-velferd/helsetilbud/helsestasjons-og-skolehelsetjenesten-i-gausdal/nettverk-for-foreldre-til-barn-med-funksjonsnedsettelse/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"Nettverk for foreldre til barn med funksjonsnedsettelse"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:50:06Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "the source page itself"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				}
-			},
-			"inclusion": {
-				"status": "review",
-				"reason": "no register unit matches the page",
-				"suggestedCategories": [],
-				"providerType": "offentlig"
-			}
-		},
-		{
-			"unitId": "url:gausdal.kommune.no/helse-og-velferd/helsetilbud/helsestasjons-og-skolehelsetjenesten-i-gausdal/skolehelsetjenesten",
-			"sources": [
-				{
-					"kind": "page",
-					"ref": "https://gausdal.kommune.no/helse-og-velferd/helsetilbud/helsestasjons-og-skolehelsetjenesten-i-gausdal/skolehelsetjenesten/"
-				}
-			],
-			"fields": {
-				"name": {
-					"status": "accepted",
-					"value": "Skolehelsetjenesten",
-					"origin": "unitPage",
-					"sourceUrl": "https://gausdal.kommune.no/helse-og-velferd/helsetilbud/helsestasjons-og-skolehelsetjenesten-i-gausdal/skolehelsetjenesten/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"Skolehelsetjenesten"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:50:21Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"phone": {
-					"status": "accepted",
-					"value": "61 22 44 00",
-					"role": "Sentralbord",
-					"origin": "register",
-					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/961381274",
-					"evidence": {
-						"kind": "register",
-						"register": "brreg",
-						"recordId": "961381274"
-					},
-					"fetchedAt": "2026-11-18T13:50:21Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true,
-							"reason": "register brreg (nlod)"
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "register brreg"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"email": {
-					"status": "dropped",
-					"sourceUrl": "https://gausdal.kommune.no/helse-og-velferd/helsetilbud/helsestasjons-og-skolehelsetjenesten-i-gausdal/skolehelsetjenesten/",
-					"fetchedAt": "2026-11-18T13:50:21Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": false,
-							"onFail": "review",
-							"reason": "4 other source(s) disagree"
-						},
-						{
-							"gate": "safety",
-							"pass": false,
-							"onFail": "drop",
-							"reason": "the email may be a person's own"
-						}
-					],
-					"reason": "safety: the email may be a person's own"
-				},
-				"website": {
-					"status": "accepted",
-					"value": "https://gausdal.kommune.no/helse-og-velferd/helsetilbud/helsestasjons-og-skolehelsetjenesten-i-gausdal/skolehelsetjenesten/",
-					"origin": "unitPage",
-					"sourceUrl": "https://gausdal.kommune.no/helse-og-velferd/helsetilbud/helsestasjons-og-skolehelsetjenesten-i-gausdal/skolehelsetjenesten/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"Skolehelsetjenesten"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:50:21Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "the source page itself"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"lowThreshold": {
-					"status": "review",
-					"value": false,
-					"origin": "unitPage",
-					"sourceUrl": "https://gausdal.kommune.no/helse-og-velferd/helsetilbud/helsestasjons-og-skolehelsetjenesten-i-gausdal/skolehelsetjenesten/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"[navn] er et gratis tilbud til alle elever på barneskolen, ungdomsskolen og videregående skole.",
-							"[navn] er et lavterskeltilbud til barn og ungdom i skolealder og deres familier."
-						]
-					},
-					"fetchedAt": "2026-11-18T13:50:21Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": false,
-							"onFail": "review",
-							"reason": "the referral quotes disagree or the negation is unclear"
-						}
-					],
-					"reason": "safety: the referral quotes disagree or the negation is unclear"
-				}
-			},
-			"inclusion": {
-				"status": "review",
-				"reason": "no register unit matches the page",
-				"suggestedCategories": [],
-				"providerType": "offentlig"
-			}
-		},
-		{
 			"unitId": "url:gausdal.kommune.no/helse-og-velferd/psykisk-helse/kjellerstua",
 			"sources": [
 				{
@@ -4665,7 +2574,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:46:24Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4703,7 +2612,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:46:24Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4744,7 +2653,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:46:24Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4782,7 +2691,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:46:24Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4836,7 +2745,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:51:40Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4873,7 +2782,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:51:40Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4913,7 +2822,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:51:40Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4951,7 +2860,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:51:40Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5008,7 +2917,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:51:51Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5045,7 +2954,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:51:51Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5077,7 +2986,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://gausdal.kommune.no/helse-og-velferd/psykisk-helse/psykisk-helse-barn-unge-og-familie/",
 					"fetchedAt": "2026-11-18T13:51:51Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5117,7 +3026,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:51:51Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5156,7 +3065,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:51:51Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5213,7 +3122,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:51:56Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5250,7 +3159,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:51:56Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5290,7 +3199,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:51:56Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5330,7 +3239,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:51:56Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5387,7 +3296,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:52:07Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5424,7 +3333,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:52:07Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5464,7 +3373,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:52:07Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5489,211 +3398,6 @@
 							"pass": true
 						}
 					]
-				}
-			},
-			"inclusion": {
-				"status": "review",
-				"reason": "no register unit matches the page",
-				"suggestedCategories": [],
-				"providerType": "offentlig"
-			}
-		},
-		{
-			"unitId": "url:gausdal.kommune.no/helse-og-velferd/psykisk-helse/rus-i-ungdomstiden",
-			"sources": [
-				{
-					"kind": "page",
-					"ref": "https://gausdal.kommune.no/helse-og-velferd/psykisk-helse/rus-i-ungdomstiden/"
-				}
-			],
-			"fields": {
-				"name": {
-					"status": "accepted",
-					"value": "Rus i ungdomstiden",
-					"origin": "unitPage",
-					"sourceUrl": "https://gausdal.kommune.no/helse-og-velferd/psykisk-helse/rus-i-ungdomstiden/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"Rus i ungdomstiden"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:52:13Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"phone": {
-					"status": "accepted",
-					"value": "61 22 44 00",
-					"role": "Sentralbord",
-					"origin": "register",
-					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/961381274",
-					"evidence": {
-						"kind": "register",
-						"register": "brreg",
-						"recordId": "961381274"
-					},
-					"fetchedAt": "2026-11-18T13:52:13Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true,
-							"reason": "register brreg (nlod)"
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "register brreg"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"email": {
-					"status": "dropped",
-					"sourceUrl": "https://gausdal.kommune.no/helse-og-velferd/psykisk-helse/rus-i-ungdomstiden/",
-					"fetchedAt": "2026-11-18T13:52:13Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": false,
-							"onFail": "review",
-							"reason": "1 other source(s) disagree"
-						},
-						{
-							"gate": "safety",
-							"pass": false,
-							"onFail": "drop",
-							"reason": "the email may be a person's own"
-						}
-					],
-					"reason": "safety: the email may be a person's own"
-				},
-				"website": {
-					"status": "accepted",
-					"value": "https://gausdal.kommune.no/helse-og-velferd/psykisk-helse/rus-i-ungdomstiden/",
-					"origin": "unitPage",
-					"sourceUrl": "https://gausdal.kommune.no/helse-og-velferd/psykisk-helse/rus-i-ungdomstiden/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"Rus i ungdomstiden"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:52:13Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "the source page itself"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"lowThreshold": {
-					"status": "review",
-					"value": false,
-					"origin": "unitPage",
-					"sourceUrl": "https://gausdal.kommune.no/helse-og-velferd/psykisk-helse/rus-i-ungdomstiden/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"[navn] er [navn] og ingen forhåndskunnskaper nødvendig.",
-							"[navn] tilbud."
-						]
-					},
-					"fetchedAt": "2026-11-18T13:52:13Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": false,
-							"onFail": "review",
-							"reason": "no quote on referral"
-						}
-					],
-					"reason": "safety: no quote on referral"
 				}
 			},
 			"inclusion": {
@@ -5724,7 +3428,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:52:24Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5761,7 +3465,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:52:24Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5794,7 +3498,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://gausdal.kommune.no/helse-og-velferd/psykisk-helse/sorggruppe/",
 					"fetchedAt": "2026-11-18T13:52:24Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5835,7 +3539,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:52:24Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5890,7 +3594,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:52:30Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5927,7 +3631,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:52:30Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5967,7 +3671,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:52:30Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -6004,379 +3708,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:52:30Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "the source page itself"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				}
-			},
-			"inclusion": {
-				"status": "review",
-				"reason": "no register unit matches the page",
-				"suggestedCategories": [],
-				"providerType": "offentlig"
-			}
-		},
-		{
-			"unitId": "url:gausdal.kommune.no/kultur-idrett-og-fritid/barn-og-unge/trygt-hjem-taxiordning-til-ungdom",
-			"sources": [
-				{
-					"kind": "page",
-					"ref": "https://gausdal.kommune.no/kultur-idrett-og-fritid/barn-og-unge/trygt-hjem-taxiordning-til-ungdom/"
-				}
-			],
-			"fields": {
-				"name": {
-					"status": "accepted",
-					"value": "Trygt hjem- taxiordning til ungdom",
-					"origin": "unitPage",
-					"sourceUrl": "https://gausdal.kommune.no/kultur-idrett-og-fritid/barn-og-unge/trygt-hjem-taxiordning-til-ungdom/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"Trygt hjem- taxiordning til ungdom"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:52:57Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"phone": {
-					"status": "accepted",
-					"value": "61 22 44 00",
-					"role": "Sentralbord",
-					"origin": "register",
-					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/961381274",
-					"evidence": {
-						"kind": "register",
-						"register": "brreg",
-						"recordId": "961381274"
-					},
-					"fetchedAt": "2026-11-18T13:52:57Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true,
-							"reason": "register brreg (nlod)"
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "register brreg"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"email": {
-					"status": "review",
-					"value": "post@drosja.no",
-					"origin": "unitPage",
-					"sourceUrl": "https://gausdal.kommune.no/kultur-idrett-og-fritid/barn-og-unge/trygt-hjem-taxiordning-til-ungdom/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"post@drosja.no"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:52:57Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": false,
-							"onFail": "review",
-							"reason": "1 other source(s) disagree"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					],
-					"reason": "agreement: 1 other source(s) disagree"
-				},
-				"website": {
-					"status": "accepted",
-					"value": "https://gausdal.kommune.no/kultur-idrett-og-fritid/barn-og-unge/trygt-hjem-taxiordning-til-ungdom/",
-					"origin": "unitPage",
-					"sourceUrl": "https://gausdal.kommune.no/kultur-idrett-og-fritid/barn-og-unge/trygt-hjem-taxiordning-til-ungdom/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"Trygt hjem- taxiordning til ungdom"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:52:57Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "the source page itself"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"lowThreshold": {
-					"status": "accepted",
-					"value": false,
-					"origin": "unitPage",
-					"sourceUrl": "https://gausdal.kommune.no/kultur-idrett-og-fritid/barn-og-unge/trygt-hjem-taxiordning-til-ungdom/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"[navn] 100,- per person",
-							"([navn] 150,- på bestemte helligdager)"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:52:57Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true,
-							"reason": "the service itself costs money"
-						}
-					]
-				}
-			},
-			"inclusion": {
-				"status": "review",
-				"reason": "no register unit matches the page",
-				"suggestedCategories": [],
-				"providerType": "offentlig"
-			}
-		},
-		{
-			"unitId": "url:gausdal.kommune.no/kultur-idrett-og-fritid/frivillighet/besoksvenn",
-			"sources": [
-				{
-					"kind": "page",
-					"ref": "https://gausdal.kommune.no/kultur-idrett-og-fritid/frivillighet/besoksvenn/"
-				}
-			],
-			"fields": {
-				"name": {
-					"status": "accepted",
-					"value": "Bli besøksvenn – gjør en forskjell for noen som trenger det",
-					"origin": "unitPage",
-					"sourceUrl": "https://gausdal.kommune.no/kultur-idrett-og-fritid/frivillighet/besoksvenn/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"Bli besøksvenn – gjør en forskjell for noen som trenger det"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:53:08Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"phone": {
-					"status": "accepted",
-					"value": "61 22 44 00",
-					"role": "Sentralbord",
-					"origin": "register",
-					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/961381274",
-					"evidence": {
-						"kind": "register",
-						"register": "brreg",
-						"recordId": "961381274"
-					},
-					"fetchedAt": "2026-11-18T13:53:08Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true,
-							"reason": "register brreg (nlod)"
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "register brreg"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"email": {
-					"status": "dropped",
-					"sourceUrl": "https://gausdal.kommune.no/kultur-idrett-og-fritid/frivillighet/besoksvenn/",
-					"fetchedAt": "2026-11-18T13:53:08Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": false,
-							"onFail": "drop",
-							"reason": "the email may be a person's own"
-						}
-					],
-					"reason": "safety: the email may be a person's own"
-				},
-				"website": {
-					"status": "accepted",
-					"value": "https://gausdal.kommune.no/kultur-idrett-og-fritid/frivillighet/besoksvenn/",
-					"origin": "unitPage",
-					"sourceUrl": "https://gausdal.kommune.no/kultur-idrett-og-fritid/frivillighet/besoksvenn/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"[navn] besøksvenn – gjør en forskjell for noen som trenger det"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:53:08Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",

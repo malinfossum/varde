@@ -6,7 +6,7 @@
 		"national": "sha256:8328a4ca56a8a533da225bc68924404f2dc116bd04c23c4e03b1e78b980f042b",
 		"curated": "sha256:f041d839f9ee26a64437a7bfe8706b603ad20d3203e4897938abd65c79c30dc4",
 		"nklm": "2026-01-01",
-		"rules": 29
+		"rules": 30
 	},
 	"units": [
 		{
@@ -34,7 +34,7 @@
 						"recordId": "914550610"
 					},
 					"fetchedAt": "2026-11-18T13:40:36Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -73,7 +73,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:40:36Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -108,210 +108,6 @@
 			}
 		},
 		{
-			"unitId": "url:alvdal.kommune.no/tjenester/helse-omsorg-og-levekar/helsetjenester/helsestasjon-skolehelsetjeneste-hfu/skolehelsetjenesten",
-			"sources": [
-				{
-					"kind": "page",
-					"ref": "https://www.alvdal.kommune.no/tjenester/helse-omsorg-og-levekar/helsetjenester/helsestasjon-skolehelsetjeneste-hfu/skolehelsetjenesten/"
-				}
-			],
-			"fields": {
-				"name": {
-					"status": "accepted",
-					"value": "Skolehelsetjenesten",
-					"origin": "unitPage",
-					"sourceUrl": "https://www.alvdal.kommune.no/tjenester/helse-omsorg-og-levekar/helsetjenester/helsestasjon-skolehelsetjeneste-hfu/skolehelsetjenesten/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"Skolehelsetjenesten"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:40:36Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"phone": {
-					"status": "accepted",
-					"value": "62 48 90 00",
-					"role": "Sentralbord",
-					"origin": "register",
-					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/939984194",
-					"evidence": {
-						"kind": "register",
-						"register": "brreg",
-						"recordId": "939984194"
-					},
-					"fetchedAt": "2026-11-18T13:40:36Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true,
-							"reason": "register brreg (nlod)"
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "register brreg"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"email": {
-					"status": "dropped",
-					"sourceUrl": "https://www.alvdal.kommune.no/tjenester/helse-omsorg-og-levekar/helsetjenester/helsestasjon-skolehelsetjeneste-hfu/skolehelsetjenesten/",
-					"fetchedAt": "2026-11-18T13:40:36Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": false,
-							"onFail": "review",
-							"reason": "1 other source(s) disagree"
-						},
-						{
-							"gate": "safety",
-							"pass": false,
-							"onFail": "drop",
-							"reason": "the email may be a person's own"
-						}
-					],
-					"reason": "safety: the email may be a person's own"
-				},
-				"website": {
-					"status": "accepted",
-					"value": "https://www.alvdal.kommune.no/tjenester/helse-omsorg-og-levekar/helsetjenester/helsestasjon-skolehelsetjeneste-hfu/skolehelsetjenesten/",
-					"origin": "unitPage",
-					"sourceUrl": "https://www.alvdal.kommune.no/tjenester/helse-omsorg-og-levekar/helsetjenester/helsestasjon-skolehelsetjeneste-hfu/skolehelsetjenesten/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"Skolehelsetjenesten"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:40:36Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "the source page itself"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"lowThreshold": {
-					"status": "review",
-					"value": false,
-					"origin": "unitPage",
-					"sourceUrl": "https://www.alvdal.kommune.no/tjenester/helse-omsorg-og-levekar/helsetjenester/helsestasjon-skolehelsetjeneste-hfu/skolehelsetjenesten/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"[navn] bruker [navn] som en lavterskel informasjonskanal for å nå ut til ungdom på en trygg og tilgjengelig måte."
-						]
-					},
-					"fetchedAt": "2026-11-18T13:40:36Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": false,
-							"onFail": "review",
-							"reason": "the referral quotes disagree or the negation is unclear"
-						}
-					],
-					"reason": "safety: the referral quotes disagree or the negation is unclear"
-				}
-			},
-			"inclusion": {
-				"status": "review",
-				"reason": "no register unit matches the page",
-				"suggestedCategories": [],
-				"providerType": "offentlig"
-			}
-		},
-		{
 			"unitId": "url:alvdal.kommune.no/tjenester/helse-omsorg-og-levekar/helsetjenester/legekontor-legevakt",
 			"sources": [
 				{
@@ -332,7 +128,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:40:46Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -369,7 +165,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:40:46Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -410,7 +206,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:40:46Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -449,211 +245,6 @@
 			}
 		},
 		{
-			"unitId": "url:alvdal.kommune.no/tjenester/helse-omsorg-og-levekar/helsetjenester/psykisk-helsetjeneste-for-barn-og-unge",
-			"sources": [
-				{
-					"kind": "page",
-					"ref": "https://www.alvdal.kommune.no/tjenester/helse-omsorg-og-levekar/helsetjenester/psykisk-helsetjeneste-for-barn-og-unge/"
-				}
-			],
-			"fields": {
-				"name": {
-					"status": "accepted",
-					"value": "Psykisk helsetjeneste for barn og unge",
-					"origin": "unitPage",
-					"sourceUrl": "https://www.alvdal.kommune.no/tjenester/helse-omsorg-og-levekar/helsetjenester/psykisk-helsetjeneste-for-barn-og-unge/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"Psykisk helsetjeneste for barn og unge"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:40:52Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"phone": {
-					"status": "accepted",
-					"value": "62 48 90 00",
-					"role": "Sentralbord",
-					"origin": "register",
-					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/939984194",
-					"evidence": {
-						"kind": "register",
-						"register": "brreg",
-						"recordId": "939984194"
-					},
-					"fetchedAt": "2026-11-18T13:40:52Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true,
-							"reason": "register brreg (nlod)"
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "register brreg"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"email": {
-					"status": "dropped",
-					"sourceUrl": "https://www.alvdal.kommune.no/tjenester/helse-omsorg-og-levekar/helsetjenester/psykisk-helsetjeneste-for-barn-og-unge/",
-					"fetchedAt": "2026-11-18T13:40:52Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": false,
-							"onFail": "drop",
-							"reason": "the email may be a person's own"
-						}
-					],
-					"reason": "safety: the email may be a person's own"
-				},
-				"website": {
-					"status": "accepted",
-					"value": "https://www.alvdal.kommune.no/tjenester/helse-omsorg-og-levekar/helsetjenester/psykisk-helsetjeneste-for-barn-og-unge/",
-					"origin": "unitPage",
-					"sourceUrl": "https://www.alvdal.kommune.no/tjenester/helse-omsorg-og-levekar/helsetjenester/psykisk-helsetjeneste-for-barn-og-unge/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"Psykisk helsetjeneste for barn og unge"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:40:52Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "the source page itself"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"lowThreshold": {
-					"status": "review",
-					"value": false,
-					"origin": "unitPage",
-					"sourceUrl": "https://www.alvdal.kommune.no/tjenester/helse-omsorg-og-levekar/helsetjenester/psykisk-helsetjeneste-for-barn-og-unge/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"[navn] timer i partallsuker i [navn] for [navn] sin åpningstid (Torsdager 14.30-16.30, følger skoleruta)",
-							"[navn] er gratis.",
-							"[navn] tre hjelpelinjene er gratis og tilgjengelig hele døgnet"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:40:52Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": false,
-							"onFail": "review",
-							"reason": "the referral quotes disagree or the negation is unclear"
-						}
-					],
-					"reason": "safety: the referral quotes disagree or the negation is unclear"
-				}
-			},
-			"inclusion": {
-				"status": "review",
-				"reason": "no register unit matches the page",
-				"suggestedCategories": [],
-				"providerType": "offentlig"
-			}
-		},
-		{
 			"unitId": "url:alvdal.kommune.no/tjenester/helse-omsorg-og-levekar/sosiale-tjenester/barnevern",
 			"sources": [
 				{
@@ -674,7 +265,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:41:14Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -711,7 +302,7 @@
 						"recordId": "939984194"
 					},
 					"fetchedAt": "2026-11-18T13:41:14Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -750,7 +341,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:41:14Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -807,7 +398,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:41:19Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -844,7 +435,7 @@
 						"recordId": "939984194"
 					},
 					"fetchedAt": "2026-11-18T13:41:19Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -883,7 +474,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:41:19Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -940,7 +531,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:41:30Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -977,7 +568,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:41:30Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1014,7 +605,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:41:30Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1054,7 +645,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:41:30Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1118,7 +709,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:41:46Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1156,7 +747,7 @@
 						"recordId": "939984194"
 					},
 					"fetchedAt": "2026-11-18T13:41:46Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1195,7 +786,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:41:46Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",

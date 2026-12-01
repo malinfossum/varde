@@ -6,7 +6,7 @@
 		"national": "sha256:8328a4ca56a8a533da225bc68924404f2dc116bd04c23c4e03b1e78b980f042b",
 		"curated": "sha256:b9ab07fc7b9dc36d15b0425166161befa173b748331cdcf94bb688be101012cf",
 		"nklm": "2026-01-01",
-		"rules": 29
+		"rules": 30
 	},
 	"units": [
 		{
@@ -33,7 +33,7 @@
 						"recordId": "913458893"
 					},
 					"fetchedAt": "2026-11-18T13:48:35Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -67,7 +67,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.mikkjelfonhus.no/",
 					"fetchedAt": "2026-11-18T13:48:35Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -107,7 +107,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:48:35Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -145,7 +145,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:48:35Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -204,7 +204,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:48:55Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -233,7 +233,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://hvek.com/",
 					"fetchedAt": "2026-11-18T13:48:55Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -273,7 +273,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:48:55Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -332,7 +332,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:48:28Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -390,7 +390,7 @@
 						"recordId": "996831280"
 					},
 					"fetchedAt": "2026-11-18T13:48:55Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -432,7 +432,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:48:55Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
+					"verifiedAt": "2026-12-01T13:10:17Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -464,333 +464,6 @@
 				"reason": "no known category",
 				"suggestedCategories": [],
 				"providerType": "frivillig"
-			}
-		},
-		{
-			"unitId": "url:sor-aurdal.kommune.no/tjenester/familie-helse-og-omsorg/helsetjenester/hjelp-til-a-bo-hjemme/tt-transporttjenesten-for-forflytningshemmede",
-			"sources": [
-				{
-					"kind": "page",
-					"ref": "https://www.sor-aurdal.kommune.no/tjenester/familie-helse-og-omsorg/helsetjenester/hjelp-til-a-bo-hjemme/tt-transporttjenesten-for-forflytningshemmede/"
-				}
-			],
-			"fields": {
-				"name": {
-					"status": "accepted",
-					"value": "Transporttjeneste for forflytningshemmede",
-					"origin": "unitPage",
-					"sourceUrl": "https://www.sor-aurdal.kommune.no/tjenester/familie-helse-og-omsorg/helsetjenester/hjelp-til-a-bo-hjemme/tt-transporttjenesten-for-forflytningshemmede/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"Transporttjeneste for forflytningshemmede"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:54:18Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"phone": {
-					"status": "accepted",
-					"value": "61 34 85 00",
-					"role": "Sentralbord",
-					"origin": "register",
-					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/961381819",
-					"evidence": {
-						"kind": "register",
-						"register": "brreg",
-						"recordId": "961381819"
-					},
-					"fetchedAt": "2026-11-18T13:54:18Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true,
-							"reason": "register brreg (nlod)"
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "register brreg"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"email": {
-					"status": "dropped",
-					"sourceUrl": "https://www.sor-aurdal.kommune.no/tjenester/familie-helse-og-omsorg/helsetjenester/hjelp-til-a-bo-hjemme/tt-transporttjenesten-for-forflytningshemmede/",
-					"fetchedAt": "2026-11-18T13:54:18Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": false,
-							"onFail": "drop",
-							"reason": "the email may be a person's own"
-						}
-					],
-					"reason": "safety: the email may be a person's own"
-				},
-				"website": {
-					"status": "accepted",
-					"value": "https://www.sor-aurdal.kommune.no/tjenester/familie-helse-og-omsorg/helsetjenester/hjelp-til-a-bo-hjemme/tt-transporttjenesten-for-forflytningshemmede/",
-					"origin": "unitPage",
-					"sourceUrl": "https://www.sor-aurdal.kommune.no/tjenester/familie-helse-og-omsorg/helsetjenester/hjelp-til-a-bo-hjemme/tt-transporttjenesten-for-forflytningshemmede/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"[navn] for forflytningshemmede"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:54:18Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "the source page itself"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				}
-			},
-			"inclusion": {
-				"status": "review",
-				"reason": "no register unit matches the page",
-				"suggestedCategories": [],
-				"providerType": "offentlig"
-			}
-		},
-		{
-			"unitId": "url:sor-aurdal.kommune.no/toppmeny-header/om-kommunen/samfunnssikkerhet-og-beredskap/psykososialt-kriseteam",
-			"sources": [
-				{
-					"kind": "page",
-					"ref": "https://www.sor-aurdal.kommune.no/toppmeny-header/om-kommunen/samfunnssikkerhet-og-beredskap/psykososialt-kriseteam/"
-				}
-			],
-			"fields": {
-				"name": {
-					"status": "accepted",
-					"value": "Psykososialt kriseteam for Sør-Aurdal kommune",
-					"origin": "unitPage",
-					"sourceUrl": "https://www.sor-aurdal.kommune.no/toppmeny-header/om-kommunen/samfunnssikkerhet-og-beredskap/psykososialt-kriseteam/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"Psykososialt kriseteam for Sør-Aurdal kommune"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:58:33Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"phone": {
-					"status": "accepted",
-					"value": "61 34 85 00",
-					"role": "Sentralbord",
-					"origin": "register",
-					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/961381819",
-					"evidence": {
-						"kind": "register",
-						"register": "brreg",
-						"recordId": "961381819"
-					},
-					"fetchedAt": "2026-11-18T13:58:33Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true,
-							"reason": "register brreg (nlod)"
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "register brreg"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
-				"email": {
-					"status": "dropped",
-					"sourceUrl": "https://www.sor-aurdal.kommune.no/toppmeny-header/om-kommunen/samfunnssikkerhet-og-beredskap/psykososialt-kriseteam/",
-					"fetchedAt": "2026-11-18T13:58:33Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": false,
-							"onFail": "review",
-							"reason": "2 other source(s) disagree"
-						},
-						{
-							"gate": "safety",
-							"pass": false,
-							"onFail": "drop",
-							"reason": "the email may be a person's own"
-						}
-					],
-					"reason": "safety: the email may be a person's own"
-				},
-				"website": {
-					"status": "accepted",
-					"value": "https://www.sor-aurdal.kommune.no/toppmeny-header/om-kommunen/samfunnssikkerhet-og-beredskap/psykososialt-kriseteam/",
-					"origin": "unitPage",
-					"sourceUrl": "https://www.sor-aurdal.kommune.no/toppmeny-header/om-kommunen/samfunnssikkerhet-og-beredskap/psykososialt-kriseteam/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"Psykososialt kriseteam for Sør-Aurdal kommune"
-						]
-					},
-					"fetchedAt": "2026-11-18T13:58:33Z",
-					"verifiedAt": "2026-12-01T10:40:52Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true,
-							"reason": "the source page itself"
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				}
-			},
-			"inclusion": {
-				"status": "review",
-				"reason": "no register unit matches the page",
-				"suggestedCategories": [],
-				"providerType": "offentlig"
 			}
 		}
 	]
