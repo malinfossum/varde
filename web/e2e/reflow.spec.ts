@@ -45,6 +45,11 @@ for (const path of ["/", "/en/", "/om", "/en/om", "/resources/1", "/en/resources
 				els.filter((el) => el.scrollWidth > el.clientWidth).map((el) => el.textContent)
 			)
 		expect(spilled).toEqual([])
+		// The robots.txt block wraps instead of scrolling (spec: Om Varde sources, Layout).
+		if (path.endsWith("/om")) {
+			const pre = page.locator("main pre")
+			expect(await pre.evaluate((el) => el.scrollWidth <= el.clientWidth)).toBe(true)
+		}
 	})
 }
 
