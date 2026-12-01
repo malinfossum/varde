@@ -6,7 +6,1906 @@
 		"national": "sha256:8328a4ca56a8a533da225bc68924404f2dc116bd04c23c4e03b1e78b980f042b",
 		"curated": "sha256:f3e914131c3159c6e456fd8fab74f1ac11aa141e0edbd7efc0f9b8ea4df6a6a2",
 		"nklm": "2026-01-01",
-		"rules": 28
+		"rules": 29
 	},
-	"units": []
+	"units": [
+		{
+			"unitId": "url:folldal.kommune.no/tjenester/helse-omsorg-og-sosiale-tjenester/helsetjenester-lege-psykiatri-m-m/ergoterapitjenesten",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.folldal.kommune.no/tjenester/helse-omsorg-og-sosiale-tjenester/helsetjenester-lege-psykiatri-m-m/ergoterapitjenesten/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Ergoterapitjenesten",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.folldal.kommune.no/tjenester/helse-omsorg-og-sosiale-tjenester/helsetjenester-lege-psykiatri-m-m/ergoterapitjenesten/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Ergoterapitjenesten"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:41:12Z",
+					"verifiedAt": "2026-12-01T10:40:52Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "accepted",
+					"value": "62 49 10 00",
+					"role": "Sentralbord",
+					"origin": "register",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/939885684",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "939885684"
+					},
+					"fetchedAt": "2026-11-18T13:41:12Z",
+					"verifiedAt": "2026-12-01T10:40:52Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"email": {
+					"status": "dropped",
+					"sourceUrl": "https://www.folldal.kommune.no/tjenester/helse-omsorg-og-sosiale-tjenester/helsetjenester-lege-psykiatri-m-m/ergoterapitjenesten/",
+					"fetchedAt": "2026-11-18T13:41:12Z",
+					"verifiedAt": "2026-12-01T10:40:52Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "drop",
+							"reason": "the email may be a person's own"
+						}
+					],
+					"reason": "safety: the email may be a person's own"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.folldal.kommune.no/tjenester/helse-omsorg-og-sosiale-tjenester/helsetjenester-lege-psykiatri-m-m/ergoterapitjenesten/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.folldal.kommune.no/tjenester/helse-omsorg-og-sosiale-tjenester/helsetjenester-lege-psykiatri-m-m/ergoterapitjenesten/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Ergoterapitjenesten"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:41:12Z",
+					"verifiedAt": "2026-12-01T10:40:52Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "url:folldal.kommune.no/tjenester/helse-omsorg-og-sosiale-tjenester/helsetjenester-lege-psykiatri-m-m/fysioterapitjenesten/fysioterapitjenesten",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.folldal.kommune.no/tjenester/helse-omsorg-og-sosiale-tjenester/helsetjenester-lege-psykiatri-m-m/fysioterapitjenesten/fysioterapitjenesten/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Fysioterapitjenesten",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.folldal.kommune.no/tjenester/helse-omsorg-og-sosiale-tjenester/helsetjenester-lege-psykiatri-m-m/fysioterapitjenesten/fysioterapitjenesten/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Fysioterapitjenesten"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:41:23Z",
+					"verifiedAt": "2026-12-01T10:40:52Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "accepted",
+					"value": "62 49 10 00",
+					"role": "Sentralbord",
+					"origin": "register",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/939885684",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "939885684"
+					},
+					"fetchedAt": "2026-11-18T13:41:23Z",
+					"verifiedAt": "2026-12-01T10:40:52Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"email": {
+					"status": "dropped",
+					"sourceUrl": "https://www.folldal.kommune.no/tjenester/helse-omsorg-og-sosiale-tjenester/helsetjenester-lege-psykiatri-m-m/fysioterapitjenesten/fysioterapitjenesten/",
+					"fetchedAt": "2026-11-18T13:41:23Z",
+					"verifiedAt": "2026-12-01T10:40:52Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": false,
+							"onFail": "review",
+							"reason": "2 other source(s) disagree"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "drop",
+							"reason": "the email may be a person's own"
+						}
+					],
+					"reason": "safety: the email may be a person's own"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.folldal.kommune.no/tjenester/helse-omsorg-og-sosiale-tjenester/helsetjenester-lege-psykiatri-m-m/fysioterapitjenesten/fysioterapitjenesten/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.folldal.kommune.no/tjenester/helse-omsorg-og-sosiale-tjenester/helsetjenester-lege-psykiatri-m-m/fysioterapitjenesten/fysioterapitjenesten/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Fysioterapitjenesten"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:41:23Z",
+					"verifiedAt": "2026-12-01T10:40:52Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"lowThreshold": {
+					"status": "accepted",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://www.folldal.kommune.no/tjenester/helse-omsorg-og-sosiale-tjenester/helsetjenester-lege-psykiatri-m-m/fysioterapitjenesten/fysioterapitjenesten/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] fysioterapeutene forholder seg til takstplakat i forhold til egenandeler fra pasienten, og opptjening av frikort 1 via [navn].",
+							"[navn] kan ta direkte kontakt med fysioterapeut uten henvisning fra lege."
+						]
+					},
+					"fetchedAt": "2026-11-18T13:41:23Z",
+					"verifiedAt": "2026-12-01T10:40:52Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true,
+							"reason": "the service itself costs money"
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "url:folldal.kommune.no/tjenester/helse-omsorg-og-sosiale-tjenester/helsetjenester-lege-psykiatri-m-m/legevakt",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.folldal.kommune.no/tjenester/helse-omsorg-og-sosiale-tjenester/helsetjenester-lege-psykiatri-m-m/legevakt/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Legevakt",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.folldal.kommune.no/tjenester/helse-omsorg-og-sosiale-tjenester/helsetjenester-lege-psykiatri-m-m/legevakt/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Legevakt"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:42:11Z",
+					"verifiedAt": "2026-12-01T10:40:52Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.folldal.kommune.no/tjenester/helse-omsorg-og-sosiale-tjenester/helsetjenester-lege-psykiatri-m-m/legevakt/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.folldal.kommune.no/tjenester/helse-omsorg-og-sosiale-tjenester/helsetjenester-lege-psykiatri-m-m/legevakt/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Legevakt"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:42:11Z",
+					"verifiedAt": "2026-12-01T10:40:52Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"lowThreshold": {
+					"status": "accepted",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://www.folldal.kommune.no/tjenester/helse-omsorg-og-sosiale-tjenester/helsetjenester-lege-psykiatri-m-m/legevakt/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] trenger ikke henvisning for å få behandling ved legevakten.",
+							"[navn] betaler egenandel for behandling ved legevakten, med mindre [navn] har frikort.",
+							"[navn] betaler egenandelen og ev."
+						]
+					},
+					"fetchedAt": "2026-11-18T13:42:11Z",
+					"verifiedAt": "2026-12-01T10:40:52Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true,
+							"reason": "the service itself costs money"
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [
+					"nodtjenester"
+				],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "url:folldal.kommune.no/tjenester/helse-omsorg-og-sosiale-tjenester/helsetjenester-lege-psykiatri-m-m/tannhelsetjenesten",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.folldal.kommune.no/tjenester/helse-omsorg-og-sosiale-tjenester/helsetjenester-lege-psykiatri-m-m/tannhelsetjenesten/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Tannhelsetjenesten",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.folldal.kommune.no/tjenester/helse-omsorg-og-sosiale-tjenester/helsetjenester-lege-psykiatri-m-m/tannhelsetjenesten/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Tannhelsetjenesten"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:42:22Z",
+					"verifiedAt": "2026-12-01T10:40:52Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "accepted",
+					"value": "62 49 10 00",
+					"role": "Sentralbord",
+					"origin": "register",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/939885684",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "939885684"
+					},
+					"fetchedAt": "2026-11-18T13:42:22Z",
+					"verifiedAt": "2026-12-01T10:40:52Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"email": {
+					"status": "dropped",
+					"sourceUrl": "https://www.folldal.kommune.no/tjenester/helse-omsorg-og-sosiale-tjenester/helsetjenester-lege-psykiatri-m-m/tannhelsetjenesten/",
+					"fetchedAt": "2026-11-18T13:42:22Z",
+					"verifiedAt": "2026-12-01T10:40:52Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "drop",
+							"reason": "the email may be a person's own"
+						}
+					],
+					"reason": "safety: the email may be a person's own"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.folldal.kommune.no/tjenester/helse-omsorg-og-sosiale-tjenester/helsetjenester-lege-psykiatri-m-m/tannhelsetjenesten/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.folldal.kommune.no/tjenester/helse-omsorg-og-sosiale-tjenester/helsetjenester-lege-psykiatri-m-m/tannhelsetjenesten/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Tannhelsetjenesten"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:42:22Z",
+					"verifiedAt": "2026-12-01T10:40:52Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "url:folldal.kommune.no/tjenester/helse-omsorg-og-sosiale-tjenester/hjemmebaserte-tjenester/hukommelsesteam",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.folldal.kommune.no/tjenester/helse-omsorg-og-sosiale-tjenester/hjemmebaserte-tjenester/hukommelsesteam/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Hukommelsesteam",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.folldal.kommune.no/tjenester/helse-omsorg-og-sosiale-tjenester/hjemmebaserte-tjenester/hukommelsesteam/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Hukommelsesteam"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:42:38Z",
+					"verifiedAt": "2026-12-01T10:40:52Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "accepted",
+					"value": "62 49 10 00",
+					"role": "Sentralbord",
+					"origin": "register",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/939885684",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "939885684"
+					},
+					"fetchedAt": "2026-11-18T13:42:38Z",
+					"verifiedAt": "2026-12-01T10:40:52Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"email": {
+					"status": "dropped",
+					"sourceUrl": "https://www.folldal.kommune.no/tjenester/helse-omsorg-og-sosiale-tjenester/hjemmebaserte-tjenester/hukommelsesteam/",
+					"fetchedAt": "2026-11-18T13:42:38Z",
+					"verifiedAt": "2026-12-01T10:40:52Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "drop",
+							"reason": "the email may be a person's own"
+						}
+					],
+					"reason": "safety: the email may be a person's own"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.folldal.kommune.no/tjenester/helse-omsorg-og-sosiale-tjenester/hjemmebaserte-tjenester/hukommelsesteam/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.folldal.kommune.no/tjenester/helse-omsorg-og-sosiale-tjenester/hjemmebaserte-tjenester/hukommelsesteam/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Hukommelsesteam"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:42:38Z",
+					"verifiedAt": "2026-12-01T10:40:52Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "url:folldal.kommune.no/tjenester/helse-omsorg-og-sosiale-tjenester/hjemmebaserte-tjenester/kreftkoordinator",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.folldal.kommune.no/tjenester/helse-omsorg-og-sosiale-tjenester/hjemmebaserte-tjenester/kreftkoordinator/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Kreftkoordinator",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.folldal.kommune.no/tjenester/helse-omsorg-og-sosiale-tjenester/hjemmebaserte-tjenester/kreftkoordinator/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Kreftkoordinator"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:42:49Z",
+					"verifiedAt": "2026-12-01T10:40:52Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "accepted",
+					"value": "62 49 10 00",
+					"role": "Sentralbord",
+					"origin": "register",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/939885684",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "939885684"
+					},
+					"fetchedAt": "2026-11-18T13:42:49Z",
+					"verifiedAt": "2026-12-01T10:40:52Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"email": {
+					"status": "dropped",
+					"sourceUrl": "https://www.folldal.kommune.no/tjenester/helse-omsorg-og-sosiale-tjenester/hjemmebaserte-tjenester/kreftkoordinator/",
+					"fetchedAt": "2026-11-18T13:42:49Z",
+					"verifiedAt": "2026-12-01T10:40:52Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "drop",
+							"reason": "the email may be a person's own"
+						}
+					],
+					"reason": "safety: the email may be a person's own"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.folldal.kommune.no/tjenester/helse-omsorg-og-sosiale-tjenester/hjemmebaserte-tjenester/kreftkoordinator/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.folldal.kommune.no/tjenester/helse-omsorg-og-sosiale-tjenester/hjemmebaserte-tjenester/kreftkoordinator/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Kreftkoordinator"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:42:49Z",
+					"verifiedAt": "2026-12-01T10:40:52Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"lowThreshold": {
+					"status": "review",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://www.folldal.kommune.no/tjenester/helse-omsorg-og-sosiale-tjenester/hjemmebaserte-tjenester/kreftkoordinator/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] er organisert som et lavterskeltilbud med den hensikt at pasienter og pårørende lett kan ta kontakt."
+						]
+					},
+					"fetchedAt": "2026-11-18T13:42:49Z",
+					"verifiedAt": "2026-12-01T10:40:52Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "the referral quotes disagree or the negation is unclear"
+						}
+					],
+					"reason": "safety: the referral quotes disagree or the negation is unclear"
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "url:folldal.kommune.no/tjenester/helse-omsorg-og-sosiale-tjenester/krisesenter",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.folldal.kommune.no/tjenester/helse-omsorg-og-sosiale-tjenester/krisesenter/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Krisesenter",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.folldal.kommune.no/tjenester/helse-omsorg-og-sosiale-tjenester/krisesenter/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Krisesenter"
+						]
+					},
+					"fetchedAt": "2026-11-18T20:05:00Z",
+					"verifiedAt": "2026-12-01T10:40:52Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"email": {
+					"status": "accepted",
+					"value": "post@gudbrandsdal-krisesenter.no",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.folldal.kommune.no/tjenester/helse-omsorg-og-sosiale-tjenester/krisesenter/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"E-post: post@gudbrandsdal-krisesenter.no mailto:post@gudbrandsdal-krisesenter.no"
+						]
+					},
+					"fetchedAt": "2026-11-18T20:05:00Z",
+					"verifiedAt": "2026-12-01T10:40:52Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.folldal.kommune.no/tjenester/helse-omsorg-og-sosiale-tjenester/krisesenter/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.folldal.kommune.no/tjenester/helse-omsorg-og-sosiale-tjenester/krisesenter/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Krisesenter"
+						]
+					},
+					"fetchedAt": "2026-11-18T20:05:00Z",
+					"verifiedAt": "2026-12-01T10:40:52Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"lowThreshold": {
+					"status": "review",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://www.folldal.kommune.no/tjenester/helse-omsorg-og-sosiale-tjenester/krisesenter/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] krisesenter tilbyr gratis helårs og heldøgns, trygt og midlertidig botilbud, gratis dagtilbud, helårs og heldøgns tilbud der man kan få råd og veiledning per telefon og oppfølging i reetableringsfasen.",
+							"I tillegg tilbys gratis juridisk bistand hos advokat (gratis førstehjelp) til personer som har vært utsatt for vold i nære relasjoner."
+						]
+					},
+					"fetchedAt": "2026-11-18T20:05:00Z",
+					"verifiedAt": "2026-12-01T10:40:52Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "no quote on referral"
+						}
+					],
+					"reason": "safety: no quote on referral"
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [
+					"vold-og-overgrep",
+					"nodtjenester"
+				],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "url:folldal.kommune.no/tjenester/helse-omsorg-og-sosiale-tjenester/pasientrettigheter",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.folldal.kommune.no/tjenester/helse-omsorg-og-sosiale-tjenester/pasientrettigheter/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Pasientrettigheter",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.folldal.kommune.no/tjenester/helse-omsorg-og-sosiale-tjenester/pasientrettigheter/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Pasientrettigheter"
+						]
+					},
+					"fetchedAt": "2026-11-18T20:05:27Z",
+					"verifiedAt": "2026-12-01T10:40:52Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "accepted",
+					"value": "62 49 10 00",
+					"role": "Sentralbord",
+					"origin": "register",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/939885684",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "939885684"
+					},
+					"fetchedAt": "2026-11-18T20:05:27Z",
+					"verifiedAt": "2026-12-01T10:40:52Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"email": {
+					"status": "dropped",
+					"sourceUrl": "https://www.folldal.kommune.no/tjenester/helse-omsorg-og-sosiale-tjenester/pasientrettigheter/",
+					"fetchedAt": "2026-11-18T20:05:27Z",
+					"verifiedAt": "2026-12-01T10:40:52Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "drop",
+							"reason": "the email may be a person's own"
+						}
+					],
+					"reason": "safety: the email may be a person's own"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.folldal.kommune.no/tjenester/helse-omsorg-og-sosiale-tjenester/pasientrettigheter/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.folldal.kommune.no/tjenester/helse-omsorg-og-sosiale-tjenester/pasientrettigheter/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Pasientrettigheter"
+						]
+					},
+					"fetchedAt": "2026-11-18T20:05:27Z",
+					"verifiedAt": "2026-12-01T10:40:52Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "url:folldal.kommune.no/tjenester/selvbetjening-og-skjema/skjemaer",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.folldal.kommune.no/tjenester/selvbetjening-og-skjema/skjemaer/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Skjema",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.folldal.kommune.no/tjenester/selvbetjening-og-skjema/skjemaer/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Skjema"
+						]
+					},
+					"fetchedAt": "2026-11-18T20:05:43Z",
+					"verifiedAt": "2026-12-01T10:40:52Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "accepted",
+					"value": "62 49 10 00",
+					"role": "Sentralbord",
+					"origin": "register",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/939885684",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "939885684"
+					},
+					"fetchedAt": "2026-11-18T20:05:43Z",
+					"verifiedAt": "2026-12-01T10:40:52Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"email": {
+					"status": "accepted",
+					"value": "postmottak@folldal.kommune.no",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.folldal.kommune.no/tjenester/selvbetjening-og-skjema/skjemaer/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] kontakt med servicekontoret postmottak@folldal.kommune.no, om du har spørsmål til skjemaene."
+						]
+					},
+					"fetchedAt": "2026-11-18T20:05:43Z",
+					"verifiedAt": "2026-12-01T10:40:52Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.folldal.kommune.no/tjenester/selvbetjening-og-skjema/skjemaer/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.folldal.kommune.no/tjenester/selvbetjening-og-skjema/skjemaer/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Skjema"
+						]
+					},
+					"fetchedAt": "2026-11-18T20:05:43Z",
+					"verifiedAt": "2026-12-01T10:40:52Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"lowThreshold": {
+					"status": "accepted",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://www.folldal.kommune.no/tjenester/selvbetjening-og-skjema/skjemaer/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] team - henvisning ([navn], 106 kB) https://www.folldal.kommune.no/_f/p1/i96b49c0b-3b8e-45e9-9755-4b80fb611e7d/henv-til-[navn]-team_skjema.[navn]"
+						]
+					},
+					"fetchedAt": "2026-11-18T20:05:43Z",
+					"verifiedAt": "2026-12-01T10:40:52Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true,
+							"reason": "needs a vedtak or a referral"
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "url:folldal.kommune.no/tjenester/skole-barnehage-og-flyktningetjenesten/flyktningetjenesten",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.folldal.kommune.no/tjenester/skole-barnehage-og-flyktningetjenesten/flyktningetjenesten/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Flyktningetjenesten",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.folldal.kommune.no/tjenester/skole-barnehage-og-flyktningetjenesten/flyktningetjenesten/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Flyktningetjenesten"
+						]
+					},
+					"fetchedAt": "2026-11-18T20:06:42Z",
+					"verifiedAt": "2026-12-01T10:40:52Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "accepted",
+					"value": "62 49 10 00",
+					"role": "Sentralbord",
+					"origin": "register",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/939885684",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "939885684"
+					},
+					"fetchedAt": "2026-11-18T20:06:42Z",
+					"verifiedAt": "2026-12-01T10:40:52Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"email": {
+					"status": "dropped",
+					"sourceUrl": "https://www.folldal.kommune.no/tjenester/skole-barnehage-og-flyktningetjenesten/flyktningetjenesten/",
+					"fetchedAt": "2026-11-18T20:06:42Z",
+					"verifiedAt": "2026-12-01T10:40:52Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "drop",
+							"reason": "the email may be a person's own"
+						}
+					],
+					"reason": "safety: the email may be a person's own"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.folldal.kommune.no/tjenester/skole-barnehage-og-flyktningetjenesten/flyktningetjenesten/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.folldal.kommune.no/tjenester/skole-barnehage-og-flyktningetjenesten/flyktningetjenesten/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Flyktningetjenesten"
+						]
+					},
+					"fetchedAt": "2026-11-18T20:06:42Z",
+					"verifiedAt": "2026-12-01T10:40:52Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "url:folldal.kommune.no/tjenester/skole-barnehage-og-flyktningetjenesten/folldal-skole/adresse-og-kontaktinfo",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.folldal.kommune.no/tjenester/skole-barnehage-og-flyktningetjenesten/folldal-skole/adresse-og-kontaktinfo/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Adresse og kontaktinfo",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.folldal.kommune.no/tjenester/skole-barnehage-og-flyktningetjenesten/folldal-skole/adresse-og-kontaktinfo/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Adresse og kontaktinfo"
+						]
+					},
+					"fetchedAt": "2026-11-18T20:06:58Z",
+					"verifiedAt": "2026-12-01T10:40:52Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "accepted",
+					"value": "62 49 10 00",
+					"role": "Sentralbord",
+					"origin": "register",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/939885684",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "939885684"
+					},
+					"fetchedAt": "2026-11-18T20:06:58Z",
+					"verifiedAt": "2026-12-01T10:40:52Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"email": {
+					"status": "dropped",
+					"sourceUrl": "https://www.folldal.kommune.no/tjenester/skole-barnehage-og-flyktningetjenesten/folldal-skole/adresse-og-kontaktinfo/",
+					"fetchedAt": "2026-11-18T20:06:58Z",
+					"verifiedAt": "2026-12-01T10:40:52Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": false,
+							"onFail": "review",
+							"reason": "2 other source(s) disagree"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "drop",
+							"reason": "the email may be a person's own"
+						}
+					],
+					"reason": "safety: the email may be a person's own"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.folldal.kommune.no/tjenester/skole-barnehage-og-flyktningetjenesten/folldal-skole/adresse-og-kontaktinfo/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.folldal.kommune.no/tjenester/skole-barnehage-og-flyktningetjenesten/folldal-skole/adresse-og-kontaktinfo/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Adresse og kontaktinfo"
+						]
+					},
+					"fetchedAt": "2026-11-18T20:06:58Z",
+					"verifiedAt": "2026-12-01T10:40:52Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [],
+				"providerType": "offentlig"
+			}
+		}
+	]
 }

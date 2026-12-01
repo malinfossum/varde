@@ -6,7 +6,7 @@
 		"national": "sha256:8328a4ca56a8a533da225bc68924404f2dc116bd04c23c4e03b1e78b980f042b",
 		"curated": "sha256:dc8b0566d060ed98054c93ff73723ad1e5db2beab787fd6caa14374f506a0af4",
 		"nklm": "2026-01-01",
-		"rules": 28
+		"rules": 29
 	},
 	"units": [
 		{
@@ -34,7 +34,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:21:55Z",
-					"verifiedAt": "2026-12-01T08:09:47Z",
+					"verifiedAt": "2026-12-01T10:40:52Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -71,7 +71,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:21:55Z",
-					"verifiedAt": "2026-12-01T08:09:47Z",
+					"verifiedAt": "2026-12-01T10:40:52Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -122,7 +122,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.vs-hytteforening.no/",
 					"fetchedAt": "2026-11-18T13:50:16Z",
-					"verifiedAt": "2026-12-01T08:09:47Z",
+					"verifiedAt": "2026-12-01T10:40:52Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -162,7 +162,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:50:16Z",
-					"verifiedAt": "2026-12-01T08:09:47Z",
+					"verifiedAt": "2026-12-01T10:40:52Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -221,7 +221,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:49:59Z",
-					"verifiedAt": "2026-12-01T08:09:47Z",
+					"verifiedAt": "2026-12-01T10:40:52Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -260,7 +260,7 @@
 						"recordId": "913514866"
 					},
 					"fetchedAt": "2026-11-18T13:49:59Z",
-					"verifiedAt": "2026-12-01T08:09:47Z",
+					"verifiedAt": "2026-12-01T10:40:52Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -294,7 +294,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.syndinposten.no/",
 					"fetchedAt": "2026-11-18T13:49:59Z",
-					"verifiedAt": "2026-12-01T08:09:47Z",
+					"verifiedAt": "2026-12-01T10:40:52Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -334,7 +334,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:49:59Z",
-					"verifiedAt": "2026-12-01T08:09:47Z",
+					"verifiedAt": "2026-12-01T10:40:52Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -393,7 +393,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:07:08Z",
-					"verifiedAt": "2026-12-01T08:09:47Z",
+					"verifiedAt": "2026-12-01T10:40:52Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -425,6 +425,680 @@
 				"reason": "no known category",
 				"suggestedCategories": [],
 				"providerType": "frivillig"
+			}
+		},
+		{
+			"unitId": "url:sykehuset-innlandet.no/avdelinger/bup-innlandet",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.sykehuset-innlandet.no/avdelinger/bup-innlandet/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "BUP Innlandet",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.sykehuset-innlandet.no/avdelinger/bup-innlandet/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"BUP Innlandet"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:54:19Z",
+					"verifiedAt": "2026-12-01T10:40:52Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"email": {
+					"status": "accepted",
+					"value": "postmottak@sykehuset-innlandet.no",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.sykehuset-innlandet.no/avdelinger/bup-innlandet/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"postmottak@sykehuset-innlandet.no"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:54:19Z",
+					"verifiedAt": "2026-12-01T10:40:52Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.sykehuset-innlandet.no/avdelinger/bup-innlandet/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.sykehuset-innlandet.no/avdelinger/bup-innlandet/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"BUP Innlandet"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:54:19Z",
+					"verifiedAt": "2026-12-01T10:40:52Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"lowThreshold": {
+					"status": "accepted",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://www.sykehuset-innlandet.no/avdelinger/bup-innlandet/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] til [navn] må komme fra fastlege, annen lege, psykolog eller barneverntjenesten."
+						]
+					},
+					"fetchedAt": "2026-11-18T13:54:19Z",
+					"verifiedAt": "2026-12-01T10:40:52Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true,
+							"reason": "needs a vedtak or a referral"
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": []
+			}
+		},
+		{
+			"unitId": "url:vestre-slidre.kommune.no/tenester/familie-helse-og-omsorg/barneverntenesta",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.vestre-slidre.kommune.no/tenester/familie-helse-og-omsorg/barneverntenesta/"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.vestre-slidre.kommune.no/tenester/familie-helse-og-omsorg/barneverntenesta/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "review",
+					"value": "Barneverntenesta i Vang og Vestre Slidre kommune",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.vestre-slidre.kommune.no/tenester/familie-helse-og-omsorg/barneverntenesta/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Barneverntenesta i Vang og Vestre Slidre kommune"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:50:09Z",
+					"verifiedAt": "2026-12-01T10:40:52Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "the page is shared by 2 units"
+				},
+				"phone": {
+					"status": "accepted",
+					"value": "61 34 50 00",
+					"role": "Sentralbord",
+					"origin": "register",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/961382157",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "961382157"
+					},
+					"fetchedAt": "2026-11-18T13:50:09Z",
+					"verifiedAt": "2026-12-01T10:40:52Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"email": {
+					"status": "dropped",
+					"sourceUrl": "https://www.vestre-slidre.kommune.no/tenester/familie-helse-og-omsorg/barneverntenesta/",
+					"fetchedAt": "2026-11-18T13:50:09Z",
+					"verifiedAt": "2026-12-01T10:40:52Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "drop",
+							"reason": "the email may be a person's own"
+						}
+					],
+					"reason": "safety: the email may be a person's own"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.vestre-slidre.kommune.no/tenester/familie-helse-og-omsorg/barneverntenesta/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.vestre-slidre.kommune.no/tenester/familie-helse-og-omsorg/barneverntenesta/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Barneverntenesta i Vang og Vestre Slidre kommune"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:50:09Z",
+					"verifiedAt": "2026-12-01T10:40:52Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"lowThreshold": {
+					"status": "accepted",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://www.vestre-slidre.kommune.no/tenester/familie-helse-og-omsorg/barneverntenesta/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn]",
+							"[navn] vert fatta eit [navn] der [navn] går fram kva tenesta/hjelpetiltaket omfattar.",
+							"[navn] kan påklagast med klagefrist på 3 veker.",
+							"[navn] sendast til barneverntenesta som vurderer [navn] [navn] skal endrast.",
+							"[navn] [navn] ikkje blir endra vert [navn] sendt til [navn] for klagebehandling."
+						]
+					},
+					"fetchedAt": "2026-11-18T13:50:09Z",
+					"verifiedAt": "2026-12-01T10:40:52Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true,
+							"reason": "needs a vedtak or a referral"
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [
+					"familie-og-barn"
+				],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "url:vestre-slidre.kommune.no/tenester/familie-helse-og-omsorg/barneverntenesta/nar-bor-ein-kontakte-barnevernet",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.vestre-slidre.kommune.no/tenester/familie-helse-og-omsorg/barneverntenesta/nar-bor-ein-kontakte-barnevernet/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Kva tid bør ein kontakte barnevernet?",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.vestre-slidre.kommune.no/tenester/familie-helse-og-omsorg/barneverntenesta/nar-bor-ein-kontakte-barnevernet/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Kva tid bør ein kontakte barnevernet?"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:50:20Z",
+					"verifiedAt": "2026-12-01T10:40:52Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "accepted",
+					"value": "61 34 50 00",
+					"role": "Sentralbord",
+					"origin": "register",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/961382157",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "961382157"
+					},
+					"fetchedAt": "2026-11-18T13:50:20Z",
+					"verifiedAt": "2026-12-01T10:40:52Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.vestre-slidre.kommune.no/tenester/familie-helse-og-omsorg/barneverntenesta/nar-bor-ein-kontakte-barnevernet/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.vestre-slidre.kommune.no/tenester/familie-helse-og-omsorg/barneverntenesta/nar-bor-ein-kontakte-barnevernet/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] tid bør ein kontakte barnevernet?"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:50:20Z",
+					"verifiedAt": "2026-12-01T10:40:52Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [
+					"familie-og-barn"
+				],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "url:vestre-slidre.kommune.no/tenester/familie-helse-og-omsorg/fysioterapi-ergoterapi-og-kvardagsrehabilitering/frisklivssentralen",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.vestre-slidre.kommune.no/tenester/familie-helse-og-omsorg/fysioterapi-ergoterapi-og-kvardagsrehabilitering/frisklivssentralen/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Frisklivssentralen",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.vestre-slidre.kommune.no/tenester/familie-helse-og-omsorg/fysioterapi-ergoterapi-og-kvardagsrehabilitering/frisklivssentralen/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Frisklivssentralen"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:51:01Z",
+					"verifiedAt": "2026-12-01T10:40:52Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "accepted",
+					"value": "61 34 50 00",
+					"role": "Sentralbord",
+					"origin": "register",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/961382157",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "961382157"
+					},
+					"fetchedAt": "2026-11-18T13:51:01Z",
+					"verifiedAt": "2026-12-01T10:40:52Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"email": {
+					"status": "dropped",
+					"sourceUrl": "https://www.vestre-slidre.kommune.no/tenester/familie-helse-og-omsorg/fysioterapi-ergoterapi-og-kvardagsrehabilitering/frisklivssentralen/",
+					"fetchedAt": "2026-11-18T13:51:01Z",
+					"verifiedAt": "2026-12-01T10:40:52Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "drop",
+							"reason": "the email may be a person's own"
+						}
+					],
+					"reason": "safety: the email may be a person's own"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.vestre-slidre.kommune.no/tenester/familie-helse-og-omsorg/fysioterapi-ergoterapi-og-kvardagsrehabilitering/frisklivssentralen/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.vestre-slidre.kommune.no/tenester/familie-helse-og-omsorg/fysioterapi-ergoterapi-og-kvardagsrehabilitering/frisklivssentralen/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Frisklivssentralen"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:51:01Z",
+					"verifiedAt": "2026-12-01T10:40:52Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [],
+				"providerType": "offentlig"
 			}
 		}
 	]

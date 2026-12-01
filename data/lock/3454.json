@@ -6,7 +6,7 @@
 		"national": "sha256:8328a4ca56a8a533da225bc68924404f2dc116bd04c23c4e03b1e78b980f042b",
 		"curated": "sha256:304c0034683685c7304abeb2df4650aaa68830b6102a57aff4757afbe96a2390",
 		"nklm": "2026-01-01",
-		"rules": 28
+		"rules": 29
 	},
 	"units": [
 		{
@@ -33,7 +33,7 @@
 						"recordId": "893595902"
 					},
 					"fetchedAt": "2026-11-18T13:09:56Z",
-					"verifiedAt": "2026-12-01T08:09:47Z",
+					"verifiedAt": "2026-12-01T10:40:52Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -75,7 +75,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:09:56Z",
-					"verifiedAt": "2026-12-01T08:09:47Z",
+					"verifiedAt": "2026-12-01T10:40:52Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -134,7 +134,7 @@
 						"recordId": "989587218"
 					},
 					"fetchedAt": "2026-11-18T13:50:47Z",
-					"verifiedAt": "2026-12-01T08:09:47Z",
+					"verifiedAt": "2026-12-01T10:40:52Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -173,7 +173,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:50:47Z",
-					"verifiedAt": "2026-12-01T08:09:47Z",
+					"verifiedAt": "2026-12-01T10:40:52Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -231,7 +231,7 @@
 						"recordId": "995267993"
 					},
 					"fetchedAt": "2026-11-18T13:51:17Z",
-					"verifiedAt": "2026-12-01T08:09:47Z",
+					"verifiedAt": "2026-12-01T10:40:52Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -273,7 +273,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:51:17Z",
-					"verifiedAt": "2026-12-01T08:09:47Z",
+					"verifiedAt": "2026-12-01T10:40:52Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -305,6 +305,170 @@
 				"reason": "no known category",
 				"suggestedCategories": [],
 				"providerType": "frivillig"
+			}
+		},
+		{
+			"unitId": "url:vang.kommune.no/tenester/helse-og-omsorg/kobo-kommunal-bolig",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.vang.kommune.no/tenester/helse-og-omsorg/kobo-kommunal-bolig/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "KOBO - kommunal bolig",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.vang.kommune.no/tenester/helse-og-omsorg/kobo-kommunal-bolig/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"KOBO - kommunal bolig"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:51:08Z",
+					"verifiedAt": "2026-12-01T10:40:52Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "accepted",
+					"value": "61 36 94 00",
+					"role": "Sentralbord",
+					"origin": "register",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/961382246",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "961382246"
+					},
+					"fetchedAt": "2026-11-18T13:51:08Z",
+					"verifiedAt": "2026-12-01T10:40:52Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"email": {
+					"status": "dropped",
+					"sourceUrl": "https://www.vang.kommune.no/tenester/helse-og-omsorg/kobo-kommunal-bolig/",
+					"fetchedAt": "2026-11-18T13:51:08Z",
+					"verifiedAt": "2026-12-01T10:40:52Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": false,
+							"onFail": "review",
+							"reason": "1 other source(s) disagree"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "drop",
+							"reason": "the email may be a person's own"
+						}
+					],
+					"reason": "safety: the email may be a person's own"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.vang.kommune.no/tenester/helse-og-omsorg/kobo-kommunal-bolig/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.vang.kommune.no/tenester/helse-og-omsorg/kobo-kommunal-bolig/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"KOBO - kommunal bolig"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:51:08Z",
+					"verifiedAt": "2026-12-01T10:40:52Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [],
+				"providerType": "offentlig"
 			}
 		}
 	]

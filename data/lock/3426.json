@@ -6,7 +6,7 @@
 		"national": "sha256:8328a4ca56a8a533da225bc68924404f2dc116bd04c23c4e03b1e78b980f042b",
 		"curated": "sha256:3d33cb9c882375745629132b6f0a12c33ca53b9543c896c15523f043383af215",
 		"nklm": "2026-01-01",
-		"rules": 28
+		"rules": 29
 	},
 	"units": [
 		{
@@ -34,7 +34,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:24:05Z",
-					"verifiedAt": "2026-12-01T08:09:47Z",
+					"verifiedAt": "2026-12-01T10:40:52Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -73,7 +73,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:24:05Z",
-					"verifiedAt": "2026-12-01T08:09:47Z",
+					"verifiedAt": "2026-12-01T10:40:52Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -134,7 +134,7 @@
 						"recordId": "915477135"
 					},
 					"fetchedAt": "2026-11-18T13:38:29Z",
-					"verifiedAt": "2026-12-01T08:09:47Z",
+					"verifiedAt": "2026-12-01T10:40:52Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -173,7 +173,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:38:29Z",
-					"verifiedAt": "2026-12-01T08:09:47Z",
+					"verifiedAt": "2026-12-01T10:40:52Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -232,7 +232,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:11:59Z",
-					"verifiedAt": "2026-12-01T08:09:47Z",
+					"verifiedAt": "2026-12-01T10:40:52Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -264,6 +264,1990 @@
 				"reason": "no known category",
 				"suggestedCategories": [],
 				"providerType": "frivillig"
+			}
+		},
+		{
+			"unitId": "url:tolga.kommune.no/tjenester/helse-omsorg-sosiale-tjenester-og-barnevern/forvaltningskontoret-for-helse-og-omsorgstjenester",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.tolga.kommune.no/tjenester/helse-omsorg-sosiale-tjenester-og-barnevern/forvaltningskontoret-for-helse-og-omsorgstjenester/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Forvaltningskontoret for helse-og omsorgstjenester",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.tolga.kommune.no/tjenester/helse-omsorg-sosiale-tjenester-og-barnevern/forvaltningskontoret-for-helse-og-omsorgstjenester/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Forvaltningskontoret for helse-og omsorgstjenester"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:38:32Z",
+					"verifiedAt": "2026-12-01T10:40:52Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "review",
+					"value": "40 40 18 50",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.tolga.kommune.no/tjenester/helse-omsorg-sosiale-tjenester-og-barnevern/forvaltningskontoret-for-helse-og-omsorgstjenester/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"40 40 18 50"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:38:32Z",
+					"verifiedAt": "2026-12-01T10:40:52Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "a mobile on the unit page needs its role label"
+						}
+					],
+					"reason": "safety: a mobile on the unit page needs its role label"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.tolga.kommune.no/tjenester/helse-omsorg-sosiale-tjenester-og-barnevern/forvaltningskontoret-for-helse-og-omsorgstjenester/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.tolga.kommune.no/tjenester/helse-omsorg-sosiale-tjenester-og-barnevern/forvaltningskontoret-for-helse-og-omsorgstjenester/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Forvaltningskontoret for helse-og omsorgstjenester"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:38:32Z",
+					"verifiedAt": "2026-12-01T10:40:52Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"lowThreshold": {
+					"status": "accepted",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://www.tolga.kommune.no/tjenester/helse-omsorg-sosiale-tjenester-og-barnevern/forvaltningskontoret-for-helse-og-omsorgstjenester/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] at søknad er mottatt, skal du innen 3 uker ha fått [navn] på tjenester.",
+							"[navn] vil bli fattet på bakgrunn av den faglige vurderingen og avgjørelsen i tiltaksteam."
+						]
+					},
+					"fetchedAt": "2026-11-18T13:38:32Z",
+					"verifiedAt": "2026-12-01T10:40:52Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true,
+							"reason": "needs a vedtak or a referral"
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "url:tolga.kommune.no/tjenester/helse-omsorg-sosiale-tjenester-og-barnevern/helse/helsestasjon",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.tolga.kommune.no/tjenester/helse-omsorg-sosiale-tjenester-og-barnevern/helse/helsestasjon/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Tolga helsestasjon",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.tolga.kommune.no/tjenester/helse-omsorg-sosiale-tjenester-og-barnevern/helse/helsestasjon/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Tolga helsestasjon"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:39:04Z",
+					"verifiedAt": "2026-12-01T10:40:52Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "review",
+					"value": "457 23 245",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.tolga.kommune.no/tjenester/helse-omsorg-sosiale-tjenester-og-barnevern/helse/helsestasjon/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"457 23 245"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:39:04Z",
+					"verifiedAt": "2026-12-01T10:40:52Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": false,
+							"onFail": "review",
+							"reason": "2 other source(s) disagree"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "a mobile on the unit page needs its role label"
+						}
+					],
+					"reason": "agreement: 2 other source(s) disagree; safety: a mobile on the unit page needs its role label; a number next to a possible name, with no role word"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.tolga.kommune.no/tjenester/helse-omsorg-sosiale-tjenester-og-barnevern/helse/helsestasjon/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.tolga.kommune.no/tjenester/helse-omsorg-sosiale-tjenester-og-barnevern/helse/helsestasjon/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Tolga helsestasjon"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:39:04Z",
+					"verifiedAt": "2026-12-01T10:40:52Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"lowThreshold": {
+					"status": "review",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://www.tolga.kommune.no/tjenester/helse-omsorg-sosiale-tjenester-og-barnevern/helse/helsestasjon/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] er fullstendig lavterskel.",
+							"[navn] for spørsmål/kontakt med helsesykepleier før og etter ved behov – «drop-in».",
+							"[navn] og rådgivning med oppfølging/henvisning ved behov"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:39:04Z",
+					"verifiedAt": "2026-12-01T10:40:52Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "the referral quotes disagree or the negation is unclear"
+						}
+					],
+					"reason": "safety: the referral quotes disagree or the negation is unclear"
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [
+					"familie-og-barn"
+				],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "url:tolga.kommune.no/tjenester/helse-omsorg-sosiale-tjenester-og-barnevern/helse/kreftkoordinator",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.tolga.kommune.no/tjenester/helse-omsorg-sosiale-tjenester-og-barnevern/helse/kreftkoordinator/"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.tolga.kommune.no/tjenester/helse-omsorg-sosiale-tjenester-og-barnevern/helse/kreftkoordinator/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "review",
+					"value": "Kreftkoordinator",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.tolga.kommune.no/tjenester/helse-omsorg-sosiale-tjenester-og-barnevern/helse/kreftkoordinator/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Kreftkoordinator"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:39:21Z",
+					"verifiedAt": "2026-12-01T10:40:52Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "the page is shared by 2 units"
+				},
+				"phone": {
+					"status": "accepted",
+					"value": "62 49 65 00",
+					"role": "Sentralbord",
+					"origin": "register",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/940192404",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "940192404"
+					},
+					"fetchedAt": "2026-11-18T13:39:21Z",
+					"verifiedAt": "2026-12-01T10:40:52Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"email": {
+					"status": "dropped",
+					"sourceUrl": "https://www.tolga.kommune.no/tjenester/helse-omsorg-sosiale-tjenester-og-barnevern/helse/kreftkoordinator/",
+					"fetchedAt": "2026-11-18T13:39:21Z",
+					"verifiedAt": "2026-12-01T10:40:52Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "drop",
+							"reason": "the email may be a person's own"
+						}
+					],
+					"reason": "safety: the email may be a person's own"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.tolga.kommune.no/tjenester/helse-omsorg-sosiale-tjenester-og-barnevern/helse/kreftkoordinator/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.tolga.kommune.no/tjenester/helse-omsorg-sosiale-tjenester-og-barnevern/helse/kreftkoordinator/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Kreftkoordinator"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:39:21Z",
+					"verifiedAt": "2026-12-01T10:40:52Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "url:tolga.kommune.no/tjenester/helse-omsorg-sosiale-tjenester-og-barnevern/helse/krisesenter",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.tolga.kommune.no/tjenester/helse-omsorg-sosiale-tjenester-og-barnevern/helse/krisesenter/"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.tolga.kommune.no/tjenester/helse-omsorg-sosiale-tjenester-og-barnevern/helse/krisesenter/"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.tolga.kommune.no/tjenester/helse-omsorg-sosiale-tjenester-og-barnevern/helse/krisesenter/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "review",
+					"value": "Krisesenter",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.tolga.kommune.no/tjenester/helse-omsorg-sosiale-tjenester-og-barnevern/helse/krisesenter/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Krisesenter"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:39:26Z",
+					"verifiedAt": "2026-12-01T10:40:52Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "the page is shared by 3 units"
+				},
+				"email": {
+					"status": "review",
+					"value": "post@gudbrandsdal-krisesenter.no",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.tolga.kommune.no/tjenester/helse-omsorg-sosiale-tjenester-og-barnevern/helse/krisesenter/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"post@gudbrandsdal-krisesenter.no"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:39:26Z",
+					"verifiedAt": "2026-12-01T10:40:52Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "the page is shared by 3 units"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.tolga.kommune.no/tjenester/helse-omsorg-sosiale-tjenester-og-barnevern/helse/krisesenter/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.tolga.kommune.no/tjenester/helse-omsorg-sosiale-tjenester-og-barnevern/helse/krisesenter/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Krisesenter"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:39:26Z",
+					"verifiedAt": "2026-12-01T10:40:52Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"lowThreshold": {
+					"status": "review",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://www.tolga.kommune.no/tjenester/helse-omsorg-sosiale-tjenester-og-barnevern/helse/krisesenter/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] er et tilgjengelig lavterskeltilbud for personer utsatt for vold i nære relasjoner.",
+							"[navn] gir et gratis trygt og midlertidig botilbud som er tilgjengelig døgnet rundt, alle dager i året.",
+							"[navn] gis også et gratis dagtilbud med støtte, råd og veiledning gjennom samtaler eller deltakelse i grupper eller aktiviteter.",
+							"[navn] kan henvende seg direkte, uten henvisning fra andre eller timeavtale:",
+							"[navn] er gratis å få hjelp og bo på krisesenteret.",
+							"[navn] kan oppsøke senteret direkte, uten timeavtale eller henvisning."
+						]
+					},
+					"fetchedAt": "2026-11-18T13:39:26Z",
+					"verifiedAt": "2026-12-01T10:40:52Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "the referral quotes disagree or the negation is unclear"
+						}
+					],
+					"reason": "safety: the referral quotes disagree or the negation is unclear"
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [
+					"vold-og-overgrep",
+					"nodtjenester"
+				],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "url:tolga.kommune.no/tjenester/helse-omsorg-sosiale-tjenester-og-barnevern/helse/legekontor",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.tolga.kommune.no/tjenester/helse-omsorg-sosiale-tjenester-og-barnevern/helse/legekontor/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Tolga legekontor",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.tolga.kommune.no/tjenester/helse-omsorg-sosiale-tjenester-og-barnevern/helse/legekontor/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Tolga legekontor"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:39:32Z",
+					"verifiedAt": "2026-12-01T10:40:52Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "accepted",
+					"value": "62 49 65 00",
+					"role": "Sentralbord",
+					"origin": "register",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/940192404",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "940192404"
+					},
+					"fetchedAt": "2026-11-18T13:39:32Z",
+					"verifiedAt": "2026-12-01T10:40:52Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.tolga.kommune.no/tjenester/helse-omsorg-sosiale-tjenester-og-barnevern/helse/legekontor/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.tolga.kommune.no/tjenester/helse-omsorg-sosiale-tjenester-og-barnevern/helse/legekontor/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Tolga legekontor"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:39:32Z",
+					"verifiedAt": "2026-12-01T10:40:52Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"openingHours": {
+					"status": "dropped",
+					"sourceUrl": "https://www.tolga.kommune.no/tjenester/helse-omsorg-sosiale-tjenester-og-barnevern/helse/legekontor/",
+					"fetchedAt": "2026-11-18T13:39:32Z",
+					"verifiedAt": "2026-12-01T10:40:52Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "the hours text may hold a person name"
+				},
+				"lowThreshold": {
+					"status": "accepted",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://www.tolga.kommune.no/tjenester/helse-omsorg-sosiale-tjenester-og-barnevern/helse/legekontor/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] konsultasjoner på legekontoret og legevakt betales det en egenandel etter faste takster."
+						]
+					},
+					"fetchedAt": "2026-11-18T13:39:32Z",
+					"verifiedAt": "2026-12-01T10:40:52Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true,
+							"reason": "the service itself costs money"
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "url:tolga.kommune.no/tjenester/helse-omsorg-sosiale-tjenester-og-barnevern/helse/tannlege",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.tolga.kommune.no/tjenester/helse-omsorg-sosiale-tjenester-og-barnevern/helse/tannlege/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Tannlege",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.tolga.kommune.no/tjenester/helse-omsorg-sosiale-tjenester-og-barnevern/helse/tannlege/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Tannlege"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:39:58Z",
+					"verifiedAt": "2026-12-01T10:40:52Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "accepted",
+					"value": "62 49 65 00",
+					"role": "Sentralbord",
+					"origin": "register",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/940192404",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "940192404"
+					},
+					"fetchedAt": "2026-11-18T13:39:58Z",
+					"verifiedAt": "2026-12-01T10:40:52Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"email": {
+					"status": "dropped",
+					"sourceUrl": "https://www.tolga.kommune.no/tjenester/helse-omsorg-sosiale-tjenester-og-barnevern/helse/tannlege/",
+					"fetchedAt": "2026-11-18T13:39:58Z",
+					"verifiedAt": "2026-12-01T10:40:52Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "drop",
+							"reason": "the email may be a person's own"
+						}
+					],
+					"reason": "safety: the email may be a person's own"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.tolga.kommune.no/tjenester/helse-omsorg-sosiale-tjenester-og-barnevern/helse/tannlege/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.tolga.kommune.no/tjenester/helse-omsorg-sosiale-tjenester-og-barnevern/helse/tannlege/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Tannlege"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:39:58Z",
+					"verifiedAt": "2026-12-01T10:40:52Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "url:tolga.kommune.no/tjenester/helse-omsorg-sosiale-tjenester-og-barnevern/obs-team",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.tolga.kommune.no/tjenester/helse-omsorg-sosiale-tjenester-og-barnevern/obs-team/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "OBS Team",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.tolga.kommune.no/tjenester/helse-omsorg-sosiale-tjenester-og-barnevern/obs-team/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"OBS Team"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:40:20Z",
+					"verifiedAt": "2026-12-01T10:40:52Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "review",
+					"value": "45 97 05 51",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.tolga.kommune.no/tjenester/helse-omsorg-sosiale-tjenester-og-barnevern/obs-team/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"45 97 05 51"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:40:20Z",
+					"verifiedAt": "2026-12-01T10:40:52Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": false,
+							"onFail": "review",
+							"reason": "1 other source(s) disagree"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "a mobile on the unit page needs its role label"
+						}
+					],
+					"reason": "agreement: 1 other source(s) disagree; safety: a mobile on the unit page needs its role label; a number next to a possible name, with no role word"
+				},
+				"email": {
+					"status": "dropped",
+					"sourceUrl": "https://www.tolga.kommune.no/tjenester/helse-omsorg-sosiale-tjenester-og-barnevern/obs-team/",
+					"fetchedAt": "2026-11-18T13:40:20Z",
+					"verifiedAt": "2026-12-01T10:40:52Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": false,
+							"onFail": "review",
+							"reason": "1 other source(s) disagree"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "drop",
+							"reason": "the email may be a person's own"
+						}
+					],
+					"reason": "safety: the email may be a person's own"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.tolga.kommune.no/tjenester/helse-omsorg-sosiale-tjenester-og-barnevern/obs-team/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.tolga.kommune.no/tjenester/helse-omsorg-sosiale-tjenester-og-barnevern/obs-team/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"OBS Team"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:40:20Z",
+					"verifiedAt": "2026-12-01T10:40:52Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "url:tolga.kommune.no/tjenester/helse-omsorg-sosiale-tjenester-og-barnevern/omsorgstjenester/hjemmebaserte-tjenester",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.tolga.kommune.no/tjenester/helse-omsorg-sosiale-tjenester-og-barnevern/omsorgstjenester/hjemmebaserte-tjenester/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Hjemmebaserte tjenester",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.tolga.kommune.no/tjenester/helse-omsorg-sosiale-tjenester-og-barnevern/omsorgstjenester/hjemmebaserte-tjenester/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Hjemmebaserte tjenester"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:40:36Z",
+					"verifiedAt": "2026-12-01T10:40:52Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "review",
+					"value": "474 53 628",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.tolga.kommune.no/tjenester/helse-omsorg-sosiale-tjenester-og-barnevern/omsorgstjenester/hjemmebaserte-tjenester/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"474 53 628"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:40:36Z",
+					"verifiedAt": "2026-12-01T10:40:52Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": false,
+							"onFail": "review",
+							"reason": "2 other source(s) disagree"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "a mobile on the unit page needs its role label"
+						}
+					],
+					"reason": "agreement: 2 other source(s) disagree; safety: a mobile on the unit page needs its role label; a number next to a possible name, with no role word"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.tolga.kommune.no/tjenester/helse-omsorg-sosiale-tjenester-og-barnevern/omsorgstjenester/hjemmebaserte-tjenester/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.tolga.kommune.no/tjenester/helse-omsorg-sosiale-tjenester-og-barnevern/omsorgstjenester/hjemmebaserte-tjenester/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Hjemmebaserte tjenester"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:40:36Z",
+					"verifiedAt": "2026-12-01T10:40:52Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "url:tolga.kommune.no/tjenester/helse-omsorg-sosiale-tjenester-og-barnevern/omsorgstjenester/hukommelsesteamet-i-tolga-kommune",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.tolga.kommune.no/tjenester/helse-omsorg-sosiale-tjenester-og-barnevern/omsorgstjenester/hukommelsesteamet-i-tolga-kommune/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Hukommelsesteamet i Tolga kommune",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.tolga.kommune.no/tjenester/helse-omsorg-sosiale-tjenester-og-barnevern/omsorgstjenester/hukommelsesteamet-i-tolga-kommune/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Hukommelsesteamet i Tolga kommune"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:40:41Z",
+					"verifiedAt": "2026-12-01T10:40:52Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "review",
+					"value": "457 27 360",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.tolga.kommune.no/tjenester/helse-omsorg-sosiale-tjenester-og-barnevern/omsorgstjenester/hukommelsesteamet-i-tolga-kommune/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"457 27 360"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:40:41Z",
+					"verifiedAt": "2026-12-01T10:40:52Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "a mobile on the unit page needs its role label"
+						}
+					],
+					"reason": "safety: a mobile on the unit page needs its role label"
+				},
+				"address": {
+					"status": "review",
+					"value": "Sykehusmoen 77",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.tolga.kommune.no/tjenester/helse-omsorg-sosiale-tjenester-og-barnevern/omsorgstjenester/hukommelsesteamet-i-tolga-kommune/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Sykehusmoen 77,2540 Tolga."
+						]
+					},
+					"fetchedAt": "2026-11-18T13:40:41Z",
+					"verifiedAt": "2026-12-01T10:40:52Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": false,
+							"onFail": "review",
+							"reason": "Kartverket does not know the address"
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "validity: Kartverket does not know the address"
+				},
+				"email": {
+					"status": "dropped",
+					"sourceUrl": "https://www.tolga.kommune.no/tjenester/helse-omsorg-sosiale-tjenester-og-barnevern/omsorgstjenester/hukommelsesteamet-i-tolga-kommune/",
+					"fetchedAt": "2026-11-18T13:40:41Z",
+					"verifiedAt": "2026-12-01T10:40:52Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "drop",
+							"reason": "the email may be a person's own"
+						}
+					],
+					"reason": "safety: the email may be a person's own"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.tolga.kommune.no/tjenester/helse-omsorg-sosiale-tjenester-og-barnevern/omsorgstjenester/hukommelsesteamet-i-tolga-kommune/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.tolga.kommune.no/tjenester/helse-omsorg-sosiale-tjenester-og-barnevern/omsorgstjenester/hukommelsesteamet-i-tolga-kommune/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Hukommelsesteamet i Tolga kommune"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:40:41Z",
+					"verifiedAt": "2026-12-01T10:40:52Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "url:tolga.kommune.no/tjenester/helse-omsorg-sosiale-tjenester-og-barnevern/omsorgstjenester/institusjon",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.tolga.kommune.no/tjenester/helse-omsorg-sosiale-tjenester-og-barnevern/omsorgstjenester/institusjon/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Institusjon",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.tolga.kommune.no/tjenester/helse-omsorg-sosiale-tjenester-og-barnevern/omsorgstjenester/institusjon/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Institusjon"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:40:47Z",
+					"verifiedAt": "2026-12-01T10:40:52Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "review",
+					"value": "474 53 628",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.tolga.kommune.no/tjenester/helse-omsorg-sosiale-tjenester-og-barnevern/omsorgstjenester/institusjon/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"474 53 628"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:40:47Z",
+					"verifiedAt": "2026-12-01T10:40:52Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": false,
+							"onFail": "review",
+							"reason": "2 other source(s) disagree"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "a mobile on the unit page needs its role label"
+						}
+					],
+					"reason": "agreement: 2 other source(s) disagree; safety: a mobile on the unit page needs its role label; a number next to a possible name, with no role word"
+				},
+				"address": {
+					"status": "review",
+					"value": "Sykehusmoen 77",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.tolga.kommune.no/tjenester/helse-omsorg-sosiale-tjenester-og-barnevern/omsorgstjenester/institusjon/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Adresse: Sykehusmoen 77",
+							"2540 Tolga"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:40:47Z",
+					"verifiedAt": "2026-12-01T10:40:52Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": false,
+							"onFail": "review",
+							"reason": "Kartverket does not know the address"
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "validity: Kartverket does not know the address"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.tolga.kommune.no/tjenester/helse-omsorg-sosiale-tjenester-og-barnevern/omsorgstjenester/institusjon/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.tolga.kommune.no/tjenester/helse-omsorg-sosiale-tjenester-og-barnevern/omsorgstjenester/institusjon/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Institusjon"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:40:47Z",
+					"verifiedAt": "2026-12-01T10:40:52Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"lowThreshold": {
+					"status": "accepted",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://www.tolga.kommune.no/tjenester/helse-omsorg-sosiale-tjenester-og-barnevern/omsorgstjenester/institusjon/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] og vedtak skjer av kommunens forvaltningskontor.",
+							"[navn] fatter vedtak om opphold.",
+							"[navn] eller samboere skal få mulighet til å bo sammen på institusjon selv om bare en har fått vedtak om langtidsopphold."
+						]
+					},
+					"fetchedAt": "2026-11-18T13:40:47Z",
+					"verifiedAt": "2026-12-01T10:40:52Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true,
+							"reason": "needs a vedtak or a referral"
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "url:tolga.kommune.no/tjenester/helse-omsorg-sosiale-tjenester-og-barnevern/sosiale-tjenester-og-barnevern/bosetting-og-inkludering",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.tolga.kommune.no/tjenester/helse-omsorg-sosiale-tjenester-og-barnevern/sosiale-tjenester-og-barnevern/bosetting-og-inkludering/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Bosetting og inkludering (flyktningtjenesten)",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.tolga.kommune.no/tjenester/helse-omsorg-sosiale-tjenester-og-barnevern/sosiale-tjenester-og-barnevern/bosetting-og-inkludering/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Bosetting og inkludering (flyktningtjenesten)"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:41:35Z",
+					"verifiedAt": "2026-12-01T10:40:52Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "accepted",
+					"value": "62 49 65 00",
+					"role": "Sentralbord",
+					"origin": "register",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/940192404",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "940192404"
+					},
+					"fetchedAt": "2026-11-18T13:41:35Z",
+					"verifiedAt": "2026-12-01T10:40:52Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"email": {
+					"status": "dropped",
+					"sourceUrl": "https://www.tolga.kommune.no/tjenester/helse-omsorg-sosiale-tjenester-og-barnevern/sosiale-tjenester-og-barnevern/bosetting-og-inkludering/",
+					"fetchedAt": "2026-11-18T13:41:35Z",
+					"verifiedAt": "2026-12-01T10:40:52Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": false,
+							"onFail": "review",
+							"reason": "2 other source(s) disagree"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "drop",
+							"reason": "the email may be a person's own"
+						}
+					],
+					"reason": "safety: the email may be a person's own"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.tolga.kommune.no/tjenester/helse-omsorg-sosiale-tjenester-og-barnevern/sosiale-tjenester-og-barnevern/bosetting-og-inkludering/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.tolga.kommune.no/tjenester/helse-omsorg-sosiale-tjenester-og-barnevern/sosiale-tjenester-og-barnevern/bosetting-og-inkludering/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Bosetting og inkludering (flyktningtjenesten)"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:41:35Z",
+					"verifiedAt": "2026-12-01T10:40:52Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"lowThreshold": {
+					"status": "accepted",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://www.tolga.kommune.no/tjenester/helse-omsorg-sosiale-tjenester-og-barnevern/sosiale-tjenester-og-barnevern/bosetting-og-inkludering/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] for bosetting og inkludering gjennomfører bosettinger i henhold til kommunestyrets vedtak, og i samarbeid med [navn]."
+						]
+					},
+					"fetchedAt": "2026-11-18T13:41:35Z",
+					"verifiedAt": "2026-12-01T10:40:52Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true,
+							"reason": "needs a vedtak or a referral"
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [],
+				"providerType": "offentlig"
 			}
 		}
 	]

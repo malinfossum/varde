@@ -6,7 +6,7 @@
 		"national": "sha256:8328a4ca56a8a533da225bc68924404f2dc116bd04c23c4e03b1e78b980f042b",
 		"curated": "sha256:6c784a9b91c50e740383c55a5ff7a4715a253fe4b47ef7d95bbf1a1cafe6df95",
 		"nklm": "2026-01-01",
-		"rules": 28
+		"rules": 29
 	},
 	"units": [
 		{
@@ -34,7 +34,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:37:42Z",
-					"verifiedAt": "2026-12-01T08:09:47Z",
+					"verifiedAt": "2026-12-01T10:40:52Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -97,7 +97,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:22:00Z",
-					"verifiedAt": "2026-12-01T08:09:47Z",
+					"verifiedAt": "2026-12-01T10:40:52Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -135,7 +135,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:22:00Z",
-					"verifiedAt": "2026-12-01T08:09:47Z",
+					"verifiedAt": "2026-12-01T10:40:52Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -172,7 +172,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:22:00Z",
-					"verifiedAt": "2026-12-01T08:09:47Z",
+					"verifiedAt": "2026-12-01T10:40:52Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -209,7 +209,7 @@
 						"recordId": "0434"
 					},
 					"fetchedAt": "2026-11-18T13:22:00Z",
-					"verifiedAt": "2026-12-01T08:09:47Z",
+					"verifiedAt": "2026-12-01T10:40:52Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -248,7 +248,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:22:00Z",
-					"verifiedAt": "2026-12-01T08:09:47Z",
+					"verifiedAt": "2026-12-01T10:40:52Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -285,7 +285,7 @@
 						"recordId": "0434"
 					},
 					"fetchedAt": "2026-11-18T13:22:00Z",
-					"verifiedAt": "2026-12-01T08:09:47Z",
+					"verifiedAt": "2026-12-01T10:40:52Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -324,7 +324,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:22:00Z",
-					"verifiedAt": "2026-12-01T08:09:47Z",
+					"verifiedAt": "2026-12-01T10:40:52Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -383,7 +383,7 @@
 						"recordId": "992849037"
 					},
 					"fetchedAt": "2026-11-18T13:37:58Z",
-					"verifiedAt": "2026-12-01T08:09:47Z",
+					"verifiedAt": "2026-12-01T10:40:52Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -414,7 +414,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.villmarksgaard.no/",
 					"fetchedAt": "2026-11-18T13:37:58Z",
-					"verifiedAt": "2026-12-01T08:09:47Z",
+					"verifiedAt": "2026-12-01T10:40:52Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -455,7 +455,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:37:58Z",
-					"verifiedAt": "2026-12-01T08:09:47Z",
+					"verifiedAt": "2026-12-01T10:40:52Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -513,7 +513,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:37:48Z",
-					"verifiedAt": "2026-12-01T08:09:47Z",
+					"verifiedAt": "2026-12-01T10:40:52Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -545,6 +545,2057 @@
 				"reason": "no known category",
 				"suggestedCategories": [],
 				"providerType": "frivillig"
+			}
+		},
+		{
+			"unitId": "url:engerdal.kommune.no/kultur/tjenester/barn-ungdom/engerdal-ungdomsrad",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.engerdal.kommune.no/kultur/tjenester/barn-ungdom/engerdal-ungdomsrad/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Engerdal Ungdomsråd",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.engerdal.kommune.no/kultur/tjenester/barn-ungdom/engerdal-ungdomsrad/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Engerdal Ungdomsråd"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:38:08Z",
+					"verifiedAt": "2026-12-01T10:40:52Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "accepted",
+					"value": "62 45 96 00",
+					"role": "Sentralbord",
+					"origin": "register",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/964948976",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "964948976"
+					},
+					"fetchedAt": "2026-11-18T13:38:08Z",
+					"verifiedAt": "2026-12-01T10:40:52Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"email": {
+					"status": "dropped",
+					"sourceUrl": "https://www.engerdal.kommune.no/kultur/tjenester/barn-ungdom/engerdal-ungdomsrad/",
+					"fetchedAt": "2026-11-18T13:38:08Z",
+					"verifiedAt": "2026-12-01T10:40:52Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "drop",
+							"reason": "the email may be a person's own"
+						}
+					],
+					"reason": "safety: the email may be a person's own"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.engerdal.kommune.no/kultur/tjenester/barn-ungdom/engerdal-ungdomsrad/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.engerdal.kommune.no/kultur/tjenester/barn-ungdom/engerdal-ungdomsrad/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Engerdal Ungdomsråd"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:38:08Z",
+					"verifiedAt": "2026-12-01T10:40:52Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "url:engerdal.kommune.no/kultur/tjenester/barn-ungdom/helsestasjon-for-ungdom-hfu",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.engerdal.kommune.no/kultur/tjenester/barn-ungdom/helsestasjon-for-ungdom-hfu/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Helsestasjon for ungdom (HFU)",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.engerdal.kommune.no/kultur/tjenester/barn-ungdom/helsestasjon-for-ungdom-hfu/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Helsestasjon for ungdom (HFU)"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:38:18Z",
+					"verifiedAt": "2026-12-01T10:40:52Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "accepted",
+					"value": "62 45 96 00",
+					"role": "Sentralbord",
+					"origin": "register",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/964948976",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "964948976"
+					},
+					"fetchedAt": "2026-11-18T13:38:18Z",
+					"verifiedAt": "2026-12-01T10:40:52Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"email": {
+					"status": "dropped",
+					"sourceUrl": "https://www.engerdal.kommune.no/kultur/tjenester/barn-ungdom/helsestasjon-for-ungdom-hfu/",
+					"fetchedAt": "2026-11-18T13:38:18Z",
+					"verifiedAt": "2026-12-01T10:40:52Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "drop",
+							"reason": "the email may be a person's own"
+						}
+					],
+					"reason": "safety: the email may be a person's own"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.engerdal.kommune.no/kultur/tjenester/barn-ungdom/helsestasjon-for-ungdom-hfu/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.engerdal.kommune.no/kultur/tjenester/barn-ungdom/helsestasjon-for-ungdom-hfu/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Helsestasjon for ungdom (HFU)"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:38:18Z",
+					"verifiedAt": "2026-12-01T10:40:52Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"lowThreshold": {
+					"status": "review",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://www.engerdal.kommune.no/kultur/tjenester/barn-ungdom/helsestasjon-for-ungdom-hfu/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] er bare å møte opp (drop-in)."
+						]
+					},
+					"fetchedAt": "2026-11-18T13:38:18Z",
+					"verifiedAt": "2026-12-01T10:40:52Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "the referral quotes disagree or the negation is unclear"
+						}
+					],
+					"reason": "safety: the referral quotes disagree or the negation is unclear"
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [
+					"familie-og-barn"
+				],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "url:engerdal.kommune.no/kultur/tjenester/engerdal-frivilligsentral",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.engerdal.kommune.no/kultur/tjenester/engerdal-frivilligsentral/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Engerdal Frivilligsentral",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.engerdal.kommune.no/kultur/tjenester/engerdal-frivilligsentral/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Engerdal Frivilligsentral"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:38:34Z",
+					"verifiedAt": "2026-12-01T10:40:52Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "accepted",
+					"value": "62 45 96 00",
+					"role": "Sentralbord",
+					"origin": "register",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/964948976",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "964948976"
+					},
+					"fetchedAt": "2026-11-18T13:38:34Z",
+					"verifiedAt": "2026-12-01T10:40:52Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"email": {
+					"status": "accepted",
+					"value": "post@engerdal.frivilligsentral.no",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.engerdal.kommune.no/kultur/tjenester/engerdal-frivilligsentral/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] kan kontaktes vi epost: post@engerdal.frivilligsentral.no http://post@engerdal.frivilligsentral.no/ eller på mobil: 479 73 020. [navn] mer kontaktinfo klikk deg inn [navn] https://frivilligsentral.no/sentral?engerdal-frivilligsentral&[navn]=258965"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:38:34Z",
+					"verifiedAt": "2026-12-01T10:40:52Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.engerdal.kommune.no/kultur/tjenester/engerdal-frivilligsentral/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.engerdal.kommune.no/kultur/tjenester/engerdal-frivilligsentral/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Engerdal Frivilligsentral"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:38:34Z",
+					"verifiedAt": "2026-12-01T10:40:52Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "url:engerdal.kommune.no/tjenester/helse-og-mestring/barn-og-ungdom-0-23-ar/koordinerende-enhet-barn-og-unge",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.engerdal.kommune.no/tjenester/helse-og-mestring/barn-og-ungdom-0-23-ar/koordinerende-enhet-barn-og-unge/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Koordinerende enhet barn og unge",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.engerdal.kommune.no/tjenester/helse-og-mestring/barn-og-ungdom-0-23-ar/koordinerende-enhet-barn-og-unge/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Koordinerende enhet barn og unge"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:41:18Z",
+					"verifiedAt": "2026-12-01T10:40:52Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "accepted",
+					"value": "62 45 96 00",
+					"role": "Sentralbord",
+					"origin": "register",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/964948976",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "964948976"
+					},
+					"fetchedAt": "2026-11-18T13:41:18Z",
+					"verifiedAt": "2026-12-01T10:40:52Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"email": {
+					"status": "dropped",
+					"sourceUrl": "https://www.engerdal.kommune.no/tjenester/helse-og-mestring/barn-og-ungdom-0-23-ar/koordinerende-enhet-barn-og-unge/",
+					"fetchedAt": "2026-11-18T13:41:18Z",
+					"verifiedAt": "2026-12-01T10:40:52Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "drop",
+							"reason": "the email may be a person's own"
+						}
+					],
+					"reason": "safety: the email may be a person's own"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.engerdal.kommune.no/tjenester/helse-og-mestring/barn-og-ungdom-0-23-ar/koordinerende-enhet-barn-og-unge/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.engerdal.kommune.no/tjenester/helse-og-mestring/barn-og-ungdom-0-23-ar/koordinerende-enhet-barn-og-unge/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Koordinerende enhet barn og unge"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:41:18Z",
+					"verifiedAt": "2026-12-01T10:40:52Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"lowThreshold": {
+					"status": "review",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://www.engerdal.kommune.no/tjenester/helse-og-mestring/barn-og-ungdom-0-23-ar/koordinerende-enhet-barn-og-unge/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] skal skape klarhet for tjenestemottakeren, avklare ansvarsforhold og danne grunnlag for vedtak om tjenester fra det offentlige.",
+							"[navn] er ikke vedtaksfestet, men det må komme en søknad fra familien, evn tjenesten (barnehage, skole, helsestasjon, skolehelsetjeneste) i samråd med familien."
+						]
+					},
+					"fetchedAt": "2026-11-18T13:41:18Z",
+					"verifiedAt": "2026-12-01T10:40:52Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "the referral quotes disagree or the negation is unclear"
+						}
+					],
+					"reason": "safety: the referral quotes disagree or the negation is unclear"
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "url:engerdal.kommune.no/tjenester/helse-og-mestring/barn-og-ungdom-0-23-ar/ti-team-tidlig-innsatsteam",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.engerdal.kommune.no/tjenester/helse-og-mestring/barn-og-ungdom-0-23-ar/ti-team-tidlig-innsatsteam/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "TI-team - Tidlig Innsats (tidligere BUTE)",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.engerdal.kommune.no/tjenester/helse-og-mestring/barn-og-ungdom-0-23-ar/ti-team-tidlig-innsatsteam/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"TI-team - Tidlig Innsats (tidligere BUTE)"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:41:23Z",
+					"verifiedAt": "2026-12-01T10:40:52Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "accepted",
+					"value": "62 45 96 00",
+					"role": "Sentralbord",
+					"origin": "register",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/964948976",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "964948976"
+					},
+					"fetchedAt": "2026-11-18T13:41:23Z",
+					"verifiedAt": "2026-12-01T10:40:52Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"email": {
+					"status": "dropped",
+					"sourceUrl": "https://www.engerdal.kommune.no/tjenester/helse-og-mestring/barn-og-ungdom-0-23-ar/ti-team-tidlig-innsatsteam/",
+					"fetchedAt": "2026-11-18T13:41:23Z",
+					"verifiedAt": "2026-12-01T10:40:52Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": false,
+							"onFail": "review",
+							"reason": "12 other source(s) disagree"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "drop",
+							"reason": "the email may be a person's own"
+						}
+					],
+					"reason": "safety: the email may be a person's own"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.engerdal.kommune.no/tjenester/helse-og-mestring/barn-og-ungdom-0-23-ar/ti-team-tidlig-innsatsteam/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.engerdal.kommune.no/tjenester/helse-og-mestring/barn-og-ungdom-0-23-ar/ti-team-tidlig-innsatsteam/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"TI-team - Tidlig Innsats (tidligere [navn])"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:41:23Z",
+					"verifiedAt": "2026-12-01T10:40:52Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"lowThreshold": {
+					"status": "accepted",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://www.engerdal.kommune.no/tjenester/helse-og-mestring/barn-og-ungdom-0-23-ar/ti-team-tidlig-innsatsteam/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] skal samtykke innhentes fra den det gjelder/foresatte, med henvisning til taushetsplikt for både teamets medlemmer imellom og utad."
+						]
+					},
+					"fetchedAt": "2026-11-18T13:41:23Z",
+					"verifiedAt": "2026-12-01T10:40:52Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true,
+							"reason": "needs a vedtak or a referral"
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "url:engerdal.kommune.no/tjenester/helse-og-mestring/barnevern/kontaktinfo-til-barneverntjenesten",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.engerdal.kommune.no/tjenester/helse-og-mestring/barnevern/kontaktinfo-til-barneverntjenesten/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Kontaktinfo til ledelse og ansatte i barneverntjenesten for Trysil og Engerdal",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.engerdal.kommune.no/tjenester/helse-og-mestring/barnevern/kontaktinfo-til-barneverntjenesten/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Kontaktinfo til ledelse og ansatte i barneverntjenesten for Trysil og Engerdal"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:41:54Z",
+					"verifiedAt": "2026-12-01T10:40:52Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "accepted",
+					"value": "62 45 96 00",
+					"role": "Sentralbord",
+					"origin": "register",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/964948976",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "964948976"
+					},
+					"fetchedAt": "2026-11-18T13:41:54Z",
+					"verifiedAt": "2026-12-01T10:40:52Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.engerdal.kommune.no/tjenester/helse-og-mestring/barnevern/kontaktinfo-til-barneverntjenesten/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.engerdal.kommune.no/tjenester/helse-og-mestring/barnevern/kontaktinfo-til-barneverntjenesten/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Kontaktinfo til ledelse og ansatte i barneverntjenesten for Trysil og Engerdal"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:41:54Z",
+					"verifiedAt": "2026-12-01T10:40:52Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [
+					"familie-og-barn"
+				],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "url:engerdal.kommune.no/tjenester/helse-og-mestring/barnevern/om-barnevernet",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.engerdal.kommune.no/tjenester/helse-og-mestring/barnevern/om-barnevernet/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Om barnevernet",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.engerdal.kommune.no/tjenester/helse-og-mestring/barnevern/om-barnevernet/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Om barnevernet"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:41:59Z",
+					"verifiedAt": "2026-12-01T10:40:52Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "accepted",
+					"value": "62 45 96 00",
+					"role": "Sentralbord",
+					"origin": "register",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/964948976",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "964948976"
+					},
+					"fetchedAt": "2026-11-18T13:41:59Z",
+					"verifiedAt": "2026-12-01T10:40:52Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.engerdal.kommune.no/tjenester/helse-og-mestring/barnevern/om-barnevernet/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.engerdal.kommune.no/tjenester/helse-og-mestring/barnevern/om-barnevernet/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Om barnevernet"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:41:59Z",
+					"verifiedAt": "2026-12-01T10:40:52Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"lowThreshold": {
+					"status": "review",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://www.engerdal.kommune.no/tjenester/helse-og-mestring/barnevern/om-barnevernet/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] vi at barneverntjenesten ikke kan hjelpe [navn], vil bekymringsmeldingen bli henlagt og foreldre kan bli henvist til å ta kontakt med andre hjelpeinstanser.",
+							"[navn] lages en plan for den hjelpen som skal gis, og dere har rett til å få [navn] planen og få [navn] skriftlig.",
+							"[navn] har krav på en begrunnelse for vårt vedtak.",
+							"[navn] foreldre og barn over 15 år har mulighet for å klage på vedtak til fylkesmannen.",
+							"[navn] vedtak mot foreldrenes vilje",
+							"[navn] barneverntjenesten [navn] at barnet lever i en alvorlig omsorgssviktsituasjon, kan barneverns- og helsenemnda i saker [navn] vedtak mot foreldrenes vilje.",
+							"[navn] kan være at barnet skal bo i fosterhjem eller på institusjon."
+						]
+					},
+					"fetchedAt": "2026-11-18T13:41:59Z",
+					"verifiedAt": "2026-12-01T10:40:52Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "the referral quotes disagree or the negation is unclear"
+						}
+					],
+					"reason": "safety: the referral quotes disagree or the negation is unclear"
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [
+					"familie-og-barn"
+				],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "url:engerdal.kommune.no/tjenester/helse-og-mestring/helsetjenester/legetjenester/legevakt",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.engerdal.kommune.no/tjenester/helse-og-mestring/helsetjenester/legetjenester/legevakt/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Legevakt",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.engerdal.kommune.no/tjenester/helse-og-mestring/helsetjenester/legetjenester/legevakt/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Legevakt"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:42:56Z",
+					"verifiedAt": "2026-12-01T10:40:52Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.engerdal.kommune.no/tjenester/helse-og-mestring/helsetjenester/legetjenester/legevakt/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.engerdal.kommune.no/tjenester/helse-og-mestring/helsetjenester/legetjenester/legevakt/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Legevakt"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:42:56Z",
+					"verifiedAt": "2026-12-01T10:40:52Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [
+					"nodtjenester"
+				],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "url:engerdal.kommune.no/tjenester/helse-og-mestring/psykisk-helse-og-rus/radgivende-enhet-for-russaker",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.engerdal.kommune.no/tjenester/helse-og-mestring/psykisk-helse-og-rus/radgivende-enhet-for-russaker/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Rådgivende enhet for russaker",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.engerdal.kommune.no/tjenester/helse-og-mestring/psykisk-helse-og-rus/radgivende-enhet-for-russaker/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Rådgivende enhet for russaker"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:43:32Z",
+					"verifiedAt": "2026-12-01T10:40:52Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "accepted",
+					"value": "62 45 96 00",
+					"role": "Sentralbord",
+					"origin": "register",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/964948976",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "964948976"
+					},
+					"fetchedAt": "2026-11-18T13:43:32Z",
+					"verifiedAt": "2026-12-01T10:40:52Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"email": {
+					"status": "dropped",
+					"sourceUrl": "https://www.engerdal.kommune.no/tjenester/helse-og-mestring/psykisk-helse-og-rus/radgivende-enhet-for-russaker/",
+					"fetchedAt": "2026-11-18T13:43:32Z",
+					"verifiedAt": "2026-12-01T10:40:52Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "drop",
+							"reason": "the email may be a person's own"
+						}
+					],
+					"reason": "safety: the email may be a person's own"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.engerdal.kommune.no/tjenester/helse-og-mestring/psykisk-helse-og-rus/radgivende-enhet-for-russaker/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.engerdal.kommune.no/tjenester/helse-og-mestring/psykisk-helse-og-rus/radgivende-enhet-for-russaker/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Rådgivende enhet for russaker"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:43:32Z",
+					"verifiedAt": "2026-12-01T10:40:52Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"lowThreshold": {
+					"status": "review",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://www.engerdal.kommune.no/tjenester/helse-og-mestring/psykisk-helse-og-rus/radgivende-enhet-for-russaker/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] for enheten er personer som ikke er rusmiddelavhengige eller har en kjent rusmiddelproblematikk, og det er forventet at det hovedsakelig er ungdom eller unge voksne som blir henvist til enheten."
+						]
+					},
+					"fetchedAt": "2026-11-18T13:43:32Z",
+					"verifiedAt": "2026-12-01T10:40:52Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "the referral quotes disagree or the negation is unclear"
+						}
+					],
+					"reason": "safety: the referral quotes disagree or the negation is unclear"
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "url:engerdal.kommune.no/tjenester/helse-og-mestring/sosiale-tjenester/krisesenter",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.engerdal.kommune.no/tjenester/helse-og-mestring/sosiale-tjenester/krisesenter/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Krisesenter",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.engerdal.kommune.no/tjenester/helse-og-mestring/sosiale-tjenester/krisesenter/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Krisesenter"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:43:53Z",
+					"verifiedAt": "2026-12-01T10:40:52Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"email": {
+					"status": "dropped",
+					"sourceUrl": "https://www.engerdal.kommune.no/tjenester/helse-og-mestring/sosiale-tjenester/krisesenter/",
+					"fetchedAt": "2026-11-18T13:43:53Z",
+					"verifiedAt": "2026-12-01T10:40:52Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "drop",
+							"reason": "the email may be a person's own"
+						}
+					],
+					"reason": "safety: the email may be a person's own"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.engerdal.kommune.no/tjenester/helse-og-mestring/sosiale-tjenester/krisesenter/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.engerdal.kommune.no/tjenester/helse-og-mestring/sosiale-tjenester/krisesenter/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Krisesenter"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:43:53Z",
+					"verifiedAt": "2026-12-01T10:40:52Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"lowThreshold": {
+					"status": "review",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://www.engerdal.kommune.no/tjenester/helse-og-mestring/sosiale-tjenester/krisesenter/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] er gratis å få hjelp og bo på krisesenteret.",
+							"[navn] kan oppsøke senteret direkte, uten timeavtale eller henvisning."
+						]
+					},
+					"fetchedAt": "2026-11-18T13:43:53Z",
+					"verifiedAt": "2026-12-01T10:40:52Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "the referral quotes disagree or the negation is unclear"
+						}
+					],
+					"reason": "safety: the referral quotes disagree or the negation is unclear"
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [
+					"vold-og-overgrep",
+					"nodtjenester"
+				],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "url:engerdal.kommune.no/tjenester/sosiale-tjenester/bosetting-av-flyktninger",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.engerdal.kommune.no/tjenester/sosiale-tjenester/bosetting-av-flyktninger/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Bosetting av flyktninger",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.engerdal.kommune.no/tjenester/sosiale-tjenester/bosetting-av-flyktninger/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Bosetting av flyktninger"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:44:08Z",
+					"verifiedAt": "2026-12-01T10:40:52Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "accepted",
+					"value": "62 45 96 00",
+					"role": "Sentralbord",
+					"origin": "register",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/964948976",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "964948976"
+					},
+					"fetchedAt": "2026-11-18T13:44:08Z",
+					"verifiedAt": "2026-12-01T10:40:52Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"email": {
+					"status": "dropped",
+					"sourceUrl": "https://www.engerdal.kommune.no/tjenester/sosiale-tjenester/bosetting-av-flyktninger/",
+					"fetchedAt": "2026-11-18T13:44:08Z",
+					"verifiedAt": "2026-12-01T10:40:52Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "drop",
+							"reason": "the email may be a person's own"
+						}
+					],
+					"reason": "safety: the email may be a person's own"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.engerdal.kommune.no/tjenester/sosiale-tjenester/bosetting-av-flyktninger/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.engerdal.kommune.no/tjenester/sosiale-tjenester/bosetting-av-flyktninger/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Bosetting av flyktninger"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:44:08Z",
+					"verifiedAt": "2026-12-01T10:40:52Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "url:engerdal.kommune.no/tjenester/sosiale-tjenester/krisesenter",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.engerdal.kommune.no/tjenester/sosiale-tjenester/krisesenter/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Krisesenter",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.engerdal.kommune.no/tjenester/sosiale-tjenester/krisesenter/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Krisesenter"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:44:34Z",
+					"verifiedAt": "2026-12-01T10:40:52Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"email": {
+					"status": "dropped",
+					"sourceUrl": "https://www.engerdal.kommune.no/tjenester/sosiale-tjenester/krisesenter/",
+					"fetchedAt": "2026-11-18T13:44:34Z",
+					"verifiedAt": "2026-12-01T10:40:52Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": false,
+							"onFail": "review",
+							"reason": "1 other source(s) disagree"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "drop",
+							"reason": "the email may be a person's own"
+						}
+					],
+					"reason": "safety: the email may be a person's own"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.engerdal.kommune.no/tjenester/sosiale-tjenester/krisesenter/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.engerdal.kommune.no/tjenester/sosiale-tjenester/krisesenter/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Krisesenter"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:44:34Z",
+					"verifiedAt": "2026-12-01T10:40:52Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"lowThreshold": {
+					"status": "review",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://www.engerdal.kommune.no/tjenester/sosiale-tjenester/krisesenter/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] er gratis å få hjelp og bo på krisesenteret.",
+							"[navn] kan oppsøke senteret direkte, uten timeavtale eller henvisning."
+						]
+					},
+					"fetchedAt": "2026-11-18T13:44:34Z",
+					"verifiedAt": "2026-12-01T10:40:52Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "the referral quotes disagree or the negation is unclear"
+						}
+					],
+					"reason": "safety: the referral quotes disagree or the negation is unclear"
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [
+					"vold-og-overgrep",
+					"nodtjenester"
+				],
+				"providerType": "offentlig"
 			}
 		}
 	]
