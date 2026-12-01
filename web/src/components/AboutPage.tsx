@@ -1,12 +1,14 @@
 import { useArrivalFocus } from "../hooks/useArrivalFocus.ts"
 import { useTranslation } from "../i18n/LanguageProvider.tsx"
 import { generalReportHref, REPORT_ADDRESS } from "../services/contactActions.ts"
+import { CREDITS } from "../services/credits.ts"
+import { CreditsSection } from "./CreditsSection.tsx"
 import { PageHead } from "./PageHead.tsx"
 
 // The day the about.* text last changed, as ISO. Bump it in the same commit as any edit to
 // those strings, in both languages. tests/about.test.tsx pins a hash of the text and fails
 // until the date and the hash are updated together.
-export const ABOUT_UPDATED = "2026-11-04"
+export const ABOUT_UPDATED = "2026-12-01"
 
 // 2026-11-04 → 04.11.2026, the date style the rest of Varde's UI uses.
 function displayDate(iso: string): string {
@@ -14,12 +16,23 @@ function displayDate(iso: string): string {
 	return `${day}.${month}.${year}`
 }
 
-const plainSections = [
+const introSections = [
 	["what", "about.whatHeading", "about.whatBody"],
 	["not", "about.notHeading", "about.notBody"],
 	["sources", "about.sourcesHeading", "about.sourcesBody"],
-	["liability", "about.liabilityHeading", "about.liabilityBody"],
 ] as const
+
+function PlainSection({ id, heading, body }: { id: string; heading: string; body: string }) {
+	const t = useTranslation()
+	return (
+		<section aria-labelledby={`about-${id}`} className="grid gap-2">
+			<h2 id={`about-${id}`} className="text-2xl">
+				{t(heading)}
+			</h2>
+			<p>{t(body)}</p>
+		</section>
+	)
+}
 
 export function AboutPage({ arrival }: { arrival: number }) {
 	const t = useTranslation()
@@ -31,14 +44,11 @@ export function AboutPage({ arrival }: { arrival: number }) {
 			<h1 ref={ref} tabIndex={-1} className="text-4xl">
 				{t("about.heading")}
 			</h1>
-			{plainSections.map(([id, heading, body]) => (
-				<section key={id} aria-labelledby={`about-${id}`} className="grid gap-2">
-					<h2 id={`about-${id}`} className="text-2xl">
-						{t(heading)}
-					</h2>
-					<p>{t(body)}</p>
-				</section>
+			{introSections.map(([id, heading, body]) => (
+				<PlainSection key={id} id={id} heading={heading} body={body} />
 			))}
+			<CreditsSection credits={CREDITS} />
+			<PlainSection id="liability" heading="about.liabilityHeading" body="about.liabilityBody" />
 			{/* The footer's "Meld feil" link lands here. The address is plain text so it can be
 			    copied on a device with no mail app, where a bare mailto: link does nothing. */}
 			<section aria-labelledby="meld-feil" className="grid gap-2">
