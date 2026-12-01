@@ -21,6 +21,7 @@ const sections = {
 		"Hva Varde ikke er",
 		"Hvor opplysningene kommer fra",
 		"Kilder og lisenser",
+		"VardeBot",
 		"Ansvar",
 		"Meld feil",
 		"Personvern",
@@ -31,6 +32,7 @@ const sections = {
 		"What Varde is not",
 		"Where the information comes from",
 		"Sources and licenses",
+		"VardeBot",
 		"Liability",
 		"Report an error",
 		"Privacy",
@@ -52,6 +54,22 @@ test.each([
 	)
 	expect(headings).toEqual(sections[lang])
 })
+
+test.each(["/om", "/en/om"])(
+	"%s explains VardeBot and gives the robots.txt lines",
+	async (path) => {
+		stubDataFiles()
+		window.history.replaceState(null, "", path)
+		render(<App />)
+		const heading = await screen.findByRole("heading", { level: 2, name: "VardeBot" })
+		expect(heading).toHaveAttribute("id", "vardebot")
+		const section = heading.closest("section") as HTMLElement
+		const pre = section.querySelector("pre") as HTMLPreElement
+		expect(pre).toHaveAttribute("lang", "en")
+		expect(pre.textContent).toBe("User-agent: VardeBot\nDisallow: /")
+		expect(within(section).getByText(REPORT_ADDRESS).tagName).toBe("STRONG")
+	}
+)
 
 test("the report section shows the address as text and a mailto link with a subject", async () => {
 	stubDataFiles()
@@ -154,7 +172,7 @@ test("with no credit lines the whole section is left out", () => {
 // fails: set ABOUT_UPDATED in AboutPage.tsx to today, then copy the new hash and that date
 // into ABOUT_TEXT_PIN below.
 const ABOUT_TEXT_PIN = {
-	hash: "a29ce01c3ece546e24f2feaba6147cff0d30cf1652986b0bb630cf29cb9667cb",
+	hash: "4f3985a84343978a405639d35d78f7b52d36d7180d55c658a2e231755e769586",
 	date: "2026-12-01",
 }
 

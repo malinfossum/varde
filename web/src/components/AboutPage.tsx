@@ -4,6 +4,7 @@ import { generalReportHref, REPORT_ADDRESS } from "../services/contactActions.ts
 import { CREDITS } from "../services/credits.ts"
 import { CreditsSection } from "./CreditsSection.tsx"
 import { PageHead } from "./PageHead.tsx"
+import { VardeBotSection } from "./VardeBotSection.tsx"
 
 // The day the about.* text last changed, as ISO. Bump it in the same commit as any edit to
 // those strings, in both languages. tests/about.test.tsx pins a hash of the text and fails
@@ -48,6 +49,7 @@ export function AboutPage({ arrival }: { arrival: number }) {
 				<PlainSection key={id} id={id} heading={heading} body={body} />
 			))}
 			<CreditsSection credits={CREDITS} />
+			<VardeBotSection />
 			<PlainSection id="liability" heading="about.liabilityHeading" body="about.liabilityBody" />
 			{/* The footer's "Meld feil" link lands here. The address is plain text so it can be
 			    copied on a device with no mail app, where a bare mailto: link does nothing. */}
