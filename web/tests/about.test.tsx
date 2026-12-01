@@ -3,9 +3,12 @@ import { render, screen, within } from "@testing-library/react"
 import { afterEach, expect, test } from "vitest"
 import { App } from "../src/App.tsx"
 import { ABOUT_UPDATED } from "../src/components/AboutPage.tsx"
+import { CreditsSection } from "../src/components/CreditsSection.tsx"
 import en from "../src/i18n/en.json"
+import { LanguageProvider } from "../src/i18n/LanguageProvider.tsx"
 import nb from "../src/i18n/nb.json"
 import { REPORT_ADDRESS } from "../src/services/contactActions.ts"
+import { CREDITS } from "../src/services/credits.ts"
 import { stubDataFiles } from "./stubData.ts"
 
 afterEach(() => {
@@ -17,6 +20,7 @@ const sections = {
 		"Hva Varde er",
 		"Hva Varde ikke er",
 		"Hvor opplysningene kommer fra",
+		"Kilder og lisenser",
 		"Ansvar",
 		"Meld feil",
 		"Personvern",
@@ -26,6 +30,7 @@ const sections = {
 		"What Varde is",
 		"What Varde is not",
 		"Where the information comes from",
+		"Sources and licenses",
 		"Liability",
 		"Report an error",
 		"Privacy",
@@ -76,15 +81,89 @@ test("the new alias replaces the old one, and the page says when the text last c
 	).toBeInTheDocument()
 })
 
+const creditsHeading = { nb: "Kilder og lisenser", en: "Sources and licenses" }
+
+test.each([
+	["/om", "nb"],
+	["/en/om", "en"],
+] as const)(
+	"%s renders every line of data/credits.json in file order, in Norwegian",
+	async (path, lang) => {
+		expect(CREDITS.length).toBeGreaterThan(0)
+		stubDataFiles()
+		window.history.replaceState(null, "", path)
+		render(<App />)
+		const heading = await screen.findByRole("heading", { level: 2, name: creditsHeading[lang] })
+		expect(heading).toHaveAttribute("id", "kilder-og-lisenser")
+		const section = heading.closest("section") as HTMLElement
+		const list = within(section).getByRole("list")
+		expect(list).toHaveAttribute("lang", "nb")
+		expect(list).toHaveAttribute("role", "list")
+		const items = within(list).getAllByRole("listitem")
+		expect(items).toHaveLength(CREDITS.length)
+		CREDITS.forEach((credit, i) => {
+			const item = items[i] as HTMLElement
+			expect(within(item).getByText(credit.line).tagName).toBe("P")
+			expect(within(item).getByRole("link")).toHaveAttribute("href", credit.link)
+		})
+	}
+)
+
+test.each([
+	[
+		"/om",
+		"Kilder og lisenser",
+		["Norsk lisens for offentlige data (NLOD) 2.0", "https://data.norge.no/nlod/no/2.0"],
+		[
+			"Creative Commons Navngivelse 4.0 (CC BY 4.0)",
+			"https://creativecommons.org/licenses/by/4.0/deed.no",
+		],
+	],
+	[
+		"/en/om",
+		"Sources and licenses",
+		["Norwegian Licence for Open Government Data (NLOD) 2.0", "https://data.norge.no/nlod/en/2.0"],
+		[
+			"Creative Commons Attribution 4.0 (CC BY 4.0)",
+			"https://creativecommons.org/licenses/by/4.0/deed.en",
+		],
+	],
+] as const)("%s links the licenses in its own language", async (path, name, nlod, ccBy) => {
+	stubDataFiles()
+	window.history.replaceState(null, "", path)
+	render(<App />)
+	const section = (await screen.findByRole("heading", { level: 2, name })).closest(
+		"section"
+	) as HTMLElement
+	for (const [text, href] of [nlod, ccBy]) {
+		expect(within(section).getByRole("link", { name: text })).toHaveAttribute("href", href)
+	}
+})
+
+test("with no credit lines the whole section is left out", () => {
+	render(
+		<LanguageProvider lang="nb">
+			<CreditsSection credits={[]} />
+		</LanguageProvider>
+	)
+	expect(document.getElementById("kilder-og-lisenser")).toBeNull()
+	expect(screen.queryByRole("heading")).toBeNull()
+})
+
 // The About text and its "last changed" date move together. Edit any about.* string and this
 // fails: set ABOUT_UPDATED in AboutPage.tsx to today, then copy the new hash and that date
 // into ABOUT_TEXT_PIN below.
 const ABOUT_TEXT_PIN = {
-	hash: "02c48a833f5190d8771563f834224d33b717a984d10acb88682283eb9b566cea",
-	date: "2026-11-04",
+	hash: "a29ce01c3ece546e24f2feaba6147cff0d30cf1652986b0bb630cf29cb9667cb",
+	date: "2026-12-01",
 }
 
-test("the About date was bumped with the last change to the About text", () => {
+type CreditText = { line: string; link: string; hosts: readonly string[] }
+
+// The about.* strings in both languages, plus each credit's line and link in file order: all of
+// it shows on the page, so any change moves the date, and so does REPORT_ADDRESS, the notice's
+// contact. A credit's hosts never show, so they don't.
+function aboutTextHash(credits: readonly CreditText[]): string {
 	const text = Object.fromEntries(
 		Object.entries({ nb, en }).map(([lang, strings]) => [
 			lang,
@@ -94,12 +173,26 @@ test("the About date was bumped with the last change to the About text", () => {
 				.map((key) => [key, strings[key as keyof typeof strings]]),
 		])
 	)
-	const hash = createHash("sha256").update(JSON.stringify(text)).digest("hex")
+	const lines = credits.map(({ line, link }) => [line, link])
+	return createHash("sha256")
+		.update(JSON.stringify({ ...text, credits: lines, address: REPORT_ADDRESS }))
+		.digest("hex")
+}
+
+test("the About date was bumped with the last change to the About text", () => {
 	expect(
-		hash,
+		aboutTextHash(CREDITS),
 		"About text changed: bump ABOUT_UPDATED and update ABOUT_TEXT_PIN (hash + date)"
 	).toBe(ABOUT_TEXT_PIN.hash)
 	expect(ABOUT_UPDATED, "ABOUT_UPDATED must match the date pinned with the hash").toBe(
 		ABOUT_TEXT_PIN.date
 	)
+})
+
+test("a credit's hosts don't move the date, its line does", () => {
+	const hash = aboutTextHash(CREDITS)
+	const otherHosts = CREDITS.map((c) => ({ ...c, hosts: ["example.no"] }))
+	expect(aboutTextHash(otherHosts)).toBe(hash)
+	const otherLine = CREDITS.map((c, i) => (i === 0 ? { ...c, line: `${c.line} ` } : c))
+	expect(aboutTextHash(otherLine)).not.toBe(hash)
 })
