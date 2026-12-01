@@ -6,7 +6,7 @@
 		"national": "sha256:8328a4ca56a8a533da225bc68924404f2dc116bd04c23c4e03b1e78b980f042b",
 		"curated": "sha256:06e7e9b446ea93869685d40990d7a9fa401d4c9cbd0622394a2bee85c0abfc81",
 		"nklm": "2026-01-01",
-		"rules": 30
+		"rules": 31
 	},
 	"units": [
 		{
@@ -34,7 +34,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:27:31Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -93,7 +93,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:06:25Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -130,7 +130,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:06:25Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -168,7 +168,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:06:25Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -231,7 +231,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:33:19Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -269,7 +269,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:33:19Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -306,7 +306,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:33:19Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -343,7 +343,7 @@
 						"recordId": "0521"
 					},
 					"fetchedAt": "2026-11-18T13:33:19Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -382,7 +382,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:33:19Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -419,7 +419,7 @@
 						"recordId": "0521"
 					},
 					"fetchedAt": "2026-11-18T13:33:19Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -459,7 +459,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:33:19Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -514,7 +514,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:45:10Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -551,7 +551,7 @@
 						"recordId": "961381185"
 					},
 					"fetchedAt": "2026-11-18T13:45:10Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -590,7 +590,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:45:10Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -651,7 +651,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:46:12Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -689,7 +689,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:46:12Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -729,7 +729,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:46:12Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -759,7 +759,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://oyer.kommune.no/helse-og-velferd/helsetilbud/helsestasjonen/helsestasjon-for-ungdom/",
 					"fetchedAt": "2026-11-18T13:46:12Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -801,7 +801,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:46:12Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -860,7 +860,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:46:28Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -897,7 +897,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:46:28Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -938,7 +938,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:46:28Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -978,7 +978,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:46:28Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1033,7 +1033,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:46:59Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1071,7 +1071,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:46:59Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1112,7 +1112,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:46:59Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1152,7 +1152,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:46:59Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1189,7 +1189,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:46:59Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1246,7 +1246,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:48:27Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1283,7 +1283,7 @@
 						"recordId": "961381185"
 					},
 					"fetchedAt": "2026-11-18T13:48:27Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1322,7 +1322,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:48:27Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1352,7 +1352,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://oyer.kommune.no/helse-og-velferd/okonomi-bolig-og-sosiale-tjenester/nav-oyer/apningstider/",
 					"fetchedAt": "2026-11-18T13:48:27Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1393,7 +1393,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:48:27Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1450,7 +1450,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:49:23Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1487,7 +1487,7 @@
 						"recordId": "961381185"
 					},
 					"fetchedAt": "2026-11-18T13:49:23Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1526,7 +1526,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:49:23Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1564,7 +1564,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:49:23Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1608,7 +1608,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:49:23Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1663,7 +1663,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:50:31Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1700,7 +1700,7 @@
 						"recordId": "961381185"
 					},
 					"fetchedAt": "2026-11-18T13:50:31Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1739,7 +1739,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:50:31Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1769,7 +1769,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://oyer.kommune.no/helse-og-velferd/psykisk-helse-og-rus/utlevering-av-brukerutstyr/",
 					"fetchedAt": "2026-11-18T13:50:31Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1826,7 +1826,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:51:44Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1863,7 +1863,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:51:44Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1904,7 +1904,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:51:44Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1942,7 +1942,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:51:44Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1999,7 +1999,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:51:49Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2036,7 +2036,7 @@
 						"recordId": "961381185"
 					},
 					"fetchedAt": "2026-11-18T13:51:49Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2075,7 +2075,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:51:49Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2105,7 +2105,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://oyer.kommune.no/kultur-idrett-og-fritid/barn-og-ungdom/ungdomsklubb/",
 					"fetchedAt": "2026-11-18T13:51:49Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2143,7 +2143,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:51:49Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",

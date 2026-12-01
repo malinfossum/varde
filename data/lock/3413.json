@@ -6,7 +6,7 @@
 		"national": "sha256:8328a4ca56a8a533da225bc68924404f2dc116bd04c23c4e03b1e78b980f042b",
 		"curated": "sha256:993af58f94cd41efba62366330f3272332cd5aac41734a7a76c4e33417f9301d",
 		"nklm": "2026-01-01",
-		"rules": 30
+		"rules": 31
 	},
 	"units": [
 		{
@@ -30,7 +30,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:54:05Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -67,7 +67,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:54:05Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -99,7 +99,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.stange.kommune.no/kultur-og-frivillighet/kulturskolen/om-kulturskolen/",
 					"fetchedAt": "2026-11-18T13:54:05Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -131,7 +131,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.stange.kommune.no/kultur-og-frivillighet/kulturskolen/om-kulturskolen/",
 					"fetchedAt": "2026-11-18T13:54:05Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -172,7 +172,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:54:05Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -227,7 +227,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:53:11Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -264,7 +264,7 @@
 						"recordId": "970169717"
 					},
 					"fetchedAt": "2026-11-18T13:53:11Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -295,7 +295,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.stange.kommune.no/kultur-og-frivillighet/idrett-og-friluftsliv/idrettsanlegg/stange-svommehall/",
 					"fetchedAt": "2026-11-18T13:53:11Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -335,7 +335,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:53:11Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -390,7 +390,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:59:02Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -427,7 +427,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:59:02Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -460,7 +460,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.stange.kommune.no/sosiale-tjenester/introduksjonstilbud-for-flyktninger/",
 					"fetchedAt": "2026-11-18T13:59:02Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -492,7 +492,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.stange.kommune.no/sosiale-tjenester/introduksjonstilbud-for-flyktninger/",
 					"fetchedAt": "2026-11-18T13:59:02Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -533,7 +533,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:59:02Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -588,7 +588,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:34:20Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -625,7 +625,7 @@
 						"recordId": "970169717"
 					},
 					"fetchedAt": "2026-11-18T13:34:20Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -656,7 +656,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.stange.kommune.no/helse-og-mestring/barn-unge-og-familie/helsestasjon/barn-og-unge-med-funksjonsnedsettelse-og-eller-alvorlig-sykdom/barn-som-parorende/",
 					"fetchedAt": "2026-11-18T13:34:20Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -696,7 +696,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:34:20Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -751,7 +751,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:34:15Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -788,7 +788,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:34:15Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -821,7 +821,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.stange.kommune.no/helse-og-mestring/barn-unge-og-familie/helsestasjon/barn-og-unge-med-funksjonsnedsettelse-og-eller-alvorlig-sykdom/barn-med-alvorlig-sykdom-barnepalliasjon/",
 					"fetchedAt": "2026-11-18T13:34:15Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -853,7 +853,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.stange.kommune.no/helse-og-mestring/barn-unge-og-familie/helsestasjon/barn-og-unge-med-funksjonsnedsettelse-og-eller-alvorlig-sykdom/barn-med-alvorlig-sykdom-barnepalliasjon/",
 					"fetchedAt": "2026-11-18T13:34:15Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -893,7 +893,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:34:15Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -948,7 +948,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:56:26Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -985,7 +985,7 @@
 						"recordId": "970169717"
 					},
 					"fetchedAt": "2026-11-18T13:56:26Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1016,7 +1016,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.stange.kommune.no/sosiale-tjenester/bolig/bostotte/",
 					"fetchedAt": "2026-11-18T13:56:26Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1056,7 +1056,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:56:26Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1093,7 +1093,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:56:26Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1135,7 +1135,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:56:26Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1190,7 +1190,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:34:26Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1227,7 +1227,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:34:26Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1260,7 +1260,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.stange.kommune.no/helse-og-mestring/barn-unge-og-familie/helsestasjon/barn-og-unge-med-funksjonsnedsettelse-og-eller-alvorlig-sykdom/tjenestetilbudet/",
 					"fetchedAt": "2026-11-18T13:34:26Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1292,7 +1292,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.stange.kommune.no/helse-og-mestring/barn-unge-og-familie/helsestasjon/barn-og-unge-med-funksjonsnedsettelse-og-eller-alvorlig-sykdom/tjenestetilbudet/",
 					"fetchedAt": "2026-11-18T13:34:26Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1333,7 +1333,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:34:26Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1388,7 +1388,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:41:19Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1425,7 +1425,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:41:19Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1458,7 +1458,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.stange.kommune.no/helse-og-mestring/psykisk-helse-og-rus/stangehjelpa/barn-og-unge/pp-tjenesten/",
 					"fetchedAt": "2026-11-18T13:41:19Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1490,7 +1490,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.stange.kommune.no/helse-og-mestring/psykisk-helse-og-rus/stangehjelpa/barn-og-unge/pp-tjenesten/",
 					"fetchedAt": "2026-11-18T13:41:19Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1531,7 +1531,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:41:19Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1581,7 +1581,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:41:19Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1638,7 +1638,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:42:30Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1675,7 +1675,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:42:30Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1706,7 +1706,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.stange.kommune.no/helse-og-mestring/psykisk-helse-og-rus/stangehjelpa/om-oss-og-om-vart-samarbeid/slik-samarbeider-vi/",
 					"fetchedAt": "2026-11-18T13:42:30Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1746,7 +1746,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:42:30Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1776,7 +1776,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.stange.kommune.no/helse-og-mestring/psykisk-helse-og-rus/stangehjelpa/om-oss-og-om-vart-samarbeid/slik-samarbeider-vi/",
 					"fetchedAt": "2026-11-18T13:42:30Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1816,7 +1816,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:42:30Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1873,7 +1873,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:58:51Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1910,7 +1910,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:58:51Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1943,7 +1943,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.stange.kommune.no/sosiale-tjenester/bolig/startlan/",
 					"fetchedAt": "2026-11-18T13:58:51Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1983,7 +1983,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:58:51Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2022,7 +2022,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:58:51Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2077,7 +2077,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:33:25Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2114,7 +2114,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:33:25Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2147,7 +2147,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.stange.kommune.no/helse-og-mestring/barn-unge-og-familie/barnevern/",
 					"fetchedAt": "2026-11-18T13:33:25Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2187,7 +2187,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:33:25Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2226,7 +2226,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:33:25Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2265,7 +2265,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:33:25Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2321,7 +2321,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:35:03Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2358,7 +2358,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:35:03Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2390,7 +2390,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.stange.kommune.no/helse-og-mestring/barn-unge-og-familie/helsestasjon/helsestasjon-for-ungdom/",
 					"fetchedAt": "2026-11-18T13:35:03Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2422,7 +2422,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.stange.kommune.no/helse-og-mestring/barn-unge-og-familie/helsestasjon/helsestasjon-for-ungdom/",
 					"fetchedAt": "2026-11-18T13:35:03Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2462,7 +2462,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:35:03Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2500,7 +2500,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:35:03Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2559,7 +2559,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:53:16Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2596,7 +2596,7 @@
 						"recordId": "970169717"
 					},
 					"fetchedAt": "2026-11-18T13:53:16Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2627,7 +2627,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.stange.kommune.no/kultur-og-frivillighet/idrett-og-friluftsliv/idrettsanlegg/stangehallen/",
 					"fetchedAt": "2026-11-18T13:53:16Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2667,7 +2667,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:53:16Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2704,7 +2704,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:53:16Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2759,7 +2759,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:58:40Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2796,7 +2796,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:58:40Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2828,7 +2828,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.stange.kommune.no/sosiale-tjenester/bolig/soke-om-kommunal-bolig/omsorgsboliger/ottestad-bo-og-servicesenter/",
 					"fetchedAt": "2026-11-18T13:58:40Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2868,7 +2868,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:58:40Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2923,7 +2923,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:50:56Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2960,7 +2960,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:50:56Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3002,7 +3002,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:50:56Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3031,7 +3031,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.stange.kommune.no/kultur-og-frivillighet/aktiviteter-for-ungdom/",
 					"fetchedAt": "2026-11-18T13:50:56Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3072,7 +3072,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:50:56Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3102,7 +3102,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.stange.kommune.no/kultur-og-frivillighet/aktiviteter-for-ungdom/",
 					"fetchedAt": "2026-11-18T13:50:56Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3142,7 +3142,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:50:56Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3199,7 +3199,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:46:29Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3236,7 +3236,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:46:29Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3269,7 +3269,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.stange.kommune.no/helse-og-mestring/psykisk-helse-og-rus/stangehjelpa/voksne/stangehjelpa-aktivitetshus/",
 					"fetchedAt": "2026-11-18T13:46:29Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3301,7 +3301,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.stange.kommune.no/helse-og-mestring/psykisk-helse-og-rus/stangehjelpa/voksne/stangehjelpa-aktivitetshus/",
 					"fetchedAt": "2026-11-18T13:46:29Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3342,7 +3342,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:46:29Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3372,7 +3372,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.stange.kommune.no/helse-og-mestring/psykisk-helse-og-rus/stangehjelpa/voksne/stangehjelpa-aktivitetshus/",
 					"fetchedAt": "2026-11-18T13:46:29Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3410,7 +3410,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:46:29Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3467,7 +3467,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:53:05Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3504,7 +3504,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:53:05Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3533,7 +3533,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.stange.kommune.no/kultur-og-frivillighet/idrett-og-friluftsliv/idrettsanlegg/ottestadhallen/",
 					"fetchedAt": "2026-11-18T13:53:05Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3573,7 +3573,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:53:05Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3610,7 +3610,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:53:05Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3669,7 +3669,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:50:23Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3706,7 +3706,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:50:23Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3738,7 +3738,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.stange.kommune.no/kjonerudtunet/ottestad-frivilligsentral/",
 					"fetchedAt": "2026-11-18T13:50:23Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3770,7 +3770,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.stange.kommune.no/kjonerudtunet/ottestad-frivilligsentral/",
 					"fetchedAt": "2026-11-18T13:50:23Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3810,7 +3810,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:50:23Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3850,7 +3850,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:50:23Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3909,7 +3909,7 @@
 						"recordId": "871299722"
 					},
 					"fetchedAt": "2026-11-18T13:32:42Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3948,7 +3948,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:32:42Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4007,7 +4007,7 @@
 						"recordId": "879973112"
 					},
 					"fetchedAt": "2026-11-18T13:32:15Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4046,7 +4046,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:32:15Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4105,7 +4105,7 @@
 						"recordId": "918944184"
 					},
 					"fetchedAt": "2026-11-18T13:32:07Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4144,7 +4144,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:32:07Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4203,7 +4203,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:24:14Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4232,7 +4232,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.seniornett.no/lokalforening/stange/",
 					"fetchedAt": "2026-11-18T13:24:14Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4272,7 +4272,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:24:14Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4331,7 +4331,7 @@
 						"recordId": "927161222"
 					},
 					"fetchedAt": "2026-11-18T13:46:57Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4370,7 +4370,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:46:57Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4428,7 +4428,7 @@
 						"recordId": "971321946"
 					},
 					"fetchedAt": "2026-11-18T13:31:56Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4459,7 +4459,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://biodynamisk.no/",
 					"fetchedAt": "2026-11-18T13:31:56Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4499,7 +4499,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:31:56Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4558,7 +4558,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:31:42Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4617,7 +4617,7 @@
 						"recordId": "974489074"
 					},
 					"fetchedAt": "2026-11-18T13:31:53Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4656,7 +4656,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:31:53Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4693,7 +4693,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:31:53Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4752,7 +4752,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:31:52Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4811,7 +4811,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:58:46Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4848,7 +4848,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:58:46Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4880,7 +4880,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.stange.kommune.no/sosiale-tjenester/bolig/soke-om-kommunal-bolig/omsorgsboliger/vallset-bo-og-servicesenter/",
 					"fetchedAt": "2026-11-18T13:58:46Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4920,7 +4920,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:58:46Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4978,7 +4978,7 @@
 						"recordId": "983521525"
 					},
 					"fetchedAt": "2026-11-18T13:06:36Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5020,7 +5020,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:06:36Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5079,7 +5079,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:07:26Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5116,7 +5116,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:07:26Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5154,7 +5154,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:07:26Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5221,7 +5221,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:36:58Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5259,7 +5259,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:36:58Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5296,7 +5296,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:36:58Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5333,7 +5333,7 @@
 						"recordId": "0417"
 					},
 					"fetchedAt": "2026-11-18T13:36:58Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5366,7 +5366,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.stange.kommune.no/sosiale-tjenester/nav/",
 					"fetchedAt": "2026-11-18T13:59:12Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5407,7 +5407,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:36:58Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5444,7 +5444,7 @@
 						"recordId": "0417"
 					},
 					"fetchedAt": "2026-11-18T13:36:58Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5483,7 +5483,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:36:58Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5542,7 +5542,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:30:06Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5578,7 +5578,7 @@
 						"recordId": "993543519"
 					},
 					"fetchedAt": "2026-11-18T13:30:06Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5612,7 +5612,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.rodekors.no/lokalforeninger/hedmark/stange/",
 					"fetchedAt": "2026-11-18T13:30:06Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5653,7 +5653,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:30:06Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5712,7 +5712,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:30:01Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5771,7 +5771,7 @@
 						"recordId": "993869856"
 					},
 					"fetchedAt": "2026-11-18T13:19:47Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5802,7 +5802,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.njff.no/hedmark/romedalogvallset",
 					"fetchedAt": "2026-11-18T13:19:47Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5842,7 +5842,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:19:47Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5901,7 +5901,7 @@
 						"recordId": "996305783"
 					},
 					"fetchedAt": "2026-11-18T13:32:08Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5940,7 +5940,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:32:08Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5995,7 +5995,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:32:14Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -6032,7 +6032,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:32:14Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -6089,7 +6089,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:33:03Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -6126,7 +6126,7 @@
 						"recordId": "970169717"
 					},
 					"fetchedAt": "2026-11-18T13:33:03Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -6165,7 +6165,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:33:03Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -6203,7 +6203,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:33:03Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -6260,7 +6260,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:33:14Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -6297,7 +6297,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:33:14Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -6329,7 +6329,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.stange.kommune.no/barnehage-og-skole/slt-samordning-av-lokale-rus-og-kriminalitetsforebyggende-tiltak/",
 					"fetchedAt": "2026-11-18T13:33:14Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -6369,7 +6369,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:33:14Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -6424,7 +6424,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:33:30Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -6461,7 +6461,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:33:30Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -6494,7 +6494,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.stange.kommune.no/helse-og-mestring/barn-unge-og-familie/barnevern/fosterhjem-i-stange/",
 					"fetchedAt": "2026-11-18T13:33:30Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -6534,7 +6534,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:33:30Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -6572,7 +6572,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:33:30Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -6629,7 +6629,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:33:36Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -6666,7 +6666,7 @@
 						"recordId": "970169717"
 					},
 					"fetchedAt": "2026-11-18T13:33:36Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -6705,7 +6705,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:33:36Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -6762,7 +6762,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:33:53Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -6799,7 +6799,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:33:53Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -6841,7 +6841,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:33:53Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -6873,7 +6873,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.stange.kommune.no/helse-og-mestring/barn-unge-og-familie/helsestasjon/",
 					"fetchedAt": "2026-11-18T13:33:53Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -6913,7 +6913,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:33:53Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -6951,7 +6951,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:33:53Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -7007,7 +7007,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:34:36Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -7044,7 +7044,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:34:36Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -7085,7 +7085,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:34:36Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -7125,7 +7125,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:34:36Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -7180,7 +7180,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:34:58Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -7217,7 +7217,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:34:58Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -7258,7 +7258,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:34:58Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -7298,7 +7298,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:34:58Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -7336,7 +7336,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:34:58Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -7393,7 +7393,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:35:20Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -7430,7 +7430,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:35:20Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -7471,7 +7471,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:35:20Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -7511,7 +7511,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:35:20Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -7549,7 +7549,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:35:20Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -7586,7 +7586,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:35:20Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -7643,7 +7643,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:35:31Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -7680,7 +7680,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:35:31Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -7721,7 +7721,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:35:31Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -7761,7 +7761,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:35:31Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -7799,7 +7799,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:35:31Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -7856,7 +7856,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:35:36Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -7893,7 +7893,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:35:36Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -7933,7 +7933,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:35:36Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -7988,7 +7988,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:35:58Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -8025,7 +8025,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:35:58Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -8066,7 +8066,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:35:58Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -8106,7 +8106,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:35:58Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -8161,7 +8161,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:36:03Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -8198,7 +8198,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:36:03Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -8239,7 +8239,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:36:03Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -8279,7 +8279,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:36:03Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -8334,7 +8334,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:36:14Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -8371,7 +8371,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:36:14Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -8413,7 +8413,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:36:14Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -8445,7 +8445,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.stange.kommune.no/helse-og-mestring/friskliv-og-forebygging/frisklivssentralen/",
 					"fetchedAt": "2026-11-18T13:36:14Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -8486,7 +8486,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:36:14Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -8528,7 +8528,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:36:14Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -8583,7 +8583,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:36:47Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -8620,7 +8620,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:36:47Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -8662,7 +8662,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:36:47Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -8694,7 +8694,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.stange.kommune.no/helse-og-mestring/fysioterapi-ergoterapi-rehabilitering/frisklivssentralen/",
 					"fetchedAt": "2026-11-18T13:36:47Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -8735,7 +8735,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:36:47Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -8777,7 +8777,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:36:47Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -8832,7 +8832,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:37:57Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -8869,7 +8869,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:37:57Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -8901,7 +8901,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.stange.kommune.no/helse-og-mestring/psykisk-helse-og-rus/parenthood-rus/",
 					"fetchedAt": "2026-11-18T13:37:57Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -8941,7 +8941,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:37:57Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -8979,7 +8979,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:37:57Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -9036,7 +9036,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:38:08Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -9073,7 +9073,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:38:08Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -9113,7 +9113,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:38:08Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -9152,7 +9152,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:38:08Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -9207,7 +9207,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:38:13Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -9244,7 +9244,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:38:13Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -9276,7 +9276,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.stange.kommune.no/helse-og-mestring/psykisk-helse-og-rus/slt-samordning-av-lokale-rus-og-kriminalitetsforebyggende-tiltak/",
 					"fetchedAt": "2026-11-18T13:38:13Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -9316,7 +9316,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:38:13Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -9371,7 +9371,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:38:46Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -9408,7 +9408,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:38:46Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -9440,7 +9440,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.stange.kommune.no/helse-og-mestring/psykisk-helse-og-rus/stangehjelpa/barn-og-unge/foreldreveiledningskurs/",
 					"fetchedAt": "2026-11-18T13:38:46Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -9480,7 +9480,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:38:46Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -9535,7 +9535,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:39:45Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -9572,7 +9572,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:39:45Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -9604,7 +9604,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.stange.kommune.no/helse-og-mestring/psykisk-helse-og-rus/stangehjelpa/barn-og-unge/kurs-og-aktivitetstilbud-1/foreldreveiledningskurs/",
 					"fetchedAt": "2026-11-18T13:39:45Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -9644,7 +9644,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:39:45Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -9699,7 +9699,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:40:25Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -9736,7 +9736,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:40:25Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -9775,7 +9775,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:40:25Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -9830,7 +9830,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:40:41Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -9867,7 +9867,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:40:41Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -9908,7 +9908,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:40:41Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -9946,7 +9946,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:40:41Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -10003,7 +10003,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:40:52Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -10040,7 +10040,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:40:52Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -10072,7 +10072,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.stange.kommune.no/helse-og-mestring/psykisk-helse-og-rus/stangehjelpa/barn-og-unge/kurs-og-aktivitetstilbud-1/sykkelverksted/",
 					"fetchedAt": "2026-11-18T13:40:52Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -10112,7 +10112,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:40:52Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -10151,7 +10151,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:40:52Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -10206,7 +10206,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:41:08Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -10243,7 +10243,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:41:08Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -10282,7 +10282,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:41:08Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -10337,7 +10337,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:41:14Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -10374,7 +10374,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:41:14Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -10412,7 +10412,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:41:14Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -10467,7 +10467,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:41:25Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -10504,7 +10504,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:41:25Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -10542,7 +10542,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:41:25Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -10581,7 +10581,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:41:25Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -10638,7 +10638,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:41:52Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -10675,7 +10675,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:41:52Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -10716,7 +10716,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:41:52Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -10754,7 +10754,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:41:52Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -10811,7 +10811,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:42:02Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -10848,7 +10848,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:42:02Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -10880,7 +10880,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.stange.kommune.no/helse-og-mestring/psykisk-helse-og-rus/stangehjelpa/barn-og-unge/sykkelverksted/",
 					"fetchedAt": "2026-11-18T13:42:02Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -10920,7 +10920,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:42:02Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -10958,7 +10958,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:42:02Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -11012,7 +11012,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:42:24Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -11051,7 +11051,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:42:24Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -11090,7 +11090,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:42:24Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -11130,7 +11130,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:42:24Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -11170,7 +11170,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:42:24Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -11227,7 +11227,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:42:35Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -11264,7 +11264,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:42:35Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -11304,7 +11304,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:42:35Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -11359,7 +11359,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:42:40Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -11396,7 +11396,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:42:40Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -11434,7 +11434,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:42:40Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -11489,7 +11489,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:43:35Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -11526,7 +11526,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:43:35Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -11558,7 +11558,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.stange.kommune.no/helse-og-mestring/psykisk-helse-og-rus/stangehjelpa/voksne/kurs-og-aktivitetstilbud/foreldreveiledningskurs-1/",
 					"fetchedAt": "2026-11-18T13:43:35Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -11598,7 +11598,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:43:35Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -11653,7 +11653,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:44:03Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -11690,7 +11690,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:44:03Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -11729,7 +11729,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:44:03Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -11784,7 +11784,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:44:19Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -11821,7 +11821,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:44:19Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -11862,7 +11862,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:44:19Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -11900,7 +11900,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:44:19Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -11957,7 +11957,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:44:30Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -11994,7 +11994,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:44:30Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -12026,7 +12026,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.stange.kommune.no/helse-og-mestring/psykisk-helse-og-rus/stangehjelpa/voksne/kurs-og-aktivitetstilbud/sykkelverksted-1/",
 					"fetchedAt": "2026-11-18T13:44:30Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -12066,7 +12066,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:44:30Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -12105,7 +12105,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:44:30Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -12160,7 +12160,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:44:35Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -12197,7 +12197,7 @@
 						"recordId": "970169717"
 					},
 					"fetchedAt": "2026-11-18T13:44:35Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -12237,7 +12237,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:44:35Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -12269,7 +12269,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.stange.kommune.no/helse-og-mestring/psykisk-helse-og-rus/stangehjelpa/voksne/kurs-og-aktivitetstilbud/traumekurs/",
 					"fetchedAt": "2026-11-18T13:44:35Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -12309,7 +12309,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:44:35Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -12364,7 +12364,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:44:57Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -12401,7 +12401,7 @@
 						"recordId": "970169717"
 					},
 					"fetchedAt": "2026-11-18T13:44:57Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -12441,7 +12441,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:44:57Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -12473,7 +12473,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.stange.kommune.no/helse-og-mestring/psykisk-helse-og-rus/stangehjelpa/voksne/kurs-og-aktivitetstilbud/traumekurs_2/",
 					"fetchedAt": "2026-11-18T13:44:57Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -12513,7 +12513,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:44:57Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -12568,7 +12568,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:45:19Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -12605,7 +12605,7 @@
 						"recordId": "970169717"
 					},
 					"fetchedAt": "2026-11-18T13:45:19Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -12645,7 +12645,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:45:19Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -12677,7 +12677,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.stange.kommune.no/helse-og-mestring/psykisk-helse-og-rus/stangehjelpa/voksne/kurs-og-aktivitetstilbud/traumekurs_3/",
 					"fetchedAt": "2026-11-18T13:45:19Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -12717,7 +12717,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:45:19Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -12772,7 +12772,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:45:51Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -12809,7 +12809,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:45:51Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -12848,7 +12848,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:45:51Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -12903,7 +12903,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:45:57Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -12940,7 +12940,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:45:57Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -12978,7 +12978,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:45:57Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -13033,7 +13033,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:46:02Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -13070,7 +13070,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:46:02Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -13108,7 +13108,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:46:02Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -13147,7 +13147,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:46:02Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -13204,7 +13204,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:46:18Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -13241,7 +13241,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:46:18Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -13282,7 +13282,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:46:18Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -13320,7 +13320,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:46:18Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -13377,7 +13377,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:46:46Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -13414,7 +13414,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:46:46Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -13446,7 +13446,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.stange.kommune.no/helse-og-mestring/psykisk-helse-og-rus/stangehjelpa/voksne/sykkelverksted-1/",
 					"fetchedAt": "2026-11-18T13:46:46Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -13486,7 +13486,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:46:46Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -13516,7 +13516,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.stange.kommune.no/helse-og-mestring/psykisk-helse-og-rus/stangehjelpa/voksne/sykkelverksted-1/",
 					"fetchedAt": "2026-11-18T13:46:46Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -13573,7 +13573,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:46:52Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -13610,7 +13610,7 @@
 						"recordId": "970169717"
 					},
 					"fetchedAt": "2026-11-18T13:46:52Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -13649,7 +13649,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:46:52Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -13687,7 +13687,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:46:52Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -13741,7 +13741,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:46:58Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -13778,7 +13778,7 @@
 						"recordId": "970169717"
 					},
 					"fetchedAt": "2026-11-18T13:46:58Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -13818,7 +13818,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:46:58Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -13850,7 +13850,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.stange.kommune.no/helse-og-mestring/psykisk-helse-og-rus/stangehjelpa/voksne/traumekurs/",
 					"fetchedAt": "2026-11-18T13:46:58Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -13890,7 +13890,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:46:58Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -13945,7 +13945,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:47:09Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -13982,7 +13982,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:47:09Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -14022,7 +14022,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:47:09Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -14077,7 +14077,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:47:19Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -14114,7 +14114,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:47:19Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -14152,7 +14152,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:47:19Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -14207,7 +14207,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:51:12Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -14244,7 +14244,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:51:12Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -14277,7 +14277,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.stange.kommune.no/kultur-og-frivillighet/arrangement/dans-pa-stien/",
 					"fetchedAt": "2026-11-18T13:51:12Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -14318,7 +14318,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:51:12Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -14373,7 +14373,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:51:17Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -14410,7 +14410,7 @@
 						"recordId": "970169717"
 					},
 					"fetchedAt": "2026-11-18T13:51:17Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -14441,7 +14441,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.stange.kommune.no/kultur-og-frivillighet/arrangement/ingeborgdagene/",
 					"fetchedAt": "2026-11-18T13:51:17Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -14481,7 +14481,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:51:17Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -14536,7 +14536,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:51:28Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -14573,7 +14573,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:51:28Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -14605,7 +14605,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.stange.kommune.no/kultur-og-frivillighet/arrangement/konnband-tett-pa/",
 					"fetchedAt": "2026-11-18T13:51:28Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -14645,7 +14645,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:51:28Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -14700,7 +14700,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:52:01Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -14737,7 +14737,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:52:01Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -14770,7 +14770,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.stange.kommune.no/kultur-og-frivillighet/frivillighet/digihjelpen/",
 					"fetchedAt": "2026-11-18T13:52:01Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -14810,7 +14810,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:52:01Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -14855,7 +14855,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:52:01Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -14912,7 +14912,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:52:06Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -14949,7 +14949,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:52:06Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -14981,7 +14981,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.stange.kommune.no/kultur-og-frivillighet/frivillighet/frivillig-i-stange/",
 					"fetchedAt": "2026-11-18T13:52:06Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -15021,7 +15021,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:52:06Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -15076,7 +15076,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:53:22Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -15113,7 +15113,7 @@
 						"recordId": "970169717"
 					},
 					"fetchedAt": "2026-11-18T13:53:22Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -15144,7 +15144,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.stange.kommune.no/kultur-og-frivillighet/idrett-og-friluftsliv/idrettsradet/",
 					"fetchedAt": "2026-11-18T13:53:22Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -15184,7 +15184,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:53:22Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -15222,7 +15222,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:53:22Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -15277,7 +15277,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:54:16Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -15314,7 +15314,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:54:16Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -15346,7 +15346,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.stange.kommune.no/kultur-og-frivillighet/kulturskolen/undervisningstilbud/",
 					"fetchedAt": "2026-11-18T13:54:16Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -15386,7 +15386,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:54:16Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -15441,7 +15441,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:55:37Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -15478,7 +15478,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:55:37Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -15518,7 +15518,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:55:37Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -15573,7 +15573,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:58:29Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -15610,7 +15610,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:58:29Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -15648,7 +15648,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:58:29Z",
-					"verifiedAt": "2026-12-01T13:10:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
