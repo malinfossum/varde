@@ -4,14 +4,13 @@ import type { Get } from "../net/crawler.ts"
 import type { Robots } from "../net/robots.ts"
 import {
 	type BrregUnit,
-	departmentsQuery,
-	kommuneDepartments,
 	kommuneRecords,
 	kommuneSites,
 	kommuneSitesQuery,
 	kommuneSwitchboards,
 	namedQuery,
 	readBrreg,
+	readDepartments,
 	unitsQuery,
 } from "../registers/brreg.ts"
 import { readJson } from "../registers/json.ts"
@@ -105,9 +104,7 @@ async function discoverKommune(
 	// The kommune's departments are read only to tell its own units from the rest: they never
 	// become units or pages of their own.
 	const departments =
-		kommuneOrg === undefined
-			? undefined
-			: await readBrreg(o.get, "enheter", departmentsQuery(kommune.code))
+		kommuneOrg === undefined ? undefined : await readDepartments(o.get, kommuneOrg)
 	const units = sortUnits(reads.flatMap((r) => r.units))
 	for (const u of units) if (u.website !== undefined) addProvider(o.allowList, u.website)
 	const host = site === undefined ? undefined : httpsHost(site)
@@ -138,7 +135,7 @@ async function discoverKommune(
 		kommune: kommune.code,
 		name: kommune.name,
 		discoveredAt: o.now(),
-		brregComplete: reads.every((r) => r.complete) && departments?.complete !== false,
+		brregComplete: reads.every((r) => r.complete),
 		allSitemapUrls: sitemaps.urls.map((u) => u.loc),
 		units,
 		pages,
@@ -155,8 +152,10 @@ async function discoverKommune(
 	}
 	if (board !== undefined) discovery.switchboard = board
 	if (kommuneOrg !== undefined) discovery.kommuneOrg = kommuneOrg
-	if (kommuneOrg !== undefined && departments !== undefined)
-		discovery.departments = kommuneDepartments(kommuneOrg, departments.units)
+	if (departments !== undefined) {
+		discovery.departments = departments.departments
+		discovery.departmentsComplete = departments.complete
+	}
 	return discovery
 }
 
@@ -220,6 +219,8 @@ export async function discover(o: DiscoverOptions): Promise<DiscoverRun> {
 	)
 	for (const r of results) {
 		if (!r.brregComplete) problems.push(`${r.kommune}: a Brreg read was incomplete`)
+		if (r.departmentsComplete === false)
+			problems.push(`${r.kommune}: the Brreg department read was incomplete`)
 		if (r.site?.sitemap === "none") problems.push(`${r.kommune}: no sitemap could be read`)
 	}
 

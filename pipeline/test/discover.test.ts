@@ -44,7 +44,7 @@ function web(): Record<string, Route> {
 		[kommuneSitesQuery(0)]: json(fixture("brreg/komm.json")),
 		[unitsQuery("underenheter", "3405", UNIT_CODES)(0)]: json(fixture("brreg/units.json")),
 		[unitsQuery("enheter", "3405", ORGANISATION_CODES)(0)]: EMPTY,
-		[departmentsQuery("3405")(0)]: json({
+		[departmentsQuery("999999981")(0)]: json({
 			_embedded: {
 				enheter: [
 					{
@@ -57,6 +57,7 @@ function web(): Record<string, Route> {
 			},
 			page: { totalPages: 1 },
 		}),
+		[departmentsQuery("999999972")(0)]: EMPTY,
 		...Object.fromEntries(NAMED_UNITS.map((n) => [namedQuery("3405", n)(0), EMPTY])),
 		[wpQuery("dinutvei", 1)]: json(
 			[
@@ -126,7 +127,12 @@ describe("discover", () => {
 		const { result } = await run()
 		expect(result.kommuner).toHaveLength(1)
 		const k = result.kommuner[0]
-		expect(k).toMatchObject({ kommune: "3405", name: "Lillehammer", brregComplete: true })
+		expect(k).toMatchObject({
+			kommune: "3405",
+			name: "Lillehammer",
+			brregComplete: true,
+			departmentsComplete: true,
+		})
 		expect(k?.units.map((u) => u.orgNumber)).toEqual(["999999991"])
 		expect(k?.switchboard).toEqual({ phone: "62 00 00 00", orgNumber: "999999981" })
 		expect(k?.departments).toEqual(["999999972"])
@@ -156,6 +162,17 @@ describe("discover", () => {
 		expect(k?.switchboard).toBeUndefined()
 		expect(k?.kommuneOrg).toBe("999999981")
 		expect(k?.departments).toEqual(["999999972"])
+	})
+
+	it("reports a failed department read on its own line, apart from the unit reads", async () => {
+		const routes = web()
+		delete routes[departmentsQuery("999999972")(0)]
+		const { result } = await run(routes)
+		const k = result.kommuner[0]
+		expect(k).toMatchObject({ brregComplete: true, departmentsComplete: false })
+		expect(k?.departments).toEqual(["999999972"])
+		expect(result.problems).toContain("3405: the Brreg department read was incomplete")
+		expect(result.problems).not.toContain("3405: a Brreg read was incomplete")
 	})
 
 	it("lists Nav offices and catalogue findings nationally, and allow-lists their hosts", async () => {
