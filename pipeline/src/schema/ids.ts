@@ -3,7 +3,8 @@ import { foldNorwegian, normaliseUrl } from "../text/normalise.ts"
 
 // One unit, one id. Brreg org number first; without one, the Kartverket adresseid plus a
 // name slug, so two services at one address stay apart; without either, the page's own URL
-// (ruled 01.12.2026), normalised, its query kept so two pages never share an id.
+// (ruled 01.12.2026), normalized to lowercase with its query kept. Pages whose URLs differ only
+// in case, scheme, www or a trailing slash share an id and become one unit.
 export const UnitId = z
 	.string()
 	.regex(/^(?:org:\d{9}|adr:[^:\s]+:[a-z0-9-]+|url:[^\s/]+\.[^\s/]+(?:\/\S*)?)$/)

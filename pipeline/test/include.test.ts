@@ -182,7 +182,7 @@ describe("matchUnits", () => {
 		expect(result.noUnitId).toBe(1)
 	})
 
-	it("gives a page with no unit and no address a URL id when it carries its own contact details or a known category", () => {
+	it("gives a page with no unit and no address a URL id when it carries its own contact details or a known category, never the switchboard or an email outside a contact block", () => {
 		const heading = (h1: string) => ({
 			field: "name" as const,
 			value: h1,
@@ -213,6 +213,18 @@ describe("matchUnits", () => {
 				page(`${K}/barnevern/`, { candidates: [heading("Barnevernet")] }),
 				page(`${K}/nyheter/`, { candidates: [heading("Nyheter")] }),
 				page(`${K}/brreg/`, { candidates: [heading("Kontoret"), fromRegister] }),
+				page(`${K}/sentralbord/`, {
+					candidates: [
+						heading("Om kommunen"),
+						{ ...own("phone", "61 00 00 02"), rank: 3, role: "Sentralbord" },
+					],
+				}),
+				page(`${K}/soknad/`, {
+					candidates: [
+						heading("Søknad"),
+						{ ...own("email", "post@b.no"), origin: "unitPage" as const },
+					],
+				}),
 			],
 		})
 		expect(
@@ -238,7 +250,7 @@ describe("matchUnits", () => {
 				"no register unit matches the page",
 			],
 		])
-		expect(result.noUnitId).toBe(2)
+		expect(result.noUnitId).toBe(4)
 	})
 
 	it("keeps the address id ahead of the URL id for a page with no unit", () => {

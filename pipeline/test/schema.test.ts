@@ -264,7 +264,7 @@ describe("unitId", () => {
 		expect(() => unitId({ name: "X" })).toThrow()
 	})
 
-	it("falls back to the page URL last, normalised, query kept", () => {
+	it("falls back to the page URL last, normalized, query kept", () => {
 		expect(
 			unitId({ pageUrl: "https://www.Eksempel.kommune.no/Helse/Rus/?id=7", name: "Rusteamet" })
 		).toBe("url:eksempel.kommune.no/helse/rus?id=7")

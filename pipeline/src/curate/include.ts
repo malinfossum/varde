@@ -52,9 +52,14 @@ export const pageAddress = (page: ExtractedPage) => candidateValue(page, "addres
 // A page with no register unit and no address becomes a unit by its URL only when it looks like
 // a service: its own phone, email or opening hours (a register value does not count), or a known
 // category. Every other kommune info page would be one more inclusion question (ruled 01.12.2026).
-const OWN_CONTACT = new Set(["phone", "email", "openingHours"])
+// The kommune switchboard is never the page's own phone, and an email counts only from a contact
+// block: one read from body text is as often the kommune's postmottak (ruled 01.12.2026).
 const hasOwnContact = (page: ExtractedPage) =>
-	page.candidates.some((c) => OWN_CONTACT.has(c.field) && c.origin !== "register")
+	page.candidates.some((c) => {
+		if (c.field === "phone") return c.origin !== "register" && c.role !== "Sentralbord"
+		if (c.field === "email") return c.origin === "unitContact"
+		return c.field === "openingHours" && c.origin !== "register"
+	})
 
 // A Brreg main unit and its only sub-unit in the list are one service: Brreg lists an
 // association and its branch with one name and one address, and both would match its page,
