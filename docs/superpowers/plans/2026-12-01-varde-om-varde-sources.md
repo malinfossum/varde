@@ -8,7 +8,7 @@
 
 **Tech Stack:** React 19 + TypeScript, Vite 8, Tailwind 4, Vitest + Testing Library, Playwright, Biome. Pipeline side: Node + Zod (`npm run data:check`), no code change.
 
-**Spec:** `docs/superpowers/specs/2026-12-01-varde-om-varde-sources-design.md` (branch `docs/om-varde-sources-spec`, commit `8e3fd50`). Read it beside this plan: its "Copy" section is the source of truth for every string.
+**Spec:** `docs/superpowers/specs/2026-12-01-varde-om-varde-sources-design.md` (branch `docs/om-varde-sources-spec`, its head). Read it beside this plan: its "Copy" section is the source of truth for every string.
 
 ## Global Constraints
 
@@ -817,7 +817,7 @@ git commit -m "feat(web): the managers' phone number notice under Personvern on 
 
 ---
 
-### Task 4: Description, US spelling, the alias comment and the reflow check
+### Task 4: Description, US spelling, the privacy email clause, the alias comment and the reflow check
 
 **Files:**
 - Modify: `web/src/i18n/nb.json`, `web/src/i18n/en.json`
@@ -831,6 +831,7 @@ git commit -m "feat(web): the managers' phone number notice under Personvern on 
 - `about.description` en: `"What Varde is and is not, where the information comes from, sources and licenses, liability, privacy and how to report an error."`
 - en `about.sourcesBody`: `Crisis centres` becomes `Crisis centers`. Nothing else in that string changes.
 - en `about.sourceBody`: `(MIT licence)` becomes `(MIT license)`.
+- `about.privacyBody` (spec decision 9, copy under "Personvern: Når du bruker Varde"): replace only the last two sentences, nb and en, with the spec's "new" text. Everything before them stays character for character.
 
 - [ ] **Step 2: The alias comment**
 
@@ -869,7 +870,7 @@ Expected: PASS, including the four `/om` and `/en/om` cases.
 
 ```bash
 git add web/src/i18n/nb.json web/src/i18n/en.json web/src/services/contactActions.ts web/e2e/reflow.spec.ts web/tests/about.test.tsx
-git commit -m "feat(web): Om Varde description names the new parts; US spelling; reflow check for the robots.txt block"
+git commit -m "feat(web): Om Varde description names the new parts; privacy text covers privacy emails; US spelling; reflow check for the robots.txt block"
 ```
 
 ---

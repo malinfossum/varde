@@ -50,6 +50,10 @@ covers it for the repository. This change puts the same facts on the site, in nb
    (https://www.dataprivacyframework.gov/participant/6174 for GitHub,
    https://www.dataprivacyframework.gov/participant/5666 for Cloudflare), checked again before
    the PR.
+9. **The privacy text covers privacy emails (plan review 01.12.2026):** `REPORT_ADDRESS` now
+   takes privacy requests and VardeBot opt-outs too, so the email sentences in
+   `about.privacyBody` name all three reasons to write, not only errors. The rest of that text
+   stays as it is. Copy under "Personvern: Når du bruker Varde".
 
 ## Page order
 
@@ -63,7 +67,8 @@ Unchanged sections keep their text, ids and order. New and changed parts are mar
 6. Ansvar / Liability
 7. Meld feil / Report an error, `id="meld-feil"`
 8. **Changed:** Personvern / Privacy, `id="about-privacy"`, now with two h3 subsections:
-   - Når du bruker Varde / When you use Varde: today's `about.privacyBody`, unchanged
+   - Når du bruker Varde / When you use Varde: today's `about.privacyBody`, with its email
+     sentences widened (decision 9)
    - **New:** Telefonnumre til ledere / Managers' phone numbers, `id="personvern-ledere"`
 9. Kildekode / Source code (en: "licence" fixed)
 10. "Teksten ble sist endret …" / "This text was last changed …"
@@ -204,6 +209,35 @@ What backs each claim, checked 01.12.2026:
   (national design, "PR 3").
 - Whole pages never published: the raw page cache is never committed (`data/README.md`). The
   lock files keep short quotes as evidence.
+
+### Personvern: Når du bruker Varde
+
+Only the last two sentences of `about.privacyBody` change. The rest of the text stays.
+
+**nb**, today:
+
+> Sender du meg en e-post om en feil, ser jeg e-postadressen din. Jeg bruker den bare til å rette
+> feilen og svare deg, deler den aldri, og sletter e-posten når saken er ferdig.
+
+**nb**, new:
+
+> Sender du meg en e-post om en feil, om personopplysninger eller om VardeBot, ser jeg
+> e-postadressen din. Jeg bruker den bare til å følge opp saken og svare deg, deler den aldri, og
+> sletter e-posten når saken er ferdig.
+
+**en**, today:
+
+> If you email me about an error, I see your email address. I use it only to fix the error and
+> reply to you, never share it, and delete the email when the matter is closed.
+
+**en**, new:
+
+> If you email me about an error, about personal data or about VardeBot, I see your email
+> address. I use it only to deal with the matter and reply to you, never share it, and delete the
+> email when the matter is closed.
+
+The address is a Proton Pass alias (`passmail.com`), so these emails stay with a Swiss provider
+and need no storage row of their own.
 
 ### Personvern: Telefonnumre til ledere
 
