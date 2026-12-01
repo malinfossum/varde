@@ -401,8 +401,13 @@ These are true today and must stay true, or change in the PR that would break th
    quote check runs on a schedule (national design, "Schedule", PR 5) before the first row
    publishes, or the copy changes.
 7. **The «Lagring» row names Cloudflare and GitHub under the Data Privacy Framework.** Both
-   must still be on the DPF list, and the adequacy decision must still stand. If either changes,
-   or Varde moves host, the row changes in the same PR.
+   must still be on the DPF list, their data processing terms must still apply, and the adequacy
+   decision must still stand. If any of that changes, or Varde moves host, the row changes in the
+   same PR.
+8. **The notice promises a removed number stays out of every later run.** A value-free
+   suppression (one that never writes the number into a committed file; a curated `reject`
+   stores `value`) ships before the first row publishes, or the Removal and Object copy changes.
+   Plan stress test, 01.12.2026.
 
 These checks are copied into the national design's "Delivery" section, so the go-live PR finds
 them where it looks. The national design lives on `docs/national-data-spec`, not on `main`, so
