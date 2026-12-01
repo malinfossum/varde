@@ -3,7 +3,6 @@ import { describe, expect, it } from "vitest"
 import {
 	brregRecordUrl,
 	departmentsQuery,
-	kommuneDepartments,
 	kommuneRecords,
 	kommuneSites,
 	kommuneSitesQuery,
@@ -11,6 +10,7 @@ import {
 	namedQuery,
 	parseBrregPage,
 	readBrreg,
+	readDepartments,
 	unitsQuery,
 } from "../src/registers/brreg.ts"
 import { fakeGet } from "./netHelpers.ts"
@@ -101,8 +101,8 @@ describe("Brreg queries", () => {
 		expect(unitsQuery("underenheter", "3405", ["88.995", "86.942"])(2)).toBe(
 			"https://data.brreg.no/enhetsregisteret/api/underenheter?kommunenummer=3405&naeringskode=88.995,86.942&size=100&page=2"
 		)
-		expect(departmentsQuery("3405")(1)).toBe(
-			"https://data.brreg.no/enhetsregisteret/api/enheter?organisasjonsform=ORGL&kommunenummer=3405&size=100&page=1"
+		expect(departmentsQuery("999999981")(1)).toBe(
+			"https://data.brreg.no/enhetsregisteret/api/enheter?overordnetEnhet=999999981&organisasjonsform=ORGL&size=100&page=1"
 		)
 		expect(namedQuery("3405", "legevakt")(0)).toBe(
 			"https://data.brreg.no/enhetsregisteret/api/underenheter?kommunenummer=3405&navn=legevakt&size=100&page=0"
@@ -157,6 +157,78 @@ describe("readBrreg", () => {
 	})
 })
 
+describe("readDepartments", () => {
+	const orgl = (org: string, parent: string, kode = "ORGL") => ({
+		organisasjonsnummer: org,
+		navn: `AVDELING ${org}`,
+		organisasjonsform: { kode },
+		overordnetEnhet: parent,
+	})
+	const under = (...rows: ReturnType<typeof orgl>[]) => ({
+		body: JSON.stringify({ _embedded: { enheter: rows }, page: { totalPages: 1 } }),
+	})
+	const none = { body: JSON.stringify({ page: { totalPages: 0 } }) }
+	const K = "999999981"
+
+	it("walks down from the kommune's record through every level of departments", async () => {
+		const get = fakeGet({
+			[departmentsQuery(K)(0)]: under(
+				orgl("999999972", K),
+				orgl("999999971", K),
+				orgl("999999978", K, "BEDR"), // not a department
+				orgl("999999974", "999999960") // filed under someone else
+			),
+			[departmentsQuery("999999972")(0)]: under(orgl("999999973", "999999972")),
+			[departmentsQuery("999999971")(0)]: none,
+			[departmentsQuery("999999973")(0)]: none,
+		})
+		expect(await readDepartments(get, K)).toEqual({
+			departments: ["999999971", "999999972", "999999973"],
+			complete: true,
+		})
+	})
+
+	it("reads each department once, even when Brreg lists one under two parents", async () => {
+		const get = fakeGet({
+			[departmentsQuery(K)(0)]: under(orgl("999999972", K), orgl("999999971", K)),
+			[departmentsQuery("999999972")(0)]: under(orgl("999999973", "999999972")),
+			[departmentsQuery("999999971")(0)]: under(orgl("999999973", "999999971")),
+			[departmentsQuery("999999973")(0)]: under(orgl("999999972", "999999973")), // a loop
+		})
+		expect(await readDepartments(get, K)).toEqual({
+			departments: ["999999971", "999999972", "999999973"],
+			complete: true,
+		})
+	})
+
+	it("reads every page of a level", async () => {
+		const page = (row: ReturnType<typeof orgl>, totalPages: number) => ({
+			body: JSON.stringify({ _embedded: { enheter: [row] }, page: { totalPages } }),
+		})
+		const get = fakeGet({
+			[departmentsQuery(K)(0)]: page(orgl("999999972", K), 2),
+			[departmentsQuery(K)(1)]: page(orgl("999999971", K), 2),
+			[departmentsQuery("999999972")(0)]: none,
+			[departmentsQuery("999999971")(0)]: none,
+		})
+		expect(await readDepartments(get, K)).toEqual({
+			departments: ["999999971", "999999972"],
+			complete: true,
+		})
+	})
+
+	it("keeps what it found and says so when a level could not be read", async () => {
+		const get = fakeGet({
+			[departmentsQuery(K)(0)]: under(orgl("999999972", K), orgl("999999971", K)),
+			[departmentsQuery("999999971")(0)]: none,
+		})
+		expect(await readDepartments(get, K)).toEqual({
+			departments: ["999999971", "999999972"],
+			complete: false,
+		})
+	})
+})
+
 describe("the kommune switchboard", () => {
 	it("reads telefon from the kommune's own record only, never mobil", () => {
 		const page = parseBrregPage(fixture("komm.json"), "enheter")
@@ -184,27 +256,6 @@ describe("the kommune switchboard", () => {
 	it("still reads no telefon for any other unit", () => {
 		const page = parseBrregPage(fixture("units.json"), "underenheter")
 		expect(page?.units.every((u) => u.switchboard === undefined)).toBe(true)
-	})
-
-	it("lists the kommune's departments: every ORGL whose parents lead to the kommune", () => {
-		const orgl = (orgNumber: string, parent?: string) => ({
-			orgNumber,
-			name: `AVDELING ${orgNumber}`,
-			orgForm: "ORGL",
-			register: "enheter" as const,
-			...(parent === undefined ? {} : { parent }),
-		})
-		const units = [
-			orgl("999999973", "999999972"), // two levels down
-			orgl("999999972", "999999981"),
-			orgl("999999971", "999999981"),
-			orgl("999999974", "999999960"), // under the state, not the kommune
-			orgl("999999975"), // under no one
-			orgl("999999976", "999999977"), // a loop
-			orgl("999999977", "999999976"),
-			{ ...orgl("999999978", "999999981"), orgForm: "BEDR" }, // not a department
-		]
-		expect(kommuneDepartments("999999981", units)).toEqual(["999999971", "999999972", "999999973"])
 	})
 
 	it("points a record at Brreg's own API", () => {

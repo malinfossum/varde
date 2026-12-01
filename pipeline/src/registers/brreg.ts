@@ -119,11 +119,10 @@ export function parseBrregPage(
 export const kommuneSitesQuery = (page: number) =>
 	`${BRREG_API}/enheter?organisasjonsform=KOMM&size=${SIZE}&page=${page}`
 
-// The kommune's departments (organisasjonsledd), which Brreg files between the kommune and many of
-// its units. Read by the department's own address, so one the kommune registers elsewhere is
-// missed and its units get no switchboard: the safe side.
-export const departmentsQuery = (kommune: string) => (page: number) =>
-	`${BRREG_API}/enheter?organisasjonsform=ORGL&kommunenummer=${kommune}&size=${SIZE}&page=${page}`
+// The departments (organisasjonsledd) Brreg files directly under one parent. discover walks these
+// down from the kommune's own record, so a department is found wherever its address is.
+export const departmentsQuery = (parent: string) => (page: number) =>
+	`${BRREG_API}/enheter?overordnetEnhet=${parent}&organisasjonsform=ORGL&size=${SIZE}&page=${page}`
 
 export const unitsQuery =
 	(register: BrregRegister, kommune: string, codes: readonly string[]) => (page: number) =>
@@ -186,23 +185,37 @@ export function kommuneRecords(units: readonly BrregUnit[]): Map<string, string>
 	return records
 }
 
-// The kommune's own departments: every ORGL whose parents lead up to the kommune's KOMM record,
-// sorted. A chain that ends anywhere else (the state, no parent, a loop) is not the kommune's.
-export function kommuneDepartments(kommuneOrg: string, units: readonly BrregUnit[]): string[] {
-	const parentOf = new Map<string, string>()
-	for (const u of units)
-		if (u.orgForm === "ORGL" && u.parent !== undefined) parentOf.set(u.orgNumber, u.parent)
-	const own = new Set<string>()
-	for (const org of parentOf.keys()) {
-		const chain = new Set<string>()
-		let at: string | undefined = org
-		while (at !== undefined && at !== kommuneOrg && !own.has(at) && !chain.has(at)) {
-			chain.add(at)
-			at = parentOf.get(at)
+// The kommune's own departments: every ORGL under its record (KOMM), level by level, sorted. Each
+// department is read once, so a loop in Brreg's data ends the walk. complete is false when any
+// level could not be read in full; what was found is still kept, and a unit under a missed
+// department gets no switchboard: the safe side.
+export async function readDepartments(
+	get: Get,
+	kommuneOrg: string
+): Promise<{ departments: string[]; complete: boolean }> {
+	const found = new Set<string>()
+	let complete = true
+	let level = [kommuneOrg]
+	while (level.length > 0) {
+		const reads = await Promise.all(
+			level.map(async (parent) => ({
+				parent,
+				read: await readBrreg(get, "enheter", departmentsQuery(parent)),
+			}))
+		)
+		const next: string[] = []
+		for (const { parent, read } of reads) {
+			if (!read.complete) complete = false
+			for (const u of read.units) {
+				if (u.orgForm !== "ORGL" || u.parent !== parent) continue
+				if (u.orgNumber === kommuneOrg || found.has(u.orgNumber)) continue
+				found.add(u.orgNumber)
+				next.push(u.orgNumber)
+			}
 		}
-		if (at === kommuneOrg || (at !== undefined && own.has(at))) for (const c of chain) own.add(c)
+		level = next
 	}
-	return [...own].sort()
+	return { departments: [...found].sort(), complete }
 }
 
 export const brregRecordUrl = (register: BrregRegister, orgNumber: string) =>

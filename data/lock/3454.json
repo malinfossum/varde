@@ -2,11 +2,11 @@
 	"kommune": "3454",
 	"inputs": {
 		"extraction": "sha256:2922ff1208d87fa547c3905ca738d88e137b044015c16a9497a2519f49336374",
-		"discover": "sha256:6b370e06a6bc7757dddee0988df749df58722525d9b9d9f2a4c49c010ec8cb3c",
+		"discover": "sha256:fc8d48f085abf44aad5db0a27d20bc148fd5159a0ecd9fffa7d2078ba4b0af4f",
 		"national": "sha256:8328a4ca56a8a533da225bc68924404f2dc116bd04c23c4e03b1e78b980f042b",
 		"curated": "sha256:304c0034683685c7304abeb2df4650aaa68830b6102a57aff4757afbe96a2390",
 		"nklm": "2026-01-01",
-		"rules": 27
+		"rules": 28
 	},
 	"units": [
 		{
@@ -33,7 +33,7 @@
 						"recordId": "893595902"
 					},
 					"fetchedAt": "2026-11-18T13:09:56Z",
-					"verifiedAt": "2026-11-30T13:42:52Z",
+					"verifiedAt": "2026-12-01T08:09:47Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -75,7 +75,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:09:56Z",
-					"verifiedAt": "2026-11-30T13:42:52Z",
+					"verifiedAt": "2026-12-01T08:09:47Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -134,7 +134,7 @@
 						"recordId": "989587218"
 					},
 					"fetchedAt": "2026-11-18T13:50:47Z",
-					"verifiedAt": "2026-11-30T13:42:52Z",
+					"verifiedAt": "2026-12-01T08:09:47Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -173,7 +173,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:50:47Z",
-					"verifiedAt": "2026-11-30T13:42:52Z",
+					"verifiedAt": "2026-12-01T08:09:47Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -231,7 +231,7 @@
 						"recordId": "995267993"
 					},
 					"fetchedAt": "2026-11-18T13:51:17Z",
-					"verifiedAt": "2026-11-30T13:42:52Z",
+					"verifiedAt": "2026-12-01T08:09:47Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -273,7 +273,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:51:17Z",
-					"verifiedAt": "2026-11-30T13:42:52Z",
+					"verifiedAt": "2026-12-01T08:09:47Z",
 					"gates": [
 						{
 							"gate": "source",

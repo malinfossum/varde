@@ -57,10 +57,14 @@ export const KommuneDiscovery = z.strictObject({
 		.string()
 		.regex(/^\d{9}$/)
 		.optional(),
-	// The kommune's own departments in Brreg (kommuneDepartments): a unit under one of them is the
+	// The kommune's own departments in Brreg (readDepartments): a unit under one of them is the
 	// kommune's, so it may get the switchboard. Optional, so an older discovery file still parses;
 	// without it only a unit directly under the kommune's record gets it.
 	departments: z.array(z.string().regex(/^\d{9}$/)).optional(),
+	// False when the department walk could not read every level: departments then lists only what
+	// was found. Kept apart from brregComplete, which covers the unit reads. Optional, so an older
+	// discovery file still parses.
+	departmentsComplete: z.boolean().optional(),
 	brregComplete: z.boolean(),
 	allSitemapUrls: z.array(z.string()),
 	units: z.array(DiscoveredUnit),
