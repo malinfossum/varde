@@ -3,6 +3,7 @@ import { useTranslation } from "../i18n/LanguageProvider.tsx"
 import { generalReportHref, REPORT_ADDRESS } from "../services/contactActions.ts"
 import { CREDITS } from "../services/credits.ts"
 import { CreditsSection } from "./CreditsSection.tsx"
+import { ManagerNotice } from "./ManagerNotice.tsx"
 import { PageHead } from "./PageHead.tsx"
 import { VardeBotSection } from "./VardeBotSection.tsx"
 
@@ -75,7 +76,9 @@ export function AboutPage({ arrival }: { arrival: number }) {
 				<h2 id="about-privacy" className="text-2xl">
 					{t("about.privacyHeading")}
 				</h2>
+				<h3 className="text-lg font-semibold">{t("about.privacyUseHeading")}</h3>
 				<p>{t("about.privacyBody")}</p>
+				<ManagerNotice />
 			</section>
 			<section aria-labelledby="about-source" className="grid gap-2">
 				<h2 id="about-source" className="text-2xl">
