@@ -168,9 +168,9 @@ test("with no credit lines the whole section is left out", () => {
 	expect(screen.queryByRole("heading")).toBeNull()
 })
 
-// The About text and its "last changed" date move together. Edit any about.* string and this
-// fails: set ABOUT_UPDATED in AboutPage.tsx to today, then copy the new hash and that date
-// into ABOUT_TEXT_PIN below.
+// The About text and its "last changed" date move together. Edit any about.* string, a credit's
+// line or link, or REPORT_ADDRESS and this fails: set ABOUT_UPDATED in AboutPage.tsx to today,
+// then copy the new hash and that date into ABOUT_TEXT_PIN below.
 const ABOUT_TEXT_PIN = {
 	hash: "3f3c245f7e5b3465f3939ed645b6e55139df81cfd4705ac1493f97f101f4f540",
 	date: "2026-12-01",
