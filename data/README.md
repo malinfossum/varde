@@ -63,6 +63,19 @@ write to me and I remove it. Om Varde gives the same notice in nb and en, under 
 - **Storage:** the site is hosted by Cloudflare, and the code and data files by GitHub. Both are
   US companies on the EU-US Data Privacy Framework list, and the transfer rests on the
   Commission's adequacy decision (EU) 2023/1795, which applies in Norway through the EEA.
+  Checked 02.12.2026: both are active on the list
+  ([GitHub](https://www.dataprivacyframework.gov/participant/6174),
+  [Cloudflare](https://www.dataprivacyframework.gov/participant/5666)). Cloudflare's
+  [Self-Serve Subscription Agreement](https://www.cloudflare.com/terms/) takes in its
+  [Data Processing Addendum](https://www.cloudflare.com/cloudflare-customer-dpa/). GitHub's
+  [Data Protection Agreement](https://github.com/customer-terms/github-data-protection-agreement)
+  is part of the GitHub Customer Agreement, which covers a legal entity's use. For a personal
+  account like Varde's, the
+  [Terms of Service](https://docs.github.com/en/site-policy/github-terms/github-terms-of-service)
+  and the
+  [Privacy Statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement)
+  apply, and neither is a processor contract. A processor contract for GitHub (GDPR Art. 28) is
+  still open and must be settled before the first phone number goes live.
 - **How long:** as long as the kommune or the service publishes it, and at most a month after
   they remove it (the monthly quote check). Each run replaces the files.
 - **Your rights:** you can ask to see, correct or erase the data, or to restrict how it is used
