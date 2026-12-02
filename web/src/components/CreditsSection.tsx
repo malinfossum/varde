@@ -2,8 +2,7 @@ import { fillNodes } from "../i18n/fill.ts"
 import { useTranslation } from "../i18n/LanguageProvider.tsx"
 import type { Credit } from "../services/credits.ts"
 
-// The link text is the host without www., so short hosts like ssb.no get a min-width to stay
-// a 44 px target.
+// The link text is the host without www.
 function linkText(link: string): string {
 	return new URL(link).host.replace(/^www\./, "")
 }
@@ -40,6 +39,7 @@ export function CreditsSection({ credits }: { credits: readonly Credit[] }) {
 						<a
 							href={credit.link}
 							rel="noopener noreferrer"
+							// min-w-11 keeps a short host like ssb.no a 44 px target.
 							className="inline-flex min-h-11 min-w-11 items-center"
 						>
 							{linkText(credit.link)}

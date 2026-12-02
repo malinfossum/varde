@@ -12,3 +12,8 @@ test("a placeholder with no node stays visible as text, so a typo in a key shows
 	render(<p>{fillNodes("Skriv til {adress}.", { address: <strong>a@b.no</strong> })}</p>)
 	expect(screen.getByText("Skriv til {adress}.")).toBeInTheDocument()
 })
+
+test("a placeholder named like an inherited key still stays visible as text", () => {
+	render(<p>{fillNodes("Skriv til {constructor}.", { address: <strong>a@b.no</strong> })}</p>)
+	expect(screen.getByText("Skriv til {constructor}.")).toBeInTheDocument()
+})

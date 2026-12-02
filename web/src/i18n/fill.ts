@@ -11,7 +11,7 @@ export function fill(template: string, values: Record<string, string | number>):
 export function fillNodes(template: string, nodes: Record<string, ReactNode>): ReactNode {
 	const parts = template.split(/(\{\w+\})/).map((part) => {
 		const key = /^\{(\w+)\}$/.exec(part)?.[1]
-		return key !== undefined && key in nodes ? nodes[key] : part
+		return key !== undefined && Object.hasOwn(nodes, key) ? nodes[key] : part
 	})
 	return createElement(Fragment, null, ...parts)
 }

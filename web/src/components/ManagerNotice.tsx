@@ -3,7 +3,9 @@ import { useTranslation } from "../i18n/LanguageProvider.tsx"
 import { REPORT_ADDRESS } from "../services/contactActions.ts"
 
 // The Art. 14 notice for managers' phone numbers, the only personal data Varde collects about
-// anyone else. The term in each pair is set apart from its value: smaller, bolder, muted.
+// anyone else. The term in each pair is set apart from its value: smaller, bolder, muted. Each
+// pair reads the keys about.notice<Pair>Term and about.notice<Pair>Text, for example
+// about.noticeControllerTerm.
 const pairs = [
 	"Controller",
 	"Purpose",
