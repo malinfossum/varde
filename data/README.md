@@ -78,7 +78,7 @@ the «Meld feil» address as the contact; this file keeps my dev address for the
   and the
   [Privacy Statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement)
   apply, and neither is a processor contract. A processor contract for GitHub (GDPR Art. 28) is
-  still open and must be settled before the first phone number goes live.
+  still open (#174) and must be settled before the first phone number goes live.
 - **How long:** as long as the kommune or the service publishes it, and at most a month after
   they remove it (the monthly quote check). Each run replaces the files.
 - **Your rights:** you can ask to see, correct or erase the data, or to restrict how it is used
@@ -114,7 +114,7 @@ the «Meld feil» address as the contact; this file keeps my dev address for the
 
 I honor an email opt-out when it comes from an address on the site's own domain, or when an
 address on that site confirms it by reply. Otherwise I point the sender to the robots.txt lines
-on Om Varde («VardeBot»). An opt-out I honor goes into `OPTED_OUT_HOSTS`
-(`pipeline/src/net/optOut.ts`) with the date of the email, never the sender's address. From the
-next run the crawler treats that site as `Disallow: /`, and extract skips the pages it cached
-before.
+on Om Varde («VardeBot»). The pipeline gets a list for these in its own PR (#173): the crawler
+will treat a listed site as `Disallow: /` and the page cache drops its pages. The list records
+the date of the email, never the sender's address. Until it lands, I run no crawl after
+accepting an opt-out.

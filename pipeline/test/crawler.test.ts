@@ -465,46 +465,6 @@ describe("crawler: redirects", () => {
 	})
 })
 
-describe("crawler: an email opt-out", () => {
-	it("skips an opted-out site and its subdomains like Disallow: /, without reading robots.txt", async () => {
-		const allowList = new AllowList([
-			{ host: "www.eksempel.kommune.no", kind: "kommune", licence: "ownPage" },
-			{ host: "www.annen.kommune.no", kind: "kommune", licence: "ownPage" },
-		])
-		const web = fakeWeb({ [`${A}/a/`]: html("a"), [`${B}/a/`]: html("b") })
-		const crawler = new Crawler({
-			transport: web.transport,
-			clock: new FakeClock(),
-			allowList,
-			optedOut: ["eksempel.kommune.no"],
-		})
-		expect(await crawler.get(`${A}/a/`, "html")).toMatchObject({ ok: false, reason: "robots" })
-		expect(await crawler.robots("WWW.eksempel.kommune.no")).toBeUndefined()
-		expect((await crawler.get(`${B}/a/`, "html")).ok).toBe(true)
-		expect(web.calls).toEqual([`${B}/robots.txt`, `${B}/a/`])
-	})
-
-	it("never follows another host's robots.txt redirect onto an opted-out site", async () => {
-		const allowList = new AllowList([
-			{ host: "www.eksempel.kommune.no", kind: "kommune", licence: "ownPage" },
-			{ host: "www.annen.kommune.no", kind: "kommune", licence: "ownPage" },
-		])
-		const web = fakeWeb({
-			[`${B}/robots.txt`]: redirect(`${A}/robots.txt`),
-			[`${A}/robots.txt`]: robotsTxt("User-agent: *", "Disallow:"),
-			[`${B}/a/`]: html("b"),
-		})
-		const crawler = new Crawler({
-			transport: web.transport,
-			clock: new FakeClock(),
-			allowList,
-			optedOut: ["eksempel.kommune.no"],
-		})
-		await crawler.get(`${B}/a/`, "html")
-		expect(web.calls.filter((call) => call.startsWith(A))).toEqual([])
-	})
-})
-
 describe("crawler: failures and refusals", () => {
 	it("refuses a URL off the allow-list, or on plain http, without a request", async () => {
 		const { crawler, calls } = setup({})
