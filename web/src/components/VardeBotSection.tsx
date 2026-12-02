@@ -3,8 +3,9 @@ import { useTranslation } from "../i18n/LanguageProvider.tsx"
 import { REPORT_ADDRESS } from "../services/contactActions.ts"
 
 // The pipeline's user agent points here (VardeBot/1.0, +https://varde.pages.dev/om). The block
-// wraps instead of scrolling, so it fits a 320 px column at 200 % text; a soft wrap is not
-// copied, so the copied text stays valid robots.txt.
+// wraps instead of scrolling, so it fits a 320 px column at 200 % text. The wrap is visual only:
+// the text holds just its own line breaks (pinned in about.test.tsx), so a copy stays valid
+// robots.txt.
 export function VardeBotSection() {
 	const t = useTranslation()
 	return (

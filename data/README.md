@@ -20,8 +20,8 @@ whose values it credits. `npm run data:check -- --publish` fails while an accept
 an included curated unit comes from a source that owes a line and has none: the NLOD and CC BY
 registers (Kartverket and KLASS through their address ids and kommune numbers), a catalog whose
 owner said yes, NKLM for every kommune verify checked against its file (today that is every
-kommune), and Nav. The Om Varde section renders this file at build time, so a line here shows on the site after the
-next deploy, and a line goes in only when it is ready to show.
+kommune), and Nav. The Om Varde section renders this file at build time, so a line here shows
+on the site after the next deploy, and a line goes in only when it is ready to show.
 
 ## Sources and licenses
 
