@@ -277,12 +277,14 @@ export class Crawler {
 			const location = res.headers.location
 			if (res.status >= 300 && res.status < 400 && location !== undefined) {
 				const next = parseUrl(location, url)
-				// Rules come only from an allow-listed HTTPS host; anything else keeps the host out.
+				// Rules come only from an allow-listed HTTPS host that has not opted out; anything
+				// else keeps the host out.
 				if (
 					next === undefined ||
 					next.protocol !== "https:" ||
 					httpsHost(next.href) === undefined ||
-					!this.#allow.has(next.hostname)
+					!this.#allow.has(next.hostname) ||
+					isOptedOutHost(next.hostname, this.#optedOut)
 				) {
 					break
 				}

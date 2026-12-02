@@ -247,6 +247,16 @@ describe("every rule on long lines of digits", () => {
 })
 
 describe("extractScope", () => {
+	it("never reads a cached page from a site that opted out by email, and counts it", () => {
+		const cache = cacheWith({ [A]: page("kontakt-heading.html") })
+		const { file, summary } = extractScope("3405", [A], cache, ctx, NOW, {
+			optedOut: ["eksempel.kommune.no"],
+		})
+		expect(file.pages).toEqual([])
+		expect(summary).toMatchObject({ pages: 0, optedOut: 1, notInCache: 0 })
+		expect(formatExtractSummary([summary])).toContain("1 from sites that opted out")
+	})
+
 	it("extracts every cached page of the scope, counts the rest, and says so in counts only", () => {
 		const cache = cacheWith({ [A]: page("kontakt-heading.html"), [B]: page("shared-page.html") })
 		const { file, summary } = extractScope(

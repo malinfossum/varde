@@ -92,8 +92,8 @@ the «Meld feil» address as the contact; this file keeps my dev address for the
 
 1. Rebuild without the value and merge. Never record the number itself in a committed file to
    keep it out (a curated `reject` answer stores `value` in `data/curated/`, which is public).
-   Until the pipeline has a value-free suppression (go-live check 8), the fallback is
-   `include: false` for that unit.
+   Until the pipeline has a value-free suppression (a go-live check in the national data
+   design, before the first row publishes), the fallback is `include: false` for that unit.
 2. Take it out of `docs/pilot/pilot-report.md` and any other committed doc that quotes lock
    text. Search for it in my own terminal, never in an AI session.
 3. Delete older Cloudflare Pages deployments that hold it (`wrangler pages deployment delete`):
@@ -115,5 +115,6 @@ the «Meld feil» address as the contact; this file keeps my dev address for the
 I honor an email opt-out when it comes from an address on the site's own domain, or when an
 address on that site confirms it by reply. Otherwise I point the sender to the robots.txt lines
 on Om Varde («VardeBot»). An opt-out I honor goes into `OPTED_OUT_HOSTS`
-(`pipeline/src/net/optOut.ts`) with the date of the email, never the sender's address, and
-the crawler treats that site as `Disallow: /` from the next run.
+(`pipeline/src/net/optOut.ts`) with the date of the email, never the sender's address. From the
+next run the crawler treats that site as `Disallow: /`, and extract skips the pages it cached
+before.
