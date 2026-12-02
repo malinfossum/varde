@@ -31,6 +31,7 @@ export function ManagerNotice() {
 	}
 	return (
 		<>
+			{/* mt-2: a subsection that follows body text gets more room above it than a paragraph. */}
 			<h3 id="personvern-ledere" className="mt-2 text-lg font-semibold">
 				{t("about.managersHeading")}
 			</h3>
