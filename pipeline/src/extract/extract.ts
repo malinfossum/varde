@@ -3,6 +3,7 @@ import { join } from "node:path"
 import { writeJsonAtomic } from "../io/files.ts"
 import { OfflineMissError } from "../io/offline.ts"
 import { DAY_MS, MAX_AGE_DAYS, type ManifestEntry, type PageCache } from "../io/pageCache.ts"
+import { isOptedOutHost } from "../net/optOut.ts"
 import { isNavOfficeUrl, parseNavOffice } from "../registers/nav.ts"
 import {
 	type ExtractedCandidate,
@@ -115,6 +116,8 @@ export type ExtractSummary = {
 	name?: string
 	pages: number
 	notInCache: number
+	// Cached pages from a site that opted out by email (OPTED_OUT_HOSTS), skipped unread.
+	optedOut: number
 	withValues: number
 	problems: Partial<Record<PageProblem, number>>
 	byField: Partial<Record<ExtractedField, number>>
@@ -131,7 +134,12 @@ const bump = <K extends string>(counts: Partial<Record<K, number>>, key: K) => {
 // lists. A URL that fetch recorded as not fetched (robots, a 404, a stopped host) is no miss: the
 // run that filled the cache never had it either. Any other URL the cache lacks is an error that
 // names it (local only: --offline never runs in Actions).
-export type ExtractOptions = { offline?: boolean; notFetched?: ReadonlySet<string> }
+// optedOut is OPTED_OUT_HOSTS outside the tests.
+export type ExtractOptions = {
+	offline?: boolean
+	notFetched?: ReadonlySet<string>
+	optedOut?: readonly string[]
+}
 
 // Every cached page of one scope (a kommune, or "national" for Nav offices). A URL fetch never
 // stored is counted, not read. A scope with no cached page still gives a file, with no pages,
@@ -148,6 +156,7 @@ export function extractScope(
 		scope,
 		pages: 0,
 		notInCache: 0,
+		optedOut: 0,
 		withValues: 0,
 		problems: {},
 		byField: {},
@@ -156,6 +165,11 @@ export function extractScope(
 	}
 	const pages: ExtractedPage[] = []
 	for (const url of [...new Set(urls)].sort()) {
+		// A page cached before the owner opted out is never read again, though the cache keeps it.
+		if (isOptedOutHost(siteHost(url) ?? "", options.optedOut)) {
+			summary.optedOut++
+			continue
+		}
 		const entry = cache.get(url)
 		if (entry === undefined) {
 			if (options.offline === true && options.notFetched?.has(url) !== true)
@@ -189,7 +203,7 @@ export function formatExtractSummary(summaries: readonly ExtractSummary[]): stri
 		.map(
 			(s) =>
 				`${s.scope}${s.name === undefined ? "" : ` ${s.name}`}: ${s.pages} pages, ${s.withValues} with values, ` +
-				`${s.notInCache} not in the cache; problems: ${counts(s.problems)}; values: ${counts(s.byField)}; ` +
+				`${s.notInCache} not in the cache${s.optedOut > 0 ? `, ${s.optedOut} from sites that opted out` : ""}; problems: ${counts(s.problems)}; values: ${counts(s.byField)}; ` +
 				`Lavterskel quotes on ${s.withLavterskel} pages; phone lines lost to a possible name: ${s.lostToName}`
 		)
 		.join("\n")
