@@ -6,7 +6,181 @@
 		"national": "sha256:8328a4ca56a8a533da225bc68924404f2dc116bd04c23c4e03b1e78b980f042b",
 		"curated": "sha256:556bf4da0204d6761d956befac6394c2640ba955a86a7c42b11c2526a0bab128",
 		"nklm": "2026-01-01",
-		"rules": 28
+		"rules": 31
 	},
-	"units": []
+	"units": [
+		{
+			"unitId": "url:etnedal.kommune.no/tjenester/familie-helse-og-omsorg/tilrettelagte-tjenester-psykisk-helsearbeid/interkommunalt-krisesentersamarbeid",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.etnedal.kommune.no/tjenester/familie-helse-og-omsorg/tilrettelagte-tjenester-psykisk-helsearbeid/interkommunalt-krisesentersamarbeid/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Krise- og kompetansesenter for vold i nære relasjoner",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.etnedal.kommune.no/tjenester/familie-helse-og-omsorg/tilrettelagte-tjenester-psykisk-helsearbeid/interkommunalt-krisesentersamarbeid/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Krise- og kompetansesenter for vold i nære relasjoner"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:51:57Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"email": {
+					"status": "accepted",
+					"value": "krisesenter@hallingdal.no",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.etnedal.kommune.no/tjenester/familie-helse-og-omsorg/tilrettelagte-tjenester-psykisk-helsearbeid/interkommunalt-krisesentersamarbeid/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn]: krisesenter@hallingdal.no"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:51:57Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.etnedal.kommune.no/tjenester/familie-helse-og-omsorg/tilrettelagte-tjenester-psykisk-helsearbeid/interkommunalt-krisesentersamarbeid/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.etnedal.kommune.no/tjenester/familie-helse-og-omsorg/tilrettelagte-tjenester-psykisk-helsearbeid/interkommunalt-krisesentersamarbeid/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn]- og kompetansesenter for vold i nære relasjoner"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:51:57Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"lowThreshold": {
+					"status": "review",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://www.etnedal.kommune.no/tjenester/familie-helse-og-omsorg/tilrettelagte-tjenester-psykisk-helsearbeid/interkommunalt-krisesentersamarbeid/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] er gratis å få hjelp og gratis å bo på krisesenteret",
+							"[navn] trenger ingen henvisning eller timeavtale for å kontakte senteret"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:51:57Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "the referral quotes disagree or the negation is unclear"
+						}
+					],
+					"reason": "safety: the referral quotes disagree or the negation is unclear"
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [
+					"vold-og-overgrep",
+					"nodtjenester"
+				],
+				"providerType": "offentlig"
+			}
+		}
+	]
 }

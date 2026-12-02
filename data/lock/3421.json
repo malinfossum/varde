@@ -6,7 +6,7 @@
 		"national": "sha256:8328a4ca56a8a533da225bc68924404f2dc116bd04c23c4e03b1e78b980f042b",
 		"curated": "sha256:0c869504af4aed898e415acd9bbe25a16d385eb5278c6dc041de9bad08d37117",
 		"nklm": "2026-01-01",
-		"rules": 28
+		"rules": 31
 	},
 	"units": [
 		{
@@ -34,7 +34,7 @@
 						"recordId": "874482692"
 					},
 					"fetchedAt": "2026-11-18T13:35:46Z",
-					"verifiedAt": "2026-12-01T08:09:47Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -73,7 +73,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:35:46Z",
-					"verifiedAt": "2026-12-01T08:09:47Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -132,7 +132,7 @@
 						"recordId": "913703855"
 					},
 					"fetchedAt": "2026-11-18T13:36:27Z",
-					"verifiedAt": "2026-12-01T08:09:47Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -171,7 +171,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:36:27Z",
-					"verifiedAt": "2026-12-01T08:09:47Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -230,7 +230,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:06:14Z",
-					"verifiedAt": "2026-12-01T08:09:47Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -293,7 +293,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:38:09Z",
-					"verifiedAt": "2026-12-01T08:09:47Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -331,7 +331,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:38:09Z",
-					"verifiedAt": "2026-12-01T08:09:47Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -368,7 +368,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:38:09Z",
-					"verifiedAt": "2026-12-01T08:09:47Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -405,7 +405,7 @@
 						"recordId": "0428"
 					},
 					"fetchedAt": "2026-11-18T13:38:09Z",
-					"verifiedAt": "2026-12-01T08:09:47Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -444,7 +444,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:38:09Z",
-					"verifiedAt": "2026-12-01T08:09:47Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -481,7 +481,7 @@
 						"recordId": "0428"
 					},
 					"fetchedAt": "2026-11-18T13:38:09Z",
-					"verifiedAt": "2026-12-01T08:09:47Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -520,7 +520,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:38:09Z",
-					"verifiedAt": "2026-12-01T08:09:47Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -579,7 +579,7 @@
 						"recordId": "992591684"
 					},
 					"fetchedAt": "2026-11-18T13:14:30Z",
-					"verifiedAt": "2026-12-01T08:09:47Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -618,7 +618,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:14:30Z",
-					"verifiedAt": "2026-12-01T08:09:47Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -677,7 +677,7 @@
 						"recordId": "993278033"
 					},
 					"fetchedAt": "2026-11-18T13:08:20Z",
-					"verifiedAt": "2026-12-01T08:09:47Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -716,7 +716,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:08:20Z",
-					"verifiedAt": "2026-12-01T08:09:47Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -753,7 +753,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:08:20Z",
-					"verifiedAt": "2026-12-01T08:09:47Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -812,7 +812,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:36:04Z",
-					"verifiedAt": "2026-12-01T08:09:47Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -871,7 +871,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:35:57Z",
-					"verifiedAt": "2026-12-01T08:09:47Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -930,7 +930,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:36:11Z",
-					"verifiedAt": "2026-12-01T08:09:47Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -969,7 +969,7 @@
 						"recordId": "997449177"
 					},
 					"fetchedAt": "2026-11-18T13:36:11Z",
-					"verifiedAt": "2026-12-01T08:09:47Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1003,7 +1003,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.villroa.com/",
 					"fetchedAt": "2026-11-18T13:36:11Z",
-					"verifiedAt": "2026-12-01T08:09:47Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1043,7 +1043,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:36:11Z",
-					"verifiedAt": "2026-12-01T08:09:47Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1102,7 +1102,7 @@
 						"recordId": "997454081"
 					},
 					"fetchedAt": "2026-11-18T13:36:25Z",
-					"verifiedAt": "2026-12-01T08:09:47Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1141,7 +1141,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:36:25Z",
-					"verifiedAt": "2026-12-01T08:09:47Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1200,7 +1200,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:25:25Z",
-					"verifiedAt": "2026-12-01T08:09:47Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1237,7 +1237,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:25:25Z",
-					"verifiedAt": "2026-12-01T08:09:47Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1275,7 +1275,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:25:25Z",
-					"verifiedAt": "2026-12-01T08:09:47Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1309,6 +1309,1831 @@
 				"reason": "no known category",
 				"suggestedCategories": [],
 				"providerType": "frivillig"
+			}
+		},
+		{
+			"unitId": "url:hamar.kommune.no/krisesenter",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.hamar.kommune.no/krisesenter/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Hamar interkommunale krisesenter",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.hamar.kommune.no/krisesenter/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Hamar interkommunale krisesenter"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:44:23Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "accepted",
+					"value": "62 56 18 30",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.hamar.kommune.no/krisesenter/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Telefon: 62 56 18 30"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:44:23Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"address": {
+					"status": "review",
+					"value": "Kronborgvegen 23",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.hamar.kommune.no/krisesenter/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Kronborgvegen 23",
+							"2318 Hamar"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:44:23Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": false,
+							"onFail": "review",
+							"reason": "Kartverket does not know the address"
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true,
+							"reason": "a krisesenter address the centre publishes itself"
+						}
+					],
+					"reason": "validity: Kartverket does not know the address"
+				},
+				"email": {
+					"status": "dropped",
+					"sourceUrl": "https://www.hamar.kommune.no/krisesenter/",
+					"fetchedAt": "2026-11-18T13:44:23Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "drop",
+							"reason": "the email may be a person's own"
+						}
+					],
+					"reason": "safety: the email may be a person's own"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.hamar.kommune.no/krisesenter/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.hamar.kommune.no/krisesenter/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Hamar interkommunale krisesenter"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:44:23Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"lowThreshold": {
+					"status": "review",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://www.hamar.kommune.no/krisesenter/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] er et gratis tilbud til deg som er utsatt for vold eller overgrep fra en partner, familie eller andre du har et nært forhold til.",
+							"[navn] er et lavterskeltilbud og man trenger ikke henvising fra lege eller andre for å få hjelp."
+						]
+					},
+					"fetchedAt": "2026-11-18T13:44:23Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "the referral quotes disagree or the negation is unclear"
+						}
+					],
+					"reason": "safety: the referral quotes disagree or the negation is unclear"
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [
+					"vold-og-overgrep",
+					"nodtjenester"
+				]
+			}
+		},
+		{
+			"unitId": "url:trysil.kommune.no/tjenester/barn-og-unge/barnevern/bekymringsmelding",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.trysil.kommune.no/tjenester/barn-og-unge/barnevern/bekymringsmelding/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Bekymringsmelding",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.trysil.kommune.no/tjenester/barn-og-unge/barnevern/bekymringsmelding/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Bekymringsmelding"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:43:47Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "review",
+					"value": "47 48 66 56",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.trysil.kommune.no/tjenester/barn-og-unge/barnevern/bekymringsmelding/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"47 48 66 56"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:43:47Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": false,
+							"onFail": "review",
+							"reason": "1 other source(s) disagree"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "a mobile on the unit page needs its role label"
+						}
+					],
+					"reason": "agreement: 1 other source(s) disagree; safety: a mobile on the unit page needs its role label; a number next to a possible name, with no role word"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.trysil.kommune.no/tjenester/barn-og-unge/barnevern/bekymringsmelding/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.trysil.kommune.no/tjenester/barn-og-unge/barnevern/bekymringsmelding/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Bekymringsmelding"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:43:47Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "url:trysil.kommune.no/tjenester/barn-og-unge/barnevern/kontaktinfo-til-barnevernstjenesten",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.trysil.kommune.no/tjenester/barn-og-unge/barnevern/kontaktinfo-til-barnevernstjenesten/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Kontaktinfo til barnevernstjenesten",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.trysil.kommune.no/tjenester/barn-og-unge/barnevern/kontaktinfo-til-barnevernstjenesten/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Kontaktinfo til barnevernstjenesten"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:43:58Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "accepted",
+					"value": "62 45 77 00",
+					"role": "Sentralbord",
+					"origin": "register",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/864948502",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "864948502"
+					},
+					"fetchedAt": "2026-11-18T13:43:58Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.trysil.kommune.no/tjenester/barn-og-unge/barnevern/kontaktinfo-til-barnevernstjenesten/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.trysil.kommune.no/tjenester/barn-og-unge/barnevern/kontaktinfo-til-barnevernstjenesten/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Kontaktinfo til barnevernstjenesten"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:43:58Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"openingHours": {
+					"status": "accepted",
+					"value": "Ekspedisjon: mandag-fredag kl. 10:00–14:00, Telefon: 47 48 66 56 mandag-fredag kl. 08:00–15:30, Besøksadresse: Skredderbakken 8 B, Trysil, Postadresse: Postboks 200, 2421 Trysil",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.trysil.kommune.no/tjenester/barn-og-unge/barnevern/kontaktinfo-til-barnevernstjenesten/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Ekspedisjon: mandag-fredag kl. 10-14",
+							"Telefon: 47 48 66 56 mandag-fredag kl. 8-15.30",
+							"Besøksadresse: Skredderbakken 8 B, Trysil",
+							"Postadresse: Postboks 200, 2421 Trysil"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:43:58Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [
+					"familie-og-barn"
+				],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "url:trysil.kommune.no/tjenester/barn-og-unge/barnevern/om-barnevernet",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.trysil.kommune.no/tjenester/barn-og-unge/barnevern/om-barnevernet/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Om barnevernet",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.trysil.kommune.no/tjenester/barn-og-unge/barnevern/om-barnevernet/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Om barnevernet"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:44:24Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "accepted",
+					"value": "62 45 77 00",
+					"role": "Sentralbord",
+					"origin": "register",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/864948502",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "864948502"
+					},
+					"fetchedAt": "2026-11-18T13:44:24Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.trysil.kommune.no/tjenester/barn-og-unge/barnevern/om-barnevernet/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.trysil.kommune.no/tjenester/barn-og-unge/barnevern/om-barnevernet/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Om barnevernet"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:44:24Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"lowThreshold": {
+					"status": "review",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://www.trysil.kommune.no/tjenester/barn-og-unge/barnevern/om-barnevernet/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] [navn] at barneverntjenesten ikke kan hjelpe [navn], vil bekymringsmeldingen bli henlagt og [navn] kan bli henvist til å ta kontakt med andre hjelpeinstanser.",
+							"[navn] lager en plan for den hjelpa som skal gis, og dere har rett til å både få planen og få [navn] skriftlig.",
+							"[navn] har krav på en begrunnelse for [navn] [navn] fatter.",
+							"[navn] og barn over 15 år kan klage på [navn] til [navn].",
+							"[navn] mot foreldrenes vilje",
+							"[navn] barnevernstjenesten [navn] at barnet lever i en alvorlig omsorgssviktsituasjon, kan barneverns- og helsenemnda fatte [navn] mot foreldrenes vilje.",
+							"[navn] kan være at barnet skal bo i fosterhjem eller på institusjon."
+						]
+					},
+					"fetchedAt": "2026-11-18T13:44:24Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "the referral quotes disagree or the negation is unclear"
+						}
+					],
+					"reason": "safety: the referral quotes disagree or the negation is unclear"
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [
+					"familie-og-barn"
+				],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "url:trysil.kommune.no/tjenester/helse-omsorg-og-sosial/helse-og-omsorgstjenester/kreftkoordinator",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.trysil.kommune.no/tjenester/helse-omsorg-og-sosial/helse-og-omsorgstjenester/kreftkoordinator/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Kreftkoordinator",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.trysil.kommune.no/tjenester/helse-omsorg-og-sosial/helse-og-omsorgstjenester/kreftkoordinator/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Kreftkoordinator"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:49:44Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "review",
+					"value": "48 89 39 88",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.trysil.kommune.no/tjenester/helse-omsorg-og-sosial/helse-og-omsorgstjenester/kreftkoordinator/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"48 89 39 88"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:49:44Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "a mobile on the unit page needs its role label"
+						}
+					],
+					"reason": "safety: a mobile on the unit page needs its role label"
+				},
+				"email": {
+					"status": "dropped",
+					"sourceUrl": "https://www.trysil.kommune.no/tjenester/helse-omsorg-og-sosial/helse-og-omsorgstjenester/kreftkoordinator/",
+					"fetchedAt": "2026-11-18T13:49:44Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "drop",
+							"reason": "the email may be a person's own"
+						}
+					],
+					"reason": "safety: the email may be a person's own"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.trysil.kommune.no/tjenester/helse-omsorg-og-sosial/helse-og-omsorgstjenester/kreftkoordinator/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.trysil.kommune.no/tjenester/helse-omsorg-og-sosial/helse-og-omsorgstjenester/kreftkoordinator/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Kreftkoordinator"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:49:44Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "url:trysil.kommune.no/tjenester/helse-omsorg-og-sosial/jordmortjenesten",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.trysil.kommune.no/tjenester/helse-omsorg-og-sosial/jordmortjenesten/"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.trysil.kommune.no/tjenester/helse-omsorg-og-sosial/jordmortjenesten/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "review",
+					"value": "Jordmortjenesten",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.trysil.kommune.no/tjenester/helse-omsorg-og-sosial/jordmortjenesten/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Jordmortjenesten"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:46:02Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "the page is shared by 2 units"
+				},
+				"phone": {
+					"status": "review",
+					"value": "40 44 07 30",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.trysil.kommune.no/tjenester/helse-omsorg-og-sosial/jordmortjenesten/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"40 44 07 30"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:46:02Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": false,
+							"onFail": "review",
+							"reason": "2 other source(s) disagree"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "a mobile on the unit page needs its role label"
+						}
+					],
+					"reason": "agreement: 2 other source(s) disagree; safety: a mobile on the unit page needs its role label; the page is shared by 2 units"
+				},
+				"email": {
+					"status": "dropped",
+					"sourceUrl": "https://www.trysil.kommune.no/tjenester/helse-omsorg-og-sosial/jordmortjenesten/",
+					"fetchedAt": "2026-11-18T13:46:02Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "drop",
+							"reason": "the email may be a person's own"
+						}
+					],
+					"reason": "safety: the email may be a person's own"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.trysil.kommune.no/tjenester/helse-omsorg-og-sosial/jordmortjenesten/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.trysil.kommune.no/tjenester/helse-omsorg-og-sosial/jordmortjenesten/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Jordmortjenesten"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:46:02Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"lowThreshold": {
+					"status": "accepted",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://www.trysil.kommune.no/tjenester/helse-omsorg-og-sosial/jordmortjenesten/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] er et lovpålagt og gratis tilbud til alle gravide.",
+							"å identifisere gravide med økt risiko for å utvikle komplikasjoner i forbindelse med fødselen og henvise dem til å føde ved en institusjon med nødvendig kompetanse."
+						]
+					},
+					"fetchedAt": "2026-11-18T13:46:02Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true,
+							"reason": "needs a vedtak or a referral"
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "url:trysil.kommune.no/tjenester/helse-omsorg-og-sosial/legetjenester/legevakt",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.trysil.kommune.no/tjenester/helse-omsorg-og-sosial/legetjenester/legevakt/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Legevakt",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.trysil.kommune.no/tjenester/helse-omsorg-og-sosial/legetjenester/legevakt/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Legevakt"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:51:38Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.trysil.kommune.no/tjenester/helse-omsorg-og-sosial/legetjenester/legevakt/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.trysil.kommune.no/tjenester/helse-omsorg-og-sosial/legetjenester/legevakt/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Legevakt"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:51:38Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"lowThreshold": {
+					"status": "accepted",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://www.trysil.kommune.no/tjenester/helse-omsorg-og-sosial/legetjenester/legevakt/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] du har vært på legevakt skal du betale egenandel og/eller eventuelt forbruksmateriell som f.eks."
+						]
+					},
+					"fetchedAt": "2026-11-18T13:51:38Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true,
+							"reason": "the service itself costs money"
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [
+					"nodtjenester"
+				],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "url:trysil.kommune.no/tjenester/helse-omsorg-og-sosial/psykisk-helse-og-rus/kontakt-oss",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.trysil.kommune.no/tjenester/helse-omsorg-og-sosial/psykisk-helse-og-rus/kontakt-oss/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Kontakt oss",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.trysil.kommune.no/tjenester/helse-omsorg-og-sosial/psykisk-helse-og-rus/kontakt-oss/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Kontakt oss"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:52:35Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "review",
+					"value": "99 09 45 01",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.trysil.kommune.no/tjenester/helse-omsorg-og-sosial/psykisk-helse-og-rus/kontakt-oss/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"99 09 45 01"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:52:35Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "a mobile on the unit page needs its role label"
+						}
+					],
+					"reason": "safety: a mobile on the unit page needs its role label"
+				},
+				"email": {
+					"status": "accepted",
+					"value": "postmottak@trysil.kommune.no",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.trysil.kommune.no/tjenester/helse-omsorg-og-sosial/psykisk-helse-og-rus/kontakt-oss/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"E-post: postmottak@trysil.kommune.no"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:52:35Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.trysil.kommune.no/tjenester/helse-omsorg-og-sosial/psykisk-helse-og-rus/kontakt-oss/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.trysil.kommune.no/tjenester/helse-omsorg-og-sosial/psykisk-helse-og-rus/kontakt-oss/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Kontakt oss"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:52:35Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"lowThreshold": {
+					"status": "review",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://www.trysil.kommune.no/tjenester/helse-omsorg-og-sosial/psykisk-helse-og-rus/kontakt-oss/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] for psykisk helse er et tverrfaglig lavterskeltilbud for personer med utfordringer innen psykisk helse og rus/avhengighet."
+						]
+					},
+					"fetchedAt": "2026-11-18T13:52:35Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "the referral quotes disagree or the negation is unclear"
+						}
+					],
+					"reason": "safety: the referral quotes disagree or the negation is unclear"
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "url:trysil.kommune.no/tjenester/helse-omsorg-og-sosial/psykisk-helse-og-rus/nok-elverum-ressurssenter",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.trysil.kommune.no/tjenester/helse-omsorg-og-sosial/psykisk-helse-og-rus/nok-elverum-ressurssenter/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Nok.",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.trysil.kommune.no/tjenester/helse-omsorg-og-sosial/psykisk-helse-og-rus/nok-elverum-ressurssenter/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Nok."
+						]
+					},
+					"fetchedAt": "2026-11-18T13:52:41Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "review",
+					"value": "97 15 98 10",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.trysil.kommune.no/tjenester/helse-omsorg-og-sosial/psykisk-helse-og-rus/nok-elverum-ressurssenter/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"97 15 98 10"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:52:41Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "a mobile on the unit page needs its role label"
+						}
+					],
+					"reason": "safety: a mobile on the unit page needs its role label; a number next to a possible name, with no role word"
+				},
+				"address": {
+					"status": "review",
+					"value": "De holder til i Storgata 10",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.trysil.kommune.no/tjenester/helse-omsorg-og-sosial/psykisk-helse-og-rus/nok-elverum-ressurssenter/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"De holder til i Storgata 10, 2408 Elverum i 3. etasje og er åpent mandag-fredag kl. 9-15.. [navn] kan ringe de på tlf. 97 15 98 10 eller sende e-post til post@nokelverum.no."
+						]
+					},
+					"fetchedAt": "2026-11-18T13:52:41Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": false,
+							"onFail": "review",
+							"reason": "Kartverket does not know the address"
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "validity: Kartverket does not know the address"
+				},
+				"email": {
+					"status": "accepted",
+					"value": "post@nokelverum.no",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.trysil.kommune.no/tjenester/helse-omsorg-og-sosial/psykisk-helse-og-rus/nok-elverum-ressurssenter/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] holder til i [navn] 10, 2408 Elverum i 3. etasje og er åpent mandag-fredag kl. 9-15.. [navn] kan ringe [navn] på tlf. 97 15 98 10 eller sende e-post til post@nokelverum.no."
+						]
+					},
+					"fetchedAt": "2026-11-18T13:52:41Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.trysil.kommune.no/tjenester/helse-omsorg-og-sosial/psykisk-helse-og-rus/nok-elverum-ressurssenter/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.trysil.kommune.no/tjenester/helse-omsorg-og-sosial/psykisk-helse-og-rus/nok-elverum-ressurssenter/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Nok."
+						]
+					},
+					"fetchedAt": "2026-11-18T13:52:41Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"lowThreshold": {
+					"status": "review",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://www.trysil.kommune.no/tjenester/helse-omsorg-og-sosial/psykisk-helse-og-rus/nok-elverum-ressurssenter/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] tilbud",
+							"[navn] er kort ventetid og [navn] trengs ikke henvisning eller anmeldelse for å få hjelp."
+						]
+					},
+					"fetchedAt": "2026-11-18T13:52:41Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "the referral quotes disagree or the negation is unclear"
+						}
+					],
+					"reason": "safety: the referral quotes disagree or the negation is unclear"
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "url:trysil.kommune.no/tjenester/helse-omsorg-og-sosial/vold-og-overgrep/vold-og-overgrep-hjelpetelefon",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.trysil.kommune.no/tjenester/helse-omsorg-og-sosial/vold-og-overgrep/vold-og-overgrep-hjelpetelefon/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "VO-linjen er en hjelpetjeneste for personer over 18 år som er utsatt for vold og/eller overgrep",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.trysil.kommune.no/tjenester/helse-omsorg-og-sosial/vold-og-overgrep/vold-og-overgrep-hjelpetelefon/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"VO-linjen er en hjelpetjeneste for personer over 18 år som er utsatt for vold og/eller overgrep"
+						]
+					},
+					"fetchedAt": "2026-11-18T14:13:19Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "review",
+					"value": "116 006",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.trysil.kommune.no/tjenester/helse-omsorg-og-sosial/vold-og-overgrep/vold-og-overgrep-hjelpetelefon/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"116 006"
+						]
+					},
+					"fetchedAt": "2026-11-18T14:13:19Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "a number next to a possible name, with no role word"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.trysil.kommune.no/tjenester/helse-omsorg-og-sosial/vold-og-overgrep/vold-og-overgrep-hjelpetelefon/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.trysil.kommune.no/tjenester/helse-omsorg-og-sosial/vold-og-overgrep/vold-og-overgrep-hjelpetelefon/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] er en hjelpetjeneste for personer over 18 år som er utsatt for vold og/eller overgrep"
+						]
+					},
+					"fetchedAt": "2026-11-18T14:13:19Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [],
+				"providerType": "offentlig"
 			}
 		}
 	]

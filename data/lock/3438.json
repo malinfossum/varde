@@ -6,7 +6,7 @@
 		"national": "sha256:8328a4ca56a8a533da225bc68924404f2dc116bd04c23c4e03b1e78b980f042b",
 		"curated": "sha256:66f5128de81b91e73f340178dd5edc126467e63adcf9b122e8688bbd0b306508",
 		"nklm": "2026-01-01",
-		"rules": 28
+		"rules": 31
 	},
 	"units": [
 		{
@@ -34,7 +34,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:21:27Z",
-					"verifiedAt": "2026-12-01T08:09:47Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -92,7 +92,7 @@
 						"recordId": "921411529"
 					},
 					"fetchedAt": "2026-11-18T13:43:51Z",
-					"verifiedAt": "2026-12-01T08:09:47Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -134,7 +134,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:43:51Z",
-					"verifiedAt": "2026-12-01T08:09:47Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -166,6 +166,1624 @@
 				"reason": "no known category",
 				"suggestedCategories": [],
 				"providerType": "frivillig"
+			}
+		},
+		{
+			"unitId": "url:sor-fron.kommune.no/tjenester/bolig-eiendom-naring-kart-og-planarbeid/bolig-og-eiendom/tomter-til-salgs-i-sor-fron",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.sor-fron.kommune.no/tjenester/bolig-eiendom-naring-kart-og-planarbeid/bolig-og-eiendom/tomter-til-salgs-i-sor-fron/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Tomter til salgs i Sør-Fron",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.sor-fron.kommune.no/tjenester/bolig-eiendom-naring-kart-og-planarbeid/bolig-og-eiendom/tomter-til-salgs-i-sor-fron/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Tomter til salgs i Sør-Fron"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:46:01Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "review",
+					"value": "48 14 90 15",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.sor-fron.kommune.no/tjenester/bolig-eiendom-naring-kart-og-planarbeid/bolig-og-eiendom/tomter-til-salgs-i-sor-fron/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"48 14 90 15"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:46:01Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "a mobile on the unit page needs its role label"
+						}
+					],
+					"reason": "safety: a mobile on the unit page needs its role label"
+				},
+				"address": {
+					"status": "review",
+					"value": "Nedregate 69",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.sor-fron.kommune.no/tjenester/bolig-eiendom-naring-kart-og-planarbeid/bolig-og-eiendom/tomter-til-salgs-i-sor-fron/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Adresse: Nedregate 69, 2640 [navn]"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:46:01Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": false,
+							"onFail": "review",
+							"reason": "Kartverket does not know the address"
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "validity: Kartverket does not know the address"
+				},
+				"email": {
+					"status": "dropped",
+					"sourceUrl": "https://www.sor-fron.kommune.no/tjenester/bolig-eiendom-naring-kart-og-planarbeid/bolig-og-eiendom/tomter-til-salgs-i-sor-fron/",
+					"fetchedAt": "2026-11-18T13:46:01Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "drop",
+							"reason": "the email may be a person's own"
+						}
+					],
+					"reason": "safety: the email may be a person's own"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.sor-fron.kommune.no/tjenester/bolig-eiendom-naring-kart-og-planarbeid/bolig-og-eiendom/tomter-til-salgs-i-sor-fron/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.sor-fron.kommune.no/tjenester/bolig-eiendom-naring-kart-og-planarbeid/bolig-og-eiendom/tomter-til-salgs-i-sor-fron/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Tomter til salgs i Sør-Fron"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:46:01Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "url:sor-fron.kommune.no/tjenester/helse-og-omsorg/helsetjenester/fysioterapi-og-ergoterapitjenesten/frisklivssentralen",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.sor-fron.kommune.no/tjenester/helse-og-omsorg/helsetjenester/fysioterapi-og-ergoterapitjenesten/frisklivssentralen/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Frisklivssentralen",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.sor-fron.kommune.no/tjenester/helse-og-omsorg/helsetjenester/fysioterapi-og-ergoterapitjenesten/frisklivssentralen/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Frisklivssentralen"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:49:07Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "review",
+					"value": "909 60 503",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.sor-fron.kommune.no/tjenester/helse-og-omsorg/helsetjenester/fysioterapi-og-ergoterapitjenesten/frisklivssentralen/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"909 60 503"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:49:07Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "a mobile on the unit page needs its role label"
+						}
+					],
+					"reason": "safety: a mobile on the unit page needs its role label"
+				},
+				"email": {
+					"status": "dropped",
+					"sourceUrl": "https://www.sor-fron.kommune.no/tjenester/helse-og-omsorg/helsetjenester/fysioterapi-og-ergoterapitjenesten/frisklivssentralen/",
+					"fetchedAt": "2026-11-18T13:49:07Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "drop",
+							"reason": "the email may be a person's own"
+						}
+					],
+					"reason": "safety: the email may be a person's own"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.sor-fron.kommune.no/tjenester/helse-og-omsorg/helsetjenester/fysioterapi-og-ergoterapitjenesten/frisklivssentralen/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.sor-fron.kommune.no/tjenester/helse-og-omsorg/helsetjenester/fysioterapi-og-ergoterapitjenesten/frisklivssentralen/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Frisklivssentralen"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:49:07Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"lowThreshold": {
+					"status": "accepted",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://www.sor-fron.kommune.no/tjenester/helse-og-omsorg/helsetjenester/fysioterapi-og-ergoterapitjenesten/frisklivssentralen/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn], NAV, psykisk helse eller andre kan også henvise.",
+							"[navn] er deltakeravgift på 309 kr for en 3 måneders frisklivsresept.",
+							"[navn] 3 måneder kan man fortsatt delta på noen av tilbudene, [navn] vil da koste 103 kr per måned."
+						]
+					},
+					"fetchedAt": "2026-11-18T13:49:07Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true,
+							"reason": "needs a vedtak or a referral"
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "url:sor-fron.kommune.no/tjenester/helse-og-omsorg/legetjenesten-i-sor-fron/legevakt",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.sor-fron.kommune.no/tjenester/helse-og-omsorg/legetjenesten-i-sor-fron/legevakt/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Legevakt",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.sor-fron.kommune.no/tjenester/helse-og-omsorg/legetjenesten-i-sor-fron/legevakt/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Legevakt"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:49:12Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.sor-fron.kommune.no/tjenester/helse-og-omsorg/legetjenesten-i-sor-fron/legevakt/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.sor-fron.kommune.no/tjenester/helse-og-omsorg/legetjenesten-i-sor-fron/legevakt/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Legevakt"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:49:12Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [
+					"nodtjenester"
+				],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "url:sor-fron.kommune.no/tjenester/helse-og-omsorg/psykisk-helse/pakkeforlop-for-psykisk-helse-og-rus",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.sor-fron.kommune.no/tjenester/helse-og-omsorg/psykisk-helse/pakkeforlop-for-psykisk-helse-og-rus/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Pakkeforløp for psykisk helse og rus",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.sor-fron.kommune.no/tjenester/helse-og-omsorg/psykisk-helse/pakkeforlop-for-psykisk-helse-og-rus/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Pakkeforløp for psykisk helse og rus"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:49:49Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "review",
+					"value": "468 30 457",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.sor-fron.kommune.no/tjenester/helse-og-omsorg/psykisk-helse/pakkeforlop-for-psykisk-helse-og-rus/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"468 30 457"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:49:49Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "a mobile on the unit page needs its role label"
+						}
+					],
+					"reason": "safety: a mobile on the unit page needs its role label; a number next to a possible name, with no role word"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.sor-fron.kommune.no/tjenester/helse-og-omsorg/psykisk-helse/pakkeforlop-for-psykisk-helse-og-rus/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.sor-fron.kommune.no/tjenester/helse-og-omsorg/psykisk-helse/pakkeforlop-for-psykisk-helse-og-rus/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Pakkeforløp for psykisk helse og rus"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:49:49Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "url:sor-fron.kommune.no/tjenester/okonomi/eiendomsskatt",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.sor-fron.kommune.no/tjenester/okonomi/eiendomsskatt/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Eiendomsskatt",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.sor-fron.kommune.no/tjenester/okonomi/eiendomsskatt/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Eiendomsskatt"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:46:11Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "accepted",
+					"value": "61 29 90 00",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.sor-fron.kommune.no/tjenester/okonomi/eiendomsskatt/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Tlf. 61 29 90 00"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:46:11Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"email": {
+					"status": "accepted",
+					"value": "postmottak@sor-fron.kommune.no",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.sor-fron.kommune.no/tjenester/okonomi/eiendomsskatt/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"E-post: postmottak@sor-fron.kommune.no"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:46:11Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.sor-fron.kommune.no/tjenester/okonomi/eiendomsskatt/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.sor-fron.kommune.no/tjenester/okonomi/eiendomsskatt/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Eiendomsskatt"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:46:11Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"lowThreshold": {
+					"status": "accepted",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://www.sor-fron.kommune.no/tjenester/okonomi/eiendomsskatt/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] befaring og vedtak i sakkyndig nemd vil du få tilsendt faktaark om eiendommen."
+						]
+					},
+					"fetchedAt": "2026-11-18T13:46:11Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true,
+							"reason": "needs a vedtak or a referral"
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "url:sor-fron.kommune.no/tjenester/sosiale-tjenester-og-stotteordninger/boligsosiale-tjenester/bostotte",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.sor-fron.kommune.no/tjenester/sosiale-tjenester-og-stotteordninger/boligsosiale-tjenester/bostotte/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Bostøtte",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.sor-fron.kommune.no/tjenester/sosiale-tjenester-og-stotteordninger/boligsosiale-tjenester/bostotte/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Bostøtte"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:51:01Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "review",
+					"value": "61 29 90 00",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.sor-fron.kommune.no/tjenester/sosiale-tjenester-og-stotteordninger/boligsosiale-tjenester/bostotte/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"61 29 90 00"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:51:01Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "a number next to a possible name, with no role word"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.sor-fron.kommune.no/tjenester/sosiale-tjenester-og-stotteordninger/boligsosiale-tjenester/bostotte/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.sor-fron.kommune.no/tjenester/sosiale-tjenester-og-stotteordninger/boligsosiale-tjenester/bostotte/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Bostøtte"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:51:01Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"lowThreshold": {
+					"status": "accepted",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://www.sor-fron.kommune.no/tjenester/sosiale-tjenester-og-stotteordninger/boligsosiale-tjenester/bostotte/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] fatter vedtak, men det er Sør-Fron kommune som behandler søknaden og har kontakt med deg som søker.",
+							"[navn]: innen 3 uker fra du mottok vedtaket."
+						]
+					},
+					"fetchedAt": "2026-11-18T13:51:01Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true,
+							"reason": "needs a vedtak or a referral"
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "url:sor-fron.kommune.no/tjenester/sosiale-tjenester-og-stotteordninger/boligsosiale-tjenester/startlan",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.sor-fron.kommune.no/tjenester/sosiale-tjenester-og-stotteordninger/boligsosiale-tjenester/startlan/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Startlån",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.sor-fron.kommune.no/tjenester/sosiale-tjenester-og-stotteordninger/boligsosiale-tjenester/startlan/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Startlån"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:51:06Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "review",
+					"value": "61 29 90 00",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.sor-fron.kommune.no/tjenester/sosiale-tjenester-og-stotteordninger/boligsosiale-tjenester/startlan/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"61 29 90 00"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:51:06Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "a number next to a possible name, with no role word"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.sor-fron.kommune.no/tjenester/sosiale-tjenester-og-stotteordninger/boligsosiale-tjenester/startlan/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.sor-fron.kommune.no/tjenester/sosiale-tjenester-og-stotteordninger/boligsosiale-tjenester/startlan/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Startlån"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:51:06Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"lowThreshold": {
+					"status": "accepted",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://www.sor-fron.kommune.no/tjenester/sosiale-tjenester-og-stotteordninger/boligsosiale-tjenester/startlan/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] har rett til å klage om [navn] mener noe i vedtaket er feil.",
+							"[navn] er 3 uker fra melding om vedtak er mottatt."
+						]
+					},
+					"fetchedAt": "2026-11-18T13:51:06Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true,
+							"reason": "needs a vedtak or a referral"
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "url:sor-fron.kommune.no/tjenester/sosiale-tjenester-og-stotteordninger/boligsosiale-tjenester/tilskudd",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.sor-fron.kommune.no/tjenester/sosiale-tjenester-og-stotteordninger/boligsosiale-tjenester/tilskudd/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Tilskudd",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.sor-fron.kommune.no/tjenester/sosiale-tjenester-og-stotteordninger/boligsosiale-tjenester/tilskudd/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Tilskudd"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:51:11Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "review",
+					"value": "61 29 90 00",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.sor-fron.kommune.no/tjenester/sosiale-tjenester-og-stotteordninger/boligsosiale-tjenester/tilskudd/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"61 29 90 00"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:51:11Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "a number next to a possible name, with no role word"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.sor-fron.kommune.no/tjenester/sosiale-tjenester-og-stotteordninger/boligsosiale-tjenester/tilskudd/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.sor-fron.kommune.no/tjenester/sosiale-tjenester-og-stotteordninger/boligsosiale-tjenester/tilskudd/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Tilskudd"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:51:11Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"lowThreshold": {
+					"status": "accepted",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://www.sor-fron.kommune.no/tjenester/sosiale-tjenester-og-stotteordninger/boligsosiale-tjenester/tilskudd/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] har rett til å klage om [navn] mener noe i vedtaket er feil.",
+							"[navn] er 3 uker fra melding om vedtak er mottatt."
+						]
+					},
+					"fetchedAt": "2026-11-18T13:51:11Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true,
+							"reason": "needs a vedtak or a referral"
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "url:sor-fron.kommune.no/tjenester/sosiale-tjenester-og-stotteordninger/gjeldsradgivning",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.sor-fron.kommune.no/tjenester/sosiale-tjenester-og-stotteordninger/gjeldsradgivning/"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.sor-fron.kommune.no/tjenester/sosiale-tjenester-og-stotteordninger/gjeldsradgivning/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "review",
+					"value": "NAV Midt-Gudbrandsdal",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.sor-fron.kommune.no/tjenester/sosiale-tjenester-og-stotteordninger/gjeldsradgivning/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"NAV Midt-Gudbrandsdal"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:51:27Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "the page is shared by 2 units"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.sor-fron.kommune.no/tjenester/sosiale-tjenester-og-stotteordninger/gjeldsradgivning/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.sor-fron.kommune.no/tjenester/sosiale-tjenester-og-stotteordninger/gjeldsradgivning/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"NAV Midt-Gudbrandsdal"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:51:27Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"lowThreshold": {
+					"status": "review",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://www.sor-fron.kommune.no/tjenester/sosiale-tjenester-og-stotteordninger/gjeldsradgivning/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] (uten avtale) – [navn] 50, 2640 [navn]: onsdag kl.",
+							"[navn] du til [navn] uten avtale ([navn]), vil vi kun gi veiledning i bruk av selvbetjeningsløsninger på nett og telefon."
+						]
+					},
+					"fetchedAt": "2026-11-18T13:51:27Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "the referral quotes disagree or the negation is unclear"
+						}
+					],
+					"reason": "safety: the referral quotes disagree or the negation is unclear"
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [
+					"okonomi"
+				],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "url:sor-fron.kommune.no/tjenester/sosiale-tjenester-og-stotteordninger/gjeldsradgivning/selvhjelpspakke-for-gjeldsradgivning",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.sor-fron.kommune.no/tjenester/sosiale-tjenester-og-stotteordninger/gjeldsradgivning/selvhjelpspakke-for-gjeldsradgivning/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Selvhjelpspakke for gjeldsrådgivning",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.sor-fron.kommune.no/tjenester/sosiale-tjenester-og-stotteordninger/gjeldsradgivning/selvhjelpspakke-for-gjeldsradgivning/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Selvhjelpspakke for gjeldsrådgivning"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:51:32Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "accepted",
+					"value": "61 29 93 30",
+					"role": "Sentralbord",
+					"origin": "register",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/941827195",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "941827195"
+					},
+					"fetchedAt": "2026-11-18T13:51:32Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.sor-fron.kommune.no/tjenester/sosiale-tjenester-og-stotteordninger/gjeldsradgivning/selvhjelpspakke-for-gjeldsradgivning/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.sor-fron.kommune.no/tjenester/sosiale-tjenester-og-stotteordninger/gjeldsradgivning/selvhjelpspakke-for-gjeldsradgivning/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Selvhjelpspakke for gjeldsrådgivning"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:51:32Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [
+					"okonomi"
+				],
+				"providerType": "offentlig"
 			}
 		}
 	]

@@ -6,7 +6,7 @@
 		"national": "sha256:8328a4ca56a8a533da225bc68924404f2dc116bd04c23c4e03b1e78b980f042b",
 		"curated": "sha256:1a664230cb83842531e0e645ba66702871280d2e9967e4811067618ebcc76b42",
 		"nklm": "2026-01-01",
-		"rules": 28
+		"rules": 31
 	},
 	"units": [
 		{
@@ -34,7 +34,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:18:41Z",
-					"verifiedAt": "2026-12-01T08:09:47Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -97,7 +97,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:30:25Z",
-					"verifiedAt": "2026-12-01T08:09:47Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -135,7 +135,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:30:25Z",
-					"verifiedAt": "2026-12-01T08:09:47Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -172,7 +172,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:30:25Z",
-					"verifiedAt": "2026-12-01T08:09:47Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -209,7 +209,7 @@
 						"recordId": "0516"
 					},
 					"fetchedAt": "2026-11-18T13:30:25Z",
-					"verifiedAt": "2026-12-01T08:09:47Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -248,7 +248,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:30:25Z",
-					"verifiedAt": "2026-12-01T08:09:47Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -285,7 +285,7 @@
 						"recordId": "0516"
 					},
 					"fetchedAt": "2026-11-18T13:30:25Z",
-					"verifiedAt": "2026-12-01T08:09:47Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -324,7 +324,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:30:25Z",
-					"verifiedAt": "2026-12-01T08:09:47Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -383,7 +383,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:30:01Z",
-					"verifiedAt": "2026-12-01T08:09:47Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -442,7 +442,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:43:24Z",
-					"verifiedAt": "2026-12-01T08:09:47Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -479,7 +479,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:43:24Z",
-					"verifiedAt": "2026-12-01T08:09:47Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -511,6 +511,100 @@
 				"reason": "no known category",
 				"suggestedCategories": [],
 				"providerType": "frivillig"
+			}
+		},
+		{
+			"unitId": "url:nord-fron.kommune.no/tjenester/helse-og-omsorg/helsetenester/legevakt",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.nord-fron.kommune.no/tjenester/helse-og-omsorg/helsetenester/legevakt/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Legevakt",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.nord-fron.kommune.no/tjenester/helse-og-omsorg/helsetenester/legevakt/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Legevakt"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:46:05Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.nord-fron.kommune.no/tjenester/helse-og-omsorg/helsetenester/legevakt/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.nord-fron.kommune.no/tjenester/helse-og-omsorg/helsetenester/legevakt/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Legevakt"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:46:05Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [
+					"nodtjenester"
+				],
+				"providerType": "offentlig"
 			}
 		}
 	]

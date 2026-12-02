@@ -6,7 +6,7 @@
 		"national": "sha256:8328a4ca56a8a533da225bc68924404f2dc116bd04c23c4e03b1e78b980f042b",
 		"curated": "sha256:86e9c98015b9fe7161f984e3089533a900d2e17cf8daeabcf9f009fa5cc58021",
 		"nklm": "2026-01-01",
-		"rules": 28
+		"rules": 31
 	},
 	"units": [
 		{
@@ -34,7 +34,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:06:36Z",
-					"verifiedAt": "2026-12-01T08:09:47Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -93,7 +93,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:16:24Z",
-					"verifiedAt": "2026-12-01T08:09:47Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -130,7 +130,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:16:24Z",
-					"verifiedAt": "2026-12-01T08:09:47Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -168,7 +168,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:16:24Z",
-					"verifiedAt": "2026-12-01T08:09:47Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -227,7 +227,7 @@
 						"recordId": "966604433"
 					},
 					"fetchedAt": "2026-11-18T13:33:53Z",
-					"verifiedAt": "2026-12-01T08:09:47Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -266,7 +266,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:33:53Z",
-					"verifiedAt": "2026-12-01T08:09:47Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -329,7 +329,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:36:17Z",
-					"verifiedAt": "2026-12-01T08:09:47Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -367,7 +367,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:36:17Z",
-					"verifiedAt": "2026-12-01T08:09:47Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -404,7 +404,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:36:17Z",
-					"verifiedAt": "2026-12-01T08:09:47Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -441,7 +441,7 @@
 						"recordId": "0425"
 					},
 					"fetchedAt": "2026-11-18T13:36:17Z",
-					"verifiedAt": "2026-12-01T08:09:47Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -482,7 +482,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:36:17Z",
-					"verifiedAt": "2026-12-01T08:09:47Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -519,7 +519,7 @@
 						"recordId": "0425"
 					},
 					"fetchedAt": "2026-11-18T13:36:17Z",
-					"verifiedAt": "2026-12-01T08:09:47Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -558,7 +558,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:36:17Z",
-					"verifiedAt": "2026-12-01T08:09:47Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -617,7 +617,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:30:01Z",
-					"verifiedAt": "2026-12-01T08:09:47Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -676,7 +676,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:33:43Z",
-					"verifiedAt": "2026-12-01T08:09:47Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -713,7 +713,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:33:43Z",
-					"verifiedAt": "2026-12-01T08:09:47Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -751,7 +751,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:33:43Z",
-					"verifiedAt": "2026-12-01T08:09:47Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -783,6 +783,982 @@
 				"reason": "no known category",
 				"suggestedCategories": [],
 				"providerType": "frivillig"
+			}
+		},
+		{
+			"unitId": "url:asnes.kommune.no/tjenester/helse-omsorg-og-velferd/barnevern",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.asnes.kommune.no/tjenester/helse-omsorg-og-velferd/barnevern/"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.asnes.kommune.no/tjenester/helse-omsorg-og-velferd/barnevern/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "review",
+					"value": "Solør barneverntjeneste",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.asnes.kommune.no/tjenester/helse-omsorg-og-velferd/barnevern/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Solør barneverntjeneste"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:33:28Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "the page is shared by 2 units"
+				},
+				"phone": {
+					"status": "accepted",
+					"value": "62 95 66 00",
+					"role": "Sentralbord",
+					"origin": "register",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/964948232",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "964948232"
+					},
+					"fetchedAt": "2026-11-18T13:33:28Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.asnes.kommune.no/tjenester/helse-omsorg-og-velferd/barnevern/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.asnes.kommune.no/tjenester/helse-omsorg-og-velferd/barnevern/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] barneverntjeneste"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:33:28Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"lowThreshold": {
+					"status": "accepted",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://www.asnes.kommune.no/tjenester/helse-omsorg-og-velferd/barnevern/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"I slike tilfeller er det [navn] som skal behandle og fatte vedtak."
+						]
+					},
+					"fetchedAt": "2026-11-18T13:33:28Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true,
+							"reason": "needs a vedtak or a referral"
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [
+					"familie-og-barn"
+				],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "url:asnes.kommune.no/tjenester/helse-omsorg-og-velferd/helsestasjon/pip-klubben",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.asnes.kommune.no/tjenester/helse-omsorg-og-velferd/helsestasjon/pip-klubben/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Pip-klubben",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.asnes.kommune.no/tjenester/helse-omsorg-og-velferd/helsestasjon/pip-klubben/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Pip-klubben"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:36:15Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "accepted",
+					"value": "629 56 770",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.asnes.kommune.no/tjenester/helse-omsorg-og-velferd/helsestasjon/pip-klubben/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Tlf: 629 56 770"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:36:15Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"email": {
+					"status": "dropped",
+					"sourceUrl": "https://www.asnes.kommune.no/tjenester/helse-omsorg-og-velferd/helsestasjon/pip-klubben/",
+					"fetchedAt": "2026-11-18T13:36:15Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": false,
+							"onFail": "review",
+							"reason": "1 other source(s) disagree"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "drop",
+							"reason": "the email may be a person's own"
+						}
+					],
+					"reason": "safety: the email may be a person's own"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.asnes.kommune.no/tjenester/helse-omsorg-og-velferd/helsestasjon/pip-klubben/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.asnes.kommune.no/tjenester/helse-omsorg-og-velferd/helsestasjon/pip-klubben/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Pip-klubben"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:36:15Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"lowThreshold": {
+					"status": "review",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://www.asnes.kommune.no/tjenester/helse-omsorg-og-velferd/helsestasjon/pip-klubben/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] er gratis."
+						]
+					},
+					"fetchedAt": "2026-11-18T13:36:15Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "no quote on referral"
+						}
+					],
+					"reason": "safety: no quote on referral"
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "url:asnes.kommune.no/tjenester/helse-omsorg-og-velferd/krise-og-helsehjelp/krisesenter",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.asnes.kommune.no/tjenester/helse-omsorg-og-velferd/krise-og-helsehjelp/krisesenter/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Krisesenter",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.asnes.kommune.no/tjenester/helse-omsorg-og-velferd/krise-og-helsehjelp/krisesenter/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Krisesenter"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:37:20Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "review",
+					"value": "917 62 107",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.asnes.kommune.no/tjenester/helse-omsorg-og-velferd/krise-og-helsehjelp/krisesenter/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"917 62 107"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:37:20Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "a mobile on the unit page needs its role label"
+						}
+					],
+					"reason": "safety: a mobile on the unit page needs its role label"
+				},
+				"address": {
+					"status": "review",
+					"value": "Østre Solørveg 206",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.asnes.kommune.no/tjenester/helse-omsorg-og-velferd/krise-og-helsehjelp/krisesenter/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Besøksadresse:",
+							"Østre Solørveg 206",
+							"2211 Kongsvinger"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:37:20Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": false,
+							"onFail": "review",
+							"reason": "Kartverket does not know the address"
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true,
+							"reason": "a krisesenter address the centre publishes itself"
+						}
+					],
+					"reason": "validity: Kartverket does not know the address"
+				},
+				"email": {
+					"status": "accepted",
+					"value": "post@giks.no",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.asnes.kommune.no/tjenester/helse-omsorg-og-velferd/krise-og-helsehjelp/krisesenter/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"E-post: post@giks.no"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:37:20Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.asnes.kommune.no/tjenester/helse-omsorg-og-velferd/krise-og-helsehjelp/krisesenter/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.asnes.kommune.no/tjenester/helse-omsorg-og-velferd/krise-og-helsehjelp/krisesenter/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Krisesenter"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:37:20Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"lowThreshold": {
+					"status": "review",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://www.asnes.kommune.no/tjenester/helse-omsorg-og-velferd/krise-og-helsehjelp/krisesenter/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] som opplever vold i nære relasjoner, kan få gratis hjelp på [navn] interkommunale krisesenter på Kongsvinger.",
+							"[navn] er gratis å bo på krisesenteret.",
+							"[navn] er et lavterskeltilbud, så [navn] trenger ikke noen henvisning for å kontakte oss."
+						]
+					},
+					"fetchedAt": "2026-11-18T13:37:20Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "the referral quotes disagree or the negation is unclear"
+						}
+					],
+					"reason": "safety: the referral quotes disagree or the negation is unclear"
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [
+					"vold-og-overgrep",
+					"nodtjenester"
+				],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "url:asnes.kommune.no/tjenester/helse-omsorg-og-velferd/nav/gjeldsradgiving",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.asnes.kommune.no/tjenester/helse-omsorg-og-velferd/nav/gjeldsradgiving/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Gjeldsrådgiving",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.asnes.kommune.no/tjenester/helse-omsorg-og-velferd/nav/gjeldsradgiving/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Gjeldsrådgiving"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:38:03Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "accepted",
+					"value": "62 95 66 00",
+					"role": "Sentralbord",
+					"origin": "register",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/964948232",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "964948232"
+					},
+					"fetchedAt": "2026-11-18T13:38:03Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.asnes.kommune.no/tjenester/helse-omsorg-og-velferd/nav/gjeldsradgiving/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.asnes.kommune.no/tjenester/helse-omsorg-og-velferd/nav/gjeldsradgiving/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Gjeldsrådgiving"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:38:03Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"lowThreshold": {
+					"status": "review",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://www.asnes.kommune.no/tjenester/helse-omsorg-og-velferd/nav/gjeldsradgiving/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] behandles individuelt og begrunnes i eget vedtak.",
+							"[navn] [navn] er misfornøyd med vedtaket, kan [navn] klage til NAV.",
+							"[navn] er tre uker fra [navn] mottok vedtaket.",
+							"[navn] kan ikke klage på innholdet i vedtaket."
+						]
+					},
+					"fetchedAt": "2026-11-18T13:38:03Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "the referral quotes disagree or the negation is unclear"
+						}
+					],
+					"reason": "safety: the referral quotes disagree or the negation is unclear"
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [
+					"okonomi"
+				],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "url:asnes.kommune.no/tjenester/helse-omsorg-og-velferd/nav/nav-solor",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.asnes.kommune.no/tjenester/helse-omsorg-og-velferd/nav/nav-solor/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "NAV Solør",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.asnes.kommune.no/tjenester/helse-omsorg-og-velferd/nav/nav-solor/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"NAV Solør"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:38:20Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.asnes.kommune.no/tjenester/helse-omsorg-og-velferd/nav/nav-solor/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.asnes.kommune.no/tjenester/helse-omsorg-og-velferd/nav/nav-solor/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"NAV Solør"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:38:20Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"openingHours": {
+					"status": "dropped",
+					"sourceUrl": "https://www.asnes.kommune.no/tjenester/helse-omsorg-og-velferd/nav/nav-solor/",
+					"fetchedAt": "2026-11-18T13:38:20Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": false,
+							"onFail": "review",
+							"reason": "hours are longer than 200 characters"
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "the hours text may hold a person name"
+				},
+				"lowThreshold": {
+					"status": "review",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://www.asnes.kommune.no/tjenester/helse-omsorg-og-velferd/nav/nav-solor/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] opplyser også at dette gjelder de som ønsker å benytte [navn]-[navn], som er på mandager og torsdager fra kl.",
+							"[navn]:"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:38:20Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "the referral quotes disagree or the negation is unclear"
+						}
+					],
+					"reason": "safety: the referral quotes disagree or the negation is unclear"
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [],
+				"providerType": "offentlig"
 			}
 		}
 	]

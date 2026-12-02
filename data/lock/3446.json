@@ -6,7 +6,7 @@
 		"national": "sha256:8328a4ca56a8a533da225bc68924404f2dc116bd04c23c4e03b1e78b980f042b",
 		"curated": "sha256:d2c5f998dbe15d2741812bf324dc5d860b73e426a36c1f86fd4120f423dcff88",
 		"nklm": "2026-01-01",
-		"rules": 28
+		"rules": 31
 	},
 	"units": [
 		{
@@ -34,7 +34,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:18:56Z",
-					"verifiedAt": "2026-12-01T08:09:47Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -93,7 +93,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:47:45Z",
-					"verifiedAt": "2026-12-01T08:09:47Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -156,7 +156,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:47:09Z",
-					"verifiedAt": "2026-12-01T08:09:47Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -195,7 +195,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:47:09Z",
-					"verifiedAt": "2026-12-01T08:09:47Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -254,7 +254,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:47:18Z",
-					"verifiedAt": "2026-12-01T08:09:47Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -313,7 +313,7 @@
 						"recordId": "911630060"
 					},
 					"fetchedAt": "2026-11-18T13:47:47Z",
-					"verifiedAt": "2026-12-01T08:09:47Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -344,7 +344,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.landsbyenbrandbu.no/",
 					"fetchedAt": "2026-11-18T13:47:47Z",
-					"verifiedAt": "2026-12-01T08:09:47Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -384,7 +384,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:47:47Z",
-					"verifiedAt": "2026-12-01T08:09:47Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -443,7 +443,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:55:13Z",
-					"verifiedAt": "2026-12-01T08:09:47Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -472,7 +472,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.gran.kommune.no/tjenester/helse-og-omsorg/legehjelp-og-vaksinering/legevakt",
 					"fetchedAt": "2026-11-18T13:55:13Z",
-					"verifiedAt": "2026-12-01T08:09:47Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -512,7 +512,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:55:13Z",
-					"verifiedAt": "2026-12-01T08:09:47Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -549,7 +549,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:55:13Z",
-					"verifiedAt": "2026-12-01T08:09:47Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -579,7 +579,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.gran.kommune.no/tjenester/helse-og-omsorg/legehjelp-og-vaksinering/legevakt",
 					"fetchedAt": "2026-11-18T13:55:13Z",
-					"verifiedAt": "2026-12-01T08:09:47Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -642,7 +642,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:48:02Z",
-					"verifiedAt": "2026-12-01T08:09:47Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -701,7 +701,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:06:36Z",
-					"verifiedAt": "2026-12-01T08:09:47Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -764,7 +764,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:47:09Z",
-					"verifiedAt": "2026-12-01T08:09:47Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -803,7 +803,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:47:09Z",
-					"verifiedAt": "2026-12-01T08:09:47Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -862,7 +862,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:30:09Z",
-					"verifiedAt": "2026-12-01T08:09:47Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -921,7 +921,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:48:01Z",
-					"verifiedAt": "2026-12-01T08:09:47Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -980,7 +980,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:47:55Z",
-					"verifiedAt": "2026-12-01T08:09:47Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1017,7 +1017,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:47:55Z",
-					"verifiedAt": "2026-12-01T08:09:47Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1049,7 +1049,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.museumsvenner.no/",
 					"fetchedAt": "2026-11-18T13:47:55Z",
-					"verifiedAt": "2026-12-01T08:09:47Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1089,7 +1089,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:47:55Z",
-					"verifiedAt": "2026-12-01T08:09:47Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1148,7 +1148,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:21:45Z",
-					"verifiedAt": "2026-12-01T08:09:47Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1185,7 +1185,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:21:45Z",
-					"verifiedAt": "2026-12-01T08:09:47Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1248,7 +1248,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:23:47Z",
-					"verifiedAt": "2026-12-01T08:09:47Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1286,7 +1286,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:23:47Z",
-					"verifiedAt": "2026-12-01T08:09:47Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1323,7 +1323,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:23:47Z",
-					"verifiedAt": "2026-12-01T08:09:47Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1360,7 +1360,7 @@
 						"recordId": "0534"
 					},
 					"fetchedAt": "2026-11-18T13:23:47Z",
-					"verifiedAt": "2026-12-01T08:09:47Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1401,7 +1401,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:23:47Z",
-					"verifiedAt": "2026-12-01T08:09:47Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1439,7 +1439,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:23:47Z",
-					"verifiedAt": "2026-12-01T08:09:47Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1498,7 +1498,7 @@
 						"recordId": "994210351"
 					},
 					"fetchedAt": "2026-11-18T13:47:06Z",
-					"verifiedAt": "2026-12-01T08:09:47Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1537,7 +1537,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:47:06Z",
-					"verifiedAt": "2026-12-01T08:09:47Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1588,7 +1588,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://husflid.no/lag/oppland-husflidslag/hadeland-husflidslag/",
 					"fetchedAt": "2026-11-18T13:06:47Z",
-					"verifiedAt": "2026-12-01T08:09:47Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1629,7 +1629,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:06:47Z",
-					"verifiedAt": "2026-12-01T08:09:47Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1688,7 +1688,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:47:16Z",
-					"verifiedAt": "2026-12-01T08:09:47Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1725,7 +1725,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:47:16Z",
-					"verifiedAt": "2026-12-01T08:09:47Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1784,7 +1784,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:21:55Z",
-					"verifiedAt": "2026-12-01T08:09:47Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1821,7 +1821,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:21:55Z",
-					"verifiedAt": "2026-12-01T08:09:47Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1884,7 +1884,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:47:09Z",
-					"verifiedAt": "2026-12-01T08:09:47Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1923,7 +1923,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:47:09Z",
-					"verifiedAt": "2026-12-01T08:09:47Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1982,7 +1982,7 @@
 						"recordId": "996829731"
 					},
 					"fetchedAt": "2026-11-18T13:21:44Z",
-					"verifiedAt": "2026-12-01T08:09:47Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2021,7 +2021,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:21:44Z",
-					"verifiedAt": "2026-12-01T08:09:47Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2053,6 +2053,2541 @@
 				"reason": "no known category",
 				"suggestedCategories": [],
 				"providerType": "frivillig"
+			}
+		},
+		{
+			"unitId": "url:gran.kommune.no/kontaktpersoner/kontaktpersoner/2019-07-09-barneverntjenesten",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.gran.kommune.no/kontaktpersoner/kontaktpersoner/2019-07-09-barneverntjenesten"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Barneverntjenesten",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.gran.kommune.no/kontaktpersoner/kontaktpersoner/2019-07-09-barneverntjenesten",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Barneverntjenesten"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:47:27Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "accepted",
+					"value": "61 33 84 00",
+					"role": "Sentralbord",
+					"origin": "register",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/961381541",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "961381541"
+					},
+					"fetchedAt": "2026-11-18T13:47:27Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.gran.kommune.no/kontaktpersoner/kontaktpersoner/2019-07-09-barneverntjenesten",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.gran.kommune.no/kontaktpersoner/kontaktpersoner/2019-07-09-barneverntjenesten",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Barneverntjenesten"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:47:27Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [
+					"familie-og-barn"
+				],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "url:gran.kommune.no/kontaktpersoner/kontaktpersoner/2020-01-27-familievernkontoret-innlandet-vest",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.gran.kommune.no/kontaktpersoner/kontaktpersoner/2020-01-27-familievernkontoret-innlandet-vest"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Familievernkontoret Innlandet Vest",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.gran.kommune.no/kontaktpersoner/kontaktpersoner/2020-01-27-familievernkontoret-innlandet-vest",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Familievernkontoret Innlandet Vest"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:47:32Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "accepted",
+					"value": "61 33 84 00",
+					"role": "Sentralbord",
+					"origin": "register",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/961381541",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "961381541"
+					},
+					"fetchedAt": "2026-11-18T13:47:32Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"email": {
+					"status": "dropped",
+					"sourceUrl": "https://www.gran.kommune.no/kontaktpersoner/kontaktpersoner/2020-01-27-familievernkontoret-innlandet-vest",
+					"fetchedAt": "2026-11-18T13:47:32Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "drop",
+							"reason": "the email may be a person's own"
+						}
+					],
+					"reason": "safety: the email may be a person's own"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.gran.kommune.no/kontaktpersoner/kontaktpersoner/2020-01-27-familievernkontoret-innlandet-vest",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.gran.kommune.no/kontaktpersoner/kontaktpersoner/2020-01-27-familievernkontoret-innlandet-vest",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Familievernkontoret Innlandet Vest"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:47:32Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"lowThreshold": {
+					"status": "review",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://www.gran.kommune.no/kontaktpersoner/kontaktpersoner/2020-01-27-familievernkontoret-innlandet-vest",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"240 kr",
+							"477 kr",
+							"707 kr",
+							"919 kr",
+							"1 129 kr",
+							"639 kr",
+							"1 269 kr",
+							"1 888 kr",
+							"2 451 kr",
+							"3 010 kr",
+							"880 kr",
+							"1 510 kr",
+							"2 128 kr",
+							"2 689 kr",
+							"3 248 kr",
+							"1 116 kr",
+							"1 746 kr",
+							"2 363 kr",
+							"2 926 kr",
+							"3 485 kr",
+							"1 348 kr",
+							"1 976 kr",
+							"2 594 kr",
+							"3 156 kr",
+							"3 716 kr",
+							"1 560 kr",
+							"2 188 kr",
+							"2 806 kr",
+							"3 370 kr",
+							"3 926 kr",
+							"1 768 kr",
+							"2 398 kr",
+							"3 015 kr",
+							"3 579 kr",
+							"4 136 kr",
+							"[navn] om [navn] gjelder opphold både morgen og ettermiddag.",
+							"[navn] blir trukket direkte fra din faktura.",
+							"46 kr",
+							"90 kr",
+							"136 kr",
+							"182 kr",
+							"229 kr",
+							"148 kr",
+							"195 kr",
+							"335 kr",
+							"239 kr",
+							"58 kr",
+							"300 kr",
+							"1200 kr",
+							"1080 kr",
+							"959 kr",
+							"720 kr",
+							"160 kr",
+							"491 kr",
+							"391 kr",
+							"291 kr",
+							"194 kr"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:47:32Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "free and paid quotes together need my eye"
+						}
+					],
+					"reason": "safety: free and paid quotes together need my eye"
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [
+					"familie-og-barn"
+				],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "url:gran.kommune.no/tjenester/bolig-og-eiendom/kart",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.gran.kommune.no/tjenester/bolig-og-eiendom/kart"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Kart",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.gran.kommune.no/tjenester/bolig-og-eiendom/kart",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Kart"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:51:10Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "review",
+					"value": "40 90 99 52",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.gran.kommune.no/tjenester/bolig-og-eiendom/kart",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"40 90 99 52"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:51:10Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "a mobile on the unit page needs its role label"
+						}
+					],
+					"reason": "safety: a mobile on the unit page needs its role label"
+				},
+				"email": {
+					"status": "dropped",
+					"sourceUrl": "https://www.gran.kommune.no/tjenester/bolig-og-eiendom/kart",
+					"fetchedAt": "2026-11-18T13:51:10Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "drop",
+							"reason": "the email may be a person's own"
+						}
+					],
+					"reason": "safety: the email may be a person's own"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.gran.kommune.no/tjenester/bolig-og-eiendom/kart",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.gran.kommune.no/tjenester/bolig-og-eiendom/kart",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Kart"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:51:10Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"lowThreshold": {
+					"status": "review",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://www.gran.kommune.no/tjenester/bolig-og-eiendom/kart",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"https://kommunekart.com/klient/lunnergran/ gir deg gratis, detaljerte kart og flybilder for hele Gran."
+						]
+					},
+					"fetchedAt": "2026-11-18T13:51:10Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "no quote on referral"
+						}
+					],
+					"reason": "safety: no quote on referral"
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "url:gran.kommune.no/tjenester/familie-og-sosiale-tjenester/barnevern-og-krisesenter/barn-og-unge-har-rett-til-a-klage-pa-barnevernet",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.gran.kommune.no/tjenester/familie-og-sosiale-tjenester/barnevern-og-krisesenter/barn-og-unge-har-rett-til-a-klage-pa-barnevernet"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Barn og unge har rett til å klage på barnevernet",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.gran.kommune.no/tjenester/familie-og-sosiale-tjenester/barnevern-og-krisesenter/barn-og-unge-har-rett-til-a-klage-pa-barnevernet",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Barn og unge har rett til å klage på barnevernet"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:53:06Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "accepted",
+					"value": "61 33 84 00",
+					"role": "Sentralbord",
+					"origin": "register",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/961381541",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "961381541"
+					},
+					"fetchedAt": "2026-11-18T13:53:06Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.gran.kommune.no/tjenester/familie-og-sosiale-tjenester/barnevern-og-krisesenter/barn-og-unge-har-rett-til-a-klage-pa-barnevernet",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.gran.kommune.no/tjenester/familie-og-sosiale-tjenester/barnevern-og-krisesenter/barn-og-unge-har-rett-til-a-klage-pa-barnevernet",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Barn og unge har rett til å klage på barnevernet"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:53:06Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [
+					"familie-og-barn"
+				],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "url:gran.kommune.no/tjenester/familie-og-sosiale-tjenester/barnevern-og-krisesenter/familievern",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.gran.kommune.no/tjenester/familie-og-sosiale-tjenester/barnevern-og-krisesenter/familievern"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Familievern",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.gran.kommune.no/tjenester/familie-og-sosiale-tjenester/barnevern-og-krisesenter/familievern",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Familievern"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:53:11Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "accepted",
+					"value": "61 33 84 00",
+					"role": "Sentralbord",
+					"origin": "register",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/961381541",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "961381541"
+					},
+					"fetchedAt": "2026-11-18T13:53:11Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"email": {
+					"status": "dropped",
+					"sourceUrl": "https://www.gran.kommune.no/tjenester/familie-og-sosiale-tjenester/barnevern-og-krisesenter/familievern",
+					"fetchedAt": "2026-11-18T13:53:11Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "drop",
+							"reason": "the email may be a person's own"
+						}
+					],
+					"reason": "safety: the email may be a person's own"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.gran.kommune.no/tjenester/familie-og-sosiale-tjenester/barnevern-og-krisesenter/familievern",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.gran.kommune.no/tjenester/familie-og-sosiale-tjenester/barnevern-og-krisesenter/familievern",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Familievern"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:53:11Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"lowThreshold": {
+					"status": "review",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://www.gran.kommune.no/tjenester/familie-og-sosiale-tjenester/barnevern-og-krisesenter/familievern",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] tilbyr [navn] parterapi, familieterapi og mekling ved samlivsbrudd.",
+							"[navn] trenger ikke henvisning for å benytte deg av [navn], men kan ta direkte kontakt med [navn].",
+							"240 kr",
+							"477 kr",
+							"707 kr",
+							"919 kr",
+							"1 129 kr",
+							"639 kr",
+							"1 269 kr",
+							"1 888 kr",
+							"2 451 kr",
+							"3 010 kr",
+							"880 kr",
+							"1 510 kr",
+							"2 128 kr",
+							"2 689 kr",
+							"3 248 kr",
+							"1 116 kr",
+							"1 746 kr",
+							"2 363 kr",
+							"2 926 kr",
+							"3 485 kr",
+							"1 348 kr",
+							"1 976 kr",
+							"2 594 kr",
+							"3 156 kr",
+							"3 716 kr",
+							"1 560 kr",
+							"2 188 kr",
+							"2 806 kr",
+							"3 370 kr",
+							"3 926 kr",
+							"1 768 kr",
+							"2 398 kr",
+							"3 015 kr",
+							"3 579 kr",
+							"4 136 kr",
+							"[navn] om [navn] gjelder opphold både morgen og ettermiddag.",
+							"[navn] blir trukket direkte fra din faktura.",
+							"46 kr",
+							"90 kr",
+							"136 kr",
+							"182 kr",
+							"229 kr",
+							"148 kr",
+							"195 kr",
+							"335 kr",
+							"239 kr",
+							"58 kr",
+							"300 kr",
+							"1200 kr",
+							"1080 kr",
+							"959 kr",
+							"720 kr",
+							"160 kr",
+							"491 kr",
+							"391 kr",
+							"291 kr",
+							"194 kr"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:53:11Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "free and paid quotes together need my eye"
+						}
+					],
+					"reason": "safety: free and paid quotes together need my eye"
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [
+					"familie-og-barn"
+				],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "url:gran.kommune.no/tjenester/familie-og-sosiale-tjenester/barnevern-og-krisesenter/melde-fra-til-barnevernet",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.gran.kommune.no/tjenester/familie-og-sosiale-tjenester/barnevern-og-krisesenter/melde-fra-til-barnevernet"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Melde fra til barnevernet",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.gran.kommune.no/tjenester/familie-og-sosiale-tjenester/barnevern-og-krisesenter/melde-fra-til-barnevernet",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Melde fra til barnevernet"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:53:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "accepted",
+					"value": "61 33 84 00",
+					"role": "Sentralbord",
+					"origin": "register",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/961381541",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "961381541"
+					},
+					"fetchedAt": "2026-11-18T13:53:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.gran.kommune.no/tjenester/familie-og-sosiale-tjenester/barnevern-og-krisesenter/melde-fra-til-barnevernet",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.gran.kommune.no/tjenester/familie-og-sosiale-tjenester/barnevern-og-krisesenter/melde-fra-til-barnevernet",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Melde fra til barnevernet"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:53:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [
+					"familie-og-barn"
+				],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "url:gran.kommune.no/tjenester/helse-og-omsorg/ergo--og-fysioterapitjenesten/frisklivssentralen",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.gran.kommune.no/tjenester/helse-og-omsorg/ergo--og-fysioterapitjenesten/frisklivssentralen"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Frisklivssentralen",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.gran.kommune.no/tjenester/helse-og-omsorg/ergo--og-fysioterapitjenesten/frisklivssentralen",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Frisklivssentralen"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:55:08Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "accepted",
+					"value": "61 33 84 00",
+					"role": "Sentralbord",
+					"origin": "register",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/961381541",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "961381541"
+					},
+					"fetchedAt": "2026-11-18T13:55:08Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"email": {
+					"status": "dropped",
+					"sourceUrl": "https://www.gran.kommune.no/tjenester/helse-og-omsorg/ergo--og-fysioterapitjenesten/frisklivssentralen",
+					"fetchedAt": "2026-11-18T13:55:08Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "drop",
+							"reason": "the email may be a person's own"
+						}
+					],
+					"reason": "safety: the email may be a person's own"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.gran.kommune.no/tjenester/helse-og-omsorg/ergo--og-fysioterapitjenesten/frisklivssentralen",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.gran.kommune.no/tjenester/helse-og-omsorg/ergo--og-fysioterapitjenesten/frisklivssentralen",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Frisklivssentralen"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:55:08Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "url:gran.kommune.no/tjenester/helse-og-omsorg/psykisk-helse-og-rus/fact-hadeland",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.gran.kommune.no/tjenester/helse-og-omsorg/psykisk-helse-og-rus/fact-hadeland"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "FACT Hadeland",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.gran.kommune.no/tjenester/helse-og-omsorg/psykisk-helse-og-rus/fact-hadeland",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"FACT Hadeland"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:55:29Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "review",
+					"value": "91 50 62 00",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.gran.kommune.no/tjenester/helse-og-omsorg/psykisk-helse-og-rus/fact-hadeland",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"91 50 62 00"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:55:29Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "a mobile on the unit page needs its role label"
+						}
+					],
+					"reason": "safety: a mobile on the unit page needs its role label"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.gran.kommune.no/tjenester/helse-og-omsorg/psykisk-helse-og-rus/fact-hadeland",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.gran.kommune.no/tjenester/helse-og-omsorg/psykisk-helse-og-rus/fact-hadeland",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"FACT Hadeland"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:55:29Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"lowThreshold": {
+					"status": "accepted",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://www.gran.kommune.no/tjenester/helse-og-omsorg/psykisk-helse-og-rus/fact-hadeland",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] og behandlere i spesialisthelsetjenesten kan henvise til [navn].",
+							"[navn] og behandlere i spesialisthelsetjenesten kan henvise til inntak [navn], merket [navn].",
+							"[navn] vurderes i et inntaksmøte.",
+							"[navn] som er henvist har en psykisk lidelse eller ruslidelse som krever langvarig oppfølging og/eller behandling.",
+							"[navn] som er henvist har alvorlig svikt i sosial fungering og ofte i kombinasjon med funksjonsnedsettelser på andre livsområder."
+						]
+					},
+					"fetchedAt": "2026-11-18T13:55:29Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true,
+							"reason": "needs a vedtak or a referral"
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "url:gran.kommune.no/tjenester/helse-og-omsorg/psykisk-helse-og-rus/psykisk-helse--og-rustjeneste/behandlings--og-oppfolgingsteam",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.gran.kommune.no/tjenester/helse-og-omsorg/psykisk-helse-og-rus/psykisk-helse--og-rustjeneste/behandlings--og-oppfolgingsteam"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Behandlings- og oppfølgingsteam",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.gran.kommune.no/tjenester/helse-og-omsorg/psykisk-helse-og-rus/psykisk-helse--og-rustjeneste/behandlings--og-oppfolgingsteam",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Behandlings- og oppfølgingsteam"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:56:12Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "review",
+					"value": "90 21 63 45",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.gran.kommune.no/tjenester/helse-og-omsorg/psykisk-helse-og-rus/psykisk-helse--og-rustjeneste/behandlings--og-oppfolgingsteam",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"90 21 63 45"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:56:12Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": false,
+							"onFail": "review",
+							"reason": "7 other source(s) disagree"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "a mobile on the unit page needs its role label"
+						}
+					],
+					"reason": "agreement: 7 other source(s) disagree; safety: a mobile on the unit page needs its role label"
+				},
+				"email": {
+					"status": "dropped",
+					"sourceUrl": "https://www.gran.kommune.no/tjenester/helse-og-omsorg/psykisk-helse-og-rus/psykisk-helse--og-rustjeneste/behandlings--og-oppfolgingsteam",
+					"fetchedAt": "2026-11-18T13:56:12Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": false,
+							"onFail": "review",
+							"reason": "7 other source(s) disagree"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "drop",
+							"reason": "the email may be a person's own"
+						}
+					],
+					"reason": "safety: the email may be a person's own"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.gran.kommune.no/tjenester/helse-og-omsorg/psykisk-helse-og-rus/psykisk-helse--og-rustjeneste/behandlings--og-oppfolgingsteam",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.gran.kommune.no/tjenester/helse-og-omsorg/psykisk-helse-og-rus/psykisk-helse--og-rustjeneste/behandlings--og-oppfolgingsteam",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Behandlings- og oppfølgingsteam"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:56:12Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"lowThreshold": {
+					"status": "accepted",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://www.gran.kommune.no/tjenester/helse-og-omsorg/psykisk-helse-og-rus/psykisk-helse--og-rustjeneste/behandlings--og-oppfolgingsteam",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] kan også kontakte [navn] for deg, eller fastlegen kan henvise deg.",
+							"[navn] er gratis."
+						]
+					},
+					"fetchedAt": "2026-11-18T13:56:12Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true,
+							"reason": "needs a vedtak or a referral"
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "url:gran.kommune.no/tjenester/helse-og-omsorg/tjenester-til-deg-som-bor-hjemme/dagsenter",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.gran.kommune.no/tjenester/helse-og-omsorg/tjenester-til-deg-som-bor-hjemme/dagsenter"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Dagsenter",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.gran.kommune.no/tjenester/helse-og-omsorg/tjenester-til-deg-som-bor-hjemme/dagsenter",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Dagsenter"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:56:33Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "review",
+					"value": "40 90 99 41",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.gran.kommune.no/tjenester/helse-og-omsorg/tjenester-til-deg-som-bor-hjemme/dagsenter",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"40 90 99 41"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:56:33Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": false,
+							"onFail": "review",
+							"reason": "1 other source(s) disagree"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "a mobile on the unit page needs its role label"
+						}
+					],
+					"reason": "agreement: 1 other source(s) disagree; safety: a mobile on the unit page needs its role label"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.gran.kommune.no/tjenester/helse-og-omsorg/tjenester-til-deg-som-bor-hjemme/dagsenter",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.gran.kommune.no/tjenester/helse-og-omsorg/tjenester-til-deg-som-bor-hjemme/dagsenter",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Dagsenter"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:56:33Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"lowThreshold": {
+					"status": "accepted",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://www.gran.kommune.no/tjenester/helse-og-omsorg/tjenester-til-deg-som-bor-hjemme/dagsenter",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"380 kr",
+							"62 kr",
+							"205 kr",
+							"115 kr",
+							"[navn] er gitt blant annet i [navn] om egenandel for kommunale helse- og omsorgstjenester, kapittel 1.",
+							"[navn] per porsjon, med vedtak etter helsetjenesteloven:",
+							"155 kr",
+							"[navn] 2G, inntekt inntil 260 320 kr (denne prisen er fastsatt av staten):",
+							"245 kr",
+							"2G–3G, inntekt mellom 260 320 og 390 480 kr, (timepris):",
+							"471 kr",
+							"2 355 kr",
+							"3G–4G, inntekt mellom 390 480 og 520 640 kr, (timepris):",
+							"3 297 kr",
+							"4G–5G, inntekt mellom 520 640 og 650 800 kr, (timepris):",
+							"4 239 kr",
+							"5G–, inntekt over 650 800 kr, (timepris):",
+							"6 123 kr",
+							"673 kr",
+							"215 kr",
+							"166 kr*",
+							"308 kr (legekontor)",
+							"449 kr (apotek)",
+							"110 kr",
+							"85 kr",
+							"110 kr (voksenvaksinasjonsprogrammet)",
+							"85 kr (voksenvaksinasjonsprogrammet)",
+							"[navn] om inngår i frikortgrunnlaget",
+							"179 kr",
+							"301 kr",
+							"240 kr",
+							"384 kr",
+							"56 kr",
+							"41 kr",
+							"[navn] pasientkontakt, forespørsel, rådgivning, sykmelding, rekvisisjon til røntgen/fysioterapi og henvisning til spesialist v/fremmøte, bud",
+							"64 kr",
+							"131 kr",
+							"78 kr",
+							"117 kr",
+							"167 kr",
+							"227 kr",
+							"[navn] ved forsendelse av resepter, rekvisisjoner, henvisninger os.",
+							"59 kr",
+							"194 kr",
+							"314 kr"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:56:33Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true,
+							"reason": "needs a vedtak or a referral"
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "url:gran.kommune.no/tjenester/kultur-idrett-og-fritid/unghadeland/moteplasser/arena-lunner",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.gran.kommune.no/tjenester/kultur-idrett-og-fritid/unghadeland/moteplasser/arena-lunner"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Arena Lunner",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.gran.kommune.no/tjenester/kultur-idrett-og-fritid/unghadeland/moteplasser/arena-lunner",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Arena Lunner"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:56:49Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "accepted",
+					"value": "61 33 84 00",
+					"role": "Sentralbord",
+					"origin": "register",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/961381541",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "961381541"
+					},
+					"fetchedAt": "2026-11-18T13:56:49Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"email": {
+					"status": "dropped",
+					"sourceUrl": "https://www.gran.kommune.no/tjenester/kultur-idrett-og-fritid/unghadeland/moteplasser/arena-lunner",
+					"fetchedAt": "2026-11-18T13:56:49Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "drop",
+							"reason": "the email may be a person's own"
+						}
+					],
+					"reason": "safety: the email may be a person's own"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.gran.kommune.no/tjenester/kultur-idrett-og-fritid/unghadeland/moteplasser/arena-lunner",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.gran.kommune.no/tjenester/kultur-idrett-og-fritid/unghadeland/moteplasser/arena-lunner",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Arena Lunner"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:56:49Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"openingHours": {
+					"status": "accepted",
+					"value": "Torsdag: kl. 14:00–18:00, Fredag: kl. 16:00–21:00 (oddetallsuker)",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.gran.kommune.no/tjenester/kultur-idrett-og-fritid/unghadeland/moteplasser/arena-lunner",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Torsdag: kl 14.00-18.00",
+							"Fredag: kl 16.00-21.00 (oddetallsuker)"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:56:49Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"lowThreshold": {
+					"status": "review",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://www.gran.kommune.no/tjenester/kultur-idrett-og-fritid/unghadeland/moteplasser/arena-lunner",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] er gratis inngang og vi serverer gratis mat hver dag vi holder åpent."
+						]
+					},
+					"fetchedAt": "2026-11-18T13:56:49Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "no quote on referral"
+						}
+					],
+					"reason": "safety: no quote on referral"
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "url:gran.kommune.no/tjenester/kultur-idrett-og-fritid/unghadeland/moteplasser/ungdommens-hus",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.gran.kommune.no/tjenester/kultur-idrett-og-fritid/unghadeland/moteplasser/ungdommens-hus"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Ungdommens Hus",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.gran.kommune.no/tjenester/kultur-idrett-og-fritid/unghadeland/moteplasser/ungdommens-hus",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Ungdommens Hus"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:56:54Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "accepted",
+					"value": "61 33 84 00",
+					"role": "Sentralbord",
+					"origin": "register",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/961381541",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "961381541"
+					},
+					"fetchedAt": "2026-11-18T13:56:54Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"email": {
+					"status": "dropped",
+					"sourceUrl": "https://www.gran.kommune.no/tjenester/kultur-idrett-og-fritid/unghadeland/moteplasser/ungdommens-hus",
+					"fetchedAt": "2026-11-18T13:56:54Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "drop",
+							"reason": "the email may be a person's own"
+						}
+					],
+					"reason": "safety: the email may be a person's own"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.gran.kommune.no/tjenester/kultur-idrett-og-fritid/unghadeland/moteplasser/ungdommens-hus",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.gran.kommune.no/tjenester/kultur-idrett-og-fritid/unghadeland/moteplasser/ungdommens-hus",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Ungdommens Hus"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:56:54Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"openingHours": {
+					"status": "dropped",
+					"sourceUrl": "https://www.gran.kommune.no/tjenester/kultur-idrett-og-fritid/unghadeland/moteplasser/ungdommens-hus",
+					"fetchedAt": "2026-11-18T13:56:54Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": false,
+							"onFail": "review",
+							"reason": "hours are longer than 200 characters"
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "the hours text may hold a person name"
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "url:gran.kommune.no/tjenester/kultur-idrett-og-fritid/unghadeland/se-og-gjore/helsestasjon-for-ungdom",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.gran.kommune.no/tjenester/kultur-idrett-og-fritid/unghadeland/se-og-gjore/helsestasjon-for-ungdom"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Helsestasjon for ungdom",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.gran.kommune.no/tjenester/kultur-idrett-og-fritid/unghadeland/se-og-gjore/helsestasjon-for-ungdom",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Helsestasjon for ungdom"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:57:05Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "accepted",
+					"value": "61 33 84 00",
+					"role": "Sentralbord",
+					"origin": "register",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/961381541",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "961381541"
+					},
+					"fetchedAt": "2026-11-18T13:57:05Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.gran.kommune.no/tjenester/kultur-idrett-og-fritid/unghadeland/se-og-gjore/helsestasjon-for-ungdom",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.gran.kommune.no/tjenester/kultur-idrett-og-fritid/unghadeland/se-og-gjore/helsestasjon-for-ungdom",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Helsestasjon for ungdom"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:57:05Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"openingHours": {
+					"status": "accepted",
+					"value": "mandag og torsdag, kl. 15:00–17:30, i skolens sommerferie, mandag kl. 15:00–17:00",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.gran.kommune.no/tjenester/kultur-idrett-og-fritid/unghadeland/se-og-gjore/helsestasjon-for-ungdom",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"mandag og torsdag",
+							"kl. 15.00–17.30",
+							"i skolens sommerferie",
+							"mandag kl. 15.00–17.00"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:57:05Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"lowThreshold": {
+					"status": "review",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://www.gran.kommune.no/tjenester/kultur-idrett-og-fritid/unghadeland/se-og-gjore/helsestasjon-for-ungdom",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] for ungdom i [navn], Gran og [navn] er et gratis tilbud til ungdom.",
+							"[navn]",
+							"[navn] har [navn] og du trenger ikke å bestille time før du kommer."
+						]
+					},
+					"fetchedAt": "2026-11-18T13:57:05Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "the referral quotes disagree or the negation is unclear"
+						}
+					],
+					"reason": "safety: the referral quotes disagree or the negation is unclear"
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [
+					"familie-og-barn"
+				],
+				"providerType": "offentlig"
 			}
 		}
 	]

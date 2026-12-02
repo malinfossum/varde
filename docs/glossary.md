@@ -34,7 +34,7 @@ The words Varde uses for its own parts. Use the term in the first column in UI t
 
 | Term | Meaning | Also called | In code |
 |------|---------|-------------|---------|
-| **Unit** | One candidate service in the pipeline, known by its Brreg org number, or by a Kartverket address id and a name slug when it has none. A unit is what the pipeline found. A service is what the bruker sees. | Enhet (Brreg's word) | `UnitId`, ids of the form `org:…` and `adr:…` |
+| **Unit** | One candidate service in the pipeline, known by its Brreg org number, or by a Kartverket address id and a name slug when it has none. A service page with neither is known by its own URL, when it has its own contact details or a known category. A unit is what the pipeline found. A service is what the bruker sees. | Enhet (Brreg's word) | `UnitId`, ids of the form `org:…`, `adr:…` and `url:…` |
 | **Gate** | One of the five checks `verify` runs on every value: source, grounding, validity, agreement and safety. A gate passes the value, sends it to review or drops it. | The five gates, verification gates | `GATES` in `pipeline/src/gates/run.ts` |
 | **Review item** | A value or an "include this unit?" question that the gates could not settle. I answer it in the terminal, and the answer is saved in the curated file. | Open item | `npm run review`, `ReviewDecision` |
 | **Pilot** | The 47 kommuner of the first full run: Oslo and the 46 in Innlandet. Its committed result is the baseline. | Pilot run | `PILOT` in `pipeline/src/pilot/list.ts`, `--only pilot` |

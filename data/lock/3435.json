@@ -6,7 +6,7 @@
 		"national": "sha256:8328a4ca56a8a533da225bc68924404f2dc116bd04c23c4e03b1e78b980f042b",
 		"curated": "sha256:c6333f8532855ba7be66e1755ad5fe921d4ec10cbdb568040b30ce943a5159d4",
 		"nklm": "2026-01-01",
-		"rules": 28
+		"rules": 31
 	},
 	"units": [
 		{
@@ -34,7 +34,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:43:21Z",
-					"verifiedAt": "2026-12-01T08:09:47Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -93,7 +93,7 @@
 						"recordId": "913320654"
 					},
 					"fetchedAt": "2026-11-18T13:42:54Z",
-					"verifiedAt": "2026-12-01T08:09:47Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -132,7 +132,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:42:54Z",
-					"verifiedAt": "2026-12-01T08:09:47Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -191,7 +191,7 @@
 						"recordId": "968678086"
 					},
 					"fetchedAt": "2026-11-18T13:43:03Z",
-					"verifiedAt": "2026-12-01T08:09:47Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -230,7 +230,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:43:03Z",
-					"verifiedAt": "2026-12-01T08:09:47Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -293,7 +293,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:39:00Z",
-					"verifiedAt": "2026-12-01T08:09:47Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -331,7 +331,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:39:00Z",
-					"verifiedAt": "2026-12-01T08:09:47Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -368,7 +368,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:39:00Z",
-					"verifiedAt": "2026-12-01T08:09:47Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -405,7 +405,7 @@
 						"recordId": "0515"
 					},
 					"fetchedAt": "2026-11-18T13:39:00Z",
-					"verifiedAt": "2026-12-01T08:09:47Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -444,7 +444,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:39:00Z",
-					"verifiedAt": "2026-12-01T08:09:47Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -482,7 +482,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:39:00Z",
-					"verifiedAt": "2026-12-01T08:09:47Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -541,7 +541,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:21:10Z",
-					"verifiedAt": "2026-12-01T08:09:47Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -578,7 +578,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:21:10Z",
-					"verifiedAt": "2026-12-01T08:09:47Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -637,7 +637,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:43:14Z",
-					"verifiedAt": "2026-12-01T08:09:47Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -675,7 +675,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:43:14Z",
-					"verifiedAt": "2026-12-01T08:09:47Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -736,7 +736,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:42:42Z",
-					"verifiedAt": "2026-12-01T08:09:47Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -773,7 +773,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:42:42Z",
-					"verifiedAt": "2026-12-01T08:09:47Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -805,6 +805,524 @@
 				"reason": "no known category",
 				"suggestedCategories": [],
 				"providerType": "frivillig"
+			}
+		},
+		{
+			"unitId": "url:vaga.kommune.no/helse/legetenester-og-akutt-helsehjelp/legevakt",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.vaga.kommune.no/helse/legetenester-og-akutt-helsehjelp/legevakt/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Legevakt",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.vaga.kommune.no/helse/legetenester-og-akutt-helsehjelp/legevakt/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Legevakt"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:49:38Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.vaga.kommune.no/helse/legetenester-og-akutt-helsehjelp/legevakt/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.vaga.kommune.no/helse/legetenester-og-akutt-helsehjelp/legevakt/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Legevakt"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:49:38Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [
+					"nodtjenester"
+				],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "url:vaga.kommune.no/kommunen/alle-einingar/interkommunale-samarbeid/barneverntenesta-sel-lom-skjak-og-vaga",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.vaga.kommune.no/kommunen/alle-einingar/interkommunale-samarbeid/barneverntenesta-sel-lom-skjak-og-vaga/"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.vaga.kommune.no/kommunen/alle-einingar/interkommunale-samarbeid/barneverntenesta-sel-lom-skjak-og-vaga/"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.vaga.kommune.no/kommunen/alle-einingar/interkommunale-samarbeid/barneverntenesta-sel-lom-skjak-og-vaga/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "review",
+					"value": "Barneverntenesta Sel, Lom, Skjåk og Vågå",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.vaga.kommune.no/kommunen/alle-einingar/interkommunale-samarbeid/barneverntenesta-sel-lom-skjak-og-vaga/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Barneverntenesta Sel, Lom, Skjåk og Vågå"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:43:50Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "the page is shared by 3 units"
+				},
+				"phone": {
+					"status": "accepted",
+					"value": "61 29 36 00",
+					"role": "Sentralbord",
+					"origin": "register",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/939607706",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "939607706"
+					},
+					"fetchedAt": "2026-11-18T13:43:50Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.vaga.kommune.no/kommunen/alle-einingar/interkommunale-samarbeid/barneverntenesta-sel-lom-skjak-og-vaga/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.vaga.kommune.no/kommunen/alle-einingar/interkommunale-samarbeid/barneverntenesta-sel-lom-skjak-og-vaga/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Barneverntenesta Sel, Lom, Skjåk og Vågå"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:43:50Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [
+					"familie-og-barn"
+				],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "url:vaga.kommune.no/kommunen/alle-einingar/interkommunale-samarbeid/barneverntenesta-sel-lom-skjak-og-vaga/om-barneverntenesta",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.vaga.kommune.no/kommunen/alle-einingar/interkommunale-samarbeid/barneverntenesta-sel-lom-skjak-og-vaga/om-barneverntenesta/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Om barneverntenesta",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.vaga.kommune.no/kommunen/alle-einingar/interkommunale-samarbeid/barneverntenesta-sel-lom-skjak-og-vaga/om-barneverntenesta/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Om barneverntenesta"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:52:03Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "accepted",
+					"value": "61 29 36 00",
+					"role": "Sentralbord",
+					"origin": "register",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/939607706",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "939607706"
+					},
+					"fetchedAt": "2026-11-18T13:52:03Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.vaga.kommune.no/kommunen/alle-einingar/interkommunale-samarbeid/barneverntenesta-sel-lom-skjak-og-vaga/om-barneverntenesta/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.vaga.kommune.no/kommunen/alle-einingar/interkommunale-samarbeid/barneverntenesta-sel-lom-skjak-og-vaga/om-barneverntenesta/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Om barneverntenesta"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:52:03Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [
+					"familie-og-barn"
+				],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "url:vaga.kommune.no/kommunen/alle-einingar/interkommunale-samarbeid/gudbrandsdal-krisesenter",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.vaga.kommune.no/kommunen/alle-einingar/interkommunale-samarbeid/gudbrandsdal-krisesenter/"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.vaga.kommune.no/kommunen/alle-einingar/interkommunale-samarbeid/gudbrandsdal-krisesenter/"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.vaga.kommune.no/kommunen/alle-einingar/interkommunale-samarbeid/gudbrandsdal-krisesenter/"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.vaga.kommune.no/kommunen/alle-einingar/interkommunale-samarbeid/gudbrandsdal-krisesenter/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "review",
+					"value": "Gudbrandsdal krisesenter",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.vaga.kommune.no/kommunen/alle-einingar/interkommunale-samarbeid/gudbrandsdal-krisesenter/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Gudbrandsdal krisesenter"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:46:07Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "the page is shared by 4 units"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.vaga.kommune.no/kommunen/alle-einingar/interkommunale-samarbeid/gudbrandsdal-krisesenter/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.vaga.kommune.no/kommunen/alle-einingar/interkommunale-samarbeid/gudbrandsdal-krisesenter/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Gudbrandsdal krisesenter"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:46:07Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"lowThreshold": {
+					"status": "review",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://www.vaga.kommune.no/kommunen/alle-einingar/interkommunale-samarbeid/gudbrandsdal-krisesenter/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] er gratis og tilgjengeleg for alle som treng eit trygt opphald i kortare periodar, uavhengig av kjønn og alder.",
+							"[navn] - gratis - alle dagar"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:46:07Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "no quote on referral"
+						}
+					],
+					"reason": "safety: no quote on referral"
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [
+					"vold-og-overgrep",
+					"nodtjenester"
+				],
+				"providerType": "offentlig"
 			}
 		}
 	]

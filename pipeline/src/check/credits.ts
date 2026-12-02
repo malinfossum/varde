@@ -102,7 +102,8 @@ export class OwedCredits {
 	// An included unit's curated entry can publish what no lock field carries: verify keeps the
 	// curated name when a page heading is not the unit's name, and the entry holds Brreg's org
 	// number, Nav's office id and the pages the unit was read from. Its id is Brreg's org number
-	// (org:) or Kartverket's adresseid (adr:), and it publishes under its KLASS kommune number.
+	// (org:), Kartverket's adresseid (adr:) or the page's own URL (url:, credited through its page
+	// host), and it publishes under its KLASS kommune number.
 	// Each host counts once a unit.
 	curatedUnit(unit: CuratedUnit, at: string): void {
 		if (!unit.include) return

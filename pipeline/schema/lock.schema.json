@@ -83,7 +83,7 @@
 				"properties": {
 					"unitId": {
 						"type": "string",
-						"pattern": "^(?:org:\\d{9}|adr:[^:\\s]+:[a-z0-9-]+)$"
+						"pattern": "^(?:org:\\d{9}|adr:[^:\\s]+:[a-z0-9-]+|url:[^\\s/]+\\.[^\\s/]+(?:\\/\\S*)?)$"
 					},
 					"sources": {
 						"minItems": 1,

@@ -6,7 +6,7 @@
 		"national": "sha256:8328a4ca56a8a533da225bc68924404f2dc116bd04c23c4e03b1e78b980f042b",
 		"curated": "sha256:b9ab07fc7b9dc36d15b0425166161befa173b748331cdcf94bb688be101012cf",
 		"nklm": "2026-01-01",
-		"rules": 28
+		"rules": 31
 	},
 	"units": [
 		{
@@ -33,7 +33,7 @@
 						"recordId": "913458893"
 					},
 					"fetchedAt": "2026-11-18T13:48:35Z",
-					"verifiedAt": "2026-12-01T08:09:47Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -67,7 +67,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.mikkjelfonhus.no/",
 					"fetchedAt": "2026-11-18T13:48:35Z",
-					"verifiedAt": "2026-12-01T08:09:47Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -107,7 +107,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:48:35Z",
-					"verifiedAt": "2026-12-01T08:09:47Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -145,7 +145,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:48:35Z",
-					"verifiedAt": "2026-12-01T08:09:47Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -204,7 +204,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:48:55Z",
-					"verifiedAt": "2026-12-01T08:09:47Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -233,7 +233,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://hvek.com/",
 					"fetchedAt": "2026-11-18T13:48:55Z",
-					"verifiedAt": "2026-12-01T08:09:47Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -273,7 +273,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:48:55Z",
-					"verifiedAt": "2026-12-01T08:09:47Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -332,7 +332,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:48:28Z",
-					"verifiedAt": "2026-12-01T08:09:47Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -390,7 +390,7 @@
 						"recordId": "996831280"
 					},
 					"fetchedAt": "2026-11-18T13:48:55Z",
-					"verifiedAt": "2026-12-01T08:09:47Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -432,7 +432,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:48:55Z",
-					"verifiedAt": "2026-12-01T08:09:47Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",

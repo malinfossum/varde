@@ -182,6 +182,82 @@ describe("matchUnits", () => {
 		expect(result.noUnitId).toBe(1)
 	})
 
+	it("gives a page with no unit and no address a URL id when it carries its own contact details or a known category, never the switchboard or an email outside a contact block", () => {
+		const heading = (h1: string) => ({
+			field: "name" as const,
+			value: h1,
+			evidence: { kind: "quote" as const, quotes: [h1] },
+			origin: "unitPage" as const,
+		})
+		const own = (field: "phone" | "email" | "openingHours", value: string) => ({
+			field,
+			value,
+			evidence: { kind: "quote" as const, quotes: [value] },
+			origin: "unitContact" as const,
+		})
+		const fromRegister = {
+			field: "phone" as const,
+			value: "61 00 00 00",
+			evidence: { kind: "register" as const, register: "brreg" as const, recordId: "x" },
+			origin: "register" as const,
+		}
+		const result = matchUnits({
+			...base,
+			units: [],
+			pages: [
+				page(`${K}/rusteam/`, { candidates: [heading("Rusteamet"), own("phone", "61 00 00 01")] }),
+				page(`${K}/samtale/`, { candidates: [heading("Samtaletilbud"), own("email", "a@b.no")] }),
+				page(`${K}/kafe/`, {
+					candidates: [heading("Kafé"), own("openingHours", "Mandag kl. 10:00–14:00")],
+				}),
+				page(`${K}/barnevern/`, { candidates: [heading("Barnevernet")] }),
+				page(`${K}/nyheter/`, { candidates: [heading("Nyheter")] }),
+				page(`${K}/brreg/`, { candidates: [heading("Kontoret"), fromRegister] }),
+				page(`${K}/sentralbord/`, {
+					candidates: [
+						heading("Om kommunen"),
+						{ ...own("phone", "61 00 00 02"), rank: 3, role: "Sentralbord" },
+					],
+				}),
+				page(`${K}/soknad/`, {
+					candidates: [
+						heading("Søknad"),
+						{ ...own("email", "post@b.no"), origin: "unitPage" as const },
+					],
+				}),
+			],
+		})
+		expect(
+			result.groups.map((g) => [g.unitId, g.name, g.inclusion.status, g.inclusion.reason])
+		).toEqual([
+			[
+				"url:eksempel.kommune.no/barnevern",
+				"Barnevernet",
+				"review",
+				"no register unit matches the page",
+			],
+			["url:eksempel.kommune.no/kafe", "Kafé", "review", "no register unit matches the page"],
+			[
+				"url:eksempel.kommune.no/rusteam",
+				"Rusteamet",
+				"review",
+				"no register unit matches the page",
+			],
+			[
+				"url:eksempel.kommune.no/samtale",
+				"Samtaletilbud",
+				"review",
+				"no register unit matches the page",
+			],
+		])
+		expect(result.noUnitId).toBe(4)
+	})
+
+	it("keeps the address id ahead of the URL id for a page with no unit", () => {
+		const result = matchUnits({ ...base, units: [], pages: [page(`${K}/barnevern/`)] })
+		expect(result.groups.map((g) => g.unitId)).toEqual(["adr:adr-1:eksempel-barneverntjeneste"])
+	})
+
 	it("counts a unit without a page, a page with a problem, and a national page no unit claims", () => {
 		const result = matchUnits({
 			...base,

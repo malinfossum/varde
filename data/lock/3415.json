@@ -6,7 +6,7 @@
 		"national": "sha256:8328a4ca56a8a533da225bc68924404f2dc116bd04c23c4e03b1e78b980f042b",
 		"curated": "sha256:e0a5aff0482e462aab0f09d6753af065dc5132310aabe83fb95cc682de4d4e9a",
 		"nklm": "2026-01-01",
-		"rules": 28
+		"rules": 31
 	},
 	"units": [
 		{
@@ -30,7 +30,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:36:27Z",
-					"verifiedAt": "2026-12-01T08:09:47Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -67,7 +67,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:36:27Z",
-					"verifiedAt": "2026-12-01T08:09:47Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -96,7 +96,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.sor-odal.kommune.no/helse-sosial-familie/eldre/dagsenter-demens/",
 					"fetchedAt": "2026-11-18T13:36:27Z",
-					"verifiedAt": "2026-12-01T08:09:47Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -128,7 +128,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.sor-odal.kommune.no/helse-sosial-familie/eldre/dagsenter-demens/",
 					"fetchedAt": "2026-11-18T13:36:27Z",
-					"verifiedAt": "2026-12-01T08:09:47Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -168,7 +168,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:36:27Z",
-					"verifiedAt": "2026-12-01T08:09:47Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -198,7 +198,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.sor-odal.kommune.no/helse-sosial-familie/eldre/dagsenter-demens/",
 					"fetchedAt": "2026-11-18T13:36:27Z",
-					"verifiedAt": "2026-12-01T08:09:47Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -255,7 +255,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:33:27Z",
-					"verifiedAt": "2026-12-01T08:09:47Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -292,7 +292,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:33:27Z",
-					"verifiedAt": "2026-12-01T08:09:47Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -321,7 +321,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.sor-odal.kommune.no/helse-sosial-familie/barn-unge-familie/barnevern/",
 					"fetchedAt": "2026-11-18T13:33:27Z",
-					"verifiedAt": "2026-12-01T08:09:47Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -353,7 +353,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.sor-odal.kommune.no/helse-sosial-familie/barn-unge-familie/barnevern/",
 					"fetchedAt": "2026-11-18T13:33:27Z",
-					"verifiedAt": "2026-12-01T08:09:47Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -393,7 +393,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:33:27Z",
-					"verifiedAt": "2026-12-01T08:09:47Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -431,7 +431,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:33:27Z",
-					"verifiedAt": "2026-12-01T08:09:47Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -488,7 +488,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:35:51Z",
-					"verifiedAt": "2026-12-01T08:09:47Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -525,7 +525,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:35:51Z",
-					"verifiedAt": "2026-12-01T08:09:47Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -562,7 +562,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:35:51Z",
-					"verifiedAt": "2026-12-01T08:09:47Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -591,7 +591,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.sor-odal.kommune.no/helse-sosial-familie/bolig-og-sosiale-tjenester/hjelp-til-bolig/",
 					"fetchedAt": "2026-11-18T13:35:51Z",
-					"verifiedAt": "2026-12-01T08:09:47Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -631,7 +631,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:35:51Z",
-					"verifiedAt": "2026-12-01T08:09:47Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -686,7 +686,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:34:17Z",
-					"verifiedAt": "2026-12-01T08:09:47Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -723,7 +723,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:34:17Z",
-					"verifiedAt": "2026-12-01T08:09:47Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -756,7 +756,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.sor-odal.kommune.no/helse-sosial-familie/barn-unge-familie/helsestasjon-for-ungdom/",
 					"fetchedAt": "2026-11-18T13:34:17Z",
-					"verifiedAt": "2026-12-01T08:09:47Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -796,7 +796,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:34:17Z",
-					"verifiedAt": "2026-12-01T08:09:47Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -841,7 +841,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:34:17Z",
-					"verifiedAt": "2026-12-01T08:09:47Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -896,7 +896,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.australskegjeterhunder.no/",
 					"fetchedAt": "2026-11-18T13:32:24Z",
-					"verifiedAt": "2026-12-01T08:09:47Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -937,7 +937,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:32:24Z",
-					"verifiedAt": "2026-12-01T08:09:47Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -996,7 +996,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:32:33Z",
-					"verifiedAt": "2026-12-01T08:09:47Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1044,6 +1044,10 @@
 				{
 					"kind": "page",
 					"ref": "https://www.nav.no/kontor/nav-odal"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.sor-odal.kommune.no/helse-sosial-familie/bolig-og-sosiale-tjenester/nav-odal/"
 				}
 			],
 			"fields": {
@@ -1059,7 +1063,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:32:17Z",
-					"verifiedAt": "2026-12-01T08:09:47Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1076,7 +1080,7 @@
 						{
 							"gate": "agreement",
 							"pass": true,
-							"reason": "single source"
+							"reason": "2 sources agree"
 						},
 						{
 							"gate": "safety",
@@ -1097,7 +1101,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:32:17Z",
-					"verifiedAt": "2026-12-01T08:09:47Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1134,7 +1138,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:32:17Z",
-					"verifiedAt": "2026-12-01T08:09:47Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1171,7 +1175,7 @@
 						"recordId": "0419"
 					},
 					"fetchedAt": "2026-11-18T13:32:17Z",
-					"verifiedAt": "2026-12-01T08:09:47Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1198,6 +1202,38 @@
 						}
 					]
 				},
+				"email": {
+					"status": "dropped",
+					"sourceUrl": "https://www.sor-odal.kommune.no/helse-sosial-familie/bolig-og-sosiale-tjenester/nav-odal/",
+					"fetchedAt": "2026-11-18T13:36:01Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "drop",
+							"reason": "the email may be a person's own"
+						}
+					],
+					"reason": "safety: the email may be a person's own"
+				},
 				"website": {
 					"status": "accepted",
 					"value": "https://www.nav.no/kontor/nav-odal",
@@ -1210,7 +1246,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:32:17Z",
-					"verifiedAt": "2026-12-01T08:09:47Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1247,7 +1283,7 @@
 						"recordId": "0419"
 					},
 					"fetchedAt": "2026-11-18T13:32:17Z",
-					"verifiedAt": "2026-12-01T08:09:47Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1287,7 +1323,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:32:17Z",
-					"verifiedAt": "2026-12-01T08:09:47Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1346,7 +1382,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:21:24Z",
-					"verifiedAt": "2026-12-01T08:09:47Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1383,7 +1419,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:21:24Z",
-					"verifiedAt": "2026-12-01T08:09:47Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1415,6 +1451,6607 @@
 				"reason": "no known category",
 				"suggestedCategories": [],
 				"providerType": "frivillig"
+			}
+		},
+		{
+			"unitId": "url:sor-odal.kommune.no/helse-sosial-familie/akutt-krise-og-helsehjelp/krisesenter-vold-og-overgrep",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.sor-odal.kommune.no/helse-sosial-familie/akutt-krise-og-helsehjelp/krisesenter-vold-og-overgrep/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Glåmdal interkommunale krisesenter",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.sor-odal.kommune.no/helse-sosial-familie/akutt-krise-og-helsehjelp/krisesenter-vold-og-overgrep/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Glåmdal interkommunale krisesenter"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:33:12Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "review",
+					"value": "91 76 21 07",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.sor-odal.kommune.no/helse-sosial-familie/akutt-krise-og-helsehjelp/krisesenter-vold-og-overgrep/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"91 76 21 07"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:33:12Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "a mobile on the unit page needs its role label"
+						}
+					],
+					"reason": "safety: a mobile on the unit page needs its role label"
+				},
+				"email": {
+					"status": "accepted",
+					"value": "post@giks.no",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.sor-odal.kommune.no/helse-sosial-familie/akutt-krise-og-helsehjelp/krisesenter-vold-og-overgrep/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] e-post post@giks.no"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:33:12Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.sor-odal.kommune.no/helse-sosial-familie/akutt-krise-og-helsehjelp/krisesenter-vold-og-overgrep/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.sor-odal.kommune.no/helse-sosial-familie/akutt-krise-og-helsehjelp/krisesenter-vold-og-overgrep/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] interkommunale krisesenter"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:33:12Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"openingHours": {
+					"status": "accepted",
+					"value": "Krissenteret er døgnåpent.",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.sor-odal.kommune.no/helse-sosial-familie/akutt-krise-og-helsehjelp/krisesenter-vold-og-overgrep/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Krissenteret er døgnåpent."
+						]
+					},
+					"fetchedAt": "2026-11-18T13:33:12Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"lowThreshold": {
+					"status": "review",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://www.sor-odal.kommune.no/helse-sosial-familie/akutt-krise-og-helsehjelp/krisesenter-vold-og-overgrep/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] som opplever vold i nære relasjoner, kan få gratis hjelp på krisesenteret.",
+							"[navn] er gratis å bo på krisesenteret.",
+							"[navn] er et lavterskeltilbud så [navn] trenger ikke noen henvisning for å kontakte oss."
+						]
+					},
+					"fetchedAt": "2026-11-18T13:33:12Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "the referral quotes disagree or the negation is unclear"
+						}
+					],
+					"reason": "safety: the referral quotes disagree or the negation is unclear"
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [
+					"vold-og-overgrep",
+					"nodtjenester"
+				],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "url:sor-odal.kommune.no/helse-sosial-familie/barn-unge-familie/familievernkontoret",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.sor-odal.kommune.no/helse-sosial-familie/barn-unge-familie/familievernkontoret/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Familievernkontoret",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.sor-odal.kommune.no/helse-sosial-familie/barn-unge-familie/familievernkontoret/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Familievernkontoret"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:33:52Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "accepted",
+					"value": "62 96 80 00",
+					"role": "Sentralbord",
+					"origin": "register",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/964947716",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "964947716"
+					},
+					"fetchedAt": "2026-11-18T13:33:52Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"email": {
+					"status": "dropped",
+					"sourceUrl": "https://www.sor-odal.kommune.no/helse-sosial-familie/barn-unge-familie/familievernkontoret/",
+					"fetchedAt": "2026-11-18T13:33:52Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "drop",
+							"reason": "the email may be a person's own"
+						}
+					],
+					"reason": "safety: the email may be a person's own"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.sor-odal.kommune.no/helse-sosial-familie/barn-unge-familie/familievernkontoret/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.sor-odal.kommune.no/helse-sosial-familie/barn-unge-familie/familievernkontoret/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Familievernkontoret"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:33:52Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"lowThreshold": {
+					"status": "review",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://www.sor-odal.kommune.no/helse-sosial-familie/barn-unge-familie/familievernkontoret/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] er gratis, og du kan selv ta direkte kontakt med ditt nærmeste familievernkontor."
+						]
+					},
+					"fetchedAt": "2026-11-18T13:33:52Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "no quote on referral"
+						}
+					],
+					"reason": "safety: no quote on referral"
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [
+					"familie-og-barn"
+				],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "url:sor-odal.kommune.no/helse-sosial-familie/barn-unge-familie/helsestasjon-barn-0-5-ar",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.sor-odal.kommune.no/helse-sosial-familie/barn-unge-familie/helsestasjon-barn-0-5-ar/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Helsestasjon barn 0-5 år",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.sor-odal.kommune.no/helse-sosial-familie/barn-unge-familie/helsestasjon-barn-0-5-ar/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Helsestasjon barn 0-5 år"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:34:07Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "review",
+					"value": "489 98 703",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.sor-odal.kommune.no/helse-sosial-familie/barn-unge-familie/helsestasjon-barn-0-5-ar/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"489 98 703"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:34:07Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": false,
+							"onFail": "review",
+							"reason": "1 other source(s) disagree"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "a mobile on the unit page needs its role label"
+						}
+					],
+					"reason": "agreement: 1 other source(s) disagree; safety: a mobile on the unit page needs its role label; a number next to a possible name, with no role word"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.sor-odal.kommune.no/helse-sosial-familie/barn-unge-familie/helsestasjon-barn-0-5-ar/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.sor-odal.kommune.no/helse-sosial-familie/barn-unge-familie/helsestasjon-barn-0-5-ar/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Helsestasjon barn 0-5 år"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:34:07Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"lowThreshold": {
+					"status": "review",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://www.sor-odal.kommune.no/helse-sosial-familie/barn-unge-familie/helsestasjon-barn-0-5-ar/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] er gratis."
+						]
+					},
+					"fetchedAt": "2026-11-18T13:34:07Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "no quote on referral"
+						}
+					],
+					"reason": "safety: no quote on referral"
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [
+					"familie-og-barn"
+				],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "url:sor-odal.kommune.no/helse-sosial-familie/barn-unge-familie/odal-ppt",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.sor-odal.kommune.no/helse-sosial-familie/barn-unge-familie/odal-ppt/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Odal PPT",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.sor-odal.kommune.no/helse-sosial-familie/barn-unge-familie/odal-ppt/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Odal PPT"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:34:28Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "review",
+					"value": "479 72 819",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.sor-odal.kommune.no/helse-sosial-familie/barn-unge-familie/odal-ppt/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"479 72 819"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:34:28Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": false,
+							"onFail": "review",
+							"reason": "7 other source(s) disagree"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "a mobile on the unit page needs its role label"
+						}
+					],
+					"reason": "agreement: 7 other source(s) disagree; safety: a mobile on the unit page needs its role label"
+				},
+				"email": {
+					"status": "dropped",
+					"sourceUrl": "https://www.sor-odal.kommune.no/helse-sosial-familie/barn-unge-familie/odal-ppt/",
+					"fetchedAt": "2026-11-18T13:34:28Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": false,
+							"onFail": "review",
+							"reason": "7 other source(s) disagree"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "drop",
+							"reason": "the email may be a person's own"
+						}
+					],
+					"reason": "safety: the email may be a person's own"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.sor-odal.kommune.no/helse-sosial-familie/barn-unge-familie/odal-ppt/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.sor-odal.kommune.no/helse-sosial-familie/barn-unge-familie/odal-ppt/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Odal PPT"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:34:28Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"lowThreshold": {
+					"status": "accepted",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://www.sor-odal.kommune.no/helse-sosial-familie/barn-unge-familie/odal-ppt/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] https://www.sor-odal.kommune.no/[navn]/barn-unge-[navn]/odal-[navn]/#faq-article_5f9f327d_4",
+							"[navn] for henvisning til Odal [navn] ([navn], 179KB) https://www.sor-odal.kommune.no/getfile.php/1356826-1793090975/Sor-Odal/[navn]/[navn]/HenvisningsskjemaOdalPPT2024.[navn]",
+							"[navn] pedagogiske analysen er en viktig del av [navn] pedagogiske rapporten og skal derfor sendes med henvisningspapirene.",
+							"[navn] klager du på kommunale vedtak https://www.sor-odal.kommune.no/[navn]/barn-unge-[navn]/odal-[navn]/[navn]-klager-du-pa-kommunale-vedtak"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:34:28Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true,
+							"reason": "needs a vedtak or a referral"
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "url:sor-odal.kommune.no/helse-sosial-familie/barn-unge-familie/skolehelsetjenesten-6-20-ar",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.sor-odal.kommune.no/helse-sosial-familie/barn-unge-familie/skolehelsetjenesten-6-20-ar/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Skolehelsetjenesten 6-20 år",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.sor-odal.kommune.no/helse-sosial-familie/barn-unge-familie/skolehelsetjenesten-6-20-ar/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Skolehelsetjenesten 6-20 år"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:35:05Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "review",
+					"value": "96946568",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.sor-odal.kommune.no/helse-sosial-familie/barn-unge-familie/skolehelsetjenesten-6-20-ar/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"96946568"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:35:05Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": false,
+							"onFail": "review",
+							"reason": "4 other source(s) disagree"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "a mobile on the unit page needs its role label"
+						}
+					],
+					"reason": "agreement: 4 other source(s) disagree; safety: a mobile on the unit page needs its role label; a number next to a possible name, with no role word"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.sor-odal.kommune.no/helse-sosial-familie/barn-unge-familie/skolehelsetjenesten-6-20-ar/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.sor-odal.kommune.no/helse-sosial-familie/barn-unge-familie/skolehelsetjenesten-6-20-ar/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Skolehelsetjenesten 6-20 år"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:35:05Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"lowThreshold": {
+					"status": "review",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://www.sor-odal.kommune.no/helse-sosial-familie/barn-unge-familie/skolehelsetjenesten-6-20-ar/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] dør – lavterskeltilbud for [navn]",
+							"[navn] kan etter behov henvises til andre hjelpeinstanser.",
+							"[navn] er gratis og helsesykepleier har fast trefftid på skolen."
+						]
+					},
+					"fetchedAt": "2026-11-18T13:35:05Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "the referral quotes disagree or the negation is unclear"
+						}
+					],
+					"reason": "safety: the referral quotes disagree or the negation is unclear"
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "url:sor-odal.kommune.no/helse-sosial-familie/barn-unge-familie/svangerskapsomsorg-jordmor",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.sor-odal.kommune.no/helse-sosial-familie/barn-unge-familie/svangerskapsomsorg-jordmor/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Svangerskapsomsorg (jordmor)",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.sor-odal.kommune.no/helse-sosial-familie/barn-unge-familie/svangerskapsomsorg-jordmor/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Svangerskapsomsorg (jordmor)"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:35:10Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "review",
+					"value": "474 83 840",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.sor-odal.kommune.no/helse-sosial-familie/barn-unge-familie/svangerskapsomsorg-jordmor/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"474 83 840"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:35:10Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "a mobile on the unit page needs its role label"
+						}
+					],
+					"reason": "safety: a mobile on the unit page needs its role label"
+				},
+				"address": {
+					"status": "review",
+					"value": "Sykehusvegen 24",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.sor-odal.kommune.no/helse-sosial-familie/barn-unge-familie/svangerskapsomsorg-jordmor/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Sykehusvegen 24",
+							"2100 [navn]"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:35:10Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": false,
+							"onFail": "review",
+							"reason": "Kartverket does not know the address"
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "validity: Kartverket does not know the address"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.sor-odal.kommune.no/helse-sosial-familie/barn-unge-familie/svangerskapsomsorg-jordmor/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.sor-odal.kommune.no/helse-sosial-familie/barn-unge-familie/svangerskapsomsorg-jordmor/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Svangerskapsomsorg (jordmor)"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:35:10Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"lowThreshold": {
+					"status": "review",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://www.sor-odal.kommune.no/helse-sosial-familie/barn-unge-familie/svangerskapsomsorg-jordmor/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] tilbyr alle gravide gratis kikhostevaksine",
+							"[navn] mer om tilbudet fra folkhelseintittuet her: [navn] av tilbud om gratis kikhostevaksine til gravide"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:35:10Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "no quote on referral"
+						}
+					],
+					"reason": "safety: no quote on referral"
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "url:sor-odal.kommune.no/helse-sosial-familie/barn-unge-familie/tidlig-innsats-og-tverrfaglig-samarbeid/handlingsveileder/informasjon-tilknyttet-barnevern",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.sor-odal.kommune.no/helse-sosial-familie/barn-unge-familie/tidlig-innsats-og-tverrfaglig-samarbeid/handlingsveileder/informasjon-tilknyttet-barnevern"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Informasjon tilknyttet barnevern",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.sor-odal.kommune.no/helse-sosial-familie/barn-unge-familie/tidlig-innsats-og-tverrfaglig-samarbeid/handlingsveileder/informasjon-tilknyttet-barnevern",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Informasjon tilknyttet barnevern"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:35:26Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "accepted",
+					"value": "62 96 80 00",
+					"role": "Sentralbord",
+					"origin": "register",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/964947716",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "964947716"
+					},
+					"fetchedAt": "2026-11-18T13:35:26Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.sor-odal.kommune.no/helse-sosial-familie/barn-unge-familie/tidlig-innsats-og-tverrfaglig-samarbeid/handlingsveileder/informasjon-tilknyttet-barnevern",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.sor-odal.kommune.no/helse-sosial-familie/barn-unge-familie/tidlig-innsats-og-tverrfaglig-samarbeid/handlingsveileder/informasjon-tilknyttet-barnevern",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Informasjon tilknyttet barnevern"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:35:26Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [
+					"familie-og-barn"
+				],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "url:sor-odal.kommune.no/helse-sosial-familie/bolig-og-sosiale-tjenester/integrering",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.sor-odal.kommune.no/helse-sosial-familie/bolig-og-sosiale-tjenester/integrering/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Integrering",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.sor-odal.kommune.no/helse-sosial-familie/bolig-og-sosiale-tjenester/integrering/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Integrering"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:35:56Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "review",
+					"value": "55 55 33 33",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.sor-odal.kommune.no/helse-sosial-familie/bolig-og-sosiale-tjenester/integrering/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"55 55 33 33"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:35:56Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "a number next to a possible name, with no role word"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.sor-odal.kommune.no/helse-sosial-familie/bolig-og-sosiale-tjenester/integrering/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.sor-odal.kommune.no/helse-sosial-familie/bolig-og-sosiale-tjenester/integrering/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Integrering"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:35:56Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"lowThreshold": {
+					"status": "review",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://www.sor-odal.kommune.no/helse-sosial-familie/bolig-og-sosiale-tjenester/integrering/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Åpent publikumsmottak - drop in"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:35:56Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "the referral quotes disagree or the negation is unclear"
+						}
+					],
+					"reason": "safety: the referral quotes disagree or the negation is unclear"
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "url:sor-odal.kommune.no/helse-sosial-familie/bolig-og-sosiale-tjenester/startlan",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.sor-odal.kommune.no/helse-sosial-familie/bolig-og-sosiale-tjenester/startlan/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Startlån",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.sor-odal.kommune.no/helse-sosial-familie/bolig-og-sosiale-tjenester/startlan/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Startlån"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:36:07Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "accepted",
+					"value": "62 96 80 00",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.sor-odal.kommune.no/helse-sosial-familie/bolig-og-sosiale-tjenester/startlan/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Telefon: 62 96 80 00 (åpent 10-14, sentralbord)"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:36:07Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"email": {
+					"status": "accepted",
+					"value": "postmottak@sor-odal.kommune.no",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.sor-odal.kommune.no/helse-sosial-familie/bolig-og-sosiale-tjenester/startlan/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] e-post til postmottak postmottak@sor-odal.kommune.no"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:36:07Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.sor-odal.kommune.no/helse-sosial-familie/bolig-og-sosiale-tjenester/startlan/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.sor-odal.kommune.no/helse-sosial-familie/bolig-og-sosiale-tjenester/startlan/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Startlån"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:36:07Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"lowThreshold": {
+					"status": "accepted",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://www.sor-odal.kommune.no/helse-sosial-familie/bolig-og-sosiale-tjenester/startlan/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] skal samtidig få beskjed om når vi regner med å gjøre et vedtak.",
+							"[navn] [navn] er misfornøyd med vedtaket, kan [navn] klage til kommunen innen en frist på tre uker fra den datoen [navn] mottok vedtaket.",
+							"[navn] hva [navn] er misfornøyd med og hvorfor [navn] mener vedtaket bør endres."
+						]
+					},
+					"fetchedAt": "2026-11-18T13:36:07Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true,
+							"reason": "needs a vedtak or a referral"
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "url:sor-odal.kommune.no/helse-sosial-familie/eldre/aktivitetstilbud-for-eldre",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.sor-odal.kommune.no/helse-sosial-familie/eldre/aktivitetstilbud-for-eldre/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Aktivitetstilbud for eldre",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.sor-odal.kommune.no/helse-sosial-familie/eldre/aktivitetstilbud-for-eldre/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Aktivitetstilbud for eldre"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:36:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "accepted",
+					"value": "62 96 80 00",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.sor-odal.kommune.no/helse-sosial-familie/eldre/aktivitetstilbud-for-eldre/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Telefon 62 96 80 00 (sentralbordet 10-14)"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:36:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.sor-odal.kommune.no/helse-sosial-familie/eldre/aktivitetstilbud-for-eldre/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.sor-odal.kommune.no/helse-sosial-familie/eldre/aktivitetstilbud-for-eldre/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Aktivitetstilbud for eldre"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:36:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"lowThreshold": {
+					"status": "review",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://www.sor-odal.kommune.no/helse-sosial-familie/eldre/aktivitetstilbud-for-eldre/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] som får tildelt tjenesten får gratis taxi til dagtilbudet.",
+							"[navn] betaler en egenandel på kr.",
+							"235,-."
+						]
+					},
+					"fetchedAt": "2026-11-18T13:36:17Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "free and paid quotes together need my eye"
+						}
+					],
+					"reason": "safety: free and paid quotes together need my eye"
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "url:sor-odal.kommune.no/helse-sosial-familie/eldre/kreftkoordinator",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.sor-odal.kommune.no/helse-sosial-familie/eldre/kreftkoordinator/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Kreftkoordinator kan gi råd og støtte",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.sor-odal.kommune.no/helse-sosial-familie/eldre/kreftkoordinator/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Kreftkoordinator kan gi råd og støtte"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:37:04Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "review",
+					"value": "918 37 491",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.sor-odal.kommune.no/helse-sosial-familie/eldre/kreftkoordinator/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"918 37 491"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:37:04Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "a mobile on the unit page needs its role label"
+						}
+					],
+					"reason": "safety: a mobile on the unit page needs its role label"
+				},
+				"email": {
+					"status": "dropped",
+					"sourceUrl": "https://www.sor-odal.kommune.no/helse-sosial-familie/eldre/kreftkoordinator/",
+					"fetchedAt": "2026-11-18T13:37:04Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "drop",
+							"reason": "the email may be a person's own"
+						}
+					],
+					"reason": "safety: the email may be a person's own"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.sor-odal.kommune.no/helse-sosial-familie/eldre/kreftkoordinator/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.sor-odal.kommune.no/helse-sosial-familie/eldre/kreftkoordinator/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Kreftkoordinator kan gi råd og støtte"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:37:04Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "url:sor-odal.kommune.no/helse-sosial-familie/eldre/syn-og-horselkontakt",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.sor-odal.kommune.no/helse-sosial-familie/eldre/syn-og-horselkontakt/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Syn- og hørselkontakt",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.sor-odal.kommune.no/helse-sosial-familie/eldre/syn-og-horselkontakt/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Syn- og hørselkontakt"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:37:14Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "review",
+					"value": "48 99 87 02",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.sor-odal.kommune.no/helse-sosial-familie/eldre/syn-og-horselkontakt/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"48 99 87 02"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:37:14Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "a mobile on the unit page needs its role label"
+						}
+					],
+					"reason": "safety: a mobile on the unit page needs its role label"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.sor-odal.kommune.no/helse-sosial-familie/eldre/syn-og-horselkontakt/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.sor-odal.kommune.no/helse-sosial-familie/eldre/syn-og-horselkontakt/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Syn- og hørselkontakt"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:37:14Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "url:sor-odal.kommune.no/helse-sosial-familie/elektronisk-samhandling",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.sor-odal.kommune.no/helse-sosial-familie/elektronisk-samhandling/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Elektronisk samhandling innenfor helsesektoren",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.sor-odal.kommune.no/helse-sosial-familie/elektronisk-samhandling/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Elektronisk samhandling innenfor helsesektoren"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:37:19Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "review",
+					"value": "400 38 004",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.sor-odal.kommune.no/helse-sosial-familie/elektronisk-samhandling/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"400 38 004"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:37:19Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "a mobile on the unit page needs its role label"
+						}
+					],
+					"reason": "safety: a mobile on the unit page needs its role label"
+				},
+				"email": {
+					"status": "dropped",
+					"sourceUrl": "https://www.sor-odal.kommune.no/helse-sosial-familie/elektronisk-samhandling/",
+					"fetchedAt": "2026-11-18T13:37:19Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "drop",
+							"reason": "the email may be a person's own"
+						}
+					],
+					"reason": "safety: the email may be a person's own"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.sor-odal.kommune.no/helse-sosial-familie/elektronisk-samhandling/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.sor-odal.kommune.no/helse-sosial-familie/elektronisk-samhandling/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Elektronisk samhandling innenfor helsesektoren"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:37:19Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "url:sor-odal.kommune.no/helse-sosial-familie/lege-tannlege-og-vaksine/lege",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.sor-odal.kommune.no/helse-sosial-familie/lege-tannlege-og-vaksine/lege/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Fastleger i Sør-Odal",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.sor-odal.kommune.no/helse-sosial-familie/lege-tannlege-og-vaksine/lege/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Fastleger i Sør-Odal"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:38:11Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "review",
+					"value": "62 96 60 00",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.sor-odal.kommune.no/helse-sosial-familie/lege-tannlege-og-vaksine/lege/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"telefon 62 96 60 00"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:38:11Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": false,
+							"onFail": "review",
+							"reason": "2 other source(s) disagree"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "agreement: 2 other source(s) disagree"
+				},
+				"email": {
+					"status": "dropped",
+					"sourceUrl": "https://www.sor-odal.kommune.no/helse-sosial-familie/lege-tannlege-og-vaksine/lege/",
+					"fetchedAt": "2026-11-18T13:38:11Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "drop",
+							"reason": "the email may be a person's own"
+						}
+					],
+					"reason": "safety: the email may be a person's own"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.sor-odal.kommune.no/helse-sosial-familie/lege-tannlege-og-vaksine/lege/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.sor-odal.kommune.no/helse-sosial-familie/lege-tannlege-og-vaksine/lege/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] i Sør-Odal"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:38:11Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "url:sor-odal.kommune.no/helse-sosial-familie/lege-tannlege-og-vaksine/legevakt",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.sor-odal.kommune.no/helse-sosial-familie/lege-tannlege-og-vaksine/legevakt/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Legevakt",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.sor-odal.kommune.no/helse-sosial-familie/lege-tannlege-og-vaksine/legevakt/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Legevakt"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:38:21Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.sor-odal.kommune.no/helse-sosial-familie/lege-tannlege-og-vaksine/legevakt/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.sor-odal.kommune.no/helse-sosial-familie/lege-tannlege-og-vaksine/legevakt/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Legevakt"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:38:21Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [
+					"nodtjenester"
+				],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "url:sor-odal.kommune.no/helse-sosial-familie/lege-tannlege-og-vaksine/vaksinering/reisevaksine",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.sor-odal.kommune.no/helse-sosial-familie/lege-tannlege-og-vaksine/vaksinering/reisevaksine/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Reisevaksine",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.sor-odal.kommune.no/helse-sosial-familie/lege-tannlege-og-vaksine/vaksinering/reisevaksine/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Reisevaksine"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:38:47Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "review",
+					"value": "96 94 65 70",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.sor-odal.kommune.no/helse-sosial-familie/lege-tannlege-og-vaksine/vaksinering/reisevaksine/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"96 94 65 70"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:38:47Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": false,
+							"onFail": "review",
+							"reason": "1 other source(s) disagree"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "a mobile on the unit page needs its role label"
+						}
+					],
+					"reason": "agreement: 1 other source(s) disagree; safety: a mobile on the unit page needs its role label"
+				},
+				"address": {
+					"status": "review",
+					"value": "Sykehusvegen 24",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.sor-odal.kommune.no/helse-sosial-familie/lege-tannlege-og-vaksine/vaksinering/reisevaksine/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Sykehusvegen 24",
+							"2100 [navn]"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:38:47Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": false,
+							"onFail": "review",
+							"reason": "Kartverket does not know the address"
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "validity: Kartverket does not know the address"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.sor-odal.kommune.no/helse-sosial-familie/lege-tannlege-og-vaksine/vaksinering/reisevaksine/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.sor-odal.kommune.no/helse-sosial-familie/lege-tannlege-og-vaksine/vaksinering/reisevaksine/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Reisevaksine"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:38:47Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "url:sor-odal.kommune.no/helse-sosial-familie/omsorgsboliger-og-sykehjem-1/avlastningsopphold",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.sor-odal.kommune.no/helse-sosial-familie/omsorgsboliger-og-sykehjem-1/avlastningsopphold/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Avlastningsopphold i institusjon",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.sor-odal.kommune.no/helse-sosial-familie/omsorgsboliger-og-sykehjem-1/avlastningsopphold/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Avlastningsopphold i institusjon"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:39:02Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "review",
+					"value": "62 96 80 00",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.sor-odal.kommune.no/helse-sosial-familie/omsorgsboliger-og-sykehjem-1/avlastningsopphold/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"62 96 80 00"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:39:02Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "a number next to a possible name, with no role word"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.sor-odal.kommune.no/helse-sosial-familie/omsorgsboliger-og-sykehjem-1/avlastningsopphold/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.sor-odal.kommune.no/helse-sosial-familie/omsorgsboliger-og-sykehjem-1/avlastningsopphold/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Avlastningsopphold i institusjon"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:39:02Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "url:sor-odal.kommune.no/helse-sosial-familie/omsorgsboliger-og-sykehjem-1/glommatunet-omsorgssenter",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.sor-odal.kommune.no/helse-sosial-familie/omsorgsboliger-og-sykehjem-1/glommatunet-omsorgssenter/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Glommatunet omsorgssenter",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.sor-odal.kommune.no/helse-sosial-familie/omsorgsboliger-og-sykehjem-1/glommatunet-omsorgssenter/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Glommatunet omsorgssenter"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:39:08Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "review",
+					"value": "474 51 616",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.sor-odal.kommune.no/helse-sosial-familie/omsorgsboliger-og-sykehjem-1/glommatunet-omsorgssenter/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"474 51 616"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:39:08Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": false,
+							"onFail": "review",
+							"reason": "6 other source(s) disagree"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "a mobile on the unit page needs its role label"
+						}
+					],
+					"reason": "agreement: 6 other source(s) disagree; safety: a mobile on the unit page needs its role label"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.sor-odal.kommune.no/helse-sosial-familie/omsorgsboliger-og-sykehjem-1/glommatunet-omsorgssenter/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.sor-odal.kommune.no/helse-sosial-familie/omsorgsboliger-og-sykehjem-1/glommatunet-omsorgssenter/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Glommatunet omsorgssenter"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:39:08Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"lowThreshold": {
+					"status": "accepted",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://www.sor-odal.kommune.no/helse-sosial-familie/omsorgsboliger-og-sykehjem-1/glommatunet-omsorgssenter/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] du får tilbud om korttidsplass eller rehabiliteringsopphold hos oss, må du betale en egenandel."
+						]
+					},
+					"fetchedAt": "2026-11-18T13:39:08Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true,
+							"reason": "the service itself costs money"
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "url:sor-odal.kommune.no/helse-sosial-familie/omsorgsboliger-og-sykehjem-1/omsorgsbolig-med-heldognsomsorg-hdo",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.sor-odal.kommune.no/helse-sosial-familie/omsorgsboliger-og-sykehjem-1/omsorgsbolig-med-heldognsomsorg-hdo/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Omsorgsbolig med heldøgnsomsorg (HDO)",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.sor-odal.kommune.no/helse-sosial-familie/omsorgsboliger-og-sykehjem-1/omsorgsbolig-med-heldognsomsorg-hdo/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Omsorgsbolig med heldøgnsomsorg (HDO)"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:39:13Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "review",
+					"value": "62 96 80 00",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.sor-odal.kommune.no/helse-sosial-familie/omsorgsboliger-og-sykehjem-1/omsorgsbolig-med-heldognsomsorg-hdo/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"62 96 80 00"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:39:13Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "a number next to a possible name, with no role word"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.sor-odal.kommune.no/helse-sosial-familie/omsorgsboliger-og-sykehjem-1/omsorgsbolig-med-heldognsomsorg-hdo/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.sor-odal.kommune.no/helse-sosial-familie/omsorgsboliger-og-sykehjem-1/omsorgsbolig-med-heldognsomsorg-hdo/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Omsorgsbolig med heldøgnsomsorg (HDO)"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:39:13Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"lowThreshold": {
+					"status": "accepted",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://www.sor-odal.kommune.no/helse-sosial-familie/omsorgsboliger-og-sykehjem-1/omsorgsbolig-med-heldognsomsorg-hdo/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] betaler husleie i henhold til kontrakt og [navn] betaler egenandel for hjemmetjenester, mat, medisiner osv."
+						]
+					},
+					"fetchedAt": "2026-11-18T13:39:13Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true,
+							"reason": "the service itself costs money"
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "url:sor-odal.kommune.no/helse-sosial-familie/parorende/informasjon-til-parorende",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.sor-odal.kommune.no/helse-sosial-familie/parorende/informasjon-til-parorende/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Pårørende og nærpersoner",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.sor-odal.kommune.no/helse-sosial-familie/parorende/informasjon-til-parorende/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Pårørende og nærpersoner"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:39:23Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "accepted",
+					"value": "62 96 80 00",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.sor-odal.kommune.no/helse-sosial-familie/parorende/informasjon-til-parorende/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Telefon: 62 96 80 00"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:39:23Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"email": {
+					"status": "dropped",
+					"sourceUrl": "https://www.sor-odal.kommune.no/helse-sosial-familie/parorende/informasjon-til-parorende/",
+					"fetchedAt": "2026-11-18T13:39:23Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": false,
+							"onFail": "review",
+							"reason": "2 other source(s) disagree"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "drop",
+							"reason": "the email may be a person's own"
+						}
+					],
+					"reason": "safety: the email may be a person's own"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.sor-odal.kommune.no/helse-sosial-familie/parorende/informasjon-til-parorende/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.sor-odal.kommune.no/helse-sosial-familie/parorende/informasjon-til-parorende/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Pårørende og nærpersoner"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:39:23Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "url:sor-odal.kommune.no/helse-sosial-familie/psykisk-helse-og-rus/aktivitetssenter",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.sor-odal.kommune.no/helse-sosial-familie/psykisk-helse-og-rus/aktivitetssenter/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Aktivitetssenter for rus- og psykisk helse",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.sor-odal.kommune.no/helse-sosial-familie/psykisk-helse-og-rus/aktivitetssenter/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Aktivitetssenter for rus- og psykisk helse"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:40:20Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "review",
+					"value": "474 50 516",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.sor-odal.kommune.no/helse-sosial-familie/psykisk-helse-og-rus/aktivitetssenter/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"474 50 516"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:40:20Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": false,
+							"onFail": "review",
+							"reason": "2 other source(s) disagree"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "a mobile on the unit page needs its role label"
+						}
+					],
+					"reason": "agreement: 2 other source(s) disagree; safety: a mobile on the unit page needs its role label"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.sor-odal.kommune.no/helse-sosial-familie/psykisk-helse-og-rus/aktivitetssenter/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.sor-odal.kommune.no/helse-sosial-familie/psykisk-helse-og-rus/aktivitetssenter/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Aktivitetssenter for rus- og psykisk helse"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:40:20Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"lowThreshold": {
+					"status": "review",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://www.sor-odal.kommune.no/helse-sosial-familie/psykisk-helse-og-rus/aktivitetssenter/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn], som er et lavterskeltilbud for rusavhengige, er åpent tirsdager og torsdag kl.",
+							"[navn] trenger ikke avtale eller vedtak for å komme til «[navn]»."
+						]
+					},
+					"fetchedAt": "2026-11-18T13:40:20Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "the referral quotes disagree or the negation is unclear"
+						}
+					],
+					"reason": "safety: the referral quotes disagree or the negation is unclear"
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "url:sor-odal.kommune.no/helse-sosial-familie/psykisk-helse-og-rus/glamdal-interkommunale-krisesenter",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.sor-odal.kommune.no/helse-sosial-familie/psykisk-helse-og-rus/glamdal-interkommunale-krisesenter"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Glåmdal interkommunale krisesenter",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.sor-odal.kommune.no/helse-sosial-familie/psykisk-helse-og-rus/glamdal-interkommunale-krisesenter",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Glåmdal interkommunale krisesenter"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:40:31Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "review",
+					"value": "917 62 107",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.sor-odal.kommune.no/helse-sosial-familie/psykisk-helse-og-rus/glamdal-interkommunale-krisesenter",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"917 62 107"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:40:31Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "a mobile on the unit page needs its role label"
+						}
+					],
+					"reason": "safety: a mobile on the unit page needs its role label"
+				},
+				"email": {
+					"status": "accepted",
+					"value": "post@giks.no",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.sor-odal.kommune.no/helse-sosial-familie/psykisk-helse-og-rus/glamdal-interkommunale-krisesenter",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] kan du sende mail til [navn]. post@giks.no"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:40:31Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.sor-odal.kommune.no/helse-sosial-familie/psykisk-helse-og-rus/glamdal-interkommunale-krisesenter",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.sor-odal.kommune.no/helse-sosial-familie/psykisk-helse-og-rus/glamdal-interkommunale-krisesenter",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Glåmdal interkommunale krisesenter"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:40:31Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"lowThreshold": {
+					"status": "review",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://www.sor-odal.kommune.no/helse-sosial-familie/psykisk-helse-og-rus/glamdal-interkommunale-krisesenter",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] som opplever vold i nære relasjoner, kan få gratis hjelp på krisesenteret.",
+							"[navn] er gratis å bo på krisesenteret.",
+							"[navn] er et lavterskeltilbud så [navn] trenger ikke noen henvisning for å kontakte oss."
+						]
+					},
+					"fetchedAt": "2026-11-18T13:40:31Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "the referral quotes disagree or the negation is unclear"
+						}
+					],
+					"reason": "safety: the referral quotes disagree or the negation is unclear"
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [
+					"vold-og-overgrep",
+					"nodtjenester"
+				],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "url:sor-odal.kommune.no/helse-sosial-familie/psykisk-helse-og-rus/psykisk-helse-og-rus",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.sor-odal.kommune.no/helse-sosial-familie/psykisk-helse-og-rus/psykisk-helse-og-rus/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Psykisk helse og rus",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.sor-odal.kommune.no/helse-sosial-familie/psykisk-helse-og-rus/psykisk-helse-og-rus/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Psykisk helse og rus"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:40:41Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "review",
+					"value": "969 43 598",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.sor-odal.kommune.no/helse-sosial-familie/psykisk-helse-og-rus/psykisk-helse-og-rus/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"969 43 598"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:40:41Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": false,
+							"onFail": "review",
+							"reason": "3 other source(s) disagree"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "a mobile on the unit page needs its role label"
+						}
+					],
+					"reason": "agreement: 3 other source(s) disagree; safety: a mobile on the unit page needs its role label; a number next to a possible name, with no role word"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.sor-odal.kommune.no/helse-sosial-familie/psykisk-helse-og-rus/psykisk-helse-og-rus/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.sor-odal.kommune.no/helse-sosial-familie/psykisk-helse-og-rus/psykisk-helse-og-rus/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Psykisk helse og rus"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:40:41Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"lowThreshold": {
+					"status": "accepted",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://www.sor-odal.kommune.no/helse-sosial-familie/psykisk-helse-og-rus/psykisk-helse-og-rus/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] kan ved behov henvise deg til spesialisthelsetjenesten for rusoppfølging.",
+							"[navn] er gratis."
+						]
+					},
+					"fetchedAt": "2026-11-18T13:40:41Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true,
+							"reason": "needs a vedtak or a referral"
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "url:sor-odal.kommune.no/helse-sosial-familie/psykisk-helse-og-rus/psykososialt-kriseteam",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.sor-odal.kommune.no/helse-sosial-familie/psykisk-helse-og-rus/psykososialt-kriseteam/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Psykososialt kriseteam",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.sor-odal.kommune.no/helse-sosial-familie/psykisk-helse-og-rus/psykososialt-kriseteam/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Psykososialt kriseteam"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:40:46Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "accepted",
+					"value": "116 117",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.sor-odal.kommune.no/helse-sosial-familie/psykisk-helse-og-rus/psykososialt-kriseteam/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Ring vakttelefon 474 55 295 eller kontakt legevakt på telefon 116 117"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:40:46Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.sor-odal.kommune.no/helse-sosial-familie/psykisk-helse-og-rus/psykososialt-kriseteam/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.sor-odal.kommune.no/helse-sosial-familie/psykisk-helse-og-rus/psykososialt-kriseteam/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Psykososialt kriseteam"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:40:46Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"alwaysOpen": {
+					"status": "review",
+					"value": true,
+					"origin": "unitContact",
+					"sourceUrl": "https://www.sor-odal.kommune.no/helse-sosial-familie/psykisk-helse-og-rus/psykososialt-kriseteam/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] kristeteam (åpent hele døgnet)",
+							"Døgnåpent https://www.sor-odal.kommune.no/helse-sosial-familie/psykisk-helse-og-rus/[navn]-kriseteam/#newtext-h2-1-127890"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:40:46Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": false,
+							"onFail": "review",
+							"reason": "the always-open quotes are not a plain claim with clean neighbours"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "grounding: the always-open quotes are not a plain claim with clean neighbours; the always-open line holds other words"
+				},
+				"lowThreshold": {
+					"status": "review",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://www.sor-odal.kommune.no/helse-sosial-familie/psykisk-helse-og-rus/psykososialt-kriseteam/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] er gratis."
+						]
+					},
+					"fetchedAt": "2026-11-18T13:40:46Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "no quote on referral"
+						}
+					],
+					"reason": "safety: no quote on referral"
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "url:sor-odal.kommune.no/helse-sosial-familie/psykisk-helse-og-rus/radgivende-enhet-for-russaker",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.sor-odal.kommune.no/helse-sosial-familie/psykisk-helse-og-rus/radgivende-enhet-for-russaker/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Rådgivende enhet for russaker",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.sor-odal.kommune.no/helse-sosial-familie/psykisk-helse-og-rus/radgivende-enhet-for-russaker/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Rådgivende enhet for russaker"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:40:51Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "review",
+					"value": "969 43 598",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.sor-odal.kommune.no/helse-sosial-familie/psykisk-helse-og-rus/radgivende-enhet-for-russaker/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"969 43 598"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:40:51Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": false,
+							"onFail": "review",
+							"reason": "1 other source(s) disagree"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "a mobile on the unit page needs its role label"
+						}
+					],
+					"reason": "agreement: 1 other source(s) disagree; safety: a mobile on the unit page needs its role label"
+				},
+				"email": {
+					"status": "dropped",
+					"sourceUrl": "https://www.sor-odal.kommune.no/helse-sosial-familie/psykisk-helse-og-rus/radgivende-enhet-for-russaker/",
+					"fetchedAt": "2026-11-18T13:40:51Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": false,
+							"onFail": "review",
+							"reason": "1 other source(s) disagree"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "drop",
+							"reason": "the email may be a person's own"
+						}
+					],
+					"reason": "safety: the email may be a person's own"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.sor-odal.kommune.no/helse-sosial-familie/psykisk-helse-og-rus/radgivende-enhet-for-russaker/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.sor-odal.kommune.no/helse-sosial-familie/psykisk-helse-og-rus/radgivende-enhet-for-russaker/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Rådgivende enhet for russaker"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:40:51Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"lowThreshold": {
+					"status": "accepted",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://www.sor-odal.kommune.no/helse-sosial-familie/psykisk-helse-og-rus/radgivende-enhet-for-russaker/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] skal gi oppfølging, råd og veiledning og kan henvise til videre oppfølging av personens rusmiddelbruk hvis hen samtykker til dette."
+						]
+					},
+					"fetchedAt": "2026-11-18T13:40:51Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true,
+							"reason": "needs a vedtak or a referral"
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "url:sor-odal.kommune.no/helse-sosial-familie/psykisk-helse-og-rus/trenger-du-noen-a-snakke-med",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.sor-odal.kommune.no/helse-sosial-familie/psykisk-helse-og-rus/trenger-du-noen-a-snakke-med/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Trenger du noen å snakke med?",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.sor-odal.kommune.no/helse-sosial-familie/psykisk-helse-og-rus/trenger-du-noen-a-snakke-med/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Trenger du noen å snakke med?"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:40:56Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "review",
+					"value": "917 62 107",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.sor-odal.kommune.no/helse-sosial-familie/psykisk-helse-og-rus/trenger-du-noen-a-snakke-med/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"917 62 107"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:40:56Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "a mobile on the unit page needs its role label"
+						}
+					],
+					"reason": "safety: a mobile on the unit page needs its role label"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.sor-odal.kommune.no/helse-sosial-familie/psykisk-helse-og-rus/trenger-du-noen-a-snakke-med/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.sor-odal.kommune.no/helse-sosial-familie/psykisk-helse-og-rus/trenger-du-noen-a-snakke-med/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Trenger du noen å snakke med?"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:40:56Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "url:sor-odal.kommune.no/helse-sosial-familie/psykisk-helse-og-rus/vold-i-naere-relasjoner",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.sor-odal.kommune.no/helse-sosial-familie/psykisk-helse-og-rus/vold-i-naere-relasjoner/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Glåmdal interkommunale krisesenter",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.sor-odal.kommune.no/helse-sosial-familie/psykisk-helse-og-rus/vold-i-naere-relasjoner/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Glåmdal interkommunale krisesenter"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:41:07Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "review",
+					"value": "91 76 21 07",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.sor-odal.kommune.no/helse-sosial-familie/psykisk-helse-og-rus/vold-i-naere-relasjoner/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"91 76 21 07"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:41:07Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "a mobile on the unit page needs its role label"
+						}
+					],
+					"reason": "safety: a mobile on the unit page needs its role label"
+				},
+				"email": {
+					"status": "accepted",
+					"value": "post@giks.no",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.sor-odal.kommune.no/helse-sosial-familie/psykisk-helse-og-rus/vold-i-naere-relasjoner/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] e-post post@giks.no"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:41:07Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.sor-odal.kommune.no/helse-sosial-familie/psykisk-helse-og-rus/vold-i-naere-relasjoner/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.sor-odal.kommune.no/helse-sosial-familie/psykisk-helse-og-rus/vold-i-naere-relasjoner/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] interkommunale krisesenter"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:41:07Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"openingHours": {
+					"status": "accepted",
+					"value": "Krissenteret er døgnåpent.",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.sor-odal.kommune.no/helse-sosial-familie/psykisk-helse-og-rus/vold-i-naere-relasjoner/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Krissenteret er døgnåpent."
+						]
+					},
+					"fetchedAt": "2026-11-18T13:41:07Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"lowThreshold": {
+					"status": "review",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://www.sor-odal.kommune.no/helse-sosial-familie/psykisk-helse-og-rus/vold-i-naere-relasjoner/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] som opplever vold i nære relasjoner, kan få gratis hjelp på krisesenteret.",
+							"[navn] er gratis å bo på krisesenteret.",
+							"[navn] er et lavterskeltilbud så [navn] trenger ikke noen henvisning for å kontakte oss."
+						]
+					},
+					"fetchedAt": "2026-11-18T13:41:07Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "the referral quotes disagree or the negation is unclear"
+						}
+					],
+					"reason": "safety: the referral quotes disagree or the negation is unclear"
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [
+					"vold-og-overgrep",
+					"nodtjenester"
+				],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "url:sor-odal.kommune.no/helse-sosial-familie/rehabilitering-bistand/friskliv-laering-og-mestring",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.sor-odal.kommune.no/helse-sosial-familie/rehabilitering-bistand/friskliv-laering-og-mestring/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Friskliv - hjelp til å endre vaner",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.sor-odal.kommune.no/helse-sosial-familie/rehabilitering-bistand/friskliv-laering-og-mestring/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Friskliv - hjelp til å endre vaner"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:41:22Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "review",
+					"value": "458 72 450",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.sor-odal.kommune.no/helse-sosial-familie/rehabilitering-bistand/friskliv-laering-og-mestring/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"458 72 450"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:41:22Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": false,
+							"onFail": "review",
+							"reason": "1 other source(s) disagree"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "a mobile on the unit page needs its role label"
+						}
+					],
+					"reason": "agreement: 1 other source(s) disagree; safety: a mobile on the unit page needs its role label"
+				},
+				"address": {
+					"status": "review",
+					"value": "Sykehusvegen 24 (2. etasje)",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.sor-odal.kommune.no/helse-sosial-familie/rehabilitering-bistand/friskliv-laering-og-mestring/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Sykehusvegen 24 (2. etasje)",
+							"2100 [navn]"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:41:22Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": false,
+							"onFail": "review",
+							"reason": "Kartverket does not know the address"
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "validity: Kartverket does not know the address"
+				},
+				"email": {
+					"status": "dropped",
+					"sourceUrl": "https://www.sor-odal.kommune.no/helse-sosial-familie/rehabilitering-bistand/friskliv-laering-og-mestring/",
+					"fetchedAt": "2026-11-18T13:41:22Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "drop",
+							"reason": "the email may be a person's own"
+						}
+					],
+					"reason": "safety: the email may be a person's own"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.sor-odal.kommune.no/helse-sosial-familie/rehabilitering-bistand/friskliv-laering-og-mestring/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.sor-odal.kommune.no/helse-sosial-familie/rehabilitering-bistand/friskliv-laering-og-mestring/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Friskliv - hjelp til å endre vaner"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:41:22Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "url:sor-odal.kommune.no/helse-sosial-familie/rehabilitering-bistand/fysioterapi",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.sor-odal.kommune.no/helse-sosial-familie/rehabilitering-bistand/fysioterapi/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Fysioterapi",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.sor-odal.kommune.no/helse-sosial-familie/rehabilitering-bistand/fysioterapi/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Fysioterapi"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:41:27Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "review",
+					"value": "47 45 07 52",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.sor-odal.kommune.no/helse-sosial-familie/rehabilitering-bistand/fysioterapi/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"47 45 07 52"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:41:27Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": false,
+							"onFail": "review",
+							"reason": "4 other source(s) disagree"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "a mobile on the unit page needs its role label"
+						}
+					],
+					"reason": "agreement: 4 other source(s) disagree; safety: a mobile on the unit page needs its role label"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.sor-odal.kommune.no/helse-sosial-familie/rehabilitering-bistand/fysioterapi/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.sor-odal.kommune.no/helse-sosial-familie/rehabilitering-bistand/fysioterapi/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Fysioterapi"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:41:27Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"lowThreshold": {
+					"status": "accepted",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://www.sor-odal.kommune.no/helse-sosial-familie/rehabilitering-bistand/fysioterapi/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] må betale egenandel etter gjeldende statlige takster."
+						]
+					},
+					"fetchedAt": "2026-11-18T13:41:27Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true,
+							"reason": "the service itself costs money"
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "url:sor-odal.kommune.no/helse-sosial-familie/rehabilitering-bistand/sterk-og-stodig-treningsgruppe",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.sor-odal.kommune.no/helse-sosial-familie/rehabilitering-bistand/sterk-og-stodig-treningsgruppe/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Sterk og stødig treningsgruppe for seniorer",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.sor-odal.kommune.no/helse-sosial-familie/rehabilitering-bistand/sterk-og-stodig-treningsgruppe/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Sterk og stødig treningsgruppe for seniorer"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:41:43Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "review",
+					"value": "458 72 450",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.sor-odal.kommune.no/helse-sosial-familie/rehabilitering-bistand/sterk-og-stodig-treningsgruppe/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"458 72 450"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:41:43Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": false,
+							"onFail": "review",
+							"reason": "1 other source(s) disagree"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "a mobile on the unit page needs its role label"
+						}
+					],
+					"reason": "agreement: 1 other source(s) disagree; safety: a mobile on the unit page needs its role label"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.sor-odal.kommune.no/helse-sosial-familie/rehabilitering-bistand/sterk-og-stodig-treningsgruppe/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.sor-odal.kommune.no/helse-sosial-familie/rehabilitering-bistand/sterk-og-stodig-treningsgruppe/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Sterk og stødig treningsgruppe for seniorer"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:41:43Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"lowThreshold": {
+					"status": "review",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://www.sor-odal.kommune.no/helse-sosial-familie/rehabilitering-bistand/sterk-og-stodig-treningsgruppe/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] er gratis."
+						]
+					},
+					"fetchedAt": "2026-11-18T13:41:43Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "no quote on referral"
+						}
+					],
+					"reason": "safety: no quote on referral"
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "url:sor-odal.kommune.no/helse-sosial-familie/sok-om-tjenester-og-tilbud/hjelpemiddellager",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.sor-odal.kommune.no/helse-sosial-familie/sok-om-tjenester-og-tilbud/hjelpemiddellager/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Utlån av tekniske hjelpemidler",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.sor-odal.kommune.no/helse-sosial-familie/sok-om-tjenester-og-tilbud/hjelpemiddellager/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Utlån av tekniske hjelpemidler"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:43:00Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "review",
+					"value": "48 99 87 02",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.sor-odal.kommune.no/helse-sosial-familie/sok-om-tjenester-og-tilbud/hjelpemiddellager/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"48 99 87 02"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:43:00Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": false,
+							"onFail": "review",
+							"reason": "2 other source(s) disagree"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "a mobile on the unit page needs its role label"
+						}
+					],
+					"reason": "agreement: 2 other source(s) disagree; safety: a mobile on the unit page needs its role label"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.sor-odal.kommune.no/helse-sosial-familie/sok-om-tjenester-og-tilbud/hjelpemiddellager/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.sor-odal.kommune.no/helse-sosial-familie/sok-om-tjenester-og-tilbud/hjelpemiddellager/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] av tekniske hjelpemidler"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:43:00Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"lowThreshold": {
+					"status": "accepted",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://www.sor-odal.kommune.no/helse-sosial-familie/sok-om-tjenester-og-tilbud/hjelpemiddellager/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn], formidle, utføre service og reparasjoner for hjelpemidler som eies og finansieres av folketrygden (vedtak fra NAV hjelpemiddelsentral)."
+						]
+					},
+					"fetchedAt": "2026-11-18T13:43:00Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true,
+							"reason": "needs a vedtak or a referral"
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "url:sor-odal.kommune.no/helse-sosial-familie/sok-om-tjenester-og-tilbud/koordinator-barnekoordinator-og-individuell-plan",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.sor-odal.kommune.no/helse-sosial-familie/sok-om-tjenester-og-tilbud/koordinator-barnekoordinator-og-individuell-plan/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Koordinator, barnekoordinator og individuell plan",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.sor-odal.kommune.no/helse-sosial-familie/sok-om-tjenester-og-tilbud/koordinator-barnekoordinator-og-individuell-plan/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Koordinator, barnekoordinator og individuell plan"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:43:06Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "accepted",
+					"value": "62 96 80 00",
+					"role": "Sentralbord",
+					"origin": "register",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/964947716",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "964947716"
+					},
+					"fetchedAt": "2026-11-18T13:43:06Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"email": {
+					"status": "accepted",
+					"value": "postmottak@sor-odal.kommune.no",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.sor-odal.kommune.no/helse-sosial-familie/sok-om-tjenester-og-tilbud/koordinator-barnekoordinator-og-individuell-plan/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] e-post postmottak@sor-odal.kommune.no"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:43:06Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.sor-odal.kommune.no/helse-sosial-familie/sok-om-tjenester-og-tilbud/koordinator-barnekoordinator-og-individuell-plan/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.sor-odal.kommune.no/helse-sosial-familie/sok-om-tjenester-og-tilbud/koordinator-barnekoordinator-og-individuell-plan/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Koordinator, barnekoordinator og individuell plan"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:43:06Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"lowThreshold": {
+					"status": "accepted",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://www.sor-odal.kommune.no/helse-sosial-familie/sok-om-tjenester-og-tilbud/koordinator-barnekoordinator-og-individuell-plan/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] gir informasjon, kartlegger behov for bistand og fatter vedtak om helse- og omsorgstjenester til personer i alle aldersgrupper."
+						]
+					},
+					"fetchedAt": "2026-11-18T13:43:06Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true,
+							"reason": "needs a vedtak or a referral"
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "url:sor-odal.kommune.no/helse-sosial-familie/sok-om-tjenester-og-tilbud/stottekontakt",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.sor-odal.kommune.no/helse-sosial-familie/sok-om-tjenester-og-tilbud/stottekontakt/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Støttekontakt",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.sor-odal.kommune.no/helse-sosial-familie/sok-om-tjenester-og-tilbud/stottekontakt/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Støttekontakt"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:43:21Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "review",
+					"value": "91 17 15 82",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.sor-odal.kommune.no/helse-sosial-familie/sok-om-tjenester-og-tilbud/stottekontakt/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"91 17 15 82"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:43:21Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "a mobile on the unit page needs its role label"
+						}
+					],
+					"reason": "safety: a mobile on the unit page needs its role label; a number next to a possible name, with no role word"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.sor-odal.kommune.no/helse-sosial-familie/sok-om-tjenester-og-tilbud/stottekontakt/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.sor-odal.kommune.no/helse-sosial-familie/sok-om-tjenester-og-tilbud/stottekontakt/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Støttekontakt"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:43:21Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "url:sor-odal.kommune.no/helse-sosial-familie/sok-om-tjenester-og-tilbud/tjenestekontor",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.sor-odal.kommune.no/helse-sosial-familie/sok-om-tjenester-og-tilbud/tjenestekontor/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Tjenestekontor",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.sor-odal.kommune.no/helse-sosial-familie/sok-om-tjenester-og-tilbud/tjenestekontor/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Tjenestekontor"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:43:26Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "review",
+					"value": "400 38 004",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.sor-odal.kommune.no/helse-sosial-familie/sok-om-tjenester-og-tilbud/tjenestekontor/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"400 38 004"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:43:26Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": false,
+							"onFail": "review",
+							"reason": "2 other source(s) disagree"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "a mobile on the unit page needs its role label"
+						}
+					],
+					"reason": "agreement: 2 other source(s) disagree; safety: a mobile on the unit page needs its role label; a number next to a possible name, with no role word"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.sor-odal.kommune.no/helse-sosial-familie/sok-om-tjenester-og-tilbud/tjenestekontor/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.sor-odal.kommune.no/helse-sosial-familie/sok-om-tjenester-og-tilbud/tjenestekontor/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Tjenestekontor"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:43:26Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"lowThreshold": {
+					"status": "accepted",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://www.sor-odal.kommune.no/helse-sosial-familie/sok-om-tjenester-og-tilbud/tjenestekontor/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] gir informasjon, kartlegger behov for bistand og fatter vedtak om helse- og omsorgstjenester til personer i alle aldersgrupper."
+						]
+					},
+					"fetchedAt": "2026-11-18T13:43:26Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true,
+							"reason": "needs a vedtak or a referral"
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "url:sor-odal.kommune.no/innbyggertorget/innbyggertorget-frivilligsentral",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.sor-odal.kommune.no/innbyggertorget/innbyggertorget-frivilligsentral/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Innbyggertorget frivilligsentral",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.sor-odal.kommune.no/innbyggertorget/innbyggertorget-frivilligsentral/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Innbyggertorget frivilligsentral"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:43:31Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "review",
+					"value": "488 64 541",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.sor-odal.kommune.no/innbyggertorget/innbyggertorget-frivilligsentral/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"488 64 541"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:43:31Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "a mobile on the unit page needs its role label"
+						}
+					],
+					"reason": "safety: a mobile on the unit page needs its role label; a number next to a possible name, with no role word"
+				},
+				"email": {
+					"status": "accepted",
+					"value": "frivilligsentralen@sor-odal.kommune.no",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.sor-odal.kommune.no/innbyggertorget/innbyggertorget-frivilligsentral/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] oss en e-post frivilligsentralen@sor-odal.kommune.no eller ring på telefon 488 64 541"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:43:31Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.sor-odal.kommune.no/innbyggertorget/innbyggertorget-frivilligsentral/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.sor-odal.kommune.no/innbyggertorget/innbyggertorget-frivilligsentral/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Innbyggertorget frivilligsentral"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:43:31Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "url:sor-odal.kommune.no/samfunn-og-utvikling/krise-og-beredskap/brann-og-redningsvesen",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.sor-odal.kommune.no/samfunn-og-utvikling/krise-og-beredskap/brann-og-redningsvesen/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Brann og redning",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.sor-odal.kommune.no/samfunn-og-utvikling/krise-og-beredskap/brann-og-redningsvesen/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Brann og redning"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:44:18Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "review",
+					"value": "976 80 662",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.sor-odal.kommune.no/samfunn-og-utvikling/krise-og-beredskap/brann-og-redningsvesen/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"976 80 662"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:44:18Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": false,
+							"onFail": "review",
+							"reason": "4 other source(s) disagree"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "a mobile on the unit page needs its role label"
+						}
+					],
+					"reason": "agreement: 4 other source(s) disagree; safety: a mobile on the unit page needs its role label"
+				},
+				"address": {
+					"status": "review",
+					"value": "Industrivegen 8",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.sor-odal.kommune.no/samfunn-og-utvikling/krise-og-beredskap/brann-og-redningsvesen/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Industrivegen 8",
+							"2100 [navn]"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:44:18Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": false,
+							"onFail": "review",
+							"reason": "Kartverket does not know the address"
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "validity: Kartverket does not know the address"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.sor-odal.kommune.no/samfunn-og-utvikling/krise-og-beredskap/brann-og-redningsvesen/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.sor-odal.kommune.no/samfunn-og-utvikling/krise-og-beredskap/brann-og-redningsvesen/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Brann og redning"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:44:18Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"openingHours": {
+					"status": "accepted",
+					"value": "Brannstasjonen har åpningstid mandag til fredag kl. 08:00–15:30",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.sor-odal.kommune.no/samfunn-og-utvikling/krise-og-beredskap/brann-og-redningsvesen/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Brannstasjonen har åpningstid mandag til fredag kl. 08:00–15:30"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:44:18Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "url:sor-odal.kommune.no/samfunn-og-utvikling/krise-og-beredskap/skarnes-politistasjon-og-politikontakt",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.sor-odal.kommune.no/samfunn-og-utvikling/krise-og-beredskap/skarnes-politistasjon-og-politikontakt/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Politistasjon og politikontakt",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.sor-odal.kommune.no/samfunn-og-utvikling/krise-og-beredskap/skarnes-politistasjon-og-politikontakt/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Politistasjon og politikontakt"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:45:36Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "review",
+					"value": "97 01 53 21",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.sor-odal.kommune.no/samfunn-og-utvikling/krise-og-beredskap/skarnes-politistasjon-og-politikontakt/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"97 01 53 21"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:45:36Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "a mobile on the unit page needs its role label"
+						}
+					],
+					"reason": "safety: a mobile on the unit page needs its role label"
+				},
+				"email": {
+					"status": "dropped",
+					"sourceUrl": "https://www.sor-odal.kommune.no/samfunn-og-utvikling/krise-og-beredskap/skarnes-politistasjon-og-politikontakt/",
+					"fetchedAt": "2026-11-18T13:45:36Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "drop",
+							"reason": "the email may be a person's own"
+						}
+					],
+					"reason": "safety: the email may be a person's own"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.sor-odal.kommune.no/samfunn-og-utvikling/krise-og-beredskap/skarnes-politistasjon-og-politikontakt/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.sor-odal.kommune.no/samfunn-og-utvikling/krise-og-beredskap/skarnes-politistasjon-og-politikontakt/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Politistasjon og politikontakt"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:45:36Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"lowThreshold": {
+					"status": "review",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://www.sor-odal.kommune.no/samfunn-og-utvikling/krise-og-beredskap/skarnes-politistasjon-og-politikontakt/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"har drop-in på onsdager kl.",
+							"[navn] politistasjon i Sør-Odal rådhus har drop-in én dag i uka."
+						]
+					},
+					"fetchedAt": "2026-11-18T13:45:36Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "the referral quotes disagree or the negation is unclear"
+						}
+					],
+					"reason": "safety: the referral quotes disagree or the negation is unclear"
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [],
+				"providerType": "offentlig"
 			}
 		}
 	]

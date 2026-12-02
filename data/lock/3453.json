@@ -6,7 +6,7 @@
 		"national": "sha256:8328a4ca56a8a533da225bc68924404f2dc116bd04c23c4e03b1e78b980f042b",
 		"curated": "sha256:6b105bdbd62c7cf6004b3c756422140072fea070080c07f276ad70e684d98e8b",
 		"nklm": "2026-01-01",
-		"rules": 28
+		"rules": 31
 	},
 	"units": [
 		{
@@ -34,7 +34,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:06:49Z",
-					"verifiedAt": "2026-12-01T08:09:47Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -66,6 +66,575 @@
 				"reason": "no known category",
 				"suggestedCategories": [],
 				"providerType": "frivillig"
+			}
+		},
+		{
+			"unitId": "url:nord-aurdal.kommune.no/tjenester/familie-helse-og-omsorg/barnevern",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.nord-aurdal.kommune.no/tjenester/familie-helse-og-omsorg/barnevern/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Interkommunal barneverntjeneste i Valdres",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.nord-aurdal.kommune.no/tjenester/familie-helse-og-omsorg/barnevern/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Interkommunal barneverntjeneste i Valdres"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:52:19Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.nord-aurdal.kommune.no/tjenester/familie-helse-og-omsorg/barnevern/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.nord-aurdal.kommune.no/tjenester/familie-helse-og-omsorg/barnevern/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] barneverntjeneste i [navn]"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:52:19Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [
+					"familie-og-barn"
+				]
+			}
+		},
+		{
+			"unitId": "url:oystre-slidre.kommune.no/tjenester/familie-helse-og-omsorg/familie/krisesenter",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.oystre-slidre.kommune.no/tjenester/familie-helse-og-omsorg/familie/krisesenter/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Krisesenter",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.oystre-slidre.kommune.no/tjenester/familie-helse-og-omsorg/familie/krisesenter/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Krisesenter"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:53:11Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.oystre-slidre.kommune.no/tjenester/familie-helse-og-omsorg/familie/krisesenter/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.oystre-slidre.kommune.no/tjenester/familie-helse-og-omsorg/familie/krisesenter/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Krisesenter"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:53:11Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [
+					"vold-og-overgrep",
+					"nodtjenester"
+				],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "url:oystre-slidre.kommune.no/tjenester/familie-helse-og-omsorg/forebygging-og-meistring-heimebaserte-tenester/rehabteamet",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.oystre-slidre.kommune.no/tjenester/familie-helse-og-omsorg/forebygging-og-meistring-heimebaserte-tenester/rehabteamet/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Rehabteamet",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.oystre-slidre.kommune.no/tjenester/familie-helse-og-omsorg/forebygging-og-meistring-heimebaserte-tenester/rehabteamet/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Rehabteamet"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:56:31Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "review",
+					"value": "93 23 08 95",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.oystre-slidre.kommune.no/tjenester/familie-helse-og-omsorg/forebygging-og-meistring-heimebaserte-tenester/rehabteamet/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"93 23 08 95"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:56:31Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "a mobile on the unit page needs its role label"
+						}
+					],
+					"reason": "safety: a mobile on the unit page needs its role label; a number next to a possible name, with no role word"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.oystre-slidre.kommune.no/tjenester/familie-helse-og-omsorg/forebygging-og-meistring-heimebaserte-tenester/rehabteamet/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.oystre-slidre.kommune.no/tjenester/familie-helse-og-omsorg/forebygging-og-meistring-heimebaserte-tenester/rehabteamet/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Rehabteamet"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:56:31Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"lowThreshold": {
+					"status": "accepted",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://www.oystre-slidre.kommune.no/tjenester/familie-helse-og-omsorg/forebygging-og-meistring-heimebaserte-tenester/rehabteamet/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] tildelingsteam vurderer behov for og fattar vedtak om helsetenester/rehabilitering.",
+							"[navn] er gratis og består av:"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:56:31Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true,
+							"reason": "needs a vedtak or a referral"
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "url:oystre-slidre.kommune.no/tjenester/familie-helse-og-omsorg/helsetenester/frisklivssentralen",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.oystre-slidre.kommune.no/tjenester/familie-helse-og-omsorg/helsetenester/frisklivssentralen/"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.oystre-slidre.kommune.no/tjenester/familie-helse-og-omsorg/helsetenester/frisklivssentralen/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "review",
+					"value": "Frisklivssentralen i Øystre Slidre",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.oystre-slidre.kommune.no/tjenester/familie-helse-og-omsorg/helsetenester/frisklivssentralen/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Frisklivssentralen i Øystre Slidre"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:53:47Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "the page is shared by 2 units"
+				},
+				"phone": {
+					"status": "review",
+					"value": "469 41 295",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.oystre-slidre.kommune.no/tjenester/familie-helse-og-omsorg/helsetenester/frisklivssentralen/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"469 41 295"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:53:47Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "a mobile on the unit page needs its role label"
+						}
+					],
+					"reason": "safety: a mobile on the unit page needs its role label; the page is shared by 2 units"
+				},
+				"email": {
+					"status": "dropped",
+					"sourceUrl": "https://www.oystre-slidre.kommune.no/tjenester/familie-helse-og-omsorg/helsetenester/frisklivssentralen/",
+					"fetchedAt": "2026-11-18T13:53:47Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "drop",
+							"reason": "the email may be a person's own"
+						}
+					],
+					"reason": "safety: the email may be a person's own"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.oystre-slidre.kommune.no/tjenester/familie-helse-og-omsorg/helsetenester/frisklivssentralen/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.oystre-slidre.kommune.no/tjenester/familie-helse-og-omsorg/helsetenester/frisklivssentralen/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Frisklivssentralen i Øystre Slidre"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:53:47Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"lowThreshold": {
+					"status": "accepted",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://www.oystre-slidre.kommune.no/tjenester/familie-helse-og-omsorg/helsetenester/frisklivssentralen/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] er og mogleg at lege, anna helsepersonell eller NAV kan henvise deltakarar/deg til frisklivssentralen gjennom frisklivsresepten.",
+							"[navn] er eit gratis tilbod til deg som ønskjer støtte til endring av levevanar.",
+							"[navn] treng ikkje henvisning for å delta.",
+							"[navn] gjennom frisklivssentralen er gratis og [navn] treng ikkje henvisning."
+						]
+					},
+					"fetchedAt": "2026-11-18T13:53:47Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true,
+							"reason": "needs a vedtak or a referral"
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [],
+				"providerType": "offentlig"
 			}
 		}
 	]

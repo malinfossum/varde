@@ -6,7 +6,7 @@
 		"national": "sha256:8328a4ca56a8a533da225bc68924404f2dc116bd04c23c4e03b1e78b980f042b",
 		"curated": "sha256:758303e3d1f15faf306c9d8de664377302a433cd3ca0373f9fefa3aeeee6ac26",
 		"nklm": "2026-01-01",
-		"rules": 28
+		"rules": 31
 	},
 	"units": [
 		{
@@ -26,7 +26,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://torjonsson.no/",
 					"fetchedAt": "2026-11-18T13:42:36Z",
-					"verifiedAt": "2026-12-01T08:09:47Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -66,7 +66,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:42:36Z",
-					"verifiedAt": "2026-12-01T08:09:47Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -125,7 +125,7 @@
 						"recordId": "998333903"
 					},
 					"fetchedAt": "2026-11-18T13:42:23Z",
-					"verifiedAt": "2026-12-01T08:09:47Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -164,7 +164,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:42:23Z",
-					"verifiedAt": "2026-12-01T08:09:47Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -196,6 +196,645 @@
 				"reason": "no known category",
 				"suggestedCategories": [],
 				"providerType": "frivillig"
+			}
+		},
+		{
+			"unitId": "url:lom.kommune.no/helse-og-meistring/gudbrandsdal-krisesenter-2",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.lom.kommune.no/helse-og-meistring/gudbrandsdal-krisesenter-2/"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.lom.kommune.no/helse-og-meistring/gudbrandsdal-krisesenter-2/"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.lom.kommune.no/helse-og-meistring/gudbrandsdal-krisesenter-2/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "review",
+					"value": "Gudbrandsdal krisesenter",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.lom.kommune.no/helse-og-meistring/gudbrandsdal-krisesenter-2/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Gudbrandsdal krisesenter"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:44:26Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "the page is shared by 3 units"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.lom.kommune.no/helse-og-meistring/gudbrandsdal-krisesenter-2/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.lom.kommune.no/helse-og-meistring/gudbrandsdal-krisesenter-2/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Gudbrandsdal krisesenter"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:44:26Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"lowThreshold": {
+					"status": "review",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://www.lom.kommune.no/helse-og-meistring/gudbrandsdal-krisesenter-2/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] er gratis og tilgjengeleg for alle som treng eit trygt opphald i kortare periodar, uavhengig av kjønn og alder.",
+							"[navn] - gratis - alle dagar"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:44:26Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "no quote on referral"
+						}
+					],
+					"reason": "safety: no quote on referral"
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [
+					"vold-og-overgrep",
+					"nodtjenester"
+				],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "url:lom.kommune.no/helse-og-meistring/legetenester-og-akutt-helsehjelp/legevakt",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.lom.kommune.no/helse-og-meistring/legetenester-og-akutt-helsehjelp/legevakt/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Legevakt",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.lom.kommune.no/helse-og-meistring/legetenester-og-akutt-helsehjelp/legevakt/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Legevakt"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:47:18Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.lom.kommune.no/helse-og-meistring/legetenester-og-akutt-helsehjelp/legevakt/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.lom.kommune.no/helse-og-meistring/legetenester-og-akutt-helsehjelp/legevakt/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Legevakt"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:47:18Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [
+					"nodtjenester"
+				],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "url:lom.kommune.no/helse-og-meistring/nord-gudbrandsdal-lokalmedisinske-senter",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.lom.kommune.no/helse-og-meistring/nord-gudbrandsdal-lokalmedisinske-senter/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Nord-Gudbrandsdal lokalmedisinske senter",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.lom.kommune.no/helse-og-meistring/nord-gudbrandsdal-lokalmedisinske-senter/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Nord-Gudbrandsdal lokalmedisinske senter"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:47:39Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "accepted",
+					"value": "116 117",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.lom.kommune.no/helse-og-meistring/nord-gudbrandsdal-lokalmedisinske-senter/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Telefon legevakt: 116 117"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:47:39Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.lom.kommune.no/helse-og-meistring/nord-gudbrandsdal-lokalmedisinske-senter/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.lom.kommune.no/helse-og-meistring/nord-gudbrandsdal-lokalmedisinske-senter/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Nord-Gudbrandsdal lokalmedisinske senter"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:47:39Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "url:lom.kommune.no/kommunen/alle-einingar/interkommunale-samarbeid/barneverntenesta-sel-lom-skjak-og-vaga",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.lom.kommune.no/kommunen/alle-einingar/interkommunale-samarbeid/barneverntenesta-sel-lom-skjak-og-vaga/"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.lom.kommune.no/kommunen/alle-einingar/interkommunale-samarbeid/barneverntenesta-sel-lom-skjak-og-vaga/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "review",
+					"value": "Barneverntenesta Sel, Lom, Skjåk og Vågå",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.lom.kommune.no/kommunen/alle-einingar/interkommunale-samarbeid/barneverntenesta-sel-lom-skjak-og-vaga/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Barneverntenesta Sel, Lom, Skjåk og Vågå"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:44:15Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "the page is shared by 2 units"
+				},
+				"phone": {
+					"status": "accepted",
+					"value": "61 21 73 00",
+					"role": "Sentralbord",
+					"origin": "register",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/959377677",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "959377677"
+					},
+					"fetchedAt": "2026-11-18T13:44:15Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.lom.kommune.no/kommunen/alle-einingar/interkommunale-samarbeid/barneverntenesta-sel-lom-skjak-og-vaga/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.lom.kommune.no/kommunen/alle-einingar/interkommunale-samarbeid/barneverntenesta-sel-lom-skjak-og-vaga/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Barneverntenesta Sel, Lom, Skjåk og Vågå"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:44:15Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [
+					"familie-og-barn"
+				],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "url:lom.kommune.no/kommunen/alle-einingar/interkommunale-samarbeid/barneverntenesta-sel-lom-skjak-og-vaga/om-barneverntenesta",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.lom.kommune.no/kommunen/alle-einingar/interkommunale-samarbeid/barneverntenesta-sel-lom-skjak-og-vaga/om-barneverntenesta/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Om barneverntenesta",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.lom.kommune.no/kommunen/alle-einingar/interkommunale-samarbeid/barneverntenesta-sel-lom-skjak-og-vaga/om-barneverntenesta/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Om barneverntenesta"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:49:49Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "accepted",
+					"value": "61 21 73 00",
+					"role": "Sentralbord",
+					"origin": "register",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/959377677",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "959377677"
+					},
+					"fetchedAt": "2026-11-18T13:49:49Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.lom.kommune.no/kommunen/alle-einingar/interkommunale-samarbeid/barneverntenesta-sel-lom-skjak-og-vaga/om-barneverntenesta/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.lom.kommune.no/kommunen/alle-einingar/interkommunale-samarbeid/barneverntenesta-sel-lom-skjak-og-vaga/om-barneverntenesta/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Om barneverntenesta"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:49:49Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [
+					"familie-og-barn"
+				],
+				"providerType": "offentlig"
 			}
 		}
 	]

@@ -6,7 +6,7 @@
 		"national": "sha256:8328a4ca56a8a533da225bc68924404f2dc116bd04c23c4e03b1e78b980f042b",
 		"curated": "sha256:f041d839f9ee26a64437a7bfe8706b603ad20d3203e4897938abd65c79c30dc4",
 		"nklm": "2026-01-01",
-		"rules": 28
+		"rules": 31
 	},
 	"units": [
 		{
@@ -34,7 +34,7 @@
 						"recordId": "914550610"
 					},
 					"fetchedAt": "2026-11-18T13:40:36Z",
-					"verifiedAt": "2026-12-01T08:09:47Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -73,7 +73,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:40:36Z",
-					"verifiedAt": "2026-12-01T08:09:47Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -105,6 +105,721 @@
 				"reason": "no known category",
 				"suggestedCategories": [],
 				"providerType": "frivillig"
+			}
+		},
+		{
+			"unitId": "url:alvdal.kommune.no/tjenester/helse-omsorg-og-levekar/helsetjenester/legekontor-legevakt",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.alvdal.kommune.no/tjenester/helse-omsorg-og-levekar/helsetjenester/legekontor-legevakt/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Legekontoret",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.alvdal.kommune.no/tjenester/helse-omsorg-og-levekar/helsetjenester/legekontor-legevakt/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Legekontoret"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:40:46Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.alvdal.kommune.no/tjenester/helse-omsorg-og-levekar/helsetjenester/legekontor-legevakt/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.alvdal.kommune.no/tjenester/helse-omsorg-og-levekar/helsetjenester/legekontor-legevakt/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn]"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:40:46Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"lowThreshold": {
+					"status": "review",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://www.alvdal.kommune.no/tjenester/helse-omsorg-og-levekar/helsetjenester/legekontor-legevakt/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] del kvinner har tidligere fått henvisning til gynekolog da legedekningen ved legekontoret har vært ustabil.",
+							"[navn] trenger man ikke henvisning for.",
+							"[navn] henviser til gynekolog kun ved medisinske årsaker.",
+							"I kontakt med privat helsevesen kan alle bestille seg [navn] time uten henvisning."
+						]
+					},
+					"fetchedAt": "2026-11-18T13:40:46Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "the referral quotes disagree or the negation is unclear"
+						}
+					],
+					"reason": "safety: the referral quotes disagree or the negation is unclear"
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [
+					"nodtjenester"
+				],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "url:alvdal.kommune.no/tjenester/helse-omsorg-og-levekar/sosiale-tjenester/barnevern",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.alvdal.kommune.no/tjenester/helse-omsorg-og-levekar/sosiale-tjenester/barnevern/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Barneverntjenesten i Nord-Østerdal",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.alvdal.kommune.no/tjenester/helse-omsorg-og-levekar/sosiale-tjenester/barnevern/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Barneverntjenesten i Nord-Østerdal"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:41:14Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "accepted",
+					"value": "62 48 90 00",
+					"role": "Sentralbord",
+					"origin": "register",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/939984194",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "939984194"
+					},
+					"fetchedAt": "2026-11-18T13:41:14Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.alvdal.kommune.no/tjenester/helse-omsorg-og-levekar/sosiale-tjenester/barnevern/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.alvdal.kommune.no/tjenester/helse-omsorg-og-levekar/sosiale-tjenester/barnevern/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] i [navn]"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:41:14Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [
+					"familie-og-barn"
+				],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "url:alvdal.kommune.no/tjenester/helse-omsorg-og-levekar/sosiale-tjenester/familievernkontoret",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.alvdal.kommune.no/tjenester/helse-omsorg-og-levekar/sosiale-tjenester/familievernkontoret/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Familievernkontoret",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.alvdal.kommune.no/tjenester/helse-omsorg-og-levekar/sosiale-tjenester/familievernkontoret/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Familievernkontoret"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:41:19Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "accepted",
+					"value": "62 48 90 00",
+					"role": "Sentralbord",
+					"origin": "register",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/939984194",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "939984194"
+					},
+					"fetchedAt": "2026-11-18T13:41:19Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.alvdal.kommune.no/tjenester/helse-omsorg-og-levekar/sosiale-tjenester/familievernkontoret/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.alvdal.kommune.no/tjenester/helse-omsorg-og-levekar/sosiale-tjenester/familievernkontoret/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Familievernkontoret"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:41:19Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [
+					"familie-og-barn"
+				],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "url:alvdal.kommune.no/tjenester/helse-omsorg-og-levekar/sosiale-tjenester/krisesenter",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.alvdal.kommune.no/tjenester/helse-omsorg-og-levekar/sosiale-tjenester/krisesenter/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Krisesenter",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.alvdal.kommune.no/tjenester/helse-omsorg-og-levekar/sosiale-tjenester/krisesenter/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Krisesenter"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:41:30Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"email": {
+					"status": "accepted",
+					"value": "post@gudbrandsdal-krisesenter.no",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.alvdal.kommune.no/tjenester/helse-omsorg-og-levekar/sosiale-tjenester/krisesenter/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] e-post til post@gudbrandsdal-krisesenter.no"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:41:30Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.alvdal.kommune.no/tjenester/helse-omsorg-og-levekar/sosiale-tjenester/krisesenter/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.alvdal.kommune.no/tjenester/helse-omsorg-og-levekar/sosiale-tjenester/krisesenter/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Krisesenter"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:41:30Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"lowThreshold": {
+					"status": "review",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://www.alvdal.kommune.no/tjenester/helse-omsorg-og-levekar/sosiale-tjenester/krisesenter/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] gir et gratis trygt og midlertidig botilbud som er tilgjengelig døgnet rundt, alle dager i året.",
+							"[navn] gis også et gratis dag-tilbud med støtte, råd og veiledning gjennom samtaler eller deltakelse i grupper eller aktiviteter.",
+							"[navn] kan henvende seg direkte, uten henvisning fra andre eller timeavtale:"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:41:30Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "the referral quotes disagree or the negation is unclear"
+						}
+					],
+					"reason": "safety: the referral quotes disagree or the negation is unclear"
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [
+					"vold-og-overgrep",
+					"nodtjenester"
+				],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "url:alvdal.kommune.no/tjenester/skole-og-barnehage/barnevern",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.alvdal.kommune.no/tjenester/skole-og-barnehage/barnevern/"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.alvdal.kommune.no/tjenester/skole-og-barnehage/barnevern/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "review",
+					"value": "Barneverntjenesten i Nord-Østerdal",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.alvdal.kommune.no/tjenester/skole-og-barnehage/barnevern/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Barneverntjenesten i Nord-Østerdal"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:41:46Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "the page is shared by 2 units"
+				},
+				"phone": {
+					"status": "accepted",
+					"value": "62 48 90 00",
+					"role": "Sentralbord",
+					"origin": "register",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/939984194",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "939984194"
+					},
+					"fetchedAt": "2026-11-18T13:41:46Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.alvdal.kommune.no/tjenester/skole-og-barnehage/barnevern/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.alvdal.kommune.no/tjenester/skole-og-barnehage/barnevern/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] i [navn]"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:41:46Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [
+					"familie-og-barn"
+				],
+				"providerType": "offentlig"
 			}
 		}
 	]

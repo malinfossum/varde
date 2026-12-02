@@ -6,7 +6,7 @@
 		"national": "sha256:8328a4ca56a8a533da225bc68924404f2dc116bd04c23c4e03b1e78b980f042b",
 		"curated": "sha256:561e7ce553508109fc510785d469f84ea8fd8ef3cfe3fc1348bfdf43949b87d7",
 		"nklm": "2026-01-01",
-		"rules": 28
+		"rules": 31
 	},
 	"units": [
 		{
@@ -34,7 +34,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:33:43Z",
-					"verifiedAt": "2026-12-01T08:09:47Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -73,7 +73,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:33:43Z",
-					"verifiedAt": "2026-12-01T08:09:47Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -133,7 +133,7 @@
 						"recordId": "914867746"
 					},
 					"fetchedAt": "2026-11-18T13:33:17Z",
-					"verifiedAt": "2026-12-01T08:09:47Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -175,7 +175,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:33:17Z",
-					"verifiedAt": "2026-12-01T08:09:47Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -215,7 +215,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:33:17Z",
-					"verifiedAt": "2026-12-01T08:09:47Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -274,7 +274,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:33:17Z",
-					"verifiedAt": "2026-12-01T08:09:47Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -314,7 +314,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:33:17Z",
-					"verifiedAt": "2026-12-01T08:09:47Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -373,7 +373,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:11:54Z",
-					"verifiedAt": "2026-12-01T08:09:47Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -409,7 +409,7 @@
 						"recordId": "971294647"
 					},
 					"fetchedAt": "2026-11-18T13:11:54Z",
-					"verifiedAt": "2026-12-01T08:09:47Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -451,7 +451,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:11:54Z",
-					"verifiedAt": "2026-12-01T08:09:47Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -509,7 +509,7 @@
 						"recordId": "982852900"
 					},
 					"fetchedAt": "2026-11-18T13:33:33Z",
-					"verifiedAt": "2026-12-01T08:09:47Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -551,7 +551,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:33:33Z",
-					"verifiedAt": "2026-12-01T08:09:47Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -610,7 +610,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:33:11Z",
-					"verifiedAt": "2026-12-01T08:09:47Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -642,6 +642,4794 @@
 				"reason": "no known category",
 				"suggestedCategories": [],
 				"providerType": "frivillig"
+			}
+		},
+		{
+			"unitId": "url:grue.kommune.no/helse-omsorg/barn-unge-familie/avlastning-og-stotte",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.grue.kommune.no/helse-omsorg/barn-unge-familie/avlastning-og-stotte/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Avlastning og støtte",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.grue.kommune.no/helse-omsorg/barn-unge-familie/avlastning-og-stotte/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Avlastning og støtte"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:33:12Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "review",
+					"value": "47493924",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.grue.kommune.no/helse-omsorg/barn-unge-familie/avlastning-og-stotte/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"47493924"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:33:12Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "a mobile on the unit page needs its role label"
+						}
+					],
+					"reason": "safety: a mobile on the unit page needs its role label"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.grue.kommune.no/helse-omsorg/barn-unge-familie/avlastning-og-stotte/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.grue.kommune.no/helse-omsorg/barn-unge-familie/avlastning-og-stotte/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Avlastning og støtte"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:33:12Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"lowThreshold": {
+					"status": "review",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://www.grue.kommune.no/helse-omsorg/barn-unge-familie/avlastning-og-stotte/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Grue kommune tilbyr avlastning og støtte i form av barneavlastning, aktivitetslos og [navn]",
+							"[navn]",
+							"[navn] er et [navn] for barn og unge i kommunen som er i behov av opplevelser.",
+							"[navn] er et [navn] for barn og unge i kommunen som er i behov av opplevelser."
+						]
+					},
+					"fetchedAt": "2026-11-18T13:33:12Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "the referral quotes disagree or the negation is unclear"
+						}
+					],
+					"reason": "safety: the referral quotes disagree or the negation is unclear"
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "url:grue.kommune.no/helse-omsorg/barn-unge-familie/familiestotte/tilskuddsordning-for-barn-og-unge",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.grue.kommune.no/helse-omsorg/barn-unge-familie/familiestotte/tilskuddsordning-for-barn-og-unge/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Tilskudd til inkludering av barn og unge",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.grue.kommune.no/helse-omsorg/barn-unge-familie/familiestotte/tilskuddsordning-for-barn-og-unge/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Tilskudd til inkludering av barn og unge"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:33:22Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "accepted",
+					"value": "62 94 20 70",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.grue.kommune.no/helse-omsorg/barn-unge-familie/familiestotte/tilskuddsordning-for-barn-og-unge/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Telefon: 62 94 20 70"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:33:22Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"email": {
+					"status": "dropped",
+					"sourceUrl": "https://www.grue.kommune.no/helse-omsorg/barn-unge-familie/familiestotte/tilskuddsordning-for-barn-og-unge/",
+					"fetchedAt": "2026-11-18T13:33:22Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "drop",
+							"reason": "the email may be a person's own"
+						}
+					],
+					"reason": "safety: the email may be a person's own"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.grue.kommune.no/helse-omsorg/barn-unge-familie/familiestotte/tilskuddsordning-for-barn-og-unge/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.grue.kommune.no/helse-omsorg/barn-unge-familie/familiestotte/tilskuddsordning-for-barn-og-unge/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] til inkludering av barn og unge"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:33:22Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "url:grue.kommune.no/helse-omsorg/barn-unge-familie/fysioterapi-for-barn",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.grue.kommune.no/helse-omsorg/barn-unge-familie/fysioterapi-for-barn/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Fysioterapi for barn",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.grue.kommune.no/helse-omsorg/barn-unge-familie/fysioterapi-for-barn/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Fysioterapi for barn"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:33:28Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "review",
+					"value": "40034226",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.grue.kommune.no/helse-omsorg/barn-unge-familie/fysioterapi-for-barn/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"40034226"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:33:28Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "a mobile on the unit page needs its role label"
+						}
+					],
+					"reason": "safety: a mobile on the unit page needs its role label"
+				},
+				"email": {
+					"status": "dropped",
+					"sourceUrl": "https://www.grue.kommune.no/helse-omsorg/barn-unge-familie/fysioterapi-for-barn/",
+					"fetchedAt": "2026-11-18T13:33:28Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "drop",
+							"reason": "the email may be a person's own"
+						}
+					],
+					"reason": "safety: the email may be a person's own"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.grue.kommune.no/helse-omsorg/barn-unge-familie/fysioterapi-for-barn/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.grue.kommune.no/helse-omsorg/barn-unge-familie/fysioterapi-for-barn/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Fysioterapi for barn"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:33:28Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "url:grue.kommune.no/helse-omsorg/barn-unge-familie/helsestasjon-0-5-ar",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.grue.kommune.no/helse-omsorg/barn-unge-familie/helsestasjon-0-5-ar/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Helsestasjon 0-5 år",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.grue.kommune.no/helse-omsorg/barn-unge-familie/helsestasjon-0-5-ar/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Helsestasjon 0-5 år"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:33:33Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "review",
+					"value": "47694435",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.grue.kommune.no/helse-omsorg/barn-unge-familie/helsestasjon-0-5-ar/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"47694435"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:33:33Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "a mobile on the unit page needs its role label"
+						}
+					],
+					"reason": "safety: a mobile on the unit page needs its role label"
+				},
+				"email": {
+					"status": "dropped",
+					"sourceUrl": "https://www.grue.kommune.no/helse-omsorg/barn-unge-familie/helsestasjon-0-5-ar/",
+					"fetchedAt": "2026-11-18T13:33:33Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "drop",
+							"reason": "the email may be a person's own"
+						}
+					],
+					"reason": "safety: the email may be a person's own"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.grue.kommune.no/helse-omsorg/barn-unge-familie/helsestasjon-0-5-ar/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.grue.kommune.no/helse-omsorg/barn-unge-familie/helsestasjon-0-5-ar/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Helsestasjon 0-5 år"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:33:33Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"lowThreshold": {
+					"status": "review",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://www.grue.kommune.no/helse-omsorg/barn-unge-familie/helsestasjon-0-5-ar/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] på helsestasjonen har taushetsplikt og tjenesten er gratis.",
+							"[navn] er gratis, og du kan selv ta direkte kontakt med ditt nærmeste familievernkontor."
+						]
+					},
+					"fetchedAt": "2026-11-18T13:33:33Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "no quote on referral"
+						}
+					],
+					"reason": "safety: no quote on referral"
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [
+					"familie-og-barn"
+				],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "url:grue.kommune.no/helse-omsorg/barn-unge-familie/jordmortjenesten",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.grue.kommune.no/helse-omsorg/barn-unge-familie/jordmortjenesten/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Jordmortjenesten",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.grue.kommune.no/helse-omsorg/barn-unge-familie/jordmortjenesten/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Jordmortjenesten"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:33:38Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "review",
+					"value": "989 03 406",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.grue.kommune.no/helse-omsorg/barn-unge-familie/jordmortjenesten/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"989 03 406"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:33:38Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "a mobile on the unit page needs its role label"
+						}
+					],
+					"reason": "safety: a mobile on the unit page needs its role label"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.grue.kommune.no/helse-omsorg/barn-unge-familie/jordmortjenesten/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.grue.kommune.no/helse-omsorg/barn-unge-familie/jordmortjenesten/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Jordmortjenesten"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:33:38Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"lowThreshold": {
+					"status": "accepted",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://www.grue.kommune.no/helse-omsorg/barn-unge-familie/jordmortjenesten/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] svangerskapskontroller er gratis.",
+							"[navn] følger deg/dere gjennom hele svangerskapet og henviser til lege eller spesialisthelsetjenesten (sykehus) ved behov.",
+							"[navn] om gratis kikhostevaksine til gravide"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:33:38Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true,
+							"reason": "needs a vedtak or a referral"
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "url:grue.kommune.no/helse-omsorg/barn-unge-familie/skolehelsetjenesten",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.grue.kommune.no/helse-omsorg/barn-unge-familie/skolehelsetjenesten/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Skolehelsetjenesten",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.grue.kommune.no/helse-omsorg/barn-unge-familie/skolehelsetjenesten/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Skolehelsetjenesten"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:33:43Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "review",
+					"value": "45735345",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.grue.kommune.no/helse-omsorg/barn-unge-familie/skolehelsetjenesten/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"45735345"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:33:43Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "a mobile on the unit page needs its role label"
+						}
+					],
+					"reason": "safety: a mobile on the unit page needs its role label"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.grue.kommune.no/helse-omsorg/barn-unge-familie/skolehelsetjenesten/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.grue.kommune.no/helse-omsorg/barn-unge-familie/skolehelsetjenesten/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Skolehelsetjenesten"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:33:43Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"lowThreshold": {
+					"status": "review",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://www.grue.kommune.no/helse-omsorg/barn-unge-familie/skolehelsetjenesten/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] tilbud er et frivillig og gratis tilbud til alle elever og deres foresatte.",
+							"[navn] dør – lavterskeltilbud for [navn]",
+							"[navn] kan etter behov henvises til andre hjelpeinstanser.",
+							"[navn] har taushetsplikt og tilbudet er gratis."
+						]
+					},
+					"fetchedAt": "2026-11-18T13:33:43Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "the referral quotes disagree or the negation is unclear"
+						}
+					],
+					"reason": "safety: the referral quotes disagree or the negation is unclear"
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "url:grue.kommune.no/helse-omsorg/fysioterapi-ergoterapi/frivillige-til-sterk-stodig-treningsgrupper",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.grue.kommune.no/helse-omsorg/fysioterapi-ergoterapi/frivillige-til-sterk-stodig-treningsgrupper/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Frivillige til «Sterk og stødig» treningsgrupper",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.grue.kommune.no/helse-omsorg/fysioterapi-ergoterapi/frivillige-til-sterk-stodig-treningsgrupper/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Frivillige til «Sterk og stødig» treningsgrupper"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:33:49Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "review",
+					"value": "40034226",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.grue.kommune.no/helse-omsorg/fysioterapi-ergoterapi/frivillige-til-sterk-stodig-treningsgrupper/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"40034226"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:33:49Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": false,
+							"onFail": "review",
+							"reason": "1 other source(s) disagree"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "a mobile on the unit page needs its role label"
+						}
+					],
+					"reason": "agreement: 1 other source(s) disagree; safety: a mobile on the unit page needs its role label"
+				},
+				"email": {
+					"status": "dropped",
+					"sourceUrl": "https://www.grue.kommune.no/helse-omsorg/fysioterapi-ergoterapi/frivillige-til-sterk-stodig-treningsgrupper/",
+					"fetchedAt": "2026-11-18T13:33:49Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": false,
+							"onFail": "review",
+							"reason": "1 other source(s) disagree"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "drop",
+							"reason": "the email may be a person's own"
+						}
+					],
+					"reason": "safety: the email may be a person's own"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.grue.kommune.no/helse-omsorg/fysioterapi-ergoterapi/frivillige-til-sterk-stodig-treningsgrupper/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.grue.kommune.no/helse-omsorg/fysioterapi-ergoterapi/frivillige-til-sterk-stodig-treningsgrupper/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Frivillige til «Sterk og stødig» treningsgrupper"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:33:49Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "url:grue.kommune.no/helse-omsorg/kontaktinformasjon-for-ahus/kongsvinger-interkommunale-legevakt",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.grue.kommune.no/helse-omsorg/kontaktinformasjon-for-ahus/kongsvinger-interkommunale-legevakt"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Kongsvinger interkommunale legevakt",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.grue.kommune.no/helse-omsorg/kontaktinformasjon-for-ahus/kongsvinger-interkommunale-legevakt",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Kongsvinger interkommunale legevakt"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:34:04Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.grue.kommune.no/helse-omsorg/kontaktinformasjon-for-ahus/kongsvinger-interkommunale-legevakt",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.grue.kommune.no/helse-omsorg/kontaktinformasjon-for-ahus/kongsvinger-interkommunale-legevakt",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Kongsvinger interkommunale legevakt"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:34:04Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [
+					"nodtjenester"
+				],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "url:grue.kommune.no/helse-omsorg/krisesenter-vold-overgrep",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.grue.kommune.no/helse-omsorg/krisesenter-vold-overgrep/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Glåmdal interkommunale krisesenter",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.grue.kommune.no/helse-omsorg/krisesenter-vold-overgrep/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Glåmdal interkommunale krisesenter"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:34:09Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "review",
+					"value": "917 62 107",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.grue.kommune.no/helse-omsorg/krisesenter-vold-overgrep/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"917 62 107"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:34:09Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "a mobile on the unit page needs its role label"
+						}
+					],
+					"reason": "safety: a mobile on the unit page needs its role label"
+				},
+				"email": {
+					"status": "accepted",
+					"value": "post@giks.no",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.grue.kommune.no/helse-omsorg/krisesenter-vold-overgrep/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"E-post: post@giks.no"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:34:09Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.grue.kommune.no/helse-omsorg/krisesenter-vold-overgrep/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.grue.kommune.no/helse-omsorg/krisesenter-vold-overgrep/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] interkommunale krisesenter"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:34:09Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"lowThreshold": {
+					"status": "review",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://www.grue.kommune.no/helse-omsorg/krisesenter-vold-overgrep/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] som opplever vold i nære relasjoner, kan få gratis hjelp på krisesenteret.",
+							"[navn] trenger ikke henvisning for å kontakte oss.",
+							"[navn] er gratis å bo på krisesenteret."
+						]
+					},
+					"fetchedAt": "2026-11-18T13:34:09Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "the referral quotes disagree or the negation is unclear"
+						}
+					],
+					"reason": "safety: the referral quotes disagree or the negation is unclear"
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [
+					"vold-og-overgrep",
+					"nodtjenester"
+				],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "url:grue.kommune.no/helse-omsorg/legevakt-fastleger",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.grue.kommune.no/helse-omsorg/legevakt-fastleger/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Lege og legevakt",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.grue.kommune.no/helse-omsorg/legevakt-fastleger/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Lege og legevakt"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:34:15Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "review",
+					"value": "477 86 572",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.grue.kommune.no/helse-omsorg/legevakt-fastleger/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"477 86 572"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:34:15Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "a mobile on the unit page needs its role label"
+						}
+					],
+					"reason": "safety: a mobile on the unit page needs its role label"
+				},
+				"email": {
+					"status": "dropped",
+					"sourceUrl": "https://www.grue.kommune.no/helse-omsorg/legevakt-fastleger/",
+					"fetchedAt": "2026-11-18T13:34:15Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "drop",
+							"reason": "the email may be a person's own"
+						}
+					],
+					"reason": "safety: the email may be a person's own"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.grue.kommune.no/helse-omsorg/legevakt-fastleger/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.grue.kommune.no/helse-omsorg/legevakt-fastleger/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] og legevakt"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:34:15Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [
+					"nodtjenester"
+				],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "url:grue.kommune.no/helse-omsorg/legevakt-fastleger/pressemelding-fra-grue-kommune",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.grue.kommune.no/helse-omsorg/legevakt-fastleger/pressemelding-fra-grue-kommune/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Pressemelding fra Grue kommune",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.grue.kommune.no/helse-omsorg/legevakt-fastleger/pressemelding-fra-grue-kommune/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Pressemelding fra Grue kommune"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:34:35Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "accepted",
+					"value": "62 94 20 00",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.grue.kommune.no/helse-omsorg/legevakt-fastleger/pressemelding-fra-grue-kommune/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Telefon: 62 94 20 00"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:34:35Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phoneHours": {
+					"status": "accepted",
+					"value": "Telefontid kl. 09:00–14:00",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.grue.kommune.no/helse-omsorg/legevakt-fastleger/pressemelding-fra-grue-kommune/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Telefontid kl. 09.00-14.00"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:34:35Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"email": {
+					"status": "accepted",
+					"value": "post@grue.kommune.no",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.grue.kommune.no/helse-omsorg/legevakt-fastleger/pressemelding-fra-grue-kommune/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"E-post: post@grue.kommune.no"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:34:35Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.grue.kommune.no/helse-omsorg/legevakt-fastleger/pressemelding-fra-grue-kommune/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.grue.kommune.no/helse-omsorg/legevakt-fastleger/pressemelding-fra-grue-kommune/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Pressemelding fra Grue kommune"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:34:35Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "url:grue.kommune.no/helse-omsorg/legevakt-fastleger/vaksine-reisevaksine",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.grue.kommune.no/helse-omsorg/legevakt-fastleger/vaksine-reisevaksine/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Vaksine og reisevaksine",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.grue.kommune.no/helse-omsorg/legevakt-fastleger/vaksine-reisevaksine/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Vaksine og reisevaksine"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:34:40Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "accepted",
+					"value": "62 95 67 70",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.grue.kommune.no/helse-omsorg/legevakt-fastleger/vaksine-reisevaksine/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"telefon: 62 95 67 70"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:34:40Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.grue.kommune.no/helse-omsorg/legevakt-fastleger/vaksine-reisevaksine/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.grue.kommune.no/helse-omsorg/legevakt-fastleger/vaksine-reisevaksine/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Vaksine og reisevaksine"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:34:40Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"lowThreshold": {
+					"status": "review",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://www.grue.kommune.no/helse-omsorg/legevakt-fastleger/vaksine-reisevaksine/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] pneumokokkvaksine til kommunene",
+							"[navn] er [navn].",
+							"[navn] øvrig betaler du en egenandel."
+						]
+					},
+					"fetchedAt": "2026-11-18T13:34:40Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "free and paid quotes together need my eye"
+						}
+					],
+					"reason": "safety: free and paid quotes together need my eye"
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "url:grue.kommune.no/helse-omsorg/miljorettet-helsevern/grue-kommune-koordinerer-hjelp-fra-frivillige",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.grue.kommune.no/helse-omsorg/miljorettet-helsevern/grue-kommune-koordinerer-hjelp-fra-frivillige/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Grue kommune koordinerer hjelp fra frivillige",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.grue.kommune.no/helse-omsorg/miljorettet-helsevern/grue-kommune-koordinerer-hjelp-fra-frivillige/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Grue kommune koordinerer hjelp fra frivillige"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:34:45Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "accepted",
+					"value": "62 94 20 00",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.grue.kommune.no/helse-omsorg/miljorettet-helsevern/grue-kommune-koordinerer-hjelp-fra-frivillige/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Telefon: 62 94 20 00"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:34:45Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phoneHours": {
+					"status": "accepted",
+					"value": "Telefontid kl. 09:00–14:00",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.grue.kommune.no/helse-omsorg/miljorettet-helsevern/grue-kommune-koordinerer-hjelp-fra-frivillige/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Telefontid kl. 09.00-14.00"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:34:45Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"email": {
+					"status": "accepted",
+					"value": "post@grue.kommune.no",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.grue.kommune.no/helse-omsorg/miljorettet-helsevern/grue-kommune-koordinerer-hjelp-fra-frivillige/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"E-post: post@grue.kommune.no"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:34:45Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.grue.kommune.no/helse-omsorg/miljorettet-helsevern/grue-kommune-koordinerer-hjelp-fra-frivillige/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.grue.kommune.no/helse-omsorg/miljorettet-helsevern/grue-kommune-koordinerer-hjelp-fra-frivillige/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Grue kommune koordinerer hjelp fra frivillige"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:34:45Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"lowThreshold": {
+					"status": "accepted",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://www.grue.kommune.no/helse-omsorg/miljorettet-helsevern/grue-kommune-koordinerer-hjelp-fra-frivillige/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] 1 på [navn] henviser til følgende skjema hvis du trenger [navn] for å hente ut medisiner: [navn] til å hente ut reseptbelagte medisiner http://www.apotek.no/[navn]/[navn]_2013/%C3%85pne%20sider/[navn]%20apotek/[navn]/A4_[navn].pdf"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:34:45Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true,
+							"reason": "needs a vedtak or a referral"
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "url:grue.kommune.no/helse-omsorg/nav-sosiale-tjenester/bostotte",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.grue.kommune.no/helse-omsorg/nav-sosiale-tjenester/bostotte/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Bostøtte",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.grue.kommune.no/helse-omsorg/nav-sosiale-tjenester/bostotte/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Bostøtte"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:34:55Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "accepted",
+					"value": "62 94 20 00",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.grue.kommune.no/helse-omsorg/nav-sosiale-tjenester/bostotte/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Telefon: 62 94 20 00"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:34:55Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phoneHours": {
+					"status": "accepted",
+					"value": "Telefontid kl. 09:00–14:00",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.grue.kommune.no/helse-omsorg/nav-sosiale-tjenester/bostotte/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Telefontid kl. 09.00-14.00"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:34:55Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"email": {
+					"status": "accepted",
+					"value": "post@grue.kommune.no",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.grue.kommune.no/helse-omsorg/nav-sosiale-tjenester/bostotte/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"E-post: post@grue.kommune.no"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:34:55Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.grue.kommune.no/helse-omsorg/nav-sosiale-tjenester/bostotte/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.grue.kommune.no/helse-omsorg/nav-sosiale-tjenester/bostotte/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Bostøtte"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:34:55Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"lowThreshold": {
+					"status": "accepted",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://www.grue.kommune.no/helse-omsorg/nav-sosiale-tjenester/bostotte/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] på vedtak https://www.grue.kommune.no/helse-omsorg/nav-sosiale-tjenester/bostotte/#newtext-h2-4-91416",
+							"[navn] fatter vedtak, men det er kommunen som behandler søknaden og har all kontakt med deg som søker.",
+							"[navn] alltid at det er brukt riktige opplysninger i vedtaket du får.",
+							"[navn] på vedtak",
+							"[navn] du mener noe er feil i vedtaket, kan du [navn] innen 3 uker etter du mottok vedtaket.",
+							"[navn] kan du [navn] på vedtak om bostøtte https://[navn].no/person/bostotte/slik-klager-du-pa-bostotte/"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:34:55Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true,
+							"reason": "needs a vedtak or a referral"
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "url:grue.kommune.no/helse-omsorg/nav-sosiale-tjenester/flyktning-integrering",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.grue.kommune.no/helse-omsorg/nav-sosiale-tjenester/flyktning-integrering/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Flyktninger og integrering",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.grue.kommune.no/helse-omsorg/nav-sosiale-tjenester/flyktning-integrering/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Flyktninger og integrering"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:35:01Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "accepted",
+					"value": "55 55 33 33",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.grue.kommune.no/helse-omsorg/nav-sosiale-tjenester/flyktning-integrering/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Telefon: 55 55 33 33 (08:00-15:30)"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:35:01Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phoneHours": {
+					"status": "accepted",
+					"value": "kl. 08:00–15:30",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.grue.kommune.no/helse-omsorg/nav-sosiale-tjenester/flyktning-integrering/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Telefon: 55 55 33 33 (08:00-15:30)"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:35:01Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.grue.kommune.no/helse-omsorg/nav-sosiale-tjenester/flyktning-integrering/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.grue.kommune.no/helse-omsorg/nav-sosiale-tjenester/flyktning-integrering/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] og integrering"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:35:01Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"lowThreshold": {
+					"status": "review",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://www.grue.kommune.no/helse-omsorg/nav-sosiale-tjenester/flyktning-integrering/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Åpent for drop-in samtaler:",
+							"[navn] postkasse er gratis."
+						]
+					},
+					"fetchedAt": "2026-11-18T13:35:01Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "the referral quotes disagree or the negation is unclear"
+						}
+					],
+					"reason": "safety: the referral quotes disagree or the negation is unclear"
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "url:grue.kommune.no/helse-omsorg/nav-sosiale-tjenester/kommunal-bolig",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.grue.kommune.no/helse-omsorg/nav-sosiale-tjenester/kommunal-bolig/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Kommunal bolig",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.grue.kommune.no/helse-omsorg/nav-sosiale-tjenester/kommunal-bolig/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Kommunal bolig"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:35:06Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "review",
+					"value": "94 00 34 04",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.grue.kommune.no/helse-omsorg/nav-sosiale-tjenester/kommunal-bolig/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"94 00 34 04"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:35:06Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "a mobile on the unit page needs its role label"
+						}
+					],
+					"reason": "safety: a mobile on the unit page needs its role label"
+				},
+				"email": {
+					"status": "accepted",
+					"value": "post@grue.kommune.no",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.grue.kommune.no/helse-omsorg/nav-sosiale-tjenester/kommunal-bolig/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] til e-post: post@grue.kommune.no"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:35:06Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.grue.kommune.no/helse-omsorg/nav-sosiale-tjenester/kommunal-bolig/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.grue.kommune.no/helse-omsorg/nav-sosiale-tjenester/kommunal-bolig/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Kommunal bolig"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:35:06Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "url:grue.kommune.no/helse-omsorg/nav-sosiale-tjenester/kvalifiseringsprogram",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.grue.kommune.no/helse-omsorg/nav-sosiale-tjenester/kvalifiseringsprogram/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Kvalifiseringsprogrammet",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.grue.kommune.no/helse-omsorg/nav-sosiale-tjenester/kvalifiseringsprogram/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Kvalifiseringsprogrammet"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:35:11Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "accepted",
+					"value": "55 55 33 33",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.grue.kommune.no/helse-omsorg/nav-sosiale-tjenester/kvalifiseringsprogram/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Telefon: 55 55 33 33 (08:00-15:30)"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:35:11Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phoneHours": {
+					"status": "accepted",
+					"value": "kl. 08:00–15:30",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.grue.kommune.no/helse-omsorg/nav-sosiale-tjenester/kvalifiseringsprogram/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Telefon: 55 55 33 33 (08:00-15:30)"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:35:11Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.grue.kommune.no/helse-omsorg/nav-sosiale-tjenester/kvalifiseringsprogram/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.grue.kommune.no/helse-omsorg/nav-sosiale-tjenester/kvalifiseringsprogram/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn]"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:35:11Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"lowThreshold": {
+					"status": "review",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://www.grue.kommune.no/helse-omsorg/nav-sosiale-tjenester/kvalifiseringsprogram/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Åpent for drop-in samtaler:",
+							"[navn] postkasse er gratis."
+						]
+					},
+					"fetchedAt": "2026-11-18T13:35:11Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "the referral quotes disagree or the negation is unclear"
+						}
+					],
+					"reason": "safety: the referral quotes disagree or the negation is unclear"
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "url:grue.kommune.no/helse-omsorg/nav-sosiale-tjenester/opplysning-rad-veiledning",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.grue.kommune.no/helse-omsorg/nav-sosiale-tjenester/opplysning-rad-veiledning/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Opplysning, råd og veiledning",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.grue.kommune.no/helse-omsorg/nav-sosiale-tjenester/opplysning-rad-veiledning/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Opplysning, råd og veiledning"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:35:21Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "accepted",
+					"value": "55 55 33 33",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.grue.kommune.no/helse-omsorg/nav-sosiale-tjenester/opplysning-rad-veiledning/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Telefon: 55 55 33 33 (08:00-15:30)"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:35:21Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phoneHours": {
+					"status": "accepted",
+					"value": "kl. 08:00–15:30",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.grue.kommune.no/helse-omsorg/nav-sosiale-tjenester/opplysning-rad-veiledning/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Telefon: 55 55 33 33 (08:00-15:30)"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:35:21Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.grue.kommune.no/helse-omsorg/nav-sosiale-tjenester/opplysning-rad-veiledning/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.grue.kommune.no/helse-omsorg/nav-sosiale-tjenester/opplysning-rad-veiledning/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Opplysning, råd og veiledning"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:35:21Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"lowThreshold": {
+					"status": "review",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://www.grue.kommune.no/helse-omsorg/nav-sosiale-tjenester/opplysning-rad-veiledning/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Åpent for drop-in samtaler:",
+							"[navn] skal vurderes individuelt og begrunnes i eget vedtak.",
+							"[navn] postkasse er gratis."
+						]
+					},
+					"fetchedAt": "2026-11-18T13:35:21Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "the referral quotes disagree or the negation is unclear"
+						}
+					],
+					"reason": "safety: the referral quotes disagree or the negation is unclear"
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "url:grue.kommune.no/helse-omsorg/nav-sosiale-tjenester/sosialhjelp",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.grue.kommune.no/helse-omsorg/nav-sosiale-tjenester/sosialhjelp/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Søk sosialhjelp på nett",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.grue.kommune.no/helse-omsorg/nav-sosiale-tjenester/sosialhjelp/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Søk sosialhjelp på nett"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:35:26Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "accepted",
+					"value": "55 55 33 33",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.grue.kommune.no/helse-omsorg/nav-sosiale-tjenester/sosialhjelp/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Telefon: 55 55 33 33 (08:00-15:30)"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:35:26Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phoneHours": {
+					"status": "accepted",
+					"value": "kl. 08:00–15:30",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.grue.kommune.no/helse-omsorg/nav-sosiale-tjenester/sosialhjelp/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Telefon: 55 55 33 33 (08:00-15:30)"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:35:26Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.grue.kommune.no/helse-omsorg/nav-sosiale-tjenester/sosialhjelp/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.grue.kommune.no/helse-omsorg/nav-sosiale-tjenester/sosialhjelp/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] sosialhjelp på nett"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:35:26Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"lowThreshold": {
+					"status": "review",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://www.grue.kommune.no/helse-omsorg/nav-sosiale-tjenester/sosialhjelp/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Åpent for drop-in samtaler:",
+							"[navn] kan klage på vedtaket, hvis [navn] er misfornøyd.",
+							"[navn] postkasse er gratis."
+						]
+					},
+					"fetchedAt": "2026-11-18T13:35:26Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "the referral quotes disagree or the negation is unclear"
+						}
+					],
+					"reason": "safety: the referral quotes disagree or the negation is unclear"
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "url:grue.kommune.no/helse-omsorg/nav-sosiale-tjenester/ungdom-aktivitet",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.grue.kommune.no/helse-omsorg/nav-sosiale-tjenester/ungdom-aktivitet/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Ungdom og aktivitet",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.grue.kommune.no/helse-omsorg/nav-sosiale-tjenester/ungdom-aktivitet/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Ungdom og aktivitet"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:35:42Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "accepted",
+					"value": "55 55 33 33",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.grue.kommune.no/helse-omsorg/nav-sosiale-tjenester/ungdom-aktivitet/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Telefon: 55 55 33 33 (08:00-15:30)"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:35:42Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phoneHours": {
+					"status": "accepted",
+					"value": "kl. 08:00–15:30",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.grue.kommune.no/helse-omsorg/nav-sosiale-tjenester/ungdom-aktivitet/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Telefon: 55 55 33 33 (08:00-15:30)"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:35:42Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.grue.kommune.no/helse-omsorg/nav-sosiale-tjenester/ungdom-aktivitet/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.grue.kommune.no/helse-omsorg/nav-sosiale-tjenester/ungdom-aktivitet/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Ungdom og aktivitet"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:35:42Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"lowThreshold": {
+					"status": "review",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://www.grue.kommune.no/helse-omsorg/nav-sosiale-tjenester/ungdom-aktivitet/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Åpent for drop-in samtaler:",
+							"[navn] postkasse er gratis."
+						]
+					},
+					"fetchedAt": "2026-11-18T13:35:42Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "the referral quotes disagree or the negation is unclear"
+						}
+					],
+					"reason": "safety: the referral quotes disagree or the negation is unclear"
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "url:grue.kommune.no/helse-omsorg/psykisk-helse-rus/grue-kommune-ber-om-tilsyn-av-psykisk-helse-rus",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.grue.kommune.no/helse-omsorg/psykisk-helse-rus/grue-kommune-ber-om-tilsyn-av-psykisk-helse-rus/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Grue kommune ber om tilsyn av psykisk helse og rus",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.grue.kommune.no/helse-omsorg/psykisk-helse-rus/grue-kommune-ber-om-tilsyn-av-psykisk-helse-rus/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Grue kommune ber om tilsyn av psykisk helse og rus"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:35:52Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "accepted",
+					"value": "62 94 20 00",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.grue.kommune.no/helse-omsorg/psykisk-helse-rus/grue-kommune-ber-om-tilsyn-av-psykisk-helse-rus/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Telefon: 62 94 20 00"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:35:52Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phoneHours": {
+					"status": "accepted",
+					"value": "Telefontid kl. 09:00–14:00",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.grue.kommune.no/helse-omsorg/psykisk-helse-rus/grue-kommune-ber-om-tilsyn-av-psykisk-helse-rus/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Telefontid kl. 09.00-14.00"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:35:52Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"email": {
+					"status": "accepted",
+					"value": "post@grue.kommune.no",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.grue.kommune.no/helse-omsorg/psykisk-helse-rus/grue-kommune-ber-om-tilsyn-av-psykisk-helse-rus/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"E-post: post@grue.kommune.no"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:35:52Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.grue.kommune.no/helse-omsorg/psykisk-helse-rus/grue-kommune-ber-om-tilsyn-av-psykisk-helse-rus/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.grue.kommune.no/helse-omsorg/psykisk-helse-rus/grue-kommune-ber-om-tilsyn-av-psykisk-helse-rus/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Grue kommune ber om tilsyn av psykisk helse og rus"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:35:52Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"lowThreshold": {
+					"status": "accepted",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://www.grue.kommune.no/helse-omsorg/psykisk-helse-rus/grue-kommune-ber-om-tilsyn-av-psykisk-helse-rus/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] ansatte arbeider etter vedtak, og dette er førende for tjenestene og oppfølgingen av den enkelte bruker."
+						]
+					},
+					"fetchedAt": "2026-11-18T13:35:52Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true,
+							"reason": "needs a vedtak or a referral"
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "url:grue.kommune.no/helse-omsorg/psykisk-helse-rus/kurs-i-depresjonsmestring-kid",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.grue.kommune.no/helse-omsorg/psykisk-helse-rus/kurs-i-depresjonsmestring-kid/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Kurs i depresjonsmestring (KiD)",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.grue.kommune.no/helse-omsorg/psykisk-helse-rus/kurs-i-depresjonsmestring-kid/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Kurs i depresjonsmestring (KiD)"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:36:02Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "accepted",
+					"value": "62 94 20 00",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.grue.kommune.no/helse-omsorg/psykisk-helse-rus/kurs-i-depresjonsmestring-kid/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Telefon: 62 94 20 00"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:36:02Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"email": {
+					"status": "dropped",
+					"sourceUrl": "https://www.grue.kommune.no/helse-omsorg/psykisk-helse-rus/kurs-i-depresjonsmestring-kid/",
+					"fetchedAt": "2026-11-18T13:36:02Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": false,
+							"onFail": "review",
+							"reason": "1 other source(s) disagree"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "drop",
+							"reason": "the email may be a person's own"
+						}
+					],
+					"reason": "safety: the email may be a person's own"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.grue.kommune.no/helse-omsorg/psykisk-helse-rus/kurs-i-depresjonsmestring-kid/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.grue.kommune.no/helse-omsorg/psykisk-helse-rus/kurs-i-depresjonsmestring-kid/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Kurs i depresjonsmestring (KiD)"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:36:02Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"lowThreshold": {
+					"status": "accepted",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://www.grue.kommune.no/helse-omsorg/psykisk-helse-rus/kurs-i-depresjonsmestring-kid/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] kan melde seg på selv eller henvises til kurset fra sin fastlege/behandler eller gjennom annen kontakt med helsetjenesten.",
+							"[navn]: [navn] 550 dekker arbeidsbok og kaffe/te.",
+							"[navn]",
+							"[navn] kan henvises til [navn] av fastlege eller annet helsepersonell, eller ta kontakt selv.",
+							"[navn] henviste deltakere innkalles til en individuell vurderings-/forsamtale med kurslederne før oppstart, der det bl.a."
+						]
+					},
+					"fetchedAt": "2026-11-18T13:36:02Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true,
+							"reason": "needs a vedtak or a referral"
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "url:grue.kommune.no/helse-omsorg/psykisk-helse-rus/stottekontakt",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.grue.kommune.no/helse-omsorg/psykisk-helse-rus/stottekontakt/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Støttekontakt",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.grue.kommune.no/helse-omsorg/psykisk-helse-rus/stottekontakt/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Støttekontakt"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:36:07Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "accepted",
+					"value": "62 94 20 00",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.grue.kommune.no/helse-omsorg/psykisk-helse-rus/stottekontakt/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Telefon: 62 94 20 00"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:36:07Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"email": {
+					"status": "review",
+					"value": "post@grue.kommune.no",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.grue.kommune.no/helse-omsorg/psykisk-helse-rus/stottekontakt/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] e-post til servicetorget post@grue.kommune.no"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:36:07Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": false,
+							"onFail": "review",
+							"reason": "1 other source(s) disagree"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "agreement: 1 other source(s) disagree"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.grue.kommune.no/helse-omsorg/psykisk-helse-rus/stottekontakt/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.grue.kommune.no/helse-omsorg/psykisk-helse-rus/stottekontakt/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Støttekontakt"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:36:07Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"lowThreshold": {
+					"status": "accepted",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://www.grue.kommune.no/helse-omsorg/psykisk-helse-rus/stottekontakt/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] ytes i henhold til vedtak, og til de tider det er avtalt."
+						]
+					},
+					"fetchedAt": "2026-11-18T13:36:07Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true,
+							"reason": "needs a vedtak or a referral"
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "url:grue.kommune.no/kultur-informasjon/tur-friluftsliv/frivillige-lag-foreninger",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.grue.kommune.no/kultur-informasjon/tur-friluftsliv/frivillige-lag-foreninger/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Frivillige lag og foreninger",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.grue.kommune.no/kultur-informasjon/tur-friluftsliv/frivillige-lag-foreninger/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Frivillige lag og foreninger"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:36:33Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "accepted",
+					"value": "62 94 20 00",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.grue.kommune.no/kultur-informasjon/tur-friluftsliv/frivillige-lag-foreninger/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Telefon: 62 94 20 00"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:36:33Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phoneHours": {
+					"status": "accepted",
+					"value": "Telefontid kl. 09:00–14:00",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.grue.kommune.no/kultur-informasjon/tur-friluftsliv/frivillige-lag-foreninger/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Telefontid kl. 09.00-14.00"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:36:33Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"email": {
+					"status": "accepted",
+					"value": "post@grue.kommune.no",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.grue.kommune.no/kultur-informasjon/tur-friluftsliv/frivillige-lag-foreninger/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"post@grue.kommune.no"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:36:33Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.grue.kommune.no/kultur-informasjon/tur-friluftsliv/frivillige-lag-foreninger/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.grue.kommune.no/kultur-informasjon/tur-friluftsliv/frivillige-lag-foreninger/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Frivillige lag og foreninger"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:36:33Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "url:grue.kommune.no/oppvekst/helse-familie/barnevern",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.grue.kommune.no/oppvekst/helse-familie/barnevern/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Solør barnevernstjeneste",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.grue.kommune.no/oppvekst/helse-familie/barnevern/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Solør barnevernstjeneste"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:37:36Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "accepted",
+					"value": "62 95 66 00",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.grue.kommune.no/oppvekst/helse-familie/barnevern/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Telefon:",
+							"62 95 66 00"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:37:36Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"address": {
+					"status": "review",
+					"value": "Rådhusgata 1",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.grue.kommune.no/oppvekst/helse-familie/barnevern/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Rådhusgata 1",
+							"2270 [navn]"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:37:36Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": false,
+							"onFail": "review",
+							"reason": "Kartverket does not know the address"
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "validity: Kartverket does not know the address"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.grue.kommune.no/oppvekst/helse-familie/barnevern/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.grue.kommune.no/oppvekst/helse-familie/barnevern/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] barnevernstjeneste"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:37:36Z",
+					"verifiedAt": "2026-12-01T13:20:58Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [
+					"familie-og-barn"
+				],
+				"providerType": "offentlig"
 			}
 		}
 	]
