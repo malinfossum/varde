@@ -7,9 +7,10 @@ import { ManagerNotice } from "./ManagerNotice.tsx"
 import { PageHead } from "./PageHead.tsx"
 import { VardeBotSection } from "./VardeBotSection.tsx"
 
-// The day the about.* text last changed, as ISO. Bump it in the same commit as any edit to
-// those strings, in both languages. tests/about.test.tsx pins a hash of the text and fails
-// until the date and the hash are updated together.
+// The day the About text last changed, as ISO. Bump it in the same commit as any edit to the
+// about.* strings (in both languages), to a credit's line or link in data/credits.json, or to
+// REPORT_ADDRESS. tests/about.test.tsx pins a hash of all three and fails until the date and the
+// hash are updated together.
 export const ABOUT_UPDATED = "2026-12-01"
 
 // 2026-11-04 → 04.11.2026, the date style the rest of Varde's UI uses.

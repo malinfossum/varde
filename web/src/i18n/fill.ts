@@ -2,7 +2,9 @@ import { createElement, Fragment, type ReactNode } from "react"
 
 // Fills {key} placeholders in a translated string. Shared by the kommune pages.
 export function fill(template: string, values: Record<string, string | number>): string {
-	return template.replace(/\{(\w+)\}/g, (_, key) => String(values[key] ?? ""))
+	return template.replace(/\{(\w+)\}/g, (_, key) =>
+		Object.hasOwn(values, key) ? String(values[key] ?? "") : ""
+	)
 }
 
 // Fills {key} placeholders with nodes, so a link or the report address can sit inside a

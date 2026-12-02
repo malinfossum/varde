@@ -32,7 +32,7 @@ export function CreditsSection({ credits }: { credits: readonly Credit[] }) {
 			>
 				{credits.map((credit) => (
 					<li
-						key={credit.line}
+						key={`${credit.line} ${credit.link}`}
 						className="grid justify-items-start gap-1 border-b border-border py-3"
 					>
 						<p>{credit.line}</p>

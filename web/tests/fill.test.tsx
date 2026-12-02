@@ -1,6 +1,10 @@
 import { render, screen } from "@testing-library/react"
 import { expect, test } from "vitest"
-import { fillNodes } from "../src/i18n/fill.ts"
+import { fill, fillNodes } from "../src/i18n/fill.ts"
+
+test("fill leaves a placeholder named like an inherited key empty", () => {
+	expect(fill("{count} tilbud{constructor}", { count: 3 })).toBe("3 tilbud")
+})
 
 test("fillNodes puts each node where its placeholder was", () => {
 	render(<p>{fillNodes("Skriv til {address} i dag.", { address: <strong>a@b.no</strong> })}</p>)

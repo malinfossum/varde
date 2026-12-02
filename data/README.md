@@ -21,7 +21,9 @@ an included curated unit comes from a source that owes a line and has none: the 
 registers (Kartverket and KLASS through their address ids and kommune numbers), a catalog whose
 owner said yes, NKLM for every kommune verify checked against its file (today that is every
 kommune), and Nav. The Om Varde section renders this file at build time, so a line here shows
-on the site after the next deploy, and a line goes in only when it is ready to show.
+on the site after the next deploy, and a line goes in only when it is ready to show. A new or
+changed line also means moving `ABOUT_UPDATED` (`web/src/components/AboutPage.tsx`) and
+`ABOUT_TEXT_PIN` (`web/tests/about.test.tsx`): the web tests fail until both match.
 
 ## Sources and licenses
 
@@ -48,7 +50,8 @@ number that a kommune or a service publishes as a unit's contact, when it belong
 It is stored with the person's role ("avdelingsleder"), never with their name. Names on the
 source pages are redacted from every stored quote before a file is written, and I read a list of
 the capitalized words left before each commit. A rule can still miss a name; if you find one,
-write to me and I remove it. Om Varde gives the same notice in nb and en, under «Personvern».
+write to me and I remove it. Om Varde gives this notice in nb and en, under «Personvern», with
+the «Meld feil» address as the contact; this file keeps my dev address for the repository.
 
 - **Who is responsible:** Malin Fossum, a private person who runs Varde as a free,
   non-commercial directory. Contact: malinfossum.dev@proton.me.
@@ -91,22 +94,26 @@ write to me and I remove it. Om Varde gives the same notice in nb and en, under 
    keep it out (a curated `reject` answer stores `value` in `data/curated/`, which is public).
    Until the pipeline has a value-free suppression (go-live check 8), the fallback is
    `include: false` for that unit.
-2. Delete older Cloudflare Pages deployments that hold it (`wrangler pages deployment delete`):
+2. Take it out of `docs/pilot/pilot-report.md` and any other committed doc that quotes lock
+   text. Search for it in my own terminal, never in an AI session.
+3. Delete older Cloudflare Pages deployments that hold it (`wrangler pages deployment delete`):
    each stays reachable at its own `*.varde.pages.dev` URL.
-3. Rewrite the Git history to drop the value.
-4. Ask GitHub Support to purge cached views and pull request refs.
-5. Edit any PR body that quotes it.
+4. Rewrite the Git history to drop the value.
+5. Ask GitHub Support to purge cached views and pull request refs.
+6. Edit any PR body that quotes it.
 
 ### Working rules
 
 - No lock value, quote or role number is shown in an AI session: scripts that print lock text
   run in my own terminal only, and the seven ClaudeBot-blocking kommuner are checked by
   fingerprint.
-- Emails to the report address about privacy (requests, objections, removals) and VardeBot
-  opt-outs are deleted when the matter is closed, like error reports.
+- Emails about privacy (requests, objections, removals), to the report address or to my dev
+  address, and VardeBot opt-outs are deleted when the matter is closed, like error reports.
 
 ### VardeBot opt-outs by email
 
 I honor an email opt-out when it comes from an address on the site's own domain, or when an
 address on that site confirms it by reply. Otherwise I point the sender to the robots.txt lines
-on Om Varde («VardeBot»).
+on Om Varde («VardeBot»). An opt-out I honor goes into `OPTED_OUT_HOSTS`
+(`pipeline/src/net/optOut.ts`) with the date of the email, never the sender's address, and
+the crawler treats that site as `Disallow: /` from the next run.
