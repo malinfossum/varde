@@ -28,9 +28,7 @@ I record here that the permission covers it too. Credit line for "Kilder og lise
 
 Kirkens Bymisjon's permission holds while Varde keeps both conditions. Every value keeps its
 source link, and the request promised a credit under "Kilder og lisenser" on Om Varde before any
-of their data shows. That section does not exist yet: it ships with the UI follow-up, before the
-first pipeline row goes live (national data design, "Delivery"). Until it does, the publish gate
-holds their values back: `data:check --publish` fails while a lock holds an accepted value from
-kirkensbymisjon.no (or its www twin), or an included curated unit lists one of their pages, and
-`data/credits.json` has no line for that host. No line goes into that file before the Om Varde
-section renders it, since the condition is that the credit shows before their data does.
+of their data shows. That section shipped on Om Varde in #PR_NUMBER, with their line in `data/credits.json`. The
+publish gate still holds their values back if that line is ever removed: `data:check --publish`
+fails while a lock holds an accepted value from kirkensbymisjon.no (or its www twin), or an
+included curated unit lists one of their pages, and `data/credits.json` has no line for that host.
