@@ -470,6 +470,29 @@ Then spec B, then Innlandet goes live, then the rollout. The UI follow-up, with 
 notice and "Kilder og lisenser", ships before the first pipeline row goes live, because the
 Art. 14 notice and the NLOD credit lines must be there from the first published value.
 
+### Go-live checks (from the Om Varde sources spec, 01.12.2026)
+
+Om Varde's text is true today and must stay true when the first pipeline row publishes, or
+change in the PR that would break it. Detail: `docs/superpowers/specs/2026-12-01-varde-om-varde-sources-design.md`, "Go-live checks".
+
+1. «Hvor opplysningene kommer fra» says every entry is checked every six months; this design
+   re-verifies ordinary fields after 12 months. One of them changes first.
+2. The notice says Varde shows the role beside a manager's number: the UI must show it, and
+   review never accepts a rank-2 number without a role label.
+3. The VardeBot section says no page text goes to an AI service: the AI fallback (decision 9),
+   or any review tooling that shows lock text in an AI session, changes that text in its own PR.
+4. NKLM's line is dated 01.01.2026: a new edition needs its permission recorded and a new line.
+5. Kirkens Bymisjon's conditions hold only while every value keeps its source link and Varde
+   keeps to their tilbud.
+6. The notice promises removal at most a month after a number leaves its page: the monthly
+   quote check (PR 5) runs before the first row publishes, or the copy changes.
+7. The «Lagring» row names Cloudflare and GitHub under the Data Privacy Framework: both stay on
+   the DPF list, their data processing terms still apply, and the adequacy decision stands, or
+   the row changes.
+8. The notice promises a removed number stays out of every later run: a value-free suppression
+   (one that never writes the number into a committed file) ships before the first row
+   publishes, or the Removal and Object copy changes.
+
 ## PR 2: discover and fetch
 
 Decided in the brainstorm on 02.11.2026 and 03.11.2026. Where this section and an earlier one
