@@ -79,13 +79,16 @@ updates:
       - dependency-name: "Microsoft.OpenApi"
         update-types: ["version-update:semver-major"]
       # .NET majors come with the next runtime, and I move to it on purpose, not
-      # one package at a time. dotnet-ef is the EF Core tool in the tool manifest,
-      # so it moves with EF Core. Remove these when I move to the next .NET.
+      # one package at a time. dotnet-ef is the EF Core tool in the tool manifest
+      # and the Npgsql provider needs the EF Core major of the same number, so both
+      # move with EF Core. Remove these when I move to the next .NET.
       - dependency-name: "Microsoft.*"
         update-types: ["version-update:semver-major"]
       - dependency-name: "System.*"
         update-types: ["version-update:semver-major"]
       - dependency-name: "dotnet-ef"
+        update-types: ["version-update:semver-major"]
+      - dependency-name: "Npgsql.EntityFrameworkCore.PostgreSQL"
         update-types: ["version-update:semver-major"]
 
   - package-ecosystem: dotnet-sdk # global.json
