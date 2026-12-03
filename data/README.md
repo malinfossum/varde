@@ -114,7 +114,9 @@ the «Meld feil» address as the contact; this file keeps my dev address for the
 
 I honor an email opt-out when it comes from an address on the site's own domain, or when an
 address on that site confirms it by reply. Otherwise I point the sender to the robots.txt lines
-on Om Varde («VardeBot»). The pipeline gets a list for these in its own PR (#173): the crawler
-will treat a listed site as `Disallow: /` and the page cache drops its pages. The list records
-the date of the email, never the sender's address. Until it lands, I run no crawl after
-accepting an opt-out.
+on Om Varde («VardeBot»). An opt-out I honor goes into `OPTED_OUT_HOSTS`
+(`pipeline/src/net/optOut.ts`) with the date of the email, never the sender's address. From the
+next run the crawler treats that site as `Disallow: /` and never reads its robots.txt or follows
+a redirect onto it. The next discover or fetch purges every cached page from the site, so no
+later stage can read one. A kommune whose every page sits on such a site gets the failure kind
+`optedOut`, not `robots`.

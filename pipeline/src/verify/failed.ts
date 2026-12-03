@@ -66,11 +66,24 @@ export function failedKind(k: KommuneDiscovery, report: CrawlReport | undefined)
 		own[0] ??
 		pageLines[0]
 	if (line?.stopped !== undefined) return hostStopped(line.host, line.stopped)
-	const refused = new Set(
-		(report?.notFetched ?? []).filter((n) => n.reason === "robots").map((n) => n.url)
+	const reasons = new Map(
+		(report?.notFetched ?? []).map((n): [string, string] => [n.url, n.reason])
 	)
-	if (k.pages.length > 0 && k.pages.every((p) => refused.has(p.url))) {
+	const refusedBy = (reason: string) => k.pages.every((p) => reasons.get(p.url) === reason)
+	const refusedByEither = k.pages.every((p) => {
+		const reason = reasons.get(p.url)
+		return reason === "robots" || reason === "optedOut"
+	})
+	// An email opt-out gets its own kind, so a lock never blames robots.txt for a site whose
+	// robots.txt lets VardeBot in.
+	if (k.pages.length > 0 && refusedBy("optedOut")) {
+		return { kind: "optedOut", reason: "every page on a site that opted out by email" }
+	}
+	if (k.pages.length > 0 && refusedBy("robots")) {
 		return { kind: "robots", reason: "every page refused by robots.txt" }
+	}
+	if (k.pages.length > 0 && refusedByEither) {
+		return { kind: "robots", reason: "every page refused by robots.txt or an email opt-out" }
 	}
 	return { kind: "noPages", reason: "no pages fetched" }
 }

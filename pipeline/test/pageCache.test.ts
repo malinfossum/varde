@@ -82,6 +82,33 @@ describe("PageCache", () => {
 		expect(cache.read(old)).toBeUndefined()
 	})
 
+	it("purges every page on or redirected onto a site that opted out by email, and nothing else", () => {
+		const dir = tmp()
+		const cache = new PageCache(dir)
+		const own = cache.put(page("https://post.xn--b-5ga.kommune.no/a/"))
+		const redirected = cache.put({
+			...page("https://www.annen.kommune.no/flyttet/"),
+			finalUrl: "https://www.bø.kommune.no/ny/",
+		})
+		const kept = cache.put(page(A))
+		expect(cache.purge(NOW, { optedOut: ["xn--b-5ga.kommune.no"] })).toBe(2)
+		expect(cache.entries()).toEqual([kept])
+		for (const gone of [own, redirected]) expect(cache.read(gone)).toBeUndefined()
+		// Saved, the purge holds when the cache loads again.
+		cache.save()
+		expect(new PageCache(dir).entries()).toEqual([kept])
+	})
+
+	it("purges a page robots.txt now refuses, by its URL or its final URL", () => {
+		const dir = tmp()
+		const cache = new PageCache(dir)
+		cache.put(page(A))
+		cache.put({ ...page("https://www.eksempel.kommune.no/gammel/"), finalUrl: B })
+		const kept = cache.put(page("https://www.eksempel.kommune.no/c/"))
+		expect(cache.purge(NOW, { optedOut: [], refused: new Set([A, B]) })).toBe(2)
+		expect(cache.entries()).toEqual([kept])
+	})
+
 	it("refuses a page that no longer matches its manifest entry", () => {
 		const dir = tmp()
 		const cache = new PageCache(dir)

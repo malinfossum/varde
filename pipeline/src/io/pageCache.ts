@@ -12,6 +12,7 @@ import { fileURLToPath } from "node:url"
 import { z } from "zod"
 import { ADAPTER_NAMES, type AdapterName } from "../adapters/types.ts"
 import type { Fetched } from "../net/crawler.ts"
+import { isOptedOutUrl, OPTED_OUT_HOSTS } from "../net/optOut.ts"
 import { HttpsUrl, UtcTimestamp } from "../schema/common.ts"
 import { writeFileAtomic, writeJsonAtomic } from "./files.ts"
 
@@ -177,16 +178,31 @@ export class PageCache {
 		this.#journalEndsClean = true
 	}
 
-	// Drops entries fetched more than 90 days ago, and deletes every page file no entry keeps
-	// (old pages, and leftovers from a run that stopped halfway). Every command purges before it
-	// puts, and save() writes what is left. The journal file stays: it is no page file, and a line
-	// for a purged page loads again only to be purged again, its file already gone.
-	purge(nowMs: number): number {
+	// Drops entries fetched more than 90 days ago, entries whose URL or final URL sits on a site
+	// that opted out by email (OPTED_OUT_HOSTS), and entries whose URL or final URL robots.txt now
+	// refuses (refused, from the crawl report). Then it deletes every page file no entry keeps
+	// (those pages, and leftovers from a run that stopped halfway). This is the one place a page
+	// leaves the cache before its 90 days: extract, verify and suspect-sites read only what is
+	// left. Every command that crawls purges, and save() writes what is left. The journal file
+	// stays: it is no page file, and a line for a purged page loads again only to be purged
+	// again, its file already gone.
+	purge(
+		nowMs: number,
+		options: { optedOut?: readonly string[]; refused?: ReadonlySet<string> } = {}
+	): number {
 		if (this.#dryRun || !existsSync(this.dir)) return 0
 		const cutoff = nowMs - MAX_AGE_DAYS * DAY_MS
+		const optedOut = options.optedOut ?? OPTED_OUT_HOSTS
+		const refused = options.refused ?? new Set<string>()
+		const drop = (e: ManifestEntry) =>
+			Date.parse(e.fetchedAt) < cutoff ||
+			isOptedOutUrl(e.url, optedOut) ||
+			isOptedOutUrl(e.finalUrl, optedOut) ||
+			refused.has(e.url) ||
+			refused.has(e.finalUrl)
 		const keep = new Set<string>()
 		for (const [url, e] of this.#entries) {
-			if (Date.parse(e.fetchedAt) < cutoff) this.#entries.delete(url)
+			if (drop(e)) this.#entries.delete(url)
 			else keep.add(e.file)
 		}
 		let removed = 0

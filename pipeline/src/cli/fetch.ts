@@ -146,6 +146,13 @@ async function main(selection: readonly string[]): Promise<number> {
 			for (const signal of signals) process.off(signal, onStop)
 			wrapUp()
 		})
+		// A page robots.txt refuses now leaves the cache now, not when its 90 days run out.
+		const refused = new Set(
+			merged()
+				.notFetched.filter((n) => n.reason === "robots")
+				.map((n) => n.url)
+		)
+		cache.purge(Date.now(), { refused })
 		cache.save()
 		if (!dryRun) markRunFinished(pagesDir, runId)
 		console.log(formatFetchSummary(summary, merged()))

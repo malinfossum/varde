@@ -177,6 +177,7 @@ const SKIP_TEXT: Readonly<Record<SkipReason, string>> = {
 	notHttps: "the address is not https",
 	notAllowListed: "its host is not on the allow list",
 	robots: "robots.txt refuses it",
+	optedOut: "the site opted out by email",
 	hostSkipped: "its host was stopped",
 	httpStatus: "the server answered with an error",
 	wrongType: "it is not an HTML page",

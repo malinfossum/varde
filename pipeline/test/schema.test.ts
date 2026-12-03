@@ -183,8 +183,8 @@ describe("LockFile", () => {
 		}
 	})
 
-	it("takes every failed kind: the crawler's stops, robots and noPages", () => {
-		expect(FAILED_KINDS).toEqual([...HOST_STOPS, "robots", "noPages"])
+	it("takes every failed kind: the crawler's stops, robots, optedOut and noPages", () => {
+		expect(FAILED_KINDS).toEqual([...HOST_STOPS, "robots", "optedOut", "noPages"])
 		for (const kind of FAILED_KINDS) {
 			const failed = { kind, reason: "host stopped" }
 			expect(LockFile.safeParse(lock([], { failed })).success, kind).toBe(true)

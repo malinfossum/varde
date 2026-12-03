@@ -109,6 +109,24 @@ describe("failedKind", () => {
 		expect(failedKind(kommune(), mixed).kind).toBe("noPages")
 	})
 
+	it("says optedOut, never robots, when every page sits on a site that opted out by email", () => {
+		const skipped = (url: string, reason: "robots" | "optedOut") => ({
+			ok: false as const,
+			url,
+			reason,
+		})
+		const optedOut = report({ notFetched: [skipped(A, "optedOut"), skipped(B, "optedOut")] })
+		expect(failedKind(kommune(), optedOut)).toEqual({
+			kind: "optedOut",
+			reason: "every page on a site that opted out by email",
+		})
+		const both = report({ notFetched: [skipped(A, "robots"), skipped(B, "optedOut")] })
+		expect(failedKind(kommune(), both)).toEqual({
+			kind: "robots",
+			reason: "every page refused by robots.txt or an email opt-out",
+		})
+	})
+
 	it("says no pages fetched when the report says nothing, or there is no report", () => {
 		expect(failedKind(kommune(), report())).toEqual({ kind: "noPages", reason: "no pages fetched" })
 		expect(failedKind(kommune(), undefined).kind).toBe("noPages")
