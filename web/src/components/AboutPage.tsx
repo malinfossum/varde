@@ -1,10 +1,12 @@
 import { useArrivalFocus } from "../hooks/useArrivalFocus.ts"
+import { fill, fillNodes } from "../i18n/fill.ts"
 import { useTranslation } from "../i18n/LanguageProvider.tsx"
-import { generalReportHref, REPORT_ADDRESS } from "../services/contactActions.ts"
+import { generalReportHref } from "../services/contactActions.ts"
 import { CREDITS } from "../services/credits.ts"
 import { CreditsSection } from "./CreditsSection.tsx"
 import { ManagerNotice } from "./ManagerNotice.tsx"
 import { PageHead } from "./PageHead.tsx"
+import { ReportAddress } from "./ReportAddress.tsx"
 import { VardeBotSection } from "./VardeBotSection.tsx"
 
 // The day the About text last changed, as ISO. Bump it in the same commit as any edit to the
@@ -19,20 +21,20 @@ function displayDate(iso: string): string {
 	return `${day}.${month}.${year}`
 }
 
-const introSections = [
-	["what", "about.whatHeading", "about.whatBody"],
-	["not", "about.notHeading", "about.notBody"],
-	["sources", "about.sourcesHeading", "about.sourcesBody"],
-] as const
+// A heading and one paragraph, read from about.<id>Heading and about.<id>Body, for example
+// about.whatHeading.
+type PlainId = "what" | "not" | "sources" | "liability"
 
-function PlainSection({ id, heading, body }: { id: string; heading: string; body: string }) {
+const introSections = ["what", "not", "sources"] as const satisfies readonly PlainId[]
+
+function PlainSection({ id }: { id: PlainId }) {
 	const t = useTranslation()
 	return (
 		<section aria-labelledby={`about-${id}`} className="grid gap-2">
 			<h2 id={`about-${id}`} className="text-2xl">
-				{t(heading)}
+				{t(`about.${id}Heading`)}
 			</h2>
-			<p>{t(body)}</p>
+			<p>{t(`about.${id}Body`)}</p>
 		</section>
 	)
 }
@@ -40,30 +42,24 @@ function PlainSection({ id, heading, body }: { id: string; heading: string; body
 export function AboutPage({ arrival }: { arrival: number }) {
 	const t = useTranslation()
 	const { ref } = useArrivalFocus<HTMLHeadingElement>(arrival, true)
-	const [beforeAddress, afterAddress] = t("about.reportBody").split("{address}")
 	return (
 		<article className="about mx-auto grid max-w-prose gap-6 wrap-anywhere">
 			<PageHead title={t("about.pageTitle")} description={t("about.description")} path="/om" />
 			<h1 ref={ref} tabIndex={-1} className="text-4xl">
 				{t("about.heading")}
 			</h1>
-			{introSections.map(([id, heading, body]) => (
-				<PlainSection key={id} id={id} heading={heading} body={body} />
+			{introSections.map((id) => (
+				<PlainSection key={id} id={id} />
 			))}
 			<CreditsSection credits={CREDITS} />
 			<VardeBotSection />
-			<PlainSection id="liability" heading="about.liabilityHeading" body="about.liabilityBody" />
-			{/* The footer's "Meld feil" link lands here. The address is plain text so it can be
-			    copied on a device with no mail app, where a bare mailto: link does nothing. */}
+			<PlainSection id="liability" />
+			{/* The footer's "Meld feil" link lands here. */}
 			<section aria-labelledby="meld-feil" className="grid gap-2">
 				<h2 id="meld-feil" className="text-2xl">
 					{t("about.reportHeading")}
 				</h2>
-				<p>
-					{beforeAddress}
-					<strong className="select-all">{REPORT_ADDRESS}</strong>
-					{afterAddress}
-				</p>
+				<p>{fillNodes(t("about.reportBody"), { address: <ReportAddress /> })}</p>
 				<p>
 					<a
 						href={generalReportHref(t("about.reportSubject"))}
@@ -77,7 +73,7 @@ export function AboutPage({ arrival }: { arrival: number }) {
 				<h2 id="about-privacy" className="text-2xl">
 					{t("about.privacyHeading")}
 				</h2>
-				<h3 className="text-lg font-semibold">{t("about.privacyUseHeading")}</h3>
+				<h3>{t("about.privacyUseHeading")}</h3>
 				<p>{t("about.privacyBody")}</p>
 				<ManagerNotice />
 			</section>
@@ -97,7 +93,7 @@ export function AboutPage({ arrival }: { arrival: number }) {
 				</p>
 			</section>
 			<p className="text-sm text-muted">
-				{t("about.updated").replace("{date}", displayDate(ABOUT_UPDATED))}
+				{fill(t("about.updated"), { date: displayDate(ABOUT_UPDATED) })}
 			</p>
 		</article>
 	)

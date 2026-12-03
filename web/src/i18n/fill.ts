@@ -3,7 +3,7 @@ import { createElement, Fragment, type ReactNode } from "react"
 // Fills {key} placeholders in a translated string. Shared by the kommune pages.
 export function fill(template: string, values: Record<string, string | number>): string {
 	return template.replace(/\{(\w+)\}/g, (_, key) =>
-		Object.hasOwn(values, key) ? String(values[key] ?? "") : ""
+		Object.hasOwn(values, key) ? String(values[key]) : ""
 	)
 }
 

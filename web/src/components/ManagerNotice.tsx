@@ -1,6 +1,6 @@
 import { fillNodes } from "../i18n/fill.ts"
 import { useTranslation } from "../i18n/LanguageProvider.tsx"
-import { REPORT_ADDRESS } from "../services/contactActions.ts"
+import { ReportAddress } from "./ReportAddress.tsx"
 
 // The Art. 14 notice for managers' phone numbers, the only personal data Varde collects about
 // anyone else. The term in each pair is set apart from its value: smaller, bolder, muted. Each
@@ -22,7 +22,7 @@ const pairs = [
 export function ManagerNotice() {
 	const t = useTranslation()
 	const nodes = {
-		address: <strong className="select-all">{REPORT_ADDRESS}</strong>,
+		address: <ReportAddress />,
 		datatilsynet: (
 			<a href={t("about.datatilsynetUrl")} rel="noopener noreferrer">
 				{t("about.datatilsynetName")}
@@ -31,10 +31,7 @@ export function ManagerNotice() {
 	}
 	return (
 		<>
-			{/* mt-2: a subsection that follows body text gets more room above it than a paragraph. */}
-			<h3 id="personvern-ledere" className="mt-2 text-lg font-semibold">
-				{t("about.managersHeading")}
-			</h3>
+			<h3 id="personvern-ledere">{t("about.managersHeading")}</h3>
 			{/* The role word is Norwegian on both pages, so a screen reader says it in Norwegian. */}
 			<p>
 				{fillNodes(t("about.managersBody"), {
