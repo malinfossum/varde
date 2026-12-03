@@ -158,12 +158,8 @@ test("Back from a parent to a directly loaded child page shows the child again",
 			</PageDataContext.Provider>
 		</UrlContext.Provider>
 	)
-	// The first findBy waits for the lazy ResourceDetail chunk, which can take longer than 1 s.
-	await screen.findByRole(
-		"heading",
-		{ level: 1, name: "Arbeidslivstelefonen (Mental Helse)" },
-		{ timeout: 3000 }
-	)
+	// The first findBy waits for the lazy ResourceDetail chunk (setup.ts sets the wait budget).
+	await screen.findByRole("heading", { level: 1, name: "Arbeidslivstelefonen (Mental Helse)" })
 	await userEvent.click(screen.getByRole("link", { name: "Hjelpetelefonen (Mental Helse)" }))
 	await screen.findByRole("heading", { level: 1, name: "Hjelpetelefonen (Mental Helse)" })
 	act(() => window.history.back())

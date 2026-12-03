@@ -22,6 +22,8 @@ export default defineConfig(({ isSsrBuild }) => ({
 	test: {
 		environment: "jsdom",
 		setupFiles: ["./tests/setup.ts"],
+		// Room for a few 5 s waits in one test (tests/setup.ts sets that budget, #176).
+		testTimeout: 20000,
 		// Playwright owns e2e/*.spec.ts; vitest's default include would pick them up too.
 		include: ["tests/**/*.test.{ts,tsx}"],
 	},
