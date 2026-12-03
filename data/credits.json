@@ -1,3 +1,34 @@
 {
-	"credits": []
+	"credits": [
+		{
+			"line": "Inneholder data under Norsk lisens for offentlige data (NLOD) tilgjengeliggjort av Brønnøysundregistrene.",
+			"link": "https://data.brreg.no/enhetsregisteret/api/dokumentasjon/no/index.html",
+			"hosts": ["data.brreg.no"]
+		},
+		{
+			"line": "Adresser: ©Kartverket (CC BY 4.0).",
+			"link": "https://www.kartverket.no/",
+			"hosts": ["api.kartverket.no"]
+		},
+		{
+			"line": "Kommunenumre og kommunenavn: Statistisk sentralbyrå (SSB), CC BY 4.0.",
+			"link": "https://www.ssb.no/",
+			"hosts": ["data.ssb.no"]
+		},
+		{
+			"line": "Oversikt over legevakter i Norge, NKLM (NORCE), per 01.01.2026",
+			"link": "https://nklm.norceresearch.no/prosjekter/nasjonalt-legevaktregister",
+			"hosts": ["nklm.norceresearch.no"]
+		},
+		{
+			"line": "Opplysninger om Nav-kontorene kommer fra Navs egne sider på nav.no.",
+			"link": "https://www.nav.no/finn-nav-kontor",
+			"hosts": ["www.nav.no"]
+		},
+		{
+			"line": "Opplysninger om Kirkens Bymisjons tilbud kommer fra nettsiden deres, kirkensbymisjon.no.",
+			"link": "https://kirkensbymisjon.no/",
+			"hosts": ["kirkensbymisjon.no"]
+		}
+	]
 }

@@ -73,6 +73,15 @@
 		font-size: 0;
 		user-select: none;
 	}
+	/* Subheadings on Om Varde. Scoped to the page: Helplines and the kommune page's cards set
+	   their own h3. One under its h2 keeps the section's 8 px gap; one after body text gets
+	   8 px more, so it reads as the start of a new part. */
+	.about h3 {
+		@apply text-lg font-semibold;
+	}
+	.about :not(h2) + h3 {
+		margin-top: 0.5rem;
+	}
 	.skip-link {
 		position: absolute;
 		left: -999px;

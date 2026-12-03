@@ -31,7 +31,8 @@ for (const theme of THEMES) {
 // At 200 % text on a phone a single long word was wider than its column: the report address on
 // /om (page 505 px wide), the labels and description on the detail card (334 px) and the
 // letter-spaced eyebrow on the landing page (333 px). Long words now break instead, and on the
-// landing page no chip or emergency button label leaves its box either.
+// landing page no chip or emergency button label leaves its box either. On /om the robots.txt
+// block wraps instead of scrolling (spec: Om Varde sources, Layout).
 for (const path of ["/", "/en/", "/om", "/en/om", "/resources/1", "/en/resources/1"]) {
 	test(`${path} reflows at 320 px and 200 % text`, async ({ page }) => {
 		await page.goto(path)
@@ -40,7 +41,7 @@ for (const path of ["/", "/en/", "/om", "/en/om", "/resources/1", "/en/resources
 		await expect(page.getByRole("contentinfo")).toBeVisible()
 		expect(await noHorizontalScroll(page)).toBe(true)
 		const spilled = await page
-			.locator("main .chip, main a.btn-primary")
+			.locator("main .chip, main a.btn-primary, main pre")
 			.evaluateAll((els) =>
 				els.filter((el) => el.scrollWidth > el.clientWidth).map((el) => el.textContent)
 			)
