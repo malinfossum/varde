@@ -7,7 +7,7 @@ import { readEntry } from "./historyEntry.ts"
 // A press waits until its button is disabled, not until the next traversal. Its own traversal
 // may not have landed yet (the page mounted first), a browser gesture may land before it, and
 // a double tap lands twice; the traversal that disables the button is the one that loses its
-// focus. A push clears it, so a press never reaches a later page.
+// focus. A push or a route change clears it (useArrivalFocus), so it never reaches a later page.
 let pressed: HTMLButtonElement | null = null
 
 export function notePress(button: HTMLButtonElement): void {

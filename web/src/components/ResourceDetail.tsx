@@ -35,7 +35,11 @@ export function ResourceDetail({ id, arrival = 0 }: { id: number; arrival?: numb
 			: { kind: "loading" }
 	)
 	const [attempt, setAttempt] = useState(0)
-	const { ref: heading } = useArrivalFocus<HTMLHeadingElement>(arrival, state.kind === "ready")
+	const { ref: heading } = useArrivalFocus<HTMLHeadingElement>(
+		arrival,
+		state.kind === "ready",
+		state.kind !== "loading"
+	)
 
 	const [cameFromResults, setCameFromResults] = useState(false)
 	// Browser-only fact that must not be read during the first render (prerendering has no

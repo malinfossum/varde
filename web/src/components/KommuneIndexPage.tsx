@@ -39,7 +39,11 @@ export function KommuneIndexPage({ arrival }: { arrival: number }) {
 			cancelled = true
 		}
 	}, [lang, baked, attempt])
-	const { ref } = useArrivalFocus<HTMLHeadingElement>(arrival, state.kind === "ready")
+	const { ref } = useArrivalFocus<HTMLHeadingElement>(
+		arrival,
+		state.kind === "ready",
+		state.kind !== "loading"
+	)
 
 	if (state.kind === "loading") return <LoadingState />
 	if (state.kind === "error") return <ErrorState onRetry={() => setAttempt((n) => n + 1)} />

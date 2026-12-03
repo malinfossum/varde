@@ -5,9 +5,11 @@ import { PageHead } from "../src/components/PageHead.tsx"
 import { useArrivalFocus } from "../src/hooks/useArrivalFocus.ts"
 import { LanguageProvider } from "../src/i18n/LanguageProvider.tsx"
 import { ArrivalContext } from "../src/navigation.ts"
+import { clearPress, notePress, takeDisabledPress } from "../src/services/returnFocus.ts"
 
 afterEach(() => {
 	document.title = ""
+	clearPress()
 	vi.restoreAllMocks()
 })
 
@@ -139,11 +141,13 @@ function ReturnProbe({
 	via = "traverse",
 	restore = 0,
 	handled: handledAtMount = restore,
+	settled,
 	token,
 	children,
 }: {
 	arrival: number
 	ready: boolean
+	settled?: boolean
 	via?: "push" | "traverse"
 	restore?: number
 	// The last restore an earlier page saw. Defaults to `restore`: nothing was missed.
@@ -154,7 +158,7 @@ function ReturnProbe({
 	const [handled] = useState(() => ({ restore: handledAtMount }))
 	return (
 		<ArrivalContext.Provider value={{ via, restore, handled }}>
-			<ReturnPage arrival={arrival} ready={ready} token={token}>
+			<ReturnPage arrival={arrival} ready={ready} settled={settled} token={token}>
 				{children}
 			</ReturnPage>
 		</ArrivalContext.Provider>
@@ -164,17 +168,19 @@ function ReturnProbe({
 function ReturnPage({
 	arrival,
 	ready,
+	settled = ready,
 	token,
 	children,
 }: {
 	arrival: number
 	ready: boolean
+	settled?: boolean
 	token?: unknown
 	children?: ReactNode
 }) {
 	// No token given means the default (token === settled): a page with no content of its own
 	// that changes on the same route.
-	const { ref } = useArrivalFocus<HTMLHeadingElement>(arrival, ready, ready, token ?? ready)
+	const { ref } = useArrivalFocus<HTMLHeadingElement>(arrival, ready, settled, token ?? settled)
 	return (
 		<>
 			<h1 ref={ref} tabIndex={-1}>
@@ -322,4 +328,27 @@ test("a same-route restore on a page that is still loading waits until it settle
 	expect(scrollTo).not.toHaveBeenCalled()
 	rerender(<ReturnProbe arrival={0} ready={true} restore={1} />)
 	expect(scrollTo).toHaveBeenCalledWith({ top: 700, behavior: "instant" })
+})
+
+// A failed load settles without becoming ready. The parked restore runs then, so a later Retry
+// that succeeds doesn't jump the page back to a spot the user has since left.
+test("a restore parked while loading runs when the load fails, not after a later retry", () => {
+	const scrollTo = vi.spyOn(window, "scrollTo").mockImplementation(() => {})
+	window.history.replaceState({ idx: 0, scrollY: 700 }, "", "/kommune/hamar")
+	const { rerender } = render(<ReturnProbe arrival={0} ready={false} settled={false} restore={0} />)
+	rerender(<ReturnProbe arrival={0} ready={false} settled={false} restore={1} />)
+	rerender(<ReturnProbe arrival={0} ready={false} settled={true} restore={1} />)
+	expect(scrollTo).toHaveBeenCalledTimes(1)
+	rerender(<ReturnProbe arrival={0} ready={true} settled={true} restore={1} />)
+	expect(scrollTo).toHaveBeenCalledTimes(1)
+})
+
+test("an arrival clears a press that is still waiting", () => {
+	vi.spyOn(window, "scrollTo").mockImplementation(() => {})
+	window.history.replaceState({ idx: 1 }, "", "/om")
+	const button = document.createElement("button")
+	notePress(button)
+	render(<ReturnProbe arrival={1} ready={true} via="push" />)
+	button.disabled = true
+	expect(takeDisabledPress()).toBeNull()
 })

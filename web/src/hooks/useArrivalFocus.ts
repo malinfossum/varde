@@ -1,6 +1,11 @@
 import { type RefObject, useEffect, useRef } from "react"
 import { useArrival } from "../navigation.ts"
-import { restoreSameRoute, returnToLink, takeDisabledPress } from "../services/returnFocus.ts"
+import {
+	clearPress,
+	restoreSameRoute,
+	returnToLink,
+	takeDisabledPress,
+} from "../services/returnFocus.ts"
 
 // Moves focus to a page's heading after a route change (arrival > 0) once the page is ready,
 // and on demand (requestFocus) for the pager. Scroll first, then focus without a second
@@ -84,6 +89,9 @@ export function useArrivalFocus<T extends HTMLElement>(
 		if (!pending.current || !settled) return
 		const reason = pending.current
 		pending.current = null
+		// Any other reason is a route change or the page's own control; a press waiting for its
+		// button to be disabled belongs to the entries it moved between, not to this page.
+		if (reason !== "restore") clearPress()
 		if (reason === "restore") {
 			const heading = ready ? ref.current : null
 			restoreSameRoute(window.history.state, heading, takeDisabledPress())
