@@ -15,7 +15,11 @@ export function ErrorState({ onRetry, level = 1 }: { onRetry: () => void; level?
 	return (
 		<section className="grid gap-3 rounded-xl border border-akutt bg-akutt-soft p-5">
 			{level === 1 ? (
-				<h1 className="text-xl text-fg">{t("error.heading")}</h1>
+				// tabIndex: a Back or Forward that lands on a failed page focuses this heading
+				// (useArrivalFocus) when the button it pressed is disabled.
+				<h1 tabIndex={-1} className="text-xl text-fg">
+					{t("error.heading")}
+				</h1>
 			) : (
 				<h2 className="text-xl text-fg">{t("error.heading")}</h2>
 			)}

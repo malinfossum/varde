@@ -4,6 +4,7 @@ import { afterEach, expect, test, vi } from "vitest"
 import { App } from "../src/App.tsx"
 import { ErrorState } from "../src/components/ErrorState.tsx"
 import { LanguageProvider } from "../src/i18n/LanguageProvider.tsx"
+import { makeResource, stubDataFiles } from "./stubData.ts"
 
 afterEach(() => {
 	vi.restoreAllMocks()
@@ -51,6 +52,21 @@ test("catalog and resources both failing shows one error state whose retry refet
 	const after = fetchMock.mock.calls.slice(before).map((call) => String(call[0]))
 	expect(after.some((url) => url.includes("/data/municipalities.json"))).toBe(true)
 	expect(after.some((url) => url.includes("/data/resources.nb.json"))).toBe(true)
+})
+
+// Retry removes the button that has focus. Once the page loads, its heading takes focus, so a
+// keyboard or screen reader user isn't left on <body>.
+test("a retry that succeeds moves focus to the page's heading", async () => {
+	stubApiDown()
+	const user = userEvent.setup()
+	window.history.pushState(null, "", "/resources/1")
+	render(<App />)
+	await screen.findByRole("heading", { name: "Noe gikk galt" })
+	vi.restoreAllMocks()
+	stubDataFiles({ resources: [makeResource({ id: 1, name: "NAV Hamar" })] })
+	await user.click(screen.getByRole("button", { name: "Prøv igjen" }))
+	const heading = await screen.findByRole("heading", { level: 1, name: "NAV Hamar" })
+	await waitFor(() => expect(heading).toHaveFocus())
 })
 
 test("a failed fetch is announced in the live region instead of leaving 'Laster …' standing", async () => {

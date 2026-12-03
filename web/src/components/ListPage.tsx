@@ -66,7 +66,9 @@ export function ListPage({ filters, arrival }: { filters: Filters; arrival: numb
 		}
 	}, [catalog, resolved])
 
+	// Retry removes the button that has focus; the answer it brings takes focus once it lands.
 	const retryFailed = () => {
+		focusAfterAnswer()
 		retryCatalog()
 		if (state.kind === "error") retry()
 	}

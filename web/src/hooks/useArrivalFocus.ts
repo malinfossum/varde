@@ -58,6 +58,16 @@ export function useArrivalFocus<T extends HTMLElement>(
 	// The restore count this page has already seen, so a page mounted later never replays one.
 	const restoreSeen = useRef(restore)
 
+	// The scroll comes back; focus moves only when the pressed button is now disabled. A page that
+	// settled without its content has no heading behind the ref, so the focusable <h1> it shows
+	// instead (the error or not-found heading) stands in. With no heading at all the press keeps
+	// waiting rather than being spent.
+	const restoreHere = () => {
+		const heading =
+			(ready ? ref.current : null) ?? document.querySelector<HTMLElement>("main h1[tabindex='-1']")
+		restoreSameRoute(window.history.state, heading, heading ? takeDisabledPress() : null)
+	}
+
 	// biome-ignore lint/correctness/useExhaustiveDependencies: via is read at the arrival, not a trigger
 	useEffect(() => {
 		if (arrival > 0) pending.current = via === "traverse" ? "return" : "arrival"
@@ -78,7 +88,7 @@ export function useArrivalFocus<T extends HTMLElement>(
 		handled.restore = Math.max(handled.restore, restore)
 		if (pending.current === "arrival" || pending.current === "return") return
 		if (token !== settled || !settled) pending.current = "restore"
-		else restoreSameRoute(window.history.state, ref.current, takeDisabledPress())
+		else restoreHere()
 	}, [restore])
 
 	// arrival isn't read in the body, but a page that's ready from its very first render (the
@@ -93,8 +103,7 @@ export function useArrivalFocus<T extends HTMLElement>(
 		// button to be disabled belongs to the entries it moved between, not to this page.
 		if (reason !== "restore") clearPress()
 		if (reason === "restore") {
-			const heading = ready ? ref.current : null
-			restoreSameRoute(window.history.state, heading, takeDisabledPress())
+			restoreHere()
 			return
 		}
 		if (!ready || !ref.current) return

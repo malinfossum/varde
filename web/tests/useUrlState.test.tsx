@@ -187,13 +187,16 @@ test("a same-route traversal keeps the via of the route change before it", () =>
 	expect(result.current).toMatchObject({ arrival: 1, via: "push", restore: 1 })
 })
 
-test("a push clears a press that is still waiting", () => {
-	window.history.replaceState(null, "", "/om")
+test("any navigation clears a press that is still waiting, a replace too", () => {
+	window.history.replaceState(null, "", "/sok")
 	const { result } = renderHook(() => useUrlState())
 	const button = document.createElement("button")
 	notePress(button)
-	act(() => result.current.navigate("/sok", ""))
+	act(() => result.current.navigate("/sok", "?search=a", { replace: true }))
 	button.disabled = true
+	expect(takeDisabledPress()).toBeNull()
+	notePress(button)
+	act(() => result.current.navigate("/om", ""))
 	expect(takeDisabledPress()).toBeNull()
 })
 

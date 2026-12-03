@@ -352,3 +352,40 @@ test("an arrival clears a press that is still waiting", () => {
 	button.disabled = true
 	expect(takeDisabledPress()).toBeNull()
 })
+
+// The load failed: the page shows the error heading instead of its own. A Forward that disabled
+// itself lands focus there, not on <body>.
+test("a restore on a page that failed to load focuses the error heading", () => {
+	vi.spyOn(window, "scrollTo").mockImplementation(() => {})
+	window.history.replaceState({ idx: 1 }, "", "/kommune/hamar")
+	const errorPage = (
+		<main>
+			<h1 tabIndex={-1}>Noe gikk galt</h1>
+		</main>
+	)
+	const { rerender } = render(
+		<ReturnProbe arrival={0} ready={false} settled={true} restore={0}>
+			{errorPage}
+		</ReturnProbe>
+	)
+	const button = document.createElement("button")
+	notePress(button)
+	button.disabled = true
+	rerender(
+		<ReturnProbe arrival={0} ready={false} settled={true} restore={1}>
+			{errorPage}
+		</ReturnProbe>
+	)
+	expect(screen.getByRole("heading", { name: "Noe gikk galt" })).toHaveFocus()
+})
+
+test("a restore with no heading to focus leaves the press waiting", () => {
+	vi.spyOn(window, "scrollTo").mockImplementation(() => {})
+	window.history.replaceState({ idx: 1 }, "", "/kommune/hamar")
+	const { rerender } = render(<ReturnProbe arrival={0} ready={false} settled={true} restore={0} />)
+	const button = document.createElement("button")
+	notePress(button)
+	button.disabled = true
+	rerender(<ReturnProbe arrival={0} ready={false} settled={true} restore={1} />)
+	expect(takeDisabledPress()).toBe(button)
+})

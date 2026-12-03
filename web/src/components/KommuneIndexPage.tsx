@@ -39,14 +39,23 @@ export function KommuneIndexPage({ arrival }: { arrival: number }) {
 			cancelled = true
 		}
 	}, [lang, baked, attempt])
-	const { ref } = useArrivalFocus<HTMLHeadingElement>(
+	// Retry removes the button that has focus; the content it brings takes focus once it lands.
+	const { ref, focusAfterAnswer } = useArrivalFocus<HTMLHeadingElement>(
 		arrival,
 		state.kind === "ready",
 		state.kind !== "loading"
 	)
 
 	if (state.kind === "loading") return <LoadingState />
-	if (state.kind === "error") return <ErrorState onRetry={() => setAttempt((n) => n + 1)} />
+	if (state.kind === "error")
+		return (
+			<ErrorState
+				onRetry={() => {
+					focusAfterAnswer()
+					setAttempt((n) => n + 1)
+				}}
+			/>
+		)
 
 	const { groups, national } = state.index
 	const count = (n: number) =>

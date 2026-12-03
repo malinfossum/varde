@@ -154,11 +154,11 @@ export function useUrlState() {
 			// no referrer and pushState never sets one, so the fact travels in history state.
 			const leavingResults = currentRoute.kind === "list" && path !== "/sok"
 			const from = leavingResults ? "sok" : undefined
+			// A press of Back or Forward belongs to the traversal it made, not to what comes next.
+			clearPress()
 			if (options?.replace) {
 				window.history.replaceState(mergeEntry(window.history.state, { from }), "", target)
 			} else {
-				// A press of Back or Forward belongs to the entries it moved between, not the next page.
-				clearPress()
 				// Where you were and the link you followed, saved on the entry you leave, so Back can
 				// bring you to the same spot (spec: Focus and scroll).
 				window.history.replaceState(

@@ -35,7 +35,8 @@ export function ResourceDetail({ id, arrival = 0 }: { id: number; arrival?: numb
 			: { kind: "loading" }
 	)
 	const [attempt, setAttempt] = useState(0)
-	const { ref: heading } = useArrivalFocus<HTMLHeadingElement>(
+	// Retry removes the button that has focus; the content it brings takes focus once it lands.
+	const { ref: heading, focusAfterAnswer } = useArrivalFocus<HTMLHeadingElement>(
 		arrival,
 		state.kind === "ready",
 		state.kind !== "loading"
@@ -86,6 +87,7 @@ export function ResourceDetail({ id, arrival = 0 }: { id: number; arrival?: numb
 		return (
 			<ErrorState
 				onRetry={() => {
+					focusAfterAnswer()
 					clearIndexCache()
 					setAttempt((n) => n + 1)
 				}}
