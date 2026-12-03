@@ -119,7 +119,7 @@ test("focus on a history button that is now disabled moves to the heading withou
 	)
 	const button = screen.getByRole("button") as HTMLButtonElement
 	button.focus()
-	notePress(button)
+	notePress(button, 0)
 	button.disabled = true
 	const heading = screen.getByRole("heading")
 	const focus = vi.spyOn(heading, "focus")
@@ -136,7 +136,7 @@ test("Chromium has already moved focus to <body>: the heading still gets it", ()
 		</>
 	)
 	const button = screen.getByRole("button") as HTMLButtonElement
-	notePress(button)
+	notePress(button, 0)
 	button.disabled = true
 	restoreSameRoute({ idx: 0 }, screen.getByRole("heading"), takePressed())
 	expect(screen.getByRole("heading")).toHaveFocus()
@@ -152,7 +152,7 @@ test("a pressed button that is still enabled keeps its focus", () => {
 	)
 	const button = screen.getByRole("button") as HTMLButtonElement
 	button.focus()
-	notePress(button)
+	notePress(button, 0)
 	restoreSameRoute({ idx: 1 }, screen.getByRole("heading"), takePressed())
 	expect(button).toHaveFocus()
 })
@@ -167,6 +167,16 @@ test("a press has landed only once the restore count moves past the count at the
 	expect(pressLanded(4)).toBe(true)
 	takePressed()
 	expect(pressLanded(4)).toBe(false)
+})
+
+// Two quick presses before either popstate: both renders saw the same count, so the second
+// press lands one traversal after the first.
+test("a second press made while the first is waiting lands one traversal later", () => {
+	const button = document.createElement("button")
+	notePress(button, 3)
+	notePress(button, 3)
+	expect(pressLanded(4)).toBe(false)
+	expect(pressLanded(5)).toBe(true)
 })
 
 test("without checkVisibility (Safari before 17.4) a link with no layout box is skipped", () => {
