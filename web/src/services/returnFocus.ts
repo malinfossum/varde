@@ -4,14 +4,19 @@ import { readEntry } from "./historyEntry.ts"
 // that has focus; Chromium then moves focus to <body> a moment later (probed 2026-10-16). Only
 // in that case does focus move to the heading (spec: Focus and scroll).
 let pressed: HTMLButtonElement | null = null
+// The same-route restore count (ArrivalContext) when that button was pressed.
+let pressedAtRestore = 0
 
-export function notePress(button: HTMLButtonElement): void {
+export function notePress(button: HTMLButtonElement, restore = 0): void {
 	pressed = button
+	pressedAtRestore = restore
 }
 
-// A press no page has taken yet: one made while a lazy page was still loading.
-export function hasPressed(): boolean {
-	return pressed !== null
+// True when a press is still waiting and the restore count has moved past the press: its
+// same-route traversal has landed and no page took it, because the page was still loading. A
+// press whose popstate hasn't fired yet, or one that never caused a same-route traversal, is false.
+export function pressLanded(restore: number): boolean {
+	return pressed !== null && restore > pressedAtRestore
 }
 
 export function takePressed(): HTMLButtonElement | null {

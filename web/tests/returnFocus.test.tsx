@@ -3,6 +3,7 @@ import { afterEach, expect, test, vi } from "vitest"
 import {
 	findVisibleLink,
 	notePress,
+	pressLanded,
 	restoreSameRoute,
 	returnToLink,
 	takePressed,
@@ -154,6 +155,18 @@ test("a pressed button that is still enabled keeps its focus", () => {
 	notePress(button)
 	restoreSameRoute({ idx: 1 }, screen.getByRole("heading"), takePressed())
 	expect(button).toHaveFocus()
+})
+
+// A page that mounts after a press asks whether that press's same-route traversal has landed.
+test("a press has landed only once the restore count moves past the count at the press", () => {
+	const button = document.createElement("button")
+	expect(pressLanded(3)).toBe(false)
+	notePress(button, 3)
+	// The popstate hasn't fired yet: the restore effect takes this press when it does.
+	expect(pressLanded(3)).toBe(false)
+	expect(pressLanded(4)).toBe(true)
+	takePressed()
+	expect(pressLanded(4)).toBe(false)
 })
 
 test("without checkVisibility (Safari before 17.4) a link with no layout box is skipped", () => {

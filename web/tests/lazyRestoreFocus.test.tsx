@@ -18,6 +18,8 @@ vi.mock("../src/components/AboutPage.tsx", async (importOriginal) => {
 })
 
 afterEach(() => {
+	// A failed step before the test opens the gate would otherwise hang on the import.
+	gate.open()
 	vi.restoreAllMocks()
 	window.history.replaceState(null, "", "/")
 })

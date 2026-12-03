@@ -2,6 +2,7 @@ import { type MouseEvent, useEffect, useRef } from "react"
 import { useDismissibleTips } from "../hooks/useDismissibleTips.ts"
 import { useHistoryButtons } from "../hooks/useHistoryButtons.ts"
 import { useTranslation } from "../i18n/LanguageProvider.tsx"
+import { useArrival } from "../navigation.ts"
 import { notePress } from "../services/returnFocus.ts"
 import { BackIcon, ForwardIcon } from "./icons.tsx"
 
@@ -15,11 +16,13 @@ type Layout = "bar" | "icons"
 export function HistoryButtons({ layout, atLanding }: { layout: Layout; atLanding: boolean }) {
 	const t = useTranslation()
 	const { backDisabled, forwardDisabled, back, forward } = useHistoryButtons(atLanding)
+	// Noted with each press, so a page that mounts later can tell whether that press has landed.
+	const { restore } = useArrival()
 	const barRef = useBarHeight(layout === "bar")
 	const { hidden: tipsHidden, show: showTips } = useDismissibleTips()
 	const icons = layout === "icons"
 	const press = (go: () => void) => (event: MouseEvent<HTMLButtonElement>) => {
-		notePress(event.currentTarget)
+		notePress(event.currentTarget, restore)
 		go()
 	}
 	const buttons = [
