@@ -75,7 +75,7 @@ test("a language switch during load never applies the stale language's data", as
 
 	// The new (current) language's response lands first…
 	deferred.en.resolve()
-	await screen.findByText("Crisis Centre", undefined, { timeout: 3000 })
+	await screen.findByText("Crisis Centre")
 
 	// …then the superseded nb response tries to land. It must change nothing.
 	deferred.nb.resolve()

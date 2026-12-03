@@ -1,11 +1,18 @@
 import "@testing-library/jest-dom/vitest"
-import { cleanup } from "@testing-library/react"
+import { cleanup, configure } from "@testing-library/react"
 import { afterEach, expect } from "vitest"
 import type { AxeMatchers } from "vitest-axe/matchers"
 import * as axeMatchers from "vitest-axe/matchers"
 import { clearIndexCache } from "../src/services/data.ts"
 
 expect.extend(axeMatchers)
+
+// Every findBy and waitFor gets 5 s instead of Testing Library's 1 s. A page's first render
+// waits for its lazy chunk, and React 19 holds a Suspense boundary's content back for 300 ms
+// after its fallback showed (FALLBACK_THROTTLE_MS). Under the full parallel run that one wait
+// slowed 13x on 03.12.2026 and failed (#176). The budget is spent only by a wait that is
+// failing anyway, so a green run is no slower.
+configure({ asyncUtilTimeout: 5000 })
 
 // vitest-axe@0.1.0 ships its `toHaveNoViolations` typing against the old `Vi` namespace, so
 // its own `vitest-axe/extend-expect` import is a no-op here. Declaring it ourselves is the only
