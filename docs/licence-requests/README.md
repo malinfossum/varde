@@ -28,7 +28,7 @@ I record here that the permission covers it too. Credit line for "Kilder og lise
 
 Kirkens Bymisjon's permission holds while Varde keeps both conditions. Every value keeps its
 source link, and the request promised a credit under "Kilder og lisenser" on Om Varde before any
-of their data shows. That section shipped on Om Varde in #PR_NUMBER, with their line in
+of their data shows. That section shipped on Om Varde in #179, with their line in
 `data/credits.json`. The publish gate still holds their values back if that line is ever
 removed: `data:check --publish` fails while a lock holds an accepted value from
 kirkensbymisjon.no (or its www twin), or an included curated unit lists one of their pages, and
