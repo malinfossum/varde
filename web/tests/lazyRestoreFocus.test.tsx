@@ -1,9 +1,11 @@
 import { act, fireEvent, render, screen, waitFor } from "@testing-library/react"
 import { afterEach, expect, test, vi } from "vitest"
 import { App } from "../src/App.tsx"
+import { clearPress } from "../src/services/returnFocus.ts"
 
 // The About page chunk loads only when the test opens this gate, so Back and Forward can run
 // while the loading fallback is on screen. Its own file, because the mock covers every test here.
+// The gate opens once and the chunk then stays loaded, so it serves exactly one test.
 const gate = vi.hoisted(() => {
 	let open = () => {}
 	const opened = new Promise<void>((resolve) => {
@@ -18,6 +20,8 @@ vi.mock("../src/components/AboutPage.tsx", async (importOriginal) => {
 })
 
 afterEach(() => {
+	// A press waits for its button to be disabled; don't let one reach the next test.
+	clearPress()
 	// A failed step before the test opens the gate would otherwise hang on the import.
 	gate.open()
 	vi.restoreAllMocks()

@@ -1,5 +1,5 @@
 import { act, render, screen } from "@testing-library/react"
-import type { ReactNode } from "react"
+import { type ReactNode, useState } from "react"
 import { afterEach, expect, test, vi } from "vitest"
 import { PageHead } from "../src/components/PageHead.tsx"
 import { useArrivalFocus } from "../src/hooks/useArrivalFocus.ts"
@@ -138,6 +138,7 @@ function ReturnProbe({
 	ready,
 	via = "traverse",
 	restore = 0,
+	handled: handledAtMount = restore,
 	token,
 	children,
 }: {
@@ -145,11 +146,14 @@ function ReturnProbe({
 	ready: boolean
 	via?: "push" | "traverse"
 	restore?: number
+	// The last restore an earlier page saw. Defaults to `restore`: nothing was missed.
+	handled?: number
 	token?: unknown
 	children?: ReactNode
 }) {
+	const [handled] = useState(() => ({ restore: handledAtMount }))
 	return (
-		<ArrivalContext.Provider value={{ via, restore }}>
+		<ArrivalContext.Provider value={{ via, restore, handled }}>
 			<ReturnPage arrival={arrival} ready={ready} token={token}>
 				{children}
 			</ReturnPage>
@@ -288,4 +292,34 @@ test("a page mounted after earlier restores does not replay them", () => {
 	window.history.replaceState({ idx: 0, scrollY: 700 }, "", "/om")
 	render(<ReturnProbe arrival={0} ready={true} restore={3} />)
 	expect(scrollTo).not.toHaveBeenCalled()
+})
+
+// The chunk was still loading when Back or Forward stayed on the route: no page saw that
+// restore, so the page restores it once it mounts.
+test("a restore made while the page was loading is restored when the page mounts", () => {
+	const scrollTo = vi.spyOn(window, "scrollTo").mockImplementation(() => {})
+	window.history.replaceState({ idx: 0, scrollY: 700 }, "", "/om")
+	render(<ReturnProbe arrival={0} ready={true} restore={1} handled={0} />)
+	expect(scrollTo).toHaveBeenCalledWith({ top: 700, behavior: "instant" })
+	expect(screen.getByRole("heading")).not.toHaveFocus()
+})
+
+test("a push arrival outranks a restore made while the page was loading", () => {
+	const scrollTo = vi.spyOn(window, "scrollTo").mockImplementation(() => {})
+	window.history.replaceState({ idx: 1, scrollY: 700 }, "", "/om")
+	render(<ReturnProbe arrival={1} ready={true} via="push" restore={1} handled={0} />)
+	expect(scrollTo).toHaveBeenCalledWith({ top: 0 })
+	expect(scrollTo).not.toHaveBeenCalledWith({ top: 700, behavior: "instant" })
+	expect(screen.getByRole("heading")).toHaveFocus()
+})
+
+// A page whose data is still loading (a kommune page) has no heading and no layout yet.
+test("a same-route restore on a page that is still loading waits until it settles", () => {
+	const scrollTo = vi.spyOn(window, "scrollTo").mockImplementation(() => {})
+	window.history.replaceState({ idx: 0, scrollY: 700 }, "", "/kommune/hamar")
+	const { rerender } = render(<ReturnProbe arrival={0} ready={false} restore={0} />)
+	rerender(<ReturnProbe arrival={0} ready={false} restore={1} />)
+	expect(scrollTo).not.toHaveBeenCalled()
+	rerender(<ReturnProbe arrival={0} ready={true} restore={1} />)
+	expect(scrollTo).toHaveBeenCalledWith({ top: 700, behavior: "instant" })
 })

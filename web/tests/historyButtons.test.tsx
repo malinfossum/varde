@@ -6,10 +6,13 @@ import { HistoryButtons } from "../src/components/HistoryButtons.tsx"
 import { LanguageProvider } from "../src/i18n/LanguageProvider.tsx"
 import { type HistoryEvents, HistoryEventsContext, NavigationContext } from "../src/navigation.ts"
 import { createHistoryCounter } from "../src/services/historyCounter.ts"
+import { clearPress } from "../src/services/returnFocus.ts"
 import type { Lang } from "../src/services/urlState.ts"
 import { makeResource, stubDataFiles } from "./stubData.ts"
 
 afterEach(() => {
+	// A press waits for its button to be disabled; don't let one reach the next test.
+	clearPress()
 	vi.restoreAllMocks()
 	vi.unstubAllGlobals()
 	Reflect.deleteProperty(window, "navigation")

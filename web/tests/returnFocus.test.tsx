@@ -1,17 +1,17 @@
 import { render, screen } from "@testing-library/react"
 import { afterEach, expect, test, vi } from "vitest"
 import {
+	clearPress,
 	findVisibleLink,
 	notePress,
-	pressLanded,
 	restoreSameRoute,
 	returnToLink,
-	takePressed,
+	takeDisabledPress,
 } from "../src/services/returnFocus.ts"
 
 afterEach(() => {
 	vi.restoreAllMocks()
-	takePressed()
+	clearPress()
 })
 
 const scrollSpy = () => vi.spyOn(window, "scrollTo").mockImplementation(() => {})
@@ -119,11 +119,11 @@ test("focus on a history button that is now disabled moves to the heading withou
 	)
 	const button = screen.getByRole("button") as HTMLButtonElement
 	button.focus()
-	notePress(button, 0)
+	notePress(button)
 	button.disabled = true
 	const heading = screen.getByRole("heading")
 	const focus = vi.spyOn(heading, "focus")
-	restoreSameRoute({ idx: 0 }, heading, takePressed())
+	restoreSameRoute({ idx: 0 }, heading, takeDisabledPress())
 	expect(focus).toHaveBeenCalledWith({ preventScroll: true })
 })
 
@@ -136,9 +136,9 @@ test("Chromium has already moved focus to <body>: the heading still gets it", ()
 		</>
 	)
 	const button = screen.getByRole("button") as HTMLButtonElement
-	notePress(button, 0)
+	notePress(button)
 	button.disabled = true
-	restoreSameRoute({ idx: 0 }, screen.getByRole("heading"), takePressed())
+	restoreSameRoute({ idx: 0 }, screen.getByRole("heading"), takeDisabledPress())
 	expect(screen.getByRole("heading")).toHaveFocus()
 })
 
@@ -152,31 +152,20 @@ test("a pressed button that is still enabled keeps its focus", () => {
 	)
 	const button = screen.getByRole("button") as HTMLButtonElement
 	button.focus()
-	notePress(button, 0)
-	restoreSameRoute({ idx: 1 }, screen.getByRole("heading"), takePressed())
+	notePress(button)
+	restoreSameRoute({ idx: 1 }, screen.getByRole("heading"), takeDisabledPress())
 	expect(button).toHaveFocus()
 })
 
-// A page that mounts after a press asks whether that press's same-route traversal has landed.
-test("a press has landed only once the restore count moves past the count at the press", () => {
+// The press waits for the traversal that disables its button: its own may land after the page
+// mounts, and a double tap or a browser gesture lands more than once.
+test("a press is taken only once its button is disabled, and only once", () => {
 	const button = document.createElement("button")
-	expect(pressLanded(3)).toBe(false)
-	notePress(button, 3)
-	// The popstate hasn't fired yet: the restore effect takes this press when it does.
-	expect(pressLanded(3)).toBe(false)
-	expect(pressLanded(4)).toBe(true)
-	takePressed()
-	expect(pressLanded(4)).toBe(false)
-})
-
-// Two quick presses before either popstate: both renders saw the same count, so the second
-// press lands one traversal after the first.
-test("a second press made while the first is waiting lands one traversal later", () => {
-	const button = document.createElement("button")
-	notePress(button, 3)
-	notePress(button, 3)
-	expect(pressLanded(4)).toBe(false)
-	expect(pressLanded(5)).toBe(true)
+	notePress(button)
+	expect(takeDisabledPress()).toBeNull()
+	button.disabled = true
+	expect(takeDisabledPress()).toBe(button)
+	expect(takeDisabledPress()).toBeNull()
 })
 
 test("without checkVisibility (Safari before 17.4) a link with no layout box is skipped", () => {

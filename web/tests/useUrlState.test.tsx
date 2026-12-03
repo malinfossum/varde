@@ -1,6 +1,7 @@
 import { act, renderHook } from "@testing-library/react"
 import { afterEach, expect, test, vi } from "vitest"
 import { useUrlState } from "../src/hooks/useUrlState.ts"
+import { notePress, takeDisabledPress } from "../src/services/returnFocus.ts"
 
 // jsdom's scrollY is a plain writable property; tests set it and this puts it back.
 const setScrollY = (y: number) =>
@@ -174,6 +175,26 @@ test("a traversal to another route is an arrival via traverse; on the same route
 	expect(result.current).toMatchObject({ arrival: 2, via: "traverse", restore: 0 })
 	popTo({ idx: 0 }, "/sok")
 	expect(result.current).toMatchObject({ arrival: 2, via: "traverse", restore: 1 })
+})
+
+// A page still loading after a push reads `via` when it mounts. A Back on the same route in the
+// meantime must not turn that push into a return.
+test("a same-route traversal keeps the via of the route change before it", () => {
+	window.history.replaceState(null, "", "/")
+	const { result } = renderHook(() => useUrlState())
+	act(() => result.current.navigate("/om", ""))
+	popTo({ idx: 1 }, "/om")
+	expect(result.current).toMatchObject({ arrival: 1, via: "push", restore: 1 })
+})
+
+test("a push clears a press that is still waiting", () => {
+	window.history.replaceState(null, "", "/om")
+	const { result } = renderHook(() => useUrlState())
+	const button = document.createElement("button")
+	notePress(button)
+	act(() => result.current.navigate("/sok", ""))
+	button.disabled = true
+	expect(takeDisabledPress()).toBeNull()
 })
 
 test("without the Navigation API the counter follows pushes and traversals", () => {

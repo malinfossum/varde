@@ -1,15 +1,10 @@
 import { type RefObject, useEffect, useRef } from "react"
 import { useArrival } from "../navigation.ts"
-import {
-	pressLanded,
-	restoreSameRoute,
-	returnToLink,
-	takePressed,
-} from "../services/returnFocus.ts"
+import { restoreSameRoute, returnToLink, takeDisabledPress } from "../services/returnFocus.ts"
 
 // Moves focus to a page's heading after a route change (arrival > 0) once the page is ready,
 // and on demand (requestFocus) for the pager. Scroll first, then focus without a second
-// scroll: focus() alone centres the element in Chromium.
+// scroll: focus() alone centers the element in Chromium.
 //
 // The two cases scroll differently. An arrival shows the page from its top — acute strip,
 // header and (on /sok) the search box included; scrolling the heading itself into view put
@@ -37,7 +32,9 @@ import {
 // No saved link, or no visible one, falls back to the ordinary arrival. A traversal that stays
 // on the same route is a "restore": the scroll comes back and focus stays. A page whose `token`
 // is its own (the results list) waits for its next answer before restoring; any other page
-// restores at once.
+// restores once it has settled, so the scroll lands on the real layout and the heading exists.
+// A restore made while the page's chunk was still loading reaches no page; the page finds it
+// newer than the app's `handled` count when it mounts and restores it then.
 //
 // focusAfterAnswer() is for a filter change that removes the control holding focus (the last
 // chip, Nullstill alt, the empty state's own clear button). Focusing the heading right away would
@@ -51,7 +48,7 @@ export function useArrivalFocus<T extends HTMLElement>(
 	token: unknown = settled
 ): { ref: RefObject<T | null>; requestFocus: () => void; focusAfterAnswer: () => void } {
 	const ref = useRef<T>(null)
-	const { via, restore } = useArrival()
+	const { via, restore, handled } = useArrival()
 	const pending = useRef<"arrival" | "return" | "restore" | "request" | "focus" | null>(null)
 	// The restore count this page has already seen, so a page mounted later never replays one.
 	const restoreSeen = useRef(restore)
@@ -61,23 +58,22 @@ export function useArrivalFocus<T extends HTMLElement>(
 		if (arrival > 0) pending.current = via === "traverse" ? "return" : "arrival"
 	}, [arrival])
 
-	// A same-route Back or Forward pressed while this page's chunk was still loading bumped
-	// `restore` before restoreSeen existed, so the restore effect below never sees it. The press
-	// is still waiting, though: no page was mounted to take it. Treat it as that missed restore.
-	// pressLanded is false for a press whose popstate is still on its way; the restore effect
-	// takes that one when it lands. restoreSameRoute moves focus only if the button is now
-	// disabled and focus is on it or <body>.
+	// A restore no page has seen happened while this page was still loading. An arrival
+	// outranks it, as it does in the effect below.
+	// biome-ignore lint/correctness/useExhaustiveDependencies: runs once, at mount
 	useEffect(() => {
-		if (!pending.current && pressLanded(restoreSeen.current)) pending.current = "restore"
+		if (restore > handled.restore && !pending.current) pending.current = "restore"
+		handled.restore = Math.max(handled.restore, restore)
 	}, [])
 
 	// biome-ignore lint/correctness/useExhaustiveDependencies: restore is the trigger; token and settled are read
 	useEffect(() => {
 		if (restore === restoreSeen.current) return
 		restoreSeen.current = restore
+		handled.restore = Math.max(handled.restore, restore)
 		if (pending.current === "arrival" || pending.current === "return") return
-		if (token !== settled) pending.current = "restore"
-		else restoreSameRoute(window.history.state, ref.current, takePressed())
+		if (token !== settled || !settled) pending.current = "restore"
+		else restoreSameRoute(window.history.state, ref.current, takeDisabledPress())
 	}, [restore])
 
 	// arrival isn't read in the body, but a page that's ready from its very first render (the
@@ -88,9 +84,9 @@ export function useArrivalFocus<T extends HTMLElement>(
 		if (!pending.current || !settled) return
 		const reason = pending.current
 		pending.current = null
-		const pressed = takePressed()
 		if (reason === "restore") {
-			restoreSameRoute(window.history.state, ready ? ref.current : null, pressed)
+			const heading = ready ? ref.current : null
+			restoreSameRoute(window.history.state, heading, takeDisabledPress())
 			return
 		}
 		if (!ready || !ref.current) return
