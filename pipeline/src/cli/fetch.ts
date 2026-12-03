@@ -16,6 +16,7 @@ import {
 	mergeCrawlReports,
 	pagesToFetch,
 	readCrawlReport,
+	refusedUrls,
 	resumeFilter,
 	urlsByKommune,
 } from "../fetch/fetchPages.ts"
@@ -146,6 +147,8 @@ async function main(selection: readonly string[]): Promise<number> {
 			for (const signal of signals) process.off(signal, onStop)
 			wrapUp()
 		})
+		// Those pages leave the cache now, not when their 90 days run out.
+		cache.purge(Date.now(), { refused: refusedUrls(merged()) })
 		cache.save()
 		if (!dryRun) markRunFinished(pagesDir, runId)
 		console.log(formatFetchSummary(summary, merged()))

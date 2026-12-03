@@ -109,6 +109,53 @@ describe("failedKind", () => {
 		expect(failedKind(kommune(), mixed).kind).toBe("noPages")
 	})
 
+	it("says optedOut, never robots, when every page sits on a site that opted out by email", () => {
+		const skipped = (url: string, reason: "robots" | "optedOut") => ({
+			ok: false as const,
+			url,
+			reason,
+		})
+		const optedOut = report({ notFetched: [skipped(A, "optedOut"), skipped(B, "optedOut")] })
+		expect(failedKind(kommune(), optedOut)).toEqual({
+			kind: "optedOut",
+			reason: "every page on a site that opted out by email",
+		})
+		const both = report({ notFetched: [skipped(A, "robots"), skipped(B, "optedOut")] })
+		expect(failedKind(kommune(), both)).toEqual({
+			kind: "optedOut",
+			reason: "every page refused by an email opt-out or robots.txt",
+		})
+	})
+
+	it("says optedOut for pages on an opted-out site when the report predates the opt-out", () => {
+		expect(failedKind(kommune(), report(), [SITE, OTHER])).toEqual({
+			kind: "optedOut",
+			reason: "every page on a site that opted out by email",
+		})
+		expect(failedKind(kommune(), undefined, [SITE, OTHER]).kind).toBe("optedOut")
+	})
+
+	it("says optedOut when the own site opted out and discover left no page", () => {
+		expect(failedKind(kommune([]), report(), [SITE])).toEqual({
+			kind: "optedOut",
+			reason: "the kommune's own site opted out by email",
+		})
+		expect(failedKind(kommune([]), report()).kind).toBe("noPages")
+	})
+
+	it("ignores a stop a resumed run kept for a site that opted out since", () => {
+		const skipped = (url: string) => ({ ok: false as const, url, reason: "optedOut" as const })
+		const r = report({
+			hosts: [host(SITE, "timeout")],
+			notFetched: [skipped(A), skipped(B)],
+		})
+		expect(failedKind(kommune(), r).kind).toBe("timeout")
+		expect(failedKind(kommune(), r, [SITE])).toEqual({
+			kind: "optedOut",
+			reason: "every page on a site that opted out by email",
+		})
+	})
+
 	it("says no pages fetched when the report says nothing, or there is no report", () => {
 		expect(failedKind(kommune(), report())).toEqual({ kind: "noPages", reason: "no pages fetched" })
 		expect(failedKind(kommune(), undefined).kind).toBe("noPages")

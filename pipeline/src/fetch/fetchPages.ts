@@ -142,6 +142,17 @@ const CrawlReportFile = z.strictObject({
 
 // The crawl report in pages/report.json. undefined when there is none, or it does not parse or
 // fit (a report from before hosts carried their crawl delay). The file is never printed.
+// The pages fetch drops from the cache at the end of a run: robots.txt refuses them now, or they
+// now lead onto an opted-out site (a redirect, or their host's robots.txt redirecting there).
+// Built from the merged report, so a resumed run also drops what the stopped run refused.
+export function refusedUrls(report: CrawlReport): Set<string> {
+	return new Set(
+		report.notFetched
+			.filter((n) => n.reason === "robots" || n.reason === "optedOut")
+			.map((n) => n.url)
+	)
+}
+
 export function readCrawlReport(path: string): CrawlReport | undefined {
 	if (!existsSync(path)) return undefined
 	try {

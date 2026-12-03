@@ -1,5 +1,6 @@
-import { describe, expect, it } from "vitest"
+import { afterEach, beforeEach, describe, expect, it } from "vitest"
 import { sourceGate } from "../src/gates/source.ts"
+import { OPTED_OUT_HOSTS } from "../src/net/optOut.ts"
 import type { Register } from "../src/schema/common.ts"
 import { REGISTER_SOURCES } from "../src/sources/registers.ts"
 import { candidate, context, PAGE_URL } from "./helpers.ts"
@@ -22,6 +23,26 @@ describe("source gate", () => {
 	it("drops a URL robots.txt disallows", () => {
 		const result = sourceGate(candidate(), context({ robotsAllows: () => false }))
 		expect(result).toMatchObject({ pass: false, onFail: "drop" })
+	})
+
+	describe("on a site that opted out by email", () => {
+		// The test adds an entry and puts the list back as it found it.
+		const list = OPTED_OUT_HOSTS as string[]
+		let saved: string[] = []
+		beforeEach(() => {
+			saved = [...list]
+		})
+		afterEach(() => {
+			list.splice(0, list.length, ...saved)
+		})
+
+		it("drops the value as opted out, never as refused by robots.txt", () => {
+			list.push("hamar.kommune.no")
+			const result = sourceGate(candidate(), context({ robotsAllows: () => false }))
+			expect(result).toMatchObject({ pass: false, onFail: "drop" })
+			expect(JSON.stringify(result)).toContain("the site opted out by email")
+			expect(JSON.stringify(result)).not.toContain("robots.txt")
+		})
 	})
 
 	it("drops a host with no licence status recorded", () => {

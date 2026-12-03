@@ -62,6 +62,7 @@
 						"network",
 						"robotsUnreachable",
 						"robots",
+						"optedOut",
 						"noPages"
 					]
 				},

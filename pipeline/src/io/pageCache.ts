@@ -12,6 +12,7 @@ import { fileURLToPath } from "node:url"
 import { z } from "zod"
 import { ADAPTER_NAMES, type AdapterName } from "../adapters/types.ts"
 import type { Fetched } from "../net/crawler.ts"
+import { isOptedOutUrl, OPTED_OUT_HOSTS } from "../net/optOut.ts"
 import { HttpsUrl, UtcTimestamp } from "../schema/common.ts"
 import { writeFileAtomic, writeJsonAtomic } from "./files.ts"
 
@@ -112,14 +113,22 @@ export class PageCache {
 	readonly dir: string
 	readonly #dryRun: boolean
 	readonly #runId: string | undefined
+	readonly #optedOut: readonly string[]
 	readonly #entries = new Map<string, ManifestEntry>()
 	// False when the journal on disk ends in a cut-off line: the next line then starts with a
 	// line break of its own, so the cut-off text cannot swallow it.
 	#journalEndsClean = true
 
-	constructor(dir: string, options: { dryRun?: boolean; runId?: string } = {}) {
+	// optedOut is OPTED_OUT_HOSTS outside the tests. An entry on an opted-out site never loads,
+	// so every reader (extract, verify, suspect-sites, a dry run included) is blind to it from
+	// the moment the list names the site; purge then deletes its file.
+	constructor(
+		dir: string,
+		options: { dryRun?: boolean; runId?: string; optedOut?: readonly string[] } = {}
+	) {
 		this.dir = dir
 		this.#dryRun = options.dryRun ?? false
+		this.#optedOut = options.optedOut ?? OPTED_OUT_HOSTS
 		if (options.runId !== undefined) checkRunId(options.runId)
 		this.#runId = options.runId
 		this.#loadManifest()
@@ -177,16 +186,25 @@ export class PageCache {
 		this.#journalEndsClean = true
 	}
 
-	// Drops entries fetched more than 90 days ago, and deletes every page file no entry keeps
-	// (old pages, and leftovers from a run that stopped halfway). Every command purges before it
-	// puts, and save() writes what is left. The journal file stays: it is no page file, and a line
-	// for a purged page loads again only to be purged again, its file already gone.
-	purge(nowMs: number): number {
+	// Drops entries fetched more than 90 days ago, entries on a site that opted out by email,
+	// and entries whose URL or final URL robots.txt now refuses (refused, from fetch's crawl
+	// report). Then it deletes every page file no entry keeps: those pages, the files of entries
+	// that never loaded because their site opted out, and leftovers from a run that stopped
+	// halfway. discover and fetch purge, and save() writes what is left. The journal file stays:
+	// it is no page file, and a line for a purged page loads again only to be purged again, its
+	// file already gone.
+	purge(nowMs: number, options: { refused?: ReadonlySet<string> } = {}): number {
 		if (this.#dryRun || !existsSync(this.dir)) return 0
 		const cutoff = nowMs - MAX_AGE_DAYS * DAY_MS
+		const refused = options.refused ?? new Set<string>()
+		const drop = (e: ManifestEntry) =>
+			Date.parse(e.fetchedAt) < cutoff ||
+			this.#isOptedOut(e) ||
+			refused.has(e.url) ||
+			refused.has(e.finalUrl)
 		const keep = new Set<string>()
 		for (const [url, e] of this.#entries) {
-			if (Date.parse(e.fetchedAt) < cutoff) this.#entries.delete(url)
+			if (drop(e)) this.#entries.delete(url)
 			else keep.add(e.file)
 		}
 		let removed = 0
@@ -211,7 +229,13 @@ export class PageCache {
 			return
 		}
 		const parsed = Manifest.safeParse(data)
-		if (parsed.success) for (const e of parsed.data.entries) this.#entries.set(e.url, e)
+		if (!parsed.success) return
+		for (const e of parsed.data.entries) if (!this.#isOptedOut(e)) this.#entries.set(e.url, e)
+	}
+
+	// The URL asked for or the one a redirect ended on sits on an opted-out site.
+	#isOptedOut(e: ManifestEntry): boolean {
+		return isOptedOutUrl(e.url, this.#optedOut) || isOptedOutUrl(e.finalUrl, this.#optedOut)
 	}
 
 	#foldJournal(): void {
@@ -228,7 +252,10 @@ export class PageCache {
 				continue
 			}
 			const parsed = ManifestEntry.safeParse(data)
-			if (parsed.success) this.#entries.set(parsed.data.url, parsed.data)
+			if (!parsed.success) continue
+			// A later line for an opted-out URL still clears the earlier one it replaces.
+			if (this.#isOptedOut(parsed.data)) this.#entries.delete(parsed.data.url)
+			else this.#entries.set(parsed.data.url, parsed.data)
 		}
 	}
 }

@@ -8,6 +8,7 @@ import {
 	mergeCrawlReports,
 	pagesToFetch,
 	readCrawlReport,
+	refusedUrls,
 	resumeFilter,
 	urlsByKommune,
 } from "../src/fetch/fetchPages.ts"
@@ -114,6 +115,17 @@ describe("mergeCrawlReports", () => {
 			{ host: W, requests: 42, delayMs: 5_000 },
 		])
 		expect(merged.notFetched.map((n) => n.url)).toEqual([BOOKING_PAGE, B])
+	})
+
+	it("gives fetch's end-of-run purge the refused and opted-out pages of both runs, nothing else", () => {
+		const C = `${K}/c/`
+		const current: CrawlReport = {
+			hosts: [{ host: W, requests: 2, delayMs: 5_000 }],
+			notFetched: [{ ok: false, url: C, reason: "optedOut" }],
+		}
+		expect([...refusedUrls(mergeCrawlReports(previous, current, [A]))].sort()).toEqual(
+			[B, C].sort()
+		)
 	})
 
 	it("keeps a transient stop when the resumed run made no request to the host", () => {

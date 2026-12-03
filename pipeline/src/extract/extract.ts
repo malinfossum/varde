@@ -3,6 +3,7 @@ import { join } from "node:path"
 import { writeJsonAtomic } from "../io/files.ts"
 import { OfflineMissError } from "../io/offline.ts"
 import { DAY_MS, MAX_AGE_DAYS, type ManifestEntry, type PageCache } from "../io/pageCache.ts"
+import { isOptedOutUrl } from "../net/optOut.ts"
 import { isNavOfficeUrl, parseNavOffice } from "../registers/nav.ts"
 import {
 	type ExtractedCandidate,
@@ -158,8 +159,9 @@ export function extractScope(
 	for (const url of [...new Set(urls)].sort()) {
 		const entry = cache.get(url)
 		if (entry === undefined) {
-			if (options.offline === true && options.notFetched?.has(url) !== true)
-				throw new OfflineMissError(url)
+			// The cache hides a page on an opted-out site: no miss, it was never to be read.
+			const expected = options.notFetched?.has(url) === true || isOptedOutUrl(url)
+			if (options.offline === true && !expected) throw new OfflineMissError(url)
 			summary.notInCache++
 			continue
 		}

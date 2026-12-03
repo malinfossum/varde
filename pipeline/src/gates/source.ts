@@ -1,3 +1,4 @@
+import { isOptedOutUrl } from "../net/optOut.ts"
 import { REGISTER_SOURCES } from "../sources/registers.ts"
 import { siteHost } from "../text/normalise.ts"
 import { drop, type Gate, type Origin, pass } from "./types.ts"
@@ -16,6 +17,10 @@ export const sourceGate: Gate = (c, ctx) => {
 	if (url.protocol !== "https:") return drop("source", "the source is not HTTPS")
 	const host = url.hostname.toLowerCase()
 	if (!ctx.allowedHosts.has(host)) return drop("source", `${host} is not on the allow-list`)
+	// An opted-out site's pages left the cache, so robotsAllows would blame robots.txt for them.
+	// A page on another host that redirected onto the site is still dropped as robots: the gate
+	// sees the URL asked for, not where it led.
+	if (isOptedOutUrl(c.sourceUrl)) return drop("source", "the site opted out by email")
 	if (!ctx.robotsAllows(c.sourceUrl)) return drop("source", "robots.txt disallows this URL")
 	// A reviewed register value still comes from the register's own host, under a licence that
 	// is not pending.

@@ -6,17 +6,19 @@ import { join } from "node:path"
 // verify --resume re-runs a kommune whose lock holds another one. Bump it with every change to a
 // gate, a field rule, the address rule or Kartverket's reader, and set RULES_FINGERPRINT to match:
 // test/rules.test.ts fails until the two move together.
-export const RULES_VERSION = 31
+export const RULES_VERSION = 32
 
 // rulesFingerprint over this repo's rule files when RULES_VERSION was last set. A hash of source
 // code, not of page data.
 export const RULES_FINGERPRINT =
-	"sha256:08dacaed31cdc7e1460f7c141bb8b128ddca860847707e727be6f22a5bdf8997"
+	"sha256:a39a248eefedb5cd8bcec0a1b0b7fde6d8600ccc29a6afc8c1c3f73ce9865207"
 
 // The code that decides a lock's values: every file verify.ts imports, outside src/net/ and
 // src/io/ (ruleGaps checks this). A formatting-only change asks for a bump too: that costs one
 // full verify from the local caches, a few minutes. One file under src/net/ is listed by name:
 // failed.ts settles a kommune through wwwTwin in allowList.ts, so that file decides a lock too.
+// src/net/optOut.ts stays out on purpose, like robots.txt: an opt-out entry must not ask for a
+// rules bump. A change to how it matches a host should bump RULES_VERSION by hand.
 export const RULE_PATHS: readonly string[] = [
 	"src/adapters/",
 	"src/answerKey/schema.ts",

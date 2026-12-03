@@ -2,6 +2,7 @@ import { getDomain } from "tldts"
 import { httpsHost } from "../text/normalise.ts"
 import type { AllowList } from "./allowList.ts"
 import { type Clock, isoSeconds } from "./clock.ts"
+import { isOptedOutHost, OPTED_OUT_HOSTS } from "./optOut.ts"
 import {
 	ALLOW_ALL,
 	DISALLOW_ALL,
@@ -28,6 +29,8 @@ export const SKIP_REASONS = [
 	"notHttps",
 	"notAllowListed",
 	"robots",
+	// The owner asked by email that VardeBot stays off (OPTED_OUT_HOSTS in optOut.ts).
+	"optedOut",
 	"hostSkipped",
 	"httpStatus",
 	"wrongType",
@@ -117,6 +120,9 @@ type HostState = {
 	tooMany: number
 	robots?: Promise<Robots>
 	stopped?: HostStop
+	// The host's robots.txt redirects onto a site that opted out by email: the host has moved
+	// there, so its pages are skipped as optedOut, and the host is not stopped.
+	movedToOptedOut?: true
 }
 
 export function retryAfterMs(value: string | undefined, nowMs: number): number | undefined {
@@ -152,14 +158,22 @@ export class Crawler {
 	readonly #transport: Transport
 	readonly #clock: Clock
 	readonly #allow: AllowList
+	readonly #optedOut: readonly string[]
 	readonly #hosts = new Map<string, HostState>()
 	readonly #queues = new Map<string, Queue>()
 	readonly #notFetched: NotFetched[] = []
 
-	constructor(options: { transport: Transport; clock: Clock; allowList: AllowList }) {
+	// optedOut is OPTED_OUT_HOSTS outside the tests.
+	constructor(options: {
+		transport: Transport
+		clock: Clock
+		allowList: AllowList
+		optedOut?: readonly string[]
+	}) {
 		this.#transport = options.transport
 		this.#clock = options.clock
 		this.#allow = options.allowList
+		this.#optedOut = options.optedOut ?? OPTED_OUT_HOSTS
 	}
 
 	readonly get: Get = async (url, kind) => {
@@ -178,11 +192,11 @@ export class Crawler {
 		return tooMany
 	}
 
-	// A host's robots.txt, read once per run. undefined when the host is off the allow-list
-	// or stopped.
+	// A host's robots.txt, read once per run. undefined when the host is off the allow-list,
+	// opted out by email, or stopped.
 	async robots(host: string): Promise<Robots | undefined> {
 		const key = host.toLowerCase()
-		if (!this.#allow.has(key)) return undefined
+		if (!this.#allow.has(key) || isOptedOutHost(key, this.#optedOut)) return undefined
 		const state = this.#state(key)
 		state.robots ??= this.#readRobots(key)
 		const robots = await state.robots
@@ -205,11 +219,16 @@ export class Crawler {
 		): NotFetched => ({ ok: false, url: original, reason, ...extra })
 		const target = parseUrl(current)
 		if (target === undefined || target.protocol !== "https:") return skip("notHttps")
+		// An email opt-out (OPTED_OUT_HOSTS) works like Disallow: /, and robots.txt is not read
+		// either. A redirect onto such a host ends here too, before any request to it, whether or
+		// not the host is allow-listed.
+		if (isOptedOutHost(target.hostname, this.#optedOut)) return skip("optedOut")
 		// The whole URL is checked, not just its hostname: a port or user info never gets past.
 		const host = httpsHost(target.href)
 		if (host === undefined || !this.#allow.has(host)) return skip("notAllowListed")
 		const robots = await this.robots(host)
 		const state = this.#state(host)
+		if (state.movedToOptedOut === true) return skip("optedOut")
 		if (robots === undefined || state.stopped !== undefined) return skip("hostSkipped")
 		if (robots.visitTime !== undefined && !inVisitWindow(this.#clock.now(), robots.visitTime)) {
 			state.stopped ??= "visitTime"
@@ -266,6 +285,11 @@ export class Crawler {
 			const location = res.headers.location
 			if (res.status >= 300 && res.status < 400 && location !== undefined) {
 				const next = parseUrl(location, url)
+				// A redirect onto a site that opted out ends here, before any request to it.
+				if (next !== undefined && isOptedOutHost(next.hostname, this.#optedOut)) {
+					state.movedToOptedOut = true
+					return DISALLOW_ALL
+				}
 				// Rules come only from an allow-listed HTTPS host; anything else keeps the host out.
 				if (
 					next === undefined ||
