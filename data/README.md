@@ -119,8 +119,8 @@ on Om Varde («VardeBot»). An opt-out I honor goes into `OPTED_OUT_HOSTS`
 next run the crawler treats that site as `Disallow: /` and never reads its robots.txt or follows
 a redirect onto it. The page cache hides every cached page from the site as soon as the entry is
 in, so extract, verify and suspect-sites never read one, and the next discover or fetch deletes
-the files. After adding an entry I run extract and then verify, so the locks drop what came from
-the site. When pages on another host now redirect onto the site, I run fetch first: only a fresh
+the files. After adding an entry I run extract and then a full verify (not `--resume`, which
+skips a kommune whose inputs did not move), so the locks drop what came from the site. When pages on another host now redirect onto the site, I run fetch first: only a fresh
 crawl sees the new redirect, and fetch then drops the old copies of those pages. A kommune whose
 every page sits on such a site, or whose own site opted out and left no page, gets the failure
 kind `optedOut`, not `robots` or `noPages`.
