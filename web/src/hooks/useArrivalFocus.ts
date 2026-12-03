@@ -1,6 +1,6 @@
 import { type RefObject, useEffect, useRef } from "react"
 import { useArrival } from "../navigation.ts"
-import { restoreSameRoute, returnToLink, takePressed } from "../services/returnFocus.ts"
+import { hasPressed, restoreSameRoute, returnToLink, takePressed } from "../services/returnFocus.ts"
 
 // Moves focus to a page's heading after a route change (arrival > 0) once the page is ready,
 // and on demand (requestFocus) for the pager. Scroll first, then focus without a second
@@ -55,6 +55,14 @@ export function useArrivalFocus<T extends HTMLElement>(
 	useEffect(() => {
 		if (arrival > 0) pending.current = via === "traverse" ? "return" : "arrival"
 	}, [arrival])
+
+	// A same-route Back or Forward pressed while this page's chunk was still loading bumped
+	// `restore` before restoreSeen existed, so the restore effect below never sees it. The press
+	// is still waiting, though: no page was mounted to take it. Treat it as that missed restore.
+	// restoreSameRoute moves focus only if the button is now disabled and focus is on it or <body>.
+	useEffect(() => {
+		if (!pending.current && hasPressed()) pending.current = "restore"
+	}, [])
 
 	// biome-ignore lint/correctness/useExhaustiveDependencies: restore is the trigger; token and settled are read
 	useEffect(() => {

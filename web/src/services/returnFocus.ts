@@ -9,6 +9,11 @@ export function notePress(button: HTMLButtonElement): void {
 	pressed = button
 }
 
+// A press no page has taken yet: one made while a lazy page was still loading.
+export function hasPressed(): boolean {
+	return pressed !== null
+}
+
 export function takePressed(): HTMLButtonElement | null {
 	const button = pressed
 	pressed = null
