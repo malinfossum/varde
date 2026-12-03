@@ -538,7 +538,7 @@ describe("crawler: an email opt-out", () => {
 			url: `${B}/flyttet/`,
 			reason: "optedOut",
 		})
-		expect(web.calls.filter((call) => call.startsWith(A))).toEqual([])
+		expect(web.calls.filter((call) => new URL(call).host === new URL(A).host)).toEqual([])
 	})
 })
 
