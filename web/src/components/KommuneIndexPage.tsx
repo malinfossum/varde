@@ -39,8 +39,9 @@ export function KommuneIndexPage({ arrival }: { arrival: number }) {
 			cancelled = true
 		}
 	}, [lang, baked, attempt])
-	// Retry removes the button that has focus; the content it brings takes focus once it lands.
-	const { ref, focusAfterAnswer } = useArrivalFocus<HTMLHeadingElement>(
+	// Retry removes the button that has focus. Once the page loads it starts from its top with the
+	// heading focused, as the arrival the failed load used up would have.
+	const { ref, arriveAfterAnswer } = useArrivalFocus<HTMLHeadingElement>(
 		arrival,
 		state.kind === "ready",
 		state.kind !== "loading"
@@ -51,7 +52,7 @@ export function KommuneIndexPage({ arrival }: { arrival: number }) {
 		return (
 			<ErrorState
 				onRetry={() => {
-					focusAfterAnswer()
+					arriveAfterAnswer()
 					setAttempt((n) => n + 1)
 				}}
 			/>

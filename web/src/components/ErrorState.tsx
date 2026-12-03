@@ -3,12 +3,12 @@ import { useTranslation } from "../i18n/LanguageProvider.tsx"
 import { telHref } from "../services/emergency.ts"
 
 // level 1 is for when this is the only content on the page (a lone fetch failure, or the
-// catalog and resources failing together — ListPage never stacks two ErrorStates). level 2 is
+// catalog and resources failing together; ListPage never stacks two ErrorStates). level 2 is
 // for when the catalog fails but something else (loading, empty, or results) is still the
 // page's primary content: the catalog panel becomes a secondary region instead of the heading.
 export function ErrorState({ onRetry, level = 1 }: { onRetry: () => void; level?: 1 | 2 }) {
 	const t = useTranslation()
-	// The strip above every page already carries 110/112/113 — the only fallback worth
+	// The strip above every page already carries 110/112/113. The only fallback worth
 	// repeating here is Legevakt, since a failed directory is exactly when "who do I call
 	// instead" matters most.
 	const legevakt = nationalFallbacks.filter((service) => service.id === 3)
@@ -24,7 +24,7 @@ export function ErrorState({ onRetry, level = 1 }: { onRetry: () => void; level?
 				<h2 className="text-xl text-fg">{t("error.heading")}</h2>
 			)}
 			<p>{t("error.help")}</p>
-			{/* The directory being down must never mean "no number to call" — the national lines
+			{/* The directory being down must never mean "no number to call": the national lines
 			    are always reachable and live in the bundle, not behind the failed request. */}
 			<p>{t("error.fallbacks")}</p>
 			<ul

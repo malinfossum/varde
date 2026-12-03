@@ -11,8 +11,8 @@ import {
 // and on demand (requestFocus) for the pager. Scroll first, then focus without a second
 // scroll: focus() alone centers the element in Chromium.
 //
-// The two cases scroll differently. An arrival shows the page from its top — acute strip,
-// header and (on /sok) the search box included; scrolling the heading itself into view put
+// The two cases scroll differently. An arrival shows the page from its top: acute strip,
+// header and (on /sok) the search box included. Scrolling the heading itself into view put
 // all of that above the fold, so a category chip or the "Varde" link seemed to land mid-page.
 // The pager pins the results heading to the top instead: it sits far below that heading and
 // the user just pressed a button down there.
@@ -20,13 +20,15 @@ import {
 // `settled` (defaults to `ready`) must go true whenever the consumer's request finishes, ready
 // or not. Without that distinction a `pending` flag set by an arrival or a requestFocus() call
 // would survive an error or an empty result forever, waiting for the next `ready` render to
-// consume it — and that next `ready` render can be a later, unrelated load (say, the user
-// typing a new search after a retry), which would then steal focus out from under them.
+// consume it. That next `ready` render can be a later, unrelated load (say, the user typing a
+// new search after a retry), which would then steal focus out from under them. A page that
+// settles without being ready (an error, a not-found page) gives focus to the focusable <h1>
+// it shows instead, if any.
 //
 // `token` (defaults to `settled`) is what the second effect actually keys its re-run on. A
 // request answered from an already-settled cache (services/data.ts's peekIndex) can leave
-// `ready`/`settled` at the exact same value across the whole request — a page-2 click never
-// passes through "loading" when the index is already in memory — so requestFocus() would have
+// `ready`/`settled` at the exact same value across the whole request (a page-2 click never
+// passes through "loading" when the index is already in memory), so requestFocus() would have
 // nothing left to re-trigger the effect with. Passing the freshly computed result object as
 // `token` gives every distinct answer its own identity even when its ready/settled booleans
 // don't change; a caller that never has this problem can leave it out.
@@ -51,20 +53,27 @@ export function useArrivalFocus<T extends HTMLElement>(
 	ready: boolean,
 	settled: boolean = ready,
 	token: unknown = settled
-): { ref: RefObject<T | null>; requestFocus: () => void; focusAfterAnswer: () => void } {
+): {
+	ref: RefObject<T | null>
+	requestFocus: () => void
+	focusAfterAnswer: () => void
+	arriveAfterAnswer: () => void
+} {
 	const ref = useRef<T>(null)
 	const { via, restore, handled } = useArrival()
 	const pending = useRef<"arrival" | "return" | "restore" | "request" | "focus" | null>(null)
 	// The restore count this page has already seen, so a page mounted later never replays one.
 	const restoreSeen = useRef(restore)
 
-	// The scroll comes back; focus moves only when the pressed button is now disabled. A page that
-	// settled without its content has no heading behind the ref, so the focusable <h1> it shows
-	// instead (the error or not-found heading) stands in. With no heading at all the press keeps
-	// waiting rather than being spent.
+	// The page's heading. A page that settled without its content has no heading behind the ref,
+	// so the focusable <h1> it shows instead (the error or not-found heading) stands in.
+	const shownHeading = () =>
+		(ready ? ref.current : null) ?? document.querySelector<HTMLElement>("main h1[tabindex='-1']")
+
+	// The scroll comes back; focus moves only when the pressed button is now disabled. With no
+	// heading at all the press keeps waiting rather than being spent.
 	const restoreHere = () => {
-		const heading =
-			(ready ? ref.current : null) ?? document.querySelector<HTMLElement>("main h1[tabindex='-1']")
+		const heading = shownHeading()
 		restoreSameRoute(window.history.state, heading, heading ? takeDisabledPress() : null)
 	}
 
@@ -92,7 +101,7 @@ export function useArrivalFocus<T extends HTMLElement>(
 	}, [restore])
 
 	// arrival isn't read in the body, but a page that's ready from its very first render (the
-	// landing placeholder, NotFoundState) never toggles `ready` — without arrival as a trigger
+	// landing placeholder, NotFoundState) never toggles `ready`. Without arrival as a trigger
 	// too, a later arrival on such a page would set `pending` and nothing would ever consume it.
 	// biome-ignore lint/correctness/useExhaustiveDependencies: arrival and token are deliberate triggers
 	useEffect(() => {
@@ -106,15 +115,16 @@ export function useArrivalFocus<T extends HTMLElement>(
 			restoreHere()
 			return
 		}
-		if (!ready || !ref.current) return
-		if (reason === "return" && returnToLink(window.history.state)) return
+		const heading = shownHeading()
+		if (!heading) return
+		if (reason === "return" && ready && returnToLink(window.history.state)) return
 		if (reason === "focus") {
-			ref.current.focus({ preventScroll: true })
+			heading.focus({ preventScroll: true })
 			return
 		}
-		if (reason === "request") ref.current.scrollIntoView({ block: "start" })
+		if (reason === "request") heading.scrollIntoView({ block: "start" })
 		else window.scrollTo({ top: 0 })
-		ref.current.focus({ preventScroll: true })
+		heading.focus({ preventScroll: true })
 	}, [ready, settled, arrival, token])
 
 	return {
@@ -124,6 +134,11 @@ export function useArrivalFocus<T extends HTMLElement>(
 		},
 		focusAfterAnswer: () => {
 			pending.current = "focus"
+		},
+		// For Retry on a page that failed as a whole: once it loads, it starts from its top with
+		// the heading focused, as the arrival the failure used up would have.
+		arriveAfterAnswer: () => {
+			pending.current = "arrival"
 		},
 	}
 }

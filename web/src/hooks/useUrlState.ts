@@ -101,6 +101,8 @@ export function useUrlState() {
 			const here = window.location
 			if (url.hash === "" || url.origin !== here.origin) return
 			if (url.pathname !== here.pathname || url.search !== here.search) return
+			// The new entry drops the ones ahead, so a waiting Back or Forward press is over.
+			clearPress()
 			window.history.replaceState(mergeEntry(window.history.state, { scrollY: window.scrollY }), "")
 		}
 		const { counter } = historyEvents

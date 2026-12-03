@@ -58,15 +58,18 @@ test("catalog and resources both failing shows one error state whose retry refet
 // keyboard or screen reader user isn't left on <body>.
 test("a retry that succeeds moves focus to the page's heading", async () => {
 	stubApiDown()
+	const scrollTo = vi.spyOn(window, "scrollTo").mockImplementation(() => {})
 	const user = userEvent.setup()
 	window.history.pushState(null, "", "/resources/1")
 	render(<App />)
 	await screen.findByRole("heading", { name: "Noe gikk galt" })
-	vi.restoreAllMocks()
+	vi.mocked(globalThis.fetch).mockRestore()
 	stubDataFiles({ resources: [makeResource({ id: 1, name: "NAV Hamar" })] })
 	await user.click(screen.getByRole("button", { name: "Prøv igjen" }))
 	const heading = await screen.findByRole("heading", { level: 1, name: "NAV Hamar" })
 	await waitFor(() => expect(heading).toHaveFocus())
+	// It starts from its top, as the arrival the failed load used up would have.
+	expect(scrollTo).toHaveBeenLastCalledWith({ top: 0 })
 })
 
 test("a failed fetch is announced in the live region instead of leaving 'Laster …' standing", async () => {

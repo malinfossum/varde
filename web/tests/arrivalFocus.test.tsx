@@ -389,3 +389,17 @@ test("a restore with no heading to focus leaves the press waiting", () => {
 	rerender(<ReturnProbe arrival={0} ready={false} settled={true} restore={1} />)
 	expect(takeDisabledPress()).toBe(button)
 })
+
+// The page failed to load: the arrival lands on the error heading, not on <body>.
+test("an arrival on a page that failed to load focuses the error heading", () => {
+	vi.spyOn(window, "scrollTo").mockImplementation(() => {})
+	window.history.replaceState({ idx: 1 }, "", "/kommune/hamar")
+	render(
+		<ReturnProbe arrival={1} ready={false} settled={true} via="push">
+			<main>
+				<h1 tabIndex={-1}>Noe gikk galt</h1>
+			</main>
+		</ReturnProbe>
+	)
+	expect(screen.getByRole("heading", { name: "Noe gikk galt" })).toHaveFocus()
+})

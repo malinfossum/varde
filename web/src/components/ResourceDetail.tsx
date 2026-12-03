@@ -35,8 +35,9 @@ export function ResourceDetail({ id, arrival = 0 }: { id: number; arrival?: numb
 			: { kind: "loading" }
 	)
 	const [attempt, setAttempt] = useState(0)
-	// Retry removes the button that has focus; the content it brings takes focus once it lands.
-	const { ref: heading, focusAfterAnswer } = useArrivalFocus<HTMLHeadingElement>(
+	// Retry removes the button that has focus. Once the page loads it starts from its top with the
+	// heading focused, as the arrival the failed load used up would have.
+	const { ref: heading, arriveAfterAnswer } = useArrivalFocus<HTMLHeadingElement>(
 		arrival,
 		state.kind === "ready",
 		state.kind !== "loading"
@@ -87,7 +88,7 @@ export function ResourceDetail({ id, arrival = 0 }: { id: number; arrival?: numb
 		return (
 			<ErrorState
 				onRetry={() => {
-					focusAfterAnswer()
+					arriveAfterAnswer()
 					clearIndexCache()
 					setAttempt((n) => n + 1)
 				}}

@@ -200,6 +200,21 @@ test("any navigation clears a press that is still waiting, a replace too", () =>
 	expect(takeDisabledPress()).toBeNull()
 })
 
+// The skip link makes a new entry without the router and drops the ones ahead.
+test("a same-page fragment link clears a press that is still waiting", () => {
+	window.history.replaceState(null, "", "/om")
+	renderHook(() => useUrlState())
+	const link = document.createElement("a")
+	link.href = "#main"
+	document.body.append(link)
+	const button = document.createElement("button")
+	notePress(button)
+	link.dispatchEvent(new MouseEvent("click", { bubbles: true, cancelable: true }))
+	link.remove()
+	button.disabled = true
+	expect(takeDisabledPress()).toBeNull()
+})
+
 test("without the Navigation API the counter follows pushes and traversals", () => {
 	window.history.replaceState(null, "", "/")
 	const { result } = renderHook(() => useUrlState())
