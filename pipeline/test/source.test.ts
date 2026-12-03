@@ -1,4 +1,4 @@
-import { afterEach, describe, expect, it } from "vitest"
+import { afterEach, beforeEach, describe, expect, it } from "vitest"
 import { sourceGate } from "../src/gates/source.ts"
 import { OPTED_OUT_HOSTS } from "../src/net/optOut.ts"
 import type { Register } from "../src/schema/common.ts"
@@ -26,10 +26,14 @@ describe("source gate", () => {
 	})
 
 	describe("on a site that opted out by email", () => {
-		// The list is empty in the repo; the test fills it and empties it again.
+		// The test adds an entry and puts the list back as it found it.
 		const list = OPTED_OUT_HOSTS as string[]
+		let saved: string[] = []
+		beforeEach(() => {
+			saved = [...list]
+		})
 		afterEach(() => {
-			list.length = 0
+			list.splice(0, list.length, ...saved)
 		})
 
 		it("drops the value as opted out, never as refused by robots.txt", () => {

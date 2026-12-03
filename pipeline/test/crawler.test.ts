@@ -507,6 +507,20 @@ describe("crawler: an email opt-out", () => {
 		)
 	})
 
+	it("says optedOut, not notAllowListed, for a redirect onto an opted-out site off the allow-list", async () => {
+		const allowList = new AllowList([
+			{ host: "www.annen.kommune.no", kind: "kommune", licence: "ownPage" },
+		])
+		const web = fakeWeb({ [`${B}/flyttet/`]: redirect("https://www.ukjent.no/ny/") })
+		const crawler = new Crawler({
+			transport: web.transport,
+			clock: new FakeClock(),
+			allowList,
+			optedOut: ["ukjent.no"],
+		})
+		expect(await crawler.get(`${B}/flyttet/`, "html")).toMatchObject({ reason: "optedOut" })
+	})
+
 	it("never follows a page's redirect onto an opted-out site", async () => {
 		const allowList = new AllowList([
 			{ host: "www.eksempel.kommune.no", kind: "kommune", licence: "ownPage" },

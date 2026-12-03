@@ -7,6 +7,7 @@ import { AddressCache } from "../src/io/addressCache.ts"
 import { writeJsonAtomic } from "../src/io/files.ts"
 import { OfflineMissError, offlineGet } from "../src/io/offline.ts"
 import { PageCache } from "../src/io/pageCache.ts"
+import { OPTED_OUT_HOSTS } from "../src/net/optOut.ts"
 import { AddressLookupError } from "../src/registers/kartverket.ts"
 import type { CuratedFile } from "../src/schema/curated.ts"
 import { unfinishedReason, verifyEach, verifyKommune } from "../src/verify/verify.ts"
@@ -65,6 +66,20 @@ describe("extract --offline", () => {
 		expect(() => extractScope("3405", [BV, MISSING], cache, CTX, NOW, { offline: true })).toThrow(
 			`offline: not in the cache: ${MISSING}`
 		)
+	})
+
+	it("takes a page on an opted-out site as no miss: the cache hides it on purpose", () => {
+		const { cache } = cachedRoot()
+		const list = OPTED_OUT_HOSTS as string[]
+		const saved = [...list]
+		list.push("ikke-listet.no")
+		try {
+			const away = "https://www.ikke-listet.no/side/"
+			const { summary } = extractScope("3405", [BV, away], cache, CTX, NOW, { offline: true })
+			expect(summary).toMatchObject({ pages: 1, notInCache: 1 })
+		} finally {
+			list.splice(0, list.length, ...saved)
+		}
 	})
 
 	it("counts a page fetch recorded as not fetched, as an online run does", () => {

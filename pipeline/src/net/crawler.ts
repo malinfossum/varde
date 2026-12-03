@@ -219,12 +219,13 @@ export class Crawler {
 		): NotFetched => ({ ok: false, url: original, reason, ...extra })
 		const target = parseUrl(current)
 		if (target === undefined || target.protocol !== "https:") return skip("notHttps")
+		// An email opt-out (OPTED_OUT_HOSTS) works like Disallow: /, and robots.txt is not read
+		// either. A redirect onto such a host ends here too, before any request to it, whether or
+		// not the host is allow-listed.
+		if (isOptedOutHost(target.hostname, this.#optedOut)) return skip("optedOut")
 		// The whole URL is checked, not just its hostname: a port or user info never gets past.
 		const host = httpsHost(target.href)
 		if (host === undefined || !this.#allow.has(host)) return skip("notAllowListed")
-		// An email opt-out (OPTED_OUT_HOSTS) works like Disallow: /, and robots.txt is not read
-		// either. A redirect onto such a host ends here too, before any request to it.
-		if (isOptedOutHost(host, this.#optedOut)) return skip("optedOut")
 		const robots = await this.robots(host)
 		const state = this.#state(host)
 		if (state.movedToOptedOut === true) return skip("optedOut")

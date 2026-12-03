@@ -230,6 +230,12 @@ describe("fetchSettled", () => {
 		expect(fetchSettled(kommune(), { hosts: [], notFetched: [refused] })).toBe(true)
 	})
 
+	it("is settled for a page on an opted-out site, whatever the report predating the opt-out says", () => {
+		const optedOut = ["eksempel.kommune.no"]
+		expect(fetchSettled(kommune(), { hosts: [], notFetched: [] }, optedOut)).toBe(true)
+		expect(fetchSettled(kommune(), undefined, optedOut)).toBe(true)
+	})
+
 	it("is not settled when a page is neither cached nor listed, as a fetch stopped with Ctrl+C leaves it", () => {
 		expect(fetchSettled(kommune(), { hosts: [], notFetched: [] })).toBe(false)
 		expect(fetchSettled(kommune(), undefined)).toBe(false)

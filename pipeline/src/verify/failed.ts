@@ -2,7 +2,7 @@ import { type RenameIo, writeLockFile } from "../curate/write.ts"
 import type { KommuneDiscovery } from "../discover/types.ts"
 import { wwwTwin } from "../net/allowList.ts"
 import type { CrawlReport, HostLine } from "../net/crawler.ts"
-import { isOptedOutHost, OPTED_OUT_HOSTS } from "../net/optOut.ts"
+import { isOptedOutHost, isOptedOutUrl, OPTED_OUT_HOSTS } from "../net/optOut.ts"
 import type { FailedKind, LockFailure, LockFile, LockInputs } from "../schema/lock.ts"
 import { httpsHost } from "../text/normalise.ts"
 import { lockPath, type VerifyCounts } from "./verify.ts"
@@ -79,12 +79,14 @@ export function failedKind(
 		own[0] ??
 		pageLines[0]
 	if (line?.stopped !== undefined) return hostStopped(line.host, line.stopped)
+	// A page on an opted-out site counts as refused by the opt-out even when the report predates it.
 	const reasons = new Map(
 		(report?.notFetched ?? []).map((n): [string, string] => [n.url, n.reason])
 	)
-	const refusedBy = (reason: string) => k.pages.every((p) => reasons.get(p.url) === reason)
+	const reasonFor = (url: string) => (isOptedOutUrl(url, optedOut) ? "optedOut" : reasons.get(url))
+	const refusedBy = (reason: string) => k.pages.every((p) => reasonFor(p.url) === reason)
 	const refusedByEither = k.pages.every((p) => {
-		const reason = reasons.get(p.url)
+		const reason = reasonFor(p.url)
 		return reason === "robots" || reason === "optedOut"
 	})
 	// An email opt-out gets its own kind, so a lock never blames robots.txt alone for a site whose
@@ -121,8 +123,15 @@ export function ownSiteStopTransient(
 // stop. A redirect to a third host is not followed here: the line names the URL asked for, not
 // the host that stopped. A kommune that is not settled is not finished: it gets no failed lock.
 // A kommune with no pages to fetch is settled.
-export function fetchSettled(k: KommuneDiscovery, report: CrawlReport | undefined): boolean {
-	if (k.pages.length === 0) return true
+// A page on an opted-out site is settled whatever the report says: the cache hides it, so verify
+// can run straight after extract once an entry is added, with no fetch in between.
+export function fetchSettled(
+	k: KommuneDiscovery,
+	report: CrawlReport | undefined,
+	optedOut: readonly string[] = OPTED_OUT_HOSTS
+): boolean {
+	const pages = k.pages.filter((p) => !isOptedOutUrl(p.url, optedOut))
+	if (pages.length === 0) return true
 	if (report === undefined) return false
 	const stopped = new Set(report.hosts.filter((h) => h.stopped !== undefined).map((h) => h.host))
 	const hostStopped = (url: string) => {
@@ -134,7 +143,7 @@ export function fetchSettled(k: KommuneDiscovery, report: CrawlReport | undefine
 			.filter((n) => n.reason !== "hostSkipped" || hostStopped(n.url))
 			.map((n) => n.url)
 	)
-	return k.pages.every((p) => settled.has(p.url))
+	return pages.every((p) => settled.has(p.url))
 }
 
 // A kommune that came through with no pages still gets a lock: no units, and why.

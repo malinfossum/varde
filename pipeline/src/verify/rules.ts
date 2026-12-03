@@ -11,12 +11,14 @@ export const RULES_VERSION = 32
 // rulesFingerprint over this repo's rule files when RULES_VERSION was last set. A hash of source
 // code, not of page data.
 export const RULES_FINGERPRINT =
-	"sha256:bdcf9e2af7808c777730551ca59984b58db91d7a6c9563a96c20322bb4f883e7"
+	"sha256:f2b5717f1c909bcbff25df2226093c2b01a62ed1bf0a0c6d74132becc41932c1"
 
 // The code that decides a lock's values: every file verify.ts imports, outside src/net/ and
 // src/io/ (ruleGaps checks this). A formatting-only change asks for a bump too: that costs one
 // full verify from the local caches, a few minutes. One file under src/net/ is listed by name:
 // failed.ts settles a kommune through wwwTwin in allowList.ts, so that file decides a lock too.
+// src/net/optOut.ts stays out on purpose, like robots.txt: an opt-out entry must not ask for a
+// rules bump. A change to how it matches a host should bump RULES_VERSION by hand.
 export const RULE_PATHS: readonly string[] = [
 	"src/adapters/",
 	"src/answerKey/schema.ts",
