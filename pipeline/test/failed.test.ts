@@ -135,6 +135,14 @@ describe("failedKind", () => {
 		expect(failedKind(kommune(), undefined, [SITE, OTHER]).kind).toBe("optedOut")
 	})
 
+	it("says optedOut when the own site opted out and discover left no page", () => {
+		expect(failedKind(kommune([]), report(), [SITE])).toEqual({
+			kind: "optedOut",
+			reason: "the kommune's own site opted out by email",
+		})
+		expect(failedKind(kommune([]), report()).kind).toBe("noPages")
+	})
+
 	it("ignores a stop a resumed run kept for a site that opted out since", () => {
 		const skipped = (url: string) => ({ ok: false as const, url, reason: "optedOut" as const })
 		const r = report({

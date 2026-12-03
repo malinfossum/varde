@@ -100,6 +100,12 @@ export function failedKind(
 	if (k.pages.length > 0 && refusedByEither) {
 		return { kind: "optedOut", reason: "every page refused by an email opt-out or robots.txt" }
 	}
+	// After the opt-out, discover reads no sitemap on the own site, so its pages are gone from
+	// k.pages and none of the checks above can name the opt-out.
+	const site = k.site?.host
+	if (site !== undefined && isOptedOutHost(site, optedOut)) {
+		return { kind: "optedOut", reason: "the kommune's own site opted out by email" }
+	}
 	return { kind: "noPages", reason: "no pages fetched" }
 }
 

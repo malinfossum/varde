@@ -16,6 +16,7 @@ import {
 	mergeCrawlReports,
 	pagesToFetch,
 	readCrawlReport,
+	refusedUrls,
 	resumeFilter,
 	urlsByKommune,
 } from "../fetch/fetchPages.ts"
@@ -146,15 +147,8 @@ async function main(selection: readonly string[]): Promise<number> {
 			for (const signal of signals) process.off(signal, onStop)
 			wrapUp()
 		})
-		// A page robots.txt refuses now, or one that now leads onto an opted-out site (a redirect,
-		// or its host's robots.txt redirecting there), leaves the cache now, not when its 90 days
-		// run out.
-		const refused = new Set(
-			merged()
-				.notFetched.filter((n) => n.reason === "robots" || n.reason === "optedOut")
-				.map((n) => n.url)
-		)
-		cache.purge(Date.now(), { refused })
+		// Those pages leave the cache now, not when their 90 days run out.
+		cache.purge(Date.now(), { refused: refusedUrls(merged()) })
 		cache.save()
 		if (!dryRun) markRunFinished(pagesDir, runId)
 		console.log(formatFetchSummary(summary, merged()))
