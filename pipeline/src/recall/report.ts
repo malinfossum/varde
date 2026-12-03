@@ -2,6 +2,7 @@ import type { AnswerKey, KeyRow } from "../answerKey/schema.ts"
 import { looksLikeService } from "../discover/pathWords.ts"
 import type { DiscoverReport, KommuneDiscovery, NationalDiscovery } from "../discover/types.ts"
 import type { HostStop } from "../net/crawler.ts"
+import { isOptedOutHost } from "../net/optOut.ts"
 import type { HostEntry } from "../sources/hosts.ts"
 import { isFrontPage, normaliseUrl, siteHost } from "../text/normalise.ts"
 import { type Found, matchRecall, RECALL_RULES, type RecallRule } from "./match.ts"
@@ -51,6 +52,7 @@ function missReason(row: KeyRow, ctx: Context): string {
 	// A value that is not a URL is never echoed: it is no host, and it is not code.
 	const h = siteHost(website)
 	if (h === undefined) return `${prefix}the key's website is not a valid URL`
+	if (isOptedOutHost(h)) return `${prefix}\`${h}\` opted out of VardeBot by email`
 	const stop = ctx.stopped.get(h)
 	if (stop !== undefined) return `${prefix}\`${h}\` was skipped: ${STOP_TEXT[stop]}`
 	if (!ctx.allowed.has(h))

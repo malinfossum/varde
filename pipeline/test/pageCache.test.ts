@@ -82,21 +82,40 @@ describe("PageCache", () => {
 		expect(cache.read(old)).toBeUndefined()
 	})
 
-	it("purges every page on or redirected onto a site that opted out by email, and nothing else", () => {
+	it("hides every page on or redirected onto an opted-out site from the moment it loads", () => {
 		const dir = tmp()
-		const cache = new PageCache(dir)
-		const own = cache.put(page("https://post.xn--b-5ga.kommune.no/a/"))
-		const redirected = cache.put({
+		const writer = new PageCache(dir)
+		const own = writer.put(page("https://post.xn--b-5ga.kommune.no/a/"))
+		const redirected = writer.put({
 			...page("https://www.annen.kommune.no/flyttet/"),
 			finalUrl: "https://www.bø.kommune.no/ny/",
 		})
-		const kept = cache.put(page(A))
-		expect(cache.purge(NOW, { optedOut: ["xn--b-5ga.kommune.no"] })).toBe(2)
-		expect(cache.entries()).toEqual([kept])
+		const kept = writer.put(page(A))
+		writer.save()
+		// A reader's dry run never purges, and still sees none of the opted-out pages.
+		const optedOut = ["xn--b-5ga.kommune.no"]
+		const reader = new PageCache(dir, { dryRun: true, optedOut })
+		expect(reader.entries()).toEqual([kept])
+		expect(reader.get(own.url)).toBeUndefined()
+		expect(reader.get(redirected.url)).toBeUndefined()
+		// The next purge deletes their files, and a cache loaded with no list keeps only the rest.
+		const cache = new PageCache(dir, { optedOut })
+		expect(cache.purge(NOW)).toBe(2)
 		for (const gone of [own, redirected]) expect(cache.read(gone)).toBeUndefined()
-		// Saved, the purge holds when the cache loads again.
 		cache.save()
-		expect(new PageCache(dir).entries()).toEqual([kept])
+		expect(new PageCache(dir, { optedOut: [] }).entries()).toEqual([kept])
+	})
+
+	it("hides a journal line on an opted-out site, and the older line it replaces", () => {
+		const dir = tmp()
+		const writer = new PageCache(dir)
+		writer.put(page("https://www.annen.kommune.no/side/"))
+		writer.save()
+		writer.put({
+			...page("https://www.annen.kommune.no/side/"),
+			finalUrl: "https://www.eksempel.no/side/",
+		})
+		expect(new PageCache(dir, { optedOut: ["eksempel.no"] }).entries()).toEqual([])
 	})
 
 	it("purges a page robots.txt now refuses, by its URL or its final URL", () => {
@@ -105,7 +124,7 @@ describe("PageCache", () => {
 		cache.put(page(A))
 		cache.put({ ...page("https://www.eksempel.kommune.no/gammel/"), finalUrl: B })
 		const kept = cache.put(page("https://www.eksempel.kommune.no/c/"))
-		expect(cache.purge(NOW, { optedOut: [], refused: new Set([A, B]) })).toBe(2)
+		expect(cache.purge(NOW, { refused: new Set([A, B]) })).toBe(2)
 		expect(cache.entries()).toEqual([kept])
 	})
 

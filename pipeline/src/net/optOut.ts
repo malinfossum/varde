@@ -26,9 +26,16 @@ export function bareHost(host: string): string | undefined {
 // Why an entry is not written as the list wants it, or undefined when it is. test/optOut.test.ts
 // runs it on every entry of OPTED_OUT_HOSTS.
 export function optOutEntryProblem(entry: string): string | undefined {
-	if (!/^[a-z0-9.-]+$/.test(entry)) return "write a bare host in ASCII: lowercase, punycode"
-	if (bareHost(entry) !== entry) return "drop any www., scheme, path or trailing dot"
-	if (getDomain(entry) === null) return "name a site, not a public suffix such as kommune.no"
+	// Each label is letters, digits and inner hyphens, so a leading dot (the cookie way of
+	// writing "every subdomain") fails here instead of matching no host at all.
+	const label = /^[a-z0-9](?:[a-z0-9-]*[a-z0-9])?$/
+	if (!entry.split(".").every((part) => label.test(part)))
+		return "write a bare host in ASCII: lowercase, punycode, no leading or trailing dot"
+	if (bareHost(entry) !== entry) return "drop the www."
+	// Private suffixes count too: an entry covers every subdomain, so github.io would take every
+	// site hosted there.
+	if (getDomain(entry, { allowPrivateDomains: true }) === null)
+		return "name a site, not a public suffix such as kommune.no or github.io"
 	return undefined
 }
 

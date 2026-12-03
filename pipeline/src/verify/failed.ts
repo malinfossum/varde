@@ -2,6 +2,7 @@ import { type RenameIo, writeLockFile } from "../curate/write.ts"
 import type { KommuneDiscovery } from "../discover/types.ts"
 import { wwwTwin } from "../net/allowList.ts"
 import type { CrawlReport, HostLine } from "../net/crawler.ts"
+import { isOptedOutHost, OPTED_OUT_HOSTS } from "../net/optOut.ts"
 import type { FailedKind, LockFailure, LockFile, LockInputs } from "../schema/lock.ts"
 import { httpsHost } from "../text/normalise.ts"
 import { lockPath, type VerifyCounts } from "./verify.ts"
@@ -22,10 +23,15 @@ const hostStopped = (host: string, kind: FailedKind): LockFailure => ({
 // files a skipped redirect under the URL it was asked for while the stop sits on the target.
 const withTwin = (host: string): string[] => [host, wwwTwin(host)]
 
-// The stopped lines of the kommune's own site: its exact host first, then its www twin.
-function ownSiteStops(k: KommuneDiscovery, report: CrawlReport | undefined): HostLine[] {
+// The stopped lines of the kommune's own site: its exact host first, then its www twin. A site on
+// the opt-out list has none: a fetch --resume after the opt-out keeps the stopped run's line.
+function ownSiteStops(
+	k: KommuneDiscovery,
+	report: CrawlReport | undefined,
+	optedOut: readonly string[] = OPTED_OUT_HOSTS
+): HostLine[] {
 	const own = k.site?.host.toLowerCase()
-	if (own === undefined) return []
+	if (own === undefined || isOptedOutHost(own, optedOut)) return []
 	const hosts = report?.hosts ?? []
 	return withTwin(own).flatMap((name) =>
 		hosts.filter((h) => h.host === name && h.stopped !== undefined)
@@ -37,11 +43,18 @@ function ownSiteStops(k: KommuneDiscovery, report: CrawlReport | undefined): Hos
 // timeout on another page host. Another page host's transient stop counts only when it skipped
 // one of this kommune's pages: a shared host can time out on other kommuner's pages alone. Within
 // each class: the own site's stop (its host, then its www twin), then the first stopped host among
-// its pages' hosts and their twins (in the report's host order). Then robots when robots.txt
-// refused every page, else no pages.
+// its pages' hosts and their twins (in the report's host order). A host on OPTED_OUT_HOSTS has no
+// stop that counts: a fetch --resume after the opt-out keeps the stopped run's line for it. Then,
+// when every page was refused: optedOut when an email opt-out refused all of them, robots when
+// robots.txt did, optedOut again when the two shared them. Else no pages.
 // Hosts are public; a reason never holds a URL.
-export function failedKind(k: KommuneDiscovery, report: CrawlReport | undefined): LockFailure {
-	const hosts = report?.hosts ?? []
+// optedOut is OPTED_OUT_HOSTS outside the tests.
+export function failedKind(
+	k: KommuneDiscovery,
+	report: CrawlReport | undefined,
+	optedOut: readonly string[] = OPTED_OUT_HOSTS
+): LockFailure {
+	const hosts = (report?.hosts ?? []).filter((h) => !isOptedOutHost(h.host, optedOut))
 	const pageHosts = new Set(
 		k.pages.flatMap((p) => {
 			const h = httpsHost(p.url)
@@ -58,7 +71,7 @@ export function failedKind(k: KommuneDiscovery, report: CrawlReport | undefined)
 		})
 	)
 	const transient = (h: HostLine) => h.stopped !== undefined && TRANSIENT_KINDS.includes(h.stopped)
-	const own = ownSiteStops(k, report)
+	const own = ownSiteStops(k, report, optedOut)
 	const pageLines = hosts.filter((h) => h.stopped !== undefined && pageHosts.has(h.host))
 	const line =
 		own.find(transient) ??
@@ -74,7 +87,7 @@ export function failedKind(k: KommuneDiscovery, report: CrawlReport | undefined)
 		const reason = reasons.get(p.url)
 		return reason === "robots" || reason === "optedOut"
 	})
-	// An email opt-out gets its own kind, so a lock never blames robots.txt for a site whose
+	// An email opt-out gets its own kind, so a lock never blames robots.txt alone for a site whose
 	// robots.txt lets VardeBot in.
 	if (k.pages.length > 0 && refusedBy("optedOut")) {
 		return { kind: "optedOut", reason: "every page on a site that opted out by email" }
@@ -83,7 +96,7 @@ export function failedKind(k: KommuneDiscovery, report: CrawlReport | undefined)
 		return { kind: "robots", reason: "every page refused by robots.txt" }
 	}
 	if (k.pages.length > 0 && refusedByEither) {
-		return { kind: "robots", reason: "every page refused by robots.txt or an email opt-out" }
+		return { kind: "optedOut", reason: "every page refused by an email opt-out or robots.txt" }
 	}
 	return { kind: "noPages", reason: "no pages fetched" }
 }

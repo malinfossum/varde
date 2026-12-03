@@ -122,8 +122,21 @@ describe("failedKind", () => {
 		})
 		const both = report({ notFetched: [skipped(A, "robots"), skipped(B, "optedOut")] })
 		expect(failedKind(kommune(), both)).toEqual({
-			kind: "robots",
-			reason: "every page refused by robots.txt or an email opt-out",
+			kind: "optedOut",
+			reason: "every page refused by an email opt-out or robots.txt",
+		})
+	})
+
+	it("ignores a stop a resumed run kept for a site that opted out since", () => {
+		const skipped = (url: string) => ({ ok: false as const, url, reason: "optedOut" as const })
+		const r = report({
+			hosts: [host(SITE, "timeout")],
+			notFetched: [skipped(A), skipped(B)],
+		})
+		expect(failedKind(kommune(), r).kind).toBe("timeout")
+		expect(failedKind(kommune(), r, [SITE])).toEqual({
+			kind: "optedOut",
+			reason: "every page on a site that opted out by email",
 		})
 	})
 

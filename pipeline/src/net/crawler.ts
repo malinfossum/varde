@@ -120,6 +120,9 @@ type HostState = {
 	tooMany: number
 	robots?: Promise<Robots>
 	stopped?: HostStop
+	// The host's robots.txt redirects onto a site that opted out by email: the host has moved
+	// there, so its pages are skipped as optedOut, and the host is not stopped.
+	movedToOptedOut?: true
 }
 
 export function retryAfterMs(value: string | undefined, nowMs: number): number | undefined {
@@ -224,6 +227,7 @@ export class Crawler {
 		if (isOptedOutHost(host, this.#optedOut)) return skip("optedOut")
 		const robots = await this.robots(host)
 		const state = this.#state(host)
+		if (state.movedToOptedOut === true) return skip("optedOut")
 		if (robots === undefined || state.stopped !== undefined) return skip("hostSkipped")
 		if (robots.visitTime !== undefined && !inVisitWindow(this.#clock.now(), robots.visitTime)) {
 			state.stopped ??= "visitTime"
@@ -280,14 +284,17 @@ export class Crawler {
 			const location = res.headers.location
 			if (res.status >= 300 && res.status < 400 && location !== undefined) {
 				const next = parseUrl(location, url)
-				// Rules come only from an allow-listed HTTPS host that has not opted out; anything
-				// else keeps the host out.
+				// A redirect onto a site that opted out ends here, before any request to it.
+				if (next !== undefined && isOptedOutHost(next.hostname, this.#optedOut)) {
+					state.movedToOptedOut = true
+					return DISALLOW_ALL
+				}
+				// Rules come only from an allow-listed HTTPS host; anything else keeps the host out.
 				if (
 					next === undefined ||
 					next.protocol !== "https:" ||
 					httpsHost(next.href) === undefined ||
-					!this.#allow.has(next.hostname) ||
-					isOptedOutHost(next.hostname, this.#optedOut)
+					!this.#allow.has(next.hostname)
 				) {
 					break
 				}

@@ -484,7 +484,7 @@ describe("crawler: an email opt-out", () => {
 		expect(web.calls).toEqual([`${B}/robots.txt`, `${B}/a/`])
 	})
 
-	it("never follows another host's robots.txt redirect onto an opted-out site", async () => {
+	it("skips a host as optedOut, not stopped, when its robots.txt redirects onto an opted-out site", async () => {
 		const allowList = new AllowList([
 			{ host: "www.eksempel.kommune.no", kind: "kommune", licence: "ownPage" },
 			{ host: "www.annen.kommune.no", kind: "kommune", licence: "ownPage" },
@@ -500,8 +500,11 @@ describe("crawler: an email opt-out", () => {
 			allowList,
 			optedOut: ["eksempel.kommune.no"],
 		})
-		await crawler.get(`${B}/a/`, "html")
-		expect(web.calls.filter((call) => call.startsWith(A))).toEqual([])
+		expect(await crawler.get(`${B}/a/`, "html")).toMatchObject({ ok: false, reason: "optedOut" })
+		expect(web.calls).toEqual([`${B}/robots.txt`])
+		expect(crawler.report().hosts.find((h) => h.host === "www.annen.kommune.no")?.stopped).toBe(
+			undefined
+		)
 	})
 
 	it("never follows a page's redirect onto an opted-out site", async () => {

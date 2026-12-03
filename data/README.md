@@ -117,6 +117,8 @@ address on that site confirms it by reply. Otherwise I point the sender to the r
 on Om Varde («VardeBot»). An opt-out I honor goes into `OPTED_OUT_HOSTS`
 (`pipeline/src/net/optOut.ts`) with the date of the email, never the sender's address. From the
 next run the crawler treats that site as `Disallow: /` and never reads its robots.txt or follows
-a redirect onto it. The next discover or fetch purges every cached page from the site, so no
-later stage can read one. A kommune whose every page sits on such a site gets the failure kind
-`optedOut`, not `robots`.
+a redirect onto it. The page cache hides every cached page from the site as soon as the entry is
+in, so extract, verify and suspect-sites never read one, and the next discover or fetch deletes
+the files. After adding an entry I run extract and then verify, so the locks drop what came from
+the site. A kommune whose every page sits on such a site gets the failure kind `optedOut`, not
+`robots`.

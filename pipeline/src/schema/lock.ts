@@ -207,7 +207,8 @@ export const LockInputs = z.strictObject({
 export type LockInputs = z.infer<typeof LockInputs>
 
 // Why a kommune has no units: the crawler's stop for its host, robots.txt refusing every page,
-// every page on a site that opted out by email, or no page fetched at all. score refuses while a kommune failed for a transient kind.
+// every page on a site that opted out by email, or no page fetched at all. score refuses while a
+// kommune failed for a transient kind.
 // HOST_STOPS lives in src/net/crawler.ts, outside RULE_PATHS, so a change there leaves the
 // fingerprint alone. The lock schema snapshot goes red instead.
 export const FAILED_KINDS = [...HOST_STOPS, "robots", "optedOut", "noPages"] as const

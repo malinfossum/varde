@@ -24,6 +24,11 @@ describe("the email opt-out list", () => {
 			" eksempel.no",
 			"kommune.no",
 			"no",
+			".eksempel.no",
+			"eksempel-.no",
+			"eksempel..no",
+			"github.io",
+			"blogspot.com",
 			"",
 		]) {
 			expect(optOutEntryProblem(bad), bad).toBeDefined()
