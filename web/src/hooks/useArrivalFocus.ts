@@ -148,8 +148,12 @@ export function useArrivalFocus<T extends HTMLElement>(
 			return
 		}
 		const carriesFocus = waiting === "focus" || waiting === "restoreFocus"
-		if (token !== settled || !settled) pending.current = carriesFocus ? "restoreFocus" : "restore"
-		else restoreHere()
+		if (token !== settled || !settled) {
+			pending.current = carriesFocus ? "restoreFocus" : "restore"
+			return
+		}
+		if (carriesFocus) pending.current = null
+		restoreHere(carriesFocus)
 	}, [restore])
 
 	// arrival isn't read in the body, but a page that's ready from its very first render (the

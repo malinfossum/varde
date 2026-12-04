@@ -175,6 +175,8 @@ function ReturnProbe({
 	)
 }
 
+// ReturnPage's focusAfterAnswer(), for a page without a token of its own.
+let focusAfterOwn: () => void = () => {}
 function ReturnPage({
 	arrival,
 	ready,
@@ -190,7 +192,13 @@ function ReturnPage({
 }) {
 	// No token given means the default (token === settled): a page with no content of its own
 	// that changes on the same route.
-	const { ref } = useArrivalFocus<HTMLHeadingElement>(arrival, ready, settled, token ?? settled)
+	const { ref, focusAfterAnswer } = useArrivalFocus<HTMLHeadingElement>(
+		arrival,
+		ready,
+		settled,
+		token ?? settled
+	)
+	focusAfterOwn = focusAfterAnswer
 	return (
 		<>
 			<h1 ref={ref} tabIndex={-1}>
@@ -694,29 +702,39 @@ test("an answer asked to take focus picks it up from a disabled button", () => {
 })
 
 // /sok's results with its own token and a same-route Back or Forward (`restore`) on top.
-function SokProbe({ restore, ready, token }: { restore: number; ready: boolean; token: object }) {
+// `error` settles the answer without results and shows the error heading instead.
+type SokProps = { restore: number; ready: boolean; token: object; error?: boolean }
+
+function SokProbe({ restore, ...page }: SokProps) {
 	const [handled] = useState(() => ({ restore: 0 }))
 	return (
 		<ArrivalContext.Provider value={{ via: "traverse", restore, handled }}>
-			<SokResults ready={ready} token={token} />
+			<SokResults {...page} />
 		</ArrivalContext.Provider>
 	)
 }
 
-function SokResults({ ready, token }: { ready: boolean; token: object }) {
-	const { ref, focusAfterAnswer } = useArrivalFocus<HTMLHeadingElement>(0, ready, ready, token)
+function SokResults({ ready, token, error = false }: Omit<SokProps, "restore">) {
+	const { ref, focusAfterAnswer } = useArrivalFocus<HTMLHeadingElement>(
+		0,
+		ready,
+		ready || error,
+		token
+	)
 	focusAfter = focusAfterAnswer
 	return (
-		<>
+		<main>
 			<input aria-label="Søk" />
 			{ready ? (
 				<h2 ref={ref} tabIndex={-1}>
 					Treff
 				</h2>
+			) : error ? (
+				<h1 tabIndex={-1}>Noe gikk galt</h1>
 			) : (
 				<p>Laster</p>
 			)}
-		</>
+		</main>
 	)
 }
 
@@ -733,7 +751,8 @@ function backDuringFocusWait() {
 		rerender(<SokProbe restore={restore} ready={false} token={{ loading: 2 + restore }} />)
 	const show = (restore = 1) =>
 		rerender(<SokProbe restore={restore} ready={true} token={{ answer: 9 }} />)
-	return { scrollTo, back, show }
+	const fail = () => rerender(<SokProbe restore={1} ready={false} error token={{ error: 9 }} />)
+	return { scrollTo, rerender, back, show, fail }
 }
 
 const resultsHeading = () => screen.getByRole("heading", { name: "Treff" })
@@ -797,4 +816,39 @@ test("two Backs made while an answer waits to take focus still take focus", () =
 	expect(resultsHeading()).toHaveFocus()
 	expect(scrollTo).toHaveBeenCalledTimes(1)
 	expect(scrollTo).toHaveBeenCalledWith({ top: 900, behavior: "instant" })
+})
+
+// The Back entry's answer is cached: the restore and that answer land in the same render.
+test("a Back whose answer is cached while an answer waits to take focus still takes focus", () => {
+	const { scrollTo, show } = backDuringFocusWait()
+	show(1)
+	expect(resultsHeading()).toHaveFocus()
+	expect(scrollTo).toHaveBeenCalledTimes(1)
+	expect(scrollTo).toHaveBeenCalledWith({ top: 480, behavior: "instant" })
+})
+
+// Retry on /sok asks its answer to take focus too. A Back during that wait whose answer is
+// another error lands focus on the error heading.
+test("a Back made while a retry's answer waits to take focus lands on the error heading", () => {
+	const { scrollTo, back, fail } = backDuringFocusWait()
+	back()
+	fail()
+	expect(screen.getByRole("heading", { name: "Noe gikk galt" })).toHaveFocus()
+	expect(scrollTo).toHaveBeenCalledWith({ top: 480, behavior: "instant" })
+})
+
+// A page without a token of its own that has already settled restores at once; the focus request
+// the restore replaced is picked up then and spent, so a later answer does not take focus again.
+test("a restore at once on a settled page picks up a waiting focus request and spends it", () => {
+	const scrollTo = vi.spyOn(window, "scrollTo").mockImplementation(() => {})
+	window.history.replaceState({ idx: 0, scrollY: 480 }, "", "/sok")
+	const { rerender } = render(<ReturnProbe arrival={0} ready={true} restore={0} />)
+	act(() => focusAfterOwn())
+	rerender(<ReturnProbe arrival={0} ready={true} restore={1} />)
+	expect(screen.getByRole("heading")).toHaveFocus()
+	expect(scrollTo).toHaveBeenCalledWith({ top: 480, behavior: "instant" })
+	screen.getByRole("heading").blur()
+	rerender(<ReturnProbe arrival={0} ready={false} restore={1} />)
+	rerender(<ReturnProbe arrival={0} ready={true} restore={1} />)
+	expect(document.body).toHaveFocus()
 })
