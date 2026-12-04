@@ -1,16 +1,17 @@
 import { render, screen } from "@testing-library/react"
 import { afterEach, expect, test, vi } from "vitest"
 import {
+	clearPress,
 	findVisibleLink,
 	notePress,
 	restoreSameRoute,
 	returnToLink,
-	takePressed,
+	takeDisabledPress,
 } from "../src/services/returnFocus.ts"
 
 afterEach(() => {
 	vi.restoreAllMocks()
-	takePressed()
+	clearPress()
 })
 
 const scrollSpy = () => vi.spyOn(window, "scrollTo").mockImplementation(() => {})
@@ -122,7 +123,7 @@ test("focus on a history button that is now disabled moves to the heading withou
 	button.disabled = true
 	const heading = screen.getByRole("heading")
 	const focus = vi.spyOn(heading, "focus")
-	restoreSameRoute({ idx: 0 }, heading, takePressed())
+	restoreSameRoute({ idx: 0 }, heading, takeDisabledPress())
 	expect(focus).toHaveBeenCalledWith({ preventScroll: true })
 })
 
@@ -137,7 +138,7 @@ test("Chromium has already moved focus to <body>: the heading still gets it", ()
 	const button = screen.getByRole("button") as HTMLButtonElement
 	notePress(button)
 	button.disabled = true
-	restoreSameRoute({ idx: 0 }, screen.getByRole("heading"), takePressed())
+	restoreSameRoute({ idx: 0 }, screen.getByRole("heading"), takeDisabledPress())
 	expect(screen.getByRole("heading")).toHaveFocus()
 })
 
@@ -152,8 +153,19 @@ test("a pressed button that is still enabled keeps its focus", () => {
 	const button = screen.getByRole("button") as HTMLButtonElement
 	button.focus()
 	notePress(button)
-	restoreSameRoute({ idx: 1 }, screen.getByRole("heading"), takePressed())
+	restoreSameRoute({ idx: 1 }, screen.getByRole("heading"), takeDisabledPress())
 	expect(button).toHaveFocus()
+})
+
+// The press waits for the traversal that disables its button: its own may land after the page
+// mounts, and a double tap or a browser gesture lands more than once.
+test("a press is taken only once its button is disabled, and only once", () => {
+	const button = document.createElement("button")
+	notePress(button)
+	expect(takeDisabledPress()).toBeNull()
+	button.disabled = true
+	expect(takeDisabledPress()).toBe(button)
+	expect(takeDisabledPress()).toBeNull()
 })
 
 test("without checkVisibility (Safari before 17.4) a link with no layout box is skipped", () => {

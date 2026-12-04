@@ -39,10 +39,27 @@ export function KommuneIndexPage({ arrival }: { arrival: number }) {
 			cancelled = true
 		}
 	}, [lang, baked, attempt])
-	const { ref } = useArrivalFocus<HTMLHeadingElement>(arrival, state.kind === "ready")
+	// Retry removes the button that has focus. Once the page loads it starts from its top with the
+	// heading focused, as the arrival the failed load used up would have.
+	const { ref, arriveAfterAnswer } = useArrivalFocus<HTMLHeadingElement>(
+		arrival,
+		state.kind === "ready",
+		state.kind !== "loading"
+	)
 
 	if (state.kind === "loading") return <LoadingState />
-	if (state.kind === "error") return <ErrorState onRetry={() => setAttempt((n) => n + 1)} />
+	if (state.kind === "error")
+		return (
+			<ErrorState
+				onRetry={() => {
+					arriveAfterAnswer()
+					// Through loading, so a Retry that fails again settles anew and lands the
+					// arrival on the new error heading (ResourceDetail's effect does the same).
+					setState({ kind: "loading" })
+					setAttempt((n) => n + 1)
+				}}
+			/>
+		)
 
 	const { groups, national } = state.index
 	const count = (n: number) =>

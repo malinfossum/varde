@@ -35,7 +35,17 @@ export function ResourceDetail({ id, arrival = 0 }: { id: number; arrival?: numb
 			: { kind: "loading" }
 	)
 	const [attempt, setAttempt] = useState(0)
-	const { ref: heading } = useArrivalFocus<HTMLHeadingElement>(arrival, state.kind === "ready")
+	// NotFoundState has its own hook. After a Retry it would read the route arrival this page
+	// already used on its error screen as a new one, so it gets none and this page's Retry
+	// focuses its heading.
+	const [retried, setRetried] = useState(false)
+	// Retry removes the button that has focus. Once the page loads it starts from its top with the
+	// heading focused, as the arrival the failed load used up would have.
+	const { ref: heading, arriveAfterAnswer } = useArrivalFocus<HTMLHeadingElement>(
+		arrival,
+		state.kind === "ready",
+		state.kind !== "loading"
+	)
 
 	const [cameFromResults, setCameFromResults] = useState(false)
 	// Browser-only fact that must not be read during the first render (prerendering has no
@@ -82,6 +92,8 @@ export function ResourceDetail({ id, arrival = 0 }: { id: number; arrival?: numb
 		return (
 			<ErrorState
 				onRetry={() => {
+					arriveAfterAnswer()
+					setRetried(true)
 					clearIndexCache()
 					setAttempt((n) => n + 1)
 				}}
@@ -89,7 +101,7 @@ export function ResourceDetail({ id, arrival = 0 }: { id: number; arrival?: numb
 		)
 	// NotFoundState is the sole content of the page in this state (the shell renders nothing
 	// else around it here), so it takes the page's one level-1 heading, same as every other route.
-	if (state.kind === "missing") return <NotFoundState arrival={arrival} />
+	if (state.kind === "missing") return <NotFoundState arrival={retried ? 0 : arrival} />
 
 	const { resource, family } = state
 	const tiles = contactTiles(resource, family.children)

@@ -17,14 +17,20 @@ export function useNavigate() {
 	return useContext(NavigationContext)
 }
 
-// How the current page was reached, for useArrivalFocus. "traverse" is Back or Forward (the
-// buttons or the browser's own); "push" is everything else. `restore` counts traversals that
-// stayed on the same route, such as Back undoing a filter change on /sok.
+// How the current route was reached, for useArrivalFocus. "traverse" is Back or Forward (the
+// buttons or the browser's own); "push" is everything else. Any change that stays on the route
+// (a filter, a language switch, Back undoing a filter) leaves it as it was. `restore` counts only
+// Back and Forward that stay on the route, such as Back undoing a filter change on /sok.
+// `handled` is the last restore any page has seen, one per app: a restore made while the page
+// was still loading is newer than it, so the page restores it once it mounts.
 export type ArrivalVia = "push" | "traverse"
 
-export const ArrivalContext = createContext<{ via: ArrivalVia; restore: number }>({
+export type Arrival = { via: ArrivalVia; restore: number; handled: { restore: number } }
+
+export const ArrivalContext = createContext<Arrival>({
 	via: "push",
 	restore: 0,
+	handled: { restore: 0 },
 })
 
 export function useArrival() {

@@ -48,9 +48,11 @@ const KommuneIndexPage = lazy(() =>
 )
 
 export function App() {
-	const { lang, route, filters, arrival, via, restore, navigate, historyEvents } = useUrlState()
-	// A new object only when one of the two changes, so pages don't re-render for nothing.
-	const arrivalContext = useMemo(() => ({ via, restore }), [via, restore])
+	const { lang, route, filters, arrival, via, restore, handled, navigate, historyEvents } =
+		useUrlState()
+	// A new object only when via or restore changes (handled never does), so pages don't
+	// re-render for nothing.
+	const arrivalContext = useMemo(() => ({ via, restore, handled }), [via, restore, handled])
 	return (
 		<LanguageProvider lang={lang}>
 			<AnnouncerProvider>

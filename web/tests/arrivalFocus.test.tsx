@@ -1,13 +1,15 @@
 import { act, render, screen } from "@testing-library/react"
-import type { ReactNode } from "react"
+import { type ReactNode, useState } from "react"
 import { afterEach, expect, test, vi } from "vitest"
 import { PageHead } from "../src/components/PageHead.tsx"
 import { useArrivalFocus } from "../src/hooks/useArrivalFocus.ts"
 import { LanguageProvider } from "../src/i18n/LanguageProvider.tsx"
 import { ArrivalContext } from "../src/navigation.ts"
+import { clearPress, notePress, takeDisabledPress } from "../src/services/returnFocus.ts"
 
 afterEach(() => {
 	document.title = ""
+	clearPress()
 	vi.restoreAllMocks()
 })
 
@@ -138,19 +140,25 @@ function ReturnProbe({
 	ready,
 	via = "traverse",
 	restore = 0,
+	handled: handledAtMount = restore,
+	settled,
 	token,
 	children,
 }: {
 	arrival: number
 	ready: boolean
+	settled?: boolean
 	via?: "push" | "traverse"
 	restore?: number
+	// The last restore an earlier page saw. Defaults to `restore`: nothing was missed.
+	handled?: number
 	token?: unknown
 	children?: ReactNode
 }) {
+	const [handled] = useState(() => ({ restore: handledAtMount }))
 	return (
-		<ArrivalContext.Provider value={{ via, restore }}>
-			<ReturnPage arrival={arrival} ready={ready} token={token}>
+		<ArrivalContext.Provider value={{ via, restore, handled }}>
+			<ReturnPage arrival={arrival} ready={ready} settled={settled} token={token}>
 				{children}
 			</ReturnPage>
 		</ArrivalContext.Provider>
@@ -160,17 +168,19 @@ function ReturnProbe({
 function ReturnPage({
 	arrival,
 	ready,
+	settled = ready,
 	token,
 	children,
 }: {
 	arrival: number
 	ready: boolean
+	settled?: boolean
 	token?: unknown
 	children?: ReactNode
 }) {
 	// No token given means the default (token === settled): a page with no content of its own
 	// that changes on the same route.
-	const { ref } = useArrivalFocus<HTMLHeadingElement>(arrival, ready, ready, token ?? ready)
+	const { ref } = useArrivalFocus<HTMLHeadingElement>(arrival, ready, settled, token ?? settled)
 	return (
 		<>
 			<h1 ref={ref} tabIndex={-1}>
@@ -288,4 +298,239 @@ test("a page mounted after earlier restores does not replay them", () => {
 	window.history.replaceState({ idx: 0, scrollY: 700 }, "", "/om")
 	render(<ReturnProbe arrival={0} ready={true} restore={3} />)
 	expect(scrollTo).not.toHaveBeenCalled()
+})
+
+// The chunk was still loading when Back or Forward stayed on the route: no page saw that
+// restore, so the page restores it once it mounts.
+test("a restore made while the page was loading is restored when the page mounts", () => {
+	const scrollTo = vi.spyOn(window, "scrollTo").mockImplementation(() => {})
+	window.history.replaceState({ idx: 0, scrollY: 700 }, "", "/om")
+	render(<ReturnProbe arrival={0} ready={true} restore={1} handled={0} />)
+	expect(scrollTo).toHaveBeenCalledWith({ top: 700, behavior: "instant" })
+	expect(screen.getByRole("heading")).not.toHaveFocus()
+})
+
+test("a push arrival outranks a restore made while the page was loading", () => {
+	const scrollTo = vi.spyOn(window, "scrollTo").mockImplementation(() => {})
+	window.history.replaceState({ idx: 1, scrollY: 700 }, "", "/om")
+	render(<ReturnProbe arrival={1} ready={true} via="push" restore={1} handled={0} />)
+	expect(scrollTo).toHaveBeenCalledWith({ top: 0 })
+	expect(scrollTo).not.toHaveBeenCalledWith({ top: 700, behavior: "instant" })
+	expect(screen.getByRole("heading")).toHaveFocus()
+})
+
+// A page whose data is still loading (a kommune page) has no heading and no layout yet.
+test("a same-route restore on a page that is still loading waits until it settles", () => {
+	const scrollTo = vi.spyOn(window, "scrollTo").mockImplementation(() => {})
+	window.history.replaceState({ idx: 0, scrollY: 700 }, "", "/kommune/hamar")
+	const { rerender } = render(<ReturnProbe arrival={0} ready={false} restore={0} />)
+	rerender(<ReturnProbe arrival={0} ready={false} restore={1} />)
+	expect(scrollTo).not.toHaveBeenCalled()
+	rerender(<ReturnProbe arrival={0} ready={true} restore={1} />)
+	expect(scrollTo).toHaveBeenCalledWith({ top: 700, behavior: "instant" })
+})
+
+// A failed load settles without becoming ready. The parked restore runs then, so a later Retry
+// that succeeds doesn't jump the page back to a spot the user has since left.
+test("a restore parked while loading runs when the load fails, not after a later retry", () => {
+	const scrollTo = vi.spyOn(window, "scrollTo").mockImplementation(() => {})
+	window.history.replaceState({ idx: 0, scrollY: 700 }, "", "/kommune/hamar")
+	const { rerender } = render(<ReturnProbe arrival={0} ready={false} settled={false} restore={0} />)
+	rerender(<ReturnProbe arrival={0} ready={false} settled={false} restore={1} />)
+	rerender(<ReturnProbe arrival={0} ready={false} settled={true} restore={1} />)
+	expect(scrollTo).toHaveBeenCalledTimes(1)
+	rerender(<ReturnProbe arrival={0} ready={true} settled={true} restore={1} />)
+	expect(scrollTo).toHaveBeenCalledTimes(1)
+})
+
+test("an arrival clears a press that is still waiting", () => {
+	vi.spyOn(window, "scrollTo").mockImplementation(() => {})
+	window.history.replaceState({ idx: 1 }, "", "/om")
+	const button = document.createElement("button")
+	notePress(button)
+	render(<ReturnProbe arrival={1} ready={true} via="push" />)
+	button.disabled = true
+	expect(takeDisabledPress()).toBeNull()
+})
+
+// The load failed: the page shows the error heading instead of its own. A Forward that disabled
+// itself lands focus there, not on <body>.
+test("a restore on a page that failed to load focuses the error heading", () => {
+	vi.spyOn(window, "scrollTo").mockImplementation(() => {})
+	window.history.replaceState({ idx: 1 }, "", "/kommune/hamar")
+	const errorPage = (
+		<main>
+			<h1 tabIndex={-1}>Noe gikk galt</h1>
+		</main>
+	)
+	const { rerender } = render(
+		<ReturnProbe arrival={0} ready={false} settled={true} restore={0}>
+			{errorPage}
+		</ReturnProbe>
+	)
+	const button = document.createElement("button")
+	notePress(button)
+	button.disabled = true
+	rerender(
+		<ReturnProbe arrival={0} ready={false} settled={true} restore={1}>
+			{errorPage}
+		</ReturnProbe>
+	)
+	expect(screen.getByRole("heading", { name: "Noe gikk galt" })).toHaveFocus()
+})
+
+test("a restore with no heading to focus leaves the press waiting", () => {
+	vi.spyOn(window, "scrollTo").mockImplementation(() => {})
+	window.history.replaceState({ idx: 1 }, "", "/kommune/hamar")
+	const { rerender } = render(<ReturnProbe arrival={0} ready={false} settled={true} restore={0} />)
+	const button = document.createElement("button")
+	notePress(button)
+	button.disabled = true
+	rerender(<ReturnProbe arrival={0} ready={false} settled={true} restore={1} />)
+	expect(takeDisabledPress()).toBe(button)
+})
+
+// The page failed to load: the arrival lands on the error heading, not on <body>.
+test("an arrival on a page that failed to load focuses the error heading", () => {
+	vi.spyOn(window, "scrollTo").mockImplementation(() => {})
+	window.history.replaceState({ idx: 1 }, "", "/kommune/hamar")
+	render(
+		<ReturnProbe arrival={1} ready={false} settled={true} via="push">
+			<main>
+				<h1 tabIndex={-1}>Noe gikk galt</h1>
+			</main>
+		</ReturnProbe>
+	)
+	expect(screen.getByRole("heading", { name: "Noe gikk galt" })).toHaveFocus()
+})
+
+// A detail or kommune page that matches nothing shows NotFoundState, which has its own hook and
+// gets the page's arrival when it mounts. The page's hook falls back to the same heading; it must
+// leave that arrival to NotFoundState, or it overrides the return to the followed link.
+function NotFoundChild({ arrival }: { arrival: number }) {
+	const { ref } = useArrivalFocus<HTMLHeadingElement>(arrival, true)
+	return (
+		<main>
+			<h1 ref={ref} tabIndex={-1}>
+				Fant ikke siden
+			</h1>
+			<a href="/sok">Tilbake til søk</a>
+		</main>
+	)
+}
+
+type Stage = "loading" | "error" | "missing"
+let retryMissing: () => void = () => {}
+function MissingPage({ arrival, stage }: { arrival: number; stage: Stage }) {
+	const { arriveAfterAnswer } = useArrivalFocus<HTMLHeadingElement>(
+		arrival,
+		false,
+		stage !== "loading"
+	)
+	// As ResourceDetail and KommunePage do: after a Retry, NotFoundState gets no arrival.
+	const [retried, setRetried] = useState(false)
+	retryMissing = () => {
+		arriveAfterAnswer()
+		setRetried(true)
+	}
+	if (stage === "missing") return <NotFoundChild arrival={retried ? 0 : arrival} />
+	if (stage === "error")
+		return (
+			<main>
+				<h1 tabIndex={-1}>Noe gikk galt</h1>
+			</main>
+		)
+	return <p>Laster</p>
+}
+
+function MissingProbe({
+	arrival,
+	stage,
+	restore = 0,
+}: {
+	arrival: number
+	stage: Stage
+	restore?: number
+}) {
+	const [handled] = useState(() => ({ restore: 0 }))
+	return (
+		<ArrivalContext.Provider value={{ via: "traverse", restore, handled }}>
+			<MissingPage arrival={arrival} stage={stage} />
+		</ArrivalContext.Provider>
+	)
+}
+
+test("Back to a page that turns out missing returns to the followed link on the not-found page", () => {
+	vi.spyOn(window, "scrollTo").mockImplementation(() => {})
+	window.history.replaceState({ idx: 0, scrollY: 0, href: "/sok" }, "", "/resources/999")
+	const { rerender } = render(<MissingProbe arrival={1} stage="loading" />)
+	rerender(<MissingProbe arrival={1} stage="missing" />)
+	expect(screen.getByRole("link", { name: "Tilbake til søk" })).toHaveFocus()
+})
+
+// A direct load has no arrival, so NotFoundState does nothing at mount. A Retry that ends on it
+// still lands focus on its heading through the page's own hook.
+test("a retry on a direct load that ends on the not-found page focuses its heading", () => {
+	vi.spyOn(window, "scrollTo").mockImplementation(() => {})
+	window.history.replaceState({ idx: 0 }, "", "/resources/999")
+	const { rerender } = render(<MissingProbe arrival={0} stage="loading" />)
+	act(() => retryMissing())
+	rerender(<MissingProbe arrival={0} stage="missing" />)
+	expect(screen.getByRole("heading", { name: "Fant ikke siden" })).toHaveFocus()
+})
+
+// Back onto a page whose load failed, then a Retry that ends on the not-found page. After a Retry
+// the page gives NotFoundState no arrival, so it can't replay that Back, and the Retry starts
+// the page from its top with the heading focused, as it promises.
+test("a retry after Back that ends on the not-found page starts from the top at its heading", () => {
+	const scrollTo = vi.spyOn(window, "scrollTo").mockImplementation(() => {})
+	window.history.replaceState({ idx: 0, scrollY: 480, href: "/sok" }, "", "/resources/999")
+	const { rerender } = render(<MissingProbe arrival={1} stage="error" />)
+	expect(screen.getByRole("heading", { name: "Noe gikk galt" })).toHaveFocus()
+	act(() => retryMissing())
+	rerender(<MissingProbe arrival={1} stage="loading" />)
+	rerender(<MissingProbe arrival={1} stage="missing" />)
+	expect(screen.getByRole("heading", { name: "Fant ikke siden" })).toHaveFocus()
+	expect(scrollTo).toHaveBeenLastCalledWith({ top: 0 })
+})
+
+// A Retry outranks a same-route Back or Forward made while it loads, as a route arrival does:
+// the page still starts from its top at the heading.
+test("a restore made while a retry loads does not replace the retry", () => {
+	const scrollTo = vi.spyOn(window, "scrollTo").mockImplementation(() => {})
+	window.history.replaceState({ idx: 0, scrollY: 480 }, "", "/resources/999")
+	const { rerender } = render(<MissingProbe arrival={0} stage="error" />)
+	act(() => retryMissing())
+	rerender(<MissingProbe arrival={0} stage="loading" restore={1} />)
+	rerender(<MissingProbe arrival={0} stage="missing" restore={1} />)
+	expect(screen.getByRole("heading", { name: "Fant ikke siden" })).toHaveFocus()
+	expect(scrollTo).toHaveBeenLastCalledWith({ top: 0 })
+})
+
+// Retry on /sok removes the button with focus and asks the answer to take it. A user who moves
+// on before the answer lands (types in the search box) keeps their focus.
+test("an answer asked to take focus leaves it where the user moved it meanwhile", () => {
+	let focusAfter: () => void = () => {}
+	function Results({ ready }: { ready: boolean }) {
+		const { ref, focusAfterAnswer } = useArrivalFocus<HTMLHeadingElement>(0, ready)
+		focusAfter = focusAfterAnswer
+		return (
+			<>
+				<input aria-label="Søk" />
+				{ready ? (
+					<h2 ref={ref} tabIndex={-1}>
+						Treff
+					</h2>
+				) : (
+					<p>Laster</p>
+				)}
+			</>
+		)
+	}
+	const { rerender } = render(<Results ready={true} />)
+	act(() => focusAfter())
+	rerender(<Results ready={false} />)
+	screen.getByRole("textbox", { name: "Søk" }).focus()
+	rerender(<Results ready={true} />)
+	expect(screen.getByRole("textbox", { name: "Søk" })).toHaveFocus()
 })

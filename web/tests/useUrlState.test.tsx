@@ -1,6 +1,7 @@
 import { act, renderHook } from "@testing-library/react"
 import { afterEach, expect, test, vi } from "vitest"
 import { useUrlState } from "../src/hooks/useUrlState.ts"
+import { notePress, takeDisabledPress } from "../src/services/returnFocus.ts"
 
 // jsdom's scrollY is a plain writable property; tests set it and this puts it back.
 const setScrollY = (y: number) =>
@@ -174,6 +175,44 @@ test("a traversal to another route is an arrival via traverse; on the same route
 	expect(result.current).toMatchObject({ arrival: 2, via: "traverse", restore: 0 })
 	popTo({ idx: 0 }, "/sok")
 	expect(result.current).toMatchObject({ arrival: 2, via: "traverse", restore: 1 })
+})
+
+// A page still loading after a push reads `via` when it mounts. A Back on the same route in the
+// meantime must not turn that push into a return.
+test("a same-route traversal keeps the via of the route change before it", () => {
+	window.history.replaceState(null, "", "/")
+	const { result } = renderHook(() => useUrlState())
+	act(() => result.current.navigate("/om", ""))
+	popTo({ idx: 1 }, "/om")
+	expect(result.current).toMatchObject({ arrival: 1, via: "push", restore: 1 })
+})
+
+test("any navigation clears a press that is still waiting, a replace too", () => {
+	window.history.replaceState(null, "", "/sok")
+	const { result } = renderHook(() => useUrlState())
+	const button = document.createElement("button")
+	notePress(button)
+	act(() => result.current.navigate("/sok", "?search=a", { replace: true }))
+	button.disabled = true
+	expect(takeDisabledPress()).toBeNull()
+	notePress(button)
+	act(() => result.current.navigate("/om", ""))
+	expect(takeDisabledPress()).toBeNull()
+})
+
+// The skip link makes a new entry without the router and drops the ones ahead.
+test("a same-page fragment link clears a press that is still waiting", () => {
+	window.history.replaceState(null, "", "/om")
+	renderHook(() => useUrlState())
+	const link = document.createElement("a")
+	link.href = "#main"
+	document.body.append(link)
+	const button = document.createElement("button")
+	notePress(button)
+	link.dispatchEvent(new MouseEvent("click", { bubbles: true, cancelable: true }))
+	link.remove()
+	button.disabled = true
+	expect(takeDisabledPress()).toBeNull()
 })
 
 test("without the Navigation API the counter follows pushes and traversals", () => {

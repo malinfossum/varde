@@ -8,6 +8,7 @@ import {
 import { type Filters, parseFilters } from "../services/filters.ts"
 import { createHistoryCounter } from "../services/historyCounter.ts"
 import { mergeEntry, readEntry } from "../services/historyEntry.ts"
+import { clearPress } from "../services/returnFocus.ts"
 import { type Lang, parseUrl, pathFor, type Route } from "../services/urlState.ts"
 
 type UrlState = {
@@ -39,6 +40,9 @@ export function useUrlState() {
 		restore: 0,
 	}))
 
+	// One per app: the last same-route restore a page has seen (ArrivalContext).
+	const [handled] = useState(() => ({ restore: 0 }))
+
 	// One per app. The history buttons subscribe here, because pushState fires no event.
 	const [historyEvents] = useState(() => {
 		const listeners = new Set<() => void>()
@@ -59,15 +63,17 @@ export function useUrlState() {
 
 	// `arrival` counts route changes (not filter changes on the same route). Pages use it to
 	// move focus to their heading; the first load stays 0 so the browser's own focus is kept.
-	// `via` says whether the change was a push or Back/Forward, and `restore` counts Back/Forward
-	// that stayed on the same route (spec: Focus and scroll).
+	// `via` says whether the route change was a push or Back/Forward, and `restore` counts
+	// Back/Forward that stayed on the same route (spec: Focus and scroll). A same-route change
+	// keeps `via`: a page still loading after a push reads it when it mounts, and must see that
+	// push, not the Back that followed it.
 	const sync = useCallback((via: ArrivalVia) => {
 		setState((prev) => {
 			const next = read(window.location.pathname, window.location.search)
 			const same = sameRoute(prev.route, next.route)
 			return {
 				...next,
-				via,
+				via: same ? prev.via : via,
 				arrival: same ? prev.arrival : prev.arrival + 1,
 				restore: same && via === "traverse" ? prev.restore + 1 : prev.restore,
 			}
@@ -95,6 +101,8 @@ export function useUrlState() {
 			const here = window.location
 			if (url.hash === "" || url.origin !== here.origin) return
 			if (url.pathname !== here.pathname || url.search !== here.search) return
+			// The new entry drops the ones ahead, so a waiting Back or Forward press is over.
+			clearPress()
 			window.history.replaceState(mergeEntry(window.history.state, { scrollY: window.scrollY }), "")
 		}
 		const { counter } = historyEvents
@@ -148,6 +156,8 @@ export function useUrlState() {
 			// no referrer and pushState never sets one, so the fact travels in history state.
 			const leavingResults = currentRoute.kind === "list" && path !== "/sok"
 			const from = leavingResults ? "sok" : undefined
+			// A press of Back or Forward belongs to the traversal it made, not to what comes next.
+			clearPress()
 			if (options?.replace) {
 				window.history.replaceState(mergeEntry(window.history.state, { from }), "", target)
 			} else {
@@ -169,5 +179,5 @@ export function useUrlState() {
 		[sync, historyEvents]
 	)
 
-	return { ...state, navigate, historyEvents }
+	return { ...state, handled, navigate, historyEvents }
 }

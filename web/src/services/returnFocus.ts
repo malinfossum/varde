@@ -3,13 +3,26 @@ import { readEntry } from "./historyEntry.ts"
 // The history button pressed last. A same-route Back or Forward can disable the very button
 // that has focus; Chromium then moves focus to <body> a moment later (probed 2026-10-16). Only
 // in that case does focus move to the heading (spec: Focus and scroll).
+//
+// A press waits until its button is disabled, not until the next traversal. Its own traversal
+// may not have landed yet (the page mounted first), a browser gesture may land before it, and
+// a double tap lands twice; the traversal that disables the button is the one that loses its
+// focus. Any navigation (useUrlState) or route change (useArrivalFocus) clears it, so it never
+// reaches a later page.
 let pressed: HTMLButtonElement | null = null
 
 export function notePress(button: HTMLButtonElement): void {
 	pressed = button
 }
 
-export function takePressed(): HTMLButtonElement | null {
+export function clearPress(): void {
+	pressed = null
+}
+
+// The pressed button once it is disabled, taken once. A press whose button is still enabled
+// keeps waiting.
+export function takeDisabledPress(): HTMLButtonElement | null {
+	if (!pressed?.disabled) return null
 	const button = pressed
 	pressed = null
 	return button
