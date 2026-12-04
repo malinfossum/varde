@@ -13,6 +13,15 @@ import {
 // page always finds its own heading, so only a fallback can ever meet another hook's.
 const ownHeadings = new WeakSet<HTMLElement>()
 
+// Focus the user moved while an answer loaded. Focus on <body> fell there with the control that
+// asked for the answer. A disabled control (a history button at the end of its stack) counts as
+// lost too: Chromium moves its focus to <body> a moment later, and the press that would have
+// picked it up is cleared by the answer that runs this check.
+function focusMoved(): boolean {
+	const active = document.activeElement
+	return !!active && active !== document.body && !active.matches(":disabled")
+}
+
 // Moves focus to a page's heading after a route change (arrival > 0) once the page is ready,
 // and on demand (requestFocus) for the pager. Scroll first, then focus without a second
 // scroll: focus() alone centers the element in Chromium.
@@ -58,7 +67,8 @@ const ownHeadings = new WeakSet<HTMLElement>()
 // that old heading unmounts and focus falls to <body>. So it waits for the answer like the pager,
 // then focuses whichever heading is on screen without moving the scroll. A user who has moved
 // focus somewhere else meanwhile (typed in the search box) keeps it: only focus that fell to
-// <body> with the removed control is picked up.
+// <body> with the removed control is picked up. Retry (arriveAfterAnswer) follows the same rule,
+// and also leaves the scroll alone then, so the control the user moved to stays in view.
 export function useArrivalFocus<T extends HTMLElement>(
 	arrival: number,
 	ready: boolean,
@@ -141,9 +151,8 @@ export function useArrivalFocus<T extends HTMLElement>(
 		const routeArrival = reason === "arrival" || reason === "return"
 		if (routeArrival && heading !== ref.current && ownHeadings.has(heading)) return
 		if (reason === "return" && ready && returnToLink(window.history.state)) return
+		if ((reason === "focus" || reason === "retry") && focusMoved()) return
 		if (reason === "focus") {
-			const active = document.activeElement
-			if (active && active !== document.body) return
 			heading.focus({ preventScroll: true })
 			return
 		}

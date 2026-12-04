@@ -507,6 +507,41 @@ test("a restore made while a retry loads does not replace the retry", () => {
 	expect(scrollTo).toHaveBeenLastCalledWith({ top: 0 })
 })
 
+// A user who moves on while a Retry loads (tabs to the header search box) keeps their focus, and
+// the page doesn't scroll to its top either: that would carry the control they moved to out of
+// view.
+test("a retry that lands after the user moved focus leaves focus and scroll alone", () => {
+	const scrollTo = vi.spyOn(window, "scrollTo").mockImplementation(() => {})
+	window.history.replaceState({ idx: 0 }, "", "/resources/999")
+	const search = document.body.appendChild(document.createElement("input"))
+	const { rerender } = render(<MissingProbe arrival={0} stage="error" />)
+	act(() => retryMissing())
+	rerender(<MissingProbe arrival={0} stage="loading" />)
+	search.focus()
+	rerender(<MissingProbe arrival={0} stage="missing" />)
+	expect(search).toHaveFocus()
+	expect(scrollTo).not.toHaveBeenCalled()
+	search.remove()
+})
+
+// A same-route Back or Forward pressed while a Retry loads can disable the history button that
+// has focus; Chromium moves focus to <body> a moment later. The Retry took that press, so no
+// restore will move focus off the button: the Retry still lands it on the heading.
+test("a retry that lands while focus sits on a disabled button still takes focus", () => {
+	const scrollTo = vi.spyOn(window, "scrollTo").mockImplementation(() => {})
+	window.history.replaceState({ idx: 0 }, "", "/resources/999")
+	const back = document.body.appendChild(document.createElement("button"))
+	const { rerender } = render(<MissingProbe arrival={0} stage="error" />)
+	act(() => retryMissing())
+	rerender(<MissingProbe arrival={0} stage="loading" />)
+	back.focus()
+	back.disabled = true
+	rerender(<MissingProbe arrival={0} stage="missing" />)
+	expect(screen.getByRole("heading", { name: "Fant ikke siden" })).toHaveFocus()
+	expect(scrollTo).toHaveBeenLastCalledWith({ top: 0 })
+	back.remove()
+})
+
 // Retry on /sok removes the button with focus and asks the answer to take it. A user who moves
 // on before the answer lands (types in the search box) keeps their focus.
 test("an answer asked to take focus leaves it where the user moved it meanwhile", () => {
@@ -533,4 +568,30 @@ test("an answer asked to take focus leaves it where the user moved it meanwhile"
 	screen.getByRole("textbox", { name: "Søk" }).focus()
 	rerender(<Results ready={true} />)
 	expect(screen.getByRole("textbox", { name: "Søk" })).toHaveFocus()
+})
+
+// Focus on a control that has just been disabled (a history button at the end of its stack) is
+// about to fall to <body>, so the answer still takes it.
+test("an answer asked to take focus picks it up from a disabled button", () => {
+	let focusAfter: () => void = () => {}
+	function Results({ ready }: { ready: boolean }) {
+		const { ref, focusAfterAnswer } = useArrivalFocus<HTMLHeadingElement>(0, ready)
+		focusAfter = focusAfterAnswer
+		return ready ? (
+			<h2 ref={ref} tabIndex={-1}>
+				Treff
+			</h2>
+		) : (
+			<p>Laster</p>
+		)
+	}
+	const back = document.body.appendChild(document.createElement("button"))
+	const { rerender } = render(<Results ready={true} />)
+	act(() => focusAfter())
+	rerender(<Results ready={false} />)
+	back.focus()
+	back.disabled = true
+	rerender(<Results ready={true} />)
+	expect(screen.getByRole("heading", { name: "Treff" })).toHaveFocus()
+	back.remove()
 })
