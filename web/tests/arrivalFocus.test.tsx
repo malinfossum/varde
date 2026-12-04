@@ -572,21 +572,63 @@ test("a retry that outranked a Back leaves focus on the enabled button and start
 	expect(scrollTo).toHaveBeenLastCalledWith({ top: 0 })
 })
 
-// A restore dropped for a Retry whose answer never came is not carried into the next Retry: a
-// user who moved focus during that one keeps their scroll too.
-test("a restore dropped for an earlier retry does not scroll a later one", () => {
+// After a Back the Retry outranked, a user who moves on to another control keeps it in view: the
+// page starts from its top only while focus stays on the button that was pressed.
+test("a retry that outranked a Back leaves the scroll alone once the user moved on", () => {
 	const scrollTo = vi.spyOn(window, "scrollTo").mockImplementation(() => {})
 	window.history.replaceState({ idx: 0, scrollY: 480 }, "", "/resources/999")
-	const search = addOutside("input")
+	const back = addOutside("button")
+	const footerLink = addOutside("input")
 	const { rerender } = render(<MissingProbe arrival={0} stage="error" />)
 	act(() => retryMissing())
 	rerender(<MissingProbe arrival={0} stage="loading" />)
+	back.focus()
+	notePress(back)
 	rerender(<MissingProbe arrival={0} stage="loading" restore={1} />)
-	act(() => retryMissing())
-	search.focus()
+	footerLink.focus()
 	rerender(<MissingProbe arrival={0} stage="missing" restore={1} />)
-	expect(search).toHaveFocus()
+	expect(footerLink).toHaveFocus()
 	expect(scrollTo).not.toHaveBeenCalled()
+})
+
+// A Retry that fails again settles and spends the Back it outranked. The next Retry belongs to a
+// new wait: with focus still on the history button (Safari doesn't focus a clicked Retry), it
+// keeps focus and scroll where they are.
+test("a restore dropped for a retry that failed again does not scroll the next one", () => {
+	const scrollTo = vi.spyOn(window, "scrollTo").mockImplementation(() => {})
+	window.history.replaceState({ idx: 0, scrollY: 480 }, "", "/resources/999")
+	const back = addOutside("button")
+	const { rerender } = render(<MissingProbe arrival={0} stage="error" />)
+	act(() => retryMissing())
+	rerender(<MissingProbe arrival={0} stage="loading" />)
+	back.focus()
+	notePress(back)
+	rerender(<MissingProbe arrival={0} stage="loading" restore={1} />)
+	rerender(<MissingProbe arrival={0} stage="error" restore={1} />)
+	expect(back).toHaveFocus()
+	expect(scrollTo).toHaveBeenCalledTimes(1)
+	expect(scrollTo).toHaveBeenLastCalledWith({ top: 0 })
+	act(() => retryMissing())
+	rerender(<MissingProbe arrival={0} stage="loading" restore={1} />)
+	rerender(<MissingProbe arrival={0} stage="missing" restore={1} />)
+	expect(back).toHaveFocus()
+	expect(scrollTo).toHaveBeenCalledTimes(1)
+})
+
+// Focus left on a control that was disabled while a Retry loaded falls to <body> a moment later
+// in Chromium, so the Retry takes it.
+test("a retry that lands while focus sits on a disabled control still takes focus", () => {
+	const scrollTo = vi.spyOn(window, "scrollTo").mockImplementation(() => {})
+	window.history.replaceState({ idx: 0 }, "", "/resources/999")
+	const control = addOutside("button")
+	const { rerender } = render(<MissingProbe arrival={0} stage="error" />)
+	act(() => retryMissing())
+	rerender(<MissingProbe arrival={0} stage="loading" />)
+	control.focus()
+	control.disabled = true
+	rerender(<MissingProbe arrival={0} stage="missing" />)
+	expect(screen.getByRole("heading", { name: "Fant ikke siden" })).toHaveFocus()
+	expect(scrollTo).toHaveBeenLastCalledWith({ top: 0 })
 })
 
 // Firefox and Safari keep focus on a control that was hidden (an item in a panel that closed).
