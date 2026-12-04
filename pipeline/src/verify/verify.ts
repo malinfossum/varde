@@ -314,10 +314,17 @@ export async function verifyKommune(
 			? new Map<string, number | undefined>()
 			: await resolveUrls(input.get, editedValues(input.curated, new Set(["website", "chatUrl"])))
 
+	// Recall Fix 2: each link page in the kommune's discovery file, with the units its link named.
+	const linked = new Map(
+		k.pages.flatMap((p): [string, readonly string[]][] =>
+			p.from === "link" && p.linkedUnits !== undefined ? [[p.url, p.linkedUnits]] : []
+		)
+	)
 	const match = matchUnits({
 		units: k.units,
 		pages,
 		national,
+		linked,
 		addressId: (a) => addresses.get(a)?.addressId,
 		...(k.site === undefined ? {} : { kommuneHost: k.site.host }),
 		nklmLegevakt: (name) => nklmHere.some((r) => namesMatch(r.name, name)),
