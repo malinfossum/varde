@@ -39,7 +39,7 @@ const kommune = (): KommuneDiscovery => ({
 	pages: [{ url: PAGE, from: "sitemap" }],
 })
 
-const fetched = (url: string, body: string) => ({
+const fetched = (url: string, body: string, fetchedAt = T) => ({
 	ok: true as const,
 	url,
 	finalUrl: url,
@@ -47,7 +47,7 @@ const fetched = (url: string, body: string) => ({
 	contentType: "text/html",
 	headers: {},
 	body,
-	fetchedAt: T,
+	fetchedAt,
 })
 
 // A cache as discover and one finished fetch leave it.
@@ -55,6 +55,8 @@ function cacheDir(
 	o: {
 		runOfPage?: string
 		cacheLinked?: boolean
+		// The deep link page as an older fetch run stored it, fetched at this time.
+		linkedByOlderRun?: string
 		noSite?: boolean
 		body?: string
 		edit?: (k: KommuneDiscovery) => KommuneDiscovery
@@ -99,7 +101,15 @@ function cacheDir(
 		cache.put(fetched("https://www.annet-navn.no/", "<h1>Eksempel hjelpesenter</h1>"))
 	}
 	if (o.cacheNational !== undefined) cache.put(fetched(NATIONAL, o.cacheNational))
+	if (o.linkedByOlderRun !== undefined) {
+		cache.put(fetched("https://www.annet-navn.no/", "<h1>Eksempel hjelpesenter</h1>"))
+	}
 	cache.save()
+	if (o.linkedByOlderRun !== undefined) {
+		const older = new PageCache(pages, { runId: "run-0000-older" })
+		older.put(fetched(LINKED, "<h1>Eksempel hjelpesenter</h1>", o.linkedByOlderRun))
+		older.save()
+	}
 	writeRunId(pages, RUN)
 	markRunFinished(pages, RUN)
 	return root
@@ -220,6 +230,19 @@ describe("runLinks", () => {
 	it("leaves run.json finished when every link page is cached already", () => {
 		const root = cacheDir({ cacheLinked: true })
 		runLinks({ root, only: ["3405"] })
+		expect(JSON.parse(read(root, "pages/run.json"))).toEqual({ runId: RUN, finished: true })
+	})
+
+	// Fetch's own resume rule: a later fetch --resume fetches exactly what links counts here.
+	it("counts a link page an older fetch run cached over 24 hours ago as uncached", () => {
+		const root = cacheDir({ linkedByOlderRun: "2026-12-03T08:59:00Z" })
+		expect(runLinks({ root, only: ["3405"], now: Date.parse(T) }).uncached).toBe(1)
+		expect(JSON.parse(read(root, "pages/run.json"))).toEqual({ runId: RUN, finished: false })
+	})
+
+	it("counts a link page an older fetch run cached under 24 hours ago as cached", () => {
+		const root = cacheDir({ linkedByOlderRun: "2026-12-03T09:01:00Z" })
+		expect(runLinks({ root, only: ["3405"], now: Date.parse(T) }).uncached).toBe(0)
 		expect(JSON.parse(read(root, "pages/run.json"))).toEqual({ runId: RUN, finished: true })
 	})
 

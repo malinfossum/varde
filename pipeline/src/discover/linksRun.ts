@@ -1,5 +1,5 @@
 import { join } from "node:path"
-import { readCrawlReport } from "../fetch/fetchPages.ts"
+import { readCrawlReport, resumeFilter } from "../fetch/fetchPages.ts"
 import { writeFileAtomic, writeJsonAtomic } from "../io/files.ts"
 import { PageCache, readRunId } from "../io/pageCache.ts"
 import { holdCache } from "../io/runLock.ts"
@@ -39,8 +39,8 @@ const bare = (host: string) => host.replace(/^www\./, "")
 // and then writes in this order:
 // 1. hosts.json: a stop after it leaves allowed hosts with no pages, never pages on a host fetch
 //    refuses. A link host on the own-site deny list leaves it here, so a strike takes effect.
-// 2. run.json marked unfinished when a link page is not cached yet: a stop after it makes verify
-//    and score refuse until fetch --resume has run, which is the safe side.
+// 2. run.json marked unfinished when fetch --resume would still fetch a link page: a stop after
+//    it makes verify and score refuse until fetch --resume has run, which is the safe side.
 // 3. the kommune files.
 // 4. the anchor-only host list.
 export function runLinks(o: {
@@ -49,10 +49,12 @@ export function runLinks(o: {
 	notOwnSite?: (host: string) => boolean
 	write?: (path: string, data: unknown) => void
 	writeText?: (path: string, text: string) => void
+	now?: number
 }): LinksRun {
 	const write = o.write ?? writeJsonAtomic
 	const writeText = o.writeText ?? writeFileAtomic
 	const notOwnSite = o.notOwnSite ?? ((host: string) => isNotOwnSite(host))
+	const now = o.now ?? Date.now()
 	const discoverDir = join(o.root, "discover")
 	const pagesDir = join(o.root, "pages")
 	const held = holdCache(pagesDir)
@@ -118,11 +120,12 @@ export function runLinks(o: {
 				newHosts.add(key)
 				if (h.anchorOnly && !anchorOnly.has(key)) anchorOnly.set(key, h.host)
 			}
-			for (const p of result.pages) {
-				if (tried.has(p.url)) continue
-				const entry = cache.get(p.url)
-				if (entry === undefined || cache.read(entry) === undefined) uncached++
-			}
+			// A link page is uncached exactly when fetch --resume would fetch it (fetch's own rule: not
+			// stored by this run, and no copy under 24 hours old), unless this run tried it already.
+			// A copy an older run stored weeks ago is fetched again, so verify never reads it as new;
+			// and a resume fetches every page counted here, so a re-run of links counts none of them.
+			const toFetch = result.pages.map((p) => p.url).filter((url) => !tried.has(url))
+			uncached += resumeFilter(toFetch, cache, runId, now).length
 			kommuner.push({
 				kommune: k.kommune,
 				pagesRead: cached.length,
