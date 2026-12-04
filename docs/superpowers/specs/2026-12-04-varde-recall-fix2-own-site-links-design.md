@@ -172,11 +172,14 @@ org numbers. Discovery files written before this change still parse. No exported
 `matchUnits` as a new `MatchInput` field, `linked`. An org number that `foldParents` folds into its only
 sub-unit is mapped to that sub-unit, so a link naming the main unit ties the unit that survives.
 
-`belongs()` gets one step after the two strong checks (Brreg website, org number on the page) and before
-name plus address: when the page's requested URL is linked to the unit's org number, the result is
-`"weak"`. It never returns `"strong"`. So a page with a strong match to another unit drops the link tie,
-as it drops a name-plus-address tie today. A page whose link named two or more units sits weakly with
-each, and the existing shared-page rule stops it lending its heading to any of them.
+`belongs()` gets one step after the two strong checks (Brreg website, org number on the page) and after
+name plus address: when nothing else ties the page to the unit and the page's requested URL is linked to
+the unit's org number, the result is `"link"`. I treat `"link"` as the same strength as `"weak"`, so which
+units a page joins is the same either way. Checking it last means `"link"` marks a pair that nothing else
+ties, which the always-review rule below needs. It never counts as strong. So a page with a strong match to
+another unit drops the link tie, as it drops a name-plus-address tie today. A page whose link named two or
+more units sits weakly with each, and the existing shared-page rule stops it lending its heading to any of
+them.
 
 A unit whose only tie to any page is a link is never included automatically. It goes to review with the
 reason "found only through a kommune link", first in the reason order. Rule 3 counts a unit in review

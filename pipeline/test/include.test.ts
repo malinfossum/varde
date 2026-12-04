@@ -541,3 +541,105 @@ describe("matchUnits: the kommune's page about a Nav office", () => {
 		expect(result.groups[1]?.pages.map((p) => p.finalUrl)).toEqual([`${K}/nav/`])
 	})
 })
+
+describe("matchUnits: a kommune page's link (Recall Fix 2)", () => {
+	const P = "https://www.annet-navn.no/"
+	const hjelp = (over: Partial<DiscoveredUnit> = {}) =>
+		unit({
+			orgNumber: "999999992",
+			name: "EKSEMPEL HJELPESENTER",
+			website: undefined,
+			address: undefined,
+			...over,
+		})
+	const linkedPage = () => page(P, {}, "Eksempel hjelpesenter")
+
+	it("ties a linked page weakly to its unit, and sends the unit to review", () => {
+		const result = matchUnits({
+			...base,
+			units: [hjelp()],
+			pages: [linkedPage()],
+			linked: new Map([[P, ["999999992"]]]),
+		})
+		const g = result.groups.find((x) => x.unitId === "org:999999992")
+		expect(g?.pages.map((p) => p.url)).toEqual([P])
+		expect(g?.inclusion).toMatchObject({
+			status: "review",
+			reason: "found only through a kommune link",
+		})
+	})
+
+	it("ties nothing without the link", () => {
+		const result = matchUnits({ ...base, units: [hjelp()], pages: [linkedPage()] })
+		expect(result.groups.some((x) => x.unitId === "org:999999992")).toBe(false)
+	})
+
+	it("lets a strong match to another unit win", () => {
+		const owner = unit({ orgNumber: "999999991", website: P })
+		const result = matchUnits({
+			...base,
+			units: [owner, hjelp()],
+			pages: [linkedPage()],
+			linked: new Map([[P, ["999999992"]]]),
+		})
+		expect(result.groups.map((x) => x.unitId)).toEqual(["org:999999991"])
+	})
+
+	it("shares a page whose link named three units, and the page lends none of them its heading", () => {
+		const units = [
+			hjelp(),
+			hjelp({ orgNumber: "999999993", name: "EKSEMPEL VENNETJENESTE" }),
+			hjelp({ orgNumber: "999999994", name: "EKSEMPEL SAMTALETILBUD" }),
+		]
+		const result = matchUnits({
+			...base,
+			units,
+			pages: [linkedPage()],
+			linked: new Map([[P, units.map((u) => u.orgNumber)]]),
+		})
+		expect(result.groups.map((g) => g.name)).toEqual(units.map((u) => u.name))
+	})
+
+	it("ties a folded main unit's link to the sub-unit that stays", () => {
+		const main = hjelp({ orgNumber: "999999994", register: "enheter" })
+		const sub = hjelp({ orgNumber: "999999995", parent: "999999994" })
+		const result = matchUnits({
+			...base,
+			units: [main, sub],
+			pages: [linkedPage()],
+			linked: new Map([[P, ["999999994"]]]),
+		})
+		expect(result.groups.map((g) => g.unitId)).toEqual(["org:999999995"])
+	})
+
+	it("does not call a unit link-only when name and address tie it too", () => {
+		const u = hjelp({ address: "Storgata 1, 2609 LILLEHAMMER" })
+		const result = matchUnits({
+			...base,
+			units: [u],
+			pages: [linkedPage()],
+			linked: new Map([[P, ["999999992"]]]),
+		})
+		expect(result.groups[0]?.unitId).toBe("org:999999992")
+		expect(result.groups[0]?.inclusion.reason).not.toBe("found only through a kommune link")
+	})
+
+	it("ignores a link tie on a national page", () => {
+		const result = matchUnits({
+			...base,
+			national: new Set([P]),
+			units: [hjelp()],
+			pages: [linkedPage()],
+			linked: new Map([[P, ["999999992"]]]),
+		})
+		expect(result.groups.some((x) => x.unitId === "org:999999992")).toBe(false)
+	})
+})
+
+describe("foldParents: into", () => {
+	it("maps a folded main unit to its only sub-unit", () => {
+		const main = unit({ orgNumber: "999999994", register: "enheter" })
+		const sub = unit({ orgNumber: "999999995", parent: "999999994" })
+		expect(foldParents([main, sub]).into).toEqual(new Map([["999999994", "999999995"]]))
+	})
+})
