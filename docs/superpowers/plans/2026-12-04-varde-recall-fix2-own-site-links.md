@@ -25,9 +25,10 @@
 ## Review Focus
 
 1. **A cached page whose links include `mailto:`, `tel:`, `javascript:`, an empty `href` or one that does not parse.** Expected: skipped, never a throw. Pinned in Task 2.
-2. **A link URL the discovery schema refuses (an `https` URL zod's `z.url` rejects).** Expected: skipped. Writing it would make `readDiscovery` refuse the whole file and stop every later stage. Pinned in Task 2.
+2. **A link URL with a port, user info or an IP address as its host.** `HttpsUrl` takes all three, but the crawler refuses them (`notAllowListed`), and a credential in a link would land in the discovery file and the crawl report. Expected: skipped by `httpsHost`, the same test the allow list uses. Pinned in Task 2.
 3. **Generic anchor text ("Les mer", "Klikk her") beside a short host label.** Expected: names no unit, so nothing is followed. Pinned in Task 2.
-4. **`links` run twice, or run after a fresh `discover`.** Expected: identical files on the second run; earlier link pages are replaced, never stacked. Pinned in Task 5.
+4. **`links` run twice, or run after a fresh `discover`, or run again after I strike a host.** Expected: identical files on the second run; earlier link pages are replaced, never stacked; a struck host leaves `hosts.json` too; the new-host count is the same on every run. Pinned in Task 5.
+6. **`links` stopped between two of its writes.** Expected: `run.json` already says unfinished before the first kommune file is written, so verify and score refuse until `fetch --resume` has run. A link page the current fetch run already tried and could not store does not flip `run.json` back on a re-run. Pinned in Task 5.
 5. **A link page the second fetch could not store (404, refused, timeout).** Expected: verify leaves it out and carries on, as with any uncached page. Pinned in Task 4.
 
 ---
@@ -36,13 +37,14 @@
 
 **Files:**
 - Modify: `pipeline/src/discover/types.ts:24-29` (`DiscoveredPage`)
-- Modify: `pipeline/src/sources/hosts.ts` (new `NOT_OWN_SITE_DOMAINS` after `NOT_PROVIDER_DOMAINS`)
+- Modify: `pipeline/src/sources/hosts.ts` (new `NOT_OWN_SITE_DOMAINS`, `NOT_OWN_SITE_HOSTS` and `isNotOwnSite` after `NOT_PROVIDER_DOMAINS`)
 - Modify: `pipeline/src/verify/rules.ts:9,13-14`
-- Regenerate: the JSON schemas `npm run schema` writes
 - Test: `pipeline/test/links.test.ts` (new)
 
+No JSON schema to regenerate: `npm run schema` exports only the curated, lock, extraction and description schemas (`src/schema/export.ts:6-10`), and `DiscoveredPage` is none of them.
+
 **Interfaces:**
-- Produces: `DiscoveredPage.from` includes `"link"`; `DiscoveredPage.linkedUnits?: string[]` (9-digit org numbers); `NOT_OWN_SITE_DOMAINS: readonly string[]` exported from `src/sources/hosts.ts`.
+- Produces: `DiscoveredPage.from` includes `"link"`; `DiscoveredPage.linkedUnits?: string[]` (9-digit org numbers); `NOT_OWN_SITE_DOMAINS: readonly string[]`, `NOT_OWN_SITE_HOSTS: readonly string[]` and `isNotOwnSite(host: string): boolean` exported from `src/sources/hosts.ts`.
 
 - [ ] **Step 1: Write the failing tests**
 
@@ -53,7 +55,7 @@ import { readFileSync } from "node:fs"
 import { getDomain } from "tldts"
 import { describe, expect, it } from "vitest"
 import { DiscoveredPage } from "../src/discover/types.ts"
-import { NOT_OWN_SITE_DOMAINS } from "../src/sources/hosts.ts"
+import { isNotOwnSite, NOT_OWN_SITE_DOMAINS } from "../src/sources/hosts.ts"
 
 describe("DiscoveredPage", () => {
 	it("takes a link page with the org numbers its link named", () => {
@@ -72,12 +74,14 @@ describe("DiscoveredPage", () => {
 })
 
 describe("NOT_OWN_SITE_DOMAINS", () => {
-	it("holds no domain an answer-key row has as its website", () => {
+	// National rows (helsenorge.no, skatteetaten.no) are left out: Rule 3 scores only kommune
+	// rows (src/score/pilot.ts:477-479), and no kommune link is ever their way in.
+	it("holds no domain a kommune answer-key row has as its website", () => {
 		const key = JSON.parse(readFileSync(new URL("./answer-key.json", import.meta.url), "utf8")) as {
-			rows: { id: number; fields: { website: string | null } }[]
+			rows: { id: number; national: boolean; fields: { website: string | null } }[]
 		}
 		const hits = key.rows.filter((r) => {
-			if (r.fields.website === null) return false
+			if (r.national || r.fields.website === null) return false
 			const domain = getDomain(new URL(r.fields.website).hostname)
 			return domain !== null && NOT_OWN_SITE_DOMAINS.includes(domain)
 		})
@@ -87,6 +91,17 @@ describe("NOT_OWN_SITE_DOMAINS", () => {
 	it("holds registrable domains only, lowercase, each once", () => {
 		for (const d of NOT_OWN_SITE_DOMAINS) expect(getDomain(d)).toBe(d)
 		expect(new Set(NOT_OWN_SITE_DOMAINS).size).toBe(NOT_OWN_SITE_DOMAINS.length)
+	})
+})
+
+describe("isNotOwnSite", () => {
+	it("matches a listed domain with any subdomain, and an exact host on a shared platform alone", () => {
+		expect(isNotOwnSite("www.helsenorge.no")).toBe(true)
+		expect(isNotOwnSite("helsenorge.no")).toBe(true)
+		const struck = ["eksempelkatalog.wixsite.com"]
+		expect(isNotOwnSite("eksempelkatalog.wixsite.com", struck)).toBe(true)
+		expect(isNotOwnSite("www.eksempelkatalog.wixsite.com", struck)).toBe(true)
+		expect(isNotOwnSite("eksempelhjelp.wixsite.com", struck)).toBe(false)
 	})
 })
 ```
@@ -120,8 +135,9 @@ In `src/sources/hosts.ts`, after `NOT_PROVIDER_DOMAINS`:
 // Registrable domains a kommune page links to that list or describe providers but are never a
 // provider's own site: directories, link-in-bio, booking, form and file platforms, encyclopedias,
 // maps, and state and health portals (Recall Fix 2, ruling 1). The links step drops them. A domain
-// that is an answer-key row's website must never go here: test/links.test.ts checks. A host I
-// strike from links/anchor-only-hosts.txt goes here too.
+// that is a kommune answer-key row's website must never go here: test/links.test.ts checks. A
+// host I strike from links/anchor-only-hosts.txt goes here too, or into NOT_OWN_SITE_HOSTS when
+// it sits on a shared platform.
 export const NOT_OWN_SITE_DOMAINS: readonly string[] = [
 	"1881.no",
 	"altinn.no",
@@ -163,28 +179,38 @@ export const NOT_OWN_SITE_DOMAINS: readonly string[] = [
 	"wa.me",
 	"wikipedia.org",
 ]
+
+// One site on a shared platform (wixsite.com, blogspot.com) that is not a provider's own, where
+// the registrable domain holds everyone else's sites too: the exact host goes, with its
+// subdomains, as in UNSAFE_HOSTS. A host I strike on such a platform goes here, never its domain.
+export const NOT_OWN_SITE_HOSTS: readonly string[] = []
+
+// The hosts parameter lets a test give a fictional exact host without shipping it.
+export function isNotOwnSite(host: string, hosts: readonly string[] = NOT_OWN_SITE_HOSTS): boolean {
+	const lower = host.toLowerCase().replace(/\.$/, "")
+	return (
+		NOT_OWN_SITE_DOMAINS.includes(getDomain(lower) ?? lower) ||
+		hosts.some((h) => lower === h || lower.endsWith(`.${h}`))
+	)
+}
 ```
 
-If the answer-key test goes red, remove the domains it names from the list (a key row's site is a provider's own) and note each in the commit message.
+If the answer-key test goes red, remove the domains it names from the list (a kommune key row's site is a provider's own) and note each in the commit message.
 
 - [ ] **Step 5: Bump the rules version**
 
 In `src/verify/rules.ts` set `export const RULES_VERSION = 33`. Run `npx vitest run test/rules.test.ts`, copy the hash from the failure message into `RULES_FINGERPRINT`, and run it again until it passes.
 
-- [ ] **Step 6: Regenerate the JSON schemas**
+- [ ] **Step 6: Run the tests**
 
-Run: `npm run schema`, then `git status --short`. The changed schema files are the ones to stage in Step 8.
-
-- [ ] **Step 7: Run the tests**
-
-Run: `npx vitest run test/links.test.ts test/rules.test.ts test/schema.test.ts test/schemaExport.test.ts test/discover.test.ts`
+Run: `npx vitest run test/links.test.ts test/rules.test.ts test/schema.test.ts test/discover.test.ts`
 Expected: PASS.
 
-- [ ] **Step 8: Commit**
+- [ ] **Step 7: Commit**
 
 ```bash
 npm run check && npm run typecheck
-git add src/discover/types.ts src/sources/hosts.ts src/verify/rules.ts test/links.test.ts <the schema files from Step 6>
+git add src/discover/types.ts src/sources/hosts.ts src/verify/rules.ts test/links.test.ts
 git commit -m "feat(pipeline): link pages in the discovery schema and a deny list for non-provider sites (rules 33)"
 ```
 
@@ -198,12 +224,12 @@ git commit -m "feat(pipeline): link pages in the discovery schema and a deny lis
 - Test: `pipeline/test/links.test.ts`
 
 **Interfaces:**
-- Consumes: `DiscoveredPage`, `KommuneDiscovery` (Task 1); `NOT_OWN_SITE_DOMAINS` (Task 1); `wwwTwin` from `src/net/allowList.ts`; `namesMatch` from `src/recall/match.ts`; `foldNorwegian`, `normaliseUrl`, `siteHost` from `src/text/normalise.ts`.
+- Consumes: `DiscoveredPage`, `KommuneDiscovery` (Task 1); `isNotOwnSite` (Task 1); `wwwTwin` from `src/net/allowList.ts`; `namesMatch` from `src/recall/match.ts`; `foldNorwegian`, `httpsHost`, `normaliseUrl`, `siteHost` from `src/text/normalise.ts`; `domainToUnicode` from `node:url`.
 - Produces:
   - `type CachedPage = { url: string; finalUrl: string; html: string }`
   - `type LinkHost = { host: string; anchorOnly: boolean }`
   - `type LinkResult = { pages: DiscoveredPage[]; hosts: LinkHost[]; linksKept: number; frontOnly: string[] }`
-  - `findLinkPages(discovery: KommuneDiscovery, cached: readonly CachedPage[]): LinkResult`
+  - `findLinkPages(discovery: KommuneDiscovery, cached: readonly CachedPage[], notOwnSite?: (host: string) => boolean): LinkResult` (defaults to `isNotOwnSite`)
   - `mergeLinkPages(discovery: KommuneDiscovery, pages: readonly DiscoveredPage[]): KommuneDiscovery`
   - `countLinkPages(kommuner: readonly KommuneDiscovery[]): number`
   - `sortPages` exported from `src/discover/discover.ts`.
@@ -309,9 +335,27 @@ describe("findLinkPages", () => {
 		expect(findLinkPages(disc(), [own(body)]).pages).toEqual([])
 	})
 
-	it("skips a URL the discovery schema would refuse", () => {
-		const r = findLinkPages(disc(), [own(a("https://exa mple.no/", "Eksempel hjelpesenter"))])
-		expect(r.pages.every((p) => DiscoveredPage.safeParse(p).success)).toBe(true)
+	it("skips a link with a port, user info or an IP address, as the crawler would refuse it", () => {
+		const text = "Eksempel hjelpesenter"
+		const body = ["https://bruker:hemmelig@www.annet-navn.no/", "https://192.0.2.10/", "https://www.annet-navn.no:8443/x"]
+			.map((href) => a(href, text))
+			.join("")
+		const r = findLinkPages(disc(), [own(body)])
+		expect(r.pages).toEqual([])
+		expect(r.hosts).toEqual([])
+	})
+
+	it("drops the fragment of a single link", () => {
+		const r = findLinkPages(disc(), [own(a("https://www.annet-navn.no/x#kontakt", "Eksempel hjelpesenter"))])
+		expect(urls(r)).toEqual(["https://www.annet-navn.no/", "https://www.annet-navn.no/x"])
+	})
+
+	it("reads a host label with æ, ø or å as letters, not punycode", () => {
+		const r = findLinkPages(disc({ units: [hjelp({ name: "HJELP PÅ NETT" })] }), [
+			own(a("https://www.hjelp-på-nett.no/", "Les mer")),
+		])
+		expect(r.pages).toHaveLength(1)
+		expect(r.hosts[0]?.anchorOnly).toBe(false)
 	})
 
 	it("stores http as https without the fragment, and makes two spellings one page", () => {
@@ -382,19 +426,15 @@ In `src/discover/discover.ts`, change `function sortPages(` to `export function 
 - [ ] **Step 4: Write `src/discover/links.ts`**
 
 ```ts
+import { domainToUnicode } from "node:url"
 import { load } from "cheerio/slim"
 import { getDomain, getDomainWithoutSuffix } from "tldts"
 import { wwwTwin } from "../net/allowList.ts"
 import { namesMatch } from "../recall/match.ts"
-import {
-	FIXED_HOSTS,
-	isUnsafeHost,
-	NOT_OWN_SITE_DOMAINS,
-	NOT_PROVIDER_DOMAINS,
-} from "../sources/hosts.ts"
-import { foldNorwegian, normaliseUrl, siteHost } from "../text/normalise.ts"
+import { FIXED_HOSTS, isNotOwnSite, isUnsafeHost, NOT_PROVIDER_DOMAINS } from "../sources/hosts.ts"
+import { foldNorwegian, httpsHost, normaliseUrl, siteHost } from "../text/normalise.ts"
 import { sortPages } from "./discover.ts"
-import { DiscoveredPage, type KommuneDiscovery } from "./types.ts"
+import type { DiscoveredPage, KommuneDiscovery } from "./types.ts"
 
 // Recall Fix 2: a kommune's own pages link to providers Brreg knows but lists no website for.
 // This follows a link only when it names a unit Brreg has in that kommune (ruling 3): by its text,
@@ -415,7 +455,12 @@ const squash = (text: string) => foldNorwegian(text).replace(/[^a-z0-9]/g, "")
 // A register or a catalogue keeps its own kind: a link to one is never a provider's own site.
 const FIXED = new Set(FIXED_HOSTS.flatMap((h) => [h.host, wwwTwin(h.host)]))
 
-function dropped(host: string, kommuneDomain: string | null, brregHosts: ReadonlySet<string>) {
+function dropped(
+	host: string,
+	kommuneDomain: string | null,
+	brregHosts: ReadonlySet<string>,
+	notOwnSite: (host: string) => boolean
+) {
 	const domain = getDomain(host) ?? host
 	return (
 		domain === kommuneDomain ||
@@ -424,7 +469,7 @@ function dropped(host: string, kommuneDomain: string | null, brregHosts: Readonl
 		host === "nav.no" ||
 		host.endsWith(".nav.no") ||
 		NOT_PROVIDER_DOMAINS.includes(domain) ||
-		NOT_OWN_SITE_DOMAINS.includes(domain) ||
+		notOwnSite(host) ||
 		isUnsafeHost(host) ||
 		FIXED.has(host) ||
 		brregHosts.has(bare(host))
@@ -433,9 +478,10 @@ function dropped(host: string, kommuneDomain: string | null, brregHosts: Readonl
 
 // The units a link names: its text namesMatch-es the unit's name (3 characters or more), or its
 // host label (the registrable domain without its suffix, folded, 5 characters or more) sits in
-// the folded name, or the name (5 or more) sits in the label.
+// the folded name, or the name (5 or more) sits in the label. The hostname comes as punycode, so
+// the label goes back to Unicode first: "xn--hjelp-p-nett-0fb" never holds the å a name has.
 function namedUnits(text: string, host: string, units: KommuneDiscovery["units"]) {
-	const label = squash(getDomainWithoutSuffix(host) ?? "")
+	const label = squash(domainToUnicode(getDomainWithoutSuffix(host) ?? ""))
 	const orgs: string[] = []
 	let byHost = false
 	for (const u of units) {
@@ -448,9 +494,11 @@ function namedUnits(text: string, host: string, units: KommuneDiscovery["units"]
 	return { orgs, byHost }
 }
 
+// notOwnSite is the deny-list test; runLinks passes its own, so a test can strike a host.
 export function findLinkPages(
 	discovery: KommuneDiscovery,
-	cached: readonly CachedPage[]
+	cached: readonly CachedPage[],
+	notOwnSite: (host: string) => boolean = (host) => isNotOwnSite(host)
 ): LinkResult {
 	const own = discovery.site === undefined ? undefined : siteHost(`https://${discovery.site.host}/`)
 	if (own === undefined) return { pages: [], hosts: [], linksKept: 0, frontOnly: [] }
@@ -468,7 +516,6 @@ export function findLinkPages(
 	const hosts = new Map<string, boolean>()
 	let linksKept = 0
 	const add = (url: string, orgs: readonly string[], asFront: boolean) => {
-		if (!DiscoveredPage.safeParse({ url, from: "link" }).success) return
 		const key = normaliseUrl(url)
 		if (known.has(key)) return
 		const seen = byKey.get(key) ?? { url, orgs: new Set<string>(), front: false, deep: false }
@@ -491,8 +538,10 @@ export function findLinkPages(
 			if (link.protocol !== "https:" && link.protocol !== "http:") return
 			link.protocol = "https:"
 			link.hash = ""
-			const host = link.hostname.toLowerCase()
-			if (dropped(host, kommuneDomain, brregHosts)) return
+			// The allow list's own test: no port, no user info, no IP address, a registrable domain.
+			// Anything else the crawler refuses, and a credential in it must not reach a file.
+			const host = httpsHost(link.href)
+			if (host === undefined || dropped(host, kommuneDomain, brregHosts, notOwnSite)) return
 			const text = $(el).text().replace(/\s+/g, " ").trim()
 			const { orgs, byHost } = namedUnits(text, host, discovery.units)
 			if (orgs.length === 0) return
@@ -538,11 +587,11 @@ export function countLinkPages(kommuner: readonly KommuneDiscovery[]): number {
 - [ ] **Step 5: Run the tests**
 
 Run: `npx vitest run test/links.test.ts test/discover.test.ts`
-Expected: PASS. If "skips a URL the discovery schema would refuse" passes for the wrong reason (`new URL` already refuses the space), keep it: it pins that no page the schema refuses gets out, whichever check stops it.
+Expected: PASS.
 
 - [ ] **Step 6: Mutation check**
 
-Break each rule in turn, see a test go red, restore: change `label.length >= 5` to `>= 4`; remove `brregHosts.has(bare(host))`; remove `link.hash = ""`; remove the `known.has(key)` return.
+Break each rule in turn, see a test go red, restore: change `label.length >= 5` to `>= 4`; remove `brregHosts.has(bare(host))`; remove `link.hash = ""` (the single-link fragment test goes red); remove the `known.has(key)` return; replace `httpsHost(link.href)` with `link.hostname.toLowerCase()` (the port test goes red); drop `domainToUnicode` (the å test goes red).
 
 - [ ] **Step 7: Commit**
 
@@ -878,17 +927,19 @@ git commit -m "feat(pipeline): verify ties each link page to the units the kommu
 - Test: `pipeline/test/linksRun.test.ts` (new)
 
 **Interfaces:**
-- Consumes: `findLinkPages`, `mergeLinkPages`, `CachedPage` (Task 2); `readDiscovery` (`src/discover/files.ts`); `DiscoverError` (`src/discover/discover.ts`); `PageCache`, `readRunId` (`src/io/pageCache.ts`); `holdCache`, `CacheBusyError`, `CacheLockError` (`src/io/runLock.ts`); `AllowList` (`src/net/allowList.ts`); `selects`, `parseOnly` (`src/pilot/list.ts`); `writeJsonAtomic`, `writeFileAtomic` (`src/io/files.ts`).
+- Consumes: `findLinkPages`, `mergeLinkPages`, `CachedPage` (Task 2); `isNotOwnSite` (Task 1); `readDiscovery` (`src/discover/files.ts`); `DiscoverError` (`src/discover/discover.ts`); `PageCache`, `readRunId` (`src/io/pageCache.ts`); `readCrawlReport` (`src/fetch/fetchPages.ts`); `holdCache`, `CacheBusyError`, `CacheLockError` (`src/io/runLock.ts`); `AllowList` (`src/net/allowList.ts`); `selects`, `parseOnly` (`src/pilot/list.ts`); `writeJsonAtomic`, `writeFileAtomic` (`src/io/files.ts`).
 - Produces:
   - `type KommuneLinks = { kommune: string; pagesRead: number; unreadable: number; linksKept: number; linkPages: number; newHosts: number }`
-  - `type LinksRun = { kommuner: KommuneLinks[]; uncached: number; anchorOnlyHosts: number }`
-  - `runLinks(o: { root: string; only: readonly string[]; write?: (path: string, data: unknown) => void; writeText?: (path: string, text: string) => void }): LinksRun`
+  - `type LinksRun = { kommuner: KommuneLinks[]; uncached: number; newHosts: number; anchorOnlyHosts: number }` (`newHosts` here counts each host once, whichever kommuner link to it)
+  - `runLinks(o: { root: string; only: readonly string[]; notOwnSite?: (host: string) => boolean; write?: (path: string, data: unknown) => void; writeText?: (path: string, text: string) => void }): LinksRun`
   - `formatLinksSummary(r: LinksRun): string`
   - `ANCHOR_ONLY_FILE = "links/anchor-only-hosts.txt"` (relative to the cache root)
 
-Two notes for the implementer:
+Four notes for the implementer:
 - `readDiscovery` returns each kommune without unsafe-host pages and care-of addresses. Writing that back is what discover would write today, so it is fine, and it keeps a second run identical.
-- "New" anchor-only hosts are those not on any national page's host, so the list stays the same on a second run. A host only the anchor test kept, that discover already allowed through a catalogue, is left off.
+- A host is "new" when nothing discover wrote uses it: no non-link page of any kommune (selected or not), no unit's Brreg website, no national page. That reads the discovery files, never the allow list, so the count and the anchor-only list are the same on every run.
+- `AllowList.restore` keeps every provider entry already in `hosts.json` (`src/net/allowList.ts:30-36`), so a host I struck would stay allowed with `ownPage` until the next discover. `runLinks` drops every provider entry `isNotOwnSite` names before it writes.
+- A link page the current fetch run tried and could not store (`pages/report.json`, `notFetched`) is an expected miss, as extract treats it (`src/extract/extract.ts:163`). It does not count as uncached, so a re-run of `links` after the second fetch does not mark the run unfinished again and send every 404 back to fetch.
 
 - [ ] **Step 1: Write the failing tests**
 
@@ -936,7 +987,7 @@ const fetched = (url: string, body: string) => ({
 })
 
 // A cache as discover and one finished fetch leave it.
-function cacheDir(o: { runOfPage?: string; cacheLinked?: boolean } = {}) {
+function cacheDir(o: { runOfPage?: string; cacheLinked?: boolean; noSite?: boolean } = {}) {
 	const root = mkdtempSync(join(tmpdir(), "varde-links-"))
 	const discover = join(root, "discover")
 	const allow = new AllowList()
@@ -947,7 +998,10 @@ function cacheDir(o: { runOfPage?: string; cacheLinked?: boolean } = {}) {
 	})
 	writeJsonAtomic(join(discover, "national.json"), { discoveredAt: T, pages: [], catalogues: [], navOffices: 0 })
 	writeJsonAtomic(join(discover, "hosts.json"), allow.entries())
-	writeJsonAtomic(join(discover, "kommuner", "3405.json"), kommune())
+	writeJsonAtomic(
+		join(discover, "kommuner", "3405.json"),
+		o.noSite === true ? { ...kommune(), site: undefined } : kommune()
+	)
 	const pages = join(root, "pages")
 	const cache = new PageCache(pages, { runId: o.runOfPage ?? RUN })
 	cache.put(fetched(PAGE, `<main><a href="${LINKED}">Eksempel hjelpesenter</a></main>`))
@@ -974,17 +1028,20 @@ describe("runLinks", () => {
 		expect(read(root, ANCHOR_ONLY_FILE)).toBe("www.annet-navn.no\n")
 		expect(run.kommuner).toEqual([{ kommune: "3405", pagesRead: 1, unreadable: 0, linksKept: 1, linkPages: 2, newHosts: 1 }])
 		expect(run.uncached).toBe(2)
+		expect(run.newHosts).toBe(1)
 	})
 
-	it("writes the same files on a second run", () => {
+	it("writes the same files and counts the same new hosts on a second run", () => {
 		const root = cacheDir()
-		runLinks({ root, only: ["3405"] })
+		const firstRun = runLinks({ root, only: ["3405"] })
 		const first = FILES.map((f) => read(root, f))
-		runLinks({ root, only: ["3405"] })
+		const secondRun = runLinks({ root, only: ["3405"] })
 		expect(FILES.map((f) => read(root, f))).toEqual(first)
+		expect(secondRun.newHosts).toBe(firstRun.newHosts)
+		expect(secondRun.kommuner).toEqual(firstRun.kommuner)
 	})
 
-	it("writes hosts.json before any kommune file", () => {
+	it("writes hosts.json, then run.json, then the kommune files", () => {
 		const root = cacheDir()
 		const order: string[] = []
 		runLinks({
@@ -996,9 +1053,47 @@ describe("runLinks", () => {
 			},
 		})
 		const hosts = order.findIndex((p) => p.endsWith("hosts.json"))
+		const run = order.findIndex((p) => p.endsWith("run.json"))
 		const kommuneFile = order.findIndex((p) => p.endsWith("3405.json"))
 		expect(hosts).toBeGreaterThanOrEqual(0)
-		expect(hosts).toBeLessThan(kommuneFile)
+		expect(hosts).toBeLessThan(run)
+		expect(run).toBeLessThan(kommuneFile)
+	})
+
+	it("leaves run.json unfinished when it stops on a kommune file", () => {
+		const root = cacheDir()
+		const write = (path: string, data: unknown) => {
+			if (path.endsWith("3405.json")) throw new Error("stopped halfway")
+			writeJsonAtomic(path, data)
+		}
+		expect(() => runLinks({ root, only: ["3405"], write })).toThrow("stopped halfway")
+		expect(JSON.parse(read(root, "pages/run.json"))).toEqual({ runId: RUN, finished: false })
+	})
+
+	it("does not mark the run unfinished for link pages this fetch run already tried", () => {
+		const root = cacheDir()
+		const miss = (url: string) => ({ ok: false, url, reason: "httpStatus", status: 404 })
+		writeJsonAtomic(join(root, "pages", "report.json"), {
+			hosts: [],
+			notFetched: [miss(LINKED), miss("https://www.annet-navn.no/")],
+		})
+		expect(runLinks({ root, only: ["3405"] }).uncached).toBe(0)
+		expect(JSON.parse(read(root, "pages/run.json"))).toEqual({ runId: RUN, finished: true })
+	})
+
+	it("drops a struck host from hosts.json and the kommune file on the next run", () => {
+		const root = cacheDir()
+		runLinks({ root, only: ["3405"] })
+		const notOwnSite = (host: string) => host.endsWith("annet-navn.no")
+		runLinks({ root, only: ["3405"], notOwnSite })
+		expect(read(root, "discover/hosts.json")).not.toContain("annet-navn.no")
+		const k = JSON.parse(read(root, "discover/kommuner/3405.json")) as KommuneDiscovery
+		expect(k.pages.some((p) => p.from === "link")).toBe(false)
+	})
+
+	it("reads no page when the kommune has no site of its own", () => {
+		const root = cacheDir({ noSite: true })
+		expect(runLinks({ root, only: ["3405"] }).kommuner[0]).toMatchObject({ pagesRead: 0, linkPages: 0 })
 	})
 
 	it("leaves run.json finished when every link page is cached already", () => {
@@ -1056,11 +1151,13 @@ Expected: FAIL: `src/discover/linksRun.ts` does not exist.
 
 ```ts
 import { join } from "node:path"
+import { readCrawlReport } from "../fetch/fetchPages.ts"
 import { writeFileAtomic, writeJsonAtomic } from "../io/files.ts"
 import { PageCache, readRunId } from "../io/pageCache.ts"
 import { holdCache } from "../io/runLock.ts"
 import { AllowList } from "../net/allowList.ts"
 import { selects } from "../pilot/list.ts"
+import { isNotOwnSite } from "../sources/hosts.ts"
 import { siteHost } from "../text/normalise.ts"
 import { DiscoverError } from "./discover.ts"
 import { readDiscovery } from "./files.ts"
@@ -1079,21 +1176,35 @@ export type KommuneLinks = {
 	linkPages: number
 	newHosts: number
 }
-export type LinksRun = { kommuner: KommuneLinks[]; uncached: number; anchorOnlyHosts: number }
+export type LinksRun = {
+	kommuner: KommuneLinks[]
+	uncached: number
+	// Each new host once, however many kommuner link to it: the number the PR body gives.
+	newHosts: number
+	anchorOnlyHosts: number
+}
 
-// Recall Fix 2's links step. It holds the page cache lock, so no fetch runs alongside it, reads
-// every kommune's own pages the current fetch run stored, and writes in this order: hosts.json
-// (a stop after it leaves allowed hosts with no pages, never pages on a host fetch refuses), the
-// kommune files, run.json marked unfinished when a link page is not cached yet (verify and score
-// then refuse until fetch --resume has run), and the anchor-only host list.
+const bare = (host: string) => host.replace(/^www\./, "")
+
+// Recall Fix 2's links step. It holds the page cache lock, so no fetch or discover runs alongside
+// it, reads every kommune's own pages the current fetch run stored, works out everything first,
+// and then writes in this order:
+// 1. hosts.json: a stop after it leaves allowed hosts with no pages, never pages on a host fetch
+//    refuses. A host on the own-site deny list leaves it here, so a strike takes effect.
+// 2. run.json marked unfinished when a link page is not cached yet: a stop after it makes verify
+//    and score refuse until fetch --resume has run, which is the safe side.
+// 3. the kommune files.
+// 4. the anchor-only host list.
 export function runLinks(o: {
 	root: string
 	only: readonly string[]
+	notOwnSite?: (host: string) => boolean
 	write?: (path: string, data: unknown) => void
 	writeText?: (path: string, text: string) => void
 }): LinksRun {
 	const write = o.write ?? writeJsonAtomic
 	const writeText = o.writeText ?? writeFileAtomic
+	const notOwnSite = o.notOwnSite ?? ((host: string) => isNotOwnSite(host))
 	const discoverDir = join(o.root, "discover")
 	const pagesDir = join(o.root, "pages")
 	const held = holdCache(pagesDir)
@@ -1102,31 +1213,53 @@ export function runLinks(o: {
 		const runId = readRunId(pagesDir)
 		if (runId === undefined) throw new DiscoverError("pages/run.json is missing: run fetch first")
 		const cache = new PageCache(pagesDir, { dryRun: true })
-		const allow = AllowList.restore(found.hosts)
-		const nationalHosts = new Set(found.national.pages.flatMap((p) => siteHost(p.url) ?? []))
+		const allow = AllowList.restore(
+			found.hosts.filter((e) => !(e.kind === "provider" && notOwnSite(e.host)))
+		)
+		// Pages this fetch run asked for and could not store: expected misses, not work for fetch.
+		const tried = new Set(
+			(readCrawlReport(join(pagesDir, "report.json"))?.notFetched ?? []).map((n) => n.url)
+		)
+		// Every host discover itself wrote, with or without www.: a link host outside it is new.
+		const hostOf = (url: string) => {
+			const h = siteHost(url)
+			return h === undefined ? [] : [bare(h)]
+		}
+		const discovered = new Set([
+			...found.kommuner.flatMap((k) => [
+				...k.pages.filter((p) => p.from !== "link").flatMap((p) => hostOf(p.url)),
+				...k.units.flatMap((u) => (u.website === undefined ? [] : hostOf(u.website))),
+			]),
+			...found.national.pages.flatMap((p) => hostOf(p.url)),
+		])
+		const newHosts = new Set<string>()
 		const anchorOnly = new Set<string>()
 		const kommuner: KommuneLinks[] = []
 		const updated: KommuneDiscovery[] = []
 		let uncached = 0
 		for (const k of found.kommuner.filter((x) => selects(o.only, x.kommune))) {
+			const own = k.site === undefined ? undefined : siteHost(`https://${k.site.host}/`)
 			const cached: CachedPage[] = []
 			let unreadable = 0
 			for (const p of k.pages) {
-				if (p.from === "link") continue
+				if (p.from === "link" || own === undefined) continue
 				const entry = cache.get(p.url)
-				if (entry === undefined || entry.runId !== runId) continue
+				if (entry === undefined || entry.runId !== runId || siteHost(entry.finalUrl) !== own) continue
 				const html = cache.read(entry)
 				if (html === undefined) unreadable++
 				else cached.push({ url: entry.url, finalUrl: entry.finalUrl, html })
 			}
-			const result = findLinkPages(k, cached)
-			let newHosts = 0
+			const result = findLinkPages(k, cached, notOwnSite)
+			const kommuneNew = new Set<string>()
 			for (const h of result.hosts) {
-				if (!allow.has(h.host) && allow.add(h.host, "provider", "ownPage")) newHosts++
-				if (h.anchorOnly && !nationalHosts.has(siteHost(`https://${h.host}/`) ?? h.host))
-					anchorOnly.add(h.host)
+				allow.add(h.host, "provider", "ownPage")
+				if (discovered.has(bare(h.host))) continue
+				kommuneNew.add(bare(h.host))
+				newHosts.add(bare(h.host))
+				if (h.anchorOnly) anchorOnly.add(h.host)
 			}
 			for (const p of result.pages) {
+				if (tried.has(p.url)) continue
 				const entry = cache.get(p.url)
 				if (entry === undefined || cache.read(entry) === undefined) uncached++
 			}
@@ -1136,15 +1269,15 @@ export function runLinks(o: {
 				unreadable,
 				linksKept: result.linksKept,
 				linkPages: result.pages.length,
-				newHosts,
+				newHosts: kommuneNew.size,
 			})
 			updated.push(mergeLinkPages(k, result.pages))
 		}
 		write(join(discoverDir, "hosts.json"), allow.entries())
-		for (const k of updated) write(join(discoverDir, "kommuner", `${k.kommune}.json`), k)
 		if (uncached > 0) write(join(pagesDir, "run.json"), { runId, finished: false })
+		for (const k of updated) write(join(discoverDir, "kommuner", `${k.kommune}.json`), k)
 		writeText(join(o.root, ANCHOR_ONLY_FILE), [...anchorOnly].sort().map((h) => `${h}\n`).join(""))
-		return { kommuner, uncached, anchorOnlyHosts: anchorOnly.size }
+		return { kommuner, uncached, newHosts: newHosts.size, anchorOnlyHosts: anchorOnly.size }
 	} finally {
 		held.release()
 	}
@@ -1162,17 +1295,16 @@ export function formatLinksSummary(r: LinksRun): string {
 			unreadable: sum((k) => k.unreadable),
 			linksKept: sum((k) => k.linksKept),
 			linkPages: sum((k) => k.linkPages),
-			newHosts: sum((k) => k.newHosts),
+			// Each host once, not the sum: two kommuner linking to one host add one host.
+			newHosts: r.newHosts,
 		}),
-		`${r.anchorOnlyHosts} hosts kept on the link text alone, listed in ${ANCHOR_ONLY_FILE} in the cache folder.`,
+		`${r.anchorOnlyHosts} new hosts kept on the link text alone, listed in ${ANCHOR_ONLY_FILE} in the cache folder.`,
 		r.uncached > 0
 			? `${r.uncached} link pages are not cached yet: run fetch --resume with the same selection.`
 			: "Every link page is cached already.",
 	].join("\n")
 }
 ```
-
-`siteHost(p.url) ?? []` inside `flatMap` returns the host or nothing. If the type checker objects, write `{ const h = siteHost(p.url); return h === undefined ? [] : [h] }`.
 
 - [ ] **Step 4: Write `src/cli/links.ts`**
 
@@ -1217,7 +1349,7 @@ Expected: PASS.
 
 - [ ] **Step 6: Mutation check**
 
-Move the `hosts.json` write below the kommune loop's writes: the order test goes red. Drop the `entry.runId !== runId` check: the older-run test goes red. Drop the `uncached > 0` write: the first test goes red. Restore each.
+Move the `hosts.json` write below the kommune loop's writes: the order test goes red. Move the `run.json` write below the kommune files: the order and stop-halfway tests go red. Drop the `entry.runId !== runId` check: the older-run test goes red. Drop the `uncached > 0` write: the first test goes red. Drop the `tried.has(p.url)` skip: the already-tried test goes red. Restore from `found.hosts` unfiltered: the struck-host test goes red. Count `newHosts` from `allow.add`'s return instead of the discovered set: the second-run test goes red. Restore each.
 
 - [ ] **Step 7: Commit**
 
@@ -1319,20 +1451,32 @@ git commit -m "feat(pipeline): suspect-sites also checks the front page of every
 
 ---
 
-### Task 7: The link-page total in the PR body, and the README
+### Task 7: The link-page total in the PR body, link hosts kept out of it, and the README
 
 **Files:**
+- Modify: `pipeline/src/discover/links.ts` (new `linkHostsOf`)
 - Modify: `pipeline/src/score/scale.ts` (`ScaleInput`, `ScaleNumbers`, `scaleNumbers`)
 - Modify: `pipeline/src/score/render.ts:231` (`scaleLines`)
 - Modify: `pipeline/src/cli/score.ts:102`
 - Modify: `pipeline/README.md` (lines 24-25, the run list at about 108-121)
-- Test: `pipeline/test/scale.test.ts`
+- Test: `pipeline/test/scale.test.ts`, `pipeline/test/links.test.ts`
 
 **Interfaces:**
 - Consumes: `countLinkPages` (Task 2).
-- Produces: `ScaleInput.linkPages?: number`, `ScaleNumbers.linkPages?: number`.
+- Produces: `linkHostsOf(kommuner: readonly KommuneDiscovery[]): Set<string>`; `ScaleInput.linkPages?: number`, `ScaleInput.linkHosts?: ReadonlySet<string>`, `ScaleNumbers.linkPages?: number`.
 
-- [ ] **Step 1: Write the failing test**
+The Scale section names the 30 slowest hosts from the crawl report (`src/score/render.ts:241-250`), and `overJobLimit` names more. After the second fetch that report holds the link hosts, the anchor-only ones nobody has vetted among them. The PR body gives their number only, so `scaleNumbers` writes "a link host" in place of each one's name. The counts and times stay.
+
+- [ ] **Step 1: Write the failing tests**
+
+Append to `test/links.test.ts`, inside `describe("mergeLinkPages and countLinkPages")`, and add `linkHostsOf` to its import from `../src/discover/links.ts`:
+
+```ts
+	it("lists the link pages' hosts with their www twins", () => {
+		const k = disc({ pages: [{ url: "https://annet-navn.no/x", from: "link", linkedUnits: ["999999992"] }] })
+		expect(linkHostsOf([k])).toEqual(new Set(["annet-navn.no", "www.annet-navn.no"]))
+	})
+```
 
 Append inside the existing describe in `test/scale.test.ts` that defines `bodyOf`:
 
@@ -1340,28 +1484,61 @@ Append inside the existing describe in `test/scale.test.ts` that defines `bodyOf
 	it("gives the link-page total when the cache has one", () => {
 		const n = scaleNumbers({ lockBytes: 0, timings: {}, linkPages: 548 })
 		expect(n.linkPages).toBe(548)
-		expect(bodyOf(n)).toContain("Link pages (Recall Fix 2): 548")
+		expect(bodyOf(n)).toContain("Link pages (Recall Fix 2): 548 listed")
 		expect(bodyOf(scaleNumbers({ lockBytes: 0, timings: {} }))).not.toContain("Link pages")
+	})
+
+	it("never names a link host, in the table or over the job limit", () => {
+		const report = {
+			hosts: [
+				{ host: "www.annet-navn.no", requests: 30_000, delayMs: 1_000 },
+				{ host: "www.eksempel.kommune.no", requests: 10, delayMs: 1_000 },
+			],
+			notFetched: [],
+		}
+		const n = scaleNumbers({ report, lockBytes: 0, timings: {}, linkHosts: new Set(["www.annet-navn.no"]) })
+		expect(bodyOf(n)).not.toContain("annet-navn")
+		expect(bodyOf(n)).toContain("a link host")
+		expect(bodyOf(n)).toContain("www.eksempel.kommune.no")
 	})
 ```
 
-- [ ] **Step 2: Run it and watch it fail**
+- [ ] **Step 2: Run them and watch them fail**
 
-Run: `npx vitest run test/scale.test.ts`
+Run: `npx vitest run test/scale.test.ts test/links.test.ts`
 Expected: FAIL.
 
-- [ ] **Step 3: Carry the number**
+- [ ] **Step 3: Carry the number and hide the names**
 
-In `src/score/scale.ts`, add `linkPages?: number` to both `ScaleNumbers` and `ScaleInput` (comment: `// Recall Fix 2: the link pages in the discovery files, fetched by the second fetch.`), and in `scaleNumbers` add `...(o.linkPages === undefined ? {} : { linkPages: o.linkPages }),` after `lockBytes`.
+In `src/discover/links.ts`:
+
+```ts
+// Every host a link page sits on, with its www twin: the names the public PR body leaves out.
+export function linkHostsOf(kommuner: readonly KommuneDiscovery[]): Set<string> {
+	const out = new Set<string>()
+	for (const k of kommuner)
+		for (const p of k.pages) {
+			const h = p.from === "link" ? siteHost(p.url) : undefined
+			if (h !== undefined) for (const x of [h, wwwTwin(h)]) out.add(x)
+		}
+	return out
+}
+```
+
+In `src/score/scale.ts`:
+- Add `linkPages?: number` to both `ScaleNumbers` and `ScaleInput` (comment: `// Recall Fix 2: the link pages listed in the discovery files.`), and in `scaleNumbers` add `...(o.linkPages === undefined ? {} : { linkPages: o.linkPages }),` after `lockBytes`.
+- Add `linkHosts?: ReadonlySet<string>` to `ScaleInput` (comment: `// Recall Fix 2: hosts found through a kommune's link. The PR body is public and gives only their number, so each shows as "a link host".`). In `scaleNumbers`, map `host: o.linkHosts?.has(h.host) === true ? "a link host" : h.host` in the first `.map`. `overJobLimit` reads the mapped list, so it hides them too.
 
 In `src/score/render.ts` `scaleLines`, after the hosts block and before the job-limit lines:
 
 ```ts
 	if (n.linkPages !== undefined)
-		lines.push("", `Link pages (Recall Fix 2): ${groupDigits(n.linkPages)}, cached by the second fetch.`)
+		lines.push("", `Link pages (Recall Fix 2): ${groupDigits(n.linkPages)} listed for the second fetch.`)
 ```
 
-In `src/cli/score.ts`, import `countLinkPages` from `../discover/links.ts` and pass it:
+`codeSpan("a link host")` in the table is fine: it reads as a placeholder, not a host.
+
+In `src/cli/score.ts`, import `countLinkPages` and `linkHostsOf` from `../discover/links.ts` and pass them:
 
 ```ts
 			: renderPrBody(
@@ -1369,6 +1546,7 @@ In `src/cli/score.ts`, import `countLinkPages` from `../discover/links.ts` and p
 					scaleNumbers({
 						...loadScaleInput(root, cacheDir, PILOT),
 						linkPages: countLinkPages(input.discovery.kommuner),
+						linkHosts: linkHostsOf(input.discovery.kommuner),
 					}),
 					REPORT_PATH
 				)
@@ -1385,12 +1563,12 @@ In `pipeline/README.md`:
 
 - [ ] **Step 5: Run the tests and commit**
 
-Run: `npx vitest run test/scale.test.ts test/render.test.ts test/scoreLoad.test.ts`
+Run: `npx vitest run test/scale.test.ts test/links.test.ts test/render.test.ts test/scoreLoad.test.ts`
 Expected: PASS.
 
 ```bash
 npm run check && npm run typecheck
-git add src/score/scale.ts src/score/render.ts src/cli/score.ts README.md test/scale.test.ts
+git add src/discover/links.ts src/score/scale.ts src/score/render.ts src/cli/score.ts README.md test/scale.test.ts test/links.test.ts
 git commit -m "docs(pipeline): the links step in the run order, and its page total in the PR body"
 ```
 
@@ -1407,11 +1585,11 @@ From `pipeline/`: `npm test`, `npm run typecheck`, `npm run lint`. Expected: all
 - [ ] **Step 2: Run links**
 
 Run: `npm run links -- --only pilot`
-Expected: 47 kommune lines and a total close to the spec's sizing (about 548 link pages, about 124 new hosts). A total far off (under 300 or over 900) means stop and report before the fetch.
+Expected: 47 kommune lines and a total close to the spec's sizing (about 548 link pages, about 124 new hosts, about 39 new anchor-only hosts). A total far off (under 300 or over 900 link pages) means stop and report before the fetch. Note the Total line's new-host count here: it is the number the PR body gives.
 
 - [ ] **Step 3: STOP: my read of the anchor-only hosts**
 
-Tell me (with `send_to_user`): "`.cache/links/anchor-only-hosts.txt` in the pipeline-pilot worktree lists N hosts. Open it in your own editor, and tell me any that are not a provider's own site." Never open the file yourself. For each host I strike, add its registrable domain to `NOT_OWN_SITE_DOMAINS` in alphabetical order, run `npx vitest run test/links.test.ts test/rules.test.ts`, refresh the fingerprint, commit (`fix(pipeline): hosts that are not a provider's own site, from my read of the link list`), and run `npm run links -- --only pilot` again.
+Tell me (with `send_to_user`): "`.cache/links/anchor-only-hosts.txt` in the pipeline-pilot worktree lists N hosts. Open it in your own editor, and tell me any that are not a provider's own site." Never open the file yourself. For each host I strike, add its registrable domain to `NOT_OWN_SITE_DOMAINS` in alphabetical order. When the host sits on a shared platform (its registrable domain holds other people's sites, as `wixsite.com` or `blogspot.com` do), add the exact host to `NOT_OWN_SITE_HOSTS` instead, so the other providers on that platform stay. Ask me if you can't tell which. Then run `npx vitest run test/links.test.ts test/rules.test.ts`, refresh the fingerprint, commit (`fix(pipeline): hosts that are not a provider's own site, from my read of the link list`), and run `npm run links -- --only pilot` again. The re-run drops the struck hosts from `hosts.json` and the kommune files.
 
 - [ ] **Step 4: The second fetch, in the background**
 
@@ -1419,7 +1597,7 @@ Run in the background: `npm run fetch -- --only pilot --national --resume`. Read
 
 - [ ] **Step 5: suspect-sites**
 
-Run: `npm run suspect-sites`. Its output names domains and reasons, never page text. Send me the strong-tier lines. A domain goes into `UNSAFE_DOMAINS` only on my yes.
+Run: `npm run suspect-sites`. Its output names domains and reasons, never page text. Send me the strong-tier lines. A domain goes into `UNSAFE_DOMAINS` (or an exact host on a shared platform into `UNSAFE_HOSTS`) only on my yes. `src/sources/` is a rule path, so after each such edit refresh `RULES_FINGERPRINT` (see Global Constraints), run `npx vitest run test/rules.test.ts`, and commit (`fix(pipeline): unsafe link hosts from suspect-sites`) before Step 6.
 
 - [ ] **Step 6: Extract, verify offline, score**
 
@@ -1471,18 +1649,87 @@ Run `/code-review high` on the branch diff. A bug or security finding blocks the
 - Consumes: `LinkResult.frontOnly` (Task 2).
 - Produces: nothing new.
 
+The count is over the kommuner in the `--only` selection. Task 8 always runs `--only pilot`, so the pilot's files are stable; a run on a smaller selection can keep a front page the pilot run drops. The comment says so.
+
 - [ ] **Step 1: Write the failing test**
 
-Add a second kommune to the fixture. In a new test, write `kommuner/3403.json` (kommune "3403", same unit list, site `www.annen.kommune.no`, page `https://www.annen.kommune.no/helse/`), add "3403" to the report's `kommuner`, cache that page with the same link to `LINKED`, and assert that after `runLinks({ root, only: ["3403", "3405"] })` neither kommune file holds `https://www.annet-navn.no/` while both hold `LINKED`.
+In `test/linksRun.test.ts`, give `cacheDir` a `secondKommune?: boolean` option. When it is set, inside `cacheDir` before `cache.save()`:
 
-- [ ] **Step 2: Run it and watch it fail**
+```ts
+	if (o.secondKommune === true) {
+		const other: KommuneDiscovery = {
+			...kommune(),
+			kommune: "3403",
+			name: "Hamar",
+			site: { host: "www.annen.kommune.no", sitemap: "probe", sitemapUrls: 1, servicePages: 1, kept: 1, truncated: false },
+			pages: [{ url: "https://www.annen.kommune.no/helse/", from: "sitemap" }],
+		}
+		writeJsonAtomic(join(discover, "kommuner", "3403.json"), other)
+		cache.put(fetched("https://www.annen.kommune.no/helse/", `<main><a href="${LINKED}">Eksempel hjelpesenter</a></main>`))
+	}
+```
+
+Move the `allow.add` calls and the `report.json` and `hosts.json` writes below that block, add `allow.add("www.annen.kommune.no", "kommune", "ownPage")` when the option is set, and write `only` and `kommuner` as `["3403", "3405"]` when it is set. Then the test:
+
+```ts
+	it("drops a front page two kommuner link to and keeps the linked page (ruling 7 fallback)", () => {
+		const root = cacheDir({ secondKommune: true })
+		runLinks({ root, only: ["3403", "3405"] })
+		for (const n of ["3403", "3405"]) {
+			const k = JSON.parse(read(root, `discover/kommuner/${n}.json`)) as KommuneDiscovery
+			expect(k.pages.filter((p) => p.from === "link").map((p) => p.url)).toEqual([LINKED])
+		}
+	})
+
+	it("keeps the front page when one kommune alone links to the host", () => {
+		const root = cacheDir({ secondKommune: true })
+		runLinks({ root, only: ["3405"] })
+		const k = JSON.parse(read(root, "discover/kommuner/3405.json")) as KommuneDiscovery
+		expect(k.pages.filter((p) => p.from === "link").map((p) => p.url)).toEqual(["https://www.annet-navn.no/", LINKED])
+	})
+```
+
+- [ ] **Step 2: Run them and watch the first fail**
 
 Run: `npx vitest run test/linksRun.test.ts`
-Expected: FAIL: both files hold the front page.
+Expected: the first new test FAILS (both files hold the front page); the second passes and pins that the fallback leaves a single kommune's front page alone.
 
 - [ ] **Step 3: Drop front-only pages on hosts two or more kommuner link to**
 
-In `runLinks`, collect each kommune's `result` before writing anything. Count, per host (`siteHost` of the page URL), the kommuner whose result has a link page on it. Then, for each kommune, drop from `result.pages` every URL in `result.frontOnly` whose host count is 2 or more, before `mergeLinkPages` and before counting `uncached` and `linkPages`. Comment: `// Ruling 7's fallback (04.12.2026): a host two or more kommuner link to is likely an umbrella body, so its front page ties no unit; the linked page itself still does.`
+In `runLinks`, split the kommune loop in two. The first loop reads each selected kommune's own pages and computes its result:
+
+```ts
+		const selected = found.kommuner.filter((x) => selects(o.only, x.kommune))
+		const results = new Map<string, { result: LinkResult; pagesRead: number; unreadable: number }>()
+		for (const k of selected) {
+			// (the existing own-page reading, unchanged, filling cached and unreadable)
+			results.set(k.kommune, { result: findLinkPages(k, cached, notOwnSite), pagesRead: cached.length, unreadable })
+		}
+		// Ruling 7's fallback (04.12.2026): a host two or more kommuner link to is likely an umbrella
+		// body, so its front page ties no unit; the linked page itself still does. Counted within the
+		// --only selection, so run it on the whole pilot.
+		const kommunerOf = new Map<string, number>()
+		for (const { result } of results.values())
+			for (const h of new Set(result.pages.flatMap((p) => { const s = siteHost(p.url); return s === undefined ? [] : [bare(s)] })))
+				kommunerOf.set(h, (kommunerOf.get(h) ?? 0) + 1)
+		const shared = (url: string) => {
+			const s = siteHost(url)
+			return s !== undefined && (kommunerOf.get(bare(s)) ?? 0) >= 2
+		}
+```
+
+The second loop is the existing loop body from `const kommuneNew` on, over `selected`, with `result` replaced by the trimmed one:
+
+```ts
+			const r = results.get(k.kommune)
+			if (r === undefined) continue
+			const front = new Set(r.result.frontOnly.filter(shared))
+			const pages = r.result.pages.filter((p) => !front.has(p.url))
+			const left = new Set(pages.flatMap((p) => { const s = siteHost(p.url); return s === undefined ? [] : [bare(s)] }))
+			const result = { ...r.result, pages, hosts: r.result.hosts.filter((h) => left.has(bare(h.host))) }
+```
+
+`pagesRead` and `unreadable` in the kommune line come from `r`. Import `type LinkResult` from `./links.ts`.
 
 - [ ] **Step 4: Run the tests and commit**
 
@@ -1494,3 +1741,5 @@ npm run check && npm run typecheck
 git add src/discover/linksRun.ts test/linksRun.test.ts
 git commit -m "fix(pipeline): a front page two kommuner link to ties no unit (ruling 7 fallback)"
 ```
+
+> Stress-tested 2026-12-04 (skill 963c211): 9 applied, 1 adapted, 0 decided by me.

@@ -101,7 +101,11 @@ two spellings of one URL are one page. A link is dropped when its host is:
 - on `nav.no` (Nav offices come from nav.no's sitemap)
 - on a registrable domain in `NOT_PROVIDER_DOMAINS`, or an unsafe host (`isUnsafeHost`)
 - on a registrable domain in the new `NOT_OWN_SITE_DOMAINS` (`src/sources/hosts.ts`): directories,
-  link-in-bio and booking platforms, and state and health portals that list providers but are none
+  link-in-bio and booking platforms, and state and health portals that list providers but are none.
+  An exact host on a shared platform (one `wixsite.com` site, not all of them) goes in
+  `NOT_OWN_SITE_HOSTS`, matched the way `UNSAFE_HOSTS` is
+- not a plain `https` host with a registrable domain (`httpsHost`): a port, user info or an IP address
+  is dropped, as the crawler would refuse it
 - a host the allow list holds as `register` or `catalogue`, with or without `www.`
 - the website host of any unit in `discovery.units` (that site is already discovered through Brreg)
 
@@ -128,14 +132,19 @@ order:
 
 1. `hosts.json`: each new host as `provider` with licence `ownPage`, the way a Brreg website's host is
    added in discover. Writing the hosts first means a stop between the two steps leaves allowed hosts
-   with no pages, never pages on a host fetch refuses.
-2. Each kommune asked for: any earlier `from: "link"` pages removed, the new ones added, the pages sorted
+   with no pages, never pages on a host fetch refuses. A provider entry on the own-site deny list is
+   dropped here, so a host I strike leaves `hosts.json` on the next run.
+2. When it added a page the cache does not hold, it marks the fetch run unfinished in `pages/run.json`
+   (`finished: false`, same `runId`), before any kommune file. `verify` and `score` then refuse with
+   `FETCH_UNFINISHED` until the second fetch has run, even when `links` stops halfway. A link page the
+   current run already tried and could not store (`notFetched` in `pages/report.json`) is an expected
+   miss and does not count.
+3. Each kommune asked for: any earlier `from: "link"` pages removed, the new ones added, the pages sorted
    as discover sorts them, and the file written atomically.
-3. When it added a page the cache does not hold, it marks the fetch run unfinished in `pages/run.json`
-   (`finished: false`, same `runId`). `verify` and `score` then refuse with `FETCH_UNFINISHED` until the
-   second fetch has run.
 4. `.cache/links/anchor-only-hosts.txt`: the new hosts only the anchor test kept, one per line. The file
-   stays local: it is never printed, and `.cache/` is gitignored.
+   stays local: it is never printed, and `.cache/` is gitignored. A host is new when nothing discover
+   wrote uses it (no non-link page, no Brreg website, no national page), so the list and the new-host
+   count are the same on every run.
 
 A second run on the same cache writes identical files.
 
@@ -154,8 +163,8 @@ unit the front page is linked to, with the same `suspectReason` and the same out
 ### Schema (`src/discover/types.ts`)
 
 `DiscoveredPage.from` gains `"link"`. `DiscoveredPage` gains `linkedUnits`, an optional array of 9-digit
-org numbers. Discovery files written before this change still parse. `npm run schema` regenerates the
-JSON schemas.
+org numbers. Discovery files written before this change still parse. No exported JSON schema changes:
+`npm run schema` covers only the curated, lock, extraction and description schemas.
 
 ### Matching (`src/curate/include.ts`, `src/verify/verify.ts`)
 
@@ -222,7 +231,8 @@ counts only), `suspect-sites`, extract, an offline re-verify on rules 33 and a r
   the PR.
 - A new website disagreement with the key goes to me for a ruling before the PR, as rows 225 and 231 did.
 - The PR body reports the link-page fetch count, the number of new hosts (never their names), the Rule 3
-  change, the review share and the lock diff. `score --pr-body` prints the link-page total.
+  change, the review share and the lock diff. `score --pr-body` prints the link-page total, and its
+  Scale table shows each link host as "a link host" instead of its name.
 
 ## README
 
