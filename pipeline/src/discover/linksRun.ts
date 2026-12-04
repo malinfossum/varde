@@ -1,0 +1,167 @@
+import { join } from "node:path"
+import { readCrawlReport } from "../fetch/fetchPages.ts"
+import { writeFileAtomic, writeJsonAtomic } from "../io/files.ts"
+import { PageCache, readRunId } from "../io/pageCache.ts"
+import { holdCache } from "../io/runLock.ts"
+import { AllowList } from "../net/allowList.ts"
+import { selects } from "../pilot/list.ts"
+import { isNotOwnSite } from "../sources/hosts.ts"
+import { httpsHost, siteHost } from "../text/normalise.ts"
+import { DiscoverError } from "./discover.ts"
+import { readDiscovery } from "./files.ts"
+import { type CachedPage, findLinkPages, mergeLinkPages } from "./links.ts"
+import type { KommuneDiscovery } from "./types.ts"
+
+// The hosts only a link's text kept, for my one read before fetch runs again (ruling 8). Local:
+// .cache/ is gitignored, and this file is never printed.
+export const ANCHOR_ONLY_FILE = "links/anchor-only-hosts.txt"
+
+export type KommuneLinks = {
+	kommune: string
+	pagesRead: number
+	unreadable: number
+	linksKept: number
+	linkPages: number
+	newHosts: number
+}
+export type LinksRun = {
+	kommuner: KommuneLinks[]
+	uncached: number
+	// Each new host once, however many kommuner link to it: the number the PR body gives.
+	newHosts: number
+	anchorOnlyHosts: number
+}
+
+const bare = (host: string) => host.replace(/^www\./, "")
+
+// Recall Fix 2's links step. It holds the page cache lock, so no fetch or discover runs alongside
+// it, reads every kommune's own pages the current fetch run stored, works out everything first,
+// and then writes in this order:
+// 1. hosts.json: a stop after it leaves allowed hosts with no pages, never pages on a host fetch
+//    refuses. A link host on the own-site deny list leaves it here, so a strike takes effect.
+// 2. run.json marked unfinished when a link page is not cached yet: a stop after it makes verify
+//    and score refuse until fetch --resume has run, which is the safe side.
+// 3. the kommune files.
+// 4. the anchor-only host list.
+export function runLinks(o: {
+	root: string
+	only: readonly string[]
+	notOwnSite?: (host: string) => boolean
+	write?: (path: string, data: unknown) => void
+	writeText?: (path: string, text: string) => void
+}): LinksRun {
+	const write = o.write ?? writeJsonAtomic
+	const writeText = o.writeText ?? writeFileAtomic
+	const notOwnSite = o.notOwnSite ?? ((host: string) => isNotOwnSite(host))
+	const discoverDir = join(o.root, "discover")
+	const pagesDir = join(o.root, "pages")
+	const held = holdCache(pagesDir)
+	try {
+		const found = readDiscovery(discoverDir)
+		const runId = readRunId(pagesDir)
+		if (runId === undefined) throw new DiscoverError("pages/run.json is missing: run fetch first")
+		const cache = new PageCache(pagesDir, { dryRun: true })
+		// Every host discover itself wrote, with or without www.: a link host outside it is new.
+		const hostOf = (url: string) => {
+			const h = siteHost(url)
+			return h === undefined ? [] : [h]
+		}
+		const discovered = new Set([
+			...found.kommuner.flatMap((k) => [
+				...k.pages.filter((p) => p.from !== "link").flatMap((p) => hostOf(p.url)),
+				...k.units.flatMap((u) => (u.website === undefined ? [] : hostOf(u.website))),
+			]),
+			...found.national.pages.flatMap((p) => hostOf(p.url)),
+		])
+		// A struck host leaves the allow list only when links put it there. A provider host
+		// discover wrote (a unit's Brreg website) stays until discover itself drops it, since
+		// verify builds its allow list from this file.
+		const allow = AllowList.restore(
+			found.hosts.filter(
+				(e) => !(e.kind === "provider" && notOwnSite(e.host) && !discovered.has(bare(e.host)))
+			)
+		)
+		// Pages this fetch run asked for and could not store: expected misses, not work for fetch.
+		const tried = new Set(
+			(readCrawlReport(join(pagesDir, "report.json"))?.notFetched ?? []).map((n) => n.url)
+		)
+		const newHosts = new Set<string>()
+		// Keyed by the bare host, so www. and bare spellings of one site make one line.
+		const anchorOnly = new Map<string, string>()
+		const kommuner: KommuneLinks[] = []
+		const updated: KommuneDiscovery[] = []
+		let uncached = 0
+		for (const k of found.kommuner.filter((x) => selects(o.only, x.kommune))) {
+			const own = k.site === undefined ? undefined : siteHost(`https://${k.site.host}/`)
+			const cached: CachedPage[] = []
+			let unreadable = 0
+			for (const p of k.pages) {
+				if (p.from === "link" || own === undefined) continue
+				const entry = cache.get(p.url)
+				if (entry === undefined || entry.runId !== runId || siteHost(entry.finalUrl) !== own) {
+					continue
+				}
+				const html = cache.read(entry)
+				if (html === undefined) unreadable++
+				else cached.push({ url: entry.url, finalUrl: entry.finalUrl, html })
+			}
+			const result = findLinkPages(k, cached, notOwnSite)
+			// A host whose pages were all discovered already gives fetch nothing new to reach, so
+			// only the hosts of this run's link pages join the allow list.
+			const pageHosts = new Set(result.pages.flatMap((p) => httpsHost(p.url) ?? []))
+			const kommuneNew = new Set<string>()
+			for (const h of result.hosts.filter((x) => pageHosts.has(x.host))) {
+				allow.add(h.host, "provider", "ownPage")
+				const key = bare(h.host)
+				if (discovered.has(key)) continue
+				kommuneNew.add(key)
+				newHosts.add(key)
+				if (h.anchorOnly && !anchorOnly.has(key)) anchorOnly.set(key, h.host)
+			}
+			for (const p of result.pages) {
+				if (tried.has(p.url)) continue
+				const entry = cache.get(p.url)
+				if (entry === undefined || cache.read(entry) === undefined) uncached++
+			}
+			kommuner.push({
+				kommune: k.kommune,
+				pagesRead: cached.length,
+				unreadable,
+				linksKept: result.linksKept,
+				linkPages: result.pages.length,
+				newHosts: kommuneNew.size,
+			})
+			updated.push(mergeLinkPages(k, result.pages))
+		}
+		write(join(discoverDir, "hosts.json"), allow.entries())
+		if (uncached > 0) write(join(pagesDir, "run.json"), { runId, finished: false })
+		for (const k of updated) write(join(discoverDir, "kommuner", `${k.kommune}.json`), k)
+		const lines = [...anchorOnly.values()].sort().map((h) => `${h}\n`)
+		writeText(join(o.root, ANCHOR_ONLY_FILE), lines.join(""))
+		return { kommuner, uncached, newHosts: newHosts.size, anchorOnlyHosts: anchorOnly.size }
+	} finally {
+		held.release()
+	}
+}
+
+// What the command prints. Actions logs are public: counts and kommune numbers only.
+export function formatLinksSummary(r: LinksRun): string {
+	const sum = (f: (k: KommuneLinks) => number) => r.kommuner.reduce((n, k) => n + f(k), 0)
+	const line = (label: string, k: Omit<KommuneLinks, "kommune">) =>
+		`${label}: ${k.pagesRead} pages read${k.unreadable > 0 ? ` (${k.unreadable} unreadable)` : ""}, ${k.linksKept} links kept, ${k.linkPages} link pages, ${k.newHosts} new hosts`
+	return [
+		...r.kommuner.map((k) => line(k.kommune, k)),
+		line("Total", {
+			pagesRead: sum((k) => k.pagesRead),
+			unreadable: sum((k) => k.unreadable),
+			linksKept: sum((k) => k.linksKept),
+			linkPages: sum((k) => k.linkPages),
+			// Each host once, not the sum: two kommuner linking to one host add one host.
+			newHosts: r.newHosts,
+		}),
+		`${r.anchorOnlyHosts} new hosts kept on the link text alone, listed in ${ANCHOR_ONLY_FILE} in the cache folder.`,
+		r.uncached > 0
+			? `${r.uncached} link pages are not cached yet: run fetch --resume with the same selection.`
+			: "Every link page is cached already.",
+	].join("\n")
+}
