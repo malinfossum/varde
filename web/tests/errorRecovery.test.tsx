@@ -81,3 +81,23 @@ test("a failed fetch is announced in the live region instead of leaving 'Laster 
 	expect(region).not.toBeNull()
 	await waitFor(() => expect(region).toHaveTextContent("Noe gikk galt"))
 })
+
+// A Retry that fails again shows the error a second time. The page goes through loading in
+// between, so the arrival Retry asked for lands on the new error heading instead of waiting.
+test.each(["/kommune/hamar", "/kommune"])(
+	"a retry on %s that fails again focuses the error heading",
+	async (path) => {
+		const fetchMock = stubApiDown()
+		vi.spyOn(window, "scrollTo").mockImplementation(() => {})
+		const user = userEvent.setup()
+		window.history.pushState(null, "", path)
+		render(<App />)
+		await screen.findByRole("heading", { name: "Noe gikk galt" })
+		const before = fetchMock.mock.calls.length
+		await user.click(screen.getByRole("button", { name: "Prøv igjen" }))
+		await waitFor(() => expect(fetchMock.mock.calls.length).toBeGreaterThan(before))
+		await waitFor(() =>
+			expect(screen.getByRole("heading", { name: "Noe gikk galt" })).toHaveFocus()
+		)
+	}
+)

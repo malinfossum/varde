@@ -403,3 +403,81 @@ test("an arrival on a page that failed to load focuses the error heading", () =>
 	)
 	expect(screen.getByRole("heading", { name: "Noe gikk galt" })).toHaveFocus()
 })
+
+// A detail or kommune page that matches nothing shows NotFoundState, which has its own hook and
+// gets the page's arrival when it mounts. The page's hook falls back to the same heading; it must
+// leave that arrival to NotFoundState, or it overrides the return to the followed link.
+function NotFoundChild({ arrival }: { arrival: number }) {
+	const { ref } = useArrivalFocus<HTMLHeadingElement>(arrival, true)
+	return (
+		<main>
+			<h1 ref={ref} tabIndex={-1}>
+				Fant ikke siden
+			</h1>
+			<a href="/sok">Tilbake til søk</a>
+		</main>
+	)
+}
+
+let retryMissing: () => void = () => {}
+function MissingPage({ arrival, loaded }: { arrival: number; loaded: boolean }) {
+	const { arriveAfterAnswer } = useArrivalFocus<HTMLHeadingElement>(arrival, false, loaded)
+	retryMissing = arriveAfterAnswer
+	return loaded ? <NotFoundChild arrival={arrival} /> : <p>Laster</p>
+}
+
+function MissingProbe({ arrival, loaded }: { arrival: number; loaded: boolean }) {
+	const [handled] = useState(() => ({ restore: 0 }))
+	return (
+		<ArrivalContext.Provider value={{ via: "traverse", restore: 0, handled }}>
+			<MissingPage arrival={arrival} loaded={loaded} />
+		</ArrivalContext.Provider>
+	)
+}
+
+test("Back to a page that turns out missing returns to the followed link on the not-found page", () => {
+	vi.spyOn(window, "scrollTo").mockImplementation(() => {})
+	window.history.replaceState({ idx: 0, scrollY: 0, href: "/sok" }, "", "/resources/999")
+	const { rerender } = render(<MissingProbe arrival={1} loaded={false} />)
+	rerender(<MissingProbe arrival={1} loaded={true} />)
+	expect(screen.getByRole("link", { name: "Tilbake til søk" })).toHaveFocus()
+})
+
+// A direct load has no arrival, so NotFoundState does nothing at mount. A Retry that ends on it
+// still lands focus on its heading through the page's own hook.
+test("a retry on a direct load that ends on the not-found page focuses its heading", () => {
+	vi.spyOn(window, "scrollTo").mockImplementation(() => {})
+	window.history.replaceState({ idx: 0 }, "", "/resources/999")
+	const { rerender } = render(<MissingProbe arrival={0} loaded={false} />)
+	act(() => retryMissing())
+	rerender(<MissingProbe arrival={0} loaded={true} />)
+	expect(screen.getByRole("heading", { name: "Fant ikke siden" })).toHaveFocus()
+})
+
+// Retry on /sok removes the button with focus and asks the answer to take it. A user who moves
+// on before the answer lands (types in the search box) keeps their focus.
+test("an answer asked to take focus leaves it where the user moved it meanwhile", () => {
+	let focusAfter: () => void = () => {}
+	function Results({ ready }: { ready: boolean }) {
+		const { ref, focusAfterAnswer } = useArrivalFocus<HTMLHeadingElement>(0, ready)
+		focusAfter = focusAfterAnswer
+		return (
+			<>
+				<input aria-label="Søk" />
+				{ready ? (
+					<h2 ref={ref} tabIndex={-1}>
+						Treff
+					</h2>
+				) : (
+					<p>Laster</p>
+				)}
+			</>
+		)
+	}
+	const { rerender } = render(<Results ready={true} />)
+	act(() => focusAfter())
+	rerender(<Results ready={false} />)
+	screen.getByRole("textbox", { name: "Søk" }).focus()
+	rerender(<Results ready={true} />)
+	expect(screen.getByRole("textbox", { name: "Søk" })).toHaveFocus()
+})

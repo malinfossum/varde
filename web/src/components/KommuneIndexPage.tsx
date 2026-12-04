@@ -53,6 +53,9 @@ export function KommuneIndexPage({ arrival }: { arrival: number }) {
 			<ErrorState
 				onRetry={() => {
 					arriveAfterAnswer()
+					// Through loading, so a Retry that fails again settles anew and lands the
+					// arrival on the new error heading (ResourceDetail's effect does the same).
+					setState({ kind: "loading" })
 					setAttempt((n) => n + 1)
 				}}
 			/>

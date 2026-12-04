@@ -7,6 +7,11 @@ import {
 	takeDisabledPress,
 } from "../services/returnFocus.ts"
 
+// Headings a hook of their own looks after (NotFoundState's). A page whose content failed or was
+// not found falls back to the focusable <h1> it shows; when that heading has its own hook and
+// mounted with the same arrival, the arrival is that hook's to handle.
+const ownHeadings = new WeakSet<HTMLElement>()
+
 // Moves focus to a page's heading after a route change (arrival > 0) once the page is ready,
 // and on demand (requestFocus) for the pager. Scroll first, then focus without a second
 // scroll: focus() alone centers the element in Chromium.
@@ -47,7 +52,9 @@ import {
 // chip, Nullstill alt, the empty state's own clear button). Focusing the heading right away would
 // hit the old one: the new answer lands a render later, and when "Ingen treff" turns into a list,
 // that old heading unmounts and focus falls to <body>. So it waits for the answer like the pager,
-// then focuses whichever heading is on screen without moving the scroll.
+// then focuses whichever heading is on screen without moving the scroll. A user who has moved
+// focus somewhere else meanwhile (typed in the search box) keeps it: only focus that fell to
+// <body> with the removed control is picked up.
 export function useArrivalFocus<T extends HTMLElement>(
 	arrival: number,
 	ready: boolean,
@@ -76,6 +83,10 @@ export function useArrivalFocus<T extends HTMLElement>(
 		const heading = shownHeading()
 		restoreSameRoute(window.history.state, heading, heading ? takeDisabledPress() : null)
 	}
+
+	useEffect(() => {
+		if (ready && ref.current) ownHeadings.add(ref.current)
+	})
 
 	// biome-ignore lint/correctness/useExhaustiveDependencies: via is read at the arrival, not a trigger
 	useEffect(() => {
@@ -117,8 +128,13 @@ export function useArrivalFocus<T extends HTMLElement>(
 		}
 		const heading = shownHeading()
 		if (!heading) return
+		// NotFoundState took this arrival itself when it mounted with it (its effects run first).
+		// With no arrival (a Retry after a direct load) it did nothing, so this page focuses it.
+		if (heading !== ref.current && ownHeadings.has(heading) && arrival > 0) return
 		if (reason === "return" && ready && returnToLink(window.history.state)) return
 		if (reason === "focus") {
+			const active = document.activeElement
+			if (active && active !== document.body) return
 			heading.focus({ preventScroll: true })
 			return
 		}
