@@ -692,3 +692,109 @@ test("an answer asked to take focus picks it up from a disabled button", () => {
 	expect(screen.getByRole("heading", { name: "Treff" })).toHaveFocus()
 	expect(scrollTo).not.toHaveBeenCalled()
 })
+
+// /sok's results with its own token and a same-route Back or Forward (`restore`) on top.
+function SokProbe({ restore, ready, token }: { restore: number; ready: boolean; token: object }) {
+	const [handled] = useState(() => ({ restore: 0 }))
+	return (
+		<ArrivalContext.Provider value={{ via: "traverse", restore, handled }}>
+			<SokResults ready={ready} token={token} />
+		</ArrivalContext.Provider>
+	)
+}
+
+function SokResults({ ready, token }: { ready: boolean; token: object }) {
+	const { ref, focusAfterAnswer } = useArrivalFocus<HTMLHeadingElement>(0, ready, ready, token)
+	focusAfter = focusAfterAnswer
+	return (
+		<>
+			<input aria-label="Søk" />
+			{ready ? (
+				<h2 ref={ref} tabIndex={-1}>
+					Treff
+				</h2>
+			) : (
+				<p>Laster</p>
+			)}
+		</>
+	)
+}
+
+// A filter change removed the control with focus (the last chip), and Back or Forward on /sok
+// lands while its answer still loads. The restore is newer, so its scroll wins; it then waits for
+// the next answer as any /sok restore does, and returns `show` to render that answer.
+function backDuringFocusWait() {
+	const scrollTo = vi.spyOn(window, "scrollTo").mockImplementation(() => {})
+	window.history.replaceState({ idx: 0, scrollY: 480 }, "", "/sok")
+	const { rerender } = render(<SokProbe restore={0} ready={true} token={{ answer: 1 }} />)
+	act(() => focusAfter())
+	rerender(<SokProbe restore={0} ready={false} token={{ loading: 2 }} />)
+	const back = (restore = 1) =>
+		rerender(<SokProbe restore={restore} ready={false} token={{ loading: 2 + restore }} />)
+	const show = (restore = 1) =>
+		rerender(<SokProbe restore={restore} ready={true} token={{ answer: 9 }} />)
+	return { scrollTo, back, show }
+}
+
+const resultsHeading = () => screen.getByRole("heading", { name: "Treff" })
+
+// Focus fell to <body> with the removed chip. The restore brings the scroll back, and the focus
+// request it replaced still lands focus on the heading, without a second scroll.
+test("a Back made while an answer waits to take focus restores the scroll and still takes focus", () => {
+	const { scrollTo, back, show } = backDuringFocusWait()
+	back()
+	expect(scrollTo).not.toHaveBeenCalled()
+	const focus = vi.spyOn(HTMLElement.prototype, "focus")
+	show()
+	expect(resultsHeading()).toHaveFocus()
+	expect(focus).toHaveBeenLastCalledWith({ preventScroll: true })
+	expect(scrollTo).toHaveBeenCalledTimes(1)
+	expect(scrollTo).toHaveBeenCalledWith({ top: 480, behavior: "instant" })
+})
+
+// A user who moved on before the answer landed (typed in the search box) keeps their focus.
+test("a Back made while an answer waits to take focus leaves focus the user moved", () => {
+	const { scrollTo, back, show } = backDuringFocusWait()
+	screen.getByRole("textbox", { name: "Søk" }).focus()
+	back()
+	show()
+	expect(screen.getByRole("textbox", { name: "Søk" })).toHaveFocus()
+	expect(scrollTo).toHaveBeenCalledWith({ top: 480, behavior: "instant" })
+})
+
+// The in-app Back button with history left stays enabled and keeps focus for another press.
+test("a Back made while an answer waits to take focus leaves focus on the enabled history button", () => {
+	const button = addOutside("button")
+	const { back, show } = backDuringFocusWait()
+	button.focus()
+	notePress(button)
+	back()
+	show()
+	expect(button).toHaveFocus()
+})
+
+// The in-app Back button at the end of its stack is disabled: the restore moves focus to the
+// heading, as it does without a focus request waiting.
+test("a Back made while an answer waits to take focus moves focus off a disabled history button", () => {
+	const button = addOutside("button")
+	const { back, show } = backDuringFocusWait()
+	button.focus()
+	notePress(button)
+	button.disabled = true
+	back()
+	show()
+	expect(resultsHeading()).toHaveFocus()
+	expect(takeDisabledPress()).toBeNull()
+})
+
+// Two quick presses: the second restore replaces the first and still carries the focus request.
+test("two Backs made while an answer waits to take focus still take focus", () => {
+	const { scrollTo, back, show } = backDuringFocusWait()
+	back(1)
+	window.history.replaceState({ idx: 1, scrollY: 900 }, "", "/sok")
+	back(2)
+	show(2)
+	expect(resultsHeading()).toHaveFocus()
+	expect(scrollTo).toHaveBeenCalledTimes(1)
+	expect(scrollTo).toHaveBeenCalledWith({ top: 900, behavior: "instant" })
+})

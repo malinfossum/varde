@@ -70,7 +70,11 @@ function focusMoved(): boolean {
 // that old heading unmounts and focus falls to <body>. So it waits for the answer like the pager,
 // then focuses whichever heading is on screen without moving the scroll. A user who has moved
 // focus somewhere else meanwhile (typed in the search box) keeps it: only focus that fell to
-// <body> with the removed control is picked up. Retry (arriveAfterAnswer) follows the same rule,
+// <body> with the removed control is picked up. A Back or Forward on the same route made during
+// that wait is newer, so its restore wins the scroll, and the focus request rides along: once the
+// restore has run, focus still on <body> lands on the heading on screen, again without a scroll.
+// Focus the restore itself moved (off a disabled history button) or left with the user (an
+// enabled history button, the search box) stays. Retry (arriveAfterAnswer) follows the same rule,
 // and also leaves the scroll alone then, so the control the user moved to stays in view. The one
 // exception is a Back or Forward the Retry outranked, pressed on the in-app history button that
 // still has focus when the answer lands: that restore's saved scroll was dropped, so the page
@@ -90,9 +94,11 @@ export function useArrivalFocus<T extends HTMLElement>(
 } {
 	const ref = useRef<T>(null)
 	const { via, restore, handled } = useArrival()
-	const pending = useRef<"arrival" | "return" | "retry" | "restore" | "request" | "focus" | null>(
-		null
-	)
+	// "restoreFocus" is a restore made while a "focus" request waited: it also picks up focus that
+	// fell to <body>.
+	const pending = useRef<
+		"arrival" | "return" | "retry" | "restore" | "restoreFocus" | "request" | "focus" | null
+	>(null)
 	// The restore count this page has already seen, so a page mounted later never replays one.
 	const restoreSeen = useRef(restore)
 	// The pressed history button that had focus when a restore made while an arrival, return or
@@ -105,10 +111,12 @@ export function useArrivalFocus<T extends HTMLElement>(
 		(ready ? ref.current : null) ?? document.querySelector<HTMLElement>("main h1[tabindex='-1']")
 
 	// The scroll comes back; focus moves only when the pressed button is now disabled. With no
-	// heading at all the press keeps waiting rather than being spent.
-	const restoreHere = () => {
+	// heading at all the press keeps waiting rather than being spent. A restore that replaced a
+	// focusAfterAnswer() request (pickUpFocus) then also takes focus that is still on <body>.
+	const restoreHere = (pickUpFocus = false) => {
 		const heading = shownHeading()
 		restoreSameRoute(window.history.state, heading, heading ? takeDisabledPress() : null)
+		if (pickUpFocus && heading && !focusMoved()) heading.focus({ preventScroll: true })
 	}
 
 	useEffect(() => {
@@ -139,7 +147,8 @@ export function useArrivalFocus<T extends HTMLElement>(
 			droppedAt.current = isPressed(active) ? active : null
 			return
 		}
-		if (token !== settled || !settled) pending.current = "restore"
+		const carriesFocus = waiting === "focus" || waiting === "restoreFocus"
+		if (token !== settled || !settled) pending.current = carriesFocus ? "restoreFocus" : "restore"
 		else restoreHere()
 	}, [restore])
 
@@ -153,13 +162,13 @@ export function useArrivalFocus<T extends HTMLElement>(
 		pending.current = null
 		const dropped = droppedAt.current
 		droppedAt.current = null
-		// Any other reason is a route change or the page's own control; a press waiting for its
-		// button to be disabled belongs to the entries it moved between, not to this page.
-		if (reason !== "restore") clearPress()
-		if (reason === "restore") {
-			restoreHere()
+		if (reason === "restore" || reason === "restoreFocus") {
+			restoreHere(reason === "restoreFocus")
 			return
 		}
+		// Any other reason is a route change or the page's own control; a press waiting for its
+		// button to be disabled belongs to the entries it moved between, not to this page.
+		clearPress()
 		const heading = shownHeading()
 		if (!heading) return
 		// NotFoundState took the route arrival itself when it mounted with it (its effects run
