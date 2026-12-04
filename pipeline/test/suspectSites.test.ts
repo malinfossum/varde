@@ -1,5 +1,6 @@
 import { describe, expect, it } from "vitest"
-import { suspectReason } from "../src/check/suspectSites.ts"
+import { suspectReason, suspectTargets } from "../src/check/suspectSites.ts"
+import type { KommuneDiscovery } from "../src/discover/types.ts"
 
 // Every name, number and site is fictional.
 const unit = {
@@ -52,5 +53,55 @@ describe("suspectReason", () => {
 	it("ignores words inside scripts and generic words of the name", () => {
 		const html = '<script>var casino = "casino casino"</script><p>Velkommen til Oslo forening</p>'
 		expect(suspectReason(unit, page(html))).toBe("namesNeither")
+	})
+})
+
+describe("suspectTargets", () => {
+	const kommune = (pages: unknown[]) =>
+		({
+			units: [
+				{
+					orgNumber: "999999991",
+					name: "EKSEMPEL BARNEVERN",
+					orgForm: "BEDR",
+					register: "underenheter",
+					website: "https://www.bv-eksempel.no/",
+				},
+				{
+					orgNumber: "999999992",
+					name: "EKSEMPEL HJELPESENTER",
+					orgForm: "FLI",
+					register: "enheter",
+				},
+			],
+			pages,
+		}) as unknown as KommuneDiscovery
+
+	it("checks every Brreg website and each link host's front page once per linked unit", () => {
+		const k = kommune([
+			{ url: "https://www.annet-navn.no/", from: "link", linkedUnits: ["999999992"] },
+			{ url: "https://www.annet-navn.no/tilbud/", from: "link", linkedUnits: ["999999992"] },
+		])
+		expect(suspectTargets(k)).toEqual([
+			{
+				name: "EKSEMPEL BARNEVERN",
+				orgNumber: "999999991",
+				website: "https://www.bv-eksempel.no/",
+			},
+			{
+				name: "EKSEMPEL HJELPESENTER",
+				orgNumber: "999999992",
+				website: "https://www.annet-navn.no/",
+			},
+		])
+	})
+
+	it("skips front pages that did not come from a link, and linked orgs that are not units", () => {
+		const k = kommune([
+			{ url: "https://www.annet-navn.no/", from: "search", linkedUnits: ["999999992"] },
+			{ url: "https://www.tredje.no/", from: "link", linkedUnits: ["000000000"] },
+			{ url: "https://www.fjerde.no/", from: "link" },
+		])
+		expect(suspectTargets(k).map((t) => t.website)).toEqual(["https://www.bv-eksempel.no/"])
 	})
 })

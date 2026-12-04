@@ -1,11 +1,16 @@
-// Lists the Brreg websites whose cached page no longer looks like the unit's own: a domain
+// Lists the Brreg websites and the link hosts' front pages whose cached page no longer looks like the unit's own: a domain
 // that may have changed hands. Prints domains and reasons only, never page text. I look at
 // each one before it goes into UNSAFE_DOMAINS (src/sources/hosts.ts).
 //   node src/cli/suspect-sites.ts [--cache <dir>] [--all]
 import { join } from "node:path"
 import { parseArgs } from "node:util"
 import { getDomain } from "tldts"
-import { STRONG_REASONS, type SuspectReason, suspectReason } from "../check/suspectSites.ts"
+import {
+	STRONG_REASONS,
+	type SuspectReason,
+	suspectReason,
+	suspectTargets,
+} from "../check/suspectSites.ts"
 import { DiscoverError } from "../discover/discover.ts"
 import { readDiscovery } from "../discover/files.ts"
 import { DEFAULT_CACHE_DIR, PageCache } from "../io/pageCache.ts"
@@ -23,8 +28,7 @@ try {
 	let notCached = 0
 	let alreadyUnsafe = 0
 	for (const k of found.kommuner) {
-		for (const u of k.units) {
-			if (u.website === undefined) continue
+		for (const u of suspectTargets(k)) {
 			const host = httpsHost(u.website)
 			if (host === undefined) continue
 			if (isUnsafeHost(host)) {
@@ -55,7 +59,7 @@ try {
 	const line = ([domain, s]: (typeof rows)[number]) =>
 		`${domain}\t${s.reason}\t${[...s.kommuner].sort().join(" ")}`
 	console.log(
-		`Checked ${checked} Brreg websites (${notCached} not in the cache, ${alreadyUnsafe} already unsafe).`
+		`Checked ${checked} websites: Brreg's and the link hosts' front pages (${notCached} not in the cache, ${alreadyUnsafe} already unsafe).`
 	)
 	console.log(`\nStrong signs, ${strong.length}: look at these first.`)
 	for (const r of strong) console.log(line(r))
