@@ -7,9 +7,10 @@ import {
 	takeDisabledPress,
 } from "../services/returnFocus.ts"
 
-// Headings a hook of their own looks after (NotFoundState's). A page whose content failed or was
-// not found falls back to the focusable <h1> it shows; when that heading has its own hook and
-// mounted with the same arrival, the arrival is that hook's to handle.
+// Every heading a ready hook holds. A page that settled without its content falls back to the
+// focusable <h1> on screen; when that is another hook's heading (NotFoundState's, inside a detail
+// or kommune page), that hook mounted with the same route arrival and handled it first. A ready
+// page always finds its own heading, so only a fallback can ever meet another hook's.
 const ownHeadings = new WeakSet<HTMLElement>()
 
 // Moves focus to a page's heading after a route change (arrival > 0) once the page is ready,
@@ -28,7 +29,8 @@ const ownHeadings = new WeakSet<HTMLElement>()
 // consume it. That next `ready` render can be a later, unrelated load (say, the user typing a
 // new search after a retry), which would then steal focus out from under them. A page that
 // settles without being ready (an error, a not-found page) gives focus to the focusable <h1>
-// it shows instead, if any.
+// it shows instead, if any. NotFoundState's heading is the exception for a route arrival: it has
+// its own hook, which took that arrival (and its return to the followed link) when it mounted.
 //
 // `token` (defaults to `settled`) is what the second effect actually keys its re-run on. A
 // request answered from an already-settled cache (services/data.ts's peekIndex) can leave
@@ -68,7 +70,9 @@ export function useArrivalFocus<T extends HTMLElement>(
 } {
 	const ref = useRef<T>(null)
 	const { via, restore, handled } = useArrival()
-	const pending = useRef<"arrival" | "return" | "restore" | "request" | "focus" | null>(null)
+	const pending = useRef<"arrival" | "return" | "retry" | "restore" | "request" | "focus" | null>(
+		null
+	)
 	// The restore count this page has already seen, so a page mounted later never replays one.
 	const restoreSeen = useRef(restore)
 
@@ -106,7 +110,8 @@ export function useArrivalFocus<T extends HTMLElement>(
 		if (restore === restoreSeen.current) return
 		restoreSeen.current = restore
 		handled.restore = Math.max(handled.restore, restore)
-		if (pending.current === "arrival" || pending.current === "return") return
+		const waiting = pending.current
+		if (waiting === "arrival" || waiting === "return" || waiting === "retry") return
 		if (token !== settled || !settled) pending.current = "restore"
 		else restoreHere()
 	}, [restore])
@@ -128,9 +133,11 @@ export function useArrivalFocus<T extends HTMLElement>(
 		}
 		const heading = shownHeading()
 		if (!heading) return
-		// NotFoundState took this arrival itself when it mounted with it (its effects run first).
-		// With no arrival (a Retry after a direct load) it did nothing, so this page focuses it.
-		if (heading !== ref.current && ownHeadings.has(heading) && arrival > 0) return
+		// NotFoundState took the route arrival itself when it mounted with it (its effects run
+		// first). A Retry is this page's own: NotFoundState read the old arrival as a new one, so
+		// this page still starts from its top at the heading.
+		const routeArrival = reason === "arrival" || reason === "return"
+		if (routeArrival && heading !== ref.current && ownHeadings.has(heading)) return
 		if (reason === "return" && ready && returnToLink(window.history.state)) return
 		if (reason === "focus") {
 			const active = document.activeElement
@@ -154,7 +161,7 @@ export function useArrivalFocus<T extends HTMLElement>(
 		// For Retry on a page that failed as a whole: once it loads, it starts from its top with
 		// the heading focused, as the arrival the failure used up would have.
 		arriveAfterAnswer: () => {
-			pending.current = "arrival"
+			pending.current = "retry"
 		},
 	}
 }

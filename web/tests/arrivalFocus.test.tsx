@@ -419,18 +419,38 @@ function NotFoundChild({ arrival }: { arrival: number }) {
 	)
 }
 
+type Stage = "loading" | "error" | "missing"
 let retryMissing: () => void = () => {}
-function MissingPage({ arrival, loaded }: { arrival: number; loaded: boolean }) {
-	const { arriveAfterAnswer } = useArrivalFocus<HTMLHeadingElement>(arrival, false, loaded)
+function MissingPage({ arrival, stage }: { arrival: number; stage: Stage }) {
+	const { arriveAfterAnswer } = useArrivalFocus<HTMLHeadingElement>(
+		arrival,
+		false,
+		stage !== "loading"
+	)
 	retryMissing = arriveAfterAnswer
-	return loaded ? <NotFoundChild arrival={arrival} /> : <p>Laster</p>
+	if (stage === "missing") return <NotFoundChild arrival={arrival} />
+	if (stage === "error")
+		return (
+			<main>
+				<h1 tabIndex={-1}>Noe gikk galt</h1>
+			</main>
+		)
+	return <p>Laster</p>
 }
 
-function MissingProbe({ arrival, loaded }: { arrival: number; loaded: boolean }) {
+function MissingProbe({
+	arrival,
+	stage,
+	restore = 0,
+}: {
+	arrival: number
+	stage: Stage
+	restore?: number
+}) {
 	const [handled] = useState(() => ({ restore: 0 }))
 	return (
-		<ArrivalContext.Provider value={{ via: "traverse", restore: 0, handled }}>
-			<MissingPage arrival={arrival} loaded={loaded} />
+		<ArrivalContext.Provider value={{ via: "traverse", restore, handled }}>
+			<MissingPage arrival={arrival} stage={stage} />
 		</ArrivalContext.Provider>
 	)
 }
@@ -438,8 +458,8 @@ function MissingProbe({ arrival, loaded }: { arrival: number; loaded: boolean })
 test("Back to a page that turns out missing returns to the followed link on the not-found page", () => {
 	vi.spyOn(window, "scrollTo").mockImplementation(() => {})
 	window.history.replaceState({ idx: 0, scrollY: 0, href: "/sok" }, "", "/resources/999")
-	const { rerender } = render(<MissingProbe arrival={1} loaded={false} />)
-	rerender(<MissingProbe arrival={1} loaded={true} />)
+	const { rerender } = render(<MissingProbe arrival={1} stage="loading" />)
+	rerender(<MissingProbe arrival={1} stage="missing" />)
 	expect(screen.getByRole("link", { name: "Tilbake til søk" })).toHaveFocus()
 })
 
@@ -448,10 +468,38 @@ test("Back to a page that turns out missing returns to the followed link on the 
 test("a retry on a direct load that ends on the not-found page focuses its heading", () => {
 	vi.spyOn(window, "scrollTo").mockImplementation(() => {})
 	window.history.replaceState({ idx: 0 }, "", "/resources/999")
-	const { rerender } = render(<MissingProbe arrival={0} loaded={false} />)
+	const { rerender } = render(<MissingProbe arrival={0} stage="loading" />)
 	act(() => retryMissing())
-	rerender(<MissingProbe arrival={0} loaded={true} />)
+	rerender(<MissingProbe arrival={0} stage="missing" />)
 	expect(screen.getByRole("heading", { name: "Fant ikke siden" })).toHaveFocus()
+})
+
+// Back onto a page whose load failed, then a Retry that ends on the not-found page. NotFoundState
+// mounts with the old arrival and treats it as that Back; the Retry still starts the page from
+// its top with the heading focused, as it promises.
+test("a retry after Back that ends on the not-found page starts from the top at its heading", () => {
+	const scrollTo = vi.spyOn(window, "scrollTo").mockImplementation(() => {})
+	window.history.replaceState({ idx: 0, scrollY: 480, href: "/sok" }, "", "/resources/999")
+	const { rerender } = render(<MissingProbe arrival={1} stage="error" />)
+	expect(screen.getByRole("heading", { name: "Noe gikk galt" })).toHaveFocus()
+	act(() => retryMissing())
+	rerender(<MissingProbe arrival={1} stage="loading" />)
+	rerender(<MissingProbe arrival={1} stage="missing" />)
+	expect(screen.getByRole("heading", { name: "Fant ikke siden" })).toHaveFocus()
+	expect(scrollTo).toHaveBeenLastCalledWith({ top: 0 })
+})
+
+// A Retry outranks a same-route Back or Forward made while it loads, as a route arrival does:
+// the page still starts from its top at the heading.
+test("a restore made while a retry loads does not replace the retry", () => {
+	const scrollTo = vi.spyOn(window, "scrollTo").mockImplementation(() => {})
+	window.history.replaceState({ idx: 0, scrollY: 480 }, "", "/resources/999")
+	const { rerender } = render(<MissingProbe arrival={0} stage="error" />)
+	act(() => retryMissing())
+	rerender(<MissingProbe arrival={0} stage="loading" restore={1} />)
+	rerender(<MissingProbe arrival={0} stage="missing" restore={1} />)
+	expect(screen.getByRole("heading", { name: "Fant ikke siden" })).toHaveFocus()
+	expect(scrollTo).toHaveBeenLastCalledWith({ top: 0 })
 })
 
 // Retry on /sok removes the button with focus and asks the answer to take it. A user who moves
