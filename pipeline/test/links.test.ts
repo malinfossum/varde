@@ -5,6 +5,7 @@ import {
 	type CachedPage,
 	countLinkPages,
 	findLinkPages,
+	linkHostsOf,
 	mergeLinkPages,
 } from "../src/discover/links.ts"
 import {
@@ -287,5 +288,12 @@ describe("mergeLinkPages and countLinkPages", () => {
 		expect(k.pages.map((p) => p.url)).toEqual(["https://www.annet-navn.no/", `${OWN}/helse/`])
 		expect(mergeLinkPages(k, [fresh])).toEqual(k)
 		expect(countLinkPages([k, disc()])).toBe(1)
+	})
+
+	it("lists the link pages' hosts with their www twins", () => {
+		const k = disc({
+			pages: [{ url: "https://annet-navn.no/x", from: "link", linkedUnits: ["999999992"] }],
+		})
+		expect(linkHostsOf([k])).toEqual(new Set(["annet-navn.no", "www.annet-navn.no"]))
 	})
 })

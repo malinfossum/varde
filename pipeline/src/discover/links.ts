@@ -154,3 +154,14 @@ export function mergeLinkPages(
 export function countLinkPages(kommuner: readonly KommuneDiscovery[]): number {
 	return kommuner.reduce((n, k) => n + k.pages.filter((p) => p.from === "link").length, 0)
 }
+
+// Every host a link page sits on, with its www twin: the names the public PR body leaves out.
+export function linkHostsOf(kommuner: readonly KommuneDiscovery[]): Set<string> {
+	const out = new Set<string>()
+	for (const k of kommuner)
+		for (const p of k.pages) {
+			const h = p.from === "link" ? siteHost(p.url) : undefined
+			if (h !== undefined) for (const x of [h, wwwTwin(h)]) out.add(x)
+		}
+	return out
+}
