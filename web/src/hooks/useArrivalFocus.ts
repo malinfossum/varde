@@ -81,6 +81,15 @@ function focusMoved(): boolean {
 // still starts from its top, and focus stays on the button. The button is fixed or in the header,
 // so it stays in view. Focus anywhere else (a browser gesture's Back, or Safari, which doesn't
 // focus a clicked button) is the user's, and the scroll stays.
+//
+// The pager's requestFocus() rides along a restore the same way as focusAfterAnswer(). Today its
+// answer comes from the cached index, set by useResources' effect right after the navigation
+// commit, so no restore can land in between; the rule covers a page change that ever has to load. The pager unmounts then and focus falls to
+// <body>, so a Back or Forward made during that wait restores its scroll instead of pinning the
+// heading to the top, then lands focus still on <body> on the heading without a scroll. That
+// saved scroll is usually the pager's, far below the heading, so the heading can take focus above
+// the viewport; it still beats <body> for a screen reader. Focus the user moved stays. Without a
+// restore, the pager's request takes focus as before, moved or not.
 export function useArrivalFocus<T extends HTMLElement>(
 	arrival: number,
 	ready: boolean,
@@ -94,8 +103,8 @@ export function useArrivalFocus<T extends HTMLElement>(
 } {
 	const ref = useRef<T>(null)
 	const { via, restore, handled } = useArrival()
-	// "restoreFocus" is a restore made while a "focus" request waited: it also picks up focus that
-	// fell to <body>.
+	// "restoreFocus" is a restore made while a "focus" or "request" waited: it also picks up focus
+	// that fell to <body>.
 	const pending = useRef<
 		"arrival" | "return" | "retry" | "restore" | "restoreFocus" | "request" | "focus" | null
 	>(null)
@@ -112,7 +121,8 @@ export function useArrivalFocus<T extends HTMLElement>(
 
 	// The scroll comes back; focus moves only when the pressed button is now disabled. With no
 	// heading at all the press keeps waiting rather than being spent. A restore that replaced a
-	// focusAfterAnswer() request (pickUpFocus) then also takes focus that is still on <body>.
+	// focusAfterAnswer() or requestFocus() request (pickUpFocus) then also takes focus that is
+	// still on <body>.
 	const restoreHere = (pickUpFocus = false) => {
 		const heading = shownHeading()
 		restoreSameRoute(window.history.state, heading, heading ? takeDisabledPress() : null)
@@ -147,7 +157,7 @@ export function useArrivalFocus<T extends HTMLElement>(
 			droppedAt.current = isPressed(active) ? active : null
 			return
 		}
-		const carriesFocus = waiting === "focus" || waiting === "restoreFocus"
+		const carriesFocus = waiting === "focus" || waiting === "request" || waiting === "restoreFocus"
 		if (token !== settled || !settled) {
 			pending.current = carriesFocus ? "restoreFocus" : "restore"
 			return
