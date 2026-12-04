@@ -2,6 +2,7 @@ import { type RefObject, useEffect, useRef } from "react"
 import { useArrival } from "../navigation.ts"
 import {
 	clearPress,
+	isPressed,
 	isVisible,
 	restoreSameRoute,
 	returnToLink,
@@ -60,8 +61,8 @@ function focusMoved(): boolean {
 // restores once it has settled, so the scroll lands on the real layout and the heading exists.
 // A restore made while the page's chunk was still loading reaches no page; the page finds it
 // newer than the app's `handled` count when it mounts and restores it then. A pending arrival,
-// return or Retry outranks a restore made while it waits: the page starts from its top, and that
-// restore's saved scroll is dropped.
+// return or Retry outranks a restore made while it waits: that restore's saved scroll is dropped
+// and the page starts from its top (a Retry whose user moved focus is the exception, below).
 //
 // focusAfterAnswer() is for a filter change that removes the control holding focus (the last
 // chip, Nullstill alt, the empty state's own clear button). Focusing the heading right away would
@@ -71,9 +72,11 @@ function focusMoved(): boolean {
 // focus somewhere else meanwhile (typed in the search box) keeps it: only focus that fell to
 // <body> with the removed control is picked up. Retry (arriveAfterAnswer) follows the same rule,
 // and also leaves the scroll alone then, so the control the user moved to stays in view. The one
-// exception is a Back or Forward the Retry outranked while focus stayed where it was then (the
-// history button that was pressed): that restore's saved scroll was dropped, so the page still
-// starts from its top, and focus stays on the button.
+// exception is a Back or Forward the Retry outranked, pressed on the in-app history button that
+// still has focus when the answer lands: that restore's saved scroll was dropped, so the page
+// still starts from its top, and focus stays on the button. The button is fixed or in the header,
+// so it stays in view. Focus anywhere else (a browser gesture's Back, or Safari, which doesn't
+// focus a clicked button) is the user's, and the scroll stays.
 export function useArrivalFocus<T extends HTMLElement>(
 	arrival: number,
 	ready: boolean,
@@ -92,8 +95,8 @@ export function useArrivalFocus<T extends HTMLElement>(
 	)
 	// The restore count this page has already seen, so a page mounted later never replays one.
 	const restoreSeen = useRef(restore)
-	// Where focus was when a restore made while an arrival, return or Retry waited was dropped for
-	// it; null when none was.
+	// The pressed history button that had focus when a restore made while an arrival, return or
+	// Retry waited was dropped for it; null otherwise.
 	const droppedAt = useRef<Element | null>(null)
 
 	// The page's heading. A page that settled without its content has no heading behind the ref,
@@ -132,7 +135,8 @@ export function useArrivalFocus<T extends HTMLElement>(
 		handled.restore = Math.max(handled.restore, restore)
 		const waiting = pending.current
 		if (waiting === "arrival" || waiting === "return" || waiting === "retry") {
-			droppedAt.current = document.activeElement
+			const active = document.activeElement
+			droppedAt.current = isPressed(active) ? active : null
 			return
 		}
 		if (token !== settled || !settled) pending.current = "restore"

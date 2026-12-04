@@ -19,6 +19,11 @@ export function clearPress(): void {
 	pressed = null
 }
 
+// Whether this is the history button pressed last, still waiting.
+export function isPressed(element: Element | null): boolean {
+	return !!element && element === pressed
+}
+
 // The pressed button once it is disabled, taken once. A press whose button is still enabled
 // keeps waiting.
 export function takeDisabledPress(): HTMLButtonElement | null {
