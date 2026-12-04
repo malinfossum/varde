@@ -1,4 +1,4 @@
-import { render, screen, waitFor } from "@testing-library/react"
+import { act, render, screen, waitFor } from "@testing-library/react"
 import userEvent from "@testing-library/user-event"
 import { afterEach, expect, test, vi } from "vitest"
 import { App } from "../src/App.tsx"
@@ -99,5 +99,28 @@ test.each(["/kommune/hamar", "/kommune"])(
 		await waitFor(() =>
 			expect(screen.getByRole("heading", { name: "Noe gikk galt" })).toHaveFocus()
 		)
+	}
+)
+
+// Back onto a detail or kommune page whose load fails, then a Retry that finds the id or slug
+// gone. NotFoundState mounts with that Back's arrival; it must not take it as a new Back and
+// focus the followed link.
+test.each(["/resources/999", "/kommune/nope"])(
+	"a retry after Back that ends on the not-found page at %s focuses its heading",
+	async (path) => {
+		vi.spyOn(window, "scrollTo").mockImplementation(() => {})
+		stubApiDown()
+		const user = userEvent.setup()
+		window.history.replaceState({ idx: 0, href: "/sok" }, "", path)
+		window.history.pushState({ idx: 1 }, "", "/om")
+		render(<App />)
+		await screen.findByRole("heading", { level: 1, name: "Om Varde" })
+		act(() => window.history.back())
+		await screen.findByRole("heading", { name: "Noe gikk galt" })
+		vi.mocked(globalThis.fetch).mockRestore()
+		stubDataFiles({ resources: [makeResource({ id: 1, name: "NAV Hamar" })] })
+		await user.click(screen.getByRole("button", { name: "Prøv igjen" }))
+		const heading = await screen.findByRole("heading", { level: 1, name: "Fant ikke tjenesten" })
+		await waitFor(() => expect(heading).toHaveFocus())
 	}
 )

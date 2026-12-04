@@ -427,8 +427,13 @@ function MissingPage({ arrival, stage }: { arrival: number; stage: Stage }) {
 		false,
 		stage !== "loading"
 	)
-	retryMissing = arriveAfterAnswer
-	if (stage === "missing") return <NotFoundChild arrival={arrival} />
+	// As ResourceDetail and KommunePage do: after a Retry, NotFoundState gets no arrival.
+	const [retried, setRetried] = useState(false)
+	retryMissing = () => {
+		arriveAfterAnswer()
+		setRetried(true)
+	}
+	if (stage === "missing") return <NotFoundChild arrival={retried ? 0 : arrival} />
 	if (stage === "error")
 		return (
 			<main>
@@ -500,6 +505,22 @@ test("a restore made while a retry loads does not replace the retry", () => {
 	rerender(<MissingProbe arrival={0} stage="missing" restore={1} />)
 	expect(screen.getByRole("heading", { name: "Fant ikke siden" })).toHaveFocus()
 	expect(scrollTo).toHaveBeenLastCalledWith({ top: 0 })
+})
+
+// A user who moves on while a Retry loads (tabs to the header search box) keeps their focus;
+// the page still starts from its top.
+test("a retry that lands after the user moved focus leaves it there", () => {
+	const scrollTo = vi.spyOn(window, "scrollTo").mockImplementation(() => {})
+	window.history.replaceState({ idx: 0 }, "", "/resources/999")
+	const search = document.body.appendChild(document.createElement("input"))
+	const { rerender } = render(<MissingProbe arrival={0} stage="error" />)
+	act(() => retryMissing())
+	rerender(<MissingProbe arrival={0} stage="loading" />)
+	search.focus()
+	rerender(<MissingProbe arrival={0} stage="missing" />)
+	expect(search).toHaveFocus()
+	expect(scrollTo).toHaveBeenLastCalledWith({ top: 0 })
+	search.remove()
 })
 
 // Retry on /sok removes the button with focus and asks the answer to take it. A user who moves

@@ -39,6 +39,10 @@ export function KommunePage({ slug, arrival }: { slug: string; arrival: number }
 		baked && baked.entry.slug === slug ? { kind: "ready", data: baked } : { kind: "loading" }
 	)
 	const [attempt, setAttempt] = useState(0)
+	// NotFoundState has its own hook. After a Retry it would read the route arrival this page
+	// already used on its error screen as a new one, so it gets none and this page's Retry
+	// focuses its heading.
+	const [retried, setRetried] = useState(false)
 	// biome-ignore lint/correctness/useExhaustiveDependencies: attempt only forces a re-fetch
 	useEffect(() => {
 		if (baked && baked.entry.slug === slug) return
@@ -75,6 +79,7 @@ export function KommunePage({ slug, arrival }: { slug: string; arrival: number }
 			<ErrorState
 				onRetry={() => {
 					arriveAfterAnswer()
+					setRetried(true)
 					// Through loading, so a Retry that fails again settles anew and lands the
 					// arrival on the new error heading (ResourceDetail's effect does the same).
 					setState({ kind: "loading" })
@@ -82,7 +87,7 @@ export function KommunePage({ slug, arrival }: { slug: string; arrival: number }
 				}}
 			/>
 		)
-	if (state.kind === "notFound") return <NotFoundState arrival={arrival} />
+	if (state.kind === "notFound") return <NotFoundState arrival={retried ? 0 : arrival} />
 
 	const { entry, local, national } = state.data
 	const values = { name: entry.name, county: entry.county, n: local.length }

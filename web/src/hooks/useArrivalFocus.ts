@@ -48,7 +48,9 @@ const ownHeadings = new WeakSet<HTMLElement>()
 // is its own (the results list) waits for its next answer before restoring; any other page
 // restores once it has settled, so the scroll lands on the real layout and the heading exists.
 // A restore made while the page's chunk was still loading reaches no page; the page finds it
-// newer than the app's `handled` count when it mounts and restores it then.
+// newer than the app's `handled` count when it mounts and restores it then. A pending arrival,
+// return or Retry outranks a restore made while it waits: the page starts from its top, and that
+// restore's saved scroll is dropped.
 //
 // focusAfterAnswer() is for a filter change that removes the control holding focus (the last
 // chip, Nullstill alt, the empty state's own clear button). Focusing the heading right away would
@@ -56,7 +58,7 @@ const ownHeadings = new WeakSet<HTMLElement>()
 // that old heading unmounts and focus falls to <body>. So it waits for the answer like the pager,
 // then focuses whichever heading is on screen without moving the scroll. A user who has moved
 // focus somewhere else meanwhile (typed in the search box) keeps it: only focus that fell to
-// <body> with the removed control is picked up.
+// <body> with the removed control is picked up. Retry (arriveAfterAnswer) follows the same rule.
 export function useArrivalFocus<T extends HTMLElement>(
 	arrival: number,
 	ready: boolean,
@@ -134,20 +136,21 @@ export function useArrivalFocus<T extends HTMLElement>(
 		const heading = shownHeading()
 		if (!heading) return
 		// NotFoundState took the route arrival itself when it mounted with it (its effects run
-		// first). A Retry is this page's own: NotFoundState read the old arrival as a new one, so
-		// this page still starts from its top at the heading.
+		// first). A Retry is this page's own: the page gives NotFoundState no arrival after one,
+		// so this page starts from its top at the heading.
 		const routeArrival = reason === "arrival" || reason === "return"
 		if (routeArrival && heading !== ref.current && ownHeadings.has(heading)) return
 		if (reason === "return" && ready && returnToLink(window.history.state)) return
+		// Both remove the control that had focus; anywhere but <body> is where the user moved it.
+		const active = document.activeElement
+		const moved = (reason === "focus" || reason === "retry") && active && active !== document.body
 		if (reason === "focus") {
-			const active = document.activeElement
-			if (active && active !== document.body) return
-			heading.focus({ preventScroll: true })
+			if (!moved) heading.focus({ preventScroll: true })
 			return
 		}
 		if (reason === "request") heading.scrollIntoView({ block: "start" })
 		else window.scrollTo({ top: 0 })
-		heading.focus({ preventScroll: true })
+		if (!moved) heading.focus({ preventScroll: true })
 	}, [ready, settled, arrival, token])
 
 	return {
