@@ -175,6 +175,9 @@ function ReturnProbe({
 	)
 }
 
+// ReturnPage's focusAfterAnswer() and requestFocus(), for a page without a token of its own.
+let focusAfterOwn: () => void = () => {}
+let requestOwn: () => void = () => {}
 function ReturnPage({
 	arrival,
 	ready,
@@ -190,7 +193,14 @@ function ReturnPage({
 }) {
 	// No token given means the default (token === settled): a page with no content of its own
 	// that changes on the same route.
-	const { ref } = useArrivalFocus<HTMLHeadingElement>(arrival, ready, settled, token ?? settled)
+	const { ref, focusAfterAnswer, requestFocus } = useArrivalFocus<HTMLHeadingElement>(
+		arrival,
+		ready,
+		settled,
+		token ?? settled
+	)
+	focusAfterOwn = focusAfterAnswer
+	requestOwn = requestFocus
 	return (
 		<>
 			<h1 ref={ref} tabIndex={-1}>
@@ -691,4 +701,271 @@ test("an answer asked to take focus picks it up from a disabled button", () => {
 	rerender(<Results ready={true} />)
 	expect(screen.getByRole("heading", { name: "Treff" })).toHaveFocus()
 	expect(scrollTo).not.toHaveBeenCalled()
+})
+
+// /sok's results with its own token and a same-route Back or Forward (`restore`) on top.
+// `error` settles the answer without results and shows the error heading instead.
+type SokProps = { restore: number; ready: boolean; token: object; error?: boolean }
+
+function SokProbe({ restore, ...page }: SokProps) {
+	const [handled] = useState(() => ({ restore: 0 }))
+	return (
+		<ArrivalContext.Provider value={{ via: "traverse", restore, handled }}>
+			<SokResults {...page} />
+		</ArrivalContext.Provider>
+	)
+}
+
+// SokResults' requestFocus(), as the pager calls it.
+let pagerRequest: () => void = () => {}
+function SokResults({ ready, token, error = false }: Omit<SokProps, "restore">) {
+	const { ref, focusAfterAnswer, requestFocus } = useArrivalFocus<HTMLHeadingElement>(
+		0,
+		ready,
+		ready || error,
+		token
+	)
+	focusAfter = focusAfterAnswer
+	pagerRequest = requestFocus
+	return (
+		<main>
+			<input aria-label="Søk" />
+			{ready ? (
+				<h2 ref={ref} tabIndex={-1}>
+					Treff
+				</h2>
+			) : error ? (
+				<h1 tabIndex={-1}>Noe gikk galt</h1>
+			) : (
+				<p>Laster</p>
+			)}
+		</main>
+	)
+}
+
+// A filter change removed the control with focus (the last chip), and Back or Forward on /sok
+// lands while its answer still loads. The restore is newer, so its scroll wins; it then waits for
+// the next answer as any /sok restore does, and returns `show` to render that answer. `ask` is
+// the request that waits: a filter change's focusAfterAnswer() unless the pager's is given.
+function backDuringFocusWait(ask: () => void = () => focusAfter()) {
+	const scrollTo = vi.spyOn(window, "scrollTo").mockImplementation(() => {})
+	window.history.replaceState({ idx: 0, scrollY: 480 }, "", "/sok")
+	const { rerender } = render(<SokProbe restore={0} ready={true} token={{ answer: 1 }} />)
+	act(() => ask())
+	rerender(<SokProbe restore={0} ready={false} token={{ loading: 2 }} />)
+	const back = (restore = 1) =>
+		rerender(<SokProbe restore={restore} ready={false} token={{ loading: 2 + restore }} />)
+	const show = (restore = 1) =>
+		rerender(<SokProbe restore={restore} ready={true} token={{ answer: 9 }} />)
+	const fail = () => rerender(<SokProbe restore={1} ready={false} error token={{ error: 9 }} />)
+	return { scrollTo, rerender, back, show, fail }
+}
+
+const resultsHeading = () => screen.getByRole("heading", { name: "Treff" })
+
+// Focus fell to <body> with the removed chip. The restore brings the scroll back, and the focus
+// request it replaced still lands focus on the heading, without a second scroll.
+test("a Back made while an answer waits to take focus restores the scroll and still takes focus", () => {
+	const { scrollTo, back, show } = backDuringFocusWait()
+	back()
+	expect(scrollTo).not.toHaveBeenCalled()
+	const focus = vi.spyOn(HTMLElement.prototype, "focus")
+	show()
+	expect(resultsHeading()).toHaveFocus()
+	expect(focus).toHaveBeenLastCalledWith({ preventScroll: true })
+	expect(scrollTo).toHaveBeenCalledTimes(1)
+	expect(scrollTo).toHaveBeenCalledWith({ top: 480, behavior: "instant" })
+})
+
+// A user who moved on before the answer landed (typed in the search box) keeps their focus.
+test("a Back made while an answer waits to take focus leaves focus the user moved", () => {
+	const { scrollTo, back, show } = backDuringFocusWait()
+	screen.getByRole("textbox", { name: "Søk" }).focus()
+	back()
+	show()
+	expect(screen.getByRole("textbox", { name: "Søk" })).toHaveFocus()
+	expect(scrollTo).toHaveBeenCalledWith({ top: 480, behavior: "instant" })
+})
+
+// The in-app Back button with history left stays enabled and keeps focus for another press.
+test("a Back made while an answer waits to take focus leaves focus on the enabled history button", () => {
+	const button = addOutside("button")
+	const { back, show } = backDuringFocusWait()
+	button.focus()
+	notePress(button)
+	back()
+	show()
+	expect(button).toHaveFocus()
+})
+
+// The in-app Back button at the end of its stack is disabled: the restore moves focus to the
+// heading, as it does without a focus request waiting.
+test("a Back made while an answer waits to take focus moves focus off a disabled history button", () => {
+	const button = addOutside("button")
+	const { back, show } = backDuringFocusWait()
+	button.focus()
+	notePress(button)
+	button.disabled = true
+	back()
+	show()
+	expect(resultsHeading()).toHaveFocus()
+	expect(takeDisabledPress()).toBeNull()
+})
+
+// Two quick presses: the second restore replaces the first and still carries the focus request.
+test("two Backs made while an answer waits to take focus still take focus", () => {
+	const { scrollTo, back, show } = backDuringFocusWait()
+	back(1)
+	window.history.replaceState({ idx: 1, scrollY: 900 }, "", "/sok")
+	back(2)
+	show(2)
+	expect(resultsHeading()).toHaveFocus()
+	expect(scrollTo).toHaveBeenCalledTimes(1)
+	expect(scrollTo).toHaveBeenCalledWith({ top: 900, behavior: "instant" })
+})
+
+// The Back entry's answer is cached: the restore and that answer land in the same render.
+test("a Back whose answer is cached while an answer waits to take focus still takes focus", () => {
+	const { scrollTo, show } = backDuringFocusWait()
+	show(1)
+	expect(resultsHeading()).toHaveFocus()
+	expect(scrollTo).toHaveBeenCalledTimes(1)
+	expect(scrollTo).toHaveBeenCalledWith({ top: 480, behavior: "instant" })
+})
+
+// Retry on /sok asks its answer to take focus too. A Back during that wait whose answer is
+// another error lands focus on the error heading.
+test("a Back made while a retry's answer waits to take focus lands on the error heading", () => {
+	const { scrollTo, back, fail } = backDuringFocusWait()
+	back()
+	fail()
+	expect(screen.getByRole("heading", { name: "Noe gikk galt" })).toHaveFocus()
+	expect(scrollTo).toHaveBeenCalledWith({ top: 480, behavior: "instant" })
+})
+
+// A page without a token of its own that has already settled restores at once; the focus request
+// the restore replaced is picked up then and spent, so a later answer does not take focus again.
+test("a restore at once on a settled page picks up a waiting focus request and spends it", () => {
+	const scrollTo = vi.spyOn(window, "scrollTo").mockImplementation(() => {})
+	window.history.replaceState({ idx: 0, scrollY: 480 }, "", "/sok")
+	const { rerender } = render(<ReturnProbe arrival={0} ready={true} restore={0} />)
+	act(() => focusAfterOwn())
+	rerender(<ReturnProbe arrival={0} ready={true} restore={1} />)
+	expect(screen.getByRole("heading")).toHaveFocus()
+	expect(scrollTo).toHaveBeenCalledWith({ top: 480, behavior: "instant" })
+	screen.getByRole("heading").blur()
+	rerender(<ReturnProbe arrival={0} ready={false} restore={1} />)
+	rerender(<ReturnProbe arrival={0} ready={true} restore={1} />)
+	expect(document.body).toHaveFocus()
+})
+
+// The pager's Neste asks the next page's answer to take focus (requestFocus). Should that page
+// ever have to load (today it comes from the cached index), the pager unmounts and focus falls
+// to <body>. A Back made then is newer: its
+// restore wins the scroll, so the heading is not scrolled into view, and focus still on <body>
+// lands on the heading without a second scroll.
+test("a Back made while the pager's answer waits restores the scroll and still takes focus", () => {
+	const scrollIntoView = vi.spyOn(Element.prototype, "scrollIntoView")
+	const { scrollTo, back, show } = backDuringFocusWait(() => pagerRequest())
+	back()
+	const focus = vi.spyOn(HTMLElement.prototype, "focus")
+	show()
+	expect(resultsHeading()).toHaveFocus()
+	expect(focus).toHaveBeenLastCalledWith({ preventScroll: true })
+	expect(scrollIntoView).not.toHaveBeenCalled()
+	expect(scrollTo).toHaveBeenCalledTimes(1)
+	expect(scrollTo).toHaveBeenCalledWith({ top: 480, behavior: "instant" })
+})
+
+// As with a filter change's request: a user who moved on before the answer landed keeps focus.
+test("a Back made while the pager's answer waits leaves focus the user moved", () => {
+	const scrollIntoView = vi.spyOn(Element.prototype, "scrollIntoView")
+	const { scrollTo, back, show } = backDuringFocusWait(() => pagerRequest())
+	screen.getByRole("textbox", { name: "Søk" }).focus()
+	back()
+	show()
+	expect(screen.getByRole("textbox", { name: "Søk" })).toHaveFocus()
+	expect(scrollIntoView).not.toHaveBeenCalled()
+	expect(scrollTo).toHaveBeenCalledWith({ top: 480, behavior: "instant" })
+})
+
+// The in-app Back button with history left keeps focus for another press, as after a filter change.
+test("a Back made while the pager's answer waits leaves focus on the enabled history button", () => {
+	const scrollIntoView = vi.spyOn(Element.prototype, "scrollIntoView")
+	const button = addOutside("button")
+	const { scrollTo, back, show } = backDuringFocusWait(() => pagerRequest())
+	button.focus()
+	notePress(button)
+	back()
+	show()
+	expect(button).toHaveFocus()
+	expect(scrollIntoView).not.toHaveBeenCalled()
+	expect(scrollTo).toHaveBeenCalledWith({ top: 480, behavior: "instant" })
+})
+
+// The in-app Back button at the end of its stack is disabled: focus moves to the heading.
+test("a Back made while the pager's answer waits moves focus off a disabled history button", () => {
+	const button = addOutside("button")
+	const { back, show } = backDuringFocusWait(() => pagerRequest())
+	button.focus()
+	notePress(button)
+	button.disabled = true
+	const scrollIntoView = vi.spyOn(Element.prototype, "scrollIntoView")
+	back()
+	show()
+	expect(resultsHeading()).toHaveFocus()
+	expect(takeDisabledPress()).toBeNull()
+	expect(scrollIntoView).not.toHaveBeenCalled()
+})
+
+// Back then Forward (or two Backs): the second restore still carries the pager's request.
+test("two restores made while the pager's answer waits still take focus", () => {
+	const scrollIntoView = vi.spyOn(Element.prototype, "scrollIntoView")
+	const { scrollTo, back, show } = backDuringFocusWait(() => pagerRequest())
+	back(1)
+	window.history.replaceState({ idx: 1, scrollY: 900 }, "", "/sok")
+	back(2)
+	show(2)
+	expect(resultsHeading()).toHaveFocus()
+	expect(scrollIntoView).not.toHaveBeenCalled()
+	expect(scrollTo).toHaveBeenCalledTimes(1)
+	expect(scrollTo).toHaveBeenCalledWith({ top: 900, behavior: "instant" })
+})
+
+// The Back entry's answer is an error: focus lands on the error heading instead.
+test("a Back made while the pager's answer waits lands on the error heading", () => {
+	const { scrollTo, back, fail } = backDuringFocusWait(() => pagerRequest())
+	back()
+	fail()
+	expect(screen.getByRole("heading", { name: "Noe gikk galt" })).toHaveFocus()
+	expect(scrollTo).toHaveBeenCalledWith({ top: 480, behavior: "instant" })
+})
+
+// The Back entry's answer is cached: the restore and that answer land in the same render.
+test("a Back whose answer is cached while the pager's answer waits still takes focus", () => {
+	const scrollIntoView = vi.spyOn(Element.prototype, "scrollIntoView")
+	const { scrollTo, show } = backDuringFocusWait(() => pagerRequest())
+	show(1)
+	expect(resultsHeading()).toHaveFocus()
+	expect(scrollIntoView).not.toHaveBeenCalled()
+	expect(scrollTo).toHaveBeenCalledTimes(1)
+	expect(scrollTo).toHaveBeenCalledWith({ top: 480, behavior: "instant" })
+})
+
+// As with focusAfterAnswer(): a restore at once on a settled page without its own token picks up
+// the pager's request and spends it, so a later answer neither takes focus nor scrolls.
+test("a restore at once on a settled page picks up the pager's request and spends it", () => {
+	const scrollIntoView = vi.spyOn(Element.prototype, "scrollIntoView")
+	const scrollTo = vi.spyOn(window, "scrollTo").mockImplementation(() => {})
+	window.history.replaceState({ idx: 0, scrollY: 480 }, "", "/sok")
+	const { rerender } = render(<ReturnProbe arrival={0} ready={true} restore={0} />)
+	act(() => requestOwn())
+	rerender(<ReturnProbe arrival={0} ready={true} restore={1} />)
+	expect(screen.getByRole("heading")).toHaveFocus()
+	expect(scrollTo).toHaveBeenCalledWith({ top: 480, behavior: "instant" })
+	screen.getByRole("heading").blur()
+	rerender(<ReturnProbe arrival={0} ready={false} restore={1} />)
+	rerender(<ReturnProbe arrival={0} ready={true} restore={1} />)
+	expect(document.body).toHaveFocus()
+	expect(scrollIntoView).not.toHaveBeenCalled()
 })
