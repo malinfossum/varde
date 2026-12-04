@@ -172,12 +172,8 @@ export function useArrivalFocus<T extends HTMLElement>(
 			if (reason === "retry" && dropped === document.activeElement) window.scrollTo({ top: 0 })
 			return
 		}
-		if (reason === "focus") {
-			heading.focus({ preventScroll: true })
-			return
-		}
 		if (reason === "request") heading.scrollIntoView({ block: "start" })
-		else window.scrollTo({ top: 0 })
+		else if (reason !== "focus") window.scrollTo({ top: 0 })
 		heading.focus({ preventScroll: true })
 	}, [ready, settled, arrival, token])
 

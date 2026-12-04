@@ -517,18 +517,29 @@ test("a restore made while a retry loads does not replace the retry", () => {
 	expect(scrollTo).toHaveBeenLastCalledWith({ top: 0 })
 })
 
+// A failed /resources/999 whose Retry is now loading, with `state` as its history entry. show()
+// renders the page at a later stage, optionally after `restore` same-route traversals.
+function startRetry(state: object = { idx: 0 }) {
+	const scrollTo = vi.spyOn(window, "scrollTo").mockImplementation(() => {})
+	window.history.replaceState(state, "", "/resources/999")
+	const { rerender } = render(<MissingProbe arrival={0} stage="error" />)
+	act(() => retryMissing())
+	rerender(<MissingProbe arrival={0} stage="loading" />)
+	const show = (stage: Stage, restore = 0) =>
+		rerender(<MissingProbe arrival={0} stage={stage} restore={restore} />)
+	return { scrollTo, show }
+}
+
+const notFoundHeading = () => screen.getByRole("heading", { name: "Fant ikke siden" })
+
 // A user who moves on while a Retry loads (tabs to the header search box) keeps their focus, and
 // the page doesn't scroll to its top either: that would carry the control they moved to out of
 // view.
 test("a retry that lands after the user moved focus leaves focus and scroll alone", () => {
-	const scrollTo = vi.spyOn(window, "scrollTo").mockImplementation(() => {})
-	window.history.replaceState({ idx: 0 }, "", "/resources/999")
 	const search = addOutside("input")
-	const { rerender } = render(<MissingProbe arrival={0} stage="error" />)
-	act(() => retryMissing())
-	rerender(<MissingProbe arrival={0} stage="loading" />)
+	const { scrollTo, show } = startRetry()
 	search.focus()
-	rerender(<MissingProbe arrival={0} stage="missing" />)
+	show("missing")
 	expect(search).toHaveFocus()
 	expect(scrollTo).not.toHaveBeenCalled()
 })
@@ -538,18 +549,14 @@ test("a retry that lands after the user moved focus leaves focus and scroll alon
 // restore and takes the press with it, so nothing else moves focus off the button: the Retry
 // still lands it on the heading, from the top.
 test("a retry that lands while focus sits on a disabled history button still takes focus", () => {
-	const scrollTo = vi.spyOn(window, "scrollTo").mockImplementation(() => {})
-	window.history.replaceState({ idx: 0, scrollY: 480 }, "", "/resources/999")
 	const back = addOutside("button")
-	const { rerender } = render(<MissingProbe arrival={0} stage="error" />)
-	act(() => retryMissing())
-	rerender(<MissingProbe arrival={0} stage="loading" />)
+	const { scrollTo, show } = startRetry({ idx: 0, scrollY: 480 })
 	back.focus()
 	notePress(back)
 	back.disabled = true
-	rerender(<MissingProbe arrival={0} stage="loading" restore={1} />)
-	rerender(<MissingProbe arrival={0} stage="missing" restore={1} />)
-	expect(screen.getByRole("heading", { name: "Fant ikke siden" })).toHaveFocus()
+	show("loading", 1)
+	show("missing", 1)
+	expect(notFoundHeading()).toHaveFocus()
 	expect(scrollTo).toHaveBeenLastCalledWith({ top: 0 })
 	expect(takeDisabledPress()).toBeNull()
 })
@@ -558,16 +565,12 @@ test("a retry that lands while focus sits on a disabled history button still tak
 // press. The Retry dropped that restore's saved scroll, so the page still starts from its top
 // rather than wherever it happened to be.
 test("a retry that outranked a Back leaves focus on the enabled button and starts from the top", () => {
-	const scrollTo = vi.spyOn(window, "scrollTo").mockImplementation(() => {})
-	window.history.replaceState({ idx: 0, scrollY: 480 }, "", "/resources/999")
 	const back = addOutside("button")
-	const { rerender } = render(<MissingProbe arrival={0} stage="error" />)
-	act(() => retryMissing())
-	rerender(<MissingProbe arrival={0} stage="loading" />)
+	const { scrollTo, show } = startRetry({ idx: 0, scrollY: 480 })
 	back.focus()
 	notePress(back)
-	rerender(<MissingProbe arrival={0} stage="loading" restore={1} />)
-	rerender(<MissingProbe arrival={0} stage="missing" restore={1} />)
+	show("loading", 1)
+	show("missing", 1)
 	expect(back).toHaveFocus()
 	expect(scrollTo).toHaveBeenLastCalledWith({ top: 0 })
 })
@@ -575,18 +578,14 @@ test("a retry that outranked a Back leaves focus on the enabled button and start
 // After a Back the Retry outranked, a user who moves on to another control keeps it in view: the
 // page starts from its top only while focus stays on the button that was pressed.
 test("a retry that outranked a Back leaves the scroll alone once the user moved on", () => {
-	const scrollTo = vi.spyOn(window, "scrollTo").mockImplementation(() => {})
-	window.history.replaceState({ idx: 0, scrollY: 480 }, "", "/resources/999")
 	const back = addOutside("button")
 	const footerInput = addOutside("input")
-	const { rerender } = render(<MissingProbe arrival={0} stage="error" />)
-	act(() => retryMissing())
-	rerender(<MissingProbe arrival={0} stage="loading" />)
+	const { scrollTo, show } = startRetry({ idx: 0, scrollY: 480 })
 	back.focus()
 	notePress(back)
-	rerender(<MissingProbe arrival={0} stage="loading" restore={1} />)
+	show("loading", 1)
 	footerInput.focus()
-	rerender(<MissingProbe arrival={0} stage="missing" restore={1} />)
+	show("missing", 1)
 	expect(footerInput).toHaveFocus()
 	expect(scrollTo).not.toHaveBeenCalled()
 })
@@ -594,17 +593,13 @@ test("a retry that outranked a Back leaves the scroll alone once the user moved 
 // A Back made by a browser gesture (Alt+Left) while a Retry loads, with focus on a control lower
 // down, leaves that control in view: only the pressed in-app history button earns the top.
 test("a retry that outranked a gesture's Back leaves the focused control's scroll alone", () => {
-	const scrollTo = vi.spyOn(window, "scrollTo").mockImplementation(() => {})
-	window.history.replaceState({ idx: 0, scrollY: 480 }, "", "/resources/999")
 	const back = addOutside("button")
 	const footerInput = addOutside("input")
-	const { rerender } = render(<MissingProbe arrival={0} stage="error" />)
-	act(() => retryMissing())
-	rerender(<MissingProbe arrival={0} stage="loading" />)
+	const { scrollTo, show } = startRetry({ idx: 0, scrollY: 480 })
 	notePress(back)
 	footerInput.focus()
-	rerender(<MissingProbe arrival={0} stage="loading" restore={1} />)
-	rerender(<MissingProbe arrival={0} stage="missing" restore={1} />)
+	show("loading", 1)
+	show("missing", 1)
 	expect(footerInput).toHaveFocus()
 	expect(scrollTo).not.toHaveBeenCalled()
 })
@@ -613,22 +608,18 @@ test("a retry that outranked a gesture's Back leaves the focused control's scrol
 // new wait: with focus still on the history button (Safari doesn't focus a clicked Retry), it
 // keeps focus and scroll where they are.
 test("a restore dropped for a retry that failed again does not scroll the next one", () => {
-	const scrollTo = vi.spyOn(window, "scrollTo").mockImplementation(() => {})
-	window.history.replaceState({ idx: 0, scrollY: 480 }, "", "/resources/999")
 	const back = addOutside("button")
-	const { rerender } = render(<MissingProbe arrival={0} stage="error" />)
-	act(() => retryMissing())
-	rerender(<MissingProbe arrival={0} stage="loading" />)
+	const { scrollTo, show } = startRetry({ idx: 0, scrollY: 480 })
 	back.focus()
 	notePress(back)
-	rerender(<MissingProbe arrival={0} stage="loading" restore={1} />)
-	rerender(<MissingProbe arrival={0} stage="error" restore={1} />)
+	show("loading", 1)
+	show("error", 1)
 	expect(back).toHaveFocus()
 	expect(scrollTo).toHaveBeenCalledTimes(1)
 	expect(scrollTo).toHaveBeenLastCalledWith({ top: 0 })
 	act(() => retryMissing())
-	rerender(<MissingProbe arrival={0} stage="loading" restore={1} />)
-	rerender(<MissingProbe arrival={0} stage="missing" restore={1} />)
+	show("loading", 1)
+	show("missing", 1)
 	expect(back).toHaveFocus()
 	expect(scrollTo).toHaveBeenCalledTimes(1)
 })
@@ -636,55 +627,49 @@ test("a restore dropped for a retry that failed again does not scroll the next o
 // Focus left on a control that was disabled while a Retry loaded falls to <body> a moment later
 // in Chromium, so the Retry takes it.
 test("a retry that lands while focus sits on a disabled control still takes focus", () => {
-	const scrollTo = vi.spyOn(window, "scrollTo").mockImplementation(() => {})
-	window.history.replaceState({ idx: 0 }, "", "/resources/999")
 	const control = addOutside("button")
-	const { rerender } = render(<MissingProbe arrival={0} stage="error" />)
-	act(() => retryMissing())
-	rerender(<MissingProbe arrival={0} stage="loading" />)
+	const { scrollTo, show } = startRetry()
 	control.focus()
 	control.disabled = true
-	rerender(<MissingProbe arrival={0} stage="missing" />)
-	expect(screen.getByRole("heading", { name: "Fant ikke siden" })).toHaveFocus()
+	show("missing")
+	expect(notFoundHeading()).toHaveFocus()
 	expect(scrollTo).toHaveBeenLastCalledWith({ top: 0 })
 })
 
 // Firefox and Safari keep focus on a control that was hidden (an item in a panel that closed).
 // That focus is lost, so the Retry takes it.
 test("a retry that lands while focus sits on a hidden control still takes focus", () => {
-	vi.spyOn(window, "scrollTo").mockImplementation(() => {})
-	window.history.replaceState({ idx: 0 }, "", "/resources/999")
 	const panel = addOutside("div")
 	const item = panel.appendChild(document.createElement("button"))
-	const { rerender } = render(<MissingProbe arrival={0} stage="error" />)
-	act(() => retryMissing())
-	rerender(<MissingProbe arrival={0} stage="loading" />)
+	const { show } = startRetry()
 	item.focus()
 	panel.hidden = true
-	rerender(<MissingProbe arrival={0} stage="missing" />)
-	expect(screen.getByRole("heading", { name: "Fant ikke siden" })).toHaveFocus()
+	show("missing")
+	expect(notFoundHeading()).toHaveFocus()
 })
+
+// /sok's results: a filter change or Retry asks the answer to take focus (focusAfterAnswer).
+let focusAfter: () => void = () => {}
+function Results({ ready }: { ready: boolean }) {
+	const { ref, focusAfterAnswer } = useArrivalFocus<HTMLHeadingElement>(0, ready)
+	focusAfter = focusAfterAnswer
+	return (
+		<>
+			<input aria-label="Søk" />
+			{ready ? (
+				<h2 ref={ref} tabIndex={-1}>
+					Treff
+				</h2>
+			) : (
+				<p>Laster</p>
+			)}
+		</>
+	)
+}
 
 // Retry on /sok removes the button with focus and asks the answer to take it. A user who moves
 // on before the answer lands (types in the search box) keeps their focus.
 test("an answer asked to take focus leaves it where the user moved it meanwhile", () => {
-	let focusAfter: () => void = () => {}
-	function Results({ ready }: { ready: boolean }) {
-		const { ref, focusAfterAnswer } = useArrivalFocus<HTMLHeadingElement>(0, ready)
-		focusAfter = focusAfterAnswer
-		return (
-			<>
-				<input aria-label="Søk" />
-				{ready ? (
-					<h2 ref={ref} tabIndex={-1}>
-						Treff
-					</h2>
-				) : (
-					<p>Laster</p>
-				)}
-			</>
-		)
-	}
 	const { rerender } = render(<Results ready={true} />)
 	act(() => focusAfter())
 	rerender(<Results ready={false} />)
@@ -694,20 +679,9 @@ test("an answer asked to take focus leaves it where the user moved it meanwhile"
 })
 
 // Focus on a control that has just been disabled (a history button at the end of its stack) is
-// about to fall to <body>, so the answer still takes it.
+// about to fall to <body>, so the answer still takes it, without moving the scroll.
 test("an answer asked to take focus picks it up from a disabled button", () => {
-	let focusAfter: () => void = () => {}
-	function Results({ ready }: { ready: boolean }) {
-		const { ref, focusAfterAnswer } = useArrivalFocus<HTMLHeadingElement>(0, ready)
-		focusAfter = focusAfterAnswer
-		return ready ? (
-			<h2 ref={ref} tabIndex={-1}>
-				Treff
-			</h2>
-		) : (
-			<p>Laster</p>
-		)
-	}
+	const scrollTo = vi.spyOn(window, "scrollTo").mockImplementation(() => {})
 	const back = addOutside("button")
 	const { rerender } = render(<Results ready={true} />)
 	act(() => focusAfter())
@@ -716,4 +690,5 @@ test("an answer asked to take focus picks it up from a disabled button", () => {
 	back.disabled = true
 	rerender(<Results ready={true} />)
 	expect(screen.getByRole("heading", { name: "Treff" })).toHaveFocus()
+	expect(scrollTo).not.toHaveBeenCalled()
 })
