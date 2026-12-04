@@ -2,6 +2,7 @@ import { type RefObject, useEffect, useRef } from "react"
 import { useArrival } from "../navigation.ts"
 import {
 	clearPress,
+	isVisible,
 	restoreSameRoute,
 	returnToLink,
 	takeDisabledPress,
@@ -16,10 +17,11 @@ const ownHeadings = new WeakSet<HTMLElement>()
 // Focus the user moved while an answer loaded. Focus on <body> fell there with the control that
 // asked for the answer. A disabled control (a history button at the end of its stack) counts as
 // lost too: Chromium moves its focus to <body> a moment later, and the press that would have
-// picked it up is cleared by the answer that runs this check.
+// picked it up is cleared by the answer that runs this check. So does a hidden one (an item in
+// a panel that closed): Firefox and Safari keep focus on it.
 function focusMoved(): boolean {
 	const active = document.activeElement
-	return !!active && active !== document.body && !active.matches(":disabled")
+	return !!active && active !== document.body && !active.matches(":disabled") && isVisible(active)
 }
 
 // Moves focus to a page's heading after a route change (arrival > 0) once the page is ready,
@@ -68,7 +70,9 @@ function focusMoved(): boolean {
 // then focuses whichever heading is on screen without moving the scroll. A user who has moved
 // focus somewhere else meanwhile (typed in the search box) keeps it: only focus that fell to
 // <body> with the removed control is picked up. Retry (arriveAfterAnswer) follows the same rule,
-// and also leaves the scroll alone then, so the control the user moved to stays in view.
+// and also leaves the scroll alone then, so the control the user moved to stays in view. The one
+// exception is a Back or Forward the Retry outranked: that restore's saved scroll was dropped, so
+// the page still starts from its top, and focus stays on the history button that was pressed.
 export function useArrivalFocus<T extends HTMLElement>(
 	arrival: number,
 	ready: boolean,
@@ -87,6 +91,8 @@ export function useArrivalFocus<T extends HTMLElement>(
 	)
 	// The restore count this page has already seen, so a page mounted later never replays one.
 	const restoreSeen = useRef(restore)
+	// A restore made while an arrival, return or Retry waited, and dropped for it.
+	const restoreDropped = useRef(false)
 
 	// The page's heading. A page that settled without its content has no heading behind the ref,
 	// so the focusable <h1> it shows instead (the error or not-found heading) stands in.
@@ -123,7 +129,10 @@ export function useArrivalFocus<T extends HTMLElement>(
 		restoreSeen.current = restore
 		handled.restore = Math.max(handled.restore, restore)
 		const waiting = pending.current
-		if (waiting === "arrival" || waiting === "return" || waiting === "retry") return
+		if (waiting === "arrival" || waiting === "return" || waiting === "retry") {
+			restoreDropped.current = true
+			return
+		}
 		if (token !== settled || !settled) pending.current = "restore"
 		else restoreHere()
 	}, [restore])
@@ -136,6 +145,8 @@ export function useArrivalFocus<T extends HTMLElement>(
 		if (!pending.current || !settled) return
 		const reason = pending.current
 		pending.current = null
+		const dropped = restoreDropped.current
+		restoreDropped.current = false
 		// Any other reason is a route change or the page's own control; a press waiting for its
 		// button to be disabled belongs to the entries it moved between, not to this page.
 		if (reason !== "restore") clearPress()
@@ -151,7 +162,10 @@ export function useArrivalFocus<T extends HTMLElement>(
 		const routeArrival = reason === "arrival" || reason === "return"
 		if (routeArrival && heading !== ref.current && ownHeadings.has(heading)) return
 		if (reason === "return" && ready && returnToLink(window.history.state)) return
-		if ((reason === "focus" || reason === "retry") && focusMoved()) return
+		if ((reason === "focus" || reason === "retry") && focusMoved()) {
+			if (reason === "retry" && dropped) window.scrollTo({ top: 0 })
+			return
+		}
 		if (reason === "focus") {
 			heading.focus({ preventScroll: true })
 			return
@@ -170,9 +184,11 @@ export function useArrivalFocus<T extends HTMLElement>(
 			pending.current = "focus"
 		},
 		// For Retry on a page that failed as a whole: once it loads, it starts from its top with
-		// the heading focused, as the arrival the failure used up would have.
+		// the heading focused, as the arrival the failure used up would have. A restore dropped
+		// for an earlier Retry whose answer never came belongs to that wait, not this one.
 		arriveAfterAnswer: () => {
 			pending.current = "retry"
+			restoreDropped.current = false
 		},
 	}
 }
