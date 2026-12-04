@@ -58,7 +58,7 @@ const ownHeadings = new WeakSet<HTMLElement>()
 // that old heading unmounts and focus falls to <body>. So it waits for the answer like the pager,
 // then focuses whichever heading is on screen without moving the scroll. A user who has moved
 // focus somewhere else meanwhile (typed in the search box) keeps it: only focus that fell to
-// <body> with the removed control is picked up. Retry (arriveAfterAnswer) follows the same rule.
+// <body> with the removed control is picked up.
 export function useArrivalFocus<T extends HTMLElement>(
 	arrival: number,
 	ready: boolean,
@@ -141,16 +141,15 @@ export function useArrivalFocus<T extends HTMLElement>(
 		const routeArrival = reason === "arrival" || reason === "return"
 		if (routeArrival && heading !== ref.current && ownHeadings.has(heading)) return
 		if (reason === "return" && ready && returnToLink(window.history.state)) return
-		// Both remove the control that had focus; anywhere but <body> is where the user moved it.
-		const active = document.activeElement
-		const moved = (reason === "focus" || reason === "retry") && active && active !== document.body
 		if (reason === "focus") {
-			if (!moved) heading.focus({ preventScroll: true })
+			const active = document.activeElement
+			if (active && active !== document.body) return
+			heading.focus({ preventScroll: true })
 			return
 		}
 		if (reason === "request") heading.scrollIntoView({ block: "start" })
 		else window.scrollTo({ top: 0 })
-		if (!moved) heading.focus({ preventScroll: true })
+		heading.focus({ preventScroll: true })
 	}, [ready, settled, arrival, token])
 
 	return {

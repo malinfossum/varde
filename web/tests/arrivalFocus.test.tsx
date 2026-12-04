@@ -479,9 +479,9 @@ test("a retry on a direct load that ends on the not-found page focuses its headi
 	expect(screen.getByRole("heading", { name: "Fant ikke siden" })).toHaveFocus()
 })
 
-// Back onto a page whose load failed, then a Retry that ends on the not-found page. NotFoundState
-// mounts with the old arrival and treats it as that Back; the Retry still starts the page from
-// its top with the heading focused, as it promises.
+// Back onto a page whose load failed, then a Retry that ends on the not-found page. After a Retry
+// the page gives NotFoundState no arrival, so it can't replay that Back, and the Retry starts
+// the page from its top with the heading focused, as it promises.
 test("a retry after Back that ends on the not-found page starts from the top at its heading", () => {
 	const scrollTo = vi.spyOn(window, "scrollTo").mockImplementation(() => {})
 	window.history.replaceState({ idx: 0, scrollY: 480, href: "/sok" }, "", "/resources/999")
@@ -505,22 +505,6 @@ test("a restore made while a retry loads does not replace the retry", () => {
 	rerender(<MissingProbe arrival={0} stage="missing" restore={1} />)
 	expect(screen.getByRole("heading", { name: "Fant ikke siden" })).toHaveFocus()
 	expect(scrollTo).toHaveBeenLastCalledWith({ top: 0 })
-})
-
-// A user who moves on while a Retry loads (tabs to the header search box) keeps their focus;
-// the page still starts from its top.
-test("a retry that lands after the user moved focus leaves it there", () => {
-	const scrollTo = vi.spyOn(window, "scrollTo").mockImplementation(() => {})
-	window.history.replaceState({ idx: 0 }, "", "/resources/999")
-	const search = document.body.appendChild(document.createElement("input"))
-	const { rerender } = render(<MissingProbe arrival={0} stage="error" />)
-	act(() => retryMissing())
-	rerender(<MissingProbe arrival={0} stage="loading" />)
-	search.focus()
-	rerender(<MissingProbe arrival={0} stage="missing" />)
-	expect(search).toHaveFocus()
-	expect(scrollTo).toHaveBeenLastCalledWith({ top: 0 })
-	search.remove()
 })
 
 // Retry on /sok removes the button with focus and asks the answer to take it. A user who moves
