@@ -120,6 +120,29 @@ describe("findLinkPages", () => {
 		expect(r.frontOnly).toEqual([])
 	})
 
+	// "Lillehammer SV" keeps only "lillehammer" once 2-letter words drop, and that word is in
+	// every link about the town.
+	it("does not tie by text a unit whose name is only the kommune's place words", () => {
+		const r = findLinkPages(disc({ units: [hjelp({ name: "LILLEHAMMER SV" })] }), [
+			own(a("https://www.annet-navn.no/bup/", "BUP Lillehammer")),
+		])
+		expect(r.pages).toEqual([])
+	})
+
+	it("does not tie by text a link whose text is only the kommune's place words", () => {
+		const r = findLinkPages(disc({ units: [hjelp({ name: "LILLEHAMMER FRIVILLIGSENTRAL" })] }), [
+			own(a("https://www.annet-navn.no/", "Lillehammer kommune")),
+		])
+		expect(r.pages).toEqual([])
+	})
+
+	it("still ties by text when the shared words hold more than the place", () => {
+		const r = findLinkPages(disc({ units: [hjelp({ name: "LILLEHAMMER FRIVILLIGSENTRAL" })] }), [
+			own(a("https://www.annet-navn.no/", "Frivilligsentralen i Lillehammer")),
+		])
+		expect(urls(r)).toEqual(["https://www.annet-navn.no/"])
+	})
+
 	it("follows nothing for generic text beside a 4-letter host label", () => {
 		const r = findLinkPages(disc({ units: [hjelp({ name: "EKSEMPEL HJEM" })] }), [
 			own(a("https://www.hjem.no/", "Les mer") + a("https://www.hjem.no/b", "Klikk her")),

@@ -2,7 +2,7 @@ import { domainToUnicode } from "node:url"
 import { load } from "cheerio/slim"
 import { getDomain, getDomainWithoutSuffix } from "tldts"
 import { wwwTwin } from "../net/allowList.ts"
-import { namesMatch } from "../recall/match.ts"
+import { namesMatch, onlyPlaceWords } from "../recall/match.ts"
 import { FIXED_HOSTS, isNotOwnSite, isUnsafeHost, NOT_PROVIDER_DOMAINS } from "../sources/hosts.ts"
 import { foldNorwegian, httpsHost, normaliseUrl, siteHost } from "../text/normalise.ts"
 import { sortPages } from "./discover.ts"
@@ -48,19 +48,22 @@ function dropped(
 	)
 }
 
-// The units a link names: its text namesMatch-es the unit's name (3 characters or more), or its
-// host label (the registrable domain without its suffix, folded, 5 characters or more) sits in
+// The units a link names: its text namesMatch-es the unit's name (3 characters or more), unless
+// the text or the name is only the kommune's place words ("BUP Kongsvinger" never names
+// "KONGSVINGER SV"), or its host label (the registrable domain without its suffix, folded, 5 characters or more) sits in
 // the folded name, or the name (5 or more) sits in the label. The hostname comes as punycode, so
 // the label goes back to Unicode first: "xn--hjelp-p-nett-zcb" never holds the å a name has.
-function namedUnits(text: string, host: string, units: KommuneDiscovery["units"]) {
+function namedUnits(text: string, host: string, discovery: KommuneDiscovery) {
+	const textTies = text.length >= 3 && !onlyPlaceWords(text, discovery.name)
 	const label = squash(domainToUnicode(getDomainWithoutSuffix(host) ?? ""))
 	const orgs: string[] = []
 	let byHost = false
-	for (const u of units) {
+	for (const u of discovery.units) {
 		const name = squash(u.name)
 		const byLabel =
 			label.length >= 5 && (name.includes(label) || (name.length >= 5 && label.includes(name)))
-		if (byLabel || (text.length >= 3 && namesMatch(text, u.name))) orgs.push(u.orgNumber)
+		const byText = textTies && !onlyPlaceWords(u.name, discovery.name) && namesMatch(text, u.name)
+		if (byLabel || byText) orgs.push(u.orgNumber)
 		if (byLabel) byHost = true
 	}
 	return { orgs, byHost }
@@ -115,7 +118,7 @@ export function findLinkPages(
 			const host = httpsHost(link.href)
 			if (host === undefined || dropped(host, kommuneDomain, brregHosts, notOwnSite)) return
 			const text = $(el).text().replace(/\s+/g, " ").trim()
-			const { orgs, byHost } = namedUnits(text, host, discovery.units)
+			const { orgs, byHost } = namedUnits(text, host, discovery)
 			if (orgs.length === 0) return
 			linksKept++
 			add(link.href, orgs, false)
