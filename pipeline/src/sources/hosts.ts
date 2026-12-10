@@ -64,8 +64,11 @@ export const NOT_PROVIDER_DOMAINS: readonly string[] = [
 // it sits on a shared platform.
 export const NOT_OWN_SITE_DOMAINS: readonly string[] = [
 	"1881.no",
+	"adobe.com",
 	"altinn.no",
+	"arcgis.com",
 	"bing.com",
+	"canva.com",
 	"checkin.no",
 	"dropbox.com",
 	"eventbrite.com",
@@ -74,6 +77,7 @@ export const NOT_OWN_SITE_DOMAINS: readonly string[] = [
 	"finn.no",
 	"flickr.com",
 	"forms.gle",
+	"framsikt.net",
 	"gulesider.no",
 	"helsedirektoratet.no",
 	"helsenorge.no",
@@ -83,6 +87,7 @@ export const NOT_OWN_SITE_DOMAINS: readonly string[] = [
 	"linkin.bio",
 	"linktr.ee",
 	"microsoft.com",
+	"mlogg.no",
 	"nettskjema.no",
 	"nhi.no",
 	"norge.no",
