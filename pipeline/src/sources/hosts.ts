@@ -93,6 +93,7 @@ export const NOT_OWN_SITE_DOMAINS: readonly string[] = [
 	"norge.no",
 	"office.com",
 	"openstreetmap.org",
+	"outlook.com",
 	"pinterest.com",
 	"proff.no",
 	"purehelp.no",
