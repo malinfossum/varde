@@ -17,7 +17,7 @@ namespace Varde.Data.Migrations
         {
 #pragma warning disable 612, 618
             modelBuilder
-                .HasAnnotation("ProductVersion", "10.0.14")
+                .HasAnnotation("ProductVersion", "10.0.15")
                 .HasAnnotation("Relational:MaxIdentifierLength", 63);
 
             NpgsqlModelBuilderExtensions.UseIdentityByDefaultColumns(modelBuilder);
@@ -1701,7 +1701,7 @@ namespace Varde.Data.Migrations
                         new
                         {
                             Id = 239,
-                            Address = "Oscars gate 20, 0352 Oslo",
+                            Address = "Ullevålsveien 68, bygg 8, 0454 Oslo",
                             Cost = 1,
                             CreatedAt = new DateTime(2026, 8, 17, 0, 0, 0, 0, DateTimeKind.Utc),
                             IsAlwaysOpen = false,
@@ -1709,7 +1709,7 @@ namespace Varde.Data.Migrations
                             IsNational = false,
                             LastVerified = new DateOnly(2026, 8, 13),
                             MunicipalityId = 8,
-                            Name = "Familievernkontoret Homansbyen",
+                            Name = "Familievernkontoret Adamstuen",
                             Phone = "466 16 660",
                             UpdatedAt = new DateTime(2026, 8, 17, 0, 0, 0, 0, DateTimeKind.Utc),
                             Website = "https://www.bufdir.no"
@@ -5436,7 +5436,7 @@ namespace Varde.Data.Migrations
                         new
                         {
                             Id = 165,
-                            Description = "Gratis tilbud om samtale, parterapi, foreldreveiledning og mekling. Du trenger ingen henvisning for å bestille time. Kontoret samarbeider med bydelene St. Hanshaugen, Ullern, Sagene og Vestre Aker.",
+                            Description = "Gratis tilbud om samtale, parterapi, foreldreveiledning og mekling. Kontoret het tidligere Homansbyen. Du trenger ingen henvisning for å bestille time. Kontoret samarbeider med bydelene St. Hanshaugen, Ullern, Sagene og Vestre Aker.",
                             LanguageCode = "nb",
                             OpeningHours = "08.30–15.00",
                             ResourceId = 239
@@ -5444,7 +5444,7 @@ namespace Varde.Data.Migrations
                         new
                         {
                             Id = 166,
-                            Description = "A free service offering counselling, couples therapy, parenting guidance and mediation. No referral is needed to book. The office works with the St. Hanshaugen, Ullern, Sagene and Vestre Aker districts.",
+                            Description = "A free service offering counselling, couples therapy, parenting guidance and mediation. The office was formerly called Homansbyen. No referral is needed to book. The office works with the St. Hanshaugen, Ullern, Sagene and Vestre Aker districts.",
                             LanguageCode = "en",
                             OpeningHours = "08.30–15.00",
                             ResourceId = 239
