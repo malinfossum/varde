@@ -139,7 +139,8 @@ function belongs(
 const LINK_ONLY = "found only through a kommune link"
 // A link page standing alone: the reason still says a kommune link found it, and why it has no
 // unit: none matched, or its only ties were to a Nav office or a unit with an office's name.
-const LINK_NO_UNIT = `${LINK_ONLY}, and no register unit matches the page`
+const NO_UNIT = "no register unit matches the page"
+const LINK_NO_UNIT = `${LINK_ONLY}, and ${NO_UNIT}`
 const LINK_LOST = `${LINK_ONLY}, and it matched only a Nav office, which a link page never ties to`
 
 // One Nav office is two Brreg units with one name: the state part, which Nav's office list names
@@ -336,6 +337,13 @@ export function matchUnits(input: MatchInput): MatchResult {
 			inclusion,
 		})
 	}
+	// A group with no unit asks why from all its pages, so the order the links came in never matters:
+	// a lost office tie says the most, then a group found only through links.
+	const noUnitReason = (pages: readonly ExtractedPage[]) => {
+		if (pages.some((q) => lostAll.has(q))) return LINK_LOST
+		if (pages.every(fromLink)) return LINK_NO_UNIT
+		return NO_UNIT
+	}
 	// Link pages come last, so the groups the other pages make are known by then.
 	let grouped: Set<string> | undefined
 	for (const p of [...usable.filter((p) => !fromLink(p)), ...usable.filter(fromLink)]) {
@@ -388,8 +396,7 @@ export function matchUnits(input: MatchInput): MatchResult {
 		const existing = groups.get(id)
 		if (existing !== undefined) {
 			existing.pages.push(p)
-			// A lost office tie is the more telling reason, whichever link came first.
-			if (lostAll.has(p)) existing.inclusion.reason = LINK_LOST
+			existing.inclusion.reason = noUnitReason(existing.pages)
 			continue
 		}
 		const providerType = providerTypeFor({
@@ -406,11 +413,7 @@ export function matchUnits(input: MatchInput): MatchResult {
 			...(providerType === undefined ? {} : { providerType }),
 			inclusion: {
 				status: "review",
-				reason: lostAll.has(p)
-					? LINK_LOST
-					: fromLink(p)
-						? LINK_NO_UNIT
-						: "no register unit matches the page",
+				reason: noUnitReason([p]),
 				suggestedCategories: cat.categories,
 				...(providerType === undefined ? {} : { providerType }),
 			},
