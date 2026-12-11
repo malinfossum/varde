@@ -141,16 +141,21 @@ const LINK_ONLY = "found only through a kommune link"
 // group, page and all. The office keeps its own name and inclusion. Only an exact name folds, and
 // only into the one office with that name: "NAV X arbeid og ytelser" is another service. A group
 // I answered include: false stays apart, so verify leaves it and its page out, and no group folds
-// into an office I answered include: false, so my answer on that group still counts. A group found
-// only through a kommune link stays apart too: its page is a third party's, and the office may be
-// automatic, so folding it would skip my review.
-function foldIntoNavOffices(groups: Map<string, UnitGroup>, excluded: ReadonlySet<string>): void {
+// into an office I answered include: false, so my answer on that group still counts. A group that
+// holds a page found through a kommune link stays apart too, whatever its other pages and its
+// reason: that page is a third party's, and the office may be automatic, so folding it would skip
+// my review.
+function foldIntoNavOffices(
+	groups: Map<string, UnitGroup>,
+	excluded: ReadonlySet<string>,
+	fromLink: (p: ExtractedPage) => boolean
+): void {
 	const isOffice = (g: UnitGroup) =>
 		g.unit !== undefined && g.pages.some((p) => isNavOfficeUrl(p.finalUrl))
 	const nameOf = (g: UnitGroup) => normaliseText(g.unit?.name ?? g.name)
 	const offices = [...groups.values()].filter(isOffice)
 	for (const g of [...groups.values()]) {
-		if (isOffice(g) || excluded.has(g.unitId) || g.inclusion.reason === LINK_ONLY) continue
+		if (isOffice(g) || excluded.has(g.unitId) || g.pages.some(fromLink)) continue
 		const same = offices.filter((o) => nameOf(o) === nameOf(g))
 		const office = same.length === 1 ? same[0] : undefined
 		if (office === undefined || excluded.has(office.unitId)) continue
@@ -185,6 +190,8 @@ export function matchUnits(input: MatchInput): MatchResult {
 		const orgs = input.national.has(p.url) ? undefined : input.linked?.get(p.url)
 		return orgs === undefined ? undefined : new Set(orgs.map((o) => into.get(o) ?? o))
 	}
+	// A page found through a kommune link: a third party's page, never the office's.
+	const fromLink = (p: ExtractedPage) => linkedTo(p) !== undefined
 	const linkOnly = new Set<string>()
 	const pair = (u: DiscoveredUnit, p: ExtractedPage) => `${u.orgNumber} ${p.url}`
 	for (const p of usable) {
@@ -212,6 +219,8 @@ export function matchUnits(input: MatchInput): MatchResult {
 	// the fold joins it to the office; a national page cannot stand alone, so it keeps its units.
 	// An office is a unit on a nav.no office page, as in foldIntoNavOffices. An office I answered no
 	// to takes no page this way, and its page stands alone as its own question (ruled 27.11.2026).
+	// A page found through a kommune link keeps the units it has: it is a third party's page, not
+	// the kommune's page about the office, and standing alone would let the fold join it by heading.
 	const excluded = input.excluded ?? new Set<string>()
 	const isExcluded = (u: DiscoveredUnit) =>
 		excluded.has(unitId({ orgNumber: u.orgNumber, name: u.name }))
@@ -220,7 +229,7 @@ export function matchUnits(input: MatchInput): MatchResult {
 	]
 	for (const p of weakOnly) {
 		const heading = pageName(p)
-		if (heading === undefined) continue
+		if (heading === undefined || fromLink(p)) continue
 		const exact = (u: DiscoveredUnit) => normaliseText(u.name) === normaliseText(heading)
 		const office = offices.filter(exact)
 		if (office.length === 0) continue
@@ -343,7 +352,7 @@ export function matchUnits(input: MatchInput): MatchResult {
 			},
 		})
 	}
-	foldIntoNavOffices(groups, excluded)
+	foldIntoNavOffices(groups, excluded, fromLink)
 	const unitsWithoutPage = units.filter((u) => !pagesOf.has(u)).length
 	return {
 		groups: [...groups.values()].sort(byUnitId),
