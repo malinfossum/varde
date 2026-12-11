@@ -43,6 +43,9 @@ export type MatchResult = {
 	unitsWithoutPage: number
 	pagesWithProblem: number
 	nationalUnmatched: number
+	// Link pages left out because they land on a page a group already holds, a group I answered
+	// include: false among them.
+	linkPagesGrouped: number
 	foldedParents: number
 }
 
@@ -134,6 +137,11 @@ function belongs(
 }
 
 const LINK_ONLY = "found only through a kommune link"
+// A link page standing alone: the reason still says a kommune link found it, and why it has no
+// unit: none matched, or its only ties were to a Nav office or a unit with an office's name.
+const NO_UNIT = "no register unit matches the page"
+const LINK_NO_UNIT = `${LINK_ONLY}, and ${NO_UNIT}`
+const LINK_LOST = `${LINK_ONLY}, and it matched only a Nav office, which a link page never ties to`
 
 // One Nav office is two Brreg units with one name: the state part, which Nav's office list names
 // and which holds the nav.no office page, and the kommune part under the kommune. The kommune's page
@@ -195,6 +203,7 @@ export function matchUnits(input: MatchInput): MatchResult {
 	let pagesWithProblem = 0
 	let nationalUnmatched = 0
 	let noUnitId = 0
+	let linkPagesGrouped = 0
 	const { units, folded, into } = foldParents(input.units)
 	// A national page is never tied by a kommune's link.
 	const linkedTo = (p: ExtractedPage): ReadonlySet<string> | undefined => {
@@ -328,6 +337,13 @@ export function matchUnits(input: MatchInput): MatchResult {
 			inclusion,
 		})
 	}
+	// A group with no unit asks why from all its pages, so the order the links came in never matters:
+	// a lost office tie says the most, then a group found only through links.
+	const noUnitReason = (pages: readonly ExtractedPage[]) => {
+		if (pages.some((q) => lostAll.has(q))) return LINK_LOST
+		if (pages.every(fromLink)) return LINK_NO_UNIT
+		return NO_UNIT
+	}
 	// Link pages come last, so the groups the other pages make are known by then.
 	let grouped: Set<string> | undefined
 	for (const p of [...usable.filter((p) => !fromLink(p)), ...usable.filter(fromLink)]) {
@@ -339,7 +355,10 @@ export function matchUnits(input: MatchInput): MatchResult {
 			grouped ??= new Set(
 				[...groups.values()].flatMap((g) => g.pages.map((q) => normaliseUrl(q.finalUrl)))
 			)
-			if (grouped.has(normaliseUrl(p.finalUrl))) continue
+			if (grouped.has(normaliseUrl(p.finalUrl))) {
+				linkPagesGrouped++
+				continue
+			}
 		}
 		if (input.national.has(p.url)) {
 			nationalUnmatched++
@@ -377,6 +396,7 @@ export function matchUnits(input: MatchInput): MatchResult {
 		const existing = groups.get(id)
 		if (existing !== undefined) {
 			existing.pages.push(p)
+			existing.inclusion.reason = noUnitReason(existing.pages)
 			continue
 		}
 		const providerType = providerTypeFor({
@@ -393,7 +413,7 @@ export function matchUnits(input: MatchInput): MatchResult {
 			...(providerType === undefined ? {} : { providerType }),
 			inclusion: {
 				status: "review",
-				reason: "no register unit matches the page",
+				reason: noUnitReason([p]),
 				suggestedCategories: cat.categories,
 				...(providerType === undefined ? {} : { providerType }),
 			},
@@ -407,6 +427,7 @@ export function matchUnits(input: MatchInput): MatchResult {
 		unitsWithoutPage,
 		pagesWithProblem,
 		nationalUnmatched,
+		linkPagesGrouped,
 		foldedParents: folded,
 	}
 }

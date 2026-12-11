@@ -4,6 +4,9 @@ import type { DiscoveredUnit } from "../src/discover/types.ts"
 import type { ExtractedPage } from "../src/schema/extraction.ts"
 
 const K = "https://www.eksempel.kommune.no"
+const LINK_NO_UNIT = "found only through a kommune link, and no register unit matches the page"
+const LINK_LOST =
+	"found only through a kommune link, and it matched only a Nav office, which a link page never ties to"
 const unit = (over: Partial<DiscoveredUnit> = {}): DiscoveredUnit => ({
 	orgNumber: "999999991",
 	name: "EKSEMPEL KOMMUNE BARNEVERNTJENESTE",
@@ -358,7 +361,7 @@ describe("matchUnits: the kommune's page about a Nav office", () => {
 		expect(linkGroup(result)).toMatchObject({
 			unitId: expect.stringMatching(/^url:/),
 			pages: [{ url: LINK }],
-			inclusion: { status: "review", reason: "no register unit matches the page" },
+			inclusion: { status: "review", reason: LINK_LOST },
 		})
 	})
 
@@ -432,6 +435,7 @@ describe("matchUnits: the kommune's page about a Nav office", () => {
 		})
 		expect(result.groups[0]?.pages.map((p) => p.finalUrl)).toEqual([NAV_PAGE, `${K}/nav/`])
 		expect(linkGroup(result)?.pages.map((p) => p.url)).toEqual([LINK])
+		expect(linkGroup(result)?.inclusion.reason).toBe(LINK_NO_UNIT)
 	})
 
 	// With no heading the page has no name of its own. It takes its host as its name: the unit's
@@ -451,7 +455,7 @@ describe("matchUnits: the kommune's page about a Nav office", () => {
 			name: "annet-navn.no",
 			matchName: "annet-navn.no",
 			pages: [{ url: LINK }],
-			inclusion: { status: "review", reason: "no register unit matches the page" },
+			inclusion: { status: "review", reason: LINK_LOST },
 		})
 	})
 
@@ -486,6 +490,7 @@ describe("matchUnits: the kommune's page about a Nav office", () => {
 		})
 		expect(result.groups.map((g) => g.unitId)).toEqual(["org:999999993"])
 		expect(result.groups[0]?.pages.map((p) => p.url)).toEqual([NAV_PAGE, own])
+		expect(result.linkPagesGrouped).toBe(1)
 	})
 
 	// The link may be the only way a unit is found, so a link page that ties a unit stays, even when
@@ -506,6 +511,7 @@ describe("matchUnits: the kommune's page about a Nav office", () => {
 		})
 		const group = result.groups.find((g) => g.unitId === "org:999999995")
 		expect(group?.pages.map((p) => p.url)).toEqual([LINK])
+		expect(result.linkPagesGrouped).toBe(0)
 	})
 
 	// The page it lands on made no group of its own, so the link page is no duplicate: having lost
@@ -577,6 +583,32 @@ describe("matchUnits: the kommune's page about a Nav office", () => {
 		})
 		expect(result.groups.map((g) => g.unitId)).toEqual(["url:annet-navn.no/tilbud"])
 		expect(result.groups[0]?.pages.map((p) => p.url)).toEqual([a, b])
+		expect(result.linkPagesGrouped).toBe(0)
+	})
+
+	// One of the two links matched only the office's kommune part: the group's question says so,
+	// whichever link came first.
+	it("says a link page lost its office tie when it joins another link page's group", () => {
+		const target = "https://www.annet-navn.no/tilbud"
+		const a = "https://www.annet-navn.no/tilbud?ref=a"
+		const b = "https://annet-navn.no/tilbud/"
+		const result = matchUnits({
+			...base,
+			national,
+			units: [state, kommunePart({ address: undefined })],
+			pages: [
+				navPage,
+				noAddress(a, { finalUrl: target }, "Tilbud"),
+				noAddress(b, { finalUrl: target }, "Tilbud"),
+			],
+			linked: new Map([
+				[a, ["999999996"]],
+				[b, ["999999994"]],
+			]),
+		})
+		const group = result.groups.find((g) => g.unitId === "url:annet-navn.no/tilbud")
+		expect(group?.pages.map((p) => p.url)).toEqual([a, b])
+		expect(group?.inclusion.reason).toBe(LINK_LOST)
 	})
 
 	// A link page that never had a unit passes the usual gate: an address, its own contact or a
