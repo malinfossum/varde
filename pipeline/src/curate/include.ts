@@ -140,7 +140,7 @@ const LINK_ONLY = "found only through a kommune link"
 // A link page standing alone: the reason still says a kommune link found it, and why it has no
 // unit: none matched, or its only ties were to a Nav office or a unit with an office's name.
 const LINK_NO_UNIT = `${LINK_ONLY}, and no register unit matches the page`
-const LINK_LOST = `${LINK_ONLY}, which never ties a page to a Nav office`
+const LINK_LOST = `${LINK_ONLY}, and it matched only a Nav office, which a link page never ties to`
 
 // One Nav office is two Brreg units with one name: the state part, which Nav's office list names
 // and which holds the nav.no office page, and the kommune part under the kommune. The kommune's page
@@ -388,6 +388,8 @@ export function matchUnits(input: MatchInput): MatchResult {
 		const existing = groups.get(id)
 		if (existing !== undefined) {
 			existing.pages.push(p)
+			// A lost office tie is the more telling reason, whichever link came first.
+			if (lostAll.has(p)) existing.inclusion.reason = LINK_LOST
 			continue
 		}
 		const providerType = providerTypeFor({

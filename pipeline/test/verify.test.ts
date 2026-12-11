@@ -725,7 +725,7 @@ describe("verifyKommune", () => {
 		const text = formatVerifySummary([counts])
 		expect(text).toContain("3405 Lillehammer:")
 		expect(text).toContain("0 pages fetched again since extract")
-		expect(text).toContain("0 link pages that land on a page another unit holds")
+		expect(text).toContain("0 link pages that land on a page a group already holds")
 		for (const secret of [
 			"62 00 00 00",
 			"barnevern@",
@@ -1043,7 +1043,7 @@ describe("verifyKommune: link pages (Recall Fix 2)", () => {
 		})
 	})
 
-	it("counts a link page that lands on a page a unit already holds", async () => {
+	it("counts a link page that lands on a page a group already holds, and stores it nowhere", async () => {
 		const L = "https://www.annet-navn.no/barnevern"
 		const { input } = setup({
 			pages: { [BV]: UNIT_PAGE, [L]: html("<h1>Om oss</h1>") },
@@ -1052,9 +1052,11 @@ describe("verifyKommune: link pages (Recall Fix 2)", () => {
 			providerHosts: ["www.annet-navn.no"],
 		})
 		const page = input.extraction.pages.find((p) => p.url === L)
+		expect(page).toBeDefined()
 		if (page !== undefined) page.finalUrl = BV
-		const { counts } = await verifyKommune(input)
+		const { counts, lock } = await verifyKommune(input)
 		expect(counts.linkPagesGrouped).toBe(1)
+		expect(lock.units.map((u) => u.unitId)).toEqual(["org:999999991"])
 	})
 
 	it("leaves out a link page the second fetch did not store, and carries on", async () => {

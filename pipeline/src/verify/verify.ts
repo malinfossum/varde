@@ -92,7 +92,7 @@ export type VerifyCounts = {
 	noUnitId: number
 	unitsWithoutPage: number
 	nationalUnmatched: number
-	// Link pages that land on a page a unit already holds (curate/include.ts).
+	// Link pages that land on a page a group already holds (curate/include.ts).
 	linkPagesGrouped: number
 	pagesWithProblem: number
 	// A page fetched again after extract ran: its extraction no longer describes the cached page.
@@ -525,7 +525,7 @@ export function formatVerifySummary(counts: readonly VerifyCounts[]): string {
 				`${c.foldedParents} main units folded into their only sub-unit; ` +
 				`not stored: ${c.noUnitId} pages with no unit id, ${c.unitsWithoutPage} Brreg units with no page, ` +
 				`${c.nationalUnmatched} national pages with no unit here, ` +
-				`${c.linkPagesGrouped} link pages that land on a page another unit holds, ` +
+				`${c.linkPagesGrouped} link pages that land on a page a group already holds, ` +
 				`${c.pagesWithProblem} pages with a problem, ` +
 				`${c.pagesStale} pages fetched again since extract (run extract)`
 		)
