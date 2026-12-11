@@ -1944,7 +1944,7 @@ namespace Varde.Data.Migrations
                         new
                         {
                             Id = 308,
-                            Address = "Stormyrveien 9, 2315 HAMAR",
+                            Address = "Stormyrvegen 9, 2315 HAMAR",
                             CreatedAt = new DateTime(2026, 10, 27, 0, 0, 0, 0, DateTimeKind.Utc),
                             Email = "hamar@redcross.no",
                             IsAlwaysOpen = false,
