@@ -174,6 +174,7 @@ const readLines = (path: string) =>
 	existsSync(path)
 		? readFileSync(path, "utf8")
 				.split("\n")
+				.map((l) => l.trim())
 				.filter((l) => l !== "")
 		: []
 

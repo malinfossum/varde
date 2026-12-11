@@ -289,6 +289,16 @@ describe("runLinks", () => {
 		expect(read(root, ANCHOR_ONLY_FILE)).toBe("www.annet-navn.no\n")
 	})
 
+	// I read the list on Windows, and an editor may save it with CRLF line ends.
+	it("keeps the anchor-only hosts of kommuner outside the selection when the list has CRLF", () => {
+		const root = cacheDir({ second: true })
+		runLinks({ root, only: ["3405"] })
+		const path = join(root, ANCHOR_ONLY_FILE)
+		writeFileSync(path, readFileSync(path, "utf8").replaceAll("\n", " \r\n"))
+		runLinks({ root, only: ["3407"] })
+		expect(read(root, ANCHOR_ONLY_FILE)).toBe("www.annet-navn.no\n")
+	})
+
 	it("drops a kept anchor-only host once it is struck", () => {
 		const root = cacheDir({ second: true })
 		runLinks({ root, only: ["3405"] })
