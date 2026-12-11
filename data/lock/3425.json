@@ -1,12 +1,12 @@
 {
 	"kommune": "3425",
 	"inputs": {
-		"extraction": "sha256:645c4a7b025e29c6320c785c4501567a25118e65774b2cee28c693cd9abf2640",
+		"extraction": "sha256:0f5dbf82e9f4f4cddf5f34d2fa72adb2348c1701b2467d2773a656db70a8f035",
 		"discover": "sha256:00c6586ecf919e13df6a7bb9b909c7d8c687772d2fa9f87cc6339b1efe7045c1",
-		"national": "sha256:8328a4ca56a8a533da225bc68924404f2dc116bd04c23c4e03b1e78b980f042b",
+		"national": "sha256:2c385dff0ec7b633a034801ed9bb00ddbba916c4059673936380cf27311ca663",
 		"curated": "sha256:6c784a9b91c50e740383c55a5ff7a4715a253fe4b47ef7d95bbf1a1cafe6df95",
 		"nklm": "2026-01-01",
-		"rules": 31
+		"rules": 38
 	},
 	"units": [
 		{
@@ -34,7 +34,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:37:42Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -97,7 +97,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:22:00Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -135,7 +135,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:22:00Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -172,7 +172,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:22:00Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -209,7 +209,7 @@
 						"recordId": "0434"
 					},
 					"fetchedAt": "2026-11-18T13:22:00Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -248,7 +248,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:22:00Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -285,7 +285,7 @@
 						"recordId": "0434"
 					},
 					"fetchedAt": "2026-11-18T13:22:00Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -324,7 +324,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:22:00Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -383,7 +383,7 @@
 						"recordId": "992849037"
 					},
 					"fetchedAt": "2026-11-18T13:37:58Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -414,7 +414,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.villmarksgaard.no/",
 					"fetchedAt": "2026-11-18T13:37:58Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -455,7 +455,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:37:58Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -513,7 +513,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:37:48Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -568,7 +568,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:41:54Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -605,7 +605,7 @@
 						"recordId": "964948976"
 					},
 					"fetchedAt": "2026-11-18T13:41:54Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -644,7 +644,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:41:54Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -701,7 +701,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:41:59Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -738,7 +738,7 @@
 						"recordId": "964948976"
 					},
 					"fetchedAt": "2026-11-18T13:41:59Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -777,7 +777,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:41:59Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -821,7 +821,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:41:59Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -880,7 +880,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:42:56Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -917,7 +917,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:42:56Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -974,7 +974,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:43:53Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1003,7 +1003,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.engerdal.kommune.no/tjenester/helse-og-mestring/sosiale-tjenester/krisesenter/",
 					"fetchedAt": "2026-11-18T13:43:53Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1043,7 +1043,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:43:53Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1082,7 +1082,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:43:53Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1142,7 +1142,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:44:34Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1171,7 +1171,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.engerdal.kommune.no/tjenester/sosiale-tjenester/krisesenter/",
 					"fetchedAt": "2026-11-18T13:44:34Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1212,7 +1212,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:44:34Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1251,7 +1251,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:44:34Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",

@@ -59,6 +59,32 @@ describe("scaleNumbers", () => {
 	const bodyOf = (n: ReturnType<typeof scaleNumbers>) =>
 		renderPrBody(scored(pilotInput()), n, "docs/pilot/pilot-report.md")
 
+	it("gives the link-page total when the cache has one", () => {
+		const n = scaleNumbers({ lockBytes: 0, timings: {}, linkPages: 548 })
+		expect(n.linkPages).toBe(548)
+		expect(bodyOf(n)).toContain("Link pages (Recall Fix 2): 548 listed")
+		expect(bodyOf(scaleNumbers({ lockBytes: 0, timings: {} }))).not.toContain("Link pages")
+	})
+
+	it("never names a link host, in the table or over the job limit", () => {
+		const report = {
+			hosts: [
+				{ host: "www.annet-navn.no", requests: 30_000, delayMs: 1_000 },
+				{ host: "www.eksempel.kommune.no", requests: 10, delayMs: 1_000 },
+			],
+			notFetched: [],
+		}
+		const n = scaleNumbers({
+			report,
+			lockBytes: 0,
+			timings: {},
+			linkHosts: new Set(["www.annet-navn.no"]),
+		})
+		expect(bodyOf(n)).not.toContain("annet-navn")
+		expect(bodyOf(n)).toContain("a link host")
+		expect(bodyOf(n)).toContain("www.eksempel.kommune.no")
+	})
+
 	it("shows the 30 slowest hosts and counts the rest", () => {
 		const hosts = Array.from({ length: 32 }, (_, i) => ({
 			host: `h${String(i).padStart(2, "0")}.eksempel.kommune.no`,

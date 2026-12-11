@@ -1,14 +1,309 @@
 {
 	"kommune": "3429",
 	"inputs": {
-		"extraction": "sha256:159386810fa1c3d82331346b756af264fdca3fc7195690e32deff5e764d3f86f",
-		"discover": "sha256:b8ad652f9f46b28b94f8a81d4552efe03cdeeaa6dc8bda273ac774118209eeed",
-		"national": "sha256:8328a4ca56a8a533da225bc68924404f2dc116bd04c23c4e03b1e78b980f042b",
+		"extraction": "sha256:337f9d03d543c4dc6bc901b86440ccbe09f1d912745bb7e28645d0998bd23e90",
+		"discover": "sha256:5913e9b56db67122cd899eb916880d6c8683da6d2e8e87ee69203c40d706b591",
+		"national": "sha256:2c385dff0ec7b633a034801ed9bb00ddbba916c4059673936380cf27311ca663",
 		"curated": "sha256:f3e914131c3159c6e456fd8fab74f1ac11aa141e0edbd7efc0f9b8ea4df6a6a2",
 		"nklm": "2026-01-01",
-		"rules": 31
+		"rules": 38
 	},
 	"units": [
+		{
+			"unitId": "org:983529674",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "983529674"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.helsedirektoratet.no/"
+				}
+			],
+			"fields": {
+				"address": {
+					"status": "accepted",
+					"value": "Folldalsvegen 2806, 2580 FOLLDAL",
+					"origin": "register",
+					"addressId": "175390425",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/underenheter/983529674",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "983529674"
+					},
+					"fetchedAt": "2026-12-04T14:23:26Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.helsedirektoratet.no/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.helsedirektoratet.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn]"
+						]
+					},
+					"fetchedAt": "2026-12-04T14:23:26Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "found only through a kommune link",
+				"suggestedCategories": [],
+				"providerType": "frivillig"
+			}
+		},
+		{
+			"unitId": "org:983630642",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "983630642"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.helsedirektoratet.no/"
+				}
+			],
+			"fields": {
+				"phone": {
+					"status": "accepted",
+					"value": "62 49 10 00",
+					"role": "Sentralbord",
+					"origin": "register",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/939885684",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "939885684"
+					},
+					"fetchedAt": "2026-12-04T14:23:26Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"address": {
+					"status": "accepted",
+					"value": "Wilhelms veg 13, 2580 FOLLDAL",
+					"origin": "register",
+					"addressId": "498854932",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/underenheter/983630642",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "983630642"
+					},
+					"fetchedAt": "2026-12-04T14:23:26Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.helsedirektoratet.no/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.helsedirektoratet.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn]"
+						]
+					},
+					"fetchedAt": "2026-12-04T14:23:26Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "found only through a kommune link",
+				"suggestedCategories": [
+					"familie-og-barn"
+				]
+			}
+		},
+		{
+			"unitId": "org:986118535",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "986118535"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.helsedirektoratet.no/"
+				}
+			],
+			"fields": {
+				"website": {
+					"status": "accepted",
+					"value": "https://www.helsedirektoratet.no/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.helsedirektoratet.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn]"
+						]
+					},
+					"fetchedAt": "2026-12-04T14:23:26Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "found only through a kommune link",
+				"suggestedCategories": [],
+				"providerType": "frivillig"
+			}
+		},
 		{
 			"unitId": "url:folldal.kommune.no/tjenester/helse-omsorg-og-sosiale-tjenester/helsetjenester-lege-psykiatri-m-m/legevakt",
 			"sources": [
@@ -30,7 +325,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:42:11Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -67,7 +362,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:42:11Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -107,7 +402,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:42:11Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -164,7 +459,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T20:05:00Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -201,7 +496,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T20:05:00Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -238,7 +533,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T20:05:00Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -277,7 +572,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T20:05:00Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",

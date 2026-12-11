@@ -1,12 +1,12 @@
 {
 	"kommune": "3405",
 	"inputs": {
-		"extraction": "sha256:a7a94ac16dd66637818e02328d8183d4352e95e8f77c3723c494863d2b74e00d",
-		"discover": "sha256:26db7f1226db50147086e15c5d7a8d6ecfe302f9545b8d2bc462c5a627893923",
-		"national": "sha256:8328a4ca56a8a533da225bc68924404f2dc116bd04c23c4e03b1e78b980f042b",
+		"extraction": "sha256:68716cf4fd7b16be9109c53c0c2c3cffd67830168644abab55dd0a0a74207f05",
+		"discover": "sha256:e31ea2649b73a38c745ea9e96073965ab8ab8f5fec55c46d4d188010f4413f64",
+		"national": "sha256:2c385dff0ec7b633a034801ed9bb00ddbba916c4059673936380cf27311ca663",
 		"curated": "sha256:c1503a6012bbca225535d4b6519ae80e95c4b11f69b4134010a8ec6032ef0a2e",
 		"nklm": "2026-01-01",
-		"rules": 31
+		"rules": 38
 	},
 	"units": [
 		{
@@ -34,7 +34,7 @@
 						"recordId": "826639512"
 					},
 					"fetchedAt": "2026-11-18T13:29:55Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -73,7 +73,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:29:55Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -111,7 +111,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:29:55Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -170,7 +170,7 @@
 						"recordId": "875555642"
 					},
 					"fetchedAt": "2026-11-18T13:06:24Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -201,7 +201,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://husflid.no/lag/oppland-husflidslag/lillehammer-husflidslag/",
 					"fetchedAt": "2026-11-18T13:06:24Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -263,7 +263,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:24:08Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -300,7 +300,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:24:08Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -333,7 +333,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.revmatiker.no/ditt-lokallag/oppland/lillehammer-2/",
 					"fetchedAt": "2026-11-18T13:24:08Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -373,7 +373,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:24:08Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -408,6 +408,112 @@
 			}
 		},
 		{
+			"unitId": "org:889439882",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "889439882"
+				},
+				{
+					"kind": "page",
+					"ref": "https://mentalhelse.no/"
+				},
+				{
+					"kind": "page",
+					"ref": "https://mentalhelse.no/innlandet/"
+				}
+			],
+			"fields": {
+				"address": {
+					"status": "review",
+					"value": "Storgata 9",
+					"origin": "register",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/889439882",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "889439882"
+					},
+					"fetchedAt": "2026-11-18T13:06:16Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": false,
+							"onFail": "review",
+							"reason": "Kartverket does not know the address"
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "validity: Kartverket does not know the address"
+				},
+				"website": {
+					"status": "review",
+					"value": "https://mentalhelse.no/",
+					"origin": "unitPage",
+					"sourceUrl": "https://mentalhelse.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] som redder liv"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:06:16Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": false,
+							"onFail": "review",
+							"reason": "1 other source(s) disagree"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "agreement: 1 other source(s) disagree"
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "found only through a kommune link",
+				"suggestedCategories": [],
+				"providerType": "frivillig"
+			}
+		},
+		{
 			"unitId": "org:889584092",
 			"sources": [
 				{
@@ -431,7 +537,7 @@
 						"recordId": "889584092"
 					},
 					"fetchedAt": "2026-11-18T13:29:26Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -473,7 +579,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:29:26Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -532,7 +638,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:23:44Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -571,7 +677,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:23:44Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -632,7 +738,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:29:57Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -691,7 +797,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:25:08Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -728,7 +834,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:25:08Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -787,7 +893,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:06:49Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -846,7 +952,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:21:14Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -883,7 +989,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:21:14Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -942,7 +1048,7 @@
 						"recordId": "912093921"
 					},
 					"fetchedAt": "2026-11-18T13:05:17Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -981,7 +1087,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:05:17Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1016,6 +1122,71 @@
 			}
 		},
 		{
+			"unitId": "org:912364828",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "912364828"
+				},
+				{
+					"kind": "page",
+					"ref": "https://mentalhelse.no/"
+				},
+				{
+					"kind": "page",
+					"ref": "https://mentalhelse.no/innlandet/"
+				}
+			],
+			"fields": {
+				"website": {
+					"status": "review",
+					"value": "https://mentalhelse.no/",
+					"origin": "unitPage",
+					"sourceUrl": "https://mentalhelse.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] som redder liv"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:06:16Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": false,
+							"onFail": "review",
+							"reason": "1 other source(s) disagree"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "agreement: 1 other source(s) disagree"
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "found only through a kommune link",
+				"suggestedCategories": [],
+				"providerType": "frivillig"
+			}
+		},
+		{
 			"unitId": "org:912411192",
 			"sources": [
 				{
@@ -1040,7 +1211,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:18:41Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1098,7 +1269,7 @@
 						"recordId": "912777049"
 					},
 					"fetchedAt": "2026-11-18T13:30:01Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1140,7 +1311,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:30:01Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1191,7 +1362,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://telepensjonistene.no/",
 					"fetchedAt": "2026-11-18T13:26:15Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1231,7 +1402,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:26:15Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1269,7 +1440,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:26:15Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1328,7 +1499,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:29:35Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1387,7 +1558,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:29:45Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1446,7 +1617,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:18:30Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1504,7 +1675,7 @@
 						"recordId": "916556063"
 					},
 					"fetchedAt": "2026-11-18T13:29:55Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1546,7 +1717,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:29:55Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1605,7 +1776,7 @@
 						"recordId": "924895039"
 					},
 					"fetchedAt": "2026-11-18T13:29:30Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1644,7 +1815,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:29:30Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1703,7 +1874,7 @@
 						"recordId": "925518220"
 					},
 					"fetchedAt": "2026-11-18T13:29:36Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1742,7 +1913,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:29:36Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1801,7 +1972,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:24:03Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1830,7 +2001,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.seniornett.no/lokalforening/lillehammer/",
 					"fetchedAt": "2026-11-18T13:24:03Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1870,7 +2041,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:24:03Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1905,6 +2076,151 @@
 			}
 		},
 		{
+			"unitId": "org:929190122",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "929190122"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.spisfo.no/"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.spisfo.no/oss"
+				}
+			],
+			"fields": {
+				"address": {
+					"status": "accepted",
+					"value": "Storgata 9B, 2609 LILLEHAMMER",
+					"origin": "register",
+					"addressId": "6242566309",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/underenheter/929190122",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "929190122"
+					},
+					"fetchedAt": "2026-11-18T13:25:21Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "review",
+					"value": "https://www.spisfo.no/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.spisfo.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn], velkommen til SPISFO"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:25:21Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": false,
+							"onFail": "review",
+							"reason": "1 other source(s) disagree"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "agreement: 1 other source(s) disagree"
+				},
+				"lowThreshold": {
+					"status": "review",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://www.spisfo.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] du fått avslag på henvisning?",
+							"[navn] du fått avslag på henvisning til utredning eller behandling for spiseproblematikk?",
+							"[navn] driver ikke med behandling, men tilbyr forskjellige lavterskeltilbud som råd- og veiledningssamtaler, nasjonal informasjons- og støttetelefon, nasjonal anonym chat, temakvelder og diverse selvhjelpstilbud som blant annet samtale- og pårørendegrupper og det å bidra med frivillig arbeid i våre fylkeslag."
+						]
+					},
+					"fetchedAt": "2026-11-18T13:25:21Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "the referral quotes disagree or the negation is unclear"
+						}
+					],
+					"reason": "safety: the referral quotes disagree or the negation is unclear"
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "found only through a kommune link",
+				"suggestedCategories": []
+			}
+		},
+		{
 			"unitId": "org:936722385",
 			"sources": [
 				{
@@ -1929,7 +2245,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:29:19Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1966,7 +2282,7 @@
 						"recordId": "936722385"
 					},
 					"fetchedAt": "2026-11-18T13:29:19Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2005,7 +2321,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:29:19Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2064,7 +2380,7 @@
 						"recordId": "956204860"
 					},
 					"fetchedAt": "2026-11-18T13:29:58Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2103,7 +2419,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:29:58Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2143,7 +2459,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:29:58Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2203,7 +2519,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:29:51Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2240,7 +2556,7 @@
 						"recordId": "973660853"
 					},
 					"fetchedAt": "2026-11-18T13:29:51Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2271,7 +2587,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.rodekors.no/lillehammer",
 					"fetchedAt": "2026-11-18T13:29:51Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2312,7 +2628,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:29:51Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2350,7 +2666,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:29:51Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2411,7 +2727,7 @@
 						"recordId": "980111369"
 					},
 					"fetchedAt": "2026-11-18T13:23:57Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2450,7 +2766,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:23:57Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2509,7 +2825,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:11:38Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2546,7 +2862,7 @@
 						"recordId": "980727106"
 					},
 					"fetchedAt": "2026-11-18T13:11:38Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2585,7 +2901,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:11:38Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2644,7 +2960,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:18:56Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2703,7 +3019,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:29:49Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2762,7 +3078,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:29:14Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2820,7 +3136,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:18:14Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2857,7 +3173,7 @@
 						"recordId": "982726174"
 					},
 					"fetchedAt": "2026-11-18T13:18:14Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2888,7 +3204,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.naf.no/her-finner-du-naf/lokalavdelinger/lokalavdeling-lillehammer-og-omegn",
 					"fetchedAt": "2026-11-18T13:18:14Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2928,7 +3244,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:18:14Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2987,7 +3303,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:19:36Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3025,7 +3341,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:19:36Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3084,7 +3400,7 @@
 						"recordId": "983138772"
 					},
 					"fetchedAt": "2026-11-18T13:29:30Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3123,7 +3439,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:29:30Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3162,7 +3478,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:29:30Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3223,7 +3539,7 @@
 						"recordId": "984124201"
 					},
 					"fetchedAt": "2026-11-18T13:30:21Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3262,7 +3578,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:30:21Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3321,7 +3637,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:06:49Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3380,7 +3696,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:30:08Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3421,7 +3737,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:30:08Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3450,7 +3766,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.ungaktiv.com/",
 					"fetchedAt": "2026-11-18T13:30:08Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3490,7 +3806,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:30:08Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3550,7 +3866,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:29:27Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3608,7 +3924,7 @@
 						"recordId": "988098531"
 					},
 					"fetchedAt": "2026-11-18T13:30:10Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3650,7 +3966,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:30:10Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3709,7 +4025,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:29:38Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3746,7 +4062,7 @@
 						"recordId": "990675414"
 					},
 					"fetchedAt": "2026-11-18T13:29:38Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3785,7 +4101,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:29:38Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3815,7 +4131,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.lillehammerswingklubb.no/",
 					"fetchedAt": "2026-11-18T13:29:38Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3878,7 +4194,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:28:54Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3916,7 +4232,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:28:54Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3953,7 +4269,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:28:54Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3990,7 +4306,7 @@
 						"recordId": "0501"
 					},
 					"fetchedAt": "2026-11-18T13:28:54Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4029,7 +4345,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:28:54Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4066,7 +4382,7 @@
 						"recordId": "0501"
 					},
 					"fetchedAt": "2026-11-18T13:28:54Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4105,7 +4421,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:28:54Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4164,7 +4480,7 @@
 						"recordId": "994786903"
 					},
 					"fetchedAt": "2026-11-18T13:30:19Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4203,7 +4519,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:30:19Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4242,7 +4558,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:30:19Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4301,7 +4617,7 @@
 						"recordId": "995520974"
 					},
 					"fetchedAt": "2026-11-18T13:29:28Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4340,7 +4656,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:29:28Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4375,6 +4691,228 @@
 			}
 		},
 		{
+			"unitId": "org:996434729",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "996434729"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.sykehuset-innlandet.no/"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.sykehuset-innlandet.no/behandlinger/fact-fleksibel-aktiv-oppsokende-behandling/"
+				}
+			],
+			"fields": {
+				"phone": {
+					"status": "review",
+					"value": "915 05 515",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.sykehuset-innlandet.no/behandlinger/fact-fleksibel-aktiv-oppsokende-behandling/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"915 05 515"
+						]
+					},
+					"fetchedAt": "2026-12-04T14:22:18Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "a mobile on the unit page needs its role label"
+						}
+					],
+					"reason": "safety: a mobile on the unit page needs its role label; a number next to a possible name, with no role word"
+				},
+				"address": {
+					"status": "review",
+					"value": "Siggeruds gate 6",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.sykehuset-innlandet.no/behandlinger/fact-fleksibel-aktiv-oppsokende-behandling/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Siggeruds gate 6",
+							"2819 Gjøvik"
+						]
+					},
+					"fetchedAt": "2026-12-04T14:22:18Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": false,
+							"onFail": "review",
+							"reason": "Kartverket does not know the address"
+						},
+						{
+							"gate": "agreement",
+							"pass": false,
+							"onFail": "review",
+							"reason": "1 other source(s) disagree"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "validity: Kartverket does not know the address; agreement: 1 other source(s) disagree"
+				},
+				"website": {
+					"status": "review",
+					"value": "https://www.sykehuset-innlandet.no/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.sykehuset-innlandet.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] til Sykehuset Innlandet"
+						]
+					},
+					"fetchedAt": "2026-12-04T14:22:12Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": false,
+							"onFail": "review",
+							"reason": "1 other source(s) disagree"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "agreement: 1 other source(s) disagree"
+				},
+				"lowThreshold": {
+					"status": "review",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://www.sykehuset-innlandet.no/behandlinger/fact-fleksibel-aktiv-oppsokende-behandling/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] og vurdering",
+							"[navn] å få behandling i spesialisthelsetjenesten trenger [navn] [navn].",
+							"[navn] er den som oftest henviser.",
+							"I noen tilfeller kan annet helsepersonell henvise deg, [navn] eksempel til bildeundersøkelser ([navn], [navn] eller røntgen).",
+							"[navn] vi har mottatt [navn], vil [navn] få svar på om [navn] har rett til utredning og behandling i spesialisthelsetjenesten.",
+							"[navn] kan ha ulike rutiner [navn] [navn] og vurdering av disse, men generelt gjelder:",
+							"[navn] å få behandling i [navn] kreves [navn] fra psykolog eller lege, som oftest [navn].",
+							"[navn] (helse- og omsorgstjenesten og sosialtjenesten) kan også henvise til [navn] hvis [navn] gjelder [navn] spesialisert [navn] ([navn]).",
+							"[navn] [navn] gjelder har rett til å medvirke i [navn].",
+							"I pakkeforløpene finnes [navn] råd og informasjon om hva en [navn] bør inneholde, både til psykisk helsevern og [navn]:",
+							"[navn] lidelser (voksne) – [navn] og start (helsedirektoratet.no) https://www.helsedirektoratet.no/nasjonale-forlop/[navn]-lidelser-voksne/[navn]-og-start-[navn]-lidelser-pakkeforlop-voksne#kartlegging-og-[navn]",
+							"[navn] ([navn]) – [navn] og start (helsedirektoratet.no) https://www.helsedirektoratet.no/nasjonale-forlop/[navn]-[navn]/[navn]-og-start-[navn]-[navn]-pakkeforlop#kartlegging-og-[navn]",
+							"[navn] vurderes blant annet ut fra [navn] prioriteringsveiledere:",
+							"[navn] og behandlere i spesialisthelsetjenesten kan henvise til inntak [navn], merket [navn].",
+							"[navn] vurderes i felles inntaksteam som består av representanter fra tildelingskontoret i den [navn] [navn] er bosatt i, inntakskoordinator på [navn], psykologspesialist på [navn] og teamkoordinator i [navn]/Toten/Land.",
+							"[navn] blir vurdert i inntaksmøte.",
+							"[navn] er i utgangspunktet ikke anledning til å henvise pasienter direkte til [navn] uten at dette først har blitt avklart med [navn].",
+							"[navn] inntak blir gjort i etterkant av avklaringsmøte ved henvising fra [navn]/psykolog i opptakskommunene eller overføringsnotat fra behandler i spesialisthelsetjenesten.",
+							"[navn] er et samtykkebasert tilbud, og dialog med pasienten er en forutsetning i forkant av [navn] til [navn].",
+							"[navn] er i utgangspunktet ikke anledning til å henvise pasienter direkte til [navn].",
+							"[navn] inntak blir gjort i etterkant av [navn] fra [navn]/kommunepsykolog, eller overføringsnotat fra behandler i spesialisthelsetjenesten.",
+							"[navn] sendes til inntaksteam [navn], og merkes med [navn].",
+							"[navn] rettighetsvurderes hver uke i [navn] sitt tverrfaglige behandlingsteam, og ved inntak blir pasienten kontaktet av [navn] [navn] oppstart.",
+							"[navn] er i utgangspunktet ikke anledning til å henvise pasienter direkte til [navn].",
+							"[navn] samhandlingspartene i prosjektet, [navn]- og psykisk helsetjeneste i kommunene, psykosepoliklinikk og [navn] i [navn], kan henvise til tjenesten.",
+							"[navn] som henvises må i utgangspunktet motta tjeneste fra, og ha vært forsøkt gitt adekvat tilbud over tid, i kommunal tjeneste eller i spesialisthelsetjenesten.",
+							"[navn] inntak blir gjort i etterkant av avklaringsmøte med [navn] fra [navn]/psykolog i opptakskommune eller overføringsnotat fra behandler i [navn].",
+							"[navn], behandlere i spesialisthelsetjenesten og kommunepsykolog kan henvise til [navn].",
+							"[navn] vurderes i felles inntaksmøte som består av representanter fra [navn], [navn] og [navn] [navn] er bosatt i.",
+							"[navn] får dekket deler av utgiftene dine [navn] [navn] får behandling hos lege, på poliklinikk eller ved andre behandlingsinstitusjoner, men [navn] må betale en egenandel.",
+							"[navn] [navn] har betalt egenandeler over et fastsatt beløp i løpet av ett år, får [navn] frikort [navn] helsetjenester.",
+							"[navn] betyr at [navn] slipper å betale egenandel resten av året.",
+							"[navn] mye [navn] må betale i egenandel, varierer etter hvilken type helsehjelp [navn] får.",
+							"I noen tilfeller er [navn] fritatt fra å betale egenandel [navn] poliklinisk behandling.",
+							"[navn] mer om egenandel og frikort https://www.sykehuset-innlandet.no/rettigheter/egenandel-og-frikort/",
+							"[navn] kan parkere gratis på egne reserverte plasser i forbindelse med blodgiving."
+						]
+					},
+					"fetchedAt": "2026-12-04T14:22:18Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "free and paid quotes together need my eye"
+						}
+					],
+					"reason": "safety: free and paid quotes together need my eye"
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "found only through a kommune link",
+				"suggestedCategories": [],
+				"providerType": "frivillig"
+			}
+		},
+		{
 			"unitId": "org:998580072",
 			"sources": [
 				{
@@ -4403,7 +4941,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:33:25Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4442,7 +4980,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:33:25Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4473,7 +5011,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://lillehammer.kommune.no/helse-og-velferd/helsetilbud/legetjenester/legevakt/",
 					"fetchedAt": "2026-11-18T13:33:25Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4513,7 +5051,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:33:25Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4551,7 +5089,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:33:25Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4612,7 +5150,7 @@
 						"recordId": "998668328"
 					},
 					"fetchedAt": "2026-11-18T13:29:15Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4651,7 +5189,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:29:15Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4706,7 +5244,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:29:35Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4743,7 +5281,7 @@
 						"recordId": "945578564"
 					},
 					"fetchedAt": "2026-11-18T13:29:35Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4782,7 +5320,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:29:35Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4847,7 +5385,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:29:14Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4885,7 +5423,7 @@
 						"recordId": "945578564"
 					},
 					"fetchedAt": "2026-11-18T13:29:14Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4924,7 +5462,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:29:14Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4981,7 +5519,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:31:56Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5018,7 +5556,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:31:56Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5058,7 +5596,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:31:56Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5113,7 +5651,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:32:32Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5150,7 +5688,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:32:32Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5189,7 +5727,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:32:32Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5219,7 +5757,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://lillehammer.kommune.no/helse-og-velferd/helsetilbud/helsestasjonen/helsestasjon-0-5-ar/",
 					"fetchedAt": "2026-11-18T13:32:32Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5258,7 +5796,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:32:32Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5317,7 +5855,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:32:37Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5354,7 +5892,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:32:37Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5393,7 +5931,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:32:37Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5432,7 +5970,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:32:37Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5475,7 +6013,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:32:37Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5534,7 +6072,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:35:24Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5571,7 +6109,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:35:24Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5603,7 +6141,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://lillehammer.kommune.no/helse-og-velferd/psykisk-helse-og-rus/arbeid-og-aktivitetstilbud/lavterskeltilbud-storgata-9b/",
 					"fetchedAt": "2026-11-18T13:35:24Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5643,7 +6181,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:35:24Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5673,7 +6211,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://lillehammer.kommune.no/helse-og-velferd/psykisk-helse-og-rus/arbeid-og-aktivitetstilbud/lavterskeltilbud-storgata-9b/",
 					"fetchedAt": "2026-11-18T13:35:24Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5719,7 +6257,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:35:24Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5776,7 +6314,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:38:05Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5813,7 +6351,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:38:05Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5853,7 +6391,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:38:05Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5892,7 +6430,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:38:05Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5949,7 +6487,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:38:36Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5986,7 +6524,7 @@
 						"recordId": "945578564"
 					},
 					"fetchedAt": "2026-11-18T13:38:36Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -6025,7 +6563,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:38:36Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -6063,7 +6601,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:38:36Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -6101,7 +6639,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:38:36Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -6158,7 +6696,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:39:17Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -6195,7 +6733,7 @@
 						"recordId": "945578564"
 					},
 					"fetchedAt": "2026-11-18T13:39:17Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -6234,7 +6772,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:39:17Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -6264,7 +6802,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://lillehammer.kommune.no/kultur-idrett-og-fritid/barn-og-ungdom/lilleboxn/",
 					"fetchedAt": "2026-11-18T13:39:17Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -6306,7 +6844,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:39:17Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -6363,7 +6901,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:38:47Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -6400,7 +6938,7 @@
 						"recordId": "945578564"
 					},
 					"fetchedAt": "2026-11-18T13:38:47Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -6439,7 +6977,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:38:47Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -6469,7 +7007,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://lillehammer.kommune.no/kultur-idrett-og-fritid/idrett-og-friluftsliv/utlan-og-fritidsutstyr-bua/",
 					"fetchedAt": "2026-11-18T13:38:47Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -6511,7 +7049,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:38:47Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",

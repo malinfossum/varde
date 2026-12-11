@@ -1,14 +1,187 @@
 {
 	"kommune": "3420",
 	"inputs": {
-		"extraction": "sha256:122e4edc1cd85be55b1050869929215bb17923842576476d1a42ae5832ee8d59",
-		"discover": "sha256:9f07d772aa457559eb788a3db557fbc6813586fcdfede096ae3210ab9c0affda",
-		"national": "sha256:8328a4ca56a8a533da225bc68924404f2dc116bd04c23c4e03b1e78b980f042b",
+		"extraction": "sha256:d447e1233a688edcf311a816dfcfedaf9486eb683c513e55cd3d50ff55da5394",
+		"discover": "sha256:4d8e7573ba6e28f6a683c54b2879594042c3eb34a5c646fb2d4f33dd37b5b41b",
+		"national": "sha256:2c385dff0ec7b633a034801ed9bb00ddbba916c4059673936380cf27311ca663",
 		"curated": "sha256:3de87bc1d6e516f02ed8d3794500da1ada7ac33a082f78ee98cf23cc4de0cda9",
 		"nklm": "2026-01-01",
-		"rules": 31
+		"rules": 38
 	},
 	"units": [
+		{
+			"unitId": "org:892455872",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "892455872"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.lions.no/"
+				}
+			],
+			"fields": {
+				"address": {
+					"status": "accepted",
+					"value": "Helge Væringsaasens veg 7, 2408 ELVERUM",
+					"origin": "register",
+					"addressId": "225678687",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/892455872",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "892455872"
+					},
+					"fetchedAt": "2026-11-18T13:06:25Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"email": {
+					"status": "accepted",
+					"value": "post@lions.no",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.lions.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"post@lions.no"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:06:25Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.lions.no/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.lions.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] klubb https://www.lions.no/bunnlenker/[navn]-klubb/"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:06:25Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"lowThreshold": {
+					"status": "accepted",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://www.lions.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] 100,00 kr"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:06:25Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true,
+							"reason": "the service itself costs money"
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "found only through a kommune link",
+				"suggestedCategories": [],
+				"providerType": "frivillig"
+			}
+		},
 		{
 			"unitId": "org:912429261",
 			"sources": [
@@ -34,7 +207,7 @@
 						"recordId": "912429261"
 					},
 					"fetchedAt": "2026-11-18T13:16:47Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -65,7 +238,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://lfn.no/",
 					"fetchedAt": "2026-11-18T13:16:47Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -106,7 +279,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:16:47Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -141,6 +314,71 @@
 			}
 		},
 		{
+			"unitId": "org:912623076",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "912623076"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.strandbygda.no/"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.strandbygda.no/next/p/11371/nyheter"
+				}
+			],
+			"fields": {
+				"website": {
+					"status": "review",
+					"value": "https://www.strandbygda.no/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.strandbygda.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"https://www.strandbygda.no/next/blog/click?id=354454&url=%2fnext%2fblog%2fpost%2f289697%2frenn-sjusjoeen-12.-og-13.-des"
+						]
+					},
+					"fetchedAt": "2026-12-04T14:23:08Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": false,
+							"onFail": "review",
+							"reason": "1 other source(s) disagree"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "agreement: 1 other source(s) disagree"
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "found only through a kommune link",
+				"suggestedCategories": [],
+				"providerType": "frivillig"
+			}
+		},
+		{
 			"unitId": "org:914629985",
 			"sources": [
 				{
@@ -165,7 +403,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:06:43Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -203,7 +441,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:06:43Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -262,7 +500,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:35:29Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -297,6 +535,162 @@
 			}
 		},
 		{
+			"unitId": "org:915888917",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "915888917"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.aldringoghelse.no/"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.aldringoghelse.no/demens/"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.lpp.no/"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.lpp.no/lokallag/"
+				},
+				{
+					"kind": "page",
+					"ref": "https://sexogsamfunn.no/"
+				}
+			],
+			"fields": {
+				"address": {
+					"status": "accepted",
+					"value": "Hamarvegen 112, 2406 ELVERUM",
+					"origin": "register",
+					"addressId": "267204139",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/915888917",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "915888917"
+					},
+					"fetchedAt": "2026-12-04T14:22:56Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "review",
+					"value": "https://www.aldringoghelse.no/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.aldringoghelse.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] en bedre aldring"
+						]
+					},
+					"fetchedAt": "2026-12-04T14:22:56Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": false,
+							"onFail": "review",
+							"reason": "4 other source(s) disagree"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "agreement: 4 other source(s) disagree"
+				},
+				"lowThreshold": {
+					"status": "review",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://sexogsamfunn.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Åpningstider i dagKlinikk: [navn] in 15.00-19.00Telefontid: 9.00-11.00 og 12.30-14.30Chat: 12.00-16.00Se alle våre åpningstider https://sexogsamfunn.no/kalender/"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:24:07Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "the referral quotes disagree or the negation is unclear"
+						}
+					],
+					"reason": "safety: the referral quotes disagree or the negation is unclear"
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "found only through a kommune link",
+				"suggestedCategories": [],
+				"providerType": "frivillig"
+			}
+		},
+		{
 			"unitId": "org:917056986",
 			"sources": [
 				{
@@ -321,7 +715,7 @@
 						"recordId": "917056986"
 					},
 					"fetchedAt": "2026-11-18T13:23:06Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -360,7 +754,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:23:06Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -419,7 +813,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:36:00Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -456,7 +850,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:36:00Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -515,7 +909,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:18:05Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -552,7 +946,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:18:05Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -595,6 +989,14 @@
 				},
 				{
 					"kind": "page",
+					"ref": "https://unginnlandet.no/"
+				},
+				{
+					"kind": "page",
+					"ref": "https://unginnlandet.no/ungdomsordninger/unginn"
+				},
+				{
+					"kind": "page",
 					"ref": "https://www.aktivogung.no/"
 				}
 			],
@@ -610,8 +1012,8 @@
 						"register": "brreg",
 						"recordId": "930698385"
 					},
-					"fetchedAt": "2026-11-18T13:34:21Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"fetchedAt": "2026-12-04T14:22:49Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -639,18 +1041,18 @@
 					]
 				},
 				"website": {
-					"status": "accepted",
-					"value": "https://www.aktivogung.no/",
+					"status": "review",
+					"value": "https://unginnlandet.no/",
 					"origin": "unitPage",
-					"sourceUrl": "https://www.aktivogung.no/",
+					"sourceUrl": "https://unginnlandet.no/",
 					"evidence": {
 						"kind": "quote",
 						"quotes": [
-							"[navn]"
+							"[navn] i [navn]"
 						]
 					},
-					"fetchedAt": "2026-11-18T13:34:21Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"fetchedAt": "2026-12-04T14:22:49Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -667,6 +1069,109 @@
 						},
 						{
 							"gate": "agreement",
+							"pass": false,
+							"onFail": "review",
+							"reason": "2 other source(s) disagree"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "agreement: 2 other source(s) disagree"
+				},
+				"lowThreshold": {
+					"status": "accepted",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://unginnlandet.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] med 100 kroner i rabatt på inngang i mange svømmehaller og badeland i [navn] gjelder fortsatt."
+						]
+					},
+					"fetchedAt": "2026-12-04T14:22:49Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true,
+							"reason": "the service itself costs money"
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "the unit has two or more pages",
+				"suggestedCategories": []
+			}
+		},
+		{
+			"unitId": "org:935480485",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "935480485"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.strandbygda.no/"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.strandbygda.no/next/p/11371/nyheter"
+				}
+			],
+			"fields": {
+				"address": {
+					"status": "accepted",
+					"value": "Strandbygdvegen 866, 2411 ELVERUM",
+					"origin": "register",
+					"addressId": "383920927",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/935480485",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "935480485"
+					},
+					"fetchedAt": "2026-12-04T14:23:08Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
 							"pass": true,
 							"reason": "single source"
 						},
@@ -675,12 +1180,53 @@
 							"pass": true
 						}
 					]
+				},
+				"website": {
+					"status": "review",
+					"value": "https://www.strandbygda.no/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.strandbygda.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"https://www.strandbygda.no/next/blog/click?id=354454&url=%2fnext%2fblog%2fpost%2f289697%2frenn-sjusjoeen-12.-og-13.-des"
+						]
+					},
+					"fetchedAt": "2026-12-04T14:23:08Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": false,
+							"onFail": "review",
+							"reason": "1 other source(s) disagree"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "agreement: 1 other source(s) disagree"
 				}
 			},
 			"inclusion": {
 				"status": "review",
-				"reason": "no known category",
-				"suggestedCategories": []
+				"reason": "found only through a kommune link",
+				"suggestedCategories": [],
+				"providerType": "frivillig"
 			}
 		},
 		{
@@ -708,7 +1254,7 @@
 						"recordId": "936316042"
 					},
 					"fetchedAt": "2026-11-18T13:34:34Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -747,7 +1293,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:34:34Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -789,7 +1335,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:34:34Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -825,6 +1371,104 @@
 			}
 		},
 		{
+			"unitId": "org:937032870",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "937032870"
+				},
+				{
+					"kind": "page",
+					"ref": "https://skogmus.no/"
+				}
+			],
+			"fields": {
+				"address": {
+					"status": "accepted",
+					"value": "Solørvegen 151, 2407 ELVERUM",
+					"origin": "register",
+					"addressId": "225681656",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/937032870",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "937032870"
+					},
+					"fetchedAt": "2026-12-04T14:22:52Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://skogmus.no/",
+					"origin": "unitPage",
+					"sourceUrl": "https://skogmus.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] til [navn] skogmuseum"
+						]
+					},
+					"fetchedAt": "2026-12-04T14:22:52Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "found only through a kommune link",
+				"suggestedCategories": [],
+				"providerType": "frivillig"
+			}
+		},
+		{
 			"unitId": "org:972572772",
 			"sources": [
 				{
@@ -849,7 +1493,7 @@
 						"recordId": "972572772"
 					},
 					"fetchedAt": "2026-11-18T13:34:48Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -888,7 +1532,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:34:48Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -923,6 +1567,218 @@
 			}
 		},
 		{
+			"unitId": "org:979580029",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "979580029"
+				},
+				{
+					"kind": "page",
+					"ref": "https://innlandetfylke.no/tjenester/veg-og-trafikk/tt-kort"
+				}
+			],
+			"fields": {
+				"phone": {
+					"status": "review",
+					"value": "51 90 90 01",
+					"origin": "unitContact",
+					"sourceUrl": "https://innlandetfylke.no/tjenester/veg-og-trafikk/tt-kort",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"51 90 90 01"
+						]
+					},
+					"fetchedAt": "2026-12-04T14:21:24Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": false,
+							"onFail": "review",
+							"reason": "1 other source(s) disagree"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "agreement: 1 other source(s) disagree; a number next to a possible name, with no role word"
+				},
+				"address": {
+					"status": "accepted",
+					"value": "Dagfinn Grønosets veg 38, 2414 ELVERUM",
+					"origin": "register",
+					"addressId": "225677110",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/979580029",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "979580029"
+					},
+					"fetchedAt": "2026-12-04T14:21:24Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"email": {
+					"status": "dropped",
+					"sourceUrl": "https://innlandetfylke.no/tjenester/veg-og-trafikk/tt-kort",
+					"fetchedAt": "2026-12-04T14:21:24Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "drop",
+							"reason": "the email may be a person's own"
+						}
+					],
+					"reason": "safety: the email may be a person's own"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://innlandetfylke.no/tjenester/veg-og-trafikk/tt-kort",
+					"origin": "unitPage",
+					"sourceUrl": "https://innlandetfylke.no/tjenester/veg-og-trafikk/tt-kort",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"TT-kort"
+						]
+					},
+					"fetchedAt": "2026-12-04T14:21:24Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"lowThreshold": {
+					"status": "accepted",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://innlandetfylke.no/tjenester/veg-og-trafikk/tt-kort",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] for et helt kalenderår er 4000 kroner.",
+							"4000 kroner",
+							"1000 kroner",
+							"2000 kroner",
+							"3000 kroner",
+							"5000 kroner"
+						]
+					},
+					"fetchedAt": "2026-12-04T14:21:24Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true,
+							"reason": "the service itself costs money"
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "found only through a kommune link",
+				"suggestedCategories": [],
+				"providerType": "frivillig"
+			}
+		},
+		{
 			"unitId": "org:984040490",
 			"sources": [
 				{
@@ -947,7 +1803,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:06:49Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1006,7 +1862,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:06:49Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1065,7 +1921,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:34:27Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1095,6 +1951,365 @@
 			"inclusion": {
 				"status": "review",
 				"reason": "no known category",
+				"suggestedCategories": [],
+				"providerType": "frivillig"
+			}
+		},
+		{
+			"unitId": "org:991243623",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "991243623"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.rodekors.no/"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.rodekors.no/lokalforeninger/hedmark/elverum/"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.rodekors.no/lokalforeninger/hedmark/om/ffa-i-hedmark/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Elverum Røde Kors",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.rodekors.no/lokalforeninger/hedmark/elverum/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Elverum Røde Kors"
+						]
+					},
+					"fetchedAt": "2026-12-04T14:18:42Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"address": {
+					"status": "accepted",
+					"value": "Ankers veg 7, 2409 ELVERUM",
+					"origin": "register",
+					"addressId": "225687074",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/991243623",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "991243623"
+					},
+					"fetchedAt": "2026-11-18T13:30:01Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"email": {
+					"status": "dropped",
+					"sourceUrl": "https://www.rodekors.no/lokalforeninger/hedmark/elverum/",
+					"fetchedAt": "2026-12-04T14:18:42Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": false,
+							"onFail": "review",
+							"reason": "2 other source(s) disagree"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "drop",
+							"reason": "the email may be a person's own"
+						}
+					],
+					"reason": "safety: the email may be a person's own"
+				},
+				"website": {
+					"status": "review",
+					"value": "https://www.rodekors.no/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.rodekors.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Røde Kors startsiden"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:30:01Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": false,
+							"onFail": "review",
+							"reason": "2 other source(s) disagree"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "agreement: 2 other source(s) disagree"
+				},
+				"lowThreshold": {
+					"status": "review",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://www.rodekors.no/lokalforeninger/hedmark/om/ffa-i-hedmark/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] for alle er et gratis ferietilbud for familier som lever med sårbar økonomi."
+						]
+					},
+					"fetchedAt": "2026-12-04T14:18:47Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "no quote on referral"
+						}
+					],
+					"reason": "safety: no quote on referral"
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "found only through a kommune link",
+				"suggestedCategories": [],
+				"providerType": "frivillig"
+			}
+		},
+		{
+			"unitId": "org:993061719",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "993061719"
+				},
+				{
+					"kind": "page",
+					"ref": "https://glomdalsmuseet.no/"
+				},
+				{
+					"kind": "page",
+					"ref": "https://glomdalsmuseet.no/om"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Om Glomdalsmuseet",
+					"origin": "unitPage",
+					"sourceUrl": "https://glomdalsmuseet.no/om",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Om Glomdalsmuseet"
+						]
+					},
+					"fetchedAt": "2026-12-04T14:22:56Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"address": {
+					"status": "accepted",
+					"value": "Magnus Hamlanders veg 23, 2406 ELVERUM",
+					"origin": "register",
+					"addressId": "225680328",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/993061719",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "993061719"
+					},
+					"fetchedAt": "2026-12-04T14:22:51Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "review",
+					"value": "https://glomdalsmuseet.no/",
+					"origin": "unitPage",
+					"sourceUrl": "https://glomdalsmuseet.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] til Glomdalsmuseet"
+						]
+					},
+					"fetchedAt": "2026-12-04T14:22:51Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": false,
+							"onFail": "review",
+							"reason": "1 other source(s) disagree"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "agreement: 1 other source(s) disagree"
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "found only through a kommune link",
 				"suggestedCategories": [],
 				"providerType": "frivillig"
 			}
@@ -1132,7 +2347,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:21:49Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1170,7 +2385,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:21:49Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1207,7 +2422,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:21:49Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1244,7 +2459,7 @@
 						"recordId": "0427"
 					},
 					"fetchedAt": "2026-11-18T13:21:49Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1283,7 +2498,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:21:49Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1320,7 +2535,7 @@
 						"recordId": "0427"
 					},
 					"fetchedAt": "2026-11-18T13:21:49Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1360,7 +2575,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:21:49Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1419,7 +2634,7 @@
 						"recordId": "993782548"
 					},
 					"fetchedAt": "2026-11-18T13:34:45Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1450,7 +2665,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.eurasierklubben.no/",
 					"fetchedAt": "2026-11-18T13:34:45Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1490,7 +2705,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:34:45Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1533,7 +2748,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:34:45Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1570,6 +2785,71 @@
 			}
 		},
 		{
+			"unitId": "org:995470101",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "995470101"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.strandbygda.no/"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.strandbygda.no/next/p/11371/nyheter"
+				}
+			],
+			"fields": {
+				"website": {
+					"status": "review",
+					"value": "https://www.strandbygda.no/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.strandbygda.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"https://www.strandbygda.no/next/blog/click?id=354454&url=%2fnext%2fblog%2fpost%2f289697%2frenn-sjusjoeen-12.-og-13.-des"
+						]
+					},
+					"fetchedAt": "2026-12-04T14:23:08Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": false,
+							"onFail": "review",
+							"reason": "1 other source(s) disagree"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "agreement: 1 other source(s) disagree"
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "found only through a kommune link",
+				"suggestedCategories": [],
+				"providerType": "frivillig"
+			}
+		},
+		{
 			"unitId": "org:995828308",
 			"sources": [
 				{
@@ -1594,7 +2874,7 @@
 						"recordId": "995828308"
 					},
 					"fetchedAt": "2026-11-18T13:34:26Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1633,7 +2913,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:34:26Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1670,7 +2950,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:34:26Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1729,7 +3009,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:34:35Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1766,7 +3046,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:34:35Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1809,6 +3089,26 @@
 				},
 				{
 					"kind": "page",
+					"ref": "https://kreftforeningen.no/"
+				},
+				{
+					"kind": "page",
+					"ref": "https://kreftforeningen.no/rad-og-rettigheter/barn-og-ungdom/barn-og-ungdom-som-parorende/"
+				},
+				{
+					"kind": "page",
+					"ref": "https://kreftforeningen.no/rad-og-rettigheter/til-parorende-og-etterlatte/"
+				},
+				{
+					"kind": "page",
+					"ref": "https://kreftforeningen.no/tilbud/kreftforeningens-radgivningstjeneste/"
+				},
+				{
+					"kind": "page",
+					"ref": "https://kreftforeningen.no/tilbud/treffpunkt-moteplass-for-barn-og-unge/"
+				},
+				{
+					"kind": "page",
 					"ref": "https://www.brystkreftforeningen.no/innlandet/elverum/"
 				}
 			],
@@ -1825,7 +3125,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:10:32Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1854,7 +3154,265 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.brystkreftforeningen.no/innlandet/elverum/",
 					"fetchedAt": "2026-11-18T13:10:32Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": false,
+							"onFail": "review",
+							"reason": "6 other source(s) disagree"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "drop",
+							"reason": "the email may be a person's own"
+						}
+					],
+					"reason": "safety: the email may be a person's own"
+				},
+				"website": {
+					"status": "review",
+					"value": "https://kreftforeningen.no/",
+					"origin": "unitPage",
+					"sourceUrl": "https://kreftforeningen.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Kreftforeningen"
+						]
+					},
+					"fetchedAt": "2026-12-04T14:21:43Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": false,
+							"onFail": "review",
+							"reason": "5 other source(s) disagree"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "agreement: 5 other source(s) disagree"
+				},
+				"openingHours": {
+					"status": "accepted",
+					"value": "Mandag: kl. 09:00–12:00, Tirsdag: kl. 09:00–15:00, Onsdag: kl. 09:00–15:00, Torsdag: kl. 09:00–17:00 (utvidet åpningstid), Fredag: kl. 09:00–15:00",
+					"origin": "unitPage",
+					"sourceUrl": "https://kreftforeningen.no/tilbud/kreftforeningens-radgivningstjeneste/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Mandag: 09.00-12.00",
+							"Tirsdag: 09.00-15.00",
+							"Onsdag: 09.00-15.00",
+							"Torsdag: 09.00-17.00 (utvidet åpningstid)",
+							"Fredag: 09.00-15.00"
+						]
+					},
+					"fetchedAt": "2026-12-04T14:23:45Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"lowThreshold": {
+					"status": "review",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://kreftforeningen.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] tilbudene er gratis.",
+							"[navn] hjelper deg med [navn] spørsmål om kreft, helt gratis.",
+							"[navn] rettshjelp [navn] rettshjelp er et gratis tilbud til deg som er kreftpasient eller pårørende som har juridiske spørsmål.",
+							"[navn] er en gratis møteplass på de største sykehusene i landet for [navn] som er rammet av kreft."
+						]
+					},
+					"fetchedAt": "2026-12-04T14:21:43Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "no quote on referral"
+						}
+					],
+					"reason": "safety: no quote on referral"
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "the unit has two or more pages",
+				"suggestedCategories": [],
+				"providerType": "frivillig"
+			}
+		},
+		{
+			"unitId": "org:997850564",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "997850564"
+				},
+				{
+					"kind": "page",
+					"ref": "https://naturvernforbundet.no/"
+				},
+				{
+					"kind": "page",
+					"ref": "https://naturvernforbundet.no/innlandet/lokallag/sor-osterdal/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Sør-Østerdal",
+					"origin": "unitPage",
+					"sourceUrl": "https://naturvernforbundet.no/innlandet/lokallag/sor-osterdal/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Sør-Østerdal"
+						]
+					},
+					"fetchedAt": "2026-12-04T14:18:46Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"address": {
+					"status": "accepted",
+					"value": "Solvegen 29, 2414 ELVERUM",
+					"origin": "register",
+					"addressId": "225681655",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/997850564",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "997850564"
+					},
+					"fetchedAt": "2026-11-18T13:07:24Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"email": {
+					"status": "dropped",
+					"sourceUrl": "https://naturvernforbundet.no/innlandet/lokallag/sor-osterdal/",
+					"fetchedAt": "2026-12-04T14:18:46Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1883,18 +3441,18 @@
 					"reason": "safety: the email may be a person's own"
 				},
 				"website": {
-					"status": "accepted",
-					"value": "https://www.brystkreftforeningen.no/innlandet/elverum/",
+					"status": "review",
+					"value": "https://naturvernforbundet.no/",
 					"origin": "unitPage",
-					"sourceUrl": "https://www.brystkreftforeningen.no/innlandet/elverum/",
+					"sourceUrl": "https://naturvernforbundet.no/",
 					"evidence": {
 						"kind": "quote",
 						"quotes": [
-							"Brystkreftforeningen Elverum"
+							"[navn] for naturen"
 						]
 					},
-					"fetchedAt": "2026-11-18T13:10:32Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"fetchedAt": "2026-11-18T13:07:24Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1911,19 +3469,59 @@
 						},
 						{
 							"gate": "agreement",
+							"pass": false,
+							"onFail": "review",
+							"reason": "1 other source(s) disagree"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "agreement: 1 other source(s) disagree"
+				},
+				"lowThreshold": {
+					"status": "accepted",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://naturvernforbundet.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] har også gjort vedtak om kampen mot etablering av nye datasentere."
+						]
+					},
+					"fetchedAt": "2026-11-18T13:07:24Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
 							"pass": true,
 							"reason": "single source"
 						},
 						{
 							"gate": "safety",
-							"pass": true
+							"pass": true,
+							"reason": "needs a vedtak or a referral"
 						}
 					]
 				}
 			},
 			"inclusion": {
 				"status": "review",
-				"reason": "no known category",
+				"reason": "found only through a kommune link",
 				"suggestedCategories": [],
 				"providerType": "frivillig"
 			}
@@ -1949,7 +3547,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:35:34Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1986,7 +3584,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:35:34Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2025,7 +3623,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:35:34Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2065,7 +3663,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:35:34Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2104,7 +3702,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:35:34Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2164,7 +3762,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:39:20Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2202,7 +3800,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:39:20Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2234,7 +3832,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.elverum.kommune.no/vare-tjenester/barn-og-familie/ungdommens-hus/",
 					"fetchedAt": "2026-11-18T13:39:20Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2274,7 +3872,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:39:20Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2304,7 +3902,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.elverum.kommune.no/vare-tjenester/barn-og-familie/ungdommens-hus/",
 					"fetchedAt": "2026-11-18T13:39:20Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2342,7 +3940,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:39:20Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2411,7 +4009,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:34:52Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2449,7 +4047,7 @@
 						"recordId": "952857991"
 					},
 					"fetchedAt": "2026-11-18T13:34:52Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2488,7 +4086,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:34:52Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2545,7 +4143,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:39:46Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2582,7 +4180,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:39:46Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2615,7 +4213,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.elverum.kommune.no/vare-tjenester/barnehage-og-skole/barnevern/kontakt-barnevernet/",
 					"fetchedAt": "2026-11-18T13:39:46Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2655,7 +4253,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:39:46Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2712,7 +4310,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:39:52Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2749,7 +4347,7 @@
 						"recordId": "952857991"
 					},
 					"fetchedAt": "2026-11-18T13:39:52Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2788,7 +4386,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:39:52Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2845,7 +4443,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:40:50Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2882,7 +4480,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:40:50Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2921,7 +4519,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:40:50Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2961,7 +4559,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:40:50Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3000,7 +4598,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:40:50Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3060,7 +4658,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:44:02Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3098,7 +4696,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:44:02Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3128,7 +4726,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.elverum.kommune.no/vare-tjenester/helse-omsorg-og-sosiale-tjenester/eldreomsorg/dagsenter-for-mennesker-med-demens/",
 					"fetchedAt": "2026-11-18T13:44:02Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3169,7 +4767,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:44:02Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3210,7 +4808,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:44:02Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3265,7 +4863,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:48:27Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3302,7 +4900,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:48:27Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3341,7 +4939,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:48:27Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3381,7 +4979,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:48:27Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3420,7 +5018,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:48:27Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3476,7 +5074,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:50:21Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3513,7 +5111,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:50:21Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3544,7 +5142,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.elverum.kommune.no/vare-tjenester/helse-omsorg-og-sosiale-tjenester/helsetjenester/legetjenester/legevakta/",
 					"fetchedAt": "2026-11-18T13:50:21Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3585,7 +5183,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:50:21Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3615,7 +5213,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.elverum.kommune.no/vare-tjenester/helse-omsorg-og-sosiale-tjenester/helsetjenester/legetjenester/legevakta/",
 					"fetchedAt": "2026-11-18T13:50:21Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3658,7 +5256,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:50:21Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3715,7 +5313,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:57:17Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3744,7 +5342,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.elverum.kommune.no/vare-tjenester/helse-omsorg-og-sosiale-tjenester/vold-og-overgrep/krisesenter/",
 					"fetchedAt": "2026-11-18T13:57:17Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3784,7 +5382,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:57:17Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3824,7 +5422,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:57:17Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",

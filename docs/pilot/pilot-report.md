@@ -6,101 +6,108 @@ I score the committed lock and curated files with `npm run score`, against the a
 
 | Rule | Measured | Target | Result |
 |---|---|---|---|
-| 1. Zero wrong values in the key kommuner | 3 wrong. Differ from the key: 43; ruled key stale or right by me: 40 | 0 | fail |
-| 2. At most 1 unit in 10 with a field in review, in all pilot kommuner | 5 of 6 units (83.3%). Waiting for their inclusion answer, not counted: 2246 | at most 1 in 10 | fail |
-| 3. At least 9 in 10 key rows found in the key kommuner | 34 of 121 (28.1%) | at least 109 of 121 | fail |
+| 1. Zero wrong values in the key kommuner | 4 wrong. Differ from the key: 45; ruled key stale or right by me: 41 | 0 | fail |
+| 2. At most 1 unit in 10 with a field in review, in all pilot kommuner | 5 of 6 units (83.3%). Waiting for their inclusion answer, not counted: 2544 | at most 1 in 10 | fail |
+| 3. At least 9 in 10 key rows found in the key kommuner | 36 of 121 (29.8%) | at least 109 of 121 | fail |
 | 4. Lavterskel badges match the key, apart from the rows I decide once | rows that differ: none | none | pass |
 | 5. Zero wrong values in the sample outside the key | 1 wrong. Fields checked by me: 5 of 5; units drawn: 2 of 20 | 0, with every sampled field checked by me | fail |
 
 Overall: **not passed yet**.
 
-Done when every disagreement has my ruling and every sampled field my check: disagreements ruled by me 43 of 43; sampled fields checked by me 5 of 5. Left to check by hand in the kommuner that block ClaudeBot: 0.
+Done when every disagreement has my ruling and every sampled field my check: disagreements ruled by me 45 of 45; sampled fields checked by me 5 of 5. Left to check by hand in the kommuner that block ClaudeBot: 0.
 
 ## 2. Per kommune
 
 | Kommune | Units | Waiting for inclusion | Units with review | Accepted fields | Review fields | Dropped fields | Note |
 |---|---|---|---|---|---|---|---|
-| 0301 Oslo | 1302 | 1300 | 2 | 2568 | 621 | 431 |  |
-| 3401 Kongsvinger | 73 | 72 | 1 | 183 | 47 | 56 |  |
-| 3403 Hamar | 73 | 72 | 1 | 177 | 50 | 54 |  |
-| 3405 Lillehammer | 52 | 52 | 0 | 104 | 26 | 14 |  |
-| 3407 Gjøvik | 47 | 47 | 0 | 107 | 25 | 22 |  |
+| 0301 Oslo | 1429 | 1427 | 2 | 2727 | 773 | 490 |  |
+| 3401 Kongsvinger | 81 | 80 | 1 | 195 | 52 | 58 |  |
+| 3403 Hamar | 87 | 86 | 1 | 194 | 74 | 61 |  |
+| 3405 Lillehammer | 56 | 56 | 0 | 105 | 35 | 14 |  |
+| 3407 Gjøvik | 47 | 47 | 0 | 105 | 28 | 22 |  |
 | 3411 Ringsaker | 35 | 35 | 0 | 69 | 12 | 9 |  |
-| 3412 Løten | 68 | 67 | 1 | 177 | 83 | 85 |  |
-| 3413 Stange | 91 | 91 | 0 | 215 | 98 | 61 |  |
-| 3414 Nord-Odal | 37 | 37 | 0 | 97 | 48 | 37 |  |
-| 3415 Sør-Odal | 45 | 45 | 0 | 123 | 50 | 18 |  |
-| 3416 Eidskog | 9 | 9 | 0 | 23 | 2 | 3 |  |
+| 3412 Løten | 79 | 78 | 1 | 182 | 103 | 87 |  |
+| 3413 Stange | 91 | 91 | 0 | 216 | 99 | 61 |  |
+| 3414 Nord-Odal | 38 | 38 | 0 | 98 | 50 | 37 |  |
+| 3415 Sør-Odal | 47 | 47 | 0 | 123 | 52 | 18 |  |
+| 3416 Eidskog | 10 | 10 | 0 | 23 | 5 | 3 |  |
 | 3417 Grue | 31 | 31 | 0 | 97 | 25 | 6 |  |
-| 3418 Åsnes | 11 | 11 | 0 | 30 | 8 | 2 |  |
+| 3418 Åsnes | 12 | 12 | 0 | 31 | 8 | 2 |  |
 | 3419 Våler (Innlandet) | 30 | 30 | 0 | 74 | 33 | 25 |  |
-| 3420 Elverum | 27 | 27 | 0 | 59 | 18 | 10 |  |
+| 3420 Elverum | 37 | 37 | 0 | 77 | 31 | 13 |  |
 | 3421 Trysil | 21 | 21 | 0 | 51 | 16 | 4 |  |
 | 3422 Åmot | 7 | 7 | 0 | 19 | 4 | 2 |  |
-| 3423 Stor-Elvdal | 11 | 11 | 0 | 30 | 6 | 1 |  |
+| 3423 Stor-Elvdal | 12 | 12 | 0 | 31 | 6 | 1 |  |
 | 3424 Rendalen | 6 | 6 | 0 | 7 | 0 | 0 |  |
 | 3425 Engerdal | 9 | 9 | 0 | 23 | 3 | 3 |  |
 | 3426 Tolga | 11 | 11 | 0 | 23 | 13 | 3 |  |
 | 3427 Tynset | 13 | 13 | 0 | 27 | 5 | 1 |  |
 | 3428 Alvdal | 6 | 6 | 0 | 15 | 3 | 0 |  |
-| 3429 Folldal | 2 | 2 | 0 | 6 | 1 | 0 |  |
+| 3429 Folldal | 5 | 5 | 0 | 12 | 1 | 0 |  |
 | 3430 Os | 8 | 8 | 0 | 18 | 8 | 6 |  |
 | 3431 Dovre | 13 | 13 | 0 | 34 | 4 | 1 |  |
-| 3432 Lesja | 7 | 7 | 0 | 20 | 4 | 2 |  |
+| 3432 Lesja | 12 | 12 | 0 | 27 | 10 | 2 |  |
 | 3433 Skjåk | 6 | 6 | 0 | 17 | 2 | 1 |  |
 | 3434 Lom | 7 | 7 | 0 | 14 | 3 | 1 |  |
-| 3435 Vågå | 11 | 11 | 0 | 24 | 4 | 0 |  |
+| 3435 Vågå | 13 | 13 | 0 | 26 | 8 | 0 |  |
 | 3436 Nord-Fron | 5 | 5 | 0 | 13 | 0 | 0 |  |
-| 3437 Sel | 22 | 22 | 0 | 45 | 9 | 3 |  |
+| 3437 Sel | 25 | 25 | 0 | 48 | 14 | 4 |  |
 | 3438 Sør-Fron | 12 | 12 | 0 | 29 | 10 | 2 |  |
-| 3439 Ringebu | 7 | 7 | 0 | 21 | 1 | 1 |  |
-| 3440 Øyer | 12 | 12 | 0 | 36 | 11 | 4 |  |
-| 3441 Gausdal | 22 | 22 | 0 | 54 | 23 | 11 |  |
+| 3439 Ringebu | 8 | 8 | 0 | 22 | 3 | 2 |  |
+| 3440 Øyer | 16 | 16 | 0 | 43 | 16 | 7 |  |
+| 3441 Gausdal | 25 | 25 | 0 | 59 | 26 | 12 |  |
 | 3442 Østre Toten | 11 | 11 | 0 | 26 | 4 | 1 |  |
-| 3443 Vestre Toten | 24 | 24 | 0 | 58 | 19 | 8 |  |
-| 3446 Gran | 33 | 32 | 0 | 76 | 11 | 13 |  |
+| 3443 Vestre Toten | 25 | 25 | 0 | 58 | 20 | 9 |  |
+| 3446 Gran | 80 | 79 | 0 | 245 | 25 | 66 |  |
 | 3447 Søndre Land | 3 | 3 | 0 | 5 | 0 | 1 |  |
 | 3448 Nordre Land | 3 | 3 | 0 | 11 | 0 | 0 |  |
-| 3449 Sør-Aurdal | 4 | 4 | 0 | 6 | 2 | 2 |  |
-| 3450 Etnedal | 1 | 1 | 0 | 3 | 1 | 0 |  |
+| 3449 Sør-Aurdal | 13 | 13 | 0 | 19 | 12 | 9 |  |
+| 3450 Etnedal | 6 | 6 | 0 | 9 | 8 | 5 |  |
 | 3451 Nord-Aurdal | 9 | 9 | 0 | 22 | 1 | 1 |  |
-| 3452 Vestre Slidre | 7 | 7 | 0 | 15 | 3 | 3 |  |
-| 3453 Øystre Slidre | 5 | 5 | 0 | 10 | 3 | 1 |  |
-| 3454 Vang | 3 | 3 | 0 | 4 | 2 | 0 |  |
+| 3452 Vestre Slidre | 18 | 18 | 0 | 25 | 21 | 13 |  |
+| 3453 Øystre Slidre | 22 | 22 | 0 | 28 | 23 | 14 |  |
+| 3454 Vang | 10 | 10 | 0 | 14 | 8 | 5 |  |
 
 ## 3. Review reasons, ranked
 
-1322 fields are in review. A field with more than one reason counts under each.
+1657 fields are in review. A field with more than one reason counts under each.
 
 | Fields | Gate | Reason |
 |---|---|---|
-| 429 | safety | a mobile on the unit page needs its role label |
-| 241 | validity | Kartverket does not know the address |
-| 208 | safety | the referral quotes disagree or the negation is unclear |
-| 194 | rule | a number next to a possible name, with no role word |
-| 161 | safety | no quote on referral |
-| 133 | agreement | 1 other source(s) disagree |
-| 55 | agreement | 2 other source(s) disagree |
-| 51 | rule | the page is shared by 2 units |
-| 35 | safety | free and paid quotes together need my eye |
+| 473 | safety | a mobile on the unit page needs its role label |
+| 297 | validity | Kartverket does not know the address |
+| 234 | agreement | 1 other source(s) disagree |
+| 216 | safety | the referral quotes disagree or the negation is unclear |
+| 198 | rule | a number next to a possible name, with no role word |
+| 195 | safety | no quote on referral |
+| 87 | agreement | 2 other source(s) disagree |
+| 55 | rule | the page is shared by 2 units |
+| 36 | safety | free and paid quotes together need my eye |
+| 25 | agreement | 3 other source(s) disagree |
 | 25 | rule | the hours are longer than 200 characters |
+| 25 | rule | the page is shared by 19 units |
+| 25 | rule | the page is shared by 4 units |
 | 25 | validity | hours are longer than 200 characters |
-| 19 | rule | the page is shared by 19 units |
-| 17 | agreement | 3 other source(s) disagree |
-| 16 | rule | the page is shared by 4 units |
-| 10 | rule | the page is shared by 3 units |
+| 19 | agreement | 7 other source(s) disagree |
+| 15 | rule | the page is shared by 3 units |
+| 13 | rule | the page is shared by 13 units |
+| 12 | rule | the page is shared by 7 units |
+| 11 | rule | the page is shared by 11 units |
+| 10 | rule | the page is shared by 5 units |
+| 9 | agreement | 4 other source(s) disagree |
+| 7 | agreement | 5 other source(s) disagree |
 | 7 | rule | the page is shared by 6 units |
-| 4 | agreement | 4 other source(s) disagree |
-| 4 | agreement | 5 other source(s) disagree |
+| 5 | agreement | 10 other source(s) disagree |
+| 4 | agreement | 8 other source(s) disagree |
 | 3 | agreement | 6 other source(s) disagree |
 | 3 | rule | place part does not match Kartverket |
-| 2 | agreement | 7 other source(s) disagree |
+| 2 | agreement | 9 other source(s) disagree |
 | 2 | rule | a short number with only "ring" beside it |
 | 2 | rule | a time the formatter cannot read |
 | 2 | rule | the page is shared by 8 units |
 | 2 | safety | no quote on cost |
 | 1 | agreement | 12 other source(s) disagree |
-| 1 | agreement | 8 other source(s) disagree |
+| 1 | agreement | 16 other source(s) disagree |
 | 1 | grounding | the always-open quotes are not a plain claim with clean neighbours |
 | 1 | rule | Nav lists a note on the hours |
 | 1 | rule | Nav lists appointment-only hours |
@@ -109,98 +116,96 @@ Done when every disagreement has my ruling and every sampled field my check: dis
 
 ## 4. Inclusion questions
 
-2246 units wait for my "include this unit?" answer. My time for them: about 1123 minutes. That is an estimate at 30 seconds a question; each answer is saved in the curated file and never asked again.
+2544 units wait for my "include this unit?" answer. My time for them: about 1272 minutes. That is an estimate at 30 seconds a question; each answer is saved in the curated file and never asked again.
 
 | Kommune | Questions |
 |---|---|
-| 0301 Oslo | 1300 |
-| 3401 Kongsvinger | 72 |
-| 3403 Hamar | 72 |
-| 3405 Lillehammer | 52 |
+| 0301 Oslo | 1427 |
+| 3401 Kongsvinger | 80 |
+| 3403 Hamar | 86 |
+| 3405 Lillehammer | 56 |
 | 3407 Gjøvik | 47 |
 | 3411 Ringsaker | 35 |
-| 3412 Løten | 67 |
+| 3412 Løten | 78 |
 | 3413 Stange | 91 |
-| 3414 Nord-Odal | 37 |
-| 3415 Sør-Odal | 45 |
-| 3416 Eidskog | 9 |
+| 3414 Nord-Odal | 38 |
+| 3415 Sør-Odal | 47 |
+| 3416 Eidskog | 10 |
 | 3417 Grue | 31 |
-| 3418 Åsnes | 11 |
+| 3418 Åsnes | 12 |
 | 3419 Våler (Innlandet) | 30 |
-| 3420 Elverum | 27 |
+| 3420 Elverum | 37 |
 | 3421 Trysil | 21 |
 | 3422 Åmot | 7 |
-| 3423 Stor-Elvdal | 11 |
+| 3423 Stor-Elvdal | 12 |
 | 3424 Rendalen | 6 |
 | 3425 Engerdal | 9 |
 | 3426 Tolga | 11 |
 | 3427 Tynset | 13 |
 | 3428 Alvdal | 6 |
-| 3429 Folldal | 2 |
+| 3429 Folldal | 5 |
 | 3430 Os | 8 |
 | 3431 Dovre | 13 |
-| 3432 Lesja | 7 |
+| 3432 Lesja | 12 |
 | 3433 Skjåk | 6 |
 | 3434 Lom | 7 |
-| 3435 Vågå | 11 |
+| 3435 Vågå | 13 |
 | 3436 Nord-Fron | 5 |
-| 3437 Sel | 22 |
+| 3437 Sel | 25 |
 | 3438 Sør-Fron | 12 |
-| 3439 Ringebu | 7 |
-| 3440 Øyer | 12 |
-| 3441 Gausdal | 22 |
+| 3439 Ringebu | 8 |
+| 3440 Øyer | 16 |
+| 3441 Gausdal | 25 |
 | 3442 Østre Toten | 11 |
-| 3443 Vestre Toten | 24 |
-| 3446 Gran | 32 |
+| 3443 Vestre Toten | 25 |
+| 3446 Gran | 79 |
 | 3447 Søndre Land | 3 |
 | 3448 Nordre Land | 3 |
-| 3449 Sør-Aurdal | 4 |
-| 3450 Etnedal | 1 |
+| 3449 Sør-Aurdal | 13 |
+| 3450 Etnedal | 6 |
 | 3451 Nord-Aurdal | 9 |
-| 3452 Vestre Slidre | 7 |
-| 3453 Øystre Slidre | 5 |
-| 3454 Vang | 3 |
+| 3452 Vestre Slidre | 18 |
+| 3453 Øystre Slidre | 22 |
+| 3454 Vang | 10 |
 
 ## 5. Recall
 
-Found 34 of 121 key rows in the key kommuner. A row counts as found while its unit waits for my inclusion answer. Lost: 87.
+Found 36 of 121 key rows in the key kommuner. A row counts as found while its unit waits for my inclusion answer. Lost: 85.
 
 - Row 210 in 0301, Nav St. Hanshaugen. Lost at extract: no values extracted. Website: `https://www.nav.no`
-- Row 216 in 0301, Oslo Krisesenter. Lost at fetch: not fetched. Website: `https://www.oslokrisesenter.no`
+- Row 216 in 0301, Oslo Krisesenter. Lost at verify (no match): a unit was built from its page, but no lock unit matches it by name, or by address and phone. Website: `https://www.oslokrisesenter.no`
 - Row 218 in 0301, Overgrepsmottaket, Legevakten i Oslo. Lost at verify (no match): a unit was built from its page, but no lock unit matches it by name, or by address and phone. Website: `https://www.oslo.kommune.no/helse-og-omsorg/akutt-helsehjelp-og-legevakt/legevakt-oslo/overgrepsmottaket/`
 - Row 219 in 0301, Alternativ til Vold (ATV) Oslo. Lost at verify (no match): a unit was built from its page, but no lock unit matches it by name, or by address and phone. Website: `https://atv-stiftelsen.no`
 - Row 220 in 0301, Vake kirkelig ressurssenter mot seksuelle overgrep. Lost at discover: ressurssenteret.no is known, but discover lists no page at this address. Website: `https://www.ressurssenteret.no`
 - Row 221 in 0301, Psykososial akuttjeneste, Legevakten i Oslo. Lost at verify (no match): a unit was built from its page, but no lock unit matches it by name, or by address and phone. Website: `https://www.oslo.kommune.no/helse-og-omsorg/akutt-helsehjelp-og-legevakt/psykososial-akuttjeneste/`
 - Row 223 in 0301, Uteseksjonen, Oslo kommune. Lost at fetch: not fetched. Website: `https://www.oslo.kommune.no`
 - Row 224 in 0301, Uteseksjonens psykologtjeneste. Lost at fetch: not fetched. Website: `https://www.oslo.kommune.no`
-- Row 226 in 0301, Feltpleien i Oslo (Frelsesarmeen). Lost at discover: frelsesarmeen.no was not found by any register, sitemap or catalogue. Website: `https://frelsesarmeen.no`
-- Row 227 in 0301, Fyrlyset, Oslo (Frelsesarmeen). Lost at discover: frelsesarmeen.no was not found by any register, sitemap or catalogue. Website: `https://frelsesarmeen.no`
+- Row 226 in 0301, Feltpleien i Oslo (Frelsesarmeen). Lost at verify (no match): a unit was built from its page, but no lock unit matches it by name, or by address and phone. Website: `https://frelsesarmeen.no`
+- Row 227 in 0301, Fyrlyset, Oslo (Frelsesarmeen). Lost at verify (no match): a unit was built from its page, but no lock unit matches it by name, or by address and phone. Website: `https://frelsesarmeen.no`
 - Row 228 in 0301, LINK Oslo. Lost at extract: no values extracted. Website: `https://linkoslo.no`
 - Row 233 in 0301, Kontoret for fri rettshjelp, Oslo kommune. Lost at discover: the key's website is the kommune's front page. Website: `https://www.oslo.kommune.no`
 - Row 234 in 0301, JURK – Juridisk rådgivning for kvinner. Lost at fetch: not fetched. Website: `https://foreninger.uio.no/jurk/`
 - Row 235 in 0301, Gatejuristen. Lost at discover: kirkensbymisjon.no is known, but discover lists no page at this address. Website: `https://kirkensbymisjon.no/gatejuristen/`
-- Row 236 in 0301, Barnevernvakten i Oslo. Lost at discover: barnevernvakten.no is known, but discover lists no page at this address. Website: `https://www.barnevernvakten.no/kommuner/oslo-kommune`
-- Row 237 in 0301, Familievernkontoret Christiania. Lost at discover: bufdir.no is known, but discover lists no page at this address. Website: `https://www.bufdir.no`
-- Row 238 in 0301, Familievernkontoret Enerhaugen. Lost at discover: bufdir.no is known, but discover lists no page at this address. Website: `https://www.bufdir.no`
-- Row 239 in 0301, Familievernkontoret Homansbyen. Lost at fetch: not fetched. Website: `https://www.bufdir.no`
-- Row 240 in 0301, Familievernkontoret Oslo Nord. Lost at fetch: not fetched. Website: `https://www.bufdir.no`
+- Row 236 in 0301, Barnevernvakten i Oslo. Lost at extract: no values extracted. Website: `https://www.barnevernvakten.no/kommuner/oslo-kommune`
+- Row 238 in 0301, Familievernkontoret Enerhaugen. Lost at verify (no match): a unit was built from its page, but no lock unit matches it by name, or by address and phone. Website: `https://www.bufdir.no`
+- Row 239 in 0301, Familievernkontoret Homansbyen. Lost at verify (no match): a unit was built from its page, but no lock unit matches it by name, or by address and phone. Website: `https://www.bufdir.no`
+- Row 240 in 0301, Familievernkontoret Oslo Nord. Lost at verify (no match): a unit was built from its page, but no lock unit matches it by name, or by address and phone. Website: `https://www.bufdir.no`
 - Row 242 in 0301, Helsestasjon for ungdom (HFU) i Oslo. Lost at discover: the key's website is the kommune's front page. Website: `https://www.oslo.kommune.no`
 - Row 243 in 0301, Oslohjelpa. Lost at discover: the key's website is the kommune's front page. Website: `https://www.oslo.kommune.no`
 - Row 244 in 0301, Boligkontorene i Oslo. Lost at discover: the key's website is the kommune's front page. Website: `https://www.oslo.kommune.no`
 - Row 245 in 0301, Stovner boligkontor. Lost at discover: the key's website is the kommune's front page. Website: `https://www.oslo.kommune.no`
 - Row 246 in 0301, Økonomisk rådgivning og gjeldsrådgivning, Oslo kommune. Lost at discover: the key's website is the kommune's front page. Website: `https://www.oslo.kommune.no`
 - Row 247 in 0301, Bymisjonssenteret, Oslo (Kirkens Bymisjon). Lost at verify (no match): a unit was built from its page, but no lock unit matches it by name, or by address and phone. Website: `https://kirkensbymisjon.no`
-- Row 10 in 3403, Familievernkontoret Innlandet Øst, avdeling Hamar. Lost at fetch: not fetched. Website: `https://www.bufdir.no/familie/familievernkontorer/oversikt/innlandet-ost/`
+- Row 10 in 3403, Familievernkontoret Innlandet Øst, avdeling Hamar. Lost at verify (no match): a unit was built from its page, but no lock unit matches it by name, or by address and phone. Website: `https://www.bufdir.no/familie/familievernkontorer/oversikt/innlandet-ost/`
 - Row 13 in 3403, Tjeneste psykisk helse og rus, Hamar kommune. Lost at discover: not in the sitemap of hamar.kommune.no. Website: `https://www.hamar.kommune.no/helseogomsorg/psykisk-helse-og-rus/`
 - Row 14 in 3403, Ringsaker interkommunale barnevernvakt. Lost at discover: ringsaker.kommune.no has no sitemap. Website: `https://www.ringsaker.kommune.no/tjenester/barn-oppvekst-og-laering/barnevern/melding-til-barneverntjenesten`
-- Row 118 in 3403, Nok. Hamar. Lost at fetch: not fetched. Website: `https://www.nokhamar.no`
+- Row 118 in 3403, Nok. Hamar. Lost at extract: no values extracted. Website: `https://www.nokhamar.no`
 - Row 301 in 3403, Sagatun Brukerstyrt Senter. Lost at extract: no values extracted. Website: `https://sagatun.no/`
 - Row 303 in 3403, Høbben, et sted for ungdom. Lost at discover: not in the sitemap of hamar.kommune.no. Website: `https://www.hamar.kommune.no/hobben/hobben-et-sted-for-ungdom`
 - Row 304 in 3403, CRUX Arbeideren. Lost at discover: stiftelsencrux.no was not found by any register, sitemap or catalogue. Website: `https://stiftelsencrux.no/vare-virksomheter/hamartiltakene/crux-arbeideren`
-- Row 305 in 3403, Evangeliesenteret kontaktsenter Hamar. Lost at discover: evangeliesenteret.no was not found by any register, sitemap or catalogue. Website: `https://www.evangeliesenteret.no/kontaktsenter/hamar`
-- Row 306 in 3403, Blå Kors barnas stasjon Hamar. Lost at discover: blakors.no is known, but discover lists no page at this address. Website: `https://www.blakors.no/barnas-stasjon/hamar/`
+- Row 305 in 3403, Evangeliesenteret kontaktsenter Hamar. Lost at discover: evangeliesenteret.no is known, but discover lists no page at this address. Website: `https://www.evangeliesenteret.no/kontaktsenter/hamar`
+- Row 306 in 3403, Blå Kors barnas stasjon Hamar. Lost at fetch: not fetched: the server answered with an error (HTTP 403). Website: `https://www.blakors.no/barnas-stasjon/hamar/`
 - Row 307 in 3403, Støttesenter for pårørende, Hospice Sangen. Lost at discover: haraldsplass.org was not found by any register, sitemap or catalogue. Website: `https://www.haraldsplass.org/hospice-sangen/`
-- Row 308 in 3403, Hamar Røde Kors. Lost at discover: rodekors.no is known, but discover lists no page at this address. Website: `https://www.rodekors.no/lokalforeninger/hedmark/hamar/`
 - Row 309 in 3403, BUA Hamar. Lost at discover: stiftelsencrux.no was not found by any register, sitemap or catalogue. Website: `https://stiftelsencrux.no/vare-virksomheter/hamartiltakene/bua-hamar`
 - Row 310 in 3403, Åpen barnehage (Ankerløkken barnehage). Lost at discover: not in the sitemap of hamar.kommune.no. Website: `https://www.hamar.kommune.no/category1034.html`
 - Row 311 in 3403, Prestrud ungdomsklubb. Lost at discover: no website in the key, and no unit matched by name and address.
@@ -215,13 +220,13 @@ Found 34 of 121 key rows in the key kommuner. A row counts as found while its un
 - Row 316 in 3405, Lavterskeltilbud Gamlevegen 101. Lost at verify (no unit): fetched, no unit id. Website: `https://lillehammer.kommune.no/helse-og-velferd/psykisk-helse-og-rus/lavterskeltilbud-for-personer-med-rusutfordringer/`
 - Row 317 in 3405, Lillehammer Frivilligsentral. Lost at fetch: not fetched: its host was stopped. Website: `https://lillehammer.frivilligsentral.no/`
 - Row 20 in 3407, Nav Gjøvik. Lost at discover: nav.no is known, but discover lists no page at this address. Website: `https://www.nav.no`
-- Row 21 in 3407, Gjøvik Krisesenter IKS. Lost at fetch: not fetched. Website: `https://www.krisesenteret-gjovik.no`
+- Row 21 in 3407, Gjøvik Krisesenter IKS. Lost at extract: no values extracted. Website: `https://www.krisesenteret-gjovik.no`
 - Row 22 in 3407, Jobbhus Gjøvik. Lost at discover: in the sitemap, but the path words filtered it out. Website: `https://www.gjovik.kommune.no/jobbhus/jeg-onsker-jobb/`
-- Row 320 in 3407, Blå Kors gatenært Gjøvik (Kafe Kampen). Lost at discover: blakors.no is known, but discover lists no page at this address. Website: `https://www.blakors.no/gatenaert/kampen/`
+- Row 320 in 3407, Blå Kors gatenært Gjøvik (Kafe Kampen). Lost at fetch: not fetched: the server answered with an error (HTTP 403). Website: `https://www.blakors.no/gatenaert/kampen/`
 - Row 321 in 3407, Fontenehuset Gjøvik. Lost at discover: fontenehusetgjovik.no was not found by any register, sitemap or catalogue. Website: `https://www.fontenehusetgjovik.no/`
-- Row 322 in 3407, Gjøvik frivilligsentral avd. Sentrum. Lost at discover: gjovik.frivilligsentral.no was not found by any register, sitemap or catalogue. Website: `https://gjovik.frivilligsentral.no/`
-- Row 323 in 3407, Gjøvik frivilligsentral avd. Øverby (Øverbykafeen og Torsdagstreff). Lost at discover: gjovik.frivilligsentral.no was not found by any register, sitemap or catalogue. Website: `https://gjovik.frivilligsentral.no/overby`
-- Row 324 in 3407, PULS - ditt værested (Frelsesarmeen Gjøvik og Toten). Lost at discover: frelsesarmeen.no was not found by any register, sitemap or catalogue. Website: `https://frelsesarmeen.no/korps/puls-ditt-vaerested`
+- Row 322 in 3407, Gjøvik frivilligsentral avd. Sentrum. Lost at fetch: not fetched: its host was stopped. Website: `https://gjovik.frivilligsentral.no/`
+- Row 323 in 3407, Gjøvik frivilligsentral avd. Øverby (Øverbykafeen og Torsdagstreff). Lost at discover: gjovik.frivilligsentral.no is known, but discover lists no page at this address. Website: `https://gjovik.frivilligsentral.no/overby`
+- Row 324 in 3407, PULS - ditt værested (Frelsesarmeen Gjøvik og Toten). Lost at discover: frelsesarmeen.no is known, but discover lists no page at this address. Website: `https://frelsesarmeen.no/korps/puls-ditt-vaerested`
 - Row 326 in 3407, Ung i Gjøvik (Ungdommens hus). Lost at verify (no match): a unit was built from its page, but no lock unit matches it by name, or by address and phone. Website: `https://www.gjovik.kommune.no/tjenester/barn-ungdom-og-familie/ung-i-gjovik/`
 - Row 327 in 3407, Hverdag - Mat & Mening. Lost at discover: ashverdag.no was not found by any register, sitemap or catalogue. Website: `https://www.ashverdag.no/`
 - Row 328 in 3407, Norsktrening (Gjøvik Røde Kors). Lost at discover: rodekors.no is known, but discover lists no page at this address. Website: `https://www.rodekors.no/lokalforeninger/oppland/gjovik/`
@@ -237,7 +242,7 @@ Found 34 of 121 key rows in the key kommuner. A row counts as found while its un
 - Row 110 in 3412, Psykisk helse-team, Løten kommune. Lost at discover: not in the sitemap of loten.kommune.no. Website: `https://www.loten.kommune.no/helse-sosial-og-familie/psykisk-helse-og-rus/psykisk-helse-og-rus-kategori/`
 - Row 111 in 3412, Barnevernet i Løten. Lost at verify (no match): a unit was built from its page, but no lock unit matches it by name, or by address and phone. Website: `https://www.loten.kommune.no/helse-sosial-og-familie/barn-unge-og-familie/barnevern/`
 - Row 112 in 3412, Rask psykisk helsehjelp (RPH), Løten kommune. Lost at discover: not in the sitemap of loten.kommune.no. Website: `https://www.loten.kommune.no/helse-sosial-og-familie/psykisk-helse-og-rus/rask-psykisk-helsehjelp-rph/`
-- Row 339 in 3412, Løten Frivilligsentral. Lost at fetch: not fetched. Website: `https://loten.frivilligsentral.no/`
+- Row 339 in 3412, Løten Frivilligsentral. Lost at fetch: not fetched: its host was stopped. Website: `https://loten.frivilligsentral.no/`
 - Row 341 in 3412, Felles aktivitet i Løtenhallen. Lost at verify (no unit): fetched, no unit id. Website: `https://www.loten.kommune.no/helse-sosial-og-familie/psykisk-helse-og-rustjenesten/aktiviteter-og-kurs/felles-aktivitet-i-lotenhallen/`
 - Row 342 in 3412, BUA Løten. Lost at discover: in the sitemap, but the path words filtered it out. Website: `https://www.loten.kommune.no/kultur-og-aktivitet/fritidstilbud/bua-loten/`
 - Row 105 in 3413, Stangehjelpa (avdeling for psykisk helse og rus), Stange kommune. Lost at extract: no values extracted. Website: `https://www.stange.kommune.no/helse-og-mestring/psykisk-helse-og-rus/stangehjelpa/`
@@ -249,13 +254,13 @@ Found 34 of 121 key rows in the key kommuner. A row counts as found while its un
 - Row 115 in 3420, Lavterskel rus- og psykisk helsehjelp (Annekset og Grip), Elverum kommune. Lost at verify (no unit): fetched, no unit id. Website: `https://www.elverum.kommune.no/vare-tjenester/helse-omsorg-og-sosiale-tjenester/rus-og-psykisk-helsetjenester/lavterskel-rus-og-psykisk-helsehjelp/`
 - Row 116 in 3420, Ambulant akutt enhet (AAE), DPS Elverum-Hamar. Lost at verify (no unit): fetched, no unit id. Website: `https://www.elverum.kommune.no/vare-tjenester/helse-omsorg-og-sosiale-tjenester/rus-og-psykisk-helsetjenester/er-du-i-en-krisesituasjon-og-trenger-akutt-hjelp/`
 - Row 117 in 3420, Nok. Elverum Ressurssenter. Lost at extract: no values extracted. Website: `https://nokelverum.no`
-- Row 343 in 3420, Elverum frivilligsentral. Lost at fetch: not fetched. Website: `https://elverum.frivilligsentral.no/`
+- Row 343 in 3420, Elverum frivilligsentral. Lost at fetch: not fetched: its host was stopped. Website: `https://elverum.frivilligsentral.no/`
 - Row 344 in 3420, Møteplassen Elverum. Lost at extract: no values extracted. Website: `https://moteplassen.elverum.no/`
 - Row 345 in 3420, Treffpunktet (Møteplassen Elverum). Lost at discover: moteplassen.elverum.no is known, but discover lists no page at this address. Website: `https://moteplassen.elverum.no/index.php/treffpunkt`
 
 ## 6. Disagreements
 
-43 accepted values differ from the key. 43 have my ruling, and 0 wait for a check by hand.
+45 accepted values differ from the key. 45 have my ruling, and 0 wait for a check by hand.
 
 ### Row 241, website, in 0301
 
@@ -368,6 +373,17 @@ Quotes:
 ```text
 Nav Bjerke
 ```
+
+### Row 237, address, in 0301
+
+- Unit: `org:974187191`
+- Key value: `Dronningens gate 8 A, 0152 Oslo`
+- Pipeline value: `Akersgata 2, 0157 OSLO`
+- Source: `https://data.brreg.no/enhetsregisteret/api/underenheter/974187191`
+- Proposed ruling: none
+- My ruling: pipeline wrong. Checked by hand in my browser (Recall Fix 2 pilot, 10.12.2026): the key address is right and the pipeline address is wrong.
+
+No quote: the value comes from a register.
 
 ### Row 209, openingHours, in 0301
 
@@ -732,6 +748,17 @@ Quotes:
 ```text
 Prindsen mottakssenter
 ```
+
+### Row 308, address, in 3403
+
+- Unit: `org:916081944`
+- Key value: `Stormyrveien 9, 2315 HAMAR`
+- Pipeline value: `Stormyrvegen 9, 2315 HAMAR`
+- Source: `https://data.brreg.no/enhetsregisteret/api/underenheter/916081944`
+- Proposed ruling: none
+- My ruling: key stale. Checked by hand in my browser (Recall Fix 2 pilot, 10.12.2026): the pipeline address is right and the key holds an old one.
+
+No quote: the value comes from a register.
 
 ### Row 302, openingHours, in 3403
 

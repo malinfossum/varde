@@ -258,6 +258,11 @@ function scaleLines(n: ScaleNumbers): string[] {
 			)
 		}
 	}
+	if (n.linkPages !== undefined)
+		lines.push(
+			"",
+			`Link pages (Recall Fix 2): ${groupDigits(n.linkPages)} listed for the second fetch.`
+		)
 	const limit = formatDuration(JOB_LIMIT_MS)
 	lines.push(
 		"",

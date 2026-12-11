@@ -11,6 +11,8 @@ export type ScaleNumbers = {
 	// Hosts whose estimate is over JOB_LIMIT_MS.
 	overJobLimit: string[]
 	lockBytes: number
+	// Recall Fix 2: the link pages listed in the discovery files.
+	linkPages?: number
 	kartverket?: { lookups: number; hits: number }
 	timings: Record<string, number>
 }
@@ -43,6 +45,11 @@ export function groupDigits(n: number): string {
 export type ScaleInput = {
 	report?: CrawlReport
 	lockBytes: number
+	// Recall Fix 2: the link pages listed in the discovery files.
+	linkPages?: number
+	// Recall Fix 2: hosts found through a kommune's link. The PR body is public and gives only their
+	// number, so each shows as "a link host".
+	linkHosts?: ReadonlySet<string>
 	stats?: { lookups: number; hits: number }
 	timings: Record<string, number>
 }
@@ -52,7 +59,7 @@ export type ScaleInput = {
 export function scaleNumbers(o: ScaleInput): ScaleNumbers {
 	const hosts = (o.report?.hosts ?? [])
 		.map((h) => ({
-			host: h.host,
+			host: o.linkHosts?.has(h.host) === true ? "a link host" : h.host,
 			requests: h.requests,
 			delayMs: h.delayMs,
 			estimateMs: h.requests * h.delayMs,
@@ -67,6 +74,7 @@ export function scaleNumbers(o: ScaleInput): ScaleNumbers {
 			.map((h) => h.host)
 			.sort(compareText),
 		lockBytes: o.lockBytes,
+		...(o.linkPages === undefined ? {} : { linkPages: o.linkPages }),
 		...(o.stats === undefined
 			? {}
 			: { kartverket: { lookups: o.stats.lookups, hits: o.stats.hits } }),

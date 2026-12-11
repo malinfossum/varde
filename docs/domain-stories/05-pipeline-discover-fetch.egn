@@ -34,137 +34,193 @@
     },
     {
       "type": "domainStory:workObjectInfo",
-      "name": "Recall command",
+      "name": "Links command",
       "id": "shape_1002",
       "x": 460,
       "y": 340,
       "pickedColor": "black"
     },
     {
-      "type": "domainStory:workObjectDocument",
-      "name": "Recall report",
+      "type": "domainStory:workObjectInfo",
+      "name": "Fetch command",
       "id": "shape_1003",
       "x": 640,
       "y": 340,
       "pickedColor": "black"
     },
     {
+      "type": "domainStory:workObjectInfo",
+      "name": "Recall command",
+      "id": "shape_1004",
+      "x": 820,
+      "y": 340,
+      "pickedColor": "black"
+    },
+    {
+      "type": "domainStory:workObjectDocument",
+      "name": "Recall report",
+      "id": "shape_1005",
+      "x": 1000,
+      "y": 340,
+      "pickedColor": "black"
+    },
+    {
       "type": "domainStory:workObjectDocument",
       "name": "Kommune list",
-      "id": "shape_1004",
-      "x": 910,
+      "id": "shape_1006",
+      "x": 1270,
       "y": 340,
       "pickedColor": "black"
     },
     {
       "type": "domainStory:workObjectDocument",
       "name": "Unit records",
-      "id": "shape_1005",
-      "x": 1220,
+      "id": "shape_1007",
+      "x": 1580,
       "y": 340,
       "pickedColor": "black"
     },
     {
       "type": "domainStory:workObjectDocument",
       "name": "Robots and sitemaps",
-      "id": "shape_1006",
-      "x": 1530,
+      "id": "shape_1008",
+      "x": 1890,
       "y": 340,
       "pickedColor": "black"
     },
     {
       "type": "domainStory:workObjectFolder",
       "name": "Unit pages",
-      "id": "shape_1007",
-      "x": 1710,
+      "id": "shape_1009",
+      "x": 2070,
       "y": 340,
       "pickedColor": "black"
     },
     {
       "type": "domainStory:workObjectDocument",
       "name": "Catalogue entries",
-      "id": "shape_1008",
-      "x": 1980,
+      "id": "shape_1010",
+      "x": 2340,
       "y": 340,
       "pickedColor": "black"
     },
     {
       "type": "domainStory:workObjectDocument",
       "name": "Office sitemap",
-      "id": "shape_1009",
-      "x": 2290,
+      "id": "shape_1011",
+      "x": 2650,
       "y": 340,
       "pickedColor": "black"
     },
     {
       "type": "domainStory:workObjectFolder",
       "name": "Unit list",
-      "id": "shape_1010",
-      "x": 2600,
+      "id": "shape_1012",
+      "x": 2960,
       "y": 340,
       "pickedColor": "black"
     },
     {
       "type": "domainStory:workObjectDocument",
       "name": "Page manifest",
-      "id": "shape_1011",
-      "x": 2780,
+      "id": "shape_1013",
+      "x": 3140,
+      "y": 340,
+      "pickedColor": "black"
+    },
+    {
+      "type": "domainStory:workObjectDocument",
+      "name": "Unit links",
+      "id": "shape_1014",
+      "x": 3320,
+      "y": 340,
+      "pickedColor": "black"
+    },
+    {
+      "type": "domainStory:workObjectFolder",
+      "name": "Link pages",
+      "id": "shape_1015",
+      "x": 3500,
+      "y": 340,
+      "pickedColor": "black"
+    },
+    {
+      "type": "domainStory:workObjectDocument",
+      "name": "Page manifest",
+      "id": "shape_1016",
+      "x": 3680,
+      "y": 340,
+      "pickedColor": "black"
+    },
+    {
+      "type": "domainStory:workObjectFolder",
+      "name": "Link pages",
+      "id": "shape_1017",
+      "x": 3950,
       "y": 340,
       "pickedColor": "black"
     },
     {
       "type": "domainStory:actorPerson",
       "name": "Malin",
-      "id": "shape_1012",
-      "x": 370,
+      "id": "shape_1018",
+      "x": 550,
       "y": 580,
       "pickedColor": "black"
     },
     {
       "type": "domainStory:actorSystem",
       "name": "Pipeline",
-      "id": "shape_1013",
-      "x": 1440,
-      "y": -263,
+      "id": "shape_1019",
+      "x": 2045,
+      "y": -535,
       "pickedColor": "black"
     },
     {
       "type": "domainStory:actorSystem",
       "name": "KLASS",
-      "id": "shape_1014",
-      "x": 910,
+      "id": "shape_1020",
+      "x": 1270,
       "y": 580,
       "pickedColor": "black"
     },
     {
       "type": "domainStory:actorSystem",
       "name": "Brreg",
-      "id": "shape_1015",
-      "x": 1220,
+      "id": "shape_1021",
+      "x": 1580,
       "y": 580,
       "pickedColor": "black"
     },
     {
       "type": "domainStory:actorGroup",
       "name": "KommuneSites",
-      "id": "shape_1016",
-      "x": 1620,
+      "id": "shape_1022",
+      "x": 1980,
       "y": 580,
       "pickedColor": "black"
     },
     {
       "type": "domainStory:actorGroup",
       "name": "Catalogues",
-      "id": "shape_1017",
-      "x": 1980,
+      "id": "shape_1023",
+      "x": 2340,
       "y": 580,
       "pickedColor": "black"
     },
     {
       "type": "domainStory:actorSystem",
       "name": "Nav",
-      "id": "shape_1018",
-      "x": 2290,
+      "id": "shape_1024",
+      "x": 2650,
+      "y": 580,
+      "pickedColor": "black"
+    },
+    {
+      "type": "domainStory:actorGroup",
+      "name": "ProviderSites",
+      "id": "shape_1025",
+      "x": 3950,
       "y": 580,
       "pickedColor": "black"
     },
@@ -176,22 +232,22 @@
       "waypoints": [
         {
           "original": {
-            "x": 370,
-            "y": 597
+            "x": 550,
+            "y": 633
           },
-          "x": 370,
-          "y": 597
+          "x": 550,
+          "y": 633
         },
         {
           "original": {
             "x": 175,
-            "y": 413
+            "y": 401
           },
           "x": 175,
-          "y": 413
+          "y": 401
         }
       ],
-      "source": "shape_1012",
+      "source": "shape_1018",
       "target": "shape_1000",
       "pickedColor": "black"
     },
@@ -204,22 +260,22 @@
         {
           "original": {
             "x": 175,
-            "y": 359
+            "y": 360
           },
           "x": 175,
-          "y": 359
+          "y": 360
         },
         {
           "original": {
-            "x": 1440,
-            "y": -257
+            "x": 2045,
+            "y": -531
           },
-          "x": 1440,
-          "y": -257
+          "x": 2045,
+          "y": -531
         }
       ],
       "source": "shape_1000",
-      "target": "shape_1013",
+      "target": "shape_1019",
       "pickedColor": "black"
     },
     {
@@ -230,23 +286,23 @@
       "waypoints": [
         {
           "original": {
-            "x": 1440,
-            "y": -207
+            "x": 2045,
+            "y": -481
           },
-          "x": 1440,
-          "y": -207
+          "x": 2045,
+          "y": -481
         },
         {
           "original": {
-            "x": 979,
+            "x": 1340,
             "y": 340
           },
-          "x": 979,
+          "x": 1340,
           "y": 340
         }
       ],
-      "source": "shape_1013",
-      "target": "shape_1004",
+      "source": "shape_1019",
+      "target": "shape_1006",
       "pickedColor": "black"
     },
     {
@@ -257,23 +313,23 @@
       "waypoints": [
         {
           "original": {
-            "x": 948,
+            "x": 1308,
             "y": 415
           },
-          "x": 948,
+          "x": 1308,
           "y": 415
         },
         {
           "original": {
-            "x": 948,
+            "x": 1308,
             "y": 580
           },
-          "x": 948,
+          "x": 1308,
           "y": 580
         }
       ],
-      "source": "shape_1004",
-      "target": "shape_1014",
+      "source": "shape_1006",
+      "target": "shape_1020",
       "pickedColor": "black"
     },
     {
@@ -284,23 +340,23 @@
       "waypoints": [
         {
           "original": {
-            "x": 1440,
-            "y": -194
+            "x": 2045,
+            "y": -472
           },
-          "x": 1440,
-          "y": -194
+          "x": 2045,
+          "y": -472
         },
         {
           "original": {
-            "x": 1269,
+            "x": 1636,
             "y": 340
           },
-          "x": 1269,
+          "x": 1636,
           "y": 340
         }
       ],
-      "source": "shape_1013",
-      "target": "shape_1005",
+      "source": "shape_1019",
+      "target": "shape_1007",
       "pickedColor": "black"
     },
     {
@@ -311,23 +367,23 @@
       "waypoints": [
         {
           "original": {
-            "x": 1258,
+            "x": 1618,
             "y": 415
           },
-          "x": 1258,
+          "x": 1618,
           "y": 415
         },
         {
           "original": {
-            "x": 1258,
+            "x": 1618,
             "y": 580
           },
-          "x": 1258,
+          "x": 1618,
           "y": 580
         }
       ],
-      "source": "shape_1005",
-      "target": "shape_1015",
+      "source": "shape_1007",
+      "target": "shape_1021",
       "pickedColor": "black"
     },
     {
@@ -338,23 +394,23 @@
       "waypoints": [
         {
           "original": {
-            "x": 1515,
-            "y": -194
+            "x": 2045,
+            "y": -464
           },
-          "x": 1515,
-          "y": -194
+          "x": 2045,
+          "y": -464
         },
         {
           "original": {
-            "x": 1564,
+            "x": 1933,
             "y": 340
           },
-          "x": 1564,
+          "x": 1933,
           "y": 340
         }
       ],
-      "source": "shape_1013",
-      "target": "shape_1006",
+      "source": "shape_1019",
+      "target": "shape_1008",
       "pickedColor": "black"
     },
     {
@@ -365,23 +421,23 @@
       "waypoints": [
         {
           "original": {
-            "x": 1581,
+            "x": 1941,
             "y": 415
           },
-          "x": 1581,
+          "x": 1941,
           "y": 415
         },
         {
           "original": {
-            "x": 1640,
+            "x": 2000,
             "y": 580
           },
-          "x": 1640,
+          "x": 2000,
           "y": 580
         }
       ],
-      "source": "shape_1006",
-      "target": "shape_1016",
+      "source": "shape_1008",
+      "target": "shape_1022",
       "pickedColor": "black"
     },
     {
@@ -392,23 +448,23 @@
       "waypoints": [
         {
           "original": {
-            "x": 1515,
-            "y": -219
+            "x": 2120,
+            "y": -472
           },
-          "x": 1515,
-          "y": -219
+          "x": 2120,
+          "y": -472
         },
         {
           "original": {
-            "x": 1986,
+            "x": 2366,
             "y": 340
           },
-          "x": 1986,
+          "x": 2366,
           "y": 340
         }
       ],
-      "source": "shape_1013",
-      "target": "shape_1008",
+      "source": "shape_1019",
+      "target": "shape_1010",
       "pickedColor": "black"
     },
     {
@@ -419,23 +475,23 @@
       "waypoints": [
         {
           "original": {
-            "x": 2018,
+            "x": 2378,
             "y": 415
           },
-          "x": 2018,
+          "x": 2378,
           "y": 415
         },
         {
           "original": {
-            "x": 2018,
+            "x": 2378,
             "y": 580
           },
-          "x": 2018,
+          "x": 2378,
           "y": 580
         }
       ],
-      "source": "shape_1008",
-      "target": "shape_1017",
+      "source": "shape_1010",
+      "target": "shape_1023",
       "pickedColor": "black"
     },
     {
@@ -446,23 +502,23 @@
       "waypoints": [
         {
           "original": {
-            "x": 1515,
-            "y": -232
+            "x": 2120,
+            "y": -481
           },
-          "x": 1515,
-          "y": -232
+          "x": 2120,
+          "y": -481
         },
         {
           "original": {
-            "x": 2290,
-            "y": 349
+            "x": 2663,
+            "y": 340
           },
-          "x": 2290,
-          "y": 349
+          "x": 2663,
+          "y": 340
         }
       ],
-      "source": "shape_1013",
-      "target": "shape_1009",
+      "source": "shape_1019",
+      "target": "shape_1011",
       "pickedColor": "black"
     },
     {
@@ -473,23 +529,23 @@
       "waypoints": [
         {
           "original": {
-            "x": 2328,
+            "x": 2688,
             "y": 415
           },
-          "x": 2328,
+          "x": 2688,
           "y": 415
         },
         {
           "original": {
-            "x": 2328,
+            "x": 2688,
             "y": 580
           },
-          "x": 2328,
+          "x": 2688,
           "y": 580
         }
       ],
-      "source": "shape_1009",
-      "target": "shape_1018",
+      "source": "shape_1011",
+      "target": "shape_1024",
       "pickedColor": "black"
     },
     {
@@ -500,23 +556,23 @@
       "waypoints": [
         {
           "original": {
-            "x": 1515,
-            "y": -244
+            "x": 2120,
+            "y": -489
           },
-          "x": 1515,
-          "y": -244
+          "x": 2120,
+          "y": -489
         },
         {
           "original": {
-            "x": 2600,
-            "y": 357
+            "x": 2960,
+            "y": 340
           },
-          "x": 2600,
-          "y": 357
+          "x": 2960,
+          "y": 340
         }
       ],
-      "source": "shape_1013",
-      "target": "shape_1010",
+      "source": "shape_1019",
+      "target": "shape_1012",
       "pickedColor": "black"
     },
     {
@@ -527,22 +583,22 @@
       "waypoints": [
         {
           "original": {
-            "x": 390,
-            "y": 580
+            "x": 550,
+            "y": 597
           },
-          "x": 390,
-          "y": 580
+          "x": 550,
+          "y": 597
         },
         {
           "original": {
-            "x": 331,
-            "y": 415
+            "x": 355,
+            "y": 413
           },
-          "x": 331,
-          "y": 415
+          "x": 355,
+          "y": 413
         }
       ],
-      "source": "shape_1012",
+      "source": "shape_1018",
       "target": "shape_1001",
       "pickedColor": "black"
     },
@@ -555,22 +611,22 @@
         {
           "original": {
             "x": 355,
-            "y": 357
+            "y": 358
           },
           "x": 355,
-          "y": 357
+          "y": 358
         },
         {
           "original": {
-            "x": 1440,
-            "y": -244
+            "x": 2045,
+            "y": -522
           },
-          "x": 1440,
-          "y": -244
+          "x": 2045,
+          "y": -522
         }
       ],
       "source": "shape_1001",
-      "target": "shape_1013",
+      "target": "shape_1019",
       "pickedColor": "black"
     },
     {
@@ -581,23 +637,23 @@
       "waypoints": [
         {
           "original": {
-            "x": 1515,
-            "y": -207
+            "x": 2120,
+            "y": -464
           },
-          "x": 1515,
-          "y": -207
+          "x": 2120,
+          "y": -464
         },
         {
           "original": {
-            "x": 1733,
+            "x": 2108,
             "y": 340
           },
-          "x": 1733,
+          "x": 2108,
           "y": 340
         }
       ],
-      "source": "shape_1013",
-      "target": "shape_1007",
+      "source": "shape_1019",
+      "target": "shape_1009",
       "pickedColor": "black"
     },
     {
@@ -608,23 +664,23 @@
       "waypoints": [
         {
           "original": {
-            "x": 1734,
+            "x": 2094,
             "y": 415
           },
-          "x": 1734,
+          "x": 2094,
           "y": 415
         },
         {
           "original": {
-            "x": 1676,
+            "x": 2036,
             "y": 580
           },
-          "x": 1676,
+          "x": 2036,
           "y": 580
         }
       ],
-      "source": "shape_1007",
-      "target": "shape_1016",
+      "source": "shape_1009",
+      "target": "shape_1022",
       "pickedColor": "black"
     },
     {
@@ -635,23 +691,23 @@
       "waypoints": [
         {
           "original": {
-            "x": 1515,
-            "y": -257
+            "x": 2120,
+            "y": -497
           },
-          "x": 1515,
-          "y": -257
+          "x": 2120,
+          "y": -497
         },
         {
           "original": {
-            "x": 2780,
-            "y": 359
+            "x": 3140,
+            "y": 346
           },
-          "x": 2780,
-          "y": 359
+          "x": 3140,
+          "y": 346
         }
       ],
-      "source": "shape_1013",
-      "target": "shape_1011",
+      "source": "shape_1019",
+      "target": "shape_1013",
       "pickedColor": "black"
     },
     {
@@ -662,22 +718,22 @@
       "waypoints": [
         {
           "original": {
-            "x": 426,
+            "x": 570,
             "y": 580
           },
-          "x": 426,
+          "x": 570,
           "y": 580
         },
         {
           "original": {
-            "x": 484,
+            "x": 511,
             "y": 415
           },
-          "x": 484,
+          "x": 511,
           "y": 415
         }
       ],
-      "source": "shape_1012",
+      "source": "shape_1018",
       "target": "shape_1002",
       "pickedColor": "black"
     },
@@ -690,80 +746,323 @@
         {
           "original": {
             "x": 535,
-            "y": 353
+            "y": 356
           },
           "x": 535,
-          "y": 353
+          "y": 356
         },
         {
           "original": {
-            "x": 1440,
-            "y": -232
+            "x": 2045,
+            "y": -514
           },
-          "x": 1440,
-          "y": -232
+          "x": 2045,
+          "y": -514
         }
       ],
       "source": "shape_1002",
-      "target": "shape_1013",
+      "target": "shape_1019",
       "pickedColor": "black"
     },
     {
       "type": "domainStory:activity",
-      "name": "hands",
+      "name": "reads",
       "id": "connection_2020",
       "number": 12,
       "waypoints": [
         {
           "original": {
-            "x": 1440,
-            "y": -219
+            "x": 2120,
+            "y": -506
           },
-          "x": 1440,
-          "y": -219
+          "x": 2120,
+          "y": -506
         },
         {
           "original": {
-            "x": 715,
-            "y": 348
+            "x": 3320,
+            "y": 351
           },
-          "x": 715,
-          "y": 348
+          "x": 3320,
+          "y": 351
         }
       ],
-      "source": "shape_1013",
+      "source": "shape_1019",
+      "target": "shape_1014",
+      "pickedColor": "black"
+    },
+    {
+      "type": "domainStory:activity",
+      "name": "adds",
+      "id": "connection_2021",
+      "number": 13,
+      "waypoints": [
+        {
+          "original": {
+            "x": 2120,
+            "y": -514
+          },
+          "x": 2120,
+          "y": -514
+        },
+        {
+          "original": {
+            "x": 3500,
+            "y": 354
+          },
+          "x": 3500,
+          "y": 354
+        }
+      ],
+      "source": "shape_1019",
+      "target": "shape_1015",
+      "pickedColor": "black"
+    },
+    {
+      "type": "domainStory:activity",
+      "name": "runs",
+      "id": "connection_2022",
+      "number": 14,
+      "waypoints": [
+        {
+          "original": {
+            "x": 606,
+            "y": 580
+          },
+          "x": 606,
+          "y": 580
+        },
+        {
+          "original": {
+            "x": 664,
+            "y": 415
+          },
+          "x": 664,
+          "y": 415
+        }
+      ],
+      "source": "shape_1018",
       "target": "shape_1003",
       "pickedColor": "black"
     },
     {
       "type": "domainStory:activity",
-      "name": "to",
-      "id": "connection_2021",
+      "name": "in",
+      "id": "connection_2023",
       "number": null,
       "waypoints": [
         {
           "original": {
-            "x": 640,
-            "y": 413
+            "x": 715,
+            "y": 353
           },
-          "x": 640,
-          "y": 413
+          "x": 715,
+          "y": 353
         },
         {
           "original": {
-            "x": 445,
-            "y": 597
+            "x": 2045,
+            "y": -506
           },
-          "x": 445,
-          "y": 597
+          "x": 2045,
+          "y": -506
         }
       ],
       "source": "shape_1003",
-      "target": "shape_1012",
+      "target": "shape_1019",
       "pickedColor": "black"
     },
     {
-      "info": "Varde 5: the pipeline discovers and fetches a kommune's pages\nScope: medium-grained, as-is, digitalized\nBuilt in PR 1 and PR 2, run by hand from pipeline/. Only src/net/ touches the network: HTTPS, allow-listed hosts, robots.txt and at least 5 seconds between two requests to one host. Raw pages stay in the gitignored cache and are never printed."
+      "type": "domainStory:activity",
+      "name": "fetches",
+      "id": "connection_2024",
+      "number": 15,
+      "waypoints": [
+        {
+          "original": {
+            "x": 2120,
+            "y": -531
+          },
+          "x": 2120,
+          "y": -531
+        },
+        {
+          "original": {
+            "x": 3950,
+            "y": 359
+          },
+          "x": 3950,
+          "y": 359
+        }
+      ],
+      "source": "shape_1019",
+      "target": "shape_1017",
+      "pickedColor": "black"
+    },
+    {
+      "type": "domainStory:activity",
+      "name": "from",
+      "id": "connection_2025",
+      "number": null,
+      "waypoints": [
+        {
+          "original": {
+            "x": 3988,
+            "y": 415
+          },
+          "x": 3988,
+          "y": 415
+        },
+        {
+          "original": {
+            "x": 3988,
+            "y": 580
+          },
+          "x": 3988,
+          "y": 580
+        }
+      ],
+      "source": "shape_1017",
+      "target": "shape_1025",
+      "pickedColor": "black"
+    },
+    {
+      "type": "domainStory:activity",
+      "name": "writes",
+      "id": "connection_2026",
+      "number": 16,
+      "waypoints": [
+        {
+          "original": {
+            "x": 2120,
+            "y": -522
+          },
+          "x": 2120,
+          "y": -522
+        },
+        {
+          "original": {
+            "x": 3680,
+            "y": 356
+          },
+          "x": 3680,
+          "y": 356
+        }
+      ],
+      "source": "shape_1019",
+      "target": "shape_1016",
+      "pickedColor": "black"
+    },
+    {
+      "type": "domainStory:activity",
+      "name": "runs",
+      "id": "connection_2027",
+      "number": 17,
+      "waypoints": [
+        {
+          "original": {
+            "x": 625,
+            "y": 597
+          },
+          "x": 625,
+          "y": 597
+        },
+        {
+          "original": {
+            "x": 820,
+            "y": 413
+          },
+          "x": 820,
+          "y": 413
+        }
+      ],
+      "source": "shape_1018",
+      "target": "shape_1004",
+      "pickedColor": "black"
+    },
+    {
+      "type": "domainStory:activity",
+      "name": "in",
+      "id": "connection_2028",
+      "number": null,
+      "waypoints": [
+        {
+          "original": {
+            "x": 895,
+            "y": 350
+          },
+          "x": 895,
+          "y": 350
+        },
+        {
+          "original": {
+            "x": 2045,
+            "y": -497
+          },
+          "x": 2045,
+          "y": -497
+        }
+      ],
+      "source": "shape_1004",
+      "target": "shape_1019",
+      "pickedColor": "black"
+    },
+    {
+      "type": "domainStory:activity",
+      "name": "hands",
+      "id": "connection_2029",
+      "number": 18,
+      "waypoints": [
+        {
+          "original": {
+            "x": 2045,
+            "y": -489
+          },
+          "x": 2045,
+          "y": -489
+        },
+        {
+          "original": {
+            "x": 1075,
+            "y": 345
+          },
+          "x": 1075,
+          "y": 345
+        }
+      ],
+      "source": "shape_1019",
+      "target": "shape_1005",
+      "pickedColor": "black"
+    },
+    {
+      "type": "domainStory:activity",
+      "name": "to",
+      "id": "connection_2030",
+      "number": null,
+      "waypoints": [
+        {
+          "original": {
+            "x": 1000,
+            "y": 401
+          },
+          "x": 1000,
+          "y": 401
+        },
+        {
+          "original": {
+            "x": 625,
+            "y": 633
+          },
+          "x": 625,
+          "y": 633
+        }
+      ],
+      "source": "shape_1005",
+      "target": "shape_1018",
+      "pickedColor": "black"
+    },
+    {
+      "info": "Varde 5: the pipeline discovers and fetches a kommune's pages\nScope: medium-grained, as-is, digitalized\nBuilt in PR 1 and PR 2, the links step in Recall Fix 2, run by hand from pipeline/. Only src/net/ touches the network: HTTPS, allow-listed hosts, robots.txt and at least 5 seconds between two requests to one host. Raw pages stay in the gitignored cache and are never printed."
     },
     {
       "version": "3.2.1"

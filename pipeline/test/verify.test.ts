@@ -80,6 +80,10 @@ function setup(o: {
 	get?: Get
 	// Pages fetched again after extract ran, so the extraction file is older than the cache.
 	refetched?: Record<string, string>
+	// Pages listed as link pages (Recall Fix 2), with the org numbers their link named.
+	links?: Record<string, string[]>
+	// Provider hosts in the allow list, as links adds them.
+	providerHosts?: string[]
 }) {
 	const dir = mkdtempSync(join(tmpdir(), "varde-verify-"))
 	const cache = new PageCache(join(dir, "pages"))
@@ -101,7 +105,12 @@ function setup(o: {
 		brregComplete: true,
 		allSitemapUrls: [],
 		units: o.units ?? [],
-		pages: Object.keys(o.pages).map((url) => ({ url, from: "sitemap" as const })),
+		pages: Object.keys(o.pages).map((url) => {
+			const orgs = o.links?.[url]
+			return orgs === undefined
+				? { url, from: "sitemap" as const }
+				: { url, from: "link" as const, linkedUnits: orgs }
+		}),
 		...(o.switchboard === undefined ? {} : { switchboard: o.switchboard }),
 	}
 	const { file } = extractScope(
@@ -121,6 +130,11 @@ function setup(o: {
 		readHtml: (e: Parameters<typeof cache.read>[0]) => cache.read(e),
 		allowList: AllowList.restore([
 			{ host: "www.eksempel.kommune.no", kind: "kommune", licence: "ownPage" },
+			...(o.providerHosts ?? []).map((host) => ({
+				host,
+				kind: "provider" as const,
+				licence: "ownPage" as const,
+			})),
 		]),
 		validKommuner: new Set(["3405"]),
 		places,
@@ -1001,5 +1015,38 @@ describe("the address place part", () => {
 			addressId: "a3",
 		})
 		expect(after.units[0]?.fields.address?.reason).toBeUndefined()
+	})
+})
+
+describe("verifyKommune: link pages (Recall Fix 2)", () => {
+	const P = "https://www.annet-navn.no/"
+	const hjelp = unit({
+		orgNumber: "999999992",
+		name: "EKSEMPEL HJELPESENTER",
+		website: undefined,
+		address: undefined,
+	})
+
+	it("ties a link page to the unit the kommune's link named, in review", async () => {
+		const { input } = setup({
+			pages: { [P]: html("<h1>Eksempel hjelpesenter</h1><p>Telefon: 61 00 00 00</p>") },
+			units: [hjelp],
+			links: { [P]: ["999999992"] },
+			providerHosts: ["www.annet-navn.no"],
+		})
+		const { lock } = await verifyKommune(input)
+		const u = lock.units.find((x) => x.unitId === "org:999999992")
+		expect(u?.inclusion).toMatchObject({
+			status: "review",
+			reason: "found only through a kommune link",
+		})
+	})
+
+	it("leaves out a link page the second fetch did not store, and carries on", async () => {
+		const { input } = setup({ pages: { [BV]: UNIT_PAGE }, units: [unit(), hjelp] })
+		input.kommune.pages.push({ url: P, from: "link", linkedUnits: ["999999992"] })
+		const { lock } = await verifyKommune(input)
+		expect(lock.units.some((x) => x.unitId === "org:999999992")).toBe(false)
+		expect(lock.units.some((x) => x.unitId === "org:999999991")).toBe(true)
 	})
 })

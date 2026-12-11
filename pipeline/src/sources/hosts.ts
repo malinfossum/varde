@@ -56,6 +56,70 @@ export const NOT_PROVIDER_DOMAINS: readonly string[] = [
 	"lovdata.no",
 ]
 
+// Registrable domains a kommune page links to that list or describe providers but are never a
+// provider's own site: directories, link-in-bio, booking, form and file platforms, encyclopedias,
+// maps, and state and health portals (Recall Fix 2, ruling 1). The links step drops them. A domain
+// that is a kommune answer-key row's website must never go here: test/links.test.ts checks. A
+// host I strike from links/anchor-only-hosts.txt goes here too, or into NOT_OWN_SITE_HOSTS when
+// it sits on a shared platform.
+export const NOT_OWN_SITE_DOMAINS: readonly string[] = [
+	"1881.no",
+	"adobe.com",
+	"altinn.no",
+	"arcgis.com",
+	"bing.com",
+	"canva.com",
+	"checkin.no",
+	"dropbox.com",
+	"eventbrite.com",
+	"eventbrite.no",
+	"fhi.no",
+	"finn.no",
+	"flickr.com",
+	"forms.gle",
+	"framsikt.net",
+	"gulesider.no",
+	"helsedirektoratet.no",
+	"helsenorge.no",
+	"hoopla.no",
+	"issuu.com",
+	"ks.no",
+	"linkin.bio",
+	"linktr.ee",
+	"microsoft.com",
+	"mlogg.no",
+	"nettskjema.no",
+	"nhi.no",
+	"norge.no",
+	"office.com",
+	"openstreetmap.org",
+	"outlook.com",
+	"pinterest.com",
+	"proff.no",
+	"purehelp.no",
+	"questback.com",
+	"regjeringen.no",
+	"sharepoint.com",
+	"skatteetaten.no",
+	"snl.no",
+	"spotify.com",
+	"statsforvalteren.no",
+	"typeform.com",
+	"udir.no",
+	"wa.me",
+	"wikipedia.org",
+]
+
+// One site on a shared platform (wixsite.com, blogspot.com) that is not a provider's own, where
+// the registrable domain holds everyone else's sites too: the exact host goes, with its
+// subdomains, as in UNSAFE_HOSTS. A host I strike on such a platform goes here, never its domain.
+export const NOT_OWN_SITE_HOSTS: readonly string[] = []
+
+// The hosts parameter lets a test give a fictional exact host without shipping it.
+export function isNotOwnSite(host: string, hosts: readonly string[] = NOT_OWN_SITE_HOSTS): boolean {
+	return onList(host, NOT_OWN_SITE_DOMAINS, hosts)
+}
+
 // Registrable domains that served malicious scripts or gambling spam when the pilot fetched
 // them: likely expired and bought, or hijacked. Brreg still lists them as hjemmeside for units in
 // Oslo and Innlandet, so the pipeline never fetches them, lists them as pages or keeps them as a
@@ -99,10 +163,16 @@ export const UNSAFE_HOSTS: readonly string[] = [
 	"hamarjazz.blogspot.com",
 ]
 
-export function isUnsafeHost(host: string): boolean {
+// A host is on a list when its registrable domain is, or when it is an exact listed host or a
+// subdomain of one.
+function onList(host: string, domains: readonly string[], hosts: readonly string[]): boolean {
 	const lower = host.toLowerCase().replace(/\.$/, "")
 	return (
-		UNSAFE_DOMAINS.includes(getDomain(lower) ?? lower) ||
-		UNSAFE_HOSTS.some((unsafe) => lower === unsafe || lower.endsWith(`.${unsafe}`))
+		domains.includes(getDomain(lower) ?? lower) ||
+		hosts.some((h) => lower === h || lower.endsWith(`.${h}`))
 	)
+}
+
+export function isUnsafeHost(host: string): boolean {
+	return onList(host, UNSAFE_DOMAINS, UNSAFE_HOSTS)
 }

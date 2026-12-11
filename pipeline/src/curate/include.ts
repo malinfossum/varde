@@ -31,6 +31,9 @@ export type MatchInput = {
 	// The unit ids I answered include: false in the curated file. Such a unit never folds into a
 	// Nav office: its page would come back in through the office.
 	excluded?: ReadonlySet<string>
+	// Recall Fix 2: a link page's requested URL and the org numbers of the units the kommune's link
+	// named. The link ties the page to each as a weak match (ruling 5).
+	linked?: ReadonlyMap<string, readonly string[]>
 }
 
 export type MatchResult = {
@@ -71,6 +74,7 @@ const hasOwnContact = (page: ExtractedPage) =>
 export function foldParents(units: readonly DiscoveredUnit[]): {
 	units: DiscoveredUnit[]
 	folded: number
+	into: Map<string, string>
 } {
 	const byOrg = new Map(units.map((u) => [u.orgNumber, u]))
 	const children = new Map<string, DiscoveredUnit[]>()
@@ -80,10 +84,13 @@ export function foldParents(units: readonly DiscoveredUnit[]): {
 	}
 	const onlyChild = (orgNumber: string) => children.get(orgNumber)?.length === 1
 	const out: DiscoveredUnit[] = []
+	const into = new Map<string, string>()
 	let folded = 0
 	for (const u of units) {
 		if (onlyChild(u.orgNumber)) {
 			folded++
+			const child = children.get(u.orgNumber)?.[0]
+			if (child !== undefined) into.set(u.orgNumber, child.orgNumber)
 			continue
 		}
 		const parent = u.parent === undefined ? undefined : byOrg.get(u.parent)
@@ -98,17 +105,19 @@ export function foldParents(units: readonly DiscoveredUnit[]): {
 		if (code !== undefined) merged.naeringskode = code
 		out.push(merged)
 	}
-	return { units: out, folded }
+	return { units: out, folded, into }
 }
 
 // A Brreg unit and a page belong together by the unit's website or the org number the page
 // carries (Nav office data): a strong match. Name plus the same Kartverket address id only
-// suggests it: a weak match.
+// suggests it: a weak match. So does a kommune page's link that named the unit (Recall Fix 2),
+// checked last, so "link" means nothing else ties the two.
 function belongs(
 	u: DiscoveredUnit,
 	p: ExtractedPage,
-	addressId: MatchInput["addressId"]
-): "strong" | "weak" | undefined {
+	addressId: MatchInput["addressId"],
+	linked: ReadonlySet<string> | undefined
+): "strong" | "weak" | "link" | undefined {
 	if (u.website !== undefined) {
 		const site = normaliseUrl(u.website)
 		if (site === normaliseUrl(p.url) || site === normaliseUrl(p.finalUrl)) return "strong"
@@ -116,12 +125,14 @@ function belongs(
 	if (p.orgNumber !== undefined && p.orgNumber === u.orgNumber) return "strong"
 	const name = pageName(p)
 	const address = pageAddress(p)
-	if (name === undefined || address === undefined || u.address === undefined) return undefined
-	const id = addressId(address)
-	return id !== undefined && id === addressId(u.address) && namesMatch(u.name, name)
-		? "weak"
-		: undefined
+	if (name !== undefined && address !== undefined && u.address !== undefined) {
+		const id = addressId(address)
+		if (id !== undefined && id === addressId(u.address) && namesMatch(u.name, name)) return "weak"
+	}
+	return linked?.has(u.orgNumber) === true ? "link" : undefined
 }
+
+const LINK_ONLY = "found only through a kommune link"
 
 // One Nav office is two Brreg units with one name: the state part, which Nav's office list names
 // and which holds the nav.no office page, and the kommune part under the kommune. The kommune's page
@@ -130,14 +141,21 @@ function belongs(
 // group, page and all. The office keeps its own name and inclusion. Only an exact name folds, and
 // only into the one office with that name: "NAV X arbeid og ytelser" is another service. A group
 // I answered include: false stays apart, so verify leaves it and its page out, and no group folds
-// into an office I answered include: false, so my answer on that group still counts.
-function foldIntoNavOffices(groups: Map<string, UnitGroup>, excluded: ReadonlySet<string>): void {
+// into an office I answered include: false, so my answer on that group still counts. A group that
+// holds a page found through a kommune link stays apart too, whatever its other pages and its
+// reason: that page is a third party's, and the office may be automatic, so folding it would skip
+// my review.
+function foldIntoNavOffices(
+	groups: Map<string, UnitGroup>,
+	excluded: ReadonlySet<string>,
+	fromLink: (p: ExtractedPage) => boolean
+): void {
 	const isOffice = (g: UnitGroup) =>
 		g.unit !== undefined && g.pages.some((p) => isNavOfficeUrl(p.finalUrl))
 	const nameOf = (g: UnitGroup) => normaliseText(g.unit?.name ?? g.name)
 	const offices = [...groups.values()].filter(isOffice)
 	for (const g of [...groups.values()]) {
-		if (isOffice(g) || excluded.has(g.unitId)) continue
+		if (isOffice(g) || excluded.has(g.unitId) || g.pages.some(fromLink)) continue
 		const same = offices.filter((o) => nameOf(o) === nameOf(g))
 		const office = same.length === 1 ? same[0] : undefined
 		if (office === undefined || excluded.has(office.unitId)) continue
@@ -158,7 +176,7 @@ export function matchUnits(input: MatchInput): MatchResult {
 	let pagesWithProblem = 0
 	let nationalUnmatched = 0
 	let noUnitId = 0
-	const { units, folded } = foldParents(input.units)
+	const { units, folded, into } = foldParents(input.units)
 	const usable = input.pages.filter((p) => {
 		if (p.problem === undefined) return true
 		pagesWithProblem++
@@ -167,13 +185,26 @@ export function matchUnits(input: MatchInput): MatchResult {
 	const unitsOf = new Map<ExtractedPage, DiscoveredUnit[]>()
 	const pagesOf = new Map<DiscoveredUnit, ExtractedPage[]>()
 	const weakOnly = new Set<ExtractedPage>()
+	// A national page is never tied by a kommune's link.
+	const linkedTo = (p: ExtractedPage): ReadonlySet<string> | undefined => {
+		const orgs = input.national.has(p.url) ? undefined : input.linked?.get(p.url)
+		return orgs === undefined ? undefined : new Set(orgs.map((o) => into.get(o) ?? o))
+	}
+	// A page found through a kommune link: a third party's page, never the office's.
+	const fromLink = (p: ExtractedPage) => linkedTo(p) !== undefined
+	const linkOnly = new Set<string>()
+	const pair = (u: DiscoveredUnit, p: ExtractedPage) => `${u.orgNumber} ${p.url}`
 	for (const p of usable) {
+		const linked = linkedTo(p)
 		const strong: DiscoveredUnit[] = []
 		const weak: DiscoveredUnit[] = []
 		for (const u of units) {
-			const how = belongs(u, p, input.addressId)
+			const how = belongs(u, p, input.addressId, linked)
 			if (how === "strong") strong.push(u)
-			else if (how === "weak") weak.push(u)
+			else if (how === "weak" || how === "link") {
+				weak.push(u)
+				if (how === "link") linkOnly.add(pair(u, p))
+			}
 		}
 		// A website or an org number names the unit; a strong match leaves the weak ones out.
 		unitsOf.set(p, strong.length > 0 ? strong : weak)
@@ -188,6 +219,8 @@ export function matchUnits(input: MatchInput): MatchResult {
 	// the fold joins it to the office; a national page cannot stand alone, so it keeps its units.
 	// An office is a unit on a nav.no office page, as in foldIntoNavOffices. An office I answered no
 	// to takes no page this way, and its page stands alone as its own question (ruled 27.11.2026).
+	// A page found through a kommune link keeps the units it has: it is a third party's page, not
+	// the kommune's page about the office, and standing alone would let the fold join it by heading.
 	const excluded = input.excluded ?? new Set<string>()
 	const isExcluded = (u: DiscoveredUnit) =>
 		excluded.has(unitId({ orgNumber: u.orgNumber, name: u.name }))
@@ -196,7 +229,7 @@ export function matchUnits(input: MatchInput): MatchResult {
 	]
 	for (const p of weakOnly) {
 		const heading = pageName(p)
-		if (heading === undefined) continue
+		if (heading === undefined || fromLink(p)) continue
 		const exact = (u: DiscoveredUnit) => normaliseText(u.name) === normaliseText(heading)
 		const office = offices.filter(exact)
 		if (office.length === 0) continue
@@ -230,17 +263,20 @@ export function matchUnits(input: MatchInput): MatchResult {
 			urls,
 			...(input.kommuneHost === undefined ? {} : { kommuneHost: input.kommuneHost }),
 		})
-		const reason = shared
-			? "two or more register units share the page"
-			: pages.length > 1
-				? "the unit has two or more pages"
-				: !cat.known
-					? "no known category"
-					: !named
-						? "the page heading does not name the unit"
-						: providerType === undefined
-							? "the provider type is unknown"
-							: undefined
+		const onlyLink = pages.every((p) => linkOnly.has(pair(u, p)))
+		const reason = onlyLink
+			? LINK_ONLY
+			: shared
+				? "two or more register units share the page"
+				: pages.length > 1
+					? "the unit has two or more pages"
+					: !cat.known
+						? "no known category"
+						: !named
+							? "the page heading does not name the unit"
+							: providerType === undefined
+								? "the provider type is unknown"
+								: undefined
 		// Suggestions reach the question whatever the reason, so a helsestasjon is offered
 		// familie-og-barn.
 		const inclusion: Inclusion = {
@@ -316,7 +352,7 @@ export function matchUnits(input: MatchInput): MatchResult {
 			},
 		})
 	}
-	foldIntoNavOffices(groups, excluded)
+	foldIntoNavOffices(groups, excluded, fromLink)
 	const unitsWithoutPage = units.filter((u) => !pagesOf.has(u)).length
 	return {
 		groups: [...groups.values()].sort(byUnitId),

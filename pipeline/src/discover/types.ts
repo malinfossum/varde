@@ -23,9 +23,12 @@ export type DiscoveredUnit = z.infer<typeof DiscoveredUnit>
 
 export const DiscoveredPage = z.strictObject({
 	url: HttpsUrl,
-	from: z.enum(["sitemap", "brreg", "nav", "catalogue"]),
+	from: z.enum(["sitemap", "brreg", "nav", "catalogue", "link"]),
 	catalogue: z.enum(CATALOGUE_NAMES).optional(),
 	lastmod: z.string().optional(),
+	// The units a kommune page's link named (from "link" only, Recall Fix 2). Optional, so a
+	// discovery file written before it still parses.
+	linkedUnits: z.array(z.string().regex(/^\d{9}$/)).optional(),
 })
 export type DiscoveredPage = z.infer<typeof DiscoveredPage>
 

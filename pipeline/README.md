@@ -23,13 +23,15 @@ npm run data:check    # validates every file in data/; add -- --publish before a
 npm run schema        # rewrites schema/*.schema.json after a schema change
 npm run discover -- --only pilot                # Oslo and Innlandet (or --only 34,0301): units and pages, no page text
 npm run fetch -- --only pilot --national        # pages discover listed, into the cache, scripts made inert; --resume after a stop
+npm run links -- --only pilot                   # follow kommune pages' links to the units Brreg knows; then fetch --resume
+npm run fetch -- --only pilot --national --resume
 npm run extract -- --only pilot --national      # field values with their quotes, into the cache
 npm run verify -- --data ../data --only pilot --nklm-fetch   # the five gates, lock and curated files
 npm run review -- --data ../data                # my answers, one item at a time, in a terminal
 npm run score -- --only pilot                   # the pass mark and docs/pilot/pilot-report.md
 npm run sweep -- --only pilot                   # capitalised words left in the locks, for me to read
 npm run recall-report > ../.cache/recall-report.md  # discover's output against the 138-row answer key
-npm run suspect-sites                           # Brreg websites that may have changed hands (--all for weak signs)
+npm run suspect-sites                           # Brreg websites and every link host's front page that may have changed hands (--all for weak signs); run it after the second fetch
 ```
 
 A site in the strong tier of `suspect-sites` (gambling spam) goes into `UNSAFE_DOMAINS` in
@@ -109,17 +111,26 @@ Once, on my PC, in a Terminal tab I can see. Ctrl+C stops any stage; run it agai
    ```bash
    npm run discover -- --only pilot
    npm run fetch -- --only pilot --national
+   npm run links -- --only pilot
+   npm run fetch -- --only pilot --national --resume
+   npm run suspect-sites
    npm run extract -- --only pilot --national
    npm run verify -- --data ../data --only pilot --nklm-fetch
    npm run score -- --only pilot --pr-body ../.cache/pr-body.md
    ```
 
+   `links` adds the provider pages a kommune links to by a unit's name; the second fetch caches
+   them, and `suspect-sites` looks at the new hosts. Before the second fetch I read
+   `.cache/links/anchor-only-hosts.txt` once and move any host that is not a provider's own site
+   into `NOT_OWN_SITE_DOMAINS`, then run `links` again.
+
    If `score` refuses because a kommune failed on a timeout, a network error or a server
    error, run `npm run fetch -- --only pilot --national --resume`, then extract (with
    `--national` again), `verify --resume` and score again. `score` also refuses when
    discover's files lack a pilot kommune or a kommune that blocks ClaudeBot has no site there:
-   it names the kommune numbers, and I run `npm run discover -- --only pilot` again. A
-   narrower `--only` replaces discover's whole report, so it never fixes this.
+   it names the kommune numbers, and I run `npm run discover -- --only pilot` again, then
+   `npm run links -- --only pilot` and `npm run fetch -- --only pilot --national --resume`,
+   since a fresh discover drops the link pages. A narrower `--only` replaces discover's whole report, so it never fixes this.
 4. `npm run sweep -- --only pilot | less` in a terminal outside any AI tool, right after the
    first score. The pager keeps the top of the list from scrolling away and writes no file;
    `--only 3405` reads one kommune at a time instead. An AI session may read the lines above

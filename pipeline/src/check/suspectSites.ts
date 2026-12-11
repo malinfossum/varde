@@ -1,5 +1,6 @@
 import { load } from "cheerio/slim"
 import { getDomain } from "tldts"
+import type { KommuneDiscovery } from "../discover/types.ts"
 import { foldNorwegian, httpsHost, normaliseText } from "../text/normalise.ts"
 
 // One strong sign: a page selling gambling, the way most hijacked Norwegian domains end up. The
@@ -96,4 +97,25 @@ export function suspectReason(
 	const folded = fold(text)
 	if (words.some((w) => folded.includes(w))) return undefined
 	return foreign ? "foreignLanguage" : "namesNeither"
+}
+
+export type SuspectTarget = { name: string; orgNumber: string; website: string }
+
+// The sites to check in one kommune: every unit's Brreg website, and the front page of every
+// link host (Recall Fix 2), once for each unit the kommune's link named. A link host is a new own
+// site nobody has looked at, so it gets the same check.
+export function suspectTargets(k: KommuneDiscovery): SuspectTarget[] {
+	const byOrg = new Map(k.units.map((u) => [u.orgNumber, u]))
+	const out: SuspectTarget[] = []
+	for (const u of k.units)
+		if (u.website !== undefined)
+			out.push({ name: u.name, orgNumber: u.orgNumber, website: u.website })
+	for (const p of k.pages) {
+		if (p.from !== "link" || new URL(p.url).pathname !== "/") continue
+		for (const org of p.linkedUnits ?? []) {
+			const u = byOrg.get(org)
+			if (u !== undefined) out.push({ name: u.name, orgNumber: u.orgNumber, website: p.url })
+		}
+	}
+	return out
 }

@@ -6,6 +6,7 @@
 import { join, resolve } from "node:path"
 import { fileURLToPath } from "node:url"
 import { parseArgs } from "node:util"
+import { countLinkPages, linkHostsOf } from "../discover/links.ts"
 import { writeFileAtomic, writeJsonAtomic } from "../io/files.ts"
 import { DEFAULT_CACHE_DIR } from "../io/pageCache.ts"
 import { PILOT } from "../pilot/list.ts"
@@ -99,7 +100,15 @@ try {
 	const prBody =
 		prBodyPath === undefined
 			? undefined
-			: renderPrBody(score, scaleNumbers(loadScaleInput(root, cacheDir, PILOT)), REPORT_PATH)
+			: renderPrBody(
+					score,
+					scaleNumbers({
+						...loadScaleInput(root, cacheDir, PILOT),
+						linkPages: countLinkPages(input.discovery.kommuner),
+						linkHosts: linkHostsOf(input.discovery.kommuner),
+					}),
+					REPORT_PATH
+				)
 	const todo = values.todo === undefined ? undefined : todoItems(score, input.blocked)
 
 	if (seeded !== undefined && seeded.added > 0)

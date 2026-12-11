@@ -75,7 +75,7 @@ function addProvider(allowList: AllowList, url: string): void {
 }
 
 // One copy per URL, sorted, so a re-run on the same answers writes the same file.
-function sortPages(pages: readonly DiscoveredPage[]): DiscoveredPage[] {
+export function sortPages(pages: readonly DiscoveredPage[]): DiscoveredPage[] {
 	const byUrl = new Map<string, DiscoveredPage>()
 	for (const p of pages) if (!byUrl.has(p.url)) byUrl.set(p.url, p)
 	return [...byUrl.values()].sort((a, b) => (a.url < b.url ? -1 : a.url > b.url ? 1 : 0))

@@ -1,12 +1,12 @@
 {
 	"kommune": "3403",
 	"inputs": {
-		"extraction": "sha256:0b6c7bb2cfa4875fe3b4345ec3548efbe67bc89cd1873b5a694f94f7d2b84385",
-		"discover": "sha256:e4f4799915c5c0840e9393e750bb2c04a8b1e56ac2ebdb1c1cbf843c711c3490",
-		"national": "sha256:8328a4ca56a8a533da225bc68924404f2dc116bd04c23c4e03b1e78b980f042b",
+		"extraction": "sha256:e53fb50b90fd28ee1b73a6b487c5d273748c2b42b3e6ab83e31a9aaf3409110a",
+		"discover": "sha256:6f24520620d1439b7d47c394a8faf5ea17415fd233a6ea147c45a9ce0e539cd8",
+		"national": "sha256:2c385dff0ec7b633a034801ed9bb00ddbba916c4059673936380cf27311ca663",
 		"curated": "sha256:6a339461d966b99e77c066fc53bda069d0d90e3a33f2b9c0ca15bb973c2429cb",
 		"nklm": "2026-01-01",
-		"rules": 31
+		"rules": 38
 	},
 	"units": [
 		{
@@ -38,7 +38,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:29:41Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -75,7 +75,7 @@
 						"recordId": "970540008"
 					},
 					"fetchedAt": "2026-11-18T13:29:41Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -106,7 +106,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.hamar.kommune.no/bolig-eiendom-og-utbygging/huseier/hjelp-til-a-bo/midlertidig-bolig/",
 					"fetchedAt": "2026-11-18T13:29:41Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -146,7 +146,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:29:41Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -203,7 +203,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:35:43Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -240,7 +240,7 @@
 						"recordId": "970540008"
 					},
 					"fetchedAt": "2026-11-18T13:35:43Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -271,7 +271,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.hamar.kommune.no/frivillighet/hamar-smajobbsentral-tidl-pensjonisthjelpen-i-hamar/",
 					"fetchedAt": "2026-11-18T13:35:43Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -311,7 +311,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:35:43Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -341,7 +341,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.hamar.kommune.no/frivillighet/hamar-smajobbsentral-tidl-pensjonisthjelpen-i-hamar/",
 					"fetchedAt": "2026-11-18T13:35:43Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -381,7 +381,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:35:43Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -440,7 +440,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:37:08Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -477,7 +477,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:37:08Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -509,7 +509,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.hamar.kommune.no/helseogomsorg/barn-unge-og-familie/tilbud-til-ungdom/helsestasjon-for-ungdom/",
 					"fetchedAt": "2026-11-18T13:37:08Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -549,7 +549,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:37:08Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -589,7 +589,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:37:08Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -627,7 +627,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:37:08Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -686,7 +686,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:46:47Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -723,7 +723,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:46:47Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -756,7 +756,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.hamar.kommune.no/utekontakten/",
 					"fetchedAt": "2026-11-18T13:46:47Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -788,7 +788,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.hamar.kommune.no/utekontakten/",
 					"fetchedAt": "2026-11-18T13:46:47Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -829,7 +829,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:46:47Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -859,7 +859,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.hamar.kommune.no/utekontakten/",
 					"fetchedAt": "2026-11-18T13:46:47Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -902,7 +902,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:46:47Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -959,7 +959,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:31:28Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -996,7 +996,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:31:28Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1029,7 +1029,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.hamar.kommune.no/flyktninger-og-asylsokere/hamar-laeringssenter/",
 					"fetchedAt": "2026-11-18T13:31:28Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1061,7 +1061,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.hamar.kommune.no/flyktninger-og-asylsokere/hamar-laeringssenter/",
 					"fetchedAt": "2026-11-18T13:31:28Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1102,7 +1102,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:31:28Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1141,7 +1141,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:31:28Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1195,7 +1195,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:36:09Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1232,7 +1232,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:36:09Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1265,7 +1265,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.hamar.kommune.no/helseogomsorg/barn-unge-og-familie/barnevern/",
 					"fetchedAt": "2026-11-18T13:36:09Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1305,7 +1305,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:36:09Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1342,7 +1342,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:36:09Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1380,7 +1380,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:36:09Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1419,7 +1419,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:36:09Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1476,7 +1476,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:40:10Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1513,7 +1513,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:40:10Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1546,7 +1546,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.hamar.kommune.no/helsestasjon-for-barn/",
 					"fetchedAt": "2026-11-18T13:40:10Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1578,7 +1578,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.hamar.kommune.no/helsestasjon-for-barn/",
 					"fetchedAt": "2026-11-18T13:40:10Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1619,7 +1619,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:40:10Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1676,7 +1676,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:40:31Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1713,7 +1713,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:40:31Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1746,7 +1746,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.hamar.kommune.no/helsestasjon/",
 					"fetchedAt": "2026-11-18T13:40:31Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1778,7 +1778,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.hamar.kommune.no/helsestasjon/",
 					"fetchedAt": "2026-11-18T13:40:31Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1819,7 +1819,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:40:31Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1884,7 +1884,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:31:34Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1923,7 +1923,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:31:34Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1953,7 +1953,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.hamar.kommune.no/flyktninger-og-asylsokere/helsehjelp-til-flyktninger/",
 					"fetchedAt": "2026-11-18T13:31:34Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1985,7 +1985,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.hamar.kommune.no/flyktninger-og-asylsokere/helsehjelp-til-flyktninger/",
 					"fetchedAt": "2026-11-18T13:31:34Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2025,7 +2025,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:31:34Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2065,7 +2065,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:31:34Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2119,7 +2119,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:37:30Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2156,7 +2156,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:37:30Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2185,7 +2185,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.hamar.kommune.no/helseogomsorg/barn-unge-og-familie/tilbud-til-ungdom/slt-samordning-av-lokale-kriminalitetsforebyggende-tiltak/",
 					"fetchedAt": "2026-11-18T13:37:30Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2217,7 +2217,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.hamar.kommune.no/helseogomsorg/barn-unge-og-familie/tilbud-til-ungdom/slt-samordning-av-lokale-kriminalitetsforebyggende-tiltak/",
 					"fetchedAt": "2026-11-18T13:37:30Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2257,7 +2257,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:37:30Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2312,7 +2312,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:30:03Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2349,7 +2349,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:30:03Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2380,7 +2380,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.hamar.kommune.no/bolig-eiendom-og-utbygging/huseier/ved-og-andre-produkter-fra-olsrud/",
 					"fetchedAt": "2026-11-18T13:30:03Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2412,7 +2412,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.hamar.kommune.no/bolig-eiendom-og-utbygging/huseier/ved-og-andre-produkter-fra-olsrud/",
 					"fetchedAt": "2026-11-18T13:30:03Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2452,7 +2452,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:30:03Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2482,7 +2482,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.hamar.kommune.no/bolig-eiendom-og-utbygging/huseier/ved-og-andre-produkter-fra-olsrud/",
 					"fetchedAt": "2026-11-18T13:30:03Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2545,7 +2545,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:28:32Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2582,7 +2582,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:28:32Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2615,7 +2615,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.hamar.kommune.no/ankerskogen/frisklivssentralen/",
 					"fetchedAt": "2026-11-18T13:28:32Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2647,7 +2647,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.hamar.kommune.no/ankerskogen/frisklivssentralen/",
 					"fetchedAt": "2026-11-18T13:28:32Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2687,7 +2687,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:28:32Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2727,7 +2727,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:28:32Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2764,7 +2764,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:28:32Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2833,7 +2833,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:36:57Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2870,7 +2870,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:36:57Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2903,7 +2903,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.hamar.kommune.no/helseogomsorg/barn-unge-og-familie/individuell-plan-og-koordinator/",
 					"fetchedAt": "2026-11-18T13:36:57Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2935,7 +2935,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.hamar.kommune.no/helseogomsorg/barn-unge-og-familie/individuell-plan-og-koordinator/",
 					"fetchedAt": "2026-11-18T13:36:57Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2975,7 +2975,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:36:57Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3015,7 +3015,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:36:57Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3050,6 +3050,319 @@
 			}
 		},
 		{
+			"unitId": "org:816554322",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "816554322"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.bufdir.no/"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.bufdir.no/familie/familievernkontorer/oversikt/innlandet-ost/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Familievernkontoret Innlandet Øst",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.bufdir.no/familie/familievernkontorer/oversikt/innlandet-ost/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Familievernkontoret Innlandet Øst"
+						]
+					},
+					"fetchedAt": "2026-12-04T14:20:06Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"address": {
+					"status": "accepted",
+					"value": "Vangsvegen 121, 2318 HAMAR",
+					"origin": "register",
+					"addressId": "31092055",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/underenheter/816554322",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "816554322"
+					},
+					"fetchedAt": "2026-12-04T14:19:56Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"email": {
+					"status": "dropped",
+					"sourceUrl": "https://www.bufdir.no/familie/familievernkontorer/oversikt/innlandet-ost/",
+					"fetchedAt": "2026-12-04T14:20:06Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "drop",
+							"reason": "the email may be a person's own"
+						}
+					],
+					"reason": "safety: the email may be a person's own"
+				},
+				"website": {
+					"status": "review",
+					"value": "https://www.bufdir.no/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.bufdir.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn]"
+						]
+					},
+					"fetchedAt": "2026-12-04T14:19:56Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": false,
+							"onFail": "review",
+							"reason": "1 other source(s) disagree"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "agreement: 1 other source(s) disagree"
+				},
+				"lowThreshold": {
+					"status": "review",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://www.bufdir.no/familie/familievernkontorer/oversikt/innlandet-ost/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] trenger ikke henvisning for å komme til oss.",
+							"[navn] er gratis.",
+							"[navn] sint - gratis nettkurs i sinnemestring for foreldre (littsint.no)[navn] er et gratis nettkurs i sinnemestring for foreldre."
+						]
+					},
+					"fetchedAt": "2026-12-04T14:20:06Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "the referral quotes disagree or the negation is unclear"
+						}
+					],
+					"reason": "safety: the referral quotes disagree or the negation is unclear"
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "found only through a kommune link",
+				"suggestedCategories": [
+					"familie-og-barn"
+				]
+			}
+		},
+		{
+			"unitId": "org:832245992",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "832245992"
+				},
+				{
+					"kind": "page",
+					"ref": "https://mjosanker.no/"
+				}
+			],
+			"fields": {
+				"address": {
+					"status": "accepted",
+					"value": "Elise Kjøs gate 17, 2319 HAMAR",
+					"origin": "register",
+					"addressId": "31097235",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/underenheter/832245992",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "832245992"
+					},
+					"fetchedAt": "2026-12-04T14:22:08Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://mjosanker.no/",
+					"origin": "unitPage",
+					"sourceUrl": "https://mjosanker.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] hjelper mennesker som står utenfor arbeidslivet tilbake i jobb"
+						]
+					},
+					"fetchedAt": "2026-12-04T14:22:08Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "found only through a kommune link",
+				"suggestedCategories": []
+			}
+		},
+		{
 			"unitId": "org:873466022",
 			"sources": [
 				{
@@ -3074,7 +3387,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:41:14Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3111,7 +3424,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:41:14Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3140,7 +3453,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.hamar.kommune.no/krisesenter/",
 					"fetchedAt": "2026-11-18T13:41:14Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3173,7 +3486,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.hamar.kommune.no/krisesenter/",
 					"fetchedAt": "2026-11-18T13:41:14Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3213,7 +3526,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:41:14Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3252,7 +3565,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:41:14Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3316,7 +3629,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:28:52Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3375,7 +3688,7 @@
 						"recordId": "912314561"
 					},
 					"fetchedAt": "2026-11-18T13:28:50Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3414,7 +3727,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:28:50Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3449,6 +3762,104 @@
 			}
 		},
 		{
+			"unitId": "org:912406644",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "912406644"
+				},
+				{
+					"kind": "page",
+					"ref": "https://ammehjelpen.no/"
+				}
+			],
+			"fields": {
+				"address": {
+					"status": "accepted",
+					"value": "Lekeparkvegen 16B, 2319 HAMAR",
+					"origin": "register",
+					"addressId": "31108343",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/912406644",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "912406644"
+					},
+					"fetchedAt": "2026-12-04T14:18:14Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://ammehjelpen.no/",
+					"origin": "unitPage",
+					"sourceUrl": "https://ammehjelpen.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] https://ammehjelpen.no/kategori/[navn]/"
+						]
+					},
+					"fetchedAt": "2026-12-04T14:18:14Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "found only through a kommune link",
+				"suggestedCategories": [],
+				"providerType": "frivillig"
+			}
+		},
+		{
 			"unitId": "org:912984214",
 			"sources": [
 				{
@@ -3458,6 +3869,14 @@
 				{
 					"kind": "page",
 					"ref": "https://www.rodekors.no/hedmark"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.rodekors.no/"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.rodekors.no/lokalforeninger/hedmark/hamar/"
 				}
 			],
 			"fields": {
@@ -3473,7 +3892,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:22:57Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3511,7 +3930,7 @@
 						"recordId": "912984214"
 					},
 					"fetchedAt": "2026-11-18T13:22:57Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3538,8 +3957,40 @@
 						}
 					]
 				},
+				"email": {
+					"status": "dropped",
+					"sourceUrl": "https://www.rodekors.no/lokalforeninger/hedmark/hamar/",
+					"fetchedAt": "2026-12-04T14:18:27Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "drop",
+							"reason": "the email may be a person's own"
+						}
+					],
+					"reason": "safety: the email may be a person's own"
+				},
 				"website": {
-					"status": "accepted",
+					"status": "review",
 					"value": "https://www.rodekors.no/hedmark",
 					"origin": "unitPage",
 					"sourceUrl": "https://www.rodekors.no/hedmark",
@@ -3550,7 +4001,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:22:57Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3567,14 +4018,57 @@
 						},
 						{
 							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
+							"pass": false,
+							"onFail": "review",
+							"reason": "2 other source(s) disagree"
 						},
 						{
 							"gate": "safety",
 							"pass": true
 						}
-					]
+					],
+					"reason": "agreement: 2 other source(s) disagree"
+				},
+				"lowThreshold": {
+					"status": "review",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://www.rodekors.no/lokalforeninger/hedmark/hamar/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] ferieopphold for familier med svak økonomi.",
+							"[navn] er rusfritt og [navn]."
+						]
+					},
+					"fetchedAt": "2026-12-04T14:18:27Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "no quote on referral"
+						}
+					],
+					"reason": "safety: no quote on referral"
 				}
 			},
 			"inclusion": {
@@ -3601,7 +4095,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.hamarir.no/",
 					"fetchedAt": "2026-11-18T13:28:39Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3641,7 +4135,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:28:39Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3676,6 +4170,332 @@
 			}
 		},
 		{
+			"unitId": "org:916081944",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "916081944"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.rodekors.no/"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.rodekors.no/lokalforeninger/hedmark/hamar/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "review",
+					"value": "Hamar Røde Kors",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.rodekors.no/lokalforeninger/hedmark/hamar/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Hamar Røde Kors"
+						]
+					},
+					"fetchedAt": "2026-12-04T14:18:27Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "the page is shared by 4 units"
+				},
+				"address": {
+					"status": "accepted",
+					"value": "Stormyrvegen 9, 2315 HAMAR",
+					"origin": "register",
+					"addressId": "31091297",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/underenheter/916081944",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "916081944"
+					},
+					"fetchedAt": "2026-11-18T13:30:01Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"email": {
+					"status": "dropped",
+					"sourceUrl": "https://www.rodekors.no/lokalforeninger/hedmark/hamar/",
+					"fetchedAt": "2026-12-04T14:18:27Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "drop",
+							"reason": "the email may be a person's own"
+						}
+					],
+					"reason": "safety: the email may be a person's own"
+				},
+				"website": {
+					"status": "review",
+					"value": "https://www.rodekors.no/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.rodekors.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Røde Kors startsiden"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:30:01Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": false,
+							"onFail": "review",
+							"reason": "1 other source(s) disagree"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "agreement: 1 other source(s) disagree"
+				},
+				"lowThreshold": {
+					"status": "review",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://www.rodekors.no/lokalforeninger/hedmark/hamar/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] ferieopphold for familier med svak økonomi.",
+							"[navn] er rusfritt og [navn]."
+						]
+					},
+					"fetchedAt": "2026-12-04T14:18:27Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "no quote on referral"
+						}
+					],
+					"reason": "safety: no quote on referral"
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "found only through a kommune link",
+				"suggestedCategories": [],
+				"providerType": "frivillig"
+			}
+		},
+		{
+			"unitId": "org:917004358",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "917004358"
+				},
+				{
+					"kind": "page",
+					"ref": "https://innlandetfylke.no/tjenester/kulturarv/fredet-og-verneverdig/fredede-eller-verneverdige-hus-og-anlegg/"
+				},
+				{
+					"kind": "page",
+					"ref": "https://unginnlandet.no/ungdomsordninger/unginn"
+				},
+				{
+					"kind": "page",
+					"ref": "https://innlandetfylke.no/tjenester/veg-og-trafikk/trafikksikkerhet/ungdomstiltak/trygt-hjem/"
+				},
+				{
+					"kind": "page",
+					"ref": "https://innlandetfylke.no/tjenester/veg-og-trafikk/trafikksikkerhet/ungdomstiltak/trygt-hjem"
+				}
+			],
+			"fields": {
+				"website": {
+					"status": "review",
+					"value": "https://innlandetfylke.no/tjenester/kulturarv/fredet-og-verneverdig/fredede-eller-verneverdige-hus-og-anlegg/",
+					"origin": "unitPage",
+					"sourceUrl": "https://innlandetfylke.no/tjenester/kulturarv/fredet-og-verneverdig/fredede-eller-verneverdige-hus-og-anlegg/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Fredede og verneverdige hus"
+						]
+					},
+					"fetchedAt": "2026-12-04T14:21:44Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": false,
+							"onFail": "review",
+							"reason": "3 other source(s) disagree"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "agreement: 3 other source(s) disagree"
+				},
+				"lowThreshold": {
+					"status": "accepted",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://unginnlandet.no/ungdomsordninger/unginn",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] med 100 kroner i rabatt på inngang i mange svømmehaller og badeland i [navn] gjelder fortsatt."
+						]
+					},
+					"fetchedAt": "2026-12-04T14:21:55Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true,
+							"reason": "the service itself costs money"
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "found only through a kommune link",
+				"suggestedCategories": [],
+				"providerType": "frivillig"
+			}
+		},
+		{
 			"unitId": "org:918934065",
 			"sources": [
 				{
@@ -3700,7 +4520,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:28:36Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3759,7 +4579,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:28:39Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3796,7 +4616,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:28:39Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3836,7 +4656,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:28:39Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3895,7 +4715,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:07:03Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3924,7 +4744,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://norskbibliotekforening.no/region/nbf-innlandet/",
 					"fetchedAt": "2026-11-18T13:07:03Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3964,7 +4784,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:07:03Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4023,7 +4843,7 @@
 						"recordId": "921715323"
 					},
 					"fetchedAt": "2026-11-18T13:30:02Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4062,7 +4882,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:30:02Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4105,23 +4925,39 @@
 				},
 				{
 					"kind": "page",
+					"ref": "https://innlandetfylke.no/tjenester/kulturarv/fredet-og-verneverdig/fredede-eller-verneverdige-hus-og-anlegg/"
+				},
+				{
+					"kind": "page",
+					"ref": "https://unginnlandet.no/ungdomsordninger/unginn"
+				},
+				{
+					"kind": "page",
+					"ref": "https://innlandetfylke.no/tjenester/veg-og-trafikk/trafikksikkerhet/ungdomstiltak/trygt-hjem/"
+				},
+				{
+					"kind": "page",
+					"ref": "https://innlandetfylke.no/tjenester/veg-og-trafikk/trafikksikkerhet/ungdomstiltak/trygt-hjem"
+				},
+				{
+					"kind": "page",
 					"ref": "https://etbarnforlite.no/"
 				}
 			],
 			"fields": {
 				"website": {
-					"status": "accepted",
-					"value": "https://etbarnforlite.no/",
+					"status": "review",
+					"value": "https://innlandetfylke.no/tjenester/kulturarv/fredet-og-verneverdig/fredede-eller-verneverdige-hus-og-anlegg/",
 					"origin": "unitPage",
-					"sourceUrl": "https://etbarnforlite.no/",
+					"sourceUrl": "https://innlandetfylke.no/tjenester/kulturarv/fredet-og-verneverdig/fredede-eller-verneverdige-hus-og-anlegg/",
 					"evidence": {
 						"kind": "quote",
 						"quotes": [
-							"[navn] alle som mister barn, uansett dødsårsak eller alder"
+							"Fredede og verneverdige hus"
 						]
 					},
-					"fetchedAt": "2026-11-18T13:12:32Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"fetchedAt": "2026-12-04T14:21:44Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4138,28 +4974,30 @@
 						},
 						{
 							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
+							"pass": false,
+							"onFail": "review",
+							"reason": "4 other source(s) disagree"
 						},
 						{
 							"gate": "safety",
 							"pass": true
 						}
-					]
+					],
+					"reason": "agreement: 4 other source(s) disagree"
 				},
 				"lowThreshold": {
 					"status": "accepted",
 					"value": false,
 					"origin": "unitPage",
-					"sourceUrl": "https://etbarnforlite.no/",
+					"sourceUrl": "https://unginnlandet.no/ungdomsordninger/unginn",
 					"evidence": {
 						"kind": "quote",
 						"quotes": [
-							"[navn] medlem nå – kun kr 50,- ut året https://etbarnforlite.no/[navn]-medlem-na-kun-kr-50-ut-aret-3/"
+							"[navn] med 100 kroner i rabatt på inngang i mange svømmehaller og badeland i [navn] gjelder fortsatt."
 						]
 					},
-					"fetchedAt": "2026-11-18T13:12:32Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"fetchedAt": "2026-12-04T14:21:55Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4188,7 +5026,307 @@
 			},
 			"inclusion": {
 				"status": "review",
-				"reason": "no known category",
+				"reason": "two or more register units share the page",
+				"suggestedCategories": [],
+				"providerType": "frivillig"
+			}
+		},
+		{
+			"unitId": "org:927469227",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "927469227"
+				},
+				{
+					"kind": "page",
+					"ref": "https://innlandetfylke.no/tjenester/kulturarv/fredet-og-verneverdig/fredede-eller-verneverdige-hus-og-anlegg/"
+				},
+				{
+					"kind": "page",
+					"ref": "https://unginnlandet.no/ungdomsordninger/unginn"
+				},
+				{
+					"kind": "page",
+					"ref": "https://innlandetfylke.no/tjenester/veg-og-trafikk/trafikksikkerhet/ungdomstiltak/trygt-hjem/"
+				},
+				{
+					"kind": "page",
+					"ref": "https://innlandetfylke.no/tjenester/veg-og-trafikk/trafikksikkerhet/ungdomstiltak/trygt-hjem"
+				}
+			],
+			"fields": {
+				"address": {
+					"status": "accepted",
+					"value": "Engomsvingen 14, 2309 HAMAR",
+					"origin": "register",
+					"addressId": "51165757",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/underenheter/927469227",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "927469227"
+					},
+					"fetchedAt": "2026-12-04T14:21:44Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "review",
+					"value": "https://innlandetfylke.no/tjenester/kulturarv/fredet-og-verneverdig/fredede-eller-verneverdige-hus-og-anlegg/",
+					"origin": "unitPage",
+					"sourceUrl": "https://innlandetfylke.no/tjenester/kulturarv/fredet-og-verneverdig/fredede-eller-verneverdige-hus-og-anlegg/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Fredede og verneverdige hus"
+						]
+					},
+					"fetchedAt": "2026-12-04T14:21:44Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": false,
+							"onFail": "review",
+							"reason": "3 other source(s) disagree"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "agreement: 3 other source(s) disagree"
+				},
+				"lowThreshold": {
+					"status": "accepted",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://unginnlandet.no/ungdomsordninger/unginn",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] med 100 kroner i rabatt på inngang i mange svømmehaller og badeland i [navn] gjelder fortsatt."
+						]
+					},
+					"fetchedAt": "2026-12-04T14:21:55Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true,
+							"reason": "the service itself costs money"
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "found only through a kommune link",
+				"suggestedCategories": [],
+				"providerType": "frivillig"
+			}
+		},
+		{
+			"unitId": "org:927921685",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "927921685"
+				},
+				{
+					"kind": "page",
+					"ref": "https://innlandetfylke.no/tjenester/kulturarv/fredet-og-verneverdig/fredede-eller-verneverdige-hus-og-anlegg/"
+				},
+				{
+					"kind": "page",
+					"ref": "https://unginnlandet.no/ungdomsordninger/unginn"
+				},
+				{
+					"kind": "page",
+					"ref": "https://innlandetfylke.no/tjenester/veg-og-trafikk/trafikksikkerhet/ungdomstiltak/trygt-hjem/"
+				},
+				{
+					"kind": "page",
+					"ref": "https://innlandetfylke.no/tjenester/veg-og-trafikk/trafikksikkerhet/ungdomstiltak/trygt-hjem"
+				}
+			],
+			"fields": {
+				"address": {
+					"status": "accepted",
+					"value": "Bjørgedalsvegen 1000, 2323 INGEBERG",
+					"origin": "register",
+					"addressId": "31108402",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/927921685",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "927921685"
+					},
+					"fetchedAt": "2026-12-04T14:21:44Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "review",
+					"value": "https://innlandetfylke.no/tjenester/kulturarv/fredet-og-verneverdig/fredede-eller-verneverdige-hus-og-anlegg/",
+					"origin": "unitPage",
+					"sourceUrl": "https://innlandetfylke.no/tjenester/kulturarv/fredet-og-verneverdig/fredede-eller-verneverdige-hus-og-anlegg/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Fredede og verneverdige hus"
+						]
+					},
+					"fetchedAt": "2026-12-04T14:21:44Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": false,
+							"onFail": "review",
+							"reason": "3 other source(s) disagree"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "agreement: 3 other source(s) disagree"
+				},
+				"lowThreshold": {
+					"status": "accepted",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://unginnlandet.no/ungdomsordninger/unginn",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] med 100 kroner i rabatt på inngang i mange svømmehaller og badeland i [navn] gjelder fortsatt."
+						]
+					},
+					"fetchedAt": "2026-12-04T14:21:55Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true,
+							"reason": "the service itself costs money"
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "found only through a kommune link",
 				"suggestedCategories": [],
 				"providerType": "frivillig"
 			}
@@ -4218,7 +5356,7 @@
 						"recordId": "933632695"
 					},
 					"fetchedAt": "2026-11-18T13:29:17Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4257,7 +5395,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:29:17Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4292,6 +5430,289 @@
 			}
 		},
 		{
+			"unitId": "org:937814984",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "937814984"
+				},
+				{
+					"kind": "page",
+					"ref": "https://fysio.no/"
+				},
+				{
+					"kind": "page",
+					"ref": "https://fysio.no/fagfelt/barne-og-ungdomsfysioterapi/brosjyrer-og-nyttige-lenker"
+				}
+			],
+			"fields": {
+				"address": {
+					"status": "accepted",
+					"value": "Storhamargata 120, 2315 HAMAR",
+					"origin": "register",
+					"addressId": "31091288",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/underenheter/937814984",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "937814984"
+					},
+					"fetchedAt": "2026-12-04T14:18:15Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "review",
+					"value": "https://fysio.no/",
+					"origin": "unitPage",
+					"sourceUrl": "https://fysio.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] i alle ledd"
+						]
+					},
+					"fetchedAt": "2026-12-04T14:18:15Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": false,
+							"onFail": "review",
+							"reason": "1 other source(s) disagree"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "agreement: 1 other source(s) disagree"
+				},
+				"lowThreshold": {
+					"status": "accepted",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://fysio.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn], egenandeler og refusjon fra [navn] https://fysio.no/naering-og-drift/[navn]-egenandeler-og-refusjon-fra-[navn]",
+							"[navn] på [navn] for å innføre begrenset henvisningsrett til fysioterapeuter https://fysio.no/aktuelt/[navn]-p%C3%A5-[navn]-for-%C3%A5-innf%C3%B8re-begrenset-henvisningsrett-for-fysioterapeuter"
+						]
+					},
+					"fetchedAt": "2026-12-04T14:18:15Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true,
+							"reason": "needs a vedtak or a referral"
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "found only through a kommune link",
+				"suggestedCategories": []
+			}
+		},
+		{
+			"unitId": "org:970029028",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "970029028"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.dnt.no/"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.dnt.no/hht"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Hamar og Hedemarken Turistforening",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.dnt.no/hht",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Hamar og Hedemarken Turistforening"
+						]
+					},
+					"fetchedAt": "2026-12-04T14:21:45Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"address": {
+					"status": "accepted",
+					"value": "Strandgata 45, 2317 HAMAR",
+					"origin": "register",
+					"addressId": "31091313",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/970029028",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "970029028"
+					},
+					"fetchedAt": "2026-11-18T13:11:27Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "review",
+					"value": "https://www.dnt.no/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.dnt.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] med DNT"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:11:27Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": false,
+							"onFail": "review",
+							"reason": "1 other source(s) disagree"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "agreement: 1 other source(s) disagree"
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "found only through a kommune link",
+				"suggestedCategories": [],
+				"providerType": "frivillig"
+			}
+		},
+		{
 			"unitId": "org:971292385",
 			"sources": [
 				{
@@ -4316,7 +5737,7 @@
 						"recordId": "971292385"
 					},
 					"fetchedAt": "2026-11-18T13:18:00Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4355,7 +5776,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:18:00Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4399,6 +5820,14 @@
 				{
 					"kind": "page",
 					"ref": "https://www.rodekors.no/hedmark"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.rodekors.no/"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.rodekors.no/lokalforeninger/hedmark/hamar/"
 				}
 			],
 			"fields": {
@@ -4414,7 +5843,179 @@
 						"recordId": "974131188"
 					},
 					"fetchedAt": "2026-11-18T13:22:57Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"email": {
+					"status": "dropped",
+					"sourceUrl": "https://www.rodekors.no/lokalforeninger/hedmark/hamar/",
+					"fetchedAt": "2026-12-04T14:18:27Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "drop",
+							"reason": "the email may be a person's own"
+						}
+					],
+					"reason": "safety: the email may be a person's own"
+				},
+				"website": {
+					"status": "review",
+					"value": "https://www.rodekors.no/hedmark",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.rodekors.no/hedmark",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn]"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:22:57Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": false,
+							"onFail": "review",
+							"reason": "2 other source(s) disagree"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "agreement: 2 other source(s) disagree"
+				},
+				"lowThreshold": {
+					"status": "review",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://www.rodekors.no/lokalforeninger/hedmark/hamar/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] ferieopphold for familier med svak økonomi.",
+							"[navn] er rusfritt og [navn]."
+						]
+					},
+					"fetchedAt": "2026-12-04T14:18:27Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "no quote on referral"
+						}
+					],
+					"reason": "safety: no quote on referral"
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "two or more register units share the page",
+				"suggestedCategories": []
+			}
+		},
+		{
+			"unitId": "org:974297280",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "974297280"
+				},
+				{
+					"kind": "page",
+					"ref": "https://mjosanker.no/"
+				}
+			],
+			"fields": {
+				"address": {
+					"status": "accepted",
+					"value": "Elise Kjøs gate 17, 2319 HAMAR",
+					"origin": "register",
+					"addressId": "31097235",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/underenheter/974297280",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "974297280"
+					},
+					"fetchedAt": "2026-12-04T14:22:08Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4443,17 +6044,17 @@
 				},
 				"website": {
 					"status": "accepted",
-					"value": "https://www.rodekors.no/hedmark",
+					"value": "https://mjosanker.no/",
 					"origin": "unitPage",
-					"sourceUrl": "https://www.rodekors.no/hedmark",
+					"sourceUrl": "https://mjosanker.no/",
 					"evidence": {
 						"kind": "quote",
 						"quotes": [
-							"[navn]"
+							"[navn] hjelper mennesker som står utenfor arbeidslivet tilbake i jobb"
 						]
 					},
-					"fetchedAt": "2026-11-18T13:22:57Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"fetchedAt": "2026-12-04T14:22:08Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4482,7 +6083,7 @@
 			},
 			"inclusion": {
 				"status": "review",
-				"reason": "two or more register units share the page",
+				"reason": "found only through a kommune link",
 				"suggestedCategories": []
 			}
 		},
@@ -4511,7 +6112,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:17:32Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4548,7 +6149,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:17:32Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4586,7 +6187,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:17:32Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4647,7 +6248,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:16:08Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4688,7 +6289,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:16:08Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4717,7 +6318,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://kna.no/avdeling/kna-hedmark/",
 					"fetchedAt": "2026-11-18T13:16:08Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4757,7 +6358,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:16:08Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4792,6 +6393,258 @@
 			}
 		},
 		{
+			"unitId": "org:983604447",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "983604447"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.lhl.no/"
+				}
+			],
+			"fields": {
+				"address": {
+					"status": "review",
+					"value": "Drengestua",
+					"origin": "register",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/983604447",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "983604447"
+					},
+					"fetchedAt": "2026-11-18T13:29:30Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": false,
+							"onFail": "review",
+							"reason": "Kartverket does not know the address"
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "validity: Kartverket does not know the address"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.lhl.no/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.lhl.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"LHL - et bedre liv"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:29:30Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"lowThreshold": {
+					"status": "review",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://www.lhl.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] er [navn], og vi har taushetsplikt.",
+							"[navn]"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:29:30Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "no quote on referral"
+						}
+					],
+					"reason": "safety: no quote on referral"
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "found only through a kommune link",
+				"suggestedCategories": [],
+				"providerType": "frivillig"
+			}
+		},
+		{
+			"unitId": "org:985581959",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "985581959"
+				},
+				{
+					"kind": "page",
+					"ref": "https://innlandetfylke.no/tjenester/kulturarv/fredet-og-verneverdig/fredede-eller-verneverdige-hus-og-anlegg/"
+				},
+				{
+					"kind": "page",
+					"ref": "https://unginnlandet.no/ungdomsordninger/unginn"
+				},
+				{
+					"kind": "page",
+					"ref": "https://innlandetfylke.no/tjenester/veg-og-trafikk/trafikksikkerhet/ungdomstiltak/trygt-hjem/"
+				},
+				{
+					"kind": "page",
+					"ref": "https://innlandetfylke.no/tjenester/veg-og-trafikk/trafikksikkerhet/ungdomstiltak/trygt-hjem"
+				}
+			],
+			"fields": {
+				"website": {
+					"status": "review",
+					"value": "https://innlandetfylke.no/tjenester/kulturarv/fredet-og-verneverdig/fredede-eller-verneverdige-hus-og-anlegg/",
+					"origin": "unitPage",
+					"sourceUrl": "https://innlandetfylke.no/tjenester/kulturarv/fredet-og-verneverdig/fredede-eller-verneverdige-hus-og-anlegg/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Fredede og verneverdige hus"
+						]
+					},
+					"fetchedAt": "2026-12-04T14:21:44Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": false,
+							"onFail": "review",
+							"reason": "3 other source(s) disagree"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "agreement: 3 other source(s) disagree"
+				},
+				"lowThreshold": {
+					"status": "accepted",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://unginnlandet.no/ungdomsordninger/unginn",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] med 100 kroner i rabatt på inngang i mange svømmehaller og badeland i [navn] gjelder fortsatt."
+						]
+					},
+					"fetchedAt": "2026-12-04T14:21:55Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true,
+							"reason": "the service itself costs money"
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "found only through a kommune link",
+				"suggestedCategories": [],
+				"providerType": "frivillig"
+			}
+		},
+		{
 			"unitId": "org:985878080",
 			"sources": [
 				{
@@ -4816,7 +6669,7 @@
 						"recordId": "985878080"
 					},
 					"fetchedAt": "2026-11-18T13:06:36Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4855,7 +6708,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:06:36Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4914,7 +6767,7 @@
 						"recordId": "986273026"
 					},
 					"fetchedAt": "2026-11-18T13:29:08Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4953,7 +6806,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:29:08Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5019,7 +6872,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:35:38Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5048,7 +6901,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.hamar.kommune.no/frivillighet/hamar-frivilligsentral/",
 					"fetchedAt": "2026-11-18T13:35:38Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5080,7 +6933,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.hamar.kommune.no/frivillighet/hamar-frivilligsentral/",
 					"fetchedAt": "2026-11-18T13:35:38Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5120,7 +6973,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:35:38Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5161,7 +7014,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:35:38Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5194,11 +7047,238 @@
 			}
 		},
 		{
+			"unitId": "org:989472186",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "989472186"
+				},
+				{
+					"kind": "page",
+					"ref": "https://kreftforeningen.no/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "review",
+					"value": "Kreftforeningen",
+					"origin": "unitPage",
+					"sourceUrl": "https://kreftforeningen.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Kreftforeningen"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:17:23Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "the page is shared by 2 units"
+				},
+				"address": {
+					"status": "accepted",
+					"value": "Strandgata 65, 2317 HAMAR",
+					"origin": "register",
+					"addressId": "31091319",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/underenheter/989472186",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "989472186"
+					},
+					"fetchedAt": "2026-11-18T13:17:23Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"email": {
+					"status": "dropped",
+					"sourceUrl": "https://kreftforeningen.no/",
+					"fetchedAt": "2026-11-18T13:17:23Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": false,
+							"onFail": "review",
+							"reason": "1 other source(s) disagree"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "drop",
+							"reason": "the email may be a person's own"
+						}
+					],
+					"reason": "safety: the email may be a person's own"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://kreftforeningen.no/",
+					"origin": "unitPage",
+					"sourceUrl": "https://kreftforeningen.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Kreftforeningen"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:17:23Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"lowThreshold": {
+					"status": "review",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://kreftforeningen.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] tilbudene er gratis.",
+							"[navn] hjelper deg med [navn] spørsmål om kreft, helt gratis.",
+							"[navn] rettshjelp [navn] rettshjelp er et gratis tilbud til deg som er kreftpasient eller pårørende som har juridiske spørsmål.",
+							"[navn] er en gratis møteplass på de største sykehusene i landet for [navn] som er rammet av kreft."
+						]
+					},
+					"fetchedAt": "2026-11-18T13:17:23Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "no quote on referral"
+						}
+					],
+					"reason": "safety: no quote on referral"
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "found only through a kommune link",
+				"suggestedCategories": []
+			}
+		},
+		{
 			"unitId": "org:989970429",
 			"sources": [
 				{
 					"kind": "brreg",
 					"ref": "989970429"
+				},
+				{
+					"kind": "page",
+					"ref": "https://innlandetfylke.no/tjenester/kulturarv/fredet-og-verneverdig/fredede-eller-verneverdige-hus-og-anlegg/"
+				},
+				{
+					"kind": "page",
+					"ref": "https://unginnlandet.no/ungdomsordninger/unginn"
+				},
+				{
+					"kind": "page",
+					"ref": "https://innlandetfylke.no/tjenester/veg-og-trafikk/trafikksikkerhet/ungdomstiltak/trygt-hjem/"
+				},
+				{
+					"kind": "page",
+					"ref": "https://innlandetfylke.no/tjenester/veg-og-trafikk/trafikksikkerhet/ungdomstiltak/trygt-hjem"
 				},
 				{
 					"kind": "page",
@@ -5217,8 +7297,8 @@
 						"register": "brreg",
 						"recordId": "989970429"
 					},
-					"fetchedAt": "2026-11-18T13:09:02Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"fetchedAt": "2026-12-04T14:21:44Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5257,7 +7337,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:09:02Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5283,18 +7363,18 @@
 					]
 				},
 				"website": {
-					"status": "accepted",
-					"value": "https://www.adhdnorge.no/",
+					"status": "review",
+					"value": "https://innlandetfylke.no/tjenester/kulturarv/fredet-og-verneverdig/fredede-eller-verneverdige-hus-og-anlegg/",
 					"origin": "unitPage",
-					"sourceUrl": "https://www.adhdnorge.no/",
+					"sourceUrl": "https://innlandetfylke.no/tjenester/kulturarv/fredet-og-verneverdig/fredede-eller-verneverdige-hus-og-anlegg/",
 					"evidence": {
 						"kind": "quote",
 						"quotes": [
-							"[navn] Norge er en medlems- og interesseorganisasjon for mennesker med [navn], deres foresatte og familier og andre som har interesse for [navn]."
+							"Fredede og verneverdige hus"
 						]
 					},
-					"fetchedAt": "2026-11-18T13:09:02Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"fetchedAt": "2026-12-04T14:21:44Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5311,28 +7391,30 @@
 						},
 						{
 							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
+							"pass": false,
+							"onFail": "review",
+							"reason": "4 other source(s) disagree"
 						},
 						{
 							"gate": "safety",
 							"pass": true
 						}
-					]
+					],
+					"reason": "agreement: 4 other source(s) disagree"
 				},
 				"lowThreshold": {
-					"status": "review",
+					"status": "accepted",
 					"value": false,
 					"origin": "unitPage",
-					"sourceUrl": "https://www.adhdnorge.no/",
+					"sourceUrl": "https://unginnlandet.no/ungdomsordninger/unginn",
 					"evidence": {
 						"kind": "quote",
 						"quotes": [
-							"[navn] på kunnskap er et gratis verktøy for fagfolk som jobber med mennesker med samtidig [navn] og rusutfordringer."
+							"[navn] med 100 kroner i rabatt på inngang i mange svømmehaller og badeland i [navn] gjelder fortsatt."
 						]
 					},
-					"fetchedAt": "2026-11-18T13:09:02Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"fetchedAt": "2026-12-04T14:21:55Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5353,17 +7435,15 @@
 						},
 						{
 							"gate": "safety",
-							"pass": false,
-							"onFail": "review",
-							"reason": "no quote on referral"
+							"pass": true,
+							"reason": "the service itself costs money"
 						}
-					],
-					"reason": "safety: no quote on referral"
+					]
 				}
 			},
 			"inclusion": {
 				"status": "review",
-				"reason": "no known category",
+				"reason": "two or more register units share the page",
 				"suggestedCategories": [],
 				"providerType": "frivillig"
 			}
@@ -5401,7 +7481,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:24:12Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5439,7 +7519,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:24:12Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5476,7 +7556,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:24:12Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5513,7 +7593,7 @@
 						"recordId": "0403"
 					},
 					"fetchedAt": "2026-11-18T13:24:12Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5554,7 +7634,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:24:12Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5591,7 +7671,7 @@
 						"recordId": "0403"
 					},
 					"fetchedAt": "2026-11-18T13:24:12Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5630,7 +7710,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:24:12Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5689,7 +7769,7 @@
 						"recordId": "990310009"
 					},
 					"fetchedAt": "2026-11-18T13:04:48Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5728,7 +7808,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:04:48Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5765,6 +7845,144 @@
 			}
 		},
 		{
+			"unitId": "org:992191007",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "992191007"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.rodekors.no/"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.rodekors.no/lokalforeninger/hedmark/hamar/"
+				}
+			],
+			"fields": {
+				"email": {
+					"status": "dropped",
+					"sourceUrl": "https://www.rodekors.no/lokalforeninger/hedmark/hamar/",
+					"fetchedAt": "2026-12-04T14:18:27Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "drop",
+							"reason": "the email may be a person's own"
+						}
+					],
+					"reason": "safety: the email may be a person's own"
+				},
+				"website": {
+					"status": "review",
+					"value": "https://www.rodekors.no/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.rodekors.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Røde Kors startsiden"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:30:01Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": false,
+							"onFail": "review",
+							"reason": "1 other source(s) disagree"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "agreement: 1 other source(s) disagree"
+				},
+				"lowThreshold": {
+					"status": "review",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://www.rodekors.no/lokalforeninger/hedmark/hamar/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] ferieopphold for familier med svak økonomi.",
+							"[navn] er rusfritt og [navn]."
+						]
+					},
+					"fetchedAt": "2026-12-04T14:18:27Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "no quote on referral"
+						}
+					],
+					"reason": "safety: no quote on referral"
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "found only through a kommune link",
+				"suggestedCategories": [],
+				"providerType": "frivillig"
+			}
+		},
+		{
 			"unitId": "org:992347783",
 			"sources": [
 				{
@@ -5788,7 +8006,7 @@
 						"recordId": "992347783"
 					},
 					"fetchedAt": "2026-11-18T13:28:43Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5830,7 +8048,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:28:43Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5889,7 +8107,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:28:27Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5947,7 +8165,7 @@
 						"recordId": "993015474"
 					},
 					"fetchedAt": "2026-11-18T13:28:44Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5981,7 +8199,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.la3r.no/",
 					"fetchedAt": "2026-11-18T13:28:44Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -6021,7 +8239,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:28:44Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -6080,7 +8298,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:28:59Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -6116,7 +8334,7 @@
 						"recordId": "993189790"
 					},
 					"fetchedAt": "2026-11-18T13:28:59Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -6158,7 +8376,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:28:59Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -6217,7 +8435,7 @@
 						"recordId": "993422703"
 					},
 					"fetchedAt": "2026-11-18T13:07:01Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -6256,7 +8474,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:07:01Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -6293,7 +8511,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:07:01Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -6331,7 +8549,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:07:01Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -6390,7 +8608,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:29:05Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -6419,7 +8637,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.ungdomslag.no/lag/solja",
 					"fetchedAt": "2026-11-18T13:29:05Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -6459,7 +8677,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:29:05Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -6499,7 +8717,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:29:05Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -6558,7 +8776,7 @@
 						"recordId": "994566806"
 					},
 					"fetchedAt": "2026-11-18T13:15:25Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -6597,7 +8815,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:15:25Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -6636,7 +8854,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:15:25Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -6695,7 +8913,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:28:38Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -6738,6 +8956,10 @@
 				},
 				{
 					"kind": "page",
+					"ref": "https://kreftforeningen.no/"
+				},
+				{
+					"kind": "page",
 					"ref": "https://www.lymfekreft.no/"
 				}
 			],
@@ -6753,8 +8975,8 @@
 						"register": "brreg",
 						"recordId": "994809555"
 					},
-					"fetchedAt": "2026-11-18T13:06:31Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"fetchedAt": "2026-11-18T13:17:23Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -6781,19 +9003,52 @@
 						}
 					]
 				},
+				"email": {
+					"status": "dropped",
+					"sourceUrl": "https://kreftforeningen.no/",
+					"fetchedAt": "2026-11-18T13:17:23Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": false,
+							"onFail": "review",
+							"reason": "1 other source(s) disagree"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "drop",
+							"reason": "the email may be a person's own"
+						}
+					],
+					"reason": "safety: the email may be a person's own"
+				},
 				"website": {
-					"status": "accepted",
-					"value": "https://www.lymfekreft.no/",
+					"status": "review",
+					"value": "https://kreftforeningen.no/",
 					"origin": "unitPage",
-					"sourceUrl": "https://www.lymfekreft.no/",
+					"sourceUrl": "https://kreftforeningen.no/",
 					"evidence": {
 						"kind": "quote",
 						"quotes": [
-							"[navn] håper at alle som kommer etter meg og får den grusomme kreftbeskjeden, kommer til å få den beste behandlingen her i [navn]. [navn] bør [navn] ta seg råd til."
+							"Kreftforeningen"
 						]
 					},
-					"fetchedAt": "2026-11-18T13:06:31Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"fetchedAt": "2026-11-18T13:17:23Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -6810,28 +9065,33 @@
 						},
 						{
 							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
+							"pass": false,
+							"onFail": "review",
+							"reason": "1 other source(s) disagree"
 						},
 						{
 							"gate": "safety",
 							"pass": true
 						}
-					]
+					],
+					"reason": "agreement: 1 other source(s) disagree"
 				},
 				"lowThreshold": {
-					"status": "accepted",
+					"status": "review",
 					"value": false,
 					"origin": "unitPage",
-					"sourceUrl": "https://www.lymfekreft.no/",
+					"sourceUrl": "https://kreftforeningen.no/",
 					"evidence": {
 						"kind": "quote",
 						"quotes": [
-							"[navn] koster nå kun 50 kr ut året!"
+							"[navn] tilbudene er gratis.",
+							"[navn] hjelper deg med [navn] spørsmål om kreft, helt gratis.",
+							"[navn] rettshjelp [navn] rettshjelp er et gratis tilbud til deg som er kreftpasient eller pårørende som har juridiske spørsmål.",
+							"[navn] er en gratis møteplass på de største sykehusene i landet for [navn] som er rammet av kreft."
 						]
 					},
-					"fetchedAt": "2026-11-18T13:06:31Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"fetchedAt": "2026-11-18T13:17:23Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -6852,15 +9112,17 @@
 						},
 						{
 							"gate": "safety",
-							"pass": true,
-							"reason": "the service itself costs money"
+							"pass": false,
+							"onFail": "review",
+							"reason": "no quote on referral"
 						}
-					]
+					],
+					"reason": "safety: no quote on referral"
 				}
 			},
 			"inclusion": {
 				"status": "review",
-				"reason": "no known category",
+				"reason": "two or more register units share the page",
 				"suggestedCategories": [],
 				"providerType": "frivillig"
 			}
@@ -6890,7 +9152,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:28:47Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -6949,7 +9211,7 @@
 						"recordId": "997523393"
 					},
 					"fetchedAt": "2026-11-18T13:28:57Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -6988,7 +9250,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:28:57Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -7039,7 +9301,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://hamar.telepensjonistene.no/",
 					"fetchedAt": "2026-11-18T13:26:25Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -7080,7 +9342,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:26:25Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -7139,7 +9401,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:07:29Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -7168,7 +9430,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://naturvernforbundet.no/innlandet/lokallag/hamar-og-omegn/",
 					"fetchedAt": "2026-11-18T13:07:29Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -7208,7 +9470,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:07:29Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -7267,7 +9529,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:29:10Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -7305,7 +9567,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:29:10Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -7364,7 +9626,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:28:17Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -7419,7 +9681,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:28:37Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -7456,7 +9718,7 @@
 						"recordId": "970540008"
 					},
 					"fetchedAt": "2026-11-18T13:28:37Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -7487,7 +9749,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.hamar.kommune.no/beredskap/situasjonen-i-ukraina/har-du-en-bolig-a-leie-ut/",
 					"fetchedAt": "2026-11-18T13:28:37Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -7527,7 +9789,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:28:37Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -7582,7 +9844,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:28:58Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -7619,7 +9881,7 @@
 						"recordId": "970540008"
 					},
 					"fetchedAt": "2026-11-18T13:28:58Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -7650,7 +9912,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.hamar.kommune.no/bolig-eiendom-og-utbygging/bymodell/",
 					"fetchedAt": "2026-11-18T13:28:58Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -7690,7 +9952,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:28:58Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -7728,7 +9990,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:28:58Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -7782,7 +10044,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:29:25Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -7819,7 +10081,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:29:25Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -7849,7 +10111,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.hamar.kommune.no/bolig-eiendom-og-utbygging/huseier/eiendomsskatt-1/",
 					"fetchedAt": "2026-11-18T13:29:25Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -7890,7 +10152,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:29:25Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -7929,7 +10191,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:29:25Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -7984,7 +10246,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:29:36Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -8021,7 +10283,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:29:36Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -8050,7 +10312,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.hamar.kommune.no/bolig-eiendom-og-utbygging/huseier/hjelp-til-a-bo/kommunal-bolig/",
 					"fetchedAt": "2026-11-18T13:29:36Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -8090,7 +10352,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:29:36Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -8128,7 +10390,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:29:36Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -8183,7 +10445,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:30:35Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -8220,7 +10482,7 @@
 						"recordId": "970540008"
 					},
 					"fetchedAt": "2026-11-18T13:30:35Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -8251,7 +10513,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.hamar.kommune.no/bolig-eiendom-og-utbygging/sentrumsutvikling/ny-sentrumsplan/",
 					"fetchedAt": "2026-11-18T13:30:35Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -8292,7 +10554,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:30:35Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -8347,7 +10609,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:31:44Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -8384,7 +10646,7 @@
 						"recordId": "970540008"
 					},
 					"fetchedAt": "2026-11-18T13:31:44Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -8415,7 +10677,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.hamar.kommune.no/flyktninger-og-asylsokere/situasjonen-i-ukraina/har-du-en-bolig-a-leie-ut/",
 					"fetchedAt": "2026-11-18T13:31:44Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -8455,7 +10717,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:31:44Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -8510,7 +10772,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:35:32Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -8547,7 +10809,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:35:32Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -8587,7 +10849,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:35:32Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -8626,7 +10888,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:35:32Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -8681,7 +10943,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:36:20Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -8718,7 +10980,7 @@
 						"recordId": "970540008"
 					},
 					"fetchedAt": "2026-11-18T13:36:20Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -8757,7 +11019,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:36:20Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -8814,7 +11076,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:36:36Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -8851,7 +11113,7 @@
 						"recordId": "970540008"
 					},
 					"fetchedAt": "2026-11-18T13:36:36Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -8890,7 +11152,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:36:36Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -8929,7 +11191,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:36:36Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -8986,7 +11248,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:36:41Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -9023,7 +11285,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:36:41Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -9064,7 +11326,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:36:41Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -9101,7 +11363,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:36:41Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -9139,7 +11401,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:36:41Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -9196,7 +11458,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:36:47Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -9233,7 +11495,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:36:47Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -9273,7 +11535,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:36:47Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -9310,7 +11572,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:36:47Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -9365,7 +11627,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:37:46Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -9402,7 +11664,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:37:46Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -9431,7 +11693,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.hamar.kommune.no/helseogomsorg/barn-unge-og-familie/tilbud-til-ungdom/slt-samordning-av-lokale-kriminalitetsforebyggende-tiltak/politikontakten/",
 					"fetchedAt": "2026-11-18T13:37:46Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -9471,7 +11733,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:37:46Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -9526,7 +11788,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:38:12Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -9563,7 +11825,7 @@
 						"recordId": "970540008"
 					},
 					"fetchedAt": "2026-11-18T13:38:12Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -9602,7 +11864,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:38:12Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -9639,7 +11901,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:38:12Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -9679,7 +11941,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:38:12Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -9736,7 +11998,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:38:23Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -9773,7 +12035,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:38:23Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -9802,7 +12064,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.hamar.kommune.no/helseogomsorg/hjelp-til-a-bo/kommunal-bolig/",
 					"fetchedAt": "2026-11-18T13:38:23Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -9842,7 +12104,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:38:23Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -9880,7 +12142,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:38:23Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -9935,7 +12197,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:38:50Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -9972,7 +12234,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:38:50Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -10003,7 +12265,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.hamar.kommune.no/helseogomsorg/psykisk-helse-og-rus-voksne/kontakt-oss/",
 					"fetchedAt": "2026-11-18T13:38:50Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -10043,7 +12305,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:38:50Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -10084,7 +12346,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:38:50Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -10141,7 +12403,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:39:00Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -10178,7 +12440,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:39:00Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -10210,7 +12472,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.hamar.kommune.no/helseogomsorg/psykisk-helse-og-rus-voksne/rask-psykisk-helsehjelp/",
 					"fetchedAt": "2026-11-18T13:39:00Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -10250,7 +12512,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:39:00Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -10291,7 +12553,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:39:00Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -10348,7 +12610,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:39:06Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -10385,7 +12647,7 @@
 						"recordId": "970540008"
 					},
 					"fetchedAt": "2026-11-18T13:39:06Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -10416,7 +12678,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.hamar.kommune.no/helseogomsorg/psykisk-helse-og-rus-voksne/rus-i-ungdomstiden/",
 					"fetchedAt": "2026-11-18T13:39:06Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -10457,7 +12719,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:39:06Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -10495,7 +12757,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:39:06Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -10552,7 +12814,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:39:11Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -10589,7 +12851,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:39:11Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -10621,7 +12883,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.hamar.kommune.no/helseogomsorg/psykisk-helse-og-rus-voksne/tjeneste-psykisk-helse-og-rus/",
 					"fetchedAt": "2026-11-18T13:39:11Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -10661,7 +12923,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:39:11Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -10691,7 +12953,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.hamar.kommune.no/helseogomsorg/psykisk-helse-og-rus-voksne/tjeneste-psykisk-helse-og-rus/",
 					"fetchedAt": "2026-11-18T13:39:11Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -10736,7 +12998,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:39:11Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -10793,7 +13055,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:40:04Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -10830,7 +13092,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:40:04Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -10862,7 +13124,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.hamar.kommune.no/helseogomsorg/tjenester-til-hjemmeboende/dagopphold/tjeneste-psykisk-helse-og-rus/",
 					"fetchedAt": "2026-11-18T13:40:04Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -10902,7 +13164,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:40:04Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -10932,7 +13194,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.hamar.kommune.no/helseogomsorg/tjenester-til-hjemmeboende/dagopphold/tjeneste-psykisk-helse-og-rus/",
 					"fetchedAt": "2026-11-18T13:40:04Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -10977,7 +13239,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:40:04Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -11034,7 +13296,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:45:43Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -11071,7 +13333,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:45:43Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -11103,7 +13365,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.hamar.kommune.no/sosiale-tjenester-og-nav/familieveileder/",
 					"fetchedAt": "2026-11-18T13:45:43Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -11143,7 +13405,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:45:43Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -11181,7 +13443,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:45:43Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -11238,7 +13500,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:46:15Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -11275,7 +13537,7 @@
 						"recordId": "970540008"
 					},
 					"fetchedAt": "2026-11-18T13:46:15Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -11314,7 +13576,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:46:15Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -11344,7 +13606,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.hamar.kommune.no/sosiale-tjenester-og-nav/nav-hamar/jobbsentralen-hamar/",
 					"fetchedAt": "2026-11-18T13:46:15Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -11399,7 +13661,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:46:20Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -11436,7 +13698,7 @@
 						"recordId": "970540008"
 					},
 					"fetchedAt": "2026-11-18T13:46:20Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -11475,7 +13737,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:46:20Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -11519,7 +13781,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:46:20Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -11578,7 +13840,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:46:26Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -11615,7 +13877,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:46:26Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -11647,7 +13909,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.hamar.kommune.no/sosiale-tjenester-og-nav/okonomikurs-for-alle-1/",
 					"fetchedAt": "2026-11-18T13:46:26Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -11687,7 +13949,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:46:26Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -11725,7 +13987,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:46:26Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -11782,7 +14044,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:46:31Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -11819,7 +14081,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:46:31Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -11857,7 +14119,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:46:31Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -11897,7 +14159,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:46:31Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
