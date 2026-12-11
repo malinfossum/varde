@@ -1491,7 +1491,8 @@ public static class SeedData
                 Id = 308,
                 Name = "Hamar Røde Kors",
                 MunicipalityId = Hamar,
-                Address = "Stormyrveien 9, 2315 HAMAR",
+                // Street name as Brreg and Kartverket spell it (docs/seed-data-lavterskel-innlandet.md, Verify item 62).
+                Address = "Stormyrvegen 9, 2315 HAMAR",
                 Phone = "918 21 211",
                 Email = "hamar@redcross.no",
                 Website = "https://www.rodekors.no/lokalforeninger/hedmark/hamar/",
