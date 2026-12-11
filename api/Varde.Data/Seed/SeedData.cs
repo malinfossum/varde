@@ -1271,11 +1271,12 @@ public static class SeedData
             new Resource
             {
                 Id = 239,
-                Name = "Familievernkontoret Homansbyen",
+                // Moved and renamed on 2026-12-08 (docs/seed-data-lavterskel-retag.md, Verify item 34).
+                Name = "Familievernkontoret Adamstuen",
                 IsLowThreshold = true,
                 Cost = ResourceCost.Free,
                 MunicipalityId = Oslo,
-                Address = "Oscars gate 20, 0352 Oslo",
+                Address = "Ullevålsveien 68, bygg 8, 0454 Oslo",
                 Phone = "466 16 660",
                 Website = "https://www.bufdir.no",
                 LastVerified = Verified,
@@ -3325,7 +3326,7 @@ public static class SeedData
                 Id = 165,
                 ResourceId = 239,
                 LanguageCode = "nb",
-                Description = "Gratis tilbud om samtale, parterapi, foreldreveiledning og mekling. Du trenger ingen henvisning for å bestille time. Kontoret samarbeider med bydelene St. Hanshaugen, Ullern, Sagene og Vestre Aker.",
+                Description = "Gratis tilbud om samtale, parterapi, foreldreveiledning og mekling. Kontoret het tidligere Homansbyen. Du trenger ingen henvisning for å bestille time. Kontoret samarbeider med bydelene St. Hanshaugen, Ullern, Sagene og Vestre Aker.",
                 OpeningHours = "08.30–15.00",
             },
             new ResourceTranslation
@@ -3333,7 +3334,7 @@ public static class SeedData
                 Id = 166,
                 ResourceId = 239,
                 LanguageCode = "en",
-                Description = "A free service offering counselling, couples therapy, parenting guidance and mediation. No referral is needed to book. The office works with the St. Hanshaugen, Ullern, Sagene and Vestre Aker districts.",
+                Description = "A free service offering counselling, couples therapy, parenting guidance and mediation. The office was formerly called Homansbyen. No referral is needed to book. The office works with the St. Hanshaugen, Ullern, Sagene and Vestre Aker districts.",
                 OpeningHours = "08.30–15.00",
             },
             new ResourceTranslation
