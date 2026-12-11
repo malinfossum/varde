@@ -165,6 +165,24 @@ function foldIntoNavOffices(
 	}
 }
 
+// Why a unit goes to my review, in order; undefined when it is automatic.
+function reasonFor(g: {
+	onlyLink: boolean
+	shared: boolean
+	pages: number
+	known: boolean
+	named: boolean
+	providerType: ProviderType | undefined
+}): string | undefined {
+	if (g.onlyLink) return LINK_ONLY
+	if (g.shared) return "two or more register units share the page"
+	if (g.pages > 1) return "the unit has two or more pages"
+	if (!g.known) return "no known category"
+	if (!g.named) return "the page heading does not name the unit"
+	if (g.providerType === undefined) return "the provider type is unknown"
+	return undefined
+}
+
 const byUnitId = (a: UnitGroup, b: UnitGroup) =>
 	a.unitId < b.unitId ? -1 : a.unitId > b.unitId ? 1 : 0
 
@@ -190,8 +208,9 @@ export function matchUnits(input: MatchInput): MatchResult {
 		const orgs = input.national.has(p.url) ? undefined : input.linked?.get(p.url)
 		return orgs === undefined ? undefined : new Set(orgs.map((o) => into.get(o) ?? o))
 	}
-	// A page found through a kommune link: a third party's page, never the office's.
-	const fromLink = (p: ExtractedPage) => linkedTo(p) !== undefined
+	// A page found through a kommune link: a third party's page, never a Nav office's.
+	const fromLink = (p: ExtractedPage) =>
+		!input.national.has(p.url) && input.linked?.has(p.url) === true
 	const linkOnly = new Set<string>()
 	const pair = (u: DiscoveredUnit, p: ExtractedPage) => `${u.orgNumber} ${p.url}`
 	for (const p of usable) {
@@ -219,17 +238,25 @@ export function matchUnits(input: MatchInput): MatchResult {
 	// the fold joins it to the office; a national page cannot stand alone, so it keeps its units.
 	// An office is a unit on a nav.no office page, as in foldIntoNavOffices. An office I answered no
 	// to takes no page this way, and its page stands alone as its own question (ruled 27.11.2026).
-	// A page found through a kommune link keeps the units it has: it is a third party's page, not
-	// the kommune's page about the office, and standing alone would let the fold join it by heading.
+	// A page found through a kommune link is a third party's page, not the kommune's page about the
+	// office. It loses a weak tie to an office, or to a unit with exactly an office's name (its
+	// kommune part), so neither carries it into the office; the part folds as usual. With no unit
+	// left it stands alone as its own question (ruled 11.12.2026).
 	const excluded = input.excluded ?? new Set<string>()
 	const isExcluded = (u: DiscoveredUnit) =>
 		excluded.has(unitId({ orgNumber: u.orgNumber, name: u.name }))
 	const offices = [
 		...new Set(usable.flatMap((p) => (isNavOfficeUrl(p.finalUrl) ? (unitsOf.get(p) ?? []) : []))),
 	]
+	const officeNames = new Set(offices.map((u) => normaliseText(u.name)))
 	for (const p of weakOnly) {
+		if (fromLink(p)) {
+			const kept = (unitsOf.get(p) ?? []).filter((u) => !officeNames.has(normaliseText(u.name)))
+			unitsOf.set(p, kept)
+			continue
+		}
 		const heading = pageName(p)
-		if (heading === undefined || fromLink(p)) continue
+		if (heading === undefined) continue
 		const exact = (u: DiscoveredUnit) => normaliseText(u.name) === normaliseText(heading)
 		const office = offices.filter(exact)
 		if (office.length === 0) continue
@@ -263,20 +290,14 @@ export function matchUnits(input: MatchInput): MatchResult {
 			urls,
 			...(input.kommuneHost === undefined ? {} : { kommuneHost: input.kommuneHost }),
 		})
-		const onlyLink = pages.every((p) => linkOnly.has(pair(u, p)))
-		const reason = onlyLink
-			? LINK_ONLY
-			: shared
-				? "two or more register units share the page"
-				: pages.length > 1
-					? "the unit has two or more pages"
-					: !cat.known
-						? "no known category"
-						: !named
-							? "the page heading does not name the unit"
-							: providerType === undefined
-								? "the provider type is unknown"
-								: undefined
+		const reason = reasonFor({
+			onlyLink: pages.every((p) => linkOnly.has(pair(u, p))),
+			shared,
+			pages: pages.length,
+			known: cat.known,
+			named,
+			providerType,
+		})
 		// Suggestions reach the question whatever the reason, so a helsestasjon is offered
 		// familie-og-barn.
 		const inclusion: Inclusion = {
@@ -305,7 +326,9 @@ export function matchUnits(input: MatchInput): MatchResult {
 			continue
 		}
 		// No heading, or no org number, no resolvable address and nothing that marks the page as a
-		// service: no unit id, so nothing is stored. PR 4 measures it.
+		// service: no unit id, so nothing is stored. PR 4 measures it. A link page with a heading
+		// always gets an id of its own from its URL: the kommune's link named it as a service, and an
+		// address id would merge it into the kommune's page group, which then could not fold.
 		const name = pageName(p)
 		if (name === undefined) {
 			noUnitId++
@@ -320,7 +343,8 @@ export function matchUnits(input: MatchInput): MatchResult {
 		})
 		let id: string | undefined
 		try {
-			if (addressId !== undefined) id = unitId({ addressId, name })
+			if (fromLink(p)) id = unitId({ pageUrl: p.finalUrl, name })
+			else if (addressId !== undefined) id = unitId({ addressId, name })
 			else if (hasOwnContact(p) || cat.known) id = unitId({ pageUrl: p.finalUrl, name })
 		} catch {}
 		if (id === undefined) {

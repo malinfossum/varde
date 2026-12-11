@@ -329,30 +329,117 @@ describe("matchUnits: the kommune's page about a Nav office", () => {
 		expect(result.groups[0]?.inclusion).toEqual(alone?.inclusion)
 	})
 
-	// A third-party page tied only by a kommune's link must reach my review, and the office is auto.
-	it("never folds a unit found only through a kommune link, so it stays in review", () => {
-		const kommunePart = unit({
+	// A link page is a third party's page, never the office's: its tie to the office's kommune part
+	// goes, so the part cannot carry it into the office, and the page stands alone as my question.
+	// Its own id comes from its URL, so it never merges into another group by its address.
+	const LINK = "https://www.annet-navn.no/nav/"
+	const kommunePart = (over: Partial<DiscoveredUnit> = {}) =>
+		unit({
 			orgNumber: "999999994",
 			name: "NAV EKSEMPEL",
 			naeringskode: "88.995",
 			parent: "999999980",
 			website: undefined,
-			address: undefined,
+			...over,
 		})
-		const LINK = "https://www.annet-navn.no/nav/"
+	const standsAlone = (groups: readonly { unitId: string; unit?: DiscoveredUnit }[]) =>
+		groups.filter((g) => g.unit === undefined).map((g) => g.unitId)
+	const linkGroup = (result: ReturnType<typeof matchUnits>) =>
+		result.groups.find((g) => g.pages.some((p) => p.url === LINK))
+
+	it("ties no link page to the office's kommune part, so the page stands alone in review", () => {
 		const result = matchUnits({
 			...base,
 			national,
-			units: [state, kommunePart],
+			units: [state, kommunePart({ address: undefined })],
 			pages: [navPage, page(LINK, {}, "Nav Eksempel")],
 			linked: new Map([[LINK, ["999999994"]]]),
 		})
-		expect(result.groups.map((g) => g.unitId)).toEqual(["org:999999993", "org:999999994"])
+		expect(result.groups.map((g) => g.unitId)).toEqual([
+			"org:999999993",
+			...standsAlone(result.groups),
+		])
+		expect(result.groups[0]?.pages.map((p) => p.finalUrl)).toEqual([NAV_PAGE])
+		expect(linkGroup(result)).toMatchObject({
+			unitId: expect.stringMatching(/^url:/),
+			pages: [{ url: LINK }],
+			inclusion: { status: "review", reason: "no register unit matches the page" },
+		})
+	})
+
+	it("ties no link page to the office by name and address", () => {
+		const withAddress = { ...state, address: "Storgata 1, 2609 LILLEHAMMER" }
+		const hjelp = unit({
+			orgNumber: "999999995",
+			name: "EKSEMPEL HJELPESENTER",
+			website: undefined,
+			address: undefined,
+		})
+		const result = matchUnits({
+			...base,
+			national,
+			units: [withAddress, hjelp],
+			pages: [navPage, page(LINK, {}, "Nav Eksempel")],
+			linked: new Map([[LINK, ["999999995"]]]),
+		})
+		expect(result.groups.map((g) => g.unitId)).toEqual(["org:999999993", "org:999999995"])
 		expect(result.groups[0]?.pages.map((p) => p.finalUrl)).toEqual([NAV_PAGE])
 		expect(result.groups[1]?.inclusion).toMatchObject({
 			status: "review",
 			reason: "found only through a kommune link",
 		})
+	})
+
+	// The kommune part also has the kommune's own page: that page folds into the office, and the link
+	// page stays out of it.
+	it("folds the kommune part into the office without its link page", () => {
+		const linkPage = page(LINK, {}, "Nav Eksempel")
+		const result = matchUnits({
+			...base,
+			national,
+			units: [state, kommunePart()],
+			pages: [
+				navPage,
+				page(`${K}/nav/`, {}, "Nav Eksempel"),
+				{ ...linkPage, candidates: linkPage.candidates.slice(0, 1) },
+			],
+			linked: new Map([[LINK, ["999999994"]]]),
+		})
+		expect(result.groups.map((g) => g.unitId)).toEqual([
+			"org:999999993",
+			...standsAlone(result.groups),
+		])
+		expect(result.groups[0]?.pages.map((p) => p.finalUrl)).toEqual([NAV_PAGE, `${K}/nav/`])
+		expect(linkGroup(result)?.pages.map((p) => p.url)).toEqual([LINK])
+	})
+
+	// My no to the office keeps the kommune part apart, and the link page still never joins it.
+	it("keeps a link page out of the kommune part of an office I answered no to", () => {
+		const result = matchUnits({
+			...base,
+			national,
+			units: [state, kommunePart()],
+			pages: [navPage, page(`${K}/nav/`, {}, "Nav Eksempel"), page(LINK, {}, "Nav Eksempel")],
+			linked: new Map([[LINK, ["999999994"]]]),
+			excluded: new Set(["org:999999993"]),
+		})
+		const part = result.groups.find((g) => g.unitId === "org:999999994")
+		expect(part?.pages.map((p) => p.finalUrl)).toEqual([`${K}/nav/`])
+		expect(linkGroup(result)?.unitId).toMatch(/^url:/)
+	})
+
+	// A link page with no unit and the kommune's page about the office share a heading and an
+	// address. Merged into one group, the link page would keep the kommune's page out of the office.
+	it("never merges a link page into the kommune's page group, so that page still folds", () => {
+		const result = matchUnits({
+			...base,
+			national,
+			units: [state],
+			pages: [navPage, page(`${K}/nav/`, {}, "Nav Eksempel"), page(LINK, {}, "Nav Eksempel")],
+			linked: new Map([[LINK, ["999999996"]]]),
+		})
+		expect(result.groups[0]?.pages.map((p) => p.finalUrl)).toEqual([NAV_PAGE, `${K}/nav/`])
+		expect(linkGroup(result)?.pages.map((p) => p.url)).toEqual([LINK])
 	})
 
 	// The heading names the office, but the link named another unit: the page must not stand alone,
@@ -366,7 +453,6 @@ describe("matchUnits: the kommune's page about a Nav office", () => {
 			website: undefined,
 			address: undefined,
 		})
-		const LINK = "https://www.annet-navn.no/nav/"
 		const result = matchUnits({
 			...base,
 			national,
@@ -379,37 +465,6 @@ describe("matchUnits: the kommune's page about a Nav office", () => {
 		expect(result.groups[1]?.inclusion).toMatchObject({
 			status: "review",
 			reason: "found only through a kommune link",
-		})
-	})
-
-	// The unit also has the kommune's own page, so its reason is not the link one; the link page
-	// still must not reach the office.
-	it("never folds a group that holds a link page, even with another page beside it", () => {
-		const kommunePart = unit({
-			orgNumber: "999999994",
-			name: "NAV EKSEMPEL",
-			naeringskode: "88.995",
-			parent: "999999980",
-			website: undefined,
-		})
-		const LINK = "https://www.annet-navn.no/nav/"
-		const linkPage = page(LINK, {}, "Nav Eksempel")
-		const result = matchUnits({
-			...base,
-			national,
-			units: [state, kommunePart],
-			pages: [
-				navPage,
-				page(`${K}/nav/`, {}, "Nav Eksempel"),
-				{ ...linkPage, candidates: linkPage.candidates.slice(0, 1) },
-			],
-			linked: new Map([[LINK, ["999999994"]]]),
-		})
-		expect(result.groups.map((g) => g.unitId)).toEqual(["org:999999993", "org:999999994"])
-		expect(result.groups[0]?.pages.map((p) => p.finalUrl)).toEqual([NAV_PAGE])
-		expect(result.groups[1]).toMatchObject({
-			pages: [{ finalUrl: `${K}/nav/` }, { finalUrl: LINK }],
-			inclusion: { status: "review", reason: "the unit has two or more pages" },
 		})
 	})
 
