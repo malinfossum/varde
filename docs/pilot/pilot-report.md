@@ -6,15 +6,15 @@ I score the committed lock and curated files with `npm run score`, against the a
 
 | Rule | Measured | Target | Result |
 |---|---|---|---|
-| 1. Zero wrong values in the key kommuner | 4 wrong. Differ from the key: 44; ruled key stale or right by me: 40 | 0 | fail |
-| 2. At most 1 unit in 10 with a field in review, in all pilot kommuner | 5 of 6 units (83.3%). Waiting for their inclusion answer, not counted: 2662 | at most 1 in 10 | fail |
+| 1. Zero wrong values in the key kommuner | 4 wrong. Differ from the key: 45; ruled key stale or right by me: 41 | 0 | fail |
+| 2. At most 1 unit in 10 with a field in review, in all pilot kommuner | 5 of 6 units (83.3%). Waiting for their inclusion answer, not counted: 2544 | at most 1 in 10 | fail |
 | 3. At least 9 in 10 key rows found in the key kommuner | 36 of 121 (29.8%) | at least 109 of 121 | fail |
 | 4. Lavterskel badges match the key, apart from the rows I decide once | rows that differ: none | none | pass |
 | 5. Zero wrong values in the sample outside the key | 1 wrong. Fields checked by me: 5 of 5; units drawn: 2 of 20 | 0, with every sampled field checked by me | fail |
 
 Overall: **not passed yet**.
 
-Done when every disagreement has my ruling and every sampled field my check: disagreements ruled by me 44 of 44; sampled fields checked by me 5 of 5. Left to check by hand in the kommuner that block ClaudeBot: 0.
+Done when every disagreement has my ruling and every sampled field my check: disagreements ruled by me 45 of 45; sampled fields checked by me 5 of 5. Left to check by hand in the kommuner that block ClaudeBot: 0.
 
 ## 2. Per kommune
 
@@ -23,7 +23,7 @@ Done when every disagreement has my ruling and every sampled field my check: dis
 | 0301 Oslo | 1429 | 1427 | 2 | 2727 | 773 | 490 |  |
 | 3401 Kongsvinger | 81 | 80 | 1 | 195 | 52 | 58 |  |
 | 3403 Hamar | 87 | 86 | 1 | 194 | 74 | 61 |  |
-| 3405 Lillehammer | 174 | 174 | 0 | 272 | 58 | 148 |  |
+| 3405 Lillehammer | 56 | 56 | 0 | 105 | 35 | 14 |  |
 | 3407 Gjøvik | 47 | 47 | 0 | 105 | 28 | 22 |  |
 | 3411 Ringsaker | 35 | 35 | 0 | 69 | 12 | 9 |  |
 | 3412 Løten | 79 | 78 | 1 | 182 | 103 | 87 |  |
@@ -70,17 +70,17 @@ Done when every disagreement has my ruling and every sampled field my check: dis
 
 ## 3. Review reasons, ranked
 
-1680 fields are in review. A field with more than one reason counts under each.
+1657 fields are in review. A field with more than one reason counts under each.
 
 | Fields | Gate | Reason |
 |---|---|---|
 | 473 | safety | a mobile on the unit page needs its role label |
-| 303 | validity | Kartverket does not know the address |
-| 249 | agreement | 1 other source(s) disagree |
+| 297 | validity | Kartverket does not know the address |
+| 234 | agreement | 1 other source(s) disagree |
 | 216 | safety | the referral quotes disagree or the negation is unclear |
 | 198 | rule | a number next to a possible name, with no role word |
 | 195 | safety | no quote on referral |
-| 90 | agreement | 2 other source(s) disagree |
+| 87 | agreement | 2 other source(s) disagree |
 | 55 | rule | the page is shared by 2 units |
 | 36 | safety | free and paid quotes together need my eye |
 | 25 | agreement | 3 other source(s) disagree |
@@ -116,14 +116,14 @@ Done when every disagreement has my ruling and every sampled field my check: dis
 
 ## 4. Inclusion questions
 
-2662 units wait for my "include this unit?" answer. My time for them: about 1331 minutes. That is an estimate at 30 seconds a question; each answer is saved in the curated file and never asked again.
+2544 units wait for my "include this unit?" answer. My time for them: about 1272 minutes. That is an estimate at 30 seconds a question; each answer is saved in the curated file and never asked again.
 
 | Kommune | Questions |
 |---|---|
 | 0301 Oslo | 1427 |
 | 3401 Kongsvinger | 80 |
 | 3403 Hamar | 86 |
-| 3405 Lillehammer | 174 |
+| 3405 Lillehammer | 56 |
 | 3407 Gjøvik | 47 |
 | 3411 Ringsaker | 35 |
 | 3412 Løten | 78 |
@@ -260,7 +260,7 @@ Found 36 of 121 key rows in the key kommuner. A row counts as found while its un
 
 ## 6. Disagreements
 
-44 accepted values differ from the key. 44 have my ruling, and 0 wait for a check by hand.
+45 accepted values differ from the key. 45 have my ruling, and 0 wait for a check by hand.
 
 ### Row 241, website, in 0301
 
@@ -812,6 +812,21 @@ Nav Hamar
 - My ruling: right. Same address. Brreg writes 10G in capitals; the live Red Cross page writes Anne Mouruds veg 10 G, 2615 Lillehammer. Only formatting differs.
 
 No quote: the value comes from a register.
+
+### Row 318, website, in 3405
+
+- Unit: `org:973660853`
+- Key value: `https://www.rodekors.no/lokalforeninger/oppland/lillehammer/`
+- Pipeline value: `https://www.rodekors.no/lillehammer`
+- Source: `https://www.rodekors.no/lillehammer`
+- Proposed ruling: none
+- My ruling: right. Both URLs serve the same live Lillehammer Red Cross page. The pipeline's short URL is the one Brreg lists for the unit; the key's longer path is not outdated.
+
+Quotes:
+
+```text
+Lillehammer Røde Kors
+```
 
 ### Row 101, openingHours, in 3411
 

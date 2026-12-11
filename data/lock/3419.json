@@ -1,12 +1,12 @@
 {
 	"kommune": "3419",
 	"inputs": {
-		"extraction": "sha256:943e3adb660b69d24cb1b111e92814aef997d3b07de4b769ca38bfd3a3ac6880",
+		"extraction": "sha256:161eb53aada3b3f5f792cf8f98f1b991f74786ebeab56f177f1c44dbb60552af",
 		"discover": "sha256:2508ae62044a56457d2a3a949deb8969326571cee763255dbadda8ee24bb7115",
-		"national": "sha256:e83369201c73689c824f4489f85b3257a40c842713f9eb4ba372951beab1175f",
+		"national": "sha256:2c385dff0ec7b633a034801ed9bb00ddbba916c4059673936380cf27311ca663",
 		"curated": "sha256:20d3d62e4f3d1daf273df2d1bcf2ead19432c4c9a45b367442774aeff0df99a7",
 		"nklm": "2026-01-01",
-		"rules": 36
+		"rules": 37
 	},
 	"units": [
 		{
@@ -30,7 +30,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:34:14Z",
-					"verifiedAt": "2026-12-10T14:51:10Z",
+					"verifiedAt": "2026-12-11T09:53:24Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -67,7 +67,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:34:14Z",
-					"verifiedAt": "2026-12-10T14:51:10Z",
+					"verifiedAt": "2026-12-11T09:53:24Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -99,7 +99,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.vaaler-he.kommune.no/helse-omsorg/barn-unge-og-familie/barnekoordinator/",
 					"fetchedAt": "2026-11-18T13:34:14Z",
-					"verifiedAt": "2026-12-10T14:51:10Z",
+					"verifiedAt": "2026-12-11T09:53:24Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -131,7 +131,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.vaaler-he.kommune.no/helse-omsorg/barn-unge-og-familie/barnekoordinator/",
 					"fetchedAt": "2026-11-18T13:34:14Z",
-					"verifiedAt": "2026-12-10T14:51:10Z",
+					"verifiedAt": "2026-12-11T09:53:24Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -171,7 +171,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:34:14Z",
-					"verifiedAt": "2026-12-10T14:51:10Z",
+					"verifiedAt": "2026-12-11T09:53:24Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -226,7 +226,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:36:23Z",
-					"verifiedAt": "2026-12-10T14:51:10Z",
+					"verifiedAt": "2026-12-11T09:53:24Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -263,7 +263,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:36:23Z",
-					"verifiedAt": "2026-12-10T14:51:10Z",
+					"verifiedAt": "2026-12-11T09:53:24Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -294,7 +294,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.vaaler-he.kommune.no/helse-omsorg/tjenester-for-hjemmeboende/demens/dagsenter-for-hjemmeboende-med-demens-eller-kognitiv-svikt/",
 					"fetchedAt": "2026-11-18T13:36:23Z",
-					"verifiedAt": "2026-12-10T14:51:10Z",
+					"verifiedAt": "2026-12-11T09:53:24Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -326,7 +326,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.vaaler-he.kommune.no/helse-omsorg/tjenester-for-hjemmeboende/demens/dagsenter-for-hjemmeboende-med-demens-eller-kognitiv-svikt/",
 					"fetchedAt": "2026-11-18T13:36:23Z",
-					"verifiedAt": "2026-12-10T14:51:10Z",
+					"verifiedAt": "2026-12-11T09:53:24Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -366,7 +366,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:36:23Z",
-					"verifiedAt": "2026-12-10T14:51:10Z",
+					"verifiedAt": "2026-12-11T09:53:24Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -421,7 +421,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:34:51Z",
-					"verifiedAt": "2026-12-10T14:51:10Z",
+					"verifiedAt": "2026-12-11T09:53:24Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -458,7 +458,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:34:51Z",
-					"verifiedAt": "2026-12-10T14:51:10Z",
+					"verifiedAt": "2026-12-11T09:53:24Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -491,7 +491,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.vaaler-he.kommune.no/helse-omsorg/barn-unge-og-familie/skolehelsetjeneste/",
 					"fetchedAt": "2026-11-18T13:34:51Z",
-					"verifiedAt": "2026-12-10T14:51:10Z",
+					"verifiedAt": "2026-12-11T09:53:24Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -523,7 +523,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.vaaler-he.kommune.no/helse-omsorg/barn-unge-og-familie/skolehelsetjeneste/",
 					"fetchedAt": "2026-11-18T13:34:51Z",
-					"verifiedAt": "2026-12-10T14:51:10Z",
+					"verifiedAt": "2026-12-11T09:53:24Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -564,7 +564,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:34:51Z",
-					"verifiedAt": "2026-12-10T14:51:10Z",
+					"verifiedAt": "2026-12-11T09:53:24Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -603,7 +603,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:34:51Z",
-					"verifiedAt": "2026-12-10T14:51:10Z",
+					"verifiedAt": "2026-12-11T09:53:24Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -660,7 +660,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:34:35Z",
-					"verifiedAt": "2026-12-10T14:51:10Z",
+					"verifiedAt": "2026-12-11T09:53:24Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -697,7 +697,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:34:35Z",
-					"verifiedAt": "2026-12-10T14:51:10Z",
+					"verifiedAt": "2026-12-11T09:53:24Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -728,7 +728,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.vaaler-he.kommune.no/helse-omsorg/barn-unge-og-familie/helsestasjon/",
 					"fetchedAt": "2026-11-18T13:34:35Z",
-					"verifiedAt": "2026-12-10T14:51:10Z",
+					"verifiedAt": "2026-12-11T09:53:24Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -760,7 +760,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.vaaler-he.kommune.no/helse-omsorg/barn-unge-og-familie/helsestasjon/",
 					"fetchedAt": "2026-11-18T13:34:35Z",
-					"verifiedAt": "2026-12-10T14:51:10Z",
+					"verifiedAt": "2026-12-11T09:53:24Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -800,7 +800,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:34:35Z",
-					"verifiedAt": "2026-12-10T14:51:10Z",
+					"verifiedAt": "2026-12-11T09:53:24Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -830,7 +830,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.vaaler-he.kommune.no/helse-omsorg/barn-unge-og-familie/helsestasjon/",
 					"fetchedAt": "2026-11-18T13:34:35Z",
-					"verifiedAt": "2026-12-10T14:51:10Z",
+					"verifiedAt": "2026-12-11T09:53:24Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -872,7 +872,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:34:35Z",
-					"verifiedAt": "2026-12-10T14:51:10Z",
+					"verifiedAt": "2026-12-11T09:53:24Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -929,7 +929,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:34:41Z",
-					"verifiedAt": "2026-12-10T14:51:10Z",
+					"verifiedAt": "2026-12-11T09:53:24Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -966,7 +966,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:34:41Z",
-					"verifiedAt": "2026-12-10T14:51:10Z",
+					"verifiedAt": "2026-12-11T09:53:24Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -997,7 +997,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.vaaler-he.kommune.no/helse-omsorg/barn-unge-og-familie/jordmortjeneste/",
 					"fetchedAt": "2026-11-18T13:34:41Z",
-					"verifiedAt": "2026-12-10T14:51:10Z",
+					"verifiedAt": "2026-12-11T09:53:24Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1029,7 +1029,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.vaaler-he.kommune.no/helse-omsorg/barn-unge-og-familie/jordmortjeneste/",
 					"fetchedAt": "2026-11-18T13:34:41Z",
-					"verifiedAt": "2026-12-10T14:51:10Z",
+					"verifiedAt": "2026-12-11T09:53:24Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1069,7 +1069,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:34:41Z",
-					"verifiedAt": "2026-12-10T14:51:10Z",
+					"verifiedAt": "2026-12-11T09:53:24Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1099,7 +1099,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.vaaler-he.kommune.no/helse-omsorg/barn-unge-og-familie/jordmortjeneste/",
 					"fetchedAt": "2026-11-18T13:34:41Z",
-					"verifiedAt": "2026-12-10T14:51:10Z",
+					"verifiedAt": "2026-12-11T09:53:24Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1142,7 +1142,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:34:41Z",
-					"verifiedAt": "2026-12-10T14:51:10Z",
+					"verifiedAt": "2026-12-11T09:53:24Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1197,7 +1197,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:35:07Z",
-					"verifiedAt": "2026-12-10T14:51:10Z",
+					"verifiedAt": "2026-12-11T09:53:24Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1234,7 +1234,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:35:07Z",
-					"verifiedAt": "2026-12-10T14:51:10Z",
+					"verifiedAt": "2026-12-11T09:53:24Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1271,7 +1271,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:35:07Z",
-					"verifiedAt": "2026-12-10T14:51:10Z",
+					"verifiedAt": "2026-12-11T09:53:24Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1300,7 +1300,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.vaaler-he.kommune.no/helse-omsorg/psykisk-helse-og-avhengighet/informasjon-om-tilbud/",
 					"fetchedAt": "2026-11-18T13:35:07Z",
-					"verifiedAt": "2026-12-10T14:51:10Z",
+					"verifiedAt": "2026-12-11T09:53:24Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1340,7 +1340,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:35:07Z",
-					"verifiedAt": "2026-12-10T14:51:10Z",
+					"verifiedAt": "2026-12-11T09:53:24Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1384,7 +1384,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:35:07Z",
-					"verifiedAt": "2026-12-10T14:51:10Z",
+					"verifiedAt": "2026-12-11T09:53:24Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1445,7 +1445,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:34:05Z",
-					"verifiedAt": "2026-12-10T14:51:10Z",
+					"verifiedAt": "2026-12-11T09:53:24Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1504,7 +1504,7 @@
 						"recordId": "973814559"
 					},
 					"fetchedAt": "2026-11-18T13:34:24Z",
-					"verifiedAt": "2026-12-10T14:51:10Z",
+					"verifiedAt": "2026-12-11T09:53:24Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1543,7 +1543,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:34:24Z",
-					"verifiedAt": "2026-12-10T14:51:10Z",
+					"verifiedAt": "2026-12-11T09:53:24Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1601,7 +1601,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:33:51Z",
-					"verifiedAt": "2026-12-10T14:51:10Z",
+					"verifiedAt": "2026-12-11T09:53:24Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1659,7 +1659,7 @@
 						"recordId": "993500038"
 					},
 					"fetchedAt": "2026-11-18T13:20:20Z",
-					"verifiedAt": "2026-12-10T14:51:10Z",
+					"verifiedAt": "2026-12-11T09:53:24Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1701,7 +1701,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:20:20Z",
-					"verifiedAt": "2026-12-10T14:51:10Z",
+					"verifiedAt": "2026-12-11T09:53:24Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1756,7 +1756,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:33:58Z",
-					"verifiedAt": "2026-12-10T14:51:10Z",
+					"verifiedAt": "2026-12-11T09:53:24Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1793,7 +1793,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:33:58Z",
-					"verifiedAt": "2026-12-10T14:51:10Z",
+					"verifiedAt": "2026-12-11T09:53:24Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1833,7 +1833,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:33:58Z",
-					"verifiedAt": "2026-12-10T14:51:10Z",
+					"verifiedAt": "2026-12-11T09:53:24Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1873,7 +1873,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:33:58Z",
-					"verifiedAt": "2026-12-10T14:51:10Z",
+					"verifiedAt": "2026-12-11T09:53:24Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1930,7 +1930,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:34:09Z",
-					"verifiedAt": "2026-12-10T14:51:10Z",
+					"verifiedAt": "2026-12-11T09:53:24Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1967,7 +1967,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:34:09Z",
-					"verifiedAt": "2026-12-10T14:51:10Z",
+					"verifiedAt": "2026-12-11T09:53:24Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2004,7 +2004,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:34:09Z",
-					"verifiedAt": "2026-12-10T14:51:10Z",
+					"verifiedAt": "2026-12-11T09:53:24Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2036,7 +2036,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.vaaler-he.kommune.no/helse-omsorg/barn-unge-og-familie/akutthjelp-ved-vold-og-overgrep/",
 					"fetchedAt": "2026-11-18T13:34:09Z",
-					"verifiedAt": "2026-12-10T14:51:10Z",
+					"verifiedAt": "2026-12-11T09:53:24Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2076,7 +2076,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:34:09Z",
-					"verifiedAt": "2026-12-10T14:51:10Z",
+					"verifiedAt": "2026-12-11T09:53:24Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2106,7 +2106,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.vaaler-he.kommune.no/helse-omsorg/barn-unge-og-familie/akutthjelp-ved-vold-og-overgrep/",
 					"fetchedAt": "2026-11-18T13:34:09Z",
-					"verifiedAt": "2026-12-10T14:51:10Z",
+					"verifiedAt": "2026-12-11T09:53:24Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2147,7 +2147,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:34:09Z",
-					"verifiedAt": "2026-12-10T14:51:10Z",
+					"verifiedAt": "2026-12-11T09:53:24Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2204,7 +2204,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:34:19Z",
-					"verifiedAt": "2026-12-10T14:51:10Z",
+					"verifiedAt": "2026-12-11T09:53:24Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2241,7 +2241,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:34:19Z",
-					"verifiedAt": "2026-12-10T14:51:10Z",
+					"verifiedAt": "2026-12-11T09:53:24Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2280,7 +2280,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:34:19Z",
-					"verifiedAt": "2026-12-10T14:51:10Z",
+					"verifiedAt": "2026-12-11T09:53:24Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2337,7 +2337,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:34:25Z",
-					"verifiedAt": "2026-12-10T14:51:10Z",
+					"verifiedAt": "2026-12-11T09:53:24Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2374,7 +2374,7 @@
 						"recordId": "871034222"
 					},
 					"fetchedAt": "2026-11-18T13:34:25Z",
-					"verifiedAt": "2026-12-10T14:51:10Z",
+					"verifiedAt": "2026-12-11T09:53:24Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2413,7 +2413,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:34:25Z",
-					"verifiedAt": "2026-12-10T14:51:10Z",
+					"verifiedAt": "2026-12-11T09:53:24Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2453,7 +2453,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:34:25Z",
-					"verifiedAt": "2026-12-10T14:51:10Z",
+					"verifiedAt": "2026-12-11T09:53:24Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2512,7 +2512,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:34:30Z",
-					"verifiedAt": "2026-12-10T14:51:10Z",
+					"verifiedAt": "2026-12-11T09:53:24Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2549,7 +2549,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:34:30Z",
-					"verifiedAt": "2026-12-10T14:51:10Z",
+					"verifiedAt": "2026-12-11T09:53:24Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2591,7 +2591,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:34:30Z",
-					"verifiedAt": "2026-12-10T14:51:10Z",
+					"verifiedAt": "2026-12-11T09:53:24Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2623,7 +2623,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.vaaler-he.kommune.no/helse-omsorg/barn-unge-og-familie/helsestasjon-for-ungdom/",
 					"fetchedAt": "2026-11-18T13:34:30Z",
-					"verifiedAt": "2026-12-10T14:51:10Z",
+					"verifiedAt": "2026-12-11T09:53:24Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2664,7 +2664,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:34:30Z",
-					"verifiedAt": "2026-12-10T14:51:10Z",
+					"verifiedAt": "2026-12-11T09:53:24Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2706,7 +2706,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:34:30Z",
-					"verifiedAt": "2026-12-10T14:51:10Z",
+					"verifiedAt": "2026-12-11T09:53:24Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2765,7 +2765,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:34:46Z",
-					"verifiedAt": "2026-12-10T14:51:10Z",
+					"verifiedAt": "2026-12-11T09:53:24Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2802,7 +2802,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:34:46Z",
-					"verifiedAt": "2026-12-10T14:51:10Z",
+					"verifiedAt": "2026-12-11T09:53:24Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2841,7 +2841,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:34:46Z",
-					"verifiedAt": "2026-12-10T14:51:10Z",
+					"verifiedAt": "2026-12-11T09:53:24Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2881,7 +2881,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:34:46Z",
-					"verifiedAt": "2026-12-10T14:51:10Z",
+					"verifiedAt": "2026-12-11T09:53:24Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2936,7 +2936,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:35:18Z",
-					"verifiedAt": "2026-12-10T14:51:10Z",
+					"verifiedAt": "2026-12-11T09:53:24Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2973,7 +2973,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:35:18Z",
-					"verifiedAt": "2026-12-10T14:51:10Z",
+					"verifiedAt": "2026-12-11T09:53:24Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3010,7 +3010,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:35:18Z",
-					"verifiedAt": "2026-12-10T14:51:10Z",
+					"verifiedAt": "2026-12-11T09:53:24Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3042,7 +3042,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.vaaler-he.kommune.no/helse-omsorg/sosiale-tjenester-og-nav/akutthjelp/",
 					"fetchedAt": "2026-11-18T13:35:18Z",
-					"verifiedAt": "2026-12-10T14:51:10Z",
+					"verifiedAt": "2026-12-11T09:53:24Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3082,7 +3082,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:35:18Z",
-					"verifiedAt": "2026-12-10T14:51:10Z",
+					"verifiedAt": "2026-12-11T09:53:24Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3112,7 +3112,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.vaaler-he.kommune.no/helse-omsorg/sosiale-tjenester-og-nav/akutthjelp/",
 					"fetchedAt": "2026-11-18T13:35:18Z",
-					"verifiedAt": "2026-12-10T14:51:10Z",
+					"verifiedAt": "2026-12-11T09:53:24Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3153,7 +3153,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:35:18Z",
-					"verifiedAt": "2026-12-10T14:51:10Z",
+					"verifiedAt": "2026-12-11T09:53:24Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3210,7 +3210,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:35:24Z",
-					"verifiedAt": "2026-12-10T14:51:10Z",
+					"verifiedAt": "2026-12-11T09:53:24Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3247,7 +3247,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:35:24Z",
-					"verifiedAt": "2026-12-10T14:51:10Z",
+					"verifiedAt": "2026-12-11T09:53:24Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3286,7 +3286,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:35:24Z",
-					"verifiedAt": "2026-12-10T14:51:10Z",
+					"verifiedAt": "2026-12-11T09:53:24Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3343,7 +3343,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:35:29Z",
-					"verifiedAt": "2026-12-10T14:51:10Z",
+					"verifiedAt": "2026-12-11T09:53:24Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3380,7 +3380,7 @@
 						"recordId": "871034222"
 					},
 					"fetchedAt": "2026-11-18T13:35:29Z",
-					"verifiedAt": "2026-12-10T14:51:10Z",
+					"verifiedAt": "2026-12-11T09:53:24Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3419,7 +3419,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:35:29Z",
-					"verifiedAt": "2026-12-10T14:51:10Z",
+					"verifiedAt": "2026-12-11T09:53:24Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3476,7 +3476,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:35:34Z",
-					"verifiedAt": "2026-12-10T14:51:10Z",
+					"verifiedAt": "2026-12-11T09:53:24Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3513,7 +3513,7 @@
 						"recordId": "871034222"
 					},
 					"fetchedAt": "2026-11-18T13:35:34Z",
-					"verifiedAt": "2026-12-10T14:51:10Z",
+					"verifiedAt": "2026-12-11T09:53:24Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3552,7 +3552,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:35:34Z",
-					"verifiedAt": "2026-12-10T14:51:10Z",
+					"verifiedAt": "2026-12-11T09:53:24Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3592,7 +3592,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:35:34Z",
-					"verifiedAt": "2026-12-10T14:51:10Z",
+					"verifiedAt": "2026-12-11T09:53:24Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3651,7 +3651,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:35:56Z",
-					"verifiedAt": "2026-12-10T14:51:10Z",
+					"verifiedAt": "2026-12-11T09:53:24Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3688,7 +3688,7 @@
 						"recordId": "871034222"
 					},
 					"fetchedAt": "2026-11-18T13:35:56Z",
-					"verifiedAt": "2026-12-10T14:51:10Z",
+					"verifiedAt": "2026-12-11T09:53:24Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3727,7 +3727,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:35:56Z",
-					"verifiedAt": "2026-12-10T14:51:10Z",
+					"verifiedAt": "2026-12-11T09:53:24Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3784,7 +3784,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:36:01Z",
-					"verifiedAt": "2026-12-10T14:51:10Z",
+					"verifiedAt": "2026-12-11T09:53:24Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3821,7 +3821,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:36:01Z",
-					"verifiedAt": "2026-12-10T14:51:10Z",
+					"verifiedAt": "2026-12-11T09:53:24Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3858,7 +3858,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:36:01Z",
-					"verifiedAt": "2026-12-10T14:51:10Z",
+					"verifiedAt": "2026-12-11T09:53:24Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3887,7 +3887,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.vaaler-he.kommune.no/helse-omsorg/sosiale-tjenester-og-nav/nav/hjelp-til-a-bo/",
 					"fetchedAt": "2026-11-18T13:36:01Z",
-					"verifiedAt": "2026-12-10T14:51:10Z",
+					"verifiedAt": "2026-12-11T09:53:24Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3927,7 +3927,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:36:01Z",
-					"verifiedAt": "2026-12-10T14:51:10Z",
+					"verifiedAt": "2026-12-11T09:53:24Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3967,7 +3967,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:36:01Z",
-					"verifiedAt": "2026-12-10T14:51:10Z",
+					"verifiedAt": "2026-12-11T09:53:24Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4022,7 +4022,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:36:06Z",
-					"verifiedAt": "2026-12-10T14:51:10Z",
+					"verifiedAt": "2026-12-11T09:53:24Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4059,7 +4059,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:36:06Z",
-					"verifiedAt": "2026-12-10T14:51:10Z",
+					"verifiedAt": "2026-12-11T09:53:24Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4098,7 +4098,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:36:06Z",
-					"verifiedAt": "2026-12-10T14:51:10Z",
+					"verifiedAt": "2026-12-11T09:53:24Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4138,7 +4138,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:36:06Z",
-					"verifiedAt": "2026-12-10T14:51:10Z",
+					"verifiedAt": "2026-12-11T09:53:24Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4193,7 +4193,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:36:33Z",
-					"verifiedAt": "2026-12-10T14:51:10Z",
+					"verifiedAt": "2026-12-11T09:53:24Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4230,7 +4230,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:36:33Z",
-					"verifiedAt": "2026-12-10T14:51:10Z",
+					"verifiedAt": "2026-12-11T09:53:24Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4267,7 +4267,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:36:33Z",
-					"verifiedAt": "2026-12-10T14:51:10Z",
+					"verifiedAt": "2026-12-11T09:53:24Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4299,7 +4299,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.vaaler-he.kommune.no/helse-omsorg/vold-og-overgrep/akutthjelp/",
 					"fetchedAt": "2026-11-18T13:36:33Z",
-					"verifiedAt": "2026-12-10T14:51:10Z",
+					"verifiedAt": "2026-12-11T09:53:24Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4339,7 +4339,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:36:33Z",
-					"verifiedAt": "2026-12-10T14:51:10Z",
+					"verifiedAt": "2026-12-11T09:53:24Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4369,7 +4369,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.vaaler-he.kommune.no/helse-omsorg/vold-og-overgrep/akutthjelp/",
 					"fetchedAt": "2026-11-18T13:36:33Z",
-					"verifiedAt": "2026-12-10T14:51:10Z",
+					"verifiedAt": "2026-12-11T09:53:24Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4410,7 +4410,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:36:33Z",
-					"verifiedAt": "2026-12-10T14:51:10Z",
+					"verifiedAt": "2026-12-11T09:53:24Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4467,7 +4467,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:36:39Z",
-					"verifiedAt": "2026-12-10T14:51:10Z",
+					"verifiedAt": "2026-12-11T09:53:24Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4504,7 +4504,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:36:39Z",
-					"verifiedAt": "2026-12-10T14:51:10Z",
+					"verifiedAt": "2026-12-11T09:53:24Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4543,7 +4543,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:36:39Z",
-					"verifiedAt": "2026-12-10T14:51:10Z",
+					"verifiedAt": "2026-12-11T09:53:24Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4600,7 +4600,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:36:44Z",
-					"verifiedAt": "2026-12-10T14:51:10Z",
+					"verifiedAt": "2026-12-11T09:53:24Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4637,7 +4637,7 @@
 						"recordId": "871034222"
 					},
 					"fetchedAt": "2026-11-18T13:36:44Z",
-					"verifiedAt": "2026-12-10T14:51:10Z",
+					"verifiedAt": "2026-12-11T09:53:24Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4676,7 +4676,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:36:44Z",
-					"verifiedAt": "2026-12-10T14:51:10Z",
+					"verifiedAt": "2026-12-11T09:53:24Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4706,7 +4706,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.vaaler-he.kommune.no/helse-omsorg/vold-og-overgrep/krisetelefon/",
 					"fetchedAt": "2026-11-18T13:36:44Z",
-					"verifiedAt": "2026-12-10T14:51:10Z",
+					"verifiedAt": "2026-12-11T09:53:24Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4747,7 +4747,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:36:44Z",
-					"verifiedAt": "2026-12-10T14:51:10Z",
+					"verifiedAt": "2026-12-11T09:53:24Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4804,7 +4804,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:36:49Z",
-					"verifiedAt": "2026-12-10T14:51:10Z",
+					"verifiedAt": "2026-12-11T09:53:24Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4841,7 +4841,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:36:49Z",
-					"verifiedAt": "2026-12-10T14:51:10Z",
+					"verifiedAt": "2026-12-11T09:53:24Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4881,7 +4881,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:36:49Z",
-					"verifiedAt": "2026-12-10T14:51:10Z",
+					"verifiedAt": "2026-12-11T09:53:24Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4936,7 +4936,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:48:14Z",
-					"verifiedAt": "2026-12-10T14:51:10Z",
+					"verifiedAt": "2026-12-11T09:53:24Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4973,7 +4973,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:48:14Z",
-					"verifiedAt": "2026-12-10T14:51:10Z",
+					"verifiedAt": "2026-12-11T09:53:24Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5005,7 +5005,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.vaaler-he.kommune.no/kultur-idrett-fritid/frivillighet/smajobbsentral/",
 					"fetchedAt": "2026-11-18T13:48:14Z",
-					"verifiedAt": "2026-12-10T14:51:10Z",
+					"verifiedAt": "2026-12-11T09:53:24Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5045,7 +5045,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:48:14Z",
-					"verifiedAt": "2026-12-10T14:51:10Z",
+					"verifiedAt": "2026-12-11T09:53:24Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5084,7 +5084,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:48:14Z",
-					"verifiedAt": "2026-12-10T14:51:10Z",
+					"verifiedAt": "2026-12-11T09:53:24Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5139,7 +5139,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:48:19Z",
-					"verifiedAt": "2026-12-10T14:51:10Z",
+					"verifiedAt": "2026-12-11T09:53:24Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5176,7 +5176,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:48:19Z",
-					"verifiedAt": "2026-12-10T14:51:10Z",
+					"verifiedAt": "2026-12-11T09:53:24Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5206,7 +5206,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.vaaler-he.kommune.no/kultur-idrett-fritid/frivillighet/stottekontakt-besoksvenn/",
 					"fetchedAt": "2026-11-18T13:48:19Z",
-					"verifiedAt": "2026-12-10T14:51:10Z",
+					"verifiedAt": "2026-12-11T09:53:24Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5246,7 +5246,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:48:19Z",
-					"verifiedAt": "2026-12-10T14:51:10Z",
+					"verifiedAt": "2026-12-11T09:53:24Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5285,7 +5285,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:48:19Z",
-					"verifiedAt": "2026-12-10T14:51:10Z",
+					"verifiedAt": "2026-12-11T09:53:24Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5340,7 +5340,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:48:24Z",
-					"verifiedAt": "2026-12-10T14:51:10Z",
+					"verifiedAt": "2026-12-11T09:53:24Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5377,7 +5377,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:48:24Z",
-					"verifiedAt": "2026-12-10T14:51:10Z",
+					"verifiedAt": "2026-12-11T09:53:24Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5409,7 +5409,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.vaaler-he.kommune.no/kultur-idrett-fritid/frivillighet/valer-frivilligsentral/",
 					"fetchedAt": "2026-11-18T13:48:24Z",
-					"verifiedAt": "2026-12-10T14:51:10Z",
+					"verifiedAt": "2026-12-11T09:53:24Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5449,7 +5449,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:48:24Z",
-					"verifiedAt": "2026-12-10T14:51:10Z",
+					"verifiedAt": "2026-12-11T09:53:24Z",
 					"gates": [
 						{
 							"gate": "source",

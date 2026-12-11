@@ -401,6 +401,16 @@
 			"by": "me"
 		},
 		{
+			"kind": "disagreement",
+			"keyId": 318,
+			"unitId": "org:973660853",
+			"field": "website",
+			"fingerprint": "sha256:6dc1e8a24581d70b4fc14a9b3679b745fefd29a6c5744b47f030d9c5f71ae6f5",
+			"ruling": "right",
+			"note": "Both URLs serve the same live Lillehammer Red Cross page. The pipeline's short URL is the one Brreg lists for the unit; the key's longer path is not outdated.",
+			"by": "me"
+		},
+		{
 			"kind": "sample",
 			"unitId": "org:911665794",
 			"field": "email",
