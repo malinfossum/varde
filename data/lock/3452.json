@@ -1,12 +1,12 @@
 {
 	"kommune": "3452",
 	"inputs": {
-		"extraction": "sha256:44deecd4a99a40e40ace0181ab4c8f0c0aae82a2f85a7656261eff6ded09a9c1",
-		"discover": "sha256:f7f941d3fc4856e95b40b88485700f35fb19202e9a5e9aa724e8b3797be51019",
-		"national": "sha256:8328a4ca56a8a533da225bc68924404f2dc116bd04c23c4e03b1e78b980f042b",
+		"extraction": "sha256:d18516673aabaafbfcbadc3b3812d9cb892337bda5b7311f74e35035c01fc4b5",
+		"discover": "sha256:897bb7ac6ee700615d96fcbeb77bb65bcd29dbd4df02518e47014dd6baf49d0c",
+		"national": "sha256:e83369201c73689c824f4489f85b3257a40c842713f9eb4ba372951beab1175f",
 		"curated": "sha256:dc8b0566d060ed98054c93ff73723ad1e5db2beab787fd6caa14374f506a0af4",
 		"nklm": "2026-01-01",
-		"rules": 31
+		"rules": 36
 	},
 	"units": [
 		{
@@ -19,22 +19,26 @@
 				{
 					"kind": "page",
 					"ref": "https://valdres.nvio.no/"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.valdres.vgs.no/hovudmeny/for-elevar/elevtenesten-og-ppt/skulehelsetenesten/"
 				}
 			],
 			"fields": {
-				"email": {
-					"status": "accepted",
-					"value": "post@valdres.nvio.no",
+				"phone": {
+					"status": "review",
+					"value": "48097064",
 					"origin": "unitContact",
-					"sourceUrl": "https://valdres.nvio.no/",
+					"sourceUrl": "https://www.valdres.vgs.no/hovudmeny/for-elevar/elevtenesten-og-ppt/skulehelsetenesten/",
 					"evidence": {
 						"kind": "quote",
 						"quotes": [
-							"post@valdres.nvio.no"
+							"48097064"
 						]
 					},
-					"fetchedAt": "2026-11-18T13:21:55Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"fetchedAt": "2026-12-04T14:23:50Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -55,12 +59,54 @@
 						},
 						{
 							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "a mobile on the unit page needs its role label"
+						}
+					],
+					"reason": "safety: a mobile on the unit page needs its role label; the page is shared by 11 units"
+				},
+				"email": {
+					"status": "review",
+					"value": "post@valdres.nvio.no",
+					"origin": "unitContact",
+					"sourceUrl": "https://valdres.nvio.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"post@valdres.nvio.no"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:21:55Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": false,
+							"onFail": "review",
+							"reason": "2 other source(s) disagree"
+						},
+						{
+							"gate": "safety",
 							"pass": true
 						}
-					]
+					],
+					"reason": "agreement: 2 other source(s) disagree"
 				},
 				"website": {
-					"status": "accepted",
+					"status": "review",
 					"value": "https://valdres.nvio.no/",
 					"origin": "unitPage",
 					"sourceUrl": "https://valdres.nvio.no/",
@@ -71,7 +117,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:21:55Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -88,19 +134,21 @@
 						},
 						{
 							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
+							"pass": false,
+							"onFail": "review",
+							"reason": "1 other source(s) disagree"
 						},
 						{
 							"gate": "safety",
 							"pass": true
 						}
-					]
+					],
+					"reason": "agreement: 1 other source(s) disagree"
 				}
 			},
 			"inclusion": {
 				"status": "review",
-				"reason": "no known category",
+				"reason": "two or more register units share the page",
 				"suggestedCategories": [],
 				"providerType": "frivillig"
 			}
@@ -122,7 +170,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.vs-hytteforening.no/",
 					"fetchedAt": "2026-11-18T13:50:16Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -162,7 +210,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:50:16Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -197,6 +245,413 @@
 			}
 		},
 		{
+			"unitId": "org:912262766",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "912262766"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.valdres.vgs.no/hovudmeny/for-elevar/elevtenesten-og-ppt/skulehelsetenesten/"
+				}
+			],
+			"fields": {
+				"phone": {
+					"status": "review",
+					"value": "48097064",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.valdres.vgs.no/hovudmeny/for-elevar/elevtenesten-og-ppt/skulehelsetenesten/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"48097064"
+						]
+					},
+					"fetchedAt": "2026-12-04T14:23:50Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "a mobile on the unit page needs its role label"
+						}
+					],
+					"reason": "safety: a mobile on the unit page needs its role label; the page is shared by 11 units"
+				},
+				"address": {
+					"status": "accepted",
+					"value": "Plassavegen 477, 2966 SLIDRE",
+					"origin": "register",
+					"addressId": "423006463",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/912262766",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "912262766"
+					},
+					"fetchedAt": "2026-12-04T14:23:50Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"email": {
+					"status": "dropped",
+					"sourceUrl": "https://www.valdres.vgs.no/hovudmeny/for-elevar/elevtenesten-og-ppt/skulehelsetenesten/",
+					"fetchedAt": "2026-12-04T14:23:50Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": false,
+							"onFail": "review",
+							"reason": "1 other source(s) disagree"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "drop",
+							"reason": "the email may be a person's own"
+						}
+					],
+					"reason": "safety: the email may be a person's own"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.valdres.vgs.no/hovudmeny/for-elevar/elevtenesten-og-ppt/skulehelsetenesten/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.valdres.vgs.no/hovudmeny/for-elevar/elevtenesten-og-ppt/skulehelsetenesten/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn]"
+						]
+					},
+					"fetchedAt": "2026-12-04T14:23:50Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "found only through a kommune link",
+				"suggestedCategories": [],
+				"providerType": "frivillig"
+			}
+		},
+		{
+			"unitId": "org:913280954",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "913280954"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.valdres.vgs.no/hovudmeny/for-elevar/elevtenesten-og-ppt/skulehelsetenesten/"
+				}
+			],
+			"fields": {
+				"phone": {
+					"status": "review",
+					"value": "48097064",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.valdres.vgs.no/hovudmeny/for-elevar/elevtenesten-og-ppt/skulehelsetenesten/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"48097064"
+						]
+					},
+					"fetchedAt": "2026-12-04T14:23:50Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "a mobile on the unit page needs its role label"
+						}
+					],
+					"reason": "safety: a mobile on the unit page needs its role label; the page is shared by 11 units"
+				},
+				"email": {
+					"status": "dropped",
+					"sourceUrl": "https://www.valdres.vgs.no/hovudmeny/for-elevar/elevtenesten-og-ppt/skulehelsetenesten/",
+					"fetchedAt": "2026-12-04T14:23:50Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": false,
+							"onFail": "review",
+							"reason": "1 other source(s) disagree"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "drop",
+							"reason": "the email may be a person's own"
+						}
+					],
+					"reason": "safety: the email may be a person's own"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.valdres.vgs.no/hovudmeny/for-elevar/elevtenesten-og-ppt/skulehelsetenesten/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.valdres.vgs.no/hovudmeny/for-elevar/elevtenesten-og-ppt/skulehelsetenesten/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn]"
+						]
+					},
+					"fetchedAt": "2026-12-04T14:23:50Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "found only through a kommune link",
+				"suggestedCategories": [],
+				"providerType": "frivillig"
+			}
+		},
+		{
+			"unitId": "org:913496329",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "913496329"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.helsedirektoratet.no/"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.helsedirektoratet.no/forebygging-diagnose-og-behandling/organisering-og-tjenestetilbud/velferdsteknologi-og-digital-hjemmeoppfolging"
+				}
+			],
+			"fields": {
+				"address": {
+					"status": "accepted",
+					"value": "Grefsrudvegen 18, 2960 RØN",
+					"origin": "register",
+					"addressId": "423034063",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/913496329",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "913496329"
+					},
+					"fetchedAt": "2026-12-04T14:23:41Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "review",
+					"value": "https://www.helsedirektoratet.no/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.helsedirektoratet.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn]"
+						]
+					},
+					"fetchedAt": "2026-12-04T14:23:41Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": false,
+							"onFail": "review",
+							"reason": "1 other source(s) disagree"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "agreement: 1 other source(s) disagree"
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "found only through a kommune link",
+				"suggestedCategories": [],
+				"providerType": "frivillig"
+			}
+		},
+		{
 			"unitId": "org:913514866",
 			"sources": [
 				{
@@ -221,7 +676,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:49:59Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -260,7 +715,7 @@
 						"recordId": "913514866"
 					},
 					"fetchedAt": "2026-11-18T13:49:59Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -294,7 +749,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.syndinposten.no/",
 					"fetchedAt": "2026-11-18T13:49:59Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -334,7 +789,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:49:59Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -369,31 +824,104 @@
 			}
 		},
 		{
-			"unitId": "org:998255406",
+			"unitId": "org:914957478",
 			"sources": [
 				{
 					"kind": "brreg",
-					"ref": "998255406"
+					"ref": "914957478"
 				},
 				{
 					"kind": "page",
-					"ref": "https://mentalhelse.no/?person=oddrun-beyer-holm"
+					"ref": "https://www.valdres.vgs.no/hovudmeny/for-elevar/elevtenesten-og-ppt/skulehelsetenesten/"
 				}
 			],
 			"fields": {
-				"website": {
-					"status": "accepted",
-					"value": "https://mentalhelse.no/?person=oddrun-beyer-holm",
-					"origin": "unitPage",
-					"sourceUrl": "https://mentalhelse.no/?person=oddrun-beyer-holm",
+				"phone": {
+					"status": "review",
+					"value": "48097064",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.valdres.vgs.no/hovudmeny/for-elevar/elevtenesten-og-ppt/skulehelsetenesten/",
 					"evidence": {
 						"kind": "quote",
 						"quotes": [
-							"Oddrun Beyer Holm"
+							"48097064"
 						]
 					},
-					"fetchedAt": "2026-11-18T13:07:08Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"fetchedAt": "2026-12-04T14:23:50Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "a mobile on the unit page needs its role label"
+						}
+					],
+					"reason": "safety: a mobile on the unit page needs its role label; the page is shared by 11 units"
+				},
+				"email": {
+					"status": "dropped",
+					"sourceUrl": "https://www.valdres.vgs.no/hovudmeny/for-elevar/elevtenesten-og-ppt/skulehelsetenesten/",
+					"fetchedAt": "2026-12-04T14:23:50Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": false,
+							"onFail": "review",
+							"reason": "1 other source(s) disagree"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "drop",
+							"reason": "the email may be a person's own"
+						}
+					],
+					"reason": "safety: the email may be a person's own"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.valdres.vgs.no/hovudmeny/for-elevar/elevtenesten-og-ppt/skulehelsetenesten/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.valdres.vgs.no/hovudmeny/for-elevar/elevtenesten-og-ppt/skulehelsetenesten/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn]"
+						]
+					},
+					"fetchedAt": "2026-12-04T14:23:50Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -422,7 +950,1163 @@
 			},
 			"inclusion": {
 				"status": "review",
-				"reason": "no known category",
+				"reason": "found only through a kommune link",
+				"suggestedCategories": [],
+				"providerType": "frivillig"
+			}
+		},
+		{
+			"unitId": "org:915163351",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "915163351"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.valdres.vgs.no/hovudmeny/for-elevar/elevtenesten-og-ppt/skulehelsetenesten/"
+				}
+			],
+			"fields": {
+				"phone": {
+					"status": "review",
+					"value": "48097064",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.valdres.vgs.no/hovudmeny/for-elevar/elevtenesten-og-ppt/skulehelsetenesten/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"48097064"
+						]
+					},
+					"fetchedAt": "2026-12-04T14:23:50Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "a mobile on the unit page needs its role label"
+						}
+					],
+					"reason": "safety: a mobile on the unit page needs its role label; the page is shared by 11 units"
+				},
+				"email": {
+					"status": "dropped",
+					"sourceUrl": "https://www.valdres.vgs.no/hovudmeny/for-elevar/elevtenesten-og-ppt/skulehelsetenesten/",
+					"fetchedAt": "2026-12-04T14:23:50Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": false,
+							"onFail": "review",
+							"reason": "1 other source(s) disagree"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "drop",
+							"reason": "the email may be a person's own"
+						}
+					],
+					"reason": "safety: the email may be a person's own"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.valdres.vgs.no/hovudmeny/for-elevar/elevtenesten-og-ppt/skulehelsetenesten/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.valdres.vgs.no/hovudmeny/for-elevar/elevtenesten-og-ppt/skulehelsetenesten/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn]"
+						]
+					},
+					"fetchedAt": "2026-12-04T14:23:50Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "found only through a kommune link",
+				"suggestedCategories": [],
+				"providerType": "frivillig"
+			}
+		},
+		{
+			"unitId": "org:933519260",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "933519260"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.valdres.vgs.no/hovudmeny/for-elevar/elevtenesten-og-ppt/skulehelsetenesten/"
+				}
+			],
+			"fields": {
+				"phone": {
+					"status": "review",
+					"value": "48097064",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.valdres.vgs.no/hovudmeny/for-elevar/elevtenesten-og-ppt/skulehelsetenesten/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"48097064"
+						]
+					},
+					"fetchedAt": "2026-12-04T14:23:50Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "a mobile on the unit page needs its role label"
+						}
+					],
+					"reason": "safety: a mobile on the unit page needs its role label; the page is shared by 11 units"
+				},
+				"email": {
+					"status": "dropped",
+					"sourceUrl": "https://www.valdres.vgs.no/hovudmeny/for-elevar/elevtenesten-og-ppt/skulehelsetenesten/",
+					"fetchedAt": "2026-12-04T14:23:50Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": false,
+							"onFail": "review",
+							"reason": "1 other source(s) disagree"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "drop",
+							"reason": "the email may be a person's own"
+						}
+					],
+					"reason": "safety: the email may be a person's own"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.valdres.vgs.no/hovudmeny/for-elevar/elevtenesten-og-ppt/skulehelsetenesten/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.valdres.vgs.no/hovudmeny/for-elevar/elevtenesten-og-ppt/skulehelsetenesten/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn]"
+						]
+					},
+					"fetchedAt": "2026-12-04T14:23:50Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "found only through a kommune link",
+				"suggestedCategories": [],
+				"providerType": "frivillig"
+			}
+		},
+		{
+			"unitId": "org:935792401",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "935792401"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.valdres.vgs.no/hovudmeny/for-elevar/elevtenesten-og-ppt/skulehelsetenesten/"
+				}
+			],
+			"fields": {
+				"phone": {
+					"status": "review",
+					"value": "48097064",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.valdres.vgs.no/hovudmeny/for-elevar/elevtenesten-og-ppt/skulehelsetenesten/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"48097064"
+						]
+					},
+					"fetchedAt": "2026-12-04T14:23:50Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "a mobile on the unit page needs its role label"
+						}
+					],
+					"reason": "safety: a mobile on the unit page needs its role label; the page is shared by 11 units"
+				},
+				"address": {
+					"status": "accepted",
+					"value": "Tvengisbakken 9, 2966 SLIDRE",
+					"origin": "register",
+					"addressId": "423008207",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/935792401",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "935792401"
+					},
+					"fetchedAt": "2026-12-04T14:23:50Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"email": {
+					"status": "dropped",
+					"sourceUrl": "https://www.valdres.vgs.no/hovudmeny/for-elevar/elevtenesten-og-ppt/skulehelsetenesten/",
+					"fetchedAt": "2026-12-04T14:23:50Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": false,
+							"onFail": "review",
+							"reason": "1 other source(s) disagree"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "drop",
+							"reason": "the email may be a person's own"
+						}
+					],
+					"reason": "safety: the email may be a person's own"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.valdres.vgs.no/hovudmeny/for-elevar/elevtenesten-og-ppt/skulehelsetenesten/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.valdres.vgs.no/hovudmeny/for-elevar/elevtenesten-og-ppt/skulehelsetenesten/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn]"
+						]
+					},
+					"fetchedAt": "2026-12-04T14:23:50Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "found only through a kommune link",
+				"suggestedCategories": [],
+				"providerType": "frivillig"
+			}
+		},
+		{
+			"unitId": "org:983620892",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "983620892"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.valdres.vgs.no/hovudmeny/for-elevar/elevtenesten-og-ppt/skulehelsetenesten/"
+				}
+			],
+			"fields": {
+				"phone": {
+					"status": "review",
+					"value": "48097064",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.valdres.vgs.no/hovudmeny/for-elevar/elevtenesten-og-ppt/skulehelsetenesten/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"48097064"
+						]
+					},
+					"fetchedAt": "2026-12-04T14:23:50Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "a mobile on the unit page needs its role label"
+						}
+					],
+					"reason": "safety: a mobile on the unit page needs its role label; the page is shared by 11 units"
+				},
+				"email": {
+					"status": "dropped",
+					"sourceUrl": "https://www.valdres.vgs.no/hovudmeny/for-elevar/elevtenesten-og-ppt/skulehelsetenesten/",
+					"fetchedAt": "2026-12-04T14:23:50Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": false,
+							"onFail": "review",
+							"reason": "1 other source(s) disagree"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "drop",
+							"reason": "the email may be a person's own"
+						}
+					],
+					"reason": "safety: the email may be a person's own"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.valdres.vgs.no/hovudmeny/for-elevar/elevtenesten-og-ppt/skulehelsetenesten/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.valdres.vgs.no/hovudmeny/for-elevar/elevtenesten-og-ppt/skulehelsetenesten/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn]"
+						]
+					},
+					"fetchedAt": "2026-12-04T14:23:50Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "found only through a kommune link",
+				"suggestedCategories": [],
+				"providerType": "frivillig"
+			}
+		},
+		{
+			"unitId": "org:983739768",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "983739768"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.helsedirektoratet.no/"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.helsedirektoratet.no/forebygging-diagnose-og-behandling/organisering-og-tjenestetilbud/velferdsteknologi-og-digital-hjemmeoppfolging"
+				}
+			],
+			"fields": {
+				"phone": {
+					"status": "accepted",
+					"value": "61 34 50 00",
+					"role": "Sentralbord",
+					"origin": "register",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/961382157",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "961382157"
+					},
+					"fetchedAt": "2026-12-04T14:23:41Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"address": {
+					"status": "review",
+					"value": "Slidretun",
+					"origin": "register",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/underenheter/983739768",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "983739768"
+					},
+					"fetchedAt": "2026-12-04T14:23:41Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": false,
+							"onFail": "review",
+							"reason": "Kartverket does not know the address"
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "validity: Kartverket does not know the address"
+				},
+				"website": {
+					"status": "review",
+					"value": "https://www.helsedirektoratet.no/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.helsedirektoratet.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn]"
+						]
+					},
+					"fetchedAt": "2026-12-04T14:23:41Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": false,
+							"onFail": "review",
+							"reason": "1 other source(s) disagree"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "agreement: 1 other source(s) disagree"
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "found only through a kommune link",
+				"suggestedCategories": [
+					"familie-og-barn"
+				]
+			}
+		},
+		{
+			"unitId": "org:986984844",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "986984844"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.valdres.vgs.no/hovudmeny/for-elevar/elevtenesten-og-ppt/skulehelsetenesten/"
+				}
+			],
+			"fields": {
+				"phone": {
+					"status": "review",
+					"value": "48097064",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.valdres.vgs.no/hovudmeny/for-elevar/elevtenesten-og-ppt/skulehelsetenesten/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"48097064"
+						]
+					},
+					"fetchedAt": "2026-12-04T14:23:50Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "a mobile on the unit page needs its role label"
+						}
+					],
+					"reason": "safety: a mobile on the unit page needs its role label; the page is shared by 11 units"
+				},
+				"address": {
+					"status": "review",
+					"value": "Bygdinvegen 19",
+					"origin": "register",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/986984844",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "986984844"
+					},
+					"fetchedAt": "2026-12-04T14:23:50Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": false,
+							"onFail": "review",
+							"reason": "Kartverket does not know the address"
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "validity: Kartverket does not know the address"
+				},
+				"email": {
+					"status": "dropped",
+					"sourceUrl": "https://www.valdres.vgs.no/hovudmeny/for-elevar/elevtenesten-og-ppt/skulehelsetenesten/",
+					"fetchedAt": "2026-12-04T14:23:50Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": false,
+							"onFail": "review",
+							"reason": "1 other source(s) disagree"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "drop",
+							"reason": "the email may be a person's own"
+						}
+					],
+					"reason": "safety: the email may be a person's own"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.valdres.vgs.no/hovudmeny/for-elevar/elevtenesten-og-ppt/skulehelsetenesten/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.valdres.vgs.no/hovudmeny/for-elevar/elevtenesten-og-ppt/skulehelsetenesten/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn]"
+						]
+					},
+					"fetchedAt": "2026-12-04T14:23:50Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "found only through a kommune link",
+				"suggestedCategories": [],
+				"providerType": "frivillig"
+			}
+		},
+		{
+			"unitId": "org:994581201",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "994581201"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.valdres.vgs.no/hovudmeny/for-elevar/elevtenesten-og-ppt/skulehelsetenesten/"
+				}
+			],
+			"fields": {
+				"phone": {
+					"status": "review",
+					"value": "48097064",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.valdres.vgs.no/hovudmeny/for-elevar/elevtenesten-og-ppt/skulehelsetenesten/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"48097064"
+						]
+					},
+					"fetchedAt": "2026-12-04T14:23:50Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "a mobile on the unit page needs its role label"
+						}
+					],
+					"reason": "safety: a mobile on the unit page needs its role label; the page is shared by 11 units"
+				},
+				"email": {
+					"status": "dropped",
+					"sourceUrl": "https://www.valdres.vgs.no/hovudmeny/for-elevar/elevtenesten-og-ppt/skulehelsetenesten/",
+					"fetchedAt": "2026-12-04T14:23:50Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": false,
+							"onFail": "review",
+							"reason": "1 other source(s) disagree"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "drop",
+							"reason": "the email may be a person's own"
+						}
+					],
+					"reason": "safety: the email may be a person's own"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.valdres.vgs.no/hovudmeny/for-elevar/elevtenesten-og-ppt/skulehelsetenesten/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.valdres.vgs.no/hovudmeny/for-elevar/elevtenesten-og-ppt/skulehelsetenesten/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn]"
+						]
+					},
+					"fetchedAt": "2026-12-04T14:23:50Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "found only through a kommune link",
+				"suggestedCategories": [],
+				"providerType": "frivillig"
+			}
+		},
+		{
+			"unitId": "org:998255406",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "998255406"
+				},
+				{
+					"kind": "page",
+					"ref": "https://mentalhelse.no/?person=oddrun-beyer-holm"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.valdres.vgs.no/hovudmeny/for-elevar/elevtenesten-og-ppt/skulehelsetenesten/"
+				}
+			],
+			"fields": {
+				"phone": {
+					"status": "review",
+					"value": "48097064",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.valdres.vgs.no/hovudmeny/for-elevar/elevtenesten-og-ppt/skulehelsetenesten/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"48097064"
+						]
+					},
+					"fetchedAt": "2026-12-04T14:23:50Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "a mobile on the unit page needs its role label"
+						}
+					],
+					"reason": "safety: a mobile on the unit page needs its role label; the page is shared by 11 units"
+				},
+				"email": {
+					"status": "dropped",
+					"sourceUrl": "https://www.valdres.vgs.no/hovudmeny/for-elevar/elevtenesten-og-ppt/skulehelsetenesten/",
+					"fetchedAt": "2026-12-04T14:23:50Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": false,
+							"onFail": "review",
+							"reason": "1 other source(s) disagree"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "drop",
+							"reason": "the email may be a person's own"
+						}
+					],
+					"reason": "safety: the email may be a person's own"
+				},
+				"website": {
+					"status": "review",
+					"value": "https://mentalhelse.no/?person=oddrun-beyer-holm",
+					"origin": "unitPage",
+					"sourceUrl": "https://mentalhelse.no/?person=oddrun-beyer-holm",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Oddrun Beyer Holm"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:07:08Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": false,
+							"onFail": "review",
+							"reason": "1 other source(s) disagree"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "agreement: 1 other source(s) disagree"
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "two or more register units share the page",
 				"suggestedCategories": [],
 				"providerType": "frivillig"
 			}
@@ -448,7 +2132,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:54:19Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -485,7 +2169,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:54:19Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -522,7 +2206,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:54:19Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -560,7 +2244,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:54:19Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -618,7 +2302,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:50:09Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -656,7 +2340,7 @@
 						"recordId": "961382157"
 					},
 					"fetchedAt": "2026-11-18T13:50:09Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -687,7 +2371,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.vestre-slidre.kommune.no/tenester/familie-helse-og-omsorg/barneverntenesta/",
 					"fetchedAt": "2026-11-18T13:50:09Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -727,7 +2411,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:50:09Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -769,7 +2453,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:50:09Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -826,7 +2510,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:50:20Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -863,7 +2547,7 @@
 						"recordId": "961382157"
 					},
 					"fetchedAt": "2026-11-18T13:50:20Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -902,7 +2586,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:50:20Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",

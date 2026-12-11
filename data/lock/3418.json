@@ -1,12 +1,12 @@
 {
 	"kommune": "3418",
 	"inputs": {
-		"extraction": "sha256:27ad1a88e35eada873c612985b72102e7857e83b71385fe108742dde10f4e170",
-		"discover": "sha256:5885fd325f10f8a653c65baf1f77833428ea63d0b8c251fb7c6da5f7ca58dcd6",
-		"national": "sha256:8328a4ca56a8a533da225bc68924404f2dc116bd04c23c4e03b1e78b980f042b",
+		"extraction": "sha256:6b2ff7ac53315deedda014da8510e07a9630d3b4128f148352b45f101fa0eb06",
+		"discover": "sha256:b9cd6ff8fc9a31e49bb1f4e733ad452264f41e848b6ff09770d146b7c396fdf0",
+		"national": "sha256:e83369201c73689c824f4489f85b3257a40c842713f9eb4ba372951beab1175f",
 		"curated": "sha256:86e9c98015b9fe7161f984e3089533a900d2e17cf8daeabcf9f009fa5cc58021",
 		"nklm": "2026-01-01",
-		"rules": 31
+		"rules": 36
 	},
 	"units": [
 		{
@@ -34,7 +34,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:06:36Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -93,7 +93,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:16:24Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -130,7 +130,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:16:24Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -168,7 +168,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:16:24Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -203,6 +203,69 @@
 			}
 		},
 		{
+			"unitId": "org:936928528",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "936928528"
+				},
+				{
+					"kind": "page",
+					"ref": "https://kongsvingerregionen.no/"
+				},
+				{
+					"kind": "page",
+					"ref": "https://kongsvingerregionen.no/"
+				}
+			],
+			"fields": {
+				"website": {
+					"status": "accepted",
+					"value": "https://kongsvingerregionen.no/",
+					"origin": "unitPage",
+					"sourceUrl": "https://kongsvingerregionen.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] http://ht/naering-utvikling/naeringstomter/"
+						]
+					},
+					"fetchedAt": "2026-12-04T14:22:50Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "found only through a kommune link",
+				"suggestedCategories": [],
+				"providerType": "frivillig"
+			}
+		},
+		{
 			"unitId": "org:966604433",
 			"sources": [
 				{
@@ -227,7 +290,7 @@
 						"recordId": "966604433"
 					},
 					"fetchedAt": "2026-11-18T13:33:53Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -266,7 +329,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:33:53Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -329,7 +392,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:36:17Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -367,7 +430,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:36:17Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -404,7 +467,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:36:17Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -441,7 +504,7 @@
 						"recordId": "0425"
 					},
 					"fetchedAt": "2026-11-18T13:36:17Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -482,7 +545,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:36:17Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -519,7 +582,7 @@
 						"recordId": "0425"
 					},
 					"fetchedAt": "2026-11-18T13:36:17Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -558,7 +621,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:36:17Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -617,7 +680,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:30:01Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -676,7 +739,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:33:43Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -713,7 +776,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:33:43Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -751,7 +814,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:33:43Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -810,7 +873,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:33:28Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -848,7 +911,7 @@
 						"recordId": "964948232"
 					},
 					"fetchedAt": "2026-11-18T13:33:28Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -887,7 +950,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:33:28Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -925,7 +988,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:33:28Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -982,7 +1045,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:36:15Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1019,7 +1082,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:36:15Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1048,7 +1111,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.asnes.kommune.no/tjenester/helse-omsorg-og-velferd/helsestasjon/pip-klubben/",
 					"fetchedAt": "2026-11-18T13:36:15Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1089,7 +1152,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:36:15Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1127,7 +1190,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:36:15Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1184,7 +1247,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:37:20Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1221,7 +1284,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:37:20Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1263,7 +1326,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:37:20Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1304,7 +1367,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:37:20Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1341,7 +1404,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:37:20Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1381,7 +1444,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:37:20Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1441,7 +1504,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:38:03Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1478,7 +1541,7 @@
 						"recordId": "964948232"
 					},
 					"fetchedAt": "2026-11-18T13:38:03Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1517,7 +1580,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:38:03Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1558,7 +1621,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:38:03Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1617,7 +1680,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:38:20Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1654,7 +1717,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:38:20Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1684,7 +1747,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.asnes.kommune.no/tjenester/helse-omsorg-og-velferd/nav/nav-solor/",
 					"fetchedAt": "2026-11-18T13:38:20Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1725,7 +1788,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:38:20Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",

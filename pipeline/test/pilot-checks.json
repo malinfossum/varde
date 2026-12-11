@@ -401,16 +401,6 @@
 			"by": "me"
 		},
 		{
-			"kind": "disagreement",
-			"keyId": 318,
-			"unitId": "org:973660853",
-			"field": "website",
-			"fingerprint": "sha256:6dc1e8a24581d70b4fc14a9b3679b745fefd29a6c5744b47f030d9c5f71ae6f5",
-			"ruling": "right",
-			"note": "Both URLs serve the same live Lillehammer Red Cross page. The pipeline's short URL is the one Brreg lists for the unit; the key's longer path is not outdated.",
-			"by": "me"
-		},
-		{
 			"kind": "sample",
 			"unitId": "org:911665794",
 			"field": "email",
@@ -473,6 +463,26 @@
 			"fingerprint": "sha256:bbb764a95f095268974873f3600e7571f48ddccd3eb531452d4d3d54a5fa8e9e",
 			"ruling": "right",
 			"note": "I checked both URLs: the pipeline's website is also right for this service.",
+			"by": "me"
+		},
+		{
+			"kind": "disagreement",
+			"keyId": 237,
+			"unitId": "org:974187191",
+			"field": "address",
+			"fingerprint": "sha256:ae3e57a6e46700b6167d2c43868571ec3f51ea975a0766a7d8ffa54fd6f62a52",
+			"ruling": "pipelineWrong",
+			"note": "Checked by hand in my browser (Recall Fix 2 pilot, 10.12.2026): the key address is right and the pipeline address is wrong.",
+			"by": "me"
+		},
+		{
+			"kind": "disagreement",
+			"keyId": 308,
+			"unitId": "org:916081944",
+			"field": "address",
+			"fingerprint": "sha256:839967688769353513d6aac7c6eba50f35420b3e3f94d3a920d29f7d2e0b473d",
+			"ruling": "keyStale",
+			"note": "Checked by hand in my browser (Recall Fix 2 pilot, 10.12.2026): the pipeline address is right and the key holds an old one.",
 			"by": "me"
 		}
 	]

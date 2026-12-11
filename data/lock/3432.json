@@ -1,14 +1,529 @@
 {
 	"kommune": "3432",
 	"inputs": {
-		"extraction": "sha256:2ef03d91ebe5a26c61fe649ffff41204395a65c2fe2f0ea522b82854a00e70ab",
-		"discover": "sha256:8a8f75c4dcd7d372c57e337941dfefb418bfd4c09975c750ea6d10e32d32be9d",
-		"national": "sha256:8328a4ca56a8a533da225bc68924404f2dc116bd04c23c4e03b1e78b980f042b",
+		"extraction": "sha256:3c4802019cca3becd3c8c28d159ca43c555cb216fb28107d75efc185d5298db2",
+		"discover": "sha256:1649dee16db334b09c2155a332891812928cd112f338ea3007d1d0a46c5bc95e",
+		"national": "sha256:e83369201c73689c824f4489f85b3257a40c842713f9eb4ba372951beab1175f",
 		"curated": "sha256:77a3c69d8ec9c4fd1a655f6619982230ab0f9b2811489c33f3f44e7cffcbd401",
 		"nklm": "2026-01-01",
-		"rules": 31
+		"rules": 36
 	},
 	"units": [
+		{
+			"unitId": "org:896835742",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "896835742"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.nyinorge.no/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "review",
+					"value": "Ny i Norge",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.nyinorge.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Ny i Norge"
+						]
+					},
+					"fetchedAt": "2026-12-04T14:23:21Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "the page is shared by 4 units"
+				},
+				"address": {
+					"status": "review",
+					"value": "Bjorli",
+					"origin": "register",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/896835742",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "896835742"
+					},
+					"fetchedAt": "2026-12-04T14:23:21Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": false,
+							"onFail": "review",
+							"reason": "Kartverket does not know the address"
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "validity: Kartverket does not know the address"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.nyinorge.no/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.nyinorge.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] i [navn]"
+						]
+					},
+					"fetchedAt": "2026-12-04T14:23:21Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "found only through a kommune link",
+				"suggestedCategories": [],
+				"providerType": "frivillig"
+			}
+		},
+		{
+			"unitId": "org:932514001",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "932514001"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.nyinorge.no/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "review",
+					"value": "Ny i Norge",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.nyinorge.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Ny i Norge"
+						]
+					},
+					"fetchedAt": "2026-12-04T14:23:21Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "the page is shared by 4 units"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.nyinorge.no/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.nyinorge.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] i [navn]"
+						]
+					},
+					"fetchedAt": "2026-12-04T14:23:21Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "found only through a kommune link",
+				"suggestedCategories": [],
+				"providerType": "frivillig"
+			}
+		},
+		{
+			"unitId": "org:937612265",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "937612265"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.nyinorge.no/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "review",
+					"value": "Ny i Norge",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.nyinorge.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Ny i Norge"
+						]
+					},
+					"fetchedAt": "2026-12-04T14:23:21Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "the page is shared by 4 units"
+				},
+				"address": {
+					"status": "accepted",
+					"value": "Avdemsvegen 52, 2665 LESJA",
+					"origin": "register",
+					"addressId": "51988204",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/937612265",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "937612265"
+					},
+					"fetchedAt": "2026-12-04T14:23:21Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.nyinorge.no/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.nyinorge.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] i [navn]"
+						]
+					},
+					"fetchedAt": "2026-12-04T14:23:21Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "found only through a kommune link",
+				"suggestedCategories": [],
+				"providerType": "frivillig"
+			}
+		},
+		{
+			"unitId": "org:983858465",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "983858465"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.bufdir.no/"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.bufdir.no/barnevern/melde-fra-offentlig-melder/"
+				}
+			],
+			"fields": {
+				"phone": {
+					"status": "accepted",
+					"value": "61 24 41 00",
+					"role": "Sentralbord",
+					"origin": "register",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/964949204",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "964949204"
+					},
+					"fetchedAt": "2026-12-04T14:19:25Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"address": {
+					"status": "accepted",
+					"value": "Jakup B. Klukstads veg 32, 2665 LESJA",
+					"origin": "register",
+					"addressId": "51985169",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/underenheter/983858465",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "983858465"
+					},
+					"fetchedAt": "2026-12-04T14:19:25Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "review",
+					"value": "https://www.bufdir.no/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.bufdir.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn]"
+						]
+					},
+					"fetchedAt": "2026-12-04T14:19:25Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": false,
+							"onFail": "review",
+							"reason": "1 other source(s) disagree"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "agreement: 1 other source(s) disagree"
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "found only through a kommune link",
+				"suggestedCategories": [
+					"familie-og-barn"
+				]
+			}
+		},
 		{
 			"unitId": "org:986160922",
 			"sources": [
@@ -33,7 +548,7 @@
 						"recordId": "986160922"
 					},
 					"fetchedAt": "2026-11-18T13:06:25Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -75,7 +590,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:06:25Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -112,7 +627,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:06:25Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -150,7 +665,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:06:25Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -185,6 +700,103 @@
 			}
 		},
 		{
+			"unitId": "org:993738018",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "993738018"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.nyinorge.no/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "review",
+					"value": "Ny i Norge",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.nyinorge.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Ny i Norge"
+						]
+					},
+					"fetchedAt": "2026-12-04T14:23:21Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "the page is shared by 4 units"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.nyinorge.no/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.nyinorge.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] i [navn]"
+						]
+					},
+					"fetchedAt": "2026-12-04T14:23:21Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "found only through a kommune link",
+				"suggestedCategories": [],
+				"providerType": "frivillig"
+			}
+		},
+		{
 			"unitId": "url:lesja.kommune.no/tjenester/helse-og-mestring/barn-ungdom-og-familie/barneverntjenesten-i-lesja-og-dovre",
 			"sources": [
 				{
@@ -205,7 +817,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:42:26Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -242,7 +854,7 @@
 						"recordId": "964949204"
 					},
 					"fetchedAt": "2026-11-18T13:42:26Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -281,7 +893,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:42:26Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -338,7 +950,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:42:43Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -375,7 +987,7 @@
 						"recordId": "964949204"
 					},
 					"fetchedAt": "2026-11-18T13:42:43Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -406,7 +1018,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.lesja.kommune.no/tjenester/helse-og-mestring/barn-ungdom-og-familie/barneverntjenesten-i-lesja-og-dovre/kontakt-barneverntjenesten/",
 					"fetchedAt": "2026-11-18T13:42:43Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -447,7 +1059,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:42:43Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -504,7 +1116,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T20:05:52Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -541,7 +1153,7 @@
 						"recordId": "964949204"
 					},
 					"fetchedAt": "2026-11-18T20:05:52Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -580,7 +1192,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T20:05:52Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -610,7 +1222,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.lesja.kommune.no/tjenester/helse-og-mestring/helsestasjon-og-vaksine/skolehelsetjeneste-6-20-ar/",
 					"fetchedAt": "2026-11-18T20:05:52Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -648,7 +1260,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T20:05:52Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -709,7 +1321,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T20:06:18Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -747,7 +1359,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T20:06:18Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -786,7 +1398,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T20:06:18Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -846,7 +1458,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T20:06:23Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -883,7 +1495,7 @@
 						"recordId": "964949204"
 					},
 					"fetchedAt": "2026-11-18T20:06:23Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -922,7 +1534,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T20:06:23Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -962,7 +1574,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T20:06:23Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -999,7 +1611,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T20:06:23Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1054,7 +1666,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T20:06:28Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1091,7 +1703,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T20:06:28Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",

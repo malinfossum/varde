@@ -1,12 +1,12 @@
 {
 	"kommune": "3414",
 	"inputs": {
-		"extraction": "sha256:a6d421d88868b495cb5b7939e8f3b50d4da874dd805441dc8844b9a3a42fed7c",
-		"discover": "sha256:cbe68eed0c7d47a3fe81a540bb315bf2da9733be4717b14034022ae19d6ee1a3",
-		"national": "sha256:8328a4ca56a8a533da225bc68924404f2dc116bd04c23c4e03b1e78b980f042b",
+		"extraction": "sha256:7a2a6320075976a803fe32ecf49d948b435c92376a547f118a3b7a14893f0c14",
+		"discover": "sha256:411c088b1621e8ef8f89afc6e7378a77fc85f99a79e6b33d7c8879d07728e452",
+		"national": "sha256:e83369201c73689c824f4489f85b3257a40c842713f9eb4ba372951beab1175f",
 		"curated": "sha256:12db817d4c69182d3610ea7da248b9d96734480f3a77708778d22c2137552b35",
 		"nklm": "2026-01-01",
-		"rules": 31
+		"rules": 36
 	},
 	"units": [
 		{
@@ -30,7 +30,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:35:06Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -67,7 +67,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:35:06Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -100,7 +100,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.nord-odal.kommune.no/helse-sosial-familie/friskliv-fysio-ergoterapi/",
 					"fetchedAt": "2026-11-18T13:35:06Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -132,7 +132,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.nord-odal.kommune.no/helse-sosial-familie/friskliv-fysio-ergoterapi/",
 					"fetchedAt": "2026-11-18T13:35:06Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -173,7 +173,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:35:06Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -211,7 +211,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:35:06Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -266,7 +266,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:32:51Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -303,7 +303,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:32:51Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -333,7 +333,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.nord-odal.kommune.no/helse-sosial-familie/barn-unge-familie/barnekoordinator/",
 					"fetchedAt": "2026-11-18T13:32:51Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -373,7 +373,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:32:51Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -410,7 +410,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:32:51Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -449,7 +449,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:32:51Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -504,7 +504,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:42:17Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -541,7 +541,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:42:17Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -572,7 +572,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.nord-odal.kommune.no/politikk-organisasjon/beredskap-krise/",
 					"fetchedAt": "2026-11-18T13:42:17Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -612,7 +612,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:42:17Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -651,7 +651,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:42:17Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -706,7 +706,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:32:24Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -743,7 +743,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:32:24Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -773,7 +773,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.nord-odal.kommune.no/barnehage-skole/voksenopplaring/flyktninger-innvandrere/",
 					"fetchedAt": "2026-11-18T13:32:24Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -813,7 +813,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:32:24Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -852,7 +852,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:32:24Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -907,7 +907,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:38:13Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -944,7 +944,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:38:13Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -975,7 +975,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.nord-odal.kommune.no/helse-sosial-familie/sok-om-tjenester-og-tilbud/koordinerende-enhet/individuell-plan/",
 					"fetchedAt": "2026-11-18T13:38:13Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1015,7 +1015,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:38:13Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1054,7 +1054,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:38:13Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1109,7 +1109,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:39:38Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1146,7 +1146,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:39:38Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1176,7 +1176,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.nord-odal.kommune.no/helse-sosial-familie/tjenester-personer-nedsatt-funksjonsevne/jan-martin-mollers-minnefond/",
 					"fetchedAt": "2026-11-18T13:39:38Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1216,7 +1216,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:39:38Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1253,7 +1253,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:39:38Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1293,7 +1293,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:39:38Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1348,7 +1348,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:38:29Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1385,7 +1385,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:38:29Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1416,7 +1416,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.nord-odal.kommune.no/helse-sosial-familie/sosiale-tjenester-nav-odal/kommunal-bolig/",
 					"fetchedAt": "2026-11-18T13:38:29Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1456,7 +1456,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:38:29Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1495,7 +1495,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:38:29Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1550,7 +1550,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:38:08Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1587,7 +1587,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:38:08Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1618,7 +1618,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.nord-odal.kommune.no/helse-sosial-familie/sok-om-tjenester-og-tilbud/koordinerende-enhet/",
 					"fetchedAt": "2026-11-18T13:38:08Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1658,7 +1658,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:38:08Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1697,7 +1697,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:38:08Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1752,7 +1752,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:37:04Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1789,7 +1789,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:37:04Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1819,7 +1819,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.nord-odal.kommune.no/helse-sosial-familie/parorende/",
 					"fetchedAt": "2026-11-18T13:37:04Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1859,7 +1859,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:37:04Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1896,7 +1896,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:37:04Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1951,7 +1951,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:39:11Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1988,7 +1988,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:39:11Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2019,7 +2019,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.nord-odal.kommune.no/helse-sosial-familie/tildelingsteam/",
 					"fetchedAt": "2026-11-18T13:39:11Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2051,7 +2051,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.nord-odal.kommune.no/helse-sosial-familie/tildelingsteam/",
 					"fetchedAt": "2026-11-18T13:39:11Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2091,7 +2091,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:39:11Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2130,7 +2130,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:39:11Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2185,7 +2185,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:38:55Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2222,7 +2222,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:38:55Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2253,7 +2253,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.nord-odal.kommune.no/helse-sosial-familie/sykehjemmene/solheim-sykehjem/",
 					"fetchedAt": "2026-11-18T13:38:55Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2293,7 +2293,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:38:55Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2332,7 +2332,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:38:55Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2387,7 +2387,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:36:16Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2424,7 +2424,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:36:16Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2454,7 +2454,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.nord-odal.kommune.no/helse-sosial-familie/nord-odal-legesenter/aktuelt/",
 					"fetchedAt": "2026-11-18T13:36:16Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2494,7 +2494,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:36:16Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2524,7 +2524,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.nord-odal.kommune.no/helse-sosial-familie/nord-odal-legesenter/aktuelt/",
 					"fetchedAt": "2026-11-18T13:36:16Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2581,7 +2581,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:36:26Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2618,7 +2618,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:36:26Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2648,7 +2648,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.nord-odal.kommune.no/helse-sosial-familie/nord-odal-legesenter/kontakt/",
 					"fetchedAt": "2026-11-18T13:36:26Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2688,7 +2688,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:36:26Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2718,7 +2718,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.nord-odal.kommune.no/helse-sosial-familie/nord-odal-legesenter/kontakt/",
 					"fetchedAt": "2026-11-18T13:36:26Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2775,7 +2775,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:36:31Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2812,7 +2812,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:36:31Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2842,7 +2842,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.nord-odal.kommune.no/helse-sosial-familie/nord-odal-legesenter/legevakt/",
 					"fetchedAt": "2026-11-18T13:36:31Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2883,7 +2883,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:36:31Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2940,7 +2940,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:36:05Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2977,7 +2977,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:36:05Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3007,7 +3007,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.nord-odal.kommune.no/helse-sosial-familie/nord-odal-legesenter/",
 					"fetchedAt": "2026-11-18T13:36:05Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3047,7 +3047,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:36:05Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3096,7 +3096,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:36:05Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3153,7 +3153,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:36:47Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3190,7 +3190,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:36:47Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3220,7 +3220,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.nord-odal.kommune.no/helse-sosial-familie/nord-odal-legesenter/selvbetjening/",
 					"fetchedAt": "2026-11-18T13:36:47Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3260,7 +3260,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:36:47Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3315,7 +3315,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:38:39Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3352,7 +3352,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:38:39Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3383,7 +3383,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.nord-odal.kommune.no/helse-sosial-familie/sykehjemmene/kjokken/",
 					"fetchedAt": "2026-11-18T13:38:39Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3423,7 +3423,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:38:39Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3462,7 +3462,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:38:39Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3503,7 +3503,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:38:39Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3558,7 +3558,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:38:44Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3595,7 +3595,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:38:44Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3628,7 +3628,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.nord-odal.kommune.no/helse-sosial-familie/sykehjemmene/nord-odal-sykehjem/",
 					"fetchedAt": "2026-11-18T13:38:44Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3660,7 +3660,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.nord-odal.kommune.no/helse-sosial-familie/sykehjemmene/nord-odal-sykehjem/",
 					"fetchedAt": "2026-11-18T13:38:44Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3700,7 +3700,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:38:44Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3755,7 +3755,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:33:57Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3792,7 +3792,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:33:57Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3825,7 +3825,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.nord-odal.kommune.no/helse-sosial-familie/barn-unge-familie/nord-odal-helsestasjon/helsestasjon-sped-smabarn/",
 					"fetchedAt": "2026-11-18T13:33:57Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3865,7 +3865,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:33:57Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3902,7 +3902,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:33:57Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3959,7 +3959,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:34:08Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3996,7 +3996,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:34:08Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4029,7 +4029,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.nord-odal.kommune.no/helse-sosial-familie/barn-unge-familie/nord-odal-helsestasjon/helsestasjon-ungdom/",
 					"fetchedAt": "2026-11-18T13:34:08Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4069,7 +4069,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:34:08Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4107,7 +4107,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:34:08Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4146,7 +4146,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:34:08Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4205,7 +4205,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:33:33Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4242,7 +4242,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:33:33Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4273,7 +4273,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.nord-odal.kommune.no/helse-sosial-familie/barn-unge-familie/nord-odal-helsestasjon/",
 					"fetchedAt": "2026-11-18T13:33:33Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4313,7 +4313,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:33:33Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4350,7 +4350,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:33:33Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4389,7 +4389,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:33:33Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4428,7 +4428,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:33:33Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4485,7 +4485,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:34:34Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4522,7 +4522,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:34:34Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4555,7 +4555,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.nord-odal.kommune.no/helse-sosial-familie/barn-unge-familie/nord-odal-helsestasjon/svangerskapsomsorg/",
 					"fetchedAt": "2026-11-18T13:34:34Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4595,7 +4595,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:34:34Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4650,7 +4650,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:39:43Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4687,7 +4687,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:39:43Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4719,7 +4719,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.nord-odal.kommune.no/helse-sosial-familie/tjenester-personer-nedsatt-funksjonsevne/nord-odal-arbeids-opplaringssenter/",
 					"fetchedAt": "2026-11-18T13:39:43Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4751,7 +4751,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.nord-odal.kommune.no/helse-sosial-familie/tjenester-personer-nedsatt-funksjonsevne/nord-odal-arbeids-opplaringssenter/",
 					"fetchedAt": "2026-11-18T13:39:43Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4791,7 +4791,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:39:43Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4821,7 +4821,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.nord-odal.kommune.no/helse-sosial-familie/tjenester-personer-nedsatt-funksjonsevne/nord-odal-arbeids-opplaringssenter/",
 					"fetchedAt": "2026-11-18T13:39:43Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4862,7 +4862,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:39:43Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4917,7 +4917,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:39:16Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4954,7 +4954,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:39:16Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4987,7 +4987,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.nord-odal.kommune.no/helse-sosial-familie/tjenester-hjemmeboende/",
 					"fetchedAt": "2026-11-18T13:39:16Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5027,7 +5027,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:39:16Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5068,7 +5068,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:39:16Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5123,7 +5123,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:37:09Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5160,7 +5160,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:37:09Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5193,7 +5193,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.nord-odal.kommune.no/helse-sosial-familie/psykisk-helse-avhengighet/",
 					"fetchedAt": "2026-11-18T13:37:09Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5233,7 +5233,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:37:09Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5272,7 +5272,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:37:09Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5314,7 +5314,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:37:09Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5373,7 +5373,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:32:35Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5411,7 +5411,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:32:35Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5446,6 +5446,149 @@
 			}
 		},
 		{
+			"unitId": "org:990994560",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "990994560"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.dnt.no/"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.dnt.no/odal/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "DNT Odal",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.dnt.no/odal/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"DNT Odal"
+						]
+					},
+					"fetchedAt": "2026-12-04T14:21:50Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"address": {
+					"status": "review",
+					"value": "Kari-Anne Tangen",
+					"origin": "register",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/990994560",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "990994560"
+					},
+					"fetchedAt": "2026-11-18T13:11:27Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": false,
+							"onFail": "review",
+							"reason": "Kartverket does not know the address"
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "validity: Kartverket does not know the address"
+				},
+				"website": {
+					"status": "review",
+					"value": "https://www.dnt.no/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.dnt.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] med DNT"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:11:27Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": false,
+							"onFail": "review",
+							"reason": "1 other source(s) disagree"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "agreement: 1 other source(s) disagree"
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "found only through a kommune link",
+				"suggestedCategories": [],
+				"providerType": "frivillig"
+			}
+		},
+		{
 			"unitId": "org:995239825",
 			"sources": [
 				{
@@ -5470,7 +5613,7 @@
 						"recordId": "995239825"
 					},
 					"fetchedAt": "2026-11-18T13:32:09Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5509,7 +5652,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:32:09Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5564,7 +5707,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:32:14Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5601,7 +5744,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:32:14Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5639,7 +5782,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:32:14Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5671,7 +5814,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.nord-odal.kommune.no/barnehage-skole/stottetjenester/barnevern/",
 					"fetchedAt": "2026-11-18T13:32:14Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5711,7 +5854,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:32:14Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5768,7 +5911,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:32:56Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5805,7 +5948,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:32:56Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5843,7 +5986,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:32:56Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5875,7 +6018,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.nord-odal.kommune.no/helse-sosial-familie/barn-unge-familie/barnevern/",
 					"fetchedAt": "2026-11-18T13:32:56Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5915,7 +6058,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:32:56Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5972,7 +6115,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:33:17Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -6009,7 +6152,7 @@
 						"recordId": "964950768"
 					},
 					"fetchedAt": "2026-11-18T13:33:17Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -6040,7 +6183,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.nord-odal.kommune.no/helse-sosial-familie/barn-unge-familie/familievernkontoret/",
 					"fetchedAt": "2026-11-18T13:33:17Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -6080,7 +6223,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:33:17Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -6118,7 +6261,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:33:17Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -6177,7 +6320,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:33:52Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -6214,7 +6357,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:33:52Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -6254,7 +6397,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:33:52Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -6292,7 +6435,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:33:52Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -6349,7 +6492,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:34:23Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -6386,7 +6529,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:34:23Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -6419,7 +6562,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.nord-odal.kommune.no/helse-sosial-familie/barn-unge-familie/nord-odal-helsestasjon/skolehelsetjenesten/",
 					"fetchedAt": "2026-11-18T13:34:23Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -6460,7 +6603,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:34:23Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -6498,7 +6641,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:34:23Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -6555,7 +6698,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:35:44Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -6592,7 +6735,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:35:44Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -6632,7 +6775,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:35:44Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -6690,7 +6833,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:35:49Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -6727,7 +6870,7 @@
 						"recordId": "964950768"
 					},
 					"fetchedAt": "2026-11-18T13:35:49Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -6767,7 +6910,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:35:49Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -6807,7 +6950,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:35:49Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -6844,7 +6987,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:35:49Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -6899,7 +7042,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:38:23Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -6936,7 +7079,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:38:23Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -6974,7 +7117,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:38:23Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -7029,7 +7172,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:39:22Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -7066,7 +7209,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:39:22Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -7108,7 +7251,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:39:22Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -7148,7 +7291,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:39:22Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -7186,7 +7329,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:39:22Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -7243,7 +7386,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:39:32Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -7280,7 +7423,7 @@
 						"recordId": "964950768"
 					},
 					"fetchedAt": "2026-11-18T13:39:32Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -7311,7 +7454,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.nord-odal.kommune.no/helse-sosial-familie/tjenester-personer-nedsatt-funksjonsevne/bokollektiv-tilrettelagte-boliger/",
 					"fetchedAt": "2026-11-18T13:39:32Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -7352,7 +7495,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:39:32Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -7391,7 +7534,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:39:32Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",

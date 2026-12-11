@@ -1,14 +1,190 @@
 {
 	"kommune": "3439",
 	"inputs": {
-		"extraction": "sha256:8e0979b866cf1f3bdc02b4eea49fe29c1e95e8957a673512b4fc1038d644ef4c",
-		"discover": "sha256:9220ae33778f55c4004a87e1332022a9f79a3dc2c81eab753d8f5c8f7fef52cd",
-		"national": "sha256:8328a4ca56a8a533da225bc68924404f2dc116bd04c23c4e03b1e78b980f042b",
+		"extraction": "sha256:956ac21cac53dc1e99c7a9602cccbf58d6617d3ec084916c789fe2fdd05e9dd4",
+		"discover": "sha256:27e14f954e82c7dfa047b6062379ed425024c6628ab7a3377c7d1280d1ede30c",
+		"national": "sha256:e83369201c73689c824f4489f85b3257a40c842713f9eb4ba372951beab1175f",
 		"curated": "sha256:015857c9cb1aaae4ce8d920b99fbb79d7059eae3a02a87b6e7c63d3a7dbe712d",
 		"nklm": "2026-01-01",
-		"rules": 31
+		"rules": 36
 	},
 	"units": [
+		{
+			"unitId": "org:916623798",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "916623798"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.rodekors.no/"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.rodekors.no/forstehjelp/tema/hlr/"
+				}
+			],
+			"fields": {
+				"address": {
+					"status": "accepted",
+					"value": "Brugata 37, 2630 RINGEBU",
+					"origin": "register",
+					"addressId": "149074949",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/916623798",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "916623798"
+					},
+					"fetchedAt": "2026-11-18T13:30:01Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"email": {
+					"status": "dropped",
+					"sourceUrl": "https://www.rodekors.no/forstehjelp/tema/hlr/",
+					"fetchedAt": "2026-12-04T14:18:52Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "drop",
+							"reason": "the email may be a person's own"
+						}
+					],
+					"reason": "safety: the email may be a person's own"
+				},
+				"website": {
+					"status": "review",
+					"value": "https://www.rodekors.no/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.rodekors.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Røde Kors startsiden"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:30:01Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": false,
+							"onFail": "review",
+							"reason": "1 other source(s) disagree"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "agreement: 1 other source(s) disagree"
+				},
+				"lowThreshold": {
+					"status": "review",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://www.rodekors.no/forstehjelp/tema/hlr/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] du sesongbaserte førstehjelpstips, invitasjon til gratis førstehjelpskurs og aktuell førstehjelpsinformasjon?"
+						]
+					},
+					"fetchedAt": "2026-12-04T14:18:52Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "no quote on referral"
+						}
+					],
+					"reason": "safety: no quote on referral"
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "found only through a kommune link",
+				"suggestedCategories": [],
+				"providerType": "frivillig"
+			}
+		},
 		{
 			"unitId": "url:ringebu.kommune.no/barn-og-familie/hjelp-og-radgivning-til-familier/midt-gudbrandsdal-barneverntjeneste",
 			"sources": [
@@ -34,7 +210,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:45:19Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -72,7 +248,7 @@
 						"recordId": "939864970"
 					},
 					"fetchedAt": "2026-11-18T13:45:19Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -111,7 +287,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:45:19Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -168,7 +344,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:45:24Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -205,7 +381,7 @@
 						"recordId": "939864970"
 					},
 					"fetchedAt": "2026-11-18T13:45:24Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -244,7 +420,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:45:24Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -301,7 +477,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:45:55Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -338,7 +514,7 @@
 						"recordId": "939864970"
 					},
 					"fetchedAt": "2026-11-18T13:45:55Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -377,7 +553,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:45:55Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -434,7 +610,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:46:00Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -471,7 +647,7 @@
 						"recordId": "939864970"
 					},
 					"fetchedAt": "2026-11-18T13:46:00Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -510,7 +686,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:46:00Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -567,7 +743,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:46:11Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -604,7 +780,7 @@
 						"recordId": "939864970"
 					},
 					"fetchedAt": "2026-11-18T13:46:11Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -643,7 +819,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:46:11Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -700,7 +876,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T14:14:37Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -737,7 +913,7 @@
 						"recordId": "939864970"
 					},
 					"fetchedAt": "2026-11-18T14:14:37Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -776,7 +952,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T14:14:37Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -806,7 +982,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.ringebu.kommune.no/kultur-ungdom-og-fritid/ringebu-bibliotek/apningstider/",
 					"fetchedAt": "2026-11-18T14:14:37Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -863,7 +1039,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:47:13Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -900,7 +1076,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:47:13Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -937,7 +1113,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:47:13Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -975,7 +1151,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:47:13Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",

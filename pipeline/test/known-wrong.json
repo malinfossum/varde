@@ -22,6 +22,12 @@
 			"keyId": 104,
 			"unitId": "org:992972831",
 			"field": "openingHours"
+		},
+		{
+			"kind": "disagreement",
+			"keyId": 237,
+			"unitId": "org:974187191",
+			"field": "address"
 		}
 	]
 }

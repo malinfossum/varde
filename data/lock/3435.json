@@ -1,12 +1,12 @@
 {
 	"kommune": "3435",
 	"inputs": {
-		"extraction": "sha256:d37610343b8b738a3e8146f897e98fbfb337d33c1f66652b71274aa382187fab",
-		"discover": "sha256:2340712bc1e96eab1c1c9894d152b4693a4f6ee9dcf0d9d3b079bf5e26ff422b",
-		"national": "sha256:8328a4ca56a8a533da225bc68924404f2dc116bd04c23c4e03b1e78b980f042b",
+		"extraction": "sha256:dc702dfe947402c57607967eca8e87c4ee9f690367e7b8c96e6c71a82ae447d4",
+		"discover": "sha256:4623b0d2de74bef54b20f01826c33cc5aad67865055adfee882b229467c3e82e",
+		"national": "sha256:e83369201c73689c824f4489f85b3257a40c842713f9eb4ba372951beab1175f",
 		"curated": "sha256:c6333f8532855ba7be66e1755ad5fe921d4ec10cbdb568040b30ce943a5159d4",
 		"nklm": "2026-01-01",
-		"rules": 31
+		"rules": 36
 	},
 	"units": [
 		{
@@ -19,11 +19,53 @@
 				{
 					"kind": "page",
 					"ref": "https://norges-linforening.no/"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.nyinorge.no/"
 				}
 			],
 			"fields": {
+				"name": {
+					"status": "review",
+					"value": "Ny i Norge",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.nyinorge.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Ny i Norge"
+						]
+					},
+					"fetchedAt": "2026-12-04T14:23:21Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "the page is shared by 3 units"
+				},
 				"website": {
-					"status": "accepted",
+					"status": "review",
 					"value": "https://norges-linforening.no/",
 					"origin": "unitPage",
 					"sourceUrl": "https://norges-linforening.no/",
@@ -34,7 +76,145 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:43:21Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": false,
+							"onFail": "review",
+							"reason": "1 other source(s) disagree"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "agreement: 1 other source(s) disagree"
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "two or more register units share the page",
+				"suggestedCategories": [],
+				"providerType": "frivillig"
+			}
+		},
+		{
+			"unitId": "org:911749556",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "911749556"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.nyinorge.no/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "review",
+					"value": "Ny i Norge",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.nyinorge.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Ny i Norge"
+						]
+					},
+					"fetchedAt": "2026-12-04T14:23:21Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "the page is shared by 3 units"
+				},
+				"address": {
+					"status": "accepted",
+					"value": "Rustvegen 879, 2680 VÅGÅ",
+					"origin": "register",
+					"addressId": "366214936",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/911749556",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "911749556"
+					},
+					"fetchedAt": "2026-12-04T14:23:21Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.nyinorge.no/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.nyinorge.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] i [navn]"
+						]
+					},
+					"fetchedAt": "2026-12-04T14:23:21Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -63,7 +243,7 @@
 			},
 			"inclusion": {
 				"status": "review",
-				"reason": "no known category",
+				"reason": "found only through a kommune link",
 				"suggestedCategories": [],
 				"providerType": "frivillig"
 			}
@@ -93,7 +273,7 @@
 						"recordId": "913320654"
 					},
 					"fetchedAt": "2026-11-18T13:42:54Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -132,7 +312,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:42:54Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -167,6 +347,103 @@
 			}
 		},
 		{
+			"unitId": "org:917890145",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "917890145"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.nyinorge.no/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "review",
+					"value": "Ny i Norge",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.nyinorge.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Ny i Norge"
+						]
+					},
+					"fetchedAt": "2026-12-04T14:23:21Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "the page is shared by 3 units"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.nyinorge.no/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.nyinorge.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] i [navn]"
+						]
+					},
+					"fetchedAt": "2026-12-04T14:23:21Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "found only through a kommune link",
+				"suggestedCategories": [],
+				"providerType": "frivillig"
+			}
+		},
+		{
 			"unitId": "org:968678086",
 			"sources": [
 				{
@@ -191,7 +468,7 @@
 						"recordId": "968678086"
 					},
 					"fetchedAt": "2026-11-18T13:43:03Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -230,7 +507,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:43:03Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -293,7 +570,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:39:00Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -331,7 +608,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:39:00Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -368,7 +645,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:39:00Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -405,7 +682,7 @@
 						"recordId": "0515"
 					},
 					"fetchedAt": "2026-11-18T13:39:00Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -444,7 +721,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:39:00Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -482,7 +759,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:39:00Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -541,7 +818,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:21:10Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -578,7 +855,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:21:10Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -637,7 +914,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:43:14Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -675,7 +952,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:43:14Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -736,7 +1013,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:42:42Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -773,7 +1050,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:42:42Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -828,7 +1105,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:49:38Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -865,7 +1142,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:49:38Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -930,7 +1207,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:43:50Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -968,7 +1245,7 @@
 						"recordId": "939607706"
 					},
 					"fetchedAt": "2026-11-18T13:43:50Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1007,7 +1284,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:43:50Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1064,7 +1341,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:52:03Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1101,7 +1378,7 @@
 						"recordId": "939607706"
 					},
 					"fetchedAt": "2026-11-18T13:52:03Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1140,7 +1417,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:52:03Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1209,7 +1486,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:46:07Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1247,7 +1524,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:46:07Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1286,7 +1563,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:46:07Z",
-					"verifiedAt": "2026-12-01T13:20:58Z",
+					"verifiedAt": "2026-12-10T14:51:10Z",
 					"gates": [
 						{
 							"gate": "source",
