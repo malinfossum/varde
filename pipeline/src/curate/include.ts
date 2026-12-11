@@ -43,6 +43,8 @@ export type MatchResult = {
 	unitsWithoutPage: number
 	pagesWithProblem: number
 	nationalUnmatched: number
+	// Link pages left out because they land on a page a group already holds.
+	linkPagesGrouped: number
 	foldedParents: number
 }
 
@@ -134,6 +136,8 @@ function belongs(
 }
 
 const LINK_ONLY = "found only through a kommune link"
+// A link page standing alone: the reason still says a kommune link found it.
+const LINK_NO_UNIT = `${LINK_ONLY}, and no register unit matches the page`
 
 // One Nav office is two Brreg units with one name: the state part, which Nav's office list names
 // and which holds the nav.no office page, and the kommune part under the kommune. The kommune's page
@@ -195,6 +199,7 @@ export function matchUnits(input: MatchInput): MatchResult {
 	let pagesWithProblem = 0
 	let nationalUnmatched = 0
 	let noUnitId = 0
+	let linkPagesGrouped = 0
 	const { units, folded, into } = foldParents(input.units)
 	// A national page is never tied by a kommune's link.
 	const linkedTo = (p: ExtractedPage): ReadonlySet<string> | undefined => {
@@ -339,7 +344,10 @@ export function matchUnits(input: MatchInput): MatchResult {
 			grouped ??= new Set(
 				[...groups.values()].flatMap((g) => g.pages.map((q) => normaliseUrl(q.finalUrl)))
 			)
-			if (grouped.has(normaliseUrl(p.finalUrl))) continue
+			if (grouped.has(normaliseUrl(p.finalUrl))) {
+				linkPagesGrouped++
+				continue
+			}
 		}
 		if (input.national.has(p.url)) {
 			nationalUnmatched++
@@ -393,7 +401,7 @@ export function matchUnits(input: MatchInput): MatchResult {
 			...(providerType === undefined ? {} : { providerType }),
 			inclusion: {
 				status: "review",
-				reason: "no register unit matches the page",
+				reason: fromLink(p) ? LINK_NO_UNIT : "no register unit matches the page",
 				suggestedCategories: cat.categories,
 				...(providerType === undefined ? {} : { providerType }),
 			},
@@ -407,6 +415,7 @@ export function matchUnits(input: MatchInput): MatchResult {
 		unitsWithoutPage,
 		pagesWithProblem,
 		nationalUnmatched,
+		linkPagesGrouped,
 		foldedParents: folded,
 	}
 }

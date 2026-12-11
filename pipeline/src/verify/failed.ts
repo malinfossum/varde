@@ -185,6 +185,7 @@ export function failedCounts(k: { kommune: string; name: string }): VerifyCounts
 		noUnitId: 0,
 		unitsWithoutPage: 0,
 		nationalUnmatched: 0,
+		linkPagesGrouped: 0,
 		pagesWithProblem: 0,
 		pagesStale: 0,
 		foldedParents: 0,

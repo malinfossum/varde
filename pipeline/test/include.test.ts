@@ -4,6 +4,7 @@ import type { DiscoveredUnit } from "../src/discover/types.ts"
 import type { ExtractedPage } from "../src/schema/extraction.ts"
 
 const K = "https://www.eksempel.kommune.no"
+const LINK_NO_UNIT = "found only through a kommune link, and no register unit matches the page"
 const unit = (over: Partial<DiscoveredUnit> = {}): DiscoveredUnit => ({
 	orgNumber: "999999991",
 	name: "EKSEMPEL KOMMUNE BARNEVERNTJENESTE",
@@ -358,7 +359,7 @@ describe("matchUnits: the kommune's page about a Nav office", () => {
 		expect(linkGroup(result)).toMatchObject({
 			unitId: expect.stringMatching(/^url:/),
 			pages: [{ url: LINK }],
-			inclusion: { status: "review", reason: "no register unit matches the page" },
+			inclusion: { status: "review", reason: LINK_NO_UNIT },
 		})
 	})
 
@@ -451,7 +452,7 @@ describe("matchUnits: the kommune's page about a Nav office", () => {
 			name: "annet-navn.no",
 			matchName: "annet-navn.no",
 			pages: [{ url: LINK }],
-			inclusion: { status: "review", reason: "no register unit matches the page" },
+			inclusion: { status: "review", reason: LINK_NO_UNIT },
 		})
 	})
 
@@ -486,6 +487,7 @@ describe("matchUnits: the kommune's page about a Nav office", () => {
 		})
 		expect(result.groups.map((g) => g.unitId)).toEqual(["org:999999993"])
 		expect(result.groups[0]?.pages.map((p) => p.url)).toEqual([NAV_PAGE, own])
+		expect(result.linkPagesGrouped).toBe(1)
 	})
 
 	// The link may be the only way a unit is found, so a link page that ties a unit stays, even when
@@ -506,6 +508,7 @@ describe("matchUnits: the kommune's page about a Nav office", () => {
 		})
 		const group = result.groups.find((g) => g.unitId === "org:999999995")
 		expect(group?.pages.map((p) => p.url)).toEqual([LINK])
+		expect(result.linkPagesGrouped).toBe(0)
 	})
 
 	// The page it lands on made no group of its own, so the link page is no duplicate: having lost

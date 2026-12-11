@@ -92,6 +92,8 @@ export type VerifyCounts = {
 	noUnitId: number
 	unitsWithoutPage: number
 	nationalUnmatched: number
+	// Link pages that land on a page a unit already holds (curate/include.ts).
+	linkPagesGrouped: number
 	pagesWithProblem: number
 	// A page fetched again after extract ran: its extraction no longer describes the cached page.
 	pagesStale: number
@@ -359,6 +361,7 @@ export async function verifyKommune(
 		noUnitId: match.noUnitId,
 		unitsWithoutPage: match.unitsWithoutPage,
 		nationalUnmatched: match.nationalUnmatched,
+		linkPagesGrouped: match.linkPagesGrouped,
 		pagesWithProblem: match.pagesWithProblem,
 		pagesStale: stale,
 		foldedParents: match.foldedParents,
@@ -521,7 +524,9 @@ export function formatVerifySummary(counts: readonly VerifyCounts[]): string {
 				`${c.answersUnsettled} of my answers did not settle their field; ` +
 				`${c.foldedParents} main units folded into their only sub-unit; ` +
 				`not stored: ${c.noUnitId} pages with no unit id, ${c.unitsWithoutPage} Brreg units with no page, ` +
-				`${c.nationalUnmatched} national pages with no unit here, ${c.pagesWithProblem} pages with a problem, ` +
+				`${c.nationalUnmatched} national pages with no unit here, ` +
+				`${c.linkPagesGrouped} link pages that land on a page already stored, ` +
+				`${c.pagesWithProblem} pages with a problem, ` +
 				`${c.pagesStale} pages fetched again since extract (run extract)`
 		)
 		.join("\n")

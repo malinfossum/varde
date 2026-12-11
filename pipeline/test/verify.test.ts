@@ -725,6 +725,7 @@ describe("verifyKommune", () => {
 		const text = formatVerifySummary([counts])
 		expect(text).toContain("3405 Lillehammer:")
 		expect(text).toContain("0 pages fetched again since extract")
+		expect(text).toContain("0 link pages that land on a page already stored")
 		for (const secret of [
 			"62 00 00 00",
 			"barnevern@",
