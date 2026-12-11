@@ -1,5 +1,6 @@
+import { existsSync, readFileSync } from "node:fs"
 import { join } from "node:path"
-import { readCrawlReport, resumeFilter } from "../fetch/fetchPages.ts"
+import { keptByResume, readCrawlReport, resumeFilter } from "../fetch/fetchPages.ts"
 import { writeFileAtomic, writeJsonAtomic } from "../io/files.ts"
 import { PageCache, readRunId } from "../io/pageCache.ts"
 import { holdCache } from "../io/runLock.ts"
@@ -35,14 +36,17 @@ export type LinksRun = {
 const bare = (host: string) => host.replace(/^www\./, "")
 
 // Recall Fix 2's links step. It holds the page cache lock, so no fetch or discover runs alongside
-// it, reads every kommune's own pages the current fetch run stored, works out everything first,
+// it, reads every kommune's own pages the current fetch run keeps (stored by this run, or a copy
+// under 24 hours old that fetch --resume kept), works out everything first,
 // and then writes in this order:
 // 1. hosts.json: a stop after it leaves allowed hosts with no pages, never pages on a host fetch
 //    refuses. A link host on the own-site deny list leaves it here, so a strike takes effect.
 // 2. run.json marked unfinished when fetch --resume would still fetch a link page: a stop after
 //    it makes verify and score refuse until fetch --resume has run, which is the safe side.
-// 3. the kommune files.
-// 4. the anchor-only host list.
+// 3. the kommune files: the selected ones, and any other that holds a link page on a struck host.
+// 4. the anchor-only host list. A run over part of the pilot keeps the earlier lines of hosts
+//    still allowed, so a narrower run never wipes a host I have not read yet.
+// A selection that matches no kommune is refused before anything is written.
 export function runLinks(o: {
 	root: string
 	only: readonly string[]
@@ -60,6 +64,10 @@ export function runLinks(o: {
 	const held = holdCache(pagesDir)
 	try {
 		const found = readDiscovery(discoverDir)
+		const selected = found.kommuner.filter((x) => selects(o.only, x.kommune))
+		if (selected.length === 0) {
+			throw new DiscoverError(`no kommune matches --only ${o.only.join(",")}: nothing was written`)
+		}
 		const runId = readRunId(pagesDir)
 		if (runId === undefined) throw new DiscoverError("pages/run.json is missing: run fetch first")
 		const cache = new PageCache(pagesDir, { dryRun: true })
@@ -78,10 +86,9 @@ export function runLinks(o: {
 		// A struck host leaves the allow list only when links put it there. A provider host
 		// discover wrote (a unit's Brreg website) stays until discover itself drops it, since
 		// verify builds its allow list from this file.
+		const struck = (host: string) => notOwnSite(host) && !discovered.has(bare(host))
 		const allow = AllowList.restore(
-			found.hosts.filter(
-				(e) => !(e.kind === "provider" && notOwnSite(e.host) && !discovered.has(bare(e.host)))
-			)
+			found.hosts.filter((e) => !(e.kind === "provider" && struck(e.host)))
 		)
 		// Pages this fetch run asked for and could not store: expected misses, not work for fetch.
 		const tried = new Set(
@@ -93,14 +100,18 @@ export function runLinks(o: {
 		const kommuner: KommuneLinks[] = []
 		const updated: KommuneDiscovery[] = []
 		let uncached = 0
-		for (const k of found.kommuner.filter((x) => selects(o.only, x.kommune))) {
+		for (const k of selected) {
 			const own = k.site === undefined ? undefined : siteHost(`https://${k.site.host}/`)
 			const cached: CachedPage[] = []
 			let unreadable = 0
 			for (const p of k.pages) {
 				if (p.from === "link" || own === undefined) continue
 				const entry = cache.get(p.url)
-				if (entry === undefined || entry.runId !== runId || siteHost(entry.finalUrl) !== own) {
+				if (
+					entry === undefined ||
+					!keptByResume(entry, runId, now) ||
+					siteHost(entry.finalUrl) !== own
+				) {
 					continue
 				}
 				const html = cache.read(entry)
@@ -136,16 +147,35 @@ export function runLinks(o: {
 			})
 			updated.push(mergeLinkPages(k, result.pages))
 		}
+		// hosts.json is shared: a struck host's link pages leave the other kommune files too.
+		for (const k of found.kommuner.filter((x) => !selected.includes(x))) {
+			const pages = k.pages.filter((p) => p.from !== "link" || !struck(httpsHost(p.url) ?? ""))
+			if (pages.length < k.pages.length) updated.push({ ...k, pages })
+		}
+		const listed = new Map(anchorOnly)
+		if (selected.length < found.kommuner.length) {
+			const allowed = new Set(allow.entries().map((e) => e.host))
+			for (const host of readLines(join(o.root, ANCHOR_ONLY_FILE))) {
+				if (allowed.has(host) && !listed.has(bare(host))) listed.set(bare(host), host)
+			}
+		}
 		write(join(discoverDir, "hosts.json"), allow.entries())
 		if (uncached > 0) write(join(pagesDir, "run.json"), { runId, finished: false })
 		for (const k of updated) write(join(discoverDir, "kommuner", `${k.kommune}.json`), k)
-		const lines = [...anchorOnly.values()].sort().map((h) => `${h}\n`)
+		const lines = [...listed.values()].sort().map((h) => `${h}\n`)
 		writeText(join(o.root, ANCHOR_ONLY_FILE), lines.join(""))
 		return { kommuner, uncached, newHosts: newHosts.size, anchorOnlyHosts: anchorOnly.size }
 	} finally {
 		held.release()
 	}
 }
+
+const readLines = (path: string) =>
+	existsSync(path)
+		? readFileSync(path, "utf8")
+				.split("\n")
+				.filter((l) => l !== "")
+		: []
 
 // What the command prints. Actions logs are public: counts and kommune numbers only.
 export function formatLinksSummary(r: LinksRun): string {

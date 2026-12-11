@@ -63,6 +63,8 @@ function cacheDir(
 		national?: DiscoveredPage[]
 		cacheNational?: string
 		hosts?: (allow: AllowList) => void
+		// A second kommune file, 3407, with no site of its own.
+		second?: boolean
 	} = {}
 ) {
 	const root = mkdtempSync(join(tmpdir(), "varde-links-"))
@@ -74,7 +76,7 @@ function cacheDir(
 		ranAt: T,
 		date: "2026-12-04",
 		only: ["3405"],
-		kommuner: ["3405"],
+		kommuner: o.second === true ? ["3405", "3407"] : ["3405"],
 		renumberings: [],
 		nameMismatches: [],
 		problems: [],
@@ -93,6 +95,15 @@ function cacheDir(
 		join(discover, "kommuner", "3405.json"),
 		o.noSite === true ? { ...k, site: undefined } : k
 	)
+	if (o.second === true) {
+		writeJsonAtomic(join(discover, "kommuner", "3407.json"), {
+			...kommune(),
+			kommune: "3407",
+			name: "Gjøvik",
+			site: undefined,
+			pages: [],
+		})
+	}
 	const pages = join(root, "pages")
 	const cache = new PageCache(pages, { runId: o.runOfPage ?? RUN })
 	cache.put(fetched(PAGE, o.body ?? `<main><a href="${LINKED}">Eksempel hjelpesenter</a></main>`))
@@ -246,9 +257,54 @@ describe("runLinks", () => {
 		expect(JSON.parse(read(root, "pages/run.json"))).toEqual({ runId: RUN, finished: true })
 	})
 
-	it("reads no page an older fetch run cached", () => {
+	it("reads no page an older fetch run cached over 24 hours ago", () => {
 		const root = cacheDir({ runOfPage: "run-0000-older" })
-		expect(runLinks({ root, only: ["3405"] }).kommuner[0]?.linkPages).toBe(0)
+		const now = Date.parse(T) + 25 * 3600_000
+		expect(runLinks({ root, only: ["3405"], now }).kommuner[0]?.linkPages).toBe(0)
+	})
+
+	// fetch --resume keeps such a copy instead of fetching the page again, so it is this run's page.
+	it("reads a page an older fetch run cached under 24 hours ago, as fetch --resume keeps it", () => {
+		const root = cacheDir({ runOfPage: "run-0000-older" })
+		const now = Date.parse(T) + 3600_000
+		expect(runLinks({ root, only: ["3405"], now }).kommuner[0]).toMatchObject({
+			pagesRead: 1,
+			linkPages: 2,
+		})
+	})
+
+	it("refuses a selection that matches no kommune, and writes nothing", () => {
+		const root = cacheDir()
+		const before = FILES.map((f) => (f === ANCHOR_ONLY_FILE ? "" : read(root, f)))
+		expect(() => runLinks({ root, only: ["9999"] })).toThrow(DiscoverError)
+		expect(FILES.slice(0, 3).map((f) => read(root, f))).toEqual(before.slice(0, 3))
+	})
+
+	// The list is what I read before the second fetch: a narrower run must not wipe the hosts of
+	// the kommuner it left out.
+	it("keeps the anchor-only hosts of kommuner outside the selection", () => {
+		const root = cacheDir({ second: true })
+		runLinks({ root, only: ["3405"] })
+		runLinks({ root, only: ["3407"] })
+		expect(read(root, ANCHOR_ONLY_FILE)).toBe("www.annet-navn.no\n")
+	})
+
+	it("drops a kept anchor-only host once it is struck", () => {
+		const root = cacheDir({ second: true })
+		runLinks({ root, only: ["3405"] })
+		runLinks({ root, only: ["3407"], notOwnSite: (host) => host.endsWith("annet-navn.no") })
+		expect(read(root, ANCHOR_ONLY_FILE)).toBe("")
+	})
+
+	// hosts.json is shared, so a strike leaves it for every kommune: the link pages on it go from
+	// every kommune file in the same run, or fetch would meet pages on a host it refuses.
+	it("strips a struck host's link pages from kommune files outside the selection", () => {
+		const root = cacheDir({ second: true })
+		runLinks({ root, only: ["3405"] })
+		runLinks({ root, only: ["3407"], notOwnSite: (host) => host.endsWith("annet-navn.no") })
+		expect(hostsIn(root)).not.toContain("www.annet-navn.no")
+		const k = JSON.parse(read(root, "discover/kommuner/3405.json")) as KommuneDiscovery
+		expect(k.pages.some((p) => p.from === "link")).toBe(false)
 	})
 
 	it("never reads a national page for links", () => {

@@ -69,9 +69,18 @@ export function resumeFilter(
 	return urls.filter((url) => {
 		const entry = cache.get(url)
 		if (entry === undefined || cache.read(entry) === undefined) return true
-		if (entry.runId === runId) return false
-		return nowMs - Date.parse(entry.fetchedAt) >= DAY_MS
+		return !keptByResume(entry, runId, nowMs)
 	})
+}
+
+// A cached copy a resumed run keeps instead of fetching the page again: this run stored it, or it
+// is under 24 hours old. links reads exactly these, so it reads the pages verify will.
+export function keptByResume(
+	entry: { runId?: string; fetchedAt: string },
+	runId: string,
+	nowMs: number
+): boolean {
+	return entry.runId === runId || nowMs - Date.parse(entry.fetchedAt) < DAY_MS
 }
 
 const byHost = (a: HostLine, b: HostLine) => (a.host < b.host ? -1 : a.host > b.host ? 1 : 0)
