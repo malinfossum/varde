@@ -27,7 +27,7 @@ export type KommuneLinks = {
 }
 export type LinksRun = {
 	kommuner: KommuneLinks[]
-	// Selected kommuner whose own pages this fetch run keeps none of, as after a narrower fetch.
+	// Selected kommuner whose own pages this fetch run did not touch, as after a narrower fetch.
 	// Links leaves their link pages as they were.
 	notRead: string[]
 	uncached: number
@@ -49,8 +49,9 @@ export type LinksRun = {
 //    holds a page on them. A strike takes effect here.
 // 5. the anchor-only host list. A run that reads only part of the pilot keeps the earlier lines
 //    of hosts still allowed, so a narrower run never wipes a host I have not read yet.
-// A selected kommune whose own pages this fetch run keeps none of (after a narrower fetch) is not
-// read: its link pages stay as they were, apart from a strike, and the summary names it.
+// A selected kommune whose own pages this fetch run did not touch (after a narrower fetch) is not
+// read: its link pages stay as they were, apart from a strike, and the summary names it. The run
+// touched a page when it keeps a copy of it or reached it and could not store it.
 // A selection that matches no kommune is refused before anything is written.
 export function runLinks(o: {
 	root: string
@@ -90,9 +91,12 @@ export function runLinks(o: {
 		const struck = (host: string) => notOwnSite(host) && !discovered.has(bare(host))
 		const allow = AllowList.restore(found.hosts)
 		// Pages this fetch run asked for and could not store: expected misses, not work for fetch.
-		const tried = new Set(
-			(readCrawlReport(join(pagesDir, "report.json"))?.notFetched ?? []).map((n) => n.url)
-		)
+		const notFetched = readCrawlReport(join(pagesDir, "report.json"))?.notFetched ?? []
+		const tried = new Set(notFetched.map((n) => n.url))
+		// The pages this fetch run dealt with and could not store: a 404, a robots refusal, a host
+		// off the allow list. A page whose host stopped was left for later, so it does not show
+		// that the run reached its kommune.
+		const reached = new Set(notFetched.filter((n) => n.reason !== "hostSkipped").map((n) => n.url))
 		const newHosts = new Set<string>()
 		// Keyed by the bare host, so www. and bare spellings of one site make one line.
 		const anchorOnly = new Map<string, string>()
@@ -102,10 +106,10 @@ export function runLinks(o: {
 		const updated: KommuneDiscovery[] = []
 		let uncached = 0
 		for (const k of selected) {
-			const { cached, unreadable, noneKept } = readOwnPages(k, cache, runId, now)
-			// Nothing of this kommune to read is not the same as no links on its pages: stripping
+			const { cached, unreadable, untouched } = readOwnPages(k, cache, runId, now, reached)
+			// A kommune this fetch run left alone is not the same as no links on its pages: stripping
 			// its link pages here would undo the last links run that did read them.
-			if (noneKept) {
+			if (untouched) {
 				notRead.push(k.kommune)
 				continue
 			}
@@ -171,31 +175,40 @@ export function runLinks(o: {
 	}
 }
 
-// The kommune's own pages the current fetch run keeps, as links reads them. A page whose file no
-// longer matches its entry is unreadable. noneKept: the kommune has own pages, and this fetch run
-// keeps none of them, so there is nothing of it to read.
+// The kommune's own pages the current fetch run keeps, as links reads them: the pages it lists
+// that land on its own site. A page whose file no longer matches its entry is unreadable.
+// untouched: links would read some page of the kommune, and this fetch run neither keeps one of
+// them nor reached one, so there is nothing of it to read. A page links would read sits on the
+// kommune's own host, or its last cached copy, of any age, landed there; a unit's own site the
+// kommune lists is not one.
 function readOwnPages(
 	k: KommuneDiscovery,
 	cache: PageCache,
 	runId: string,
-	now: number
-): { cached: CachedPage[]; unreadable: number; noneKept: boolean } {
+	now: number,
+	reached: ReadonlySet<string>
+): { cached: CachedPage[]; unreadable: number; untouched: boolean } {
 	const own = k.site === undefined ? undefined : siteHost(`https://${k.site.host}/`)
 	const cached: CachedPage[] = []
 	let unreadable = 0
-	if (own === undefined) return { cached, unreadable, noneKept: false }
-	const ownPages = k.pages.filter((p) => p.from !== "link")
-	let kept = 0
-	for (const p of ownPages) {
+	if (own === undefined) return { cached, unreadable, untouched: false }
+	const ownHost = (url: string) => siteHost(url) === own
+	let pages = 0
+	let touched = false
+	for (const p of k.pages) {
+		if (p.from === "link") continue
 		const entry = cache.get(p.url)
+		if (!ownHost(p.url) && (entry === undefined || !ownHost(entry.finalUrl))) continue
+		pages++
+		if (reached.has(p.url)) touched = true
 		if (entry === undefined || !keptByResume(entry, runId, now)) continue
-		kept++
-		if (siteHost(entry.finalUrl) !== own) continue
+		touched = true
+		if (!ownHost(entry.finalUrl)) continue
 		const html = cache.read(entry)
 		if (html === undefined) unreadable++
 		else cached.push({ url: entry.url, finalUrl: entry.finalUrl, html })
 	}
-	return { cached, unreadable, noneKept: ownPages.length > 0 && kept === 0 }
+	return { cached, unreadable, untouched: pages > 0 && !touched }
 }
 
 const readLines = (path: string) =>
@@ -225,12 +238,14 @@ export function formatLinksSummary(r: LinksRun): string {
 			? []
 			: [
 					r.notRead.length === 1
-						? `1 kommune not read (${r.notRead[0]}): this fetch run keeps none of its own pages, so its link pages stay as they were. Run fetch with it first.`
-						: `${r.notRead.length} kommuner not read (${r.notRead.join(", ")}): this fetch run keeps none of their own pages, so their link pages stay as they were. Run fetch with them first.`,
+						? `1 kommune not read (${r.notRead[0]}): this fetch run did not touch its own pages, so its link pages stay as they were. Run fetch with it first.`
+						: `${r.notRead.length} kommuner not read (${r.notRead.join(", ")}): this fetch run did not touch their own pages, so their link pages stay as they were. Run fetch with them first.`,
 				]),
 		`${r.anchorOnlyHosts} new hosts kept on the link text alone, listed in ${ANCHOR_ONLY_FILE} in the cache folder.`,
 		r.uncached > 0
 			? `${r.uncached} link pages are not cached yet: run fetch --resume with the same selection.`
-			: "Every link page is cached already.",
+			: r.kommuner.length === 0
+				? "No kommune was read."
+				: "Every link page is cached already.",
 	].join("\n")
 }

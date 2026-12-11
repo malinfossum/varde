@@ -301,6 +301,56 @@ describe("runLinks", () => {
 		expect(linkPagesOf(root, "3405")).toEqual([])
 	})
 
+	// A page whose host stopped was left for later, so the run did not touch the kommune. A 404 is
+	// an answer: the run reached the page, so links reads the kommune with what it has.
+	it("counts an own page this fetch run reached as touched, and a stopped host's page as not", () => {
+		const root = cacheDir({ runOfPage: "run-0000-older" })
+		runLinks({ root, only: ["3405"], now: Date.parse(T) + 3600_000 })
+		const report = (miss: unknown) =>
+			writeJsonAtomic(join(root, "pages", "report.json"), { hosts: [], notFetched: [miss] })
+		report({ ok: false, url: PAGE, reason: "hostSkipped" })
+		expect(runLinks({ root, only: ["3405"], now: LATER }).notRead).toEqual(["3405"])
+		expect(linkPagesOf(root, "3405")).toHaveLength(2)
+		report({ ok: false, url: PAGE, reason: "httpStatus", status: 404 })
+		const run = runLinks({ root, only: ["3405"], now: LATER })
+		expect(run.notRead).toEqual([])
+		expect(run.kommuner[0]).toMatchObject({ pagesRead: 0, linkPages: 0 })
+		expect(linkPagesOf(root, "3405")).toEqual([])
+	})
+
+	// A unit's own site the kommune lists is not a page links reads, so a copy of it in this run
+	// does not make the kommune touched.
+	it("leaves the link pages of a kommune whose only page in this fetch run is a unit's site", () => {
+		const unit = "https://www.enhet.no/"
+		const root = cacheDir({
+			edit: (k) => ({ ...k, pages: [...k.pages, { url: unit, from: "brreg" }] }),
+		})
+		runLinks({ root, only: ["3405"] })
+		newFetchRun(root)
+		const cache = new PageCache(join(root, "pages"), { runId: "run-0001-narrower" })
+		cache.put(fetched(unit, "<h1>Enhet</h1>", new Date(LATER).toISOString()))
+		cache.save()
+		expect(runLinks({ root, only: ["3405"], now: LATER }).notRead).toEqual(["3405"])
+		expect(linkPagesOf(root, "3405")).toHaveLength(2)
+	})
+
+	// A page whose last copy landed on the kommune's own site is one links reads, so it counts
+	// even when the URL itself sits on another host.
+	it("leaves the link pages of a kommune whose pages only redirect to its site", () => {
+		const old = "https://www.gammel-kommune.no/helse/"
+		const root = cacheDir({ edit: (k) => ({ ...k, pages: [{ url: old, from: "sitemap" }] }) })
+		const cache = new PageCache(join(root, "pages"), { runId: RUN })
+		cache.put({
+			...fetched(old, `<main><a href="${LINKED}">Eksempel hjelpesenter</a></main>`),
+			finalUrl: PAGE,
+		})
+		cache.save()
+		expect(runLinks({ root, only: ["3405"] }).kommuner[0]?.linkPages).toBe(2)
+		newFetchRun(root)
+		expect(runLinks({ root, only: ["3405"], now: LATER }).notRead).toEqual(["3405"])
+		expect(linkPagesOf(root, "3405")).toHaveLength(2)
+	})
+
 	// fetch --resume keeps such a copy instead of fetching the page again, so it is this run's page.
 	it("reads a page an older fetch run cached under 24 hours ago, as fetch --resume keeps it", () => {
 		const root = cacheDir({ runOfPage: "run-0000-older" })
@@ -485,7 +535,9 @@ describe("formatLinksSummary", () => {
 		const root = cacheDir({ runOfPage: "run-0000-older" })
 		const text = formatLinksSummary(runLinks({ root, only: ["3405"], now: LATER }))
 		expect(text).toContain(
-			"1 kommune not read (3405): this fetch run keeps none of its own pages, so its link pages stay as they were. Run fetch with it first."
+			"1 kommune not read (3405): this fetch run did not touch its own pages, so its link pages stay as they were. Run fetch with it first."
 		)
+		expect(text).toContain("No kommune was read.")
+		expect(text).not.toContain("cached already")
 	})
 })
