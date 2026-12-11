@@ -6,7 +6,7 @@
 		"national": "sha256:2c385dff0ec7b633a034801ed9bb00ddbba916c4059673936380cf27311ca663",
 		"curated": "sha256:f2a5b40602955b92b529d7cde1cd91504581c0f3381610c66e72e82ad6ce3412",
 		"nklm": "2026-01-01",
-		"rules": 39
+		"rules": 40
 	},
 	"units": [
 		{
@@ -34,7 +34,7 @@
 						"recordId": "817985572"
 					},
 					"fetchedAt": "2026-11-18T13:43:35Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -73,7 +73,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:43:35Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -132,7 +132,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:11:14Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -191,7 +191,7 @@
 						]
 					},
 					"fetchedAt": "2026-12-04T14:23:21Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -229,7 +229,7 @@
 						"recordId": "926658344"
 					},
 					"fetchedAt": "2026-12-04T14:23:21Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -268,7 +268,7 @@
 						]
 					},
 					"fetchedAt": "2026-12-04T14:23:21Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -326,7 +326,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:14:48Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -363,7 +363,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:14:48Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -395,7 +395,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://folkehjelp.no/lokallag/nord-gudbrandsdalen",
 					"fetchedAt": "2026-11-18T13:14:48Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -435,7 +435,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:14:48Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -473,7 +473,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:14:48Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -537,7 +537,7 @@
 						"recordId": "972173827"
 					},
 					"fetchedAt": "2026-12-04T14:20:31Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -571,7 +571,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.bufdir.no/familie/familievernkontorer/oversikt/otta/",
 					"fetchedAt": "2026-12-04T14:20:41Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -611,7 +611,7 @@
 						]
 					},
 					"fetchedAt": "2026-12-04T14:20:31Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -653,7 +653,7 @@
 						]
 					},
 					"fetchedAt": "2026-12-04T14:20:41Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -715,7 +715,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:07:49Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -753,7 +753,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:07:49Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -814,7 +814,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:21:16Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -877,7 +877,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:35:21Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -915,7 +915,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:35:21Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -952,7 +952,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:35:21Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -989,7 +989,7 @@
 						"recordId": "0517"
 					},
 					"fetchedAt": "2026-11-18T13:35:21Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1028,7 +1028,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:35:21Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1065,7 +1065,7 @@
 						"recordId": "0517"
 					},
 					"fetchedAt": "2026-11-18T13:35:21Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1104,7 +1104,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:35:21Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1162,7 +1162,7 @@
 						"recordId": "991349588"
 					},
 					"fetchedAt": "2026-11-18T13:43:27Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1204,7 +1204,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:43:27Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1242,7 +1242,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:43:27Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1301,7 +1301,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:44:00Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1360,7 +1360,7 @@
 						]
 					},
 					"fetchedAt": "2026-12-04T14:23:21Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1398,7 +1398,7 @@
 						]
 					},
 					"fetchedAt": "2026-12-04T14:23:21Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1449,7 +1449,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://neitileu.no/",
 					"fetchedAt": "2026-11-18T13:19:57Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1489,7 +1489,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:19:57Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1548,7 +1548,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:43:33Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1603,7 +1603,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:43:47Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1640,7 +1640,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:43:47Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1697,7 +1697,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:44:03Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1734,7 +1734,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:44:03Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1791,7 +1791,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:46:52Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1828,7 +1828,7 @@
 						"recordId": "939617671"
 					},
 					"fetchedAt": "2026-11-18T13:46:52Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1867,7 +1867,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:46:52Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1924,7 +1924,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:47:08Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1961,7 +1961,7 @@
 						"recordId": "939617671"
 					},
 					"fetchedAt": "2026-11-18T13:47:08Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2000,7 +2000,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:47:08Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2038,7 +2038,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:47:08Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2097,7 +2097,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T20:05:16Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2134,7 +2134,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T20:05:16Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2192,7 +2192,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T20:05:32Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2229,7 +2229,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T20:05:32Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2291,7 +2291,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T20:07:25Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2329,7 +2329,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T20:07:25Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2390,7 +2390,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T20:04:38Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2428,7 +2428,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T20:04:38Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2485,7 +2485,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T20:08:36Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2522,7 +2522,7 @@
 						"recordId": "939617671"
 					},
 					"fetchedAt": "2026-11-18T20:08:36Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2561,7 +2561,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T20:08:36Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2618,7 +2618,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T20:09:29Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2655,7 +2655,7 @@
 						"recordId": "939617671"
 					},
 					"fetchedAt": "2026-11-18T20:09:29Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2694,7 +2694,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T20:09:29Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2724,7 +2724,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.sel.kommune.no/tjenester/helse-og-mestring/rus-og-psykisk-helse/",
 					"fetchedAt": "2026-11-18T20:09:29Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2765,7 +2765,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T20:09:29Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2822,7 +2822,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T20:09:50Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2859,7 +2859,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T20:09:50Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2900,7 +2900,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T20:09:50Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2955,7 +2955,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T20:11:26Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2992,7 +2992,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T20:11:26Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",

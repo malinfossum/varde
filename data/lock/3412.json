@@ -6,7 +6,7 @@
 		"national": "sha256:2c385dff0ec7b633a034801ed9bb00ddbba916c4059673936380cf27311ca663",
 		"curated": "sha256:4b49ce94724f6b25bfac907f18000f462c36074ededd1066c6d8b96aefd9a68e",
 		"nklm": "2026-01-01",
-		"rules": 39
+		"rules": 40
 	},
 	"units": [
 		{
@@ -30,7 +30,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:48:52Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -67,7 +67,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:48:52Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -99,7 +99,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.loten.kommune.no/helse-sosial-og-familie/tjenester-til-hjemmeboende/dagsenter-kvennhaugen/",
 					"fetchedAt": "2026-11-18T13:48:52Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -139,7 +139,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:48:52Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -194,7 +194,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:53:19Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -231,7 +231,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:53:19Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -262,7 +262,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.loten.kommune.no/www.loten.kommune.no/helse-sosial-og-familie/nav-loten/nav-loten-kategori/flyktninger/",
 					"fetchedAt": "2026-11-18T13:53:19Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -294,7 +294,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.loten.kommune.no/www.loten.kommune.no/helse-sosial-og-familie/nav-loten/nav-loten-kategori/flyktninger/",
 					"fetchedAt": "2026-11-18T13:53:19Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -335,7 +335,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:53:19Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -390,7 +390,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:37:28Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -427,7 +427,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:37:28Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -459,7 +459,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.loten.kommune.no/helse-sosial-og-familie/barn-unge-og-familie/ungdom/loten-ungdomsrad/",
 					"fetchedAt": "2026-11-18T13:37:28Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -491,7 +491,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.loten.kommune.no/helse-sosial-og-familie/barn-unge-og-familie/ungdom/loten-ungdomsrad/",
 					"fetchedAt": "2026-11-18T13:37:28Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -531,7 +531,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:37:28Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -586,7 +586,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:50:08Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -623,7 +623,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:50:08Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -655,7 +655,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.loten.kommune.no/helse-sosial-og-familie/tjenester-til-mennesker-med-nedsatt-funksjonsevne/parkeringstillatelse-for-forflytningshemmede-hc-kort/",
 					"fetchedAt": "2026-11-18T13:50:08Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -687,7 +687,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.loten.kommune.no/helse-sosial-og-familie/tjenester-til-mennesker-med-nedsatt-funksjonsevne/parkeringstillatelse-for-forflytningshemmede-hc-kort/",
 					"fetchedAt": "2026-11-18T13:50:08Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -727,7 +727,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:50:08Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -766,7 +766,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:50:08Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -821,7 +821,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:44:19Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -858,7 +858,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:44:19Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -891,7 +891,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.loten.kommune.no/helse-sosial-og-familie/psykisk-helse-og-rustjenesten/psykisk-helse-team/",
 					"fetchedAt": "2026-11-18T13:44:19Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -923,7 +923,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.loten.kommune.no/helse-sosial-og-familie/psykisk-helse-og-rustjenesten/psykisk-helse-team/",
 					"fetchedAt": "2026-11-18T13:44:19Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -964,7 +964,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:44:19Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1004,7 +1004,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:44:19Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1059,7 +1059,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:37:50Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1096,7 +1096,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:37:50Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1128,7 +1128,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.loten.kommune.no/helse-sosial-og-familie/barn-unge-og-familie/ungdom/ungdomskoordinator-og-slt/",
 					"fetchedAt": "2026-11-18T13:37:50Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1160,7 +1160,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.loten.kommune.no/helse-sosial-og-familie/barn-unge-og-familie/ungdom/ungdomskoordinator-og-slt/",
 					"fetchedAt": "2026-11-18T13:37:50Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1200,7 +1200,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:37:50Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1255,7 +1255,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:38:22Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1292,7 +1292,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:38:22Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1324,7 +1324,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.loten.kommune.no/helse-sosial-og-familie/boligkontoret/om-boligkontoret/",
 					"fetchedAt": "2026-11-18T13:38:22Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1356,7 +1356,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.loten.kommune.no/helse-sosial-og-familie/boligkontoret/om-boligkontoret/",
 					"fetchedAt": "2026-11-18T13:38:22Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1396,7 +1396,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:38:22Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1435,7 +1435,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:38:22Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1472,7 +1472,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:38:22Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1529,7 +1529,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:38:06Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1566,7 +1566,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:38:06Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1598,7 +1598,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.loten.kommune.no/helse-sosial-og-familie/boligkontoret/bostotte/",
 					"fetchedAt": "2026-11-18T13:38:06Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1630,7 +1630,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.loten.kommune.no/helse-sosial-og-familie/boligkontoret/bostotte/",
 					"fetchedAt": "2026-11-18T13:38:06Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1670,7 +1670,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:38:06Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1700,7 +1700,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.loten.kommune.no/helse-sosial-og-familie/boligkontoret/bostotte/",
 					"fetchedAt": "2026-11-18T13:38:06Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1743,7 +1743,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:38:06Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1798,7 +1798,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:38:54Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1835,7 +1835,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:38:54Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1868,7 +1868,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.loten.kommune.no/helse-sosial-og-familie/demensomsorg-1/demensteamet/",
 					"fetchedAt": "2026-11-18T13:38:54Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1900,7 +1900,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.loten.kommune.no/helse-sosial-og-familie/demensomsorg-1/demensteamet/",
 					"fetchedAt": "2026-11-18T13:38:54Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1941,7 +1941,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:38:54Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1980,7 +1980,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:38:54Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2037,7 +2037,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:49:08Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2074,7 +2074,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:49:08Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2107,7 +2107,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.loten.kommune.no/helse-sosial-og-familie/tjenester-til-hjemmeboende/hjemmesykepleie/",
 					"fetchedAt": "2026-11-18T13:49:08Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2139,7 +2139,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.loten.kommune.no/helse-sosial-og-familie/tjenester-til-hjemmeboende/hjemmesykepleie/",
 					"fetchedAt": "2026-11-18T13:49:08Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2179,7 +2179,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:49:08Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2218,7 +2218,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:49:08Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2277,7 +2277,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:37:02Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2314,7 +2314,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:37:02Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2346,7 +2346,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.loten.kommune.no/helse-sosial-og-familie/barn-unge-og-familie/individuell-plan-og-koordinator-barnekoordinator/",
 					"fetchedAt": "2026-11-18T13:37:02Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2378,7 +2378,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.loten.kommune.no/helse-sosial-og-familie/barn-unge-og-familie/individuell-plan-og-koordinator-barnekoordinator/",
 					"fetchedAt": "2026-11-18T13:37:02Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2418,7 +2418,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:37:02Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2475,7 +2475,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:38:17Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2512,7 +2512,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:38:17Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2544,7 +2544,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.loten.kommune.no/helse-sosial-og-familie/boligkontoret/kommunal-bolig/",
 					"fetchedAt": "2026-11-18T13:38:17Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2576,7 +2576,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.loten.kommune.no/helse-sosial-og-familie/boligkontoret/kommunal-bolig/",
 					"fetchedAt": "2026-11-18T13:38:17Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2616,7 +2616,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:38:17Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2655,7 +2655,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:38:17Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2695,7 +2695,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:38:17Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2752,7 +2752,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:49:13Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2789,7 +2789,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:49:13Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2822,7 +2822,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.loten.kommune.no/helse-sosial-og-familie/tjenester-til-hjemmeboende/kreftomsorg/",
 					"fetchedAt": "2026-11-18T13:49:13Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2862,7 +2862,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:49:13Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2902,7 +2902,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:49:13Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2957,7 +2957,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:40:20Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2994,7 +2994,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:40:20Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3027,7 +3027,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.loten.kommune.no/helse-sosial-og-familie/institusjon-og-omsorgsbolig/langtidsopphold-loten-helsetun/",
 					"fetchedAt": "2026-11-18T13:40:20Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3067,7 +3067,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:40:20Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3105,7 +3105,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:40:20Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3160,7 +3160,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:40:26Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3197,7 +3197,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:40:26Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3229,7 +3229,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.loten.kommune.no/helse-sosial-og-familie/institusjon-og-omsorgsbolig/omsorgsbolig/",
 					"fetchedAt": "2026-11-18T13:40:26Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3261,7 +3261,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.loten.kommune.no/helse-sosial-og-familie/institusjon-og-omsorgsbolig/omsorgsbolig/",
 					"fetchedAt": "2026-11-18T13:40:26Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3301,7 +3301,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:40:26Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3339,7 +3339,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:40:26Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3394,7 +3394,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:38:28Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3431,7 +3431,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:38:28Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3463,7 +3463,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.loten.kommune.no/helse-sosial-og-familie/boligkontoret/startlan/",
 					"fetchedAt": "2026-11-18T13:38:28Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3495,7 +3495,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.loten.kommune.no/helse-sosial-og-familie/boligkontoret/startlan/",
 					"fetchedAt": "2026-11-18T13:38:28Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3535,7 +3535,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:38:28Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3565,7 +3565,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.loten.kommune.no/helse-sosial-og-familie/boligkontoret/startlan/",
 					"fetchedAt": "2026-11-18T13:38:28Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3622,7 +3622,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:46:02Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3659,7 +3659,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:46:02Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3691,7 +3691,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.loten.kommune.no/helse-sosial-og-familie/tildelingsteamet/om-tildelingsteamet/",
 					"fetchedAt": "2026-11-18T13:46:02Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3723,7 +3723,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.loten.kommune.no/helse-sosial-og-familie/tildelingsteamet/om-tildelingsteamet/",
 					"fetchedAt": "2026-11-18T13:46:02Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3763,7 +3763,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:46:02Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3802,7 +3802,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:46:02Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3839,7 +3839,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:46:02Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3894,7 +3894,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:50:13Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3931,7 +3931,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:50:13Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3963,7 +3963,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.loten.kommune.no/helse-sosial-og-familie/tjenester-til-mennesker-med-nedsatt-funksjonsevne/tilpasning-av-bolig/",
 					"fetchedAt": "2026-11-18T13:50:13Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3995,7 +3995,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.loten.kommune.no/helse-sosial-og-familie/tjenester-til-mennesker-med-nedsatt-funksjonsevne/tilpasning-av-bolig/",
 					"fetchedAt": "2026-11-18T13:50:13Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4035,7 +4035,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:50:13Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4090,7 +4090,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:36:03Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4127,7 +4127,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:36:03Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4160,7 +4160,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.loten.kommune.no/helse-sosial-og-familie/barn-unge-og-familie/helse-og-familietjenesten/",
 					"fetchedAt": "2026-11-18T13:36:03Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4192,7 +4192,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.loten.kommune.no/helse-sosial-og-familie/barn-unge-og-familie/helse-og-familietjenesten/",
 					"fetchedAt": "2026-11-18T13:36:03Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4233,7 +4233,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:36:03Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4263,7 +4263,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.loten.kommune.no/helse-sosial-og-familie/barn-unge-og-familie/helse-og-familietjenesten/",
 					"fetchedAt": "2026-11-18T13:36:03Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4303,7 +4303,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:36:03Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4360,7 +4360,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:36:19Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4397,7 +4397,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:36:19Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4429,7 +4429,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.loten.kommune.no/helse-sosial-og-familie/barn-unge-og-familie/helse-og-familietjenesten/helsestasjonstjenesten-0-5-ar/",
 					"fetchedAt": "2026-11-18T13:36:19Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4469,7 +4469,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:36:19Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4499,7 +4499,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.loten.kommune.no/helse-sosial-og-familie/barn-unge-og-familie/helse-og-familietjenesten/helsestasjonstjenesten-0-5-ar/",
 					"fetchedAt": "2026-11-18T13:36:19Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4540,7 +4540,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:36:19Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4603,7 +4603,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:36:25Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4640,7 +4640,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:36:25Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4672,7 +4672,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.loten.kommune.no/helse-sosial-og-familie/barn-unge-og-familie/helse-og-familietjenesten/helsetjenesten-for-ungdom/",
 					"fetchedAt": "2026-11-18T13:36:25Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4712,7 +4712,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:36:25Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4744,7 +4744,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.loten.kommune.no/helse-sosial-og-familie/barn-unge-og-familie/helse-og-familietjenesten/helsetjenesten-for-ungdom/",
 					"fetchedAt": "2026-11-18T13:36:25Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4786,7 +4786,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:36:25Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4843,7 +4843,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:36:30Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4880,7 +4880,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:36:30Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4913,7 +4913,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.loten.kommune.no/helse-sosial-og-familie/barn-unge-og-familie/helse-og-familietjenesten/jordmortjenesten/",
 					"fetchedAt": "2026-11-18T13:36:30Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4945,7 +4945,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.loten.kommune.no/helse-sosial-og-familie/barn-unge-og-familie/helse-og-familietjenesten/jordmortjenesten/",
 					"fetchedAt": "2026-11-18T13:36:30Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4986,7 +4986,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:36:30Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5029,7 +5029,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:36:30Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5068,7 +5068,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:36:30Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5125,7 +5125,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:36:36Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5162,7 +5162,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:36:36Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5195,7 +5195,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.loten.kommune.no/helse-sosial-og-familie/barn-unge-og-familie/helse-og-familietjenesten/migrasjonshelsetjenesten/",
 					"fetchedAt": "2026-11-18T13:36:36Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5227,7 +5227,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.loten.kommune.no/helse-sosial-og-familie/barn-unge-og-familie/helse-og-familietjenesten/migrasjonshelsetjenesten/",
 					"fetchedAt": "2026-11-18T13:36:36Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5267,7 +5267,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:36:36Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5308,7 +5308,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:36:36Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5363,7 +5363,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:36:41Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5400,7 +5400,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:36:41Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5432,7 +5432,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.loten.kommune.no/helse-sosial-og-familie/barn-unge-og-familie/helse-og-familietjenesten/skolehelsetjenesten/",
 					"fetchedAt": "2026-11-18T13:36:41Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5472,7 +5472,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:36:41Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5515,7 +5515,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:36:41Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5553,7 +5553,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:36:41Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5610,7 +5610,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:31:36Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5647,7 +5647,7 @@
 						"recordId": "964950679"
 					},
 					"fetchedAt": "2026-11-18T13:31:36Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5678,7 +5678,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.loten.kommune.no/barnehage-og-skole/voksenopplaering/voksenopplaeringen-for-flyktninger-og-innvandrere/",
 					"fetchedAt": "2026-11-18T13:31:36Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5710,7 +5710,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.loten.kommune.no/barnehage-og-skole/voksenopplaering/voksenopplaeringen-for-flyktninger-og-innvandrere/",
 					"fetchedAt": "2026-11-18T13:31:36Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5750,7 +5750,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:31:36Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5789,7 +5789,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:31:36Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5846,7 +5846,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:40:36Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5883,7 +5883,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:40:36Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5913,7 +5913,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.loten.kommune.no/helse-sosial-og-familie/legehjelp-og-vaksine/fastleger-i-loten/",
 					"fetchedAt": "2026-11-18T13:40:36Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5953,7 +5953,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:40:36Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -6004,7 +6004,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://kreftforeningen.no/",
 					"fetchedAt": "2026-12-04T14:21:43Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -6045,7 +6045,7 @@
 						]
 					},
 					"fetchedAt": "2026-12-04T14:21:43Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -6086,7 +6086,7 @@
 						]
 					},
 					"fetchedAt": "2026-12-04T14:21:43Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -6147,7 +6147,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:41:36Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -6184,7 +6184,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:41:36Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -6217,7 +6217,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.loten.kommune.no/helse-sosial-og-familie/loten-virke/om-loten-virke/",
 					"fetchedAt": "2026-11-18T13:41:36Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -6249,7 +6249,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.loten.kommune.no/helse-sosial-og-familie/loten-virke/om-loten-virke/",
 					"fetchedAt": "2026-11-18T13:41:36Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -6290,7 +6290,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:41:36Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -6320,7 +6320,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.loten.kommune.no/helse-sosial-og-familie/loten-virke/om-loten-virke/",
 					"fetchedAt": "2026-11-18T13:41:36Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -6383,7 +6383,7 @@
 						"recordId": "917620369"
 					},
 					"fetchedAt": "2026-12-04T14:22:32Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -6422,7 +6422,7 @@
 						]
 					},
 					"fetchedAt": "2026-12-04T14:22:32Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -6463,7 +6463,7 @@
 						]
 					},
 					"fetchedAt": "2026-12-04T14:22:42Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -6528,7 +6528,7 @@
 						]
 					},
 					"fetchedAt": "2026-12-04T14:22:32Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -6569,7 +6569,7 @@
 						]
 					},
 					"fetchedAt": "2026-12-04T14:22:42Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -6630,7 +6630,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:37:45Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -6667,7 +6667,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:37:45Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -6700,7 +6700,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.loten.kommune.no/helse-sosial-og-familie/barn-unge-og-familie/ungdom/ungdommens-hus/",
 					"fetchedAt": "2026-11-18T13:37:45Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -6732,7 +6732,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.loten.kommune.no/helse-sosial-og-familie/barn-unge-og-familie/ungdom/ungdommens-hus/",
 					"fetchedAt": "2026-11-18T13:37:45Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -6773,7 +6773,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:37:45Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -6835,7 +6835,7 @@
 						"recordId": "919508655"
 					},
 					"fetchedAt": "2026-12-04T14:22:32Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -6874,7 +6874,7 @@
 						]
 					},
 					"fetchedAt": "2026-12-04T14:22:32Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -6915,7 +6915,7 @@
 						]
 					},
 					"fetchedAt": "2026-12-04T14:22:42Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -6980,7 +6980,7 @@
 						]
 					},
 					"fetchedAt": "2026-12-04T14:22:32Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -7021,7 +7021,7 @@
 						]
 					},
 					"fetchedAt": "2026-12-04T14:22:42Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -7086,7 +7086,7 @@
 						"recordId": "926169580"
 					},
 					"fetchedAt": "2026-12-04T14:22:32Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -7125,7 +7125,7 @@
 						]
 					},
 					"fetchedAt": "2026-12-04T14:22:32Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -7166,7 +7166,7 @@
 						]
 					},
 					"fetchedAt": "2026-12-04T14:22:42Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -7231,7 +7231,7 @@
 						]
 					},
 					"fetchedAt": "2026-12-04T14:22:32Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -7272,7 +7272,7 @@
 						]
 					},
 					"fetchedAt": "2026-12-04T14:22:42Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -7333,7 +7333,7 @@
 						"recordId": "928612880"
 					},
 					"fetchedAt": "2026-11-18T13:31:31Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -7372,7 +7372,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:31:31Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -7409,7 +7409,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:31:31Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -7472,7 +7472,7 @@
 						"recordId": "928819310"
 					},
 					"fetchedAt": "2026-12-04T14:22:32Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -7511,7 +7511,7 @@
 						]
 					},
 					"fetchedAt": "2026-12-04T14:22:32Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -7552,7 +7552,7 @@
 						]
 					},
 					"fetchedAt": "2026-12-04T14:22:42Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -7617,7 +7617,7 @@
 						]
 					},
 					"fetchedAt": "2026-12-04T14:22:32Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -7658,7 +7658,7 @@
 						]
 					},
 					"fetchedAt": "2026-12-04T14:22:42Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -7723,7 +7723,7 @@
 						]
 					},
 					"fetchedAt": "2026-12-04T14:22:32Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -7764,7 +7764,7 @@
 						]
 					},
 					"fetchedAt": "2026-12-04T14:22:42Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -7825,7 +7825,7 @@
 						"recordId": "975820718"
 					},
 					"fetchedAt": "2026-11-18T13:29:50Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -7864,7 +7864,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:29:50Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -7903,7 +7903,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:29:50Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -7964,7 +7964,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:31:52Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -8001,7 +8001,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:31:52Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -8034,7 +8034,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.loten.kommune.no/helse-sosial-og-familie/barn-unge-og-familie/barnevern/",
 					"fetchedAt": "2026-11-18T13:31:52Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -8066,7 +8066,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.loten.kommune.no/helse-sosial-og-familie/barn-unge-og-familie/barnevern/",
 					"fetchedAt": "2026-11-18T13:31:52Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -8107,7 +8107,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:31:52Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -8137,7 +8137,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.loten.kommune.no/helse-sosial-og-familie/barn-unge-og-familie/barnevern/",
 					"fetchedAt": "2026-11-18T13:31:52Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -8177,7 +8177,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:31:52Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -8246,7 +8246,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:29:40Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -8284,7 +8284,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:29:40Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -8321,7 +8321,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:29:40Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -8358,7 +8358,7 @@
 						"recordId": "0415"
 					},
 					"fetchedAt": "2026-11-18T13:29:40Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -8391,7 +8391,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.loten.kommune.no/www.loten.kommune.no/helse-sosial-og-familie/nav-loten/nav-loten-kategori/nav-loten-kategori/",
 					"fetchedAt": "2026-11-18T13:53:35Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -8431,7 +8431,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:29:40Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -8469,7 +8469,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:29:40Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -8528,7 +8528,7 @@
 						"recordId": "993774278"
 					},
 					"fetchedAt": "2026-11-18T13:31:48Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -8567,7 +8567,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:31:48Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -8626,7 +8626,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://nasjonalforeningen.no/lokallag/innlandet/",
 					"fetchedAt": "2026-12-04T14:22:38Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -8667,7 +8667,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:18:30Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -8724,7 +8724,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:35:52Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -8761,7 +8761,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:35:52Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -8792,7 +8792,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.loten.kommune.no/helse-sosial-og-familie/barn-unge-og-familie/fritidskontakt/",
 					"fetchedAt": "2026-11-18T13:35:52Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -8833,7 +8833,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:35:52Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -8871,7 +8871,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:35:52Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -8926,7 +8926,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:36:14Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -8963,7 +8963,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:36:14Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -8996,7 +8996,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.loten.kommune.no/helse-sosial-og-familie/barn-unge-og-familie/helse-og-familietjenesten/fysioterapi-for-barn-og-voksne/",
 					"fetchedAt": "2026-11-18T13:36:14Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -9037,7 +9037,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:36:14Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -9077,7 +9077,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:36:14Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -9132,7 +9132,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:37:18Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -9169,7 +9169,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:37:18Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -9201,7 +9201,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.loten.kommune.no/helse-sosial-og-familie/barn-unge-og-familie/ungdom/fort-loten-1/",
 					"fetchedAt": "2026-11-18T13:37:18Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -9241,7 +9241,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:37:18Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -9279,7 +9279,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:37:18Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -9334,7 +9334,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:37:39Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -9371,7 +9371,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:37:39Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -9403,7 +9403,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.loten.kommune.no/helse-sosial-og-familie/barn-unge-og-familie/ungdom/rus-i-ungdomstiden/",
 					"fetchedAt": "2026-11-18T13:37:39Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -9443,7 +9443,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:37:39Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -9481,7 +9481,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:37:39Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -9538,7 +9538,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:38:44Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -9575,7 +9575,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:38:44Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -9606,7 +9606,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.loten.kommune.no/helse-sosial-og-familie/demensomsorg-1/aktivitetsvenn/",
 					"fetchedAt": "2026-11-18T13:38:44Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -9647,7 +9647,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:38:44Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -9685,7 +9685,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:38:44Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -9742,7 +9742,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:39:10Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -9779,7 +9779,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:39:10Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -9811,7 +9811,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.loten.kommune.no/helse-sosial-og-familie/demensomsorg-1/kafe-forglemmegei/",
 					"fetchedAt": "2026-11-18T13:39:10Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -9851,7 +9851,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:39:10Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -9889,7 +9889,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:39:10Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -9946,7 +9946,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:39:27Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -9983,7 +9983,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:39:27Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -10016,7 +10016,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.loten.kommune.no/helse-sosial-og-familie/fysioterapi-og-ergoterapi/ergoterapi/",
 					"fetchedAt": "2026-11-18T13:39:27Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -10057,7 +10057,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:39:27Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -10096,7 +10096,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:39:27Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -10151,7 +10151,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:39:32Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -10188,7 +10188,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:39:32Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -10221,7 +10221,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.loten.kommune.no/helse-sosial-og-familie/fysioterapi-og-ergoterapi/fysioterapi-for-barn-og-voksne/",
 					"fetchedAt": "2026-11-18T13:39:32Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -10262,7 +10262,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:39:32Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -10302,7 +10302,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:39:32Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -10357,7 +10357,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:40:47Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -10394,7 +10394,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:40:47Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -10431,7 +10431,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:40:47Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -10471,7 +10471,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:40:47Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -10528,7 +10528,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:40:52Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -10565,7 +10565,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:40:52Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -10606,7 +10606,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:40:52Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -10646,7 +10646,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:40:52Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -10683,7 +10683,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:40:52Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -10738,7 +10738,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:40:58Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -10775,7 +10775,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:40:58Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -10814,7 +10814,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:40:58Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -10851,7 +10851,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:40:58Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -10906,7 +10906,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:41:03Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -10943,7 +10943,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:41:03Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -10972,7 +10972,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.loten.kommune.no/helse-sosial-og-familie/legehjelp-og-vaksine/samfunnsmedisinsk-enhet/miljorettet-helsevern/",
 					"fetchedAt": "2026-11-18T13:41:03Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -11013,7 +11013,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:41:03Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -11068,7 +11068,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:41:08Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -11105,7 +11105,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:41:08Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -11143,7 +11143,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:41:08Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -11198,7 +11198,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:41:52Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -11235,7 +11235,7 @@
 						"recordId": "964950679"
 					},
 					"fetchedAt": "2026-11-18T13:41:52Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -11266,7 +11266,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.loten.kommune.no/helse-sosial-og-familie/parorende-hjelp-og-stotte/etikkrad-for-helse-og-omsorgstjenestene/",
 					"fetchedAt": "2026-11-18T13:41:52Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -11307,7 +11307,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:41:52Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -11362,7 +11362,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:42:08Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -11399,7 +11399,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:42:08Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -11431,7 +11431,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.loten.kommune.no/helse-sosial-og-familie/parorende-hjelp-og-stotte/kommunal-radgivende-enhet-for-narkotikasaker/",
 					"fetchedAt": "2026-11-18T13:42:08Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -11471,7 +11471,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:42:08Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -11510,7 +11510,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:42:08Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -11565,7 +11565,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:42:19Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -11602,7 +11602,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:42:19Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -11642,7 +11642,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:42:19Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -11679,7 +11679,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:42:19Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -11718,7 +11718,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:42:19Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -11775,7 +11775,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:42:35Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -11812,7 +11812,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:42:35Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -11844,7 +11844,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.loten.kommune.no/helse-sosial-og-familie/parorende-hjelp-og-stotte/rode-kors-vaketjeneste/",
 					"fetchedAt": "2026-11-18T13:42:35Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -11884,7 +11884,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:42:35Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -11922,7 +11922,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:42:35Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -11979,7 +11979,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:42:41Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -12016,7 +12016,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:42:41Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -12056,7 +12056,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:42:41Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -12111,7 +12111,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:44:35Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -12148,7 +12148,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:44:35Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -12189,7 +12189,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:44:35Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -12227,7 +12227,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:44:35Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -12284,7 +12284,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:44:40Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -12321,7 +12321,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:44:40Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -12362,7 +12362,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:44:40Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -12400,7 +12400,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:44:40Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -12437,7 +12437,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:44:40Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -12494,7 +12494,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:48:46Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -12531,7 +12531,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:48:46Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -12563,7 +12563,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.loten.kommune.no/helse-sosial-og-familie/tjenester-til-hjemmeboende/brukerstyrt-personlig-assistent/",
 					"fetchedAt": "2026-11-18T13:48:46Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -12603,7 +12603,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:48:46Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -12641,7 +12641,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:48:46Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -12696,7 +12696,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:49:02Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -12733,7 +12733,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:49:02Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -12765,7 +12765,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.loten.kommune.no/helse-sosial-og-familie/tjenester-til-hjemmeboende/hjemmehjelp/",
 					"fetchedAt": "2026-11-18T13:49:02Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -12805,7 +12805,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:49:02Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -12845,7 +12845,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:49:02Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -12900,7 +12900,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:49:19Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -12937,7 +12937,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:49:19Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -12977,7 +12977,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:49:19Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -13032,7 +13032,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:49:24Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -13069,7 +13069,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:49:24Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -13102,7 +13102,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.loten.kommune.no/helse-sosial-og-familie/tjenester-til-hjemmeboende/trygghetsalarm/",
 					"fetchedAt": "2026-11-18T13:49:24Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -13142,7 +13142,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:49:24Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -13181,7 +13181,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:49:24Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -13236,7 +13236,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:49:30Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -13273,7 +13273,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:49:30Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -13305,7 +13305,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.loten.kommune.no/helse-sosial-og-familie/tjenester-til-hjemmeboende/velferdsteknologi/",
 					"fetchedAt": "2026-11-18T13:49:30Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -13345,7 +13345,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:49:30Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -13400,7 +13400,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:49:46Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -13437,7 +13437,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:49:46Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -13479,7 +13479,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:49:46Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -13511,7 +13511,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.loten.kommune.no/helse-sosial-og-familie/tjenester-til-mennesker-med-nedsatt-funksjonsevne/bofellesskap-for-funksjonshemmede/",
 					"fetchedAt": "2026-11-18T13:49:46Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -13552,7 +13552,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:49:46Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -13590,7 +13590,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:49:46Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -13645,7 +13645,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:49:52Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -13682,7 +13682,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:49:52Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -13713,7 +13713,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.loten.kommune.no/helse-sosial-og-familie/tjenester-til-mennesker-med-nedsatt-funksjonsevne/fritidskontakt/",
 					"fetchedAt": "2026-11-18T13:49:52Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -13754,7 +13754,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:49:52Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -13792,7 +13792,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:49:52Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -13847,7 +13847,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:50:02Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -13884,7 +13884,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:50:02Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -13917,7 +13917,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.loten.kommune.no/helse-sosial-og-familie/tjenester-til-mennesker-med-nedsatt-funksjonsevne/ledsagerbevis/",
 					"fetchedAt": "2026-11-18T13:50:02Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -13958,7 +13958,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:50:02Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -13996,7 +13996,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:50:02Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -14051,7 +14051,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:50:46Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -14088,7 +14088,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:50:46Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -14120,7 +14120,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.loten.kommune.no/helse-sosial-og-familie/vielse/",
 					"fetchedAt": "2026-11-18T13:50:46Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -14160,7 +14160,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:50:46Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -14199,7 +14199,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:50:46Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -14254,7 +14254,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:50:57Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -14291,7 +14291,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:50:57Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -14323,7 +14323,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.loten.kommune.no/kultur-og-aktivitet/frivillighet/frivillighet-i-loten-kommune/",
 					"fetchedAt": "2026-11-18T13:50:57Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -14363,7 +14363,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:50:57Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -14418,7 +14418,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:52:52Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -14455,7 +14455,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:52:52Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -14488,7 +14488,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.loten.kommune.no/politikk-og-organisasjon/krise-og-beredskap-1/slik-varsler-vi-deg/",
 					"fetchedAt": "2026-11-18T13:52:52Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -14529,7 +14529,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:52:52Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -14584,7 +14584,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:53:29Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -14621,7 +14621,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:53:29Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -14653,7 +14653,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.loten.kommune.no/www.loten.kommune.no/helse-sosial-og-familie/nav-loten/nav-loten-kategori/kvalifiseringsprogrammet/",
 					"fetchedAt": "2026-11-18T13:53:29Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -14693,7 +14693,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:53:29Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -14748,7 +14748,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:53:40Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -14785,7 +14785,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:53:40Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -14817,7 +14817,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.loten.kommune.no/www.loten.kommune.no/helse-sosial-og-familie/nav-loten/nav-loten-kategori/okonomikurs-for-alle/",
 					"fetchedAt": "2026-11-18T13:53:40Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -14857,7 +14857,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:53:40Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -14895,7 +14895,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:53:40Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -14952,7 +14952,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:53:46Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -14989,7 +14989,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:53:46Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -15020,7 +15020,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.loten.kommune.no/www.loten.kommune.no/helse-sosial-og-familie/nav-loten/nav-loten-kategori/okonomisk-radgivning/",
 					"fetchedAt": "2026-11-18T13:53:46Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -15060,7 +15060,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:53:46Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -15099,7 +15099,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:53:46Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -15154,7 +15154,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:53:51Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -15191,7 +15191,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:53:51Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -15223,7 +15223,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.loten.kommune.no/www.loten.kommune.no/helse-sosial-og-familie/nav-loten/nav-loten-kategori/okonomisk-sosialhjelp/",
 					"fetchedAt": "2026-11-18T13:53:51Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -15263,7 +15263,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:53:51Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -15301,7 +15301,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:53:51Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",

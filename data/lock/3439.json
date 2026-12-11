@@ -6,7 +6,7 @@
 		"national": "sha256:2c385dff0ec7b633a034801ed9bb00ddbba916c4059673936380cf27311ca663",
 		"curated": "sha256:015857c9cb1aaae4ce8d920b99fbb79d7059eae3a02a87b6e7c63d3a7dbe712d",
 		"nklm": "2026-01-01",
-		"rules": 39
+		"rules": 40
 	},
 	"units": [
 		{
@@ -38,7 +38,7 @@
 						"recordId": "916623798"
 					},
 					"fetchedAt": "2026-11-18T13:30:01Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -69,7 +69,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.rodekors.no/forstehjelp/tema/hlr/",
 					"fetchedAt": "2026-12-04T14:18:52Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -109,7 +109,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:30:01Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -149,7 +149,7 @@
 						]
 					},
 					"fetchedAt": "2026-12-04T14:18:52Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -210,7 +210,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:45:19Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -248,7 +248,7 @@
 						"recordId": "939864970"
 					},
 					"fetchedAt": "2026-11-18T13:45:19Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -287,7 +287,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:45:19Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -344,7 +344,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:45:24Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -381,7 +381,7 @@
 						"recordId": "939864970"
 					},
 					"fetchedAt": "2026-11-18T13:45:24Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -420,7 +420,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:45:24Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -477,7 +477,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:45:55Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -514,7 +514,7 @@
 						"recordId": "939864970"
 					},
 					"fetchedAt": "2026-11-18T13:45:55Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -553,7 +553,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:45:55Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -610,7 +610,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:46:00Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -647,7 +647,7 @@
 						"recordId": "939864970"
 					},
 					"fetchedAt": "2026-11-18T13:46:00Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -686,7 +686,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:46:00Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -743,7 +743,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:46:11Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -780,7 +780,7 @@
 						"recordId": "939864970"
 					},
 					"fetchedAt": "2026-11-18T13:46:11Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -819,7 +819,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:46:11Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -876,7 +876,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T14:14:37Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -913,7 +913,7 @@
 						"recordId": "939864970"
 					},
 					"fetchedAt": "2026-11-18T14:14:37Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -952,7 +952,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T14:14:37Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -982,7 +982,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.ringebu.kommune.no/kultur-ungdom-og-fritid/ringebu-bibliotek/apningstider/",
 					"fetchedAt": "2026-11-18T14:14:37Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1039,7 +1039,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:47:13Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1076,7 +1076,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:47:13Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1113,7 +1113,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:47:13Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1151,7 +1151,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:47:13Z",
-					"verifiedAt": "2026-12-11T16:42:13Z",
+					"verifiedAt": "2026-12-11T19:08:28Z",
 					"gates": [
 						{
 							"gate": "source",
