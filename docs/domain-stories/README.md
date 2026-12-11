@@ -93,7 +93,7 @@ README in the same PR.
 
 | # | Code |
 |---|---|
-| 1, 8, 11 | `pipeline/src/cli/discover.ts`, `fetch.ts`, `recall-report.ts` (`npm run discover`, `fetch`, `recall-report`) |
+| 1, 8, 11, 14, 17 | `pipeline/src/cli/discover.ts`, `fetch.ts`, `links.ts`, `recall-report.ts` (`npm run discover`, `fetch`, `links`, `recall-report`) |
 | 2 | `pipeline/src/registers/klass.ts` |
 | 3 | `pipeline/src/registers/brreg.ts`, unit codes in `sn2025.ts` |
 | 4 | `pipeline/src/net/robots.ts`, `pipeline/src/discover/sitemap.ts` |
@@ -101,8 +101,11 @@ README in the same PR.
 | 6 | `pipeline/src/registers/nav.ts` |
 | 7 | `pipeline/src/discover/files.ts` (`kommuner/<number>.json`, `national.json`, `hosts.json`, `report.json` in the cache) |
 | 9 | `pipeline/src/fetch/fetchPages.ts`, `pipeline/src/net/crawler.ts` (allow-list, crawl delay) |
-| 10 | `pipeline/src/io/pageCache.ts` (`pages/manifest.json`, `pages/report.json`) |
-| 12 | `pipeline/src/recall/`, scored against `pipeline/src/answerKey/` |
+| 10, 16 | `pipeline/src/io/pageCache.ts` (`pages/manifest.json`, `pages/report.json`) |
+| 12 | `pipeline/src/discover/links.ts` (`findLinkPages`: a link counts only when it names a unit Brreg has in that kommune) |
+| 13 | `pipeline/src/discover/linksRun.ts` (`mergeLinkPages` into `kommuner/<number>.json`, provider hosts into `hosts.json`) |
+| 15 | `pipeline/src/fetch/fetchPages.ts` with `--resume`: only the link pages not fetched yet |
+| 18 | `pipeline/src/recall/`, scored against `pipeline/src/answerKey/` |
 
 **6 The pipeline extracts, checks and publishes a kommune**
 
