@@ -6,7 +6,7 @@
 		"national": "sha256:2c385dff0ec7b633a034801ed9bb00ddbba916c4059673936380cf27311ca663",
 		"curated": "sha256:3de87bc1d6e516f02ed8d3794500da1ada7ac33a082f78ee98cf23cc4de0cda9",
 		"nklm": "2026-01-01",
-		"rules": 37
+		"rules": 38
 	},
 	"units": [
 		{
@@ -34,7 +34,7 @@
 						"recordId": "892455872"
 					},
 					"fetchedAt": "2026-11-18T13:06:25Z",
-					"verifiedAt": "2026-12-11T09:53:24Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -73,7 +73,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:06:25Z",
-					"verifiedAt": "2026-12-11T09:53:24Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -110,7 +110,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:06:25Z",
-					"verifiedAt": "2026-12-11T09:53:24Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -148,7 +148,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:06:25Z",
-					"verifiedAt": "2026-12-11T09:53:24Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -207,7 +207,7 @@
 						"recordId": "912429261"
 					},
 					"fetchedAt": "2026-11-18T13:16:47Z",
-					"verifiedAt": "2026-12-11T09:53:24Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -238,7 +238,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://lfn.no/",
 					"fetchedAt": "2026-11-18T13:16:47Z",
-					"verifiedAt": "2026-12-11T09:53:24Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -279,7 +279,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:16:47Z",
-					"verifiedAt": "2026-12-11T09:53:24Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -342,7 +342,7 @@
 						]
 					},
 					"fetchedAt": "2026-12-04T14:23:08Z",
-					"verifiedAt": "2026-12-11T09:53:24Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -403,7 +403,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:06:43Z",
-					"verifiedAt": "2026-12-11T09:53:24Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -441,7 +441,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:06:43Z",
-					"verifiedAt": "2026-12-11T09:53:24Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -500,7 +500,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:35:29Z",
-					"verifiedAt": "2026-12-11T09:53:24Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -575,7 +575,7 @@
 						"recordId": "915888917"
 					},
 					"fetchedAt": "2026-12-04T14:22:56Z",
-					"verifiedAt": "2026-12-11T09:53:24Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -614,7 +614,7 @@
 						]
 					},
 					"fetchedAt": "2026-12-04T14:22:56Z",
-					"verifiedAt": "2026-12-11T09:53:24Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -654,7 +654,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:24:07Z",
-					"verifiedAt": "2026-12-11T09:53:24Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -715,7 +715,7 @@
 						"recordId": "917056986"
 					},
 					"fetchedAt": "2026-11-18T13:23:06Z",
-					"verifiedAt": "2026-12-11T09:53:24Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -754,7 +754,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:23:06Z",
-					"verifiedAt": "2026-12-11T09:53:24Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -813,7 +813,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:36:00Z",
-					"verifiedAt": "2026-12-11T09:53:24Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -850,7 +850,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:36:00Z",
-					"verifiedAt": "2026-12-11T09:53:24Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -909,7 +909,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:18:05Z",
-					"verifiedAt": "2026-12-11T09:53:24Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -946,7 +946,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:18:05Z",
-					"verifiedAt": "2026-12-11T09:53:24Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1013,7 +1013,7 @@
 						"recordId": "930698385"
 					},
 					"fetchedAt": "2026-12-04T14:22:49Z",
-					"verifiedAt": "2026-12-11T09:53:24Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1052,7 +1052,7 @@
 						]
 					},
 					"fetchedAt": "2026-12-04T14:22:49Z",
-					"verifiedAt": "2026-12-11T09:53:24Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1092,7 +1092,7 @@
 						]
 					},
 					"fetchedAt": "2026-12-04T14:22:49Z",
-					"verifiedAt": "2026-12-11T09:53:24Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1154,7 +1154,7 @@
 						"recordId": "935480485"
 					},
 					"fetchedAt": "2026-12-04T14:23:08Z",
-					"verifiedAt": "2026-12-11T09:53:24Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1193,7 +1193,7 @@
 						]
 					},
 					"fetchedAt": "2026-12-04T14:23:08Z",
-					"verifiedAt": "2026-12-11T09:53:24Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1254,7 +1254,7 @@
 						"recordId": "936316042"
 					},
 					"fetchedAt": "2026-11-18T13:34:34Z",
-					"verifiedAt": "2026-12-11T09:53:24Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1293,7 +1293,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:34:34Z",
-					"verifiedAt": "2026-12-11T09:53:24Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1335,7 +1335,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:34:34Z",
-					"verifiedAt": "2026-12-11T09:53:24Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1395,7 +1395,7 @@
 						"recordId": "937032870"
 					},
 					"fetchedAt": "2026-12-04T14:22:52Z",
-					"verifiedAt": "2026-12-11T09:53:24Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1434,7 +1434,7 @@
 						]
 					},
 					"fetchedAt": "2026-12-04T14:22:52Z",
-					"verifiedAt": "2026-12-11T09:53:24Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1493,7 +1493,7 @@
 						"recordId": "972572772"
 					},
 					"fetchedAt": "2026-11-18T13:34:48Z",
-					"verifiedAt": "2026-12-11T09:53:24Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1532,7 +1532,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:34:48Z",
-					"verifiedAt": "2026-12-11T09:53:24Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1591,7 +1591,7 @@
 						]
 					},
 					"fetchedAt": "2026-12-04T14:21:24Z",
-					"verifiedAt": "2026-12-11T09:53:24Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1630,7 +1630,7 @@
 						"recordId": "979580029"
 					},
 					"fetchedAt": "2026-12-04T14:21:24Z",
-					"verifiedAt": "2026-12-11T09:53:24Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1661,7 +1661,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://innlandetfylke.no/tjenester/veg-og-trafikk/tt-kort",
 					"fetchedAt": "2026-12-04T14:21:24Z",
-					"verifiedAt": "2026-12-11T09:53:24Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1701,7 +1701,7 @@
 						]
 					},
 					"fetchedAt": "2026-12-04T14:21:24Z",
-					"verifiedAt": "2026-12-11T09:53:24Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1744,7 +1744,7 @@
 						]
 					},
 					"fetchedAt": "2026-12-04T14:21:24Z",
-					"verifiedAt": "2026-12-11T09:53:24Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1803,7 +1803,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:06:49Z",
-					"verifiedAt": "2026-12-11T09:53:24Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1862,7 +1862,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:06:49Z",
-					"verifiedAt": "2026-12-11T09:53:24Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1921,7 +1921,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:34:27Z",
-					"verifiedAt": "2026-12-11T09:53:24Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1988,7 +1988,7 @@
 						]
 					},
 					"fetchedAt": "2026-12-04T14:18:42Z",
-					"verifiedAt": "2026-12-11T09:53:24Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2025,7 +2025,7 @@
 						"recordId": "991243623"
 					},
 					"fetchedAt": "2026-11-18T13:30:01Z",
-					"verifiedAt": "2026-12-11T09:53:24Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2056,7 +2056,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.rodekors.no/lokalforeninger/hedmark/elverum/",
 					"fetchedAt": "2026-12-04T14:18:42Z",
-					"verifiedAt": "2026-12-11T09:53:24Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2097,7 +2097,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:30:01Z",
-					"verifiedAt": "2026-12-11T09:53:24Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2137,7 +2137,7 @@
 						]
 					},
 					"fetchedAt": "2026-12-04T14:18:47Z",
-					"verifiedAt": "2026-12-11T09:53:24Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2202,7 +2202,7 @@
 						]
 					},
 					"fetchedAt": "2026-12-04T14:22:56Z",
-					"verifiedAt": "2026-12-11T09:53:24Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2239,7 +2239,7 @@
 						"recordId": "993061719"
 					},
 					"fetchedAt": "2026-12-04T14:22:51Z",
-					"verifiedAt": "2026-12-11T09:53:24Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2278,7 +2278,7 @@
 						]
 					},
 					"fetchedAt": "2026-12-04T14:22:51Z",
-					"verifiedAt": "2026-12-11T09:53:24Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2347,7 +2347,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:21:49Z",
-					"verifiedAt": "2026-12-11T09:53:24Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2385,7 +2385,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:21:49Z",
-					"verifiedAt": "2026-12-11T09:53:24Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2422,7 +2422,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:21:49Z",
-					"verifiedAt": "2026-12-11T09:53:24Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2459,7 +2459,7 @@
 						"recordId": "0427"
 					},
 					"fetchedAt": "2026-11-18T13:21:49Z",
-					"verifiedAt": "2026-12-11T09:53:24Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2498,7 +2498,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:21:49Z",
-					"verifiedAt": "2026-12-11T09:53:24Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2535,7 +2535,7 @@
 						"recordId": "0427"
 					},
 					"fetchedAt": "2026-11-18T13:21:49Z",
-					"verifiedAt": "2026-12-11T09:53:24Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2575,7 +2575,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:21:49Z",
-					"verifiedAt": "2026-12-11T09:53:24Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2634,7 +2634,7 @@
 						"recordId": "993782548"
 					},
 					"fetchedAt": "2026-11-18T13:34:45Z",
-					"verifiedAt": "2026-12-11T09:53:24Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2665,7 +2665,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.eurasierklubben.no/",
 					"fetchedAt": "2026-11-18T13:34:45Z",
-					"verifiedAt": "2026-12-11T09:53:24Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2705,7 +2705,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:34:45Z",
-					"verifiedAt": "2026-12-11T09:53:24Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2748,7 +2748,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:34:45Z",
-					"verifiedAt": "2026-12-11T09:53:24Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2813,7 +2813,7 @@
 						]
 					},
 					"fetchedAt": "2026-12-04T14:23:08Z",
-					"verifiedAt": "2026-12-11T09:53:24Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2874,7 +2874,7 @@
 						"recordId": "995828308"
 					},
 					"fetchedAt": "2026-11-18T13:34:26Z",
-					"verifiedAt": "2026-12-11T09:53:24Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2913,7 +2913,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:34:26Z",
-					"verifiedAt": "2026-12-11T09:53:24Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2950,7 +2950,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:34:26Z",
-					"verifiedAt": "2026-12-11T09:53:24Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3009,7 +3009,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:34:35Z",
-					"verifiedAt": "2026-12-11T09:53:24Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3046,7 +3046,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:34:35Z",
-					"verifiedAt": "2026-12-11T09:53:24Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3125,7 +3125,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:10:32Z",
-					"verifiedAt": "2026-12-11T09:53:24Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3154,7 +3154,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.brystkreftforeningen.no/innlandet/elverum/",
 					"fetchedAt": "2026-11-18T13:10:32Z",
-					"verifiedAt": "2026-12-11T09:53:24Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3195,7 +3195,7 @@
 						]
 					},
 					"fetchedAt": "2026-12-04T14:21:43Z",
-					"verifiedAt": "2026-12-11T09:53:24Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3239,7 +3239,7 @@
 						]
 					},
 					"fetchedAt": "2026-12-04T14:23:45Z",
-					"verifiedAt": "2026-12-11T09:53:24Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3279,7 +3279,7 @@
 						]
 					},
 					"fetchedAt": "2026-12-04T14:21:43Z",
-					"verifiedAt": "2026-12-11T09:53:24Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3344,7 +3344,7 @@
 						]
 					},
 					"fetchedAt": "2026-12-04T14:18:46Z",
-					"verifiedAt": "2026-12-11T09:53:24Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3381,7 +3381,7 @@
 						"recordId": "997850564"
 					},
 					"fetchedAt": "2026-11-18T13:07:24Z",
-					"verifiedAt": "2026-12-11T09:53:24Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3412,7 +3412,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://naturvernforbundet.no/innlandet/lokallag/sor-osterdal/",
 					"fetchedAt": "2026-12-04T14:18:46Z",
-					"verifiedAt": "2026-12-11T09:53:24Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3452,7 +3452,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:07:24Z",
-					"verifiedAt": "2026-12-11T09:53:24Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3492,7 +3492,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:07:24Z",
-					"verifiedAt": "2026-12-11T09:53:24Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3547,7 +3547,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:35:34Z",
-					"verifiedAt": "2026-12-11T09:53:24Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3584,7 +3584,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:35:34Z",
-					"verifiedAt": "2026-12-11T09:53:24Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3623,7 +3623,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:35:34Z",
-					"verifiedAt": "2026-12-11T09:53:24Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3663,7 +3663,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:35:34Z",
-					"verifiedAt": "2026-12-11T09:53:24Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3702,7 +3702,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:35:34Z",
-					"verifiedAt": "2026-12-11T09:53:24Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3762,7 +3762,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:39:20Z",
-					"verifiedAt": "2026-12-11T09:53:24Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3800,7 +3800,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:39:20Z",
-					"verifiedAt": "2026-12-11T09:53:24Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3832,7 +3832,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.elverum.kommune.no/vare-tjenester/barn-og-familie/ungdommens-hus/",
 					"fetchedAt": "2026-11-18T13:39:20Z",
-					"verifiedAt": "2026-12-11T09:53:24Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3872,7 +3872,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:39:20Z",
-					"verifiedAt": "2026-12-11T09:53:24Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3902,7 +3902,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.elverum.kommune.no/vare-tjenester/barn-og-familie/ungdommens-hus/",
 					"fetchedAt": "2026-11-18T13:39:20Z",
-					"verifiedAt": "2026-12-11T09:53:24Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3940,7 +3940,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:39:20Z",
-					"verifiedAt": "2026-12-11T09:53:24Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4009,7 +4009,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:34:52Z",
-					"verifiedAt": "2026-12-11T09:53:24Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4047,7 +4047,7 @@
 						"recordId": "952857991"
 					},
 					"fetchedAt": "2026-11-18T13:34:52Z",
-					"verifiedAt": "2026-12-11T09:53:24Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4086,7 +4086,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:34:52Z",
-					"verifiedAt": "2026-12-11T09:53:24Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4143,7 +4143,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:39:46Z",
-					"verifiedAt": "2026-12-11T09:53:24Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4180,7 +4180,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:39:46Z",
-					"verifiedAt": "2026-12-11T09:53:24Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4213,7 +4213,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.elverum.kommune.no/vare-tjenester/barnehage-og-skole/barnevern/kontakt-barnevernet/",
 					"fetchedAt": "2026-11-18T13:39:46Z",
-					"verifiedAt": "2026-12-11T09:53:24Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4253,7 +4253,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:39:46Z",
-					"verifiedAt": "2026-12-11T09:53:24Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4310,7 +4310,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:39:52Z",
-					"verifiedAt": "2026-12-11T09:53:24Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4347,7 +4347,7 @@
 						"recordId": "952857991"
 					},
 					"fetchedAt": "2026-11-18T13:39:52Z",
-					"verifiedAt": "2026-12-11T09:53:24Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4386,7 +4386,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:39:52Z",
-					"verifiedAt": "2026-12-11T09:53:24Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4443,7 +4443,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:40:50Z",
-					"verifiedAt": "2026-12-11T09:53:24Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4480,7 +4480,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:40:50Z",
-					"verifiedAt": "2026-12-11T09:53:24Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4519,7 +4519,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:40:50Z",
-					"verifiedAt": "2026-12-11T09:53:24Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4559,7 +4559,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:40:50Z",
-					"verifiedAt": "2026-12-11T09:53:24Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4598,7 +4598,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:40:50Z",
-					"verifiedAt": "2026-12-11T09:53:24Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4658,7 +4658,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:44:02Z",
-					"verifiedAt": "2026-12-11T09:53:24Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4696,7 +4696,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:44:02Z",
-					"verifiedAt": "2026-12-11T09:53:24Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4726,7 +4726,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.elverum.kommune.no/vare-tjenester/helse-omsorg-og-sosiale-tjenester/eldreomsorg/dagsenter-for-mennesker-med-demens/",
 					"fetchedAt": "2026-11-18T13:44:02Z",
-					"verifiedAt": "2026-12-11T09:53:24Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4767,7 +4767,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:44:02Z",
-					"verifiedAt": "2026-12-11T09:53:24Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4808,7 +4808,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:44:02Z",
-					"verifiedAt": "2026-12-11T09:53:24Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4863,7 +4863,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:48:27Z",
-					"verifiedAt": "2026-12-11T09:53:24Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4900,7 +4900,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:48:27Z",
-					"verifiedAt": "2026-12-11T09:53:24Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4939,7 +4939,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:48:27Z",
-					"verifiedAt": "2026-12-11T09:53:24Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4979,7 +4979,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:48:27Z",
-					"verifiedAt": "2026-12-11T09:53:24Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5018,7 +5018,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:48:27Z",
-					"verifiedAt": "2026-12-11T09:53:24Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5074,7 +5074,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:50:21Z",
-					"verifiedAt": "2026-12-11T09:53:24Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5111,7 +5111,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:50:21Z",
-					"verifiedAt": "2026-12-11T09:53:24Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5142,7 +5142,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.elverum.kommune.no/vare-tjenester/helse-omsorg-og-sosiale-tjenester/helsetjenester/legetjenester/legevakta/",
 					"fetchedAt": "2026-11-18T13:50:21Z",
-					"verifiedAt": "2026-12-11T09:53:24Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5183,7 +5183,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:50:21Z",
-					"verifiedAt": "2026-12-11T09:53:24Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5213,7 +5213,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.elverum.kommune.no/vare-tjenester/helse-omsorg-og-sosiale-tjenester/helsetjenester/legetjenester/legevakta/",
 					"fetchedAt": "2026-11-18T13:50:21Z",
-					"verifiedAt": "2026-12-11T09:53:24Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5256,7 +5256,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:50:21Z",
-					"verifiedAt": "2026-12-11T09:53:24Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5313,7 +5313,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:57:17Z",
-					"verifiedAt": "2026-12-11T09:53:24Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5342,7 +5342,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.elverum.kommune.no/vare-tjenester/helse-omsorg-og-sosiale-tjenester/vold-og-overgrep/krisesenter/",
 					"fetchedAt": "2026-11-18T13:57:17Z",
-					"verifiedAt": "2026-12-11T09:53:24Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5382,7 +5382,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:57:17Z",
-					"verifiedAt": "2026-12-11T09:53:24Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5422,7 +5422,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:57:17Z",
-					"verifiedAt": "2026-12-11T09:53:24Z",
+					"verifiedAt": "2026-12-11T10:06:14Z",
 					"gates": [
 						{
 							"gate": "source",
