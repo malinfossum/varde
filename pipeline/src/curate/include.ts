@@ -43,7 +43,8 @@ export type MatchResult = {
 	unitsWithoutPage: number
 	pagesWithProblem: number
 	nationalUnmatched: number
-	// Link pages left out because they land on a page a group already holds.
+	// Link pages left out because they land on a page a group already holds, a group I answered
+	// include: false among them.
 	linkPagesGrouped: number
 	foldedParents: number
 }
@@ -136,8 +137,10 @@ function belongs(
 }
 
 const LINK_ONLY = "found only through a kommune link"
-// A link page standing alone: the reason still says a kommune link found it.
+// A link page standing alone: the reason still says a kommune link found it, and why it has no
+// unit: none matched, or its only ties were to a Nav office or a unit with an office's name.
 const LINK_NO_UNIT = `${LINK_ONLY}, and no register unit matches the page`
+const LINK_LOST = `${LINK_ONLY}, which never ties a page to a Nav office`
 
 // One Nav office is two Brreg units with one name: the state part, which Nav's office list names
 // and which holds the nav.no office page, and the kommune part under the kommune. The kommune's page
@@ -401,7 +404,11 @@ export function matchUnits(input: MatchInput): MatchResult {
 			...(providerType === undefined ? {} : { providerType }),
 			inclusion: {
 				status: "review",
-				reason: fromLink(p) ? LINK_NO_UNIT : "no register unit matches the page",
+				reason: lostAll.has(p)
+					? LINK_LOST
+					: fromLink(p)
+						? LINK_NO_UNIT
+						: "no register unit matches the page",
 				suggestedCategories: cat.categories,
 				...(providerType === undefined ? {} : { providerType }),
 			},

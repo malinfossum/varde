@@ -525,7 +525,7 @@ export function formatVerifySummary(counts: readonly VerifyCounts[]): string {
 				`${c.foldedParents} main units folded into their only sub-unit; ` +
 				`not stored: ${c.noUnitId} pages with no unit id, ${c.unitsWithoutPage} Brreg units with no page, ` +
 				`${c.nationalUnmatched} national pages with no unit here, ` +
-				`${c.linkPagesGrouped} link pages that land on a page already stored, ` +
+				`${c.linkPagesGrouped} link pages that land on a page another unit holds, ` +
 				`${c.pagesWithProblem} pages with a problem, ` +
 				`${c.pagesStale} pages fetched again since extract (run extract)`
 		)
