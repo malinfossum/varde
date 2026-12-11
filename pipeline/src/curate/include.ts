@@ -32,7 +32,8 @@ export type MatchInput = {
 	// Nav office: its page would come back in through the office.
 	excluded?: ReadonlySet<string>
 	// Recall Fix 2: a link page's requested URL and the org numbers of the units the kommune's link
-	// named. The link ties the page to each as a weak match (ruling 5).
+	// named. The link ties the page to each as a weak match (ruling 5), apart from a Nav office or a
+	// unit with exactly an office's name (ruled 11.12.2026).
 	linked?: ReadonlyMap<string, readonly string[]>
 }
 
@@ -151,7 +152,7 @@ function foldIntoNavOffices(
 	fromLink: (p: ExtractedPage) => boolean
 ): void {
 	const isOffice = (g: UnitGroup) =>
-		g.unit !== undefined && g.pages.some((p) => isNavOfficeUrl(p.finalUrl))
+		g.unit !== undefined && g.pages.some((p) => !fromLink(p) && isNavOfficeUrl(p.finalUrl))
 	const nameOf = (g: UnitGroup) => normaliseText(g.unit?.name ?? g.name)
 	const offices = [...groups.values()].filter(isOffice)
 	for (const g of [...groups.values()]) {
@@ -208,8 +209,6 @@ export function matchUnits(input: MatchInput): MatchResult {
 		pagesWithProblem++
 		return false
 	})
-	// Pages found another way than a kommune link, by where they land.
-	const found = new Set(usable.filter((p) => !fromLink(p)).map((p) => normaliseUrl(p.finalUrl)))
 	const unitsOf = new Map<ExtractedPage, DiscoveredUnit[]>()
 	const pagesOf = new Map<DiscoveredUnit, ExtractedPage[]>()
 	const weakOnly = new Set<ExtractedPage>()
@@ -238,7 +237,7 @@ export function matchUnits(input: MatchInput): MatchResult {
 	// with exactly that name: the office, or its kommune part, which foldIntoNavOffices joins to the
 	// office or keeps apart when I answered no to it. With none of them, the page stands alone and
 	// the fold joins it to the office; a national page cannot stand alone, so it keeps its units.
-	// An office is a unit on a nav.no office page, as in foldIntoNavOffices. An office I answered no
+	// An office is a unit on a nav.no office page not found through a link, as in foldIntoNavOffices. An office I answered no
 	// to takes no page this way, and its page stands alone as its own question (ruled 27.11.2026).
 	// A page found through a kommune link is a third party's page, not the kommune's page about the
 	// office. It loses a weak tie to an office, or to a unit with exactly an office's name (its
@@ -248,7 +247,11 @@ export function matchUnits(input: MatchInput): MatchResult {
 	const isExcluded = (u: DiscoveredUnit) =>
 		excluded.has(unitId({ orgNumber: u.orgNumber, name: u.name }))
 	const offices = [
-		...new Set(usable.flatMap((p) => (isNavOfficeUrl(p.finalUrl) ? (unitsOf.get(p) ?? []) : []))),
+		...new Set(
+			usable.flatMap((p) =>
+				!fromLink(p) && isNavOfficeUrl(p.finalUrl) ? (unitsOf.get(p) ?? []) : []
+			)
+		),
 	]
 	const officeNames = new Set(offices.map((u) => normaliseText(u.name)))
 	// Link pages that lost every unit here: each stands alone as my question.
@@ -325,12 +328,19 @@ export function matchUnits(input: MatchInput): MatchResult {
 			inclusion,
 		})
 	}
-	for (const p of usable) {
+	// Link pages come last, so the groups the other pages make are known by then.
+	let grouped: Set<string> | undefined
+	for (const p of [...usable.filter((p) => !fromLink(p)), ...usable.filter(fromLink)]) {
 		if ((unitsOf.get(p)?.length ?? 0) > 0) continue
-		// A link page with no unit that lands on a page found another way is that page, already
-		// here: it adds nothing, and kept it would share that page with its unit and send the unit's
-		// values to review. One that ties a unit keeps it: the link may be the only way it was found.
-		if (fromLink(p) && found.has(normaliseUrl(p.finalUrl))) continue
+		// A link page with no unit that lands on a page in a group is that page, already here: it
+		// adds nothing, and kept it would share that page with its group and send the group's values
+		// to review. One that ties a unit keeps it: the link may be the only way it was found.
+		if (fromLink(p)) {
+			grouped ??= new Set(
+				[...groups.values()].flatMap((g) => g.pages.map((q) => normaliseUrl(q.finalUrl)))
+			)
+			if (grouped.has(normaliseUrl(p.finalUrl))) continue
+		}
 		if (input.national.has(p.url)) {
 			nationalUnmatched++
 			continue

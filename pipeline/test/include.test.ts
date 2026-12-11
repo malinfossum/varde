@@ -508,6 +508,56 @@ describe("matchUnits: the kommune's page about a Nav office", () => {
 		expect(group?.pages.map((p) => p.url)).toEqual([LINK])
 	})
 
+	// The page it lands on made no group of its own, so the link page is no duplicate: having lost
+	// its unit, it still stands alone as my question.
+	it("keeps a link page that lost its unit when the page it lands on made no group", () => {
+		const own = `${K}/om-oss/`
+		const plain = (url: string, over: Partial<ExtractedPage> = {}) => {
+			const p = page(url, over, "Om oss")
+			return { ...p, candidates: p.candidates.filter((c) => c.field !== "address") }
+		}
+		const result = matchUnits({
+			...base,
+			national,
+			units: [state, kommunePart({ address: undefined })],
+			pages: [navPage, plain(own), plain(LINK, { finalUrl: own })],
+			linked: new Map([[LINK, ["999999994"]]]),
+		})
+		expect(result.groups.map((g) => g.unitId)).toEqual([
+			"org:999999993",
+			"url:eksempel.kommune.no/om-oss",
+		])
+		expect(linkGroup(result)?.pages.map((p) => p.url)).toEqual([LINK])
+	})
+
+	// A kommune link that lands on a nav.no office page makes no office of the unit it named, so
+	// that unit keeps its other link pages.
+	it("makes no office of a unit tied only by a link that lands on a nav.no office page", () => {
+		const toNav = "https://www.nav.no/eksempel"
+		const gjeld = unit({
+			orgNumber: "999999995",
+			name: "EKSEMPEL GJELDSRÅDGIVNING",
+			website: undefined,
+			address: undefined,
+		})
+		const result = matchUnits({
+			...base,
+			national,
+			units: [state, gjeld],
+			pages: [
+				navPage,
+				page(toNav, { finalUrl: NAV_PAGE }, "Nav Eksempel"),
+				page(LINK, {}, "Gjeldsrådgivning"),
+			],
+			linked: new Map([
+				[toNav, ["999999995"]],
+				[LINK, ["999999995"]],
+			]),
+		})
+		expect(result.groups.map((g) => g.unitId)).toEqual(["org:999999993", "org:999999995"])
+		expect(result.groups[1]?.pages.map((p) => p.url)).toContain(LINK)
+	})
+
 	// Two links that land on one page are one question, not two.
 	it("keeps two link pages that land on one page in one group", () => {
 		const target = "https://www.annet-navn.no/tilbud"
