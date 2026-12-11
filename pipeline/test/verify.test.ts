@@ -1056,6 +1056,7 @@ describe("verifyKommune: link pages (Recall Fix 2)", () => {
 		if (page !== undefined) page.finalUrl = BV
 		const { counts, lock } = await verifyKommune(input)
 		expect(counts.linkPagesGrouped).toBe(1)
+		expect(counts.noUnitId).toBe(0)
 		expect(lock.units.map((u) => u.unitId)).toEqual(["org:999999991"])
 	})
 
