@@ -136,6 +136,34 @@ describe("findLinkPages", () => {
 		expect(r.pages).toEqual([])
 	})
 
+	// A tourist or town site such as lillehammer.com: its label is in every unit named after the
+	// town, so it says nothing about which unit the link is for.
+	it("does not tie by host label when the label is only the kommune's place", () => {
+		const r = findLinkPages(disc({ units: [hjelp({ name: "LILLEHAMMER FRIVILLIGSENTRAL" })] }), [
+			own(a("https://www.lillehammer.com/", "Les mer")),
+		])
+		expect(r.pages).toEqual([])
+	})
+
+	it("does not tie by host label when the label is a place name of two words run together", () => {
+		const r = findLinkPages(
+			disc({ name: "Nord-Fron", units: [hjelp({ name: "NORD-FRON FRIVILLIGSENTRAL" })] }),
+			[own(a("https://www.nordfron.com/", "Les mer"))]
+		)
+		expect(r.pages).toEqual([])
+	})
+
+	it("still ties by text when the host label is only the place", () => {
+		const r = findLinkPages(disc({ units: [hjelp({ name: "LILLEHAMMER FRIVILLIGSENTRAL" })] }), [
+			own(a("https://www.lillehammer.com/frivillig/", "Lillehammer frivilligsentral")),
+		])
+		expect(urls(r)).toEqual([
+			"https://www.lillehammer.com/",
+			"https://www.lillehammer.com/frivillig/",
+		])
+		expect(r.hosts).toEqual([{ host: "www.lillehammer.com", anchorOnly: true }])
+	})
+
 	it("still ties by text when the shared words hold more than the place", () => {
 		const r = findLinkPages(disc({ units: [hjelp({ name: "LILLEHAMMER FRIVILLIGSENTRAL" })] }), [
 			own(a("https://www.annet-navn.no/", "Frivilligsentralen i Lillehammer")),
