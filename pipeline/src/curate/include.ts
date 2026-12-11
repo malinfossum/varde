@@ -249,10 +249,15 @@ export function matchUnits(input: MatchInput): MatchResult {
 		...new Set(usable.flatMap((p) => (isNavOfficeUrl(p.finalUrl) ? (unitsOf.get(p) ?? []) : []))),
 	]
 	const officeNames = new Set(offices.map((u) => normaliseText(u.name)))
+	// The name the kommune's link gave a link page that lost every unit, for when it has no heading.
+	const linkName = new Map<ExtractedPage, string>()
 	for (const p of weakOnly) {
 		if (fromLink(p)) {
-			const kept = (unitsOf.get(p) ?? []).filter((u) => !officeNames.has(normaliseText(u.name)))
+			const units = unitsOf.get(p) ?? []
+			const kept = units.filter((u) => !officeNames.has(normaliseText(u.name)))
 			unitsOf.set(p, kept)
+			const named = units.map((u) => u.name).sort()[0]
+			if (kept.length === 0 && named !== undefined) linkName.set(p, named)
 			continue
 		}
 		const heading = pageName(p)
@@ -326,10 +331,11 @@ export function matchUnits(input: MatchInput): MatchResult {
 			continue
 		}
 		// No heading, or no org number, no resolvable address and nothing that marks the page as a
-		// service: no unit id, so nothing is stored. PR 4 measures it. A link page with a heading
-		// always gets an id of its own from its URL: the kommune's link named it as a service, and an
-		// address id would merge it into the kommune's page group, which then could not fold.
-		const name = pageName(p)
+		// service: no unit id, so nothing is stored. PR 4 measures it. A link page always gets an id of
+		// its own from the link the kommune named, as a service: an address id, or the URL it redirects
+		// to, would merge it into the kommune's page group, which then could not fold. With no heading
+		// it takes the name the link gave it.
+		const name = pageName(p) ?? linkName.get(p)
 		if (name === undefined) {
 			noUnitId++
 			continue
@@ -343,7 +349,7 @@ export function matchUnits(input: MatchInput): MatchResult {
 		})
 		let id: string | undefined
 		try {
-			if (fromLink(p)) id = unitId({ pageUrl: p.finalUrl, name })
+			if (fromLink(p)) id = unitId({ pageUrl: p.url, name })
 			else if (addressId !== undefined) id = unitId({ addressId, name })
 			else if (hasOwnContact(p) || cat.known) id = unitId({ pageUrl: p.finalUrl, name })
 		} catch {}

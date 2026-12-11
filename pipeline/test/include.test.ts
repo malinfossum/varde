@@ -342,8 +342,6 @@ describe("matchUnits: the kommune's page about a Nav office", () => {
 			website: undefined,
 			...over,
 		})
-	const standsAlone = (groups: readonly { unitId: string; unit?: DiscoveredUnit }[]) =>
-		groups.filter((g) => g.unit === undefined).map((g) => g.unitId)
 	const linkGroup = (result: ReturnType<typeof matchUnits>) =>
 		result.groups.find((g) => g.pages.some((p) => p.url === LINK))
 
@@ -355,10 +353,7 @@ describe("matchUnits: the kommune's page about a Nav office", () => {
 			pages: [navPage, page(LINK, {}, "Nav Eksempel")],
 			linked: new Map([[LINK, ["999999994"]]]),
 		})
-		expect(result.groups.map((g) => g.unitId)).toEqual([
-			"org:999999993",
-			...standsAlone(result.groups),
-		])
+		expect(result.groups.map((g) => g.unitId)).toEqual(["org:999999993", "url:annet-navn.no/nav"])
 		expect(result.groups[0]?.pages.map((p) => p.finalUrl)).toEqual([NAV_PAGE])
 		expect(linkGroup(result)).toMatchObject({
 			unitId: expect.stringMatching(/^url:/),
@@ -405,10 +400,7 @@ describe("matchUnits: the kommune's page about a Nav office", () => {
 			],
 			linked: new Map([[LINK, ["999999994"]]]),
 		})
-		expect(result.groups.map((g) => g.unitId)).toEqual([
-			"org:999999993",
-			...standsAlone(result.groups),
-		])
+		expect(result.groups.map((g) => g.unitId)).toEqual(["org:999999993", "url:annet-navn.no/nav"])
 		expect(result.groups[0]?.pages.map((p) => p.finalUrl)).toEqual([NAV_PAGE, `${K}/nav/`])
 		expect(linkGroup(result)?.pages.map((p) => p.url)).toEqual([LINK])
 	})
@@ -439,6 +431,58 @@ describe("matchUnits: the kommune's page about a Nav office", () => {
 			linked: new Map([[LINK, ["999999996"]]]),
 		})
 		expect(result.groups[0]?.pages.map((p) => p.finalUrl)).toEqual([NAV_PAGE, `${K}/nav/`])
+		expect(linkGroup(result)?.pages.map((p) => p.url)).toEqual([LINK])
+	})
+
+	// With no heading the page has no name of its own, so it takes the name the kommune's link gave
+	// it. Dropped instead, it would reach no review at all.
+	it("keeps a link page with no heading as its own question, named by the link", () => {
+		const noHeading = page(LINK, { candidates: [] })
+		const result = matchUnits({
+			...base,
+			national,
+			units: [state, kommunePart({ address: undefined })],
+			pages: [navPage, noHeading],
+			linked: new Map([[LINK, ["999999994"]]]),
+		})
+		expect(result.groups.map((g) => g.unitId)).toEqual(["org:999999993", "url:annet-navn.no/nav"])
+		expect(linkGroup(result)).toMatchObject({
+			name: "NAV EKSEMPEL",
+			pages: [{ url: LINK }],
+			inclusion: { status: "review", reason: "no register unit matches the page" },
+		})
+	})
+
+	// The link lands on the kommune's own page about the office. Its id comes from the link the
+	// kommune named, so it never merges into that page's group, which still folds.
+	it("never merges a link page into a group by the page it redirects to", () => {
+		const own = `${K}/nav/`
+		// No address, so the page's id comes from its URL; its own opening hours give it one.
+		const noAddress = (url: string, over: Partial<ExtractedPage> = {}) => {
+			const p = page(url, over, "Nav Eksempel")
+			const hours = "Mandag til fredag 09:00–15:00"
+			return {
+				...p,
+				candidates: [
+					...p.candidates.filter((c) => c.field !== "address"),
+					{
+						field: "openingHours" as const,
+						value: hours,
+						evidence: { kind: "quote" as const, quotes: [hours] },
+						origin: "unitContact" as const,
+					},
+				],
+			}
+		}
+		const result = matchUnits({
+			...base,
+			national,
+			units: [state],
+			pages: [navPage, noAddress(own), noAddress(LINK, { finalUrl: own })],
+			linked: new Map([[LINK, ["999999996"]]]),
+		})
+		expect(result.groups.map((g) => g.unitId)).toEqual(["org:999999993", "url:annet-navn.no/nav"])
+		expect(result.groups[0]?.pages.map((p) => p.url)).toEqual([NAV_PAGE, own])
 		expect(linkGroup(result)?.pages.map((p) => p.url)).toEqual([LINK])
 	})
 
