@@ -132,6 +132,8 @@ function belongs(
 	return linked?.has(u.orgNumber) === true ? "link" : undefined
 }
 
+const LINK_ONLY = "found only through a kommune link"
+
 // One Nav office is two Brreg units with one name: the state part, which Nav's office list names
 // and which holds the nav.no office page, and the kommune part under the kommune. The kommune's page
 // about the office is the same office (ruled 25.11.2026), so a group with exactly the office's name
@@ -139,14 +141,16 @@ function belongs(
 // group, page and all. The office keeps its own name and inclusion. Only an exact name folds, and
 // only into the one office with that name: "NAV X arbeid og ytelser" is another service. A group
 // I answered include: false stays apart, so verify leaves it and its page out, and no group folds
-// into an office I answered include: false, so my answer on that group still counts.
+// into an office I answered include: false, so my answer on that group still counts. A group found
+// only through a kommune link stays apart too: its page is a third party's, and the office may be
+// automatic, so folding it would skip my review.
 function foldIntoNavOffices(groups: Map<string, UnitGroup>, excluded: ReadonlySet<string>): void {
 	const isOffice = (g: UnitGroup) =>
 		g.unit !== undefined && g.pages.some((p) => isNavOfficeUrl(p.finalUrl))
 	const nameOf = (g: UnitGroup) => normaliseText(g.unit?.name ?? g.name)
 	const offices = [...groups.values()].filter(isOffice)
 	for (const g of [...groups.values()]) {
-		if (isOffice(g) || excluded.has(g.unitId)) continue
+		if (isOffice(g) || excluded.has(g.unitId) || g.inclusion.reason === LINK_ONLY) continue
 		const same = offices.filter((o) => nameOf(o) === nameOf(g))
 		const office = same.length === 1 ? same[0] : undefined
 		if (office === undefined || excluded.has(office.unitId)) continue
@@ -252,7 +256,7 @@ export function matchUnits(input: MatchInput): MatchResult {
 		})
 		const onlyLink = pages.every((p) => linkOnly.has(pair(u, p)))
 		const reason = onlyLink
-			? "found only through a kommune link"
+			? LINK_ONLY
 			: shared
 				? "two or more register units share the page"
 				: pages.length > 1

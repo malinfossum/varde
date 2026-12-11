@@ -329,6 +329,32 @@ describe("matchUnits: the kommune's page about a Nav office", () => {
 		expect(result.groups[0]?.inclusion).toEqual(alone?.inclusion)
 	})
 
+	// A third-party page tied only by a kommune's link must reach my review, and the office is auto.
+	it("never folds a unit found only through a kommune link, so it stays in review", () => {
+		const kommunePart = unit({
+			orgNumber: "999999994",
+			name: "NAV EKSEMPEL",
+			naeringskode: "88.995",
+			parent: "999999980",
+			website: undefined,
+			address: undefined,
+		})
+		const LINK = "https://www.annet-navn.no/nav/"
+		const result = matchUnits({
+			...base,
+			national,
+			units: [state, kommunePart],
+			pages: [navPage, page(LINK, {}, "Nav Eksempel")],
+			linked: new Map([[LINK, ["999999994"]]]),
+		})
+		expect(result.groups.map((g) => g.unitId)).toEqual(["org:999999993", "org:999999994"])
+		expect(result.groups[0]?.pages.map((p) => p.finalUrl)).toEqual([NAV_PAGE])
+		expect(result.groups[1]?.inclusion).toMatchObject({
+			status: "review",
+			reason: "found only through a kommune link",
+		})
+	})
+
 	it("never folds a unit I answered no to include, so its page stays out of the office", () => {
 		const kommunePart = unit({
 			orgNumber: "999999994",
