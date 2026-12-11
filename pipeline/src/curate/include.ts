@@ -5,7 +5,7 @@ import type { CategorySlug, ProviderType } from "../schema/common.ts"
 import type { ExtractedPage } from "../schema/extraction.ts"
 import { unitId } from "../schema/ids.ts"
 import type { Inclusion } from "../schema/lock.ts"
-import { normaliseText, normaliseUrl } from "../text/normalise.ts"
+import { normaliseText, normaliseUrl, siteHost } from "../text/normalise.ts"
 import { categoriesFor, providerTypeFor } from "./categories.ts"
 
 export type UnitGroup = {
@@ -195,14 +195,6 @@ export function matchUnits(input: MatchInput): MatchResult {
 	let nationalUnmatched = 0
 	let noUnitId = 0
 	const { units, folded, into } = foldParents(input.units)
-	const usable = input.pages.filter((p) => {
-		if (p.problem === undefined) return true
-		pagesWithProblem++
-		return false
-	})
-	const unitsOf = new Map<ExtractedPage, DiscoveredUnit[]>()
-	const pagesOf = new Map<DiscoveredUnit, ExtractedPage[]>()
-	const weakOnly = new Set<ExtractedPage>()
 	// A national page is never tied by a kommune's link.
 	const linkedTo = (p: ExtractedPage): ReadonlySet<string> | undefined => {
 		const orgs = input.national.has(p.url) ? undefined : input.linked?.get(p.url)
@@ -211,6 +203,16 @@ export function matchUnits(input: MatchInput): MatchResult {
 	// A page found through a kommune link: a third party's page, never a Nav office's.
 	const fromLink = (p: ExtractedPage) =>
 		!input.national.has(p.url) && input.linked?.has(p.url) === true
+	const usable = input.pages.filter((p) => {
+		if (p.problem === undefined) return true
+		pagesWithProblem++
+		return false
+	})
+	// Pages found another way than a kommune link, by where they land.
+	const found = new Set(usable.filter((p) => !fromLink(p)).map((p) => normaliseUrl(p.finalUrl)))
+	const unitsOf = new Map<ExtractedPage, DiscoveredUnit[]>()
+	const pagesOf = new Map<DiscoveredUnit, ExtractedPage[]>()
+	const weakOnly = new Set<ExtractedPage>()
 	const linkOnly = new Set<string>()
 	const pair = (u: DiscoveredUnit, p: ExtractedPage) => `${u.orgNumber} ${p.url}`
 	for (const p of usable) {
@@ -249,15 +251,14 @@ export function matchUnits(input: MatchInput): MatchResult {
 		...new Set(usable.flatMap((p) => (isNavOfficeUrl(p.finalUrl) ? (unitsOf.get(p) ?? []) : []))),
 	]
 	const officeNames = new Set(offices.map((u) => normaliseText(u.name)))
-	// The name the kommune's link gave a link page that lost every unit, for when it has no heading.
-	const linkName = new Map<ExtractedPage, string>()
+	// Link pages that lost every unit here: each stands alone as my question.
+	const lostAll = new Set<ExtractedPage>()
 	for (const p of weakOnly) {
 		if (fromLink(p)) {
 			const units = unitsOf.get(p) ?? []
 			const kept = units.filter((u) => !officeNames.has(normaliseText(u.name)))
 			unitsOf.set(p, kept)
-			const named = units.map((u) => u.name).sort()[0]
-			if (kept.length === 0 && named !== undefined) linkName.set(p, named)
+			if (kept.length === 0 && units.length > 0) lostAll.add(p)
 			continue
 		}
 		const heading = pageName(p)
@@ -326,16 +327,20 @@ export function matchUnits(input: MatchInput): MatchResult {
 	}
 	for (const p of usable) {
 		if ((unitsOf.get(p)?.length ?? 0) > 0) continue
+		// A link page with no unit that lands on a page found another way is that page, already
+		// here: it adds nothing, and kept it would share that page with its unit and send the unit's
+		// values to review. One that ties a unit keeps it: the link may be the only way it was found.
+		if (fromLink(p) && found.has(normaliseUrl(p.finalUrl))) continue
 		if (input.national.has(p.url)) {
 			nationalUnmatched++
 			continue
 		}
 		// No heading, or no org number, no resolvable address and nothing that marks the page as a
-		// service: no unit id, so nothing is stored. PR 4 measures it. A link page always gets an id of
-		// its own from the link the kommune named, as a service: an address id, or the URL it redirects
-		// to, would merge it into the kommune's page group, which then could not fold. With no heading
-		// it takes the name the link gave it.
-		const name = pageName(p) ?? linkName.get(p)
+		// service: no unit id, so nothing is stored. PR 4 measures it. A link page's id comes from its
+		// URL, never its address: an address id would merge it into the kommune's page group, which
+		// then could not fold. A link page that lost every unit always stands alone; with no heading it
+		// takes its host as its name, as a unit's name could make it look like a Nav office.
+		const name = pageName(p) ?? (lostAll.has(p) ? siteHost(p.finalUrl) : undefined)
 		if (name === undefined) {
 			noUnitId++
 			continue
@@ -349,8 +354,10 @@ export function matchUnits(input: MatchInput): MatchResult {
 		})
 		let id: string | undefined
 		try {
-			if (fromLink(p)) id = unitId({ pageUrl: p.url, name })
-			else if (addressId !== undefined) id = unitId({ addressId, name })
+			if (fromLink(p)) {
+				if (lostAll.has(p) || addressId !== undefined || hasOwnContact(p) || cat.known)
+					id = unitId({ pageUrl: p.finalUrl, name })
+			} else if (addressId !== undefined) id = unitId({ addressId, name })
 			else if (hasOwnContact(p) || cat.known) id = unitId({ pageUrl: p.finalUrl, name })
 		} catch {}
 		if (id === undefined) {

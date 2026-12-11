@@ -434,9 +434,10 @@ describe("matchUnits: the kommune's page about a Nav office", () => {
 		expect(linkGroup(result)?.pages.map((p) => p.url)).toEqual([LINK])
 	})
 
-	// With no heading the page has no name of its own, so it takes the name the kommune's link gave
-	// it. Dropped instead, it would reach no review at all.
-	it("keeps a link page with no heading as its own question, named by the link", () => {
+	// With no heading the page has no name of its own. It takes its host as its name: the unit's
+	// name would make verify treat a third party's page as a Nav office. Dropped instead, it would
+	// reach no review at all.
+	it("keeps a link page with no heading as its own question, named by its host", () => {
 		const noHeading = page(LINK, { candidates: [] })
 		const result = matchUnits({
 			...base,
@@ -447,33 +448,35 @@ describe("matchUnits: the kommune's page about a Nav office", () => {
 		})
 		expect(result.groups.map((g) => g.unitId)).toEqual(["org:999999993", "url:annet-navn.no/nav"])
 		expect(linkGroup(result)).toMatchObject({
-			name: "NAV EKSEMPEL",
+			name: "annet-navn.no",
+			matchName: "annet-navn.no",
 			pages: [{ url: LINK }],
 			inclusion: { status: "review", reason: "no register unit matches the page" },
 		})
 	})
 
-	// The link lands on the kommune's own page about the office. Its id comes from the link the
-	// kommune named, so it never merges into that page's group, which still folds.
-	it("never merges a link page into a group by the page it redirects to", () => {
-		const own = `${K}/nav/`
-		// No address, so the page's id comes from its URL; its own opening hours give it one.
-		const noAddress = (url: string, over: Partial<ExtractedPage> = {}) => {
-			const p = page(url, over, "Nav Eksempel")
-			const hours = "Mandag til fredag 09:00–15:00"
-			return {
-				...p,
-				candidates: [
-					...p.candidates.filter((c) => c.field !== "address"),
-					{
-						field: "openingHours" as const,
-						value: hours,
-						evidence: { kind: "quote" as const, quotes: [hours] },
-						origin: "unitContact" as const,
-					},
-				],
-			}
+	// No address, so a page's id comes from its URL; its own opening hours give it one.
+	const noAddress = (url: string, over: Partial<ExtractedPage> = {}, h1 = "Nav Eksempel") => {
+		const p = page(url, over, h1)
+		const hours = "Mandag til fredag 09:00–15:00"
+		return {
+			...p,
+			candidates: [
+				...p.candidates.filter((c) => c.field !== "address"),
+				{
+					field: "openingHours" as const,
+					value: hours,
+					evidence: { kind: "quote" as const, quotes: [hours] },
+					origin: "unitContact" as const,
+				},
+			],
 		}
+	}
+
+	// The link lands on the kommune's own page about the office: it is that page, already here, so
+	// it adds nothing. Kept, it would share the office's page and send the office's values to review.
+	it("drops a link page with no unit that lands on a page the kommune's crawl already has", () => {
+		const own = `${K}/nav/`
 		const result = matchUnits({
 			...base,
 			national,
@@ -481,9 +484,63 @@ describe("matchUnits: the kommune's page about a Nav office", () => {
 			pages: [navPage, noAddress(own), noAddress(LINK, { finalUrl: own })],
 			linked: new Map([[LINK, ["999999996"]]]),
 		})
-		expect(result.groups.map((g) => g.unitId)).toEqual(["org:999999993", "url:annet-navn.no/nav"])
+		expect(result.groups.map((g) => g.unitId)).toEqual(["org:999999993"])
 		expect(result.groups[0]?.pages.map((p) => p.url)).toEqual([NAV_PAGE, own])
-		expect(linkGroup(result)?.pages.map((p) => p.url)).toEqual([LINK])
+	})
+
+	// The link may be the only way a unit is found, so a link page that ties a unit stays, even when
+	// it lands on a page found another way.
+	it("keeps a link page that ties a unit, even when it lands on a page already here", () => {
+		const target = "https://www.annet-navn.no/hjelp/"
+		const hjelp = unit({
+			orgNumber: "999999995",
+			name: "EKSEMPEL HJELPESENTER",
+			website: undefined,
+			address: undefined,
+		})
+		const result = matchUnits({
+			...base,
+			units: [hjelp],
+			pages: [noAddress(target, {}, "Hjelp"), noAddress(LINK, { finalUrl: target }, "Hjelp")],
+			linked: new Map([[LINK, ["999999995"]]]),
+		})
+		const group = result.groups.find((g) => g.unitId === "org:999999995")
+		expect(group?.pages.map((p) => p.url)).toEqual([LINK])
+	})
+
+	// Two links that land on one page are one question, not two.
+	it("keeps two link pages that land on one page in one group", () => {
+		const target = "https://www.annet-navn.no/tilbud"
+		const a = "https://www.annet-navn.no/tilbud?ref=a"
+		const b = "https://annet-navn.no/tilbud/"
+		const result = matchUnits({
+			...base,
+			units: [],
+			pages: [
+				noAddress(a, { finalUrl: target }, "Tilbud"),
+				noAddress(b, { finalUrl: target }, "Tilbud"),
+			],
+			linked: new Map([
+				[a, ["999999996"]],
+				[b, ["999999996"]],
+			]),
+		})
+		expect(result.groups.map((g) => g.unitId)).toEqual(["url:annet-navn.no/tilbud"])
+		expect(result.groups[0]?.pages.map((p) => p.url)).toEqual([a, b])
+	})
+
+	// A link page that never had a unit passes the usual gate: an address, its own contact or a
+	// known category. A plain info page stays out, as for any other page (ruled 01.12.2026).
+	it("stores no link page that never had a unit and looks like no service", () => {
+		const info = page(LINK, {}, "Om oss")
+		const result = matchUnits({
+			...base,
+			units: [],
+			pages: [{ ...info, candidates: info.candidates.filter((c) => c.field !== "address") }],
+			linked: new Map([[LINK, ["999999996"]]]),
+		})
+		expect(result.groups).toEqual([])
+		expect(result.noUnitId).toBe(1)
 	})
 
 	// The heading names the office, but the link named another unit: the page must not stand alone,
