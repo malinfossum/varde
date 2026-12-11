@@ -58,7 +58,7 @@ Done when every disagreement has my ruling and every sampled field my check: dis
 | 3441 Gausdal | 25 | 25 | 0 | 59 | 26 | 12 |  |
 | 3442 Østre Toten | 11 | 11 | 0 | 26 | 4 | 1 |  |
 | 3443 Vestre Toten | 25 | 25 | 0 | 58 | 20 | 9 |  |
-| 3446 Gran | 80 | 79 | 0 | 245 | 25 | 66 |  |
+| 3446 Gran | 80 | 79 | 0 | 244 | 25 | 65 |  |
 | 3447 Søndre Land | 3 | 3 | 0 | 5 | 0 | 1 |  |
 | 3448 Nordre Land | 3 | 3 | 0 | 11 | 0 | 0 |  |
 | 3449 Sør-Aurdal | 13 | 13 | 0 | 19 | 12 | 9 |  |

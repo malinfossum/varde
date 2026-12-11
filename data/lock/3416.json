@@ -6,7 +6,7 @@
 		"national": "sha256:2c385dff0ec7b633a034801ed9bb00ddbba916c4059673936380cf27311ca663",
 		"curated": "sha256:1b851018842ee56e90a07b9acc9ade471d29b1dea294a371bb7feb039b439393",
 		"nklm": "2026-01-01",
-		"rules": 38
+		"rules": 39
 	},
 	"units": [
 		{
@@ -26,7 +26,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://lookeast.no/",
 					"fetchedAt": "2026-11-18T13:32:38Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -66,7 +66,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:32:38Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -125,7 +125,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:32:36Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -162,7 +162,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:32:36Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -203,7 +203,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:32:36Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -262,7 +262,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:32:45Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -302,7 +302,7 @@
 						"recordId": "917793182"
 					},
 					"fetchedAt": "2026-11-18T13:32:45Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -333,7 +333,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.milvetmcn.no/",
 					"fetchedAt": "2026-11-18T13:32:45Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -373,7 +373,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:32:45Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -432,7 +432,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:32:37Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -490,7 +490,7 @@
 						"recordId": "988025984"
 					},
 					"fetchedAt": "2026-11-18T13:20:14Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -524,7 +524,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.njff.no/akershus",
 					"fetchedAt": "2026-11-18T13:20:14Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -565,7 +565,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:20:14Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -627,7 +627,7 @@
 						"recordId": "989783645"
 					},
 					"fetchedAt": "2026-11-18T13:30:01Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -669,7 +669,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:30:01Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -709,7 +709,7 @@
 						]
 					},
 					"fetchedAt": "2026-12-04T14:18:37Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -774,7 +774,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:21:34Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -812,7 +812,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:21:34Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -849,7 +849,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:21:34Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -886,7 +886,7 @@
 						"recordId": "0420"
 					},
 					"fetchedAt": "2026-11-18T13:21:34Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -925,7 +925,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:21:34Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -962,7 +962,7 @@
 						"recordId": "0420"
 					},
 					"fetchedAt": "2026-11-18T13:21:34Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1001,7 +1001,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:21:34Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1060,7 +1060,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:32:49Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1098,7 +1098,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:32:49Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1153,7 +1153,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:33:31Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1190,7 +1190,7 @@
 						"recordId": "964948054"
 					},
 					"fetchedAt": "2026-11-18T13:33:31Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1229,7 +1229,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:33:31Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1286,7 +1286,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:35:07Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1323,7 +1323,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:35:07Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1360,7 +1360,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:35:07Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",

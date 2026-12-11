@@ -6,7 +6,7 @@
 		"national": "sha256:2c385dff0ec7b633a034801ed9bb00ddbba916c4059673936380cf27311ca663",
 		"curated": "sha256:86e9c98015b9fe7161f984e3089533a900d2e17cf8daeabcf9f009fa5cc58021",
 		"nklm": "2026-01-01",
-		"rules": 38
+		"rules": 39
 	},
 	"units": [
 		{
@@ -34,7 +34,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:06:36Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -93,7 +93,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:16:24Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -130,7 +130,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:16:24Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -168,7 +168,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:16:24Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -231,7 +231,7 @@
 						]
 					},
 					"fetchedAt": "2026-12-04T14:22:50Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -290,7 +290,7 @@
 						"recordId": "966604433"
 					},
 					"fetchedAt": "2026-11-18T13:33:53Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -329,7 +329,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:33:53Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -392,7 +392,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:36:17Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -430,7 +430,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:36:17Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -467,7 +467,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:36:17Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -504,7 +504,7 @@
 						"recordId": "0425"
 					},
 					"fetchedAt": "2026-11-18T13:36:17Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -545,7 +545,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:36:17Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -582,7 +582,7 @@
 						"recordId": "0425"
 					},
 					"fetchedAt": "2026-11-18T13:36:17Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -621,7 +621,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:36:17Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -680,7 +680,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:30:01Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -739,7 +739,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:33:43Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -776,7 +776,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:33:43Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -814,7 +814,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:33:43Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -873,7 +873,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:33:28Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -911,7 +911,7 @@
 						"recordId": "964948232"
 					},
 					"fetchedAt": "2026-11-18T13:33:28Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -950,7 +950,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:33:28Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -988,7 +988,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:33:28Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1045,7 +1045,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:36:15Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1082,7 +1082,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:36:15Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1111,7 +1111,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.asnes.kommune.no/tjenester/helse-omsorg-og-velferd/helsestasjon/pip-klubben/",
 					"fetchedAt": "2026-11-18T13:36:15Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1152,7 +1152,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:36:15Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1190,7 +1190,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:36:15Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1247,7 +1247,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:37:20Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1284,7 +1284,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:37:20Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1326,7 +1326,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:37:20Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1367,7 +1367,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:37:20Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1404,7 +1404,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:37:20Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1444,7 +1444,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:37:20Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1504,7 +1504,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:38:03Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1541,7 +1541,7 @@
 						"recordId": "964948232"
 					},
 					"fetchedAt": "2026-11-18T13:38:03Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1580,7 +1580,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:38:03Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1621,7 +1621,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:38:03Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1680,7 +1680,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:38:20Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1717,7 +1717,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:38:20Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1747,7 +1747,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.asnes.kommune.no/tjenester/helse-omsorg-og-velferd/nav/nav-solor/",
 					"fetchedAt": "2026-11-18T13:38:20Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1788,7 +1788,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:38:20Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",

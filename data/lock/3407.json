@@ -6,7 +6,7 @@
 		"national": "sha256:2c385dff0ec7b633a034801ed9bb00ddbba916c4059673936380cf27311ca663",
 		"curated": "sha256:b41a2e7daa943d788b70e6d1e5dbfeddc3863666d96ce723045cdaf8b776155a",
 		"nklm": "2026-01-01",
-		"rules": 38
+		"rules": 39
 	},
 	"units": [
 		{
@@ -30,7 +30,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:32:40Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -67,7 +67,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:32:40Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -107,7 +107,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:32:40Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -136,7 +136,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.gjovik.kommune.no/tjenester/barn-ungdom-og-familie/helsestasjonen/helsestasjon-for-ungdom/",
 					"fetchedAt": "2026-11-18T13:32:40Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -176,7 +176,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:32:40Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -215,7 +215,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:32:40Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -274,7 +274,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:30:52Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -311,7 +311,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:30:52Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -349,7 +349,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:30:52Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -378,7 +378,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.gjovik.kommune.no/tjenester/barn-ungdom-og-familie/barn-og-unge-med-ekstra-behov/logopedtjenesten/",
 					"fetchedAt": "2026-11-18T13:30:52Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -418,7 +418,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:30:52Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -458,7 +458,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:30:52Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -513,7 +513,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:31:08Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -550,7 +550,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:31:08Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -588,7 +588,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:31:08Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -617,7 +617,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.gjovik.kommune.no/tjenester/barn-ungdom-og-familie/barn-og-unge-med-ekstra-behov/spesialundervisning-og-ppt/",
 					"fetchedAt": "2026-11-18T13:31:08Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -657,7 +657,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:31:08Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -696,7 +696,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:31:08Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -754,7 +754,7 @@
 						"recordId": "811940372"
 					},
 					"fetchedAt": "2026-11-18T13:30:08Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -796,7 +796,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:30:08Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -855,7 +855,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:08:24Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -892,7 +892,7 @@
 						"recordId": "825736662"
 					},
 					"fetchedAt": "2026-11-18T13:08:24Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -923,7 +923,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://parkinson.no/fylkes-og-lokalforeninger/innlandet-parkinsonforening/",
 					"fetchedAt": "2026-11-18T13:08:24Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -963,7 +963,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:08:24Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1022,7 +1022,7 @@
 						"recordId": "899219872"
 					},
 					"fetchedAt": "2026-11-18T13:30:39Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1061,7 +1061,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:30:39Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1119,7 +1119,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:30:19Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1161,7 +1161,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:30:19Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1193,7 +1193,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.revmatiker.no/barn-og-unge",
 					"fetchedAt": "2026-11-18T13:30:19Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1233,7 +1233,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:30:19Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1292,7 +1292,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:27:32Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1330,7 +1330,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:27:32Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1391,7 +1391,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:23:44Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1430,7 +1430,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:23:44Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1491,7 +1491,7 @@
 						"recordId": "924470283"
 					},
 					"fetchedAt": "2026-11-18T13:23:02Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1530,7 +1530,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:23:02Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1593,7 +1593,7 @@
 						]
 					},
 					"fetchedAt": "2026-12-04T14:20:11Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1634,7 +1634,7 @@
 						]
 					},
 					"fetchedAt": "2026-12-04T14:20:11Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1675,7 +1675,7 @@
 						]
 					},
 					"fetchedAt": "2026-12-04T14:20:11Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1714,7 +1714,7 @@
 						]
 					},
 					"fetchedAt": "2026-12-04T14:19:25Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1776,7 +1776,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:05:31Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1805,7 +1805,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://hodepinenorge.no/lokallag-og-nettverk/lokallag/innlandet/",
 					"fetchedAt": "2026-11-18T13:05:31Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1845,7 +1845,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:05:31Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1904,7 +1904,7 @@
 						"recordId": "936120911"
 					},
 					"fetchedAt": "2026-11-18T13:30:19Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1943,7 +1943,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:30:19Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2002,7 +2002,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:04:58Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2040,7 +2040,7 @@
 						"recordId": "971299762"
 					},
 					"fetchedAt": "2026-11-18T13:04:58Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2079,7 +2079,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:04:58Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2138,7 +2138,7 @@
 						"recordId": "983393829"
 					},
 					"fetchedAt": "2026-11-18T13:30:21Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2177,7 +2177,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:30:21Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2236,7 +2236,7 @@
 						"recordId": "986888888"
 					},
 					"fetchedAt": "2026-11-18T13:19:28Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2267,7 +2267,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://nhf.no/nhf-der-du-bor/nhf-innlandet",
 					"fetchedAt": "2026-11-18T13:19:28Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2307,7 +2307,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:19:28Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2345,7 +2345,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:19:28Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2403,7 +2403,7 @@
 						"recordId": "991659382"
 					},
 					"fetchedAt": "2026-11-18T13:30:32Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2445,7 +2445,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:30:32Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2503,7 +2503,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:04:58Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2541,7 +2541,7 @@
 						"recordId": "991934197"
 					},
 					"fetchedAt": "2026-11-18T13:04:58Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2580,7 +2580,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:04:58Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2631,7 +2631,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/underenheter/992348380",
 					"fetchedAt": "2026-11-18T13:30:09Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2673,7 +2673,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:30:09Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2703,7 +2703,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://noknorge.no/gjovik",
 					"fetchedAt": "2026-11-18T13:30:09Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2763,7 +2763,7 @@
 						"recordId": "992577398"
 					},
 					"fetchedAt": "2026-11-18T13:26:19Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2805,7 +2805,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:26:19Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2864,7 +2864,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:06:25Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2901,7 +2901,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:06:25Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2939,7 +2939,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:06:25Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2998,7 +2998,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:24:08Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3027,7 +3027,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.seniornett.no/lokalforening/gjovik/",
 					"fetchedAt": "2026-11-18T13:24:08Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3067,7 +3067,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:24:08Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3126,7 +3126,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:30:28Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3185,7 +3185,7 @@
 						"recordId": "994918125"
 					},
 					"fetchedAt": "2026-11-18T13:30:16Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3224,7 +3224,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:30:16Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3283,7 +3283,7 @@
 						"recordId": "995663805"
 					},
 					"fetchedAt": "2026-11-18T13:30:37Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3314,7 +3314,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.skybergstua.info/",
 					"fetchedAt": "2026-11-18T13:30:37Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3355,7 +3355,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:30:37Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3414,7 +3414,7 @@
 						"recordId": "995684209"
 					},
 					"fetchedAt": "2026-11-18T13:23:30Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3453,7 +3453,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:23:30Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3512,7 +3512,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:06:36Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3571,7 +3571,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:30:29Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3608,7 +3608,7 @@
 						"recordId": "998171989"
 					},
 					"fetchedAt": "2026-11-18T13:30:29Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3647,7 +3647,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:30:29Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3706,7 +3706,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:30:31Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3765,7 +3765,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:30:22Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3824,7 +3824,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:29:56Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3861,7 +3861,7 @@
 						"recordId": "999429343"
 					},
 					"fetchedAt": "2026-11-18T13:29:56Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3900,7 +3900,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:29:56Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3958,7 +3958,7 @@
 						"recordId": "999521886"
 					},
 					"fetchedAt": "2026-11-18T13:30:42Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4000,7 +4000,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:30:42Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4055,7 +4055,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:30:42Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4092,7 +4092,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:30:42Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4124,7 +4124,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.gjovik.kommune.no/tjenester/barn-ungdom-og-familie/barn-og-unge-med-ekstra-behov/enslige-mindrearige-flyktninger/",
 					"fetchedAt": "2026-11-18T13:30:42Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4164,7 +4164,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:30:42Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4219,7 +4219,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:31:03Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4256,7 +4256,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:31:03Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4288,7 +4288,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.gjovik.kommune.no/tjenester/barn-ungdom-og-familie/barn-og-unge-med-ekstra-behov/spesialpedagogisk-hjelp-0-6-ar/",
 					"fetchedAt": "2026-11-18T13:31:03Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4328,7 +4328,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:31:03Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4367,7 +4367,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:31:03Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4422,7 +4422,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:31:28Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4459,7 +4459,7 @@
 						"recordId": "940155223"
 					},
 					"fetchedAt": "2026-11-18T13:31:28Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4498,7 +4498,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:31:28Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4555,7 +4555,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:31:33Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4592,7 +4592,7 @@
 						"recordId": "940155223"
 					},
 					"fetchedAt": "2026-11-18T13:31:33Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4631,7 +4631,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:31:33Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4669,7 +4669,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:31:33Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4728,7 +4728,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:31:44Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4765,7 +4765,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:31:44Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4803,7 +4803,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:31:44Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4840,7 +4840,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:31:44Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4897,7 +4897,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:32:15Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4936,7 +4936,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:32:15Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4966,7 +4966,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.gjovik.kommune.no/tjenester/barn-ungdom-og-familie/familieteam/",
 					"fetchedAt": "2026-11-18T13:32:15Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5007,7 +5007,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:32:15Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5046,7 +5046,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:32:15Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5103,7 +5103,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:33:01Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5140,7 +5140,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:33:01Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5178,7 +5178,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:33:01Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5216,7 +5216,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:33:01Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5281,7 +5281,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:33:22Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5319,7 +5319,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:33:22Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5351,7 +5351,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.gjovik.kommune.no/tjenester/barn-ungdom-og-familie/team-ung/",
 					"fetchedAt": "2026-11-18T13:33:22Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5391,7 +5391,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:33:22Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5431,7 +5431,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:33:22Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5488,7 +5488,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:33:27Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5525,7 +5525,7 @@
 						"recordId": "940155223"
 					},
 					"fetchedAt": "2026-11-18T13:33:27Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5556,7 +5556,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.gjovik.kommune.no/tjenester/barn-ungdom-og-familie/ung-i-gjovik/",
 					"fetchedAt": "2026-11-18T13:33:27Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5597,7 +5597,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:33:27Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5627,7 +5627,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.gjovik.kommune.no/tjenester/barn-ungdom-og-familie/ung-i-gjovik/",
 					"fetchedAt": "2026-11-18T13:33:27Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5684,7 +5684,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:33:43Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5721,7 +5721,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:33:43Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5758,7 +5758,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:33:43Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5795,7 +5795,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:33:43Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5834,7 +5834,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:33:43Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5889,7 +5889,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:35:00Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5926,7 +5926,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:35:00Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5959,7 +5959,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.gjovik.kommune.no/tjenester/helse-og-omsorg/tjenester-i-helse-og-omsorg/helsetjenester/fysio-og-ergoterapi/tilpasning-av-egen-bolig/",
 					"fetchedAt": "2026-11-18T13:35:00Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -6000,7 +6000,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:35:00Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -6040,7 +6040,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:35:00Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -6095,7 +6095,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:35:05Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -6132,7 +6132,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:35:05Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -6162,7 +6162,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.gjovik.kommune.no/tjenester/helse-og-omsorg/tjenester-i-helse-og-omsorg/helsetjenester/legevakt/",
 					"fetchedAt": "2026-11-18T13:35:05Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -6221,7 +6221,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:36:23Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -6258,7 +6258,7 @@
 						"recordId": "940155223"
 					},
 					"fetchedAt": "2026-11-18T13:36:23Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -6297,7 +6297,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:36:23Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -6327,7 +6327,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.gjovik.kommune.no/tjenester/helse-og-omsorg/tjenester-i-helse-og-omsorg/psykisk-helse-og-rus/rusomsorg/",
 					"fetchedAt": "2026-11-18T13:36:23Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -6366,7 +6366,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:36:23Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -6421,7 +6421,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:36:44Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -6458,7 +6458,7 @@
 						"recordId": "940155223"
 					},
 					"fetchedAt": "2026-11-18T13:36:44Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -6497,7 +6497,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:36:44Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -6527,7 +6527,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.gjovik.kommune.no/tjenester/kultur-idrett-og-fritid/fritidstilbud-for-barn-og-unge/moteplassen-pa-cc/",
 					"fetchedAt": "2026-11-18T13:36:44Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -6582,7 +6582,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:37:32Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -6619,7 +6619,7 @@
 						"recordId": "940155223"
 					},
 					"fetchedAt": "2026-11-18T13:37:32Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -6658,7 +6658,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:37:32Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -6688,7 +6688,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.gjovik.kommune.no/ungigjovik/var-meny/moteplasser/",
 					"fetchedAt": "2026-11-18T13:37:32Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -6726,7 +6726,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:37:32Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",

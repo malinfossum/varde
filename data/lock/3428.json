@@ -6,7 +6,7 @@
 		"national": "sha256:2c385dff0ec7b633a034801ed9bb00ddbba916c4059673936380cf27311ca663",
 		"curated": "sha256:f041d839f9ee26a64437a7bfe8706b603ad20d3203e4897938abd65c79c30dc4",
 		"nklm": "2026-01-01",
-		"rules": 38
+		"rules": 39
 	},
 	"units": [
 		{
@@ -34,7 +34,7 @@
 						"recordId": "914550610"
 					},
 					"fetchedAt": "2026-11-18T13:40:36Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -73,7 +73,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:40:36Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -128,7 +128,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:40:46Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -165,7 +165,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:40:46Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -206,7 +206,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:40:46Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -265,7 +265,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:41:14Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -302,7 +302,7 @@
 						"recordId": "939984194"
 					},
 					"fetchedAt": "2026-11-18T13:41:14Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -341,7 +341,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:41:14Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -398,7 +398,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:41:19Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -435,7 +435,7 @@
 						"recordId": "939984194"
 					},
 					"fetchedAt": "2026-11-18T13:41:19Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -474,7 +474,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:41:19Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -531,7 +531,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:41:30Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -568,7 +568,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:41:30Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -605,7 +605,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:41:30Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -645,7 +645,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:41:30Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -709,7 +709,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:41:46Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -747,7 +747,7 @@
 						"recordId": "939984194"
 					},
 					"fetchedAt": "2026-11-18T13:41:46Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -786,7 +786,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:41:46Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
