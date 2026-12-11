@@ -10,7 +10,7 @@ import { isNotOwnSite } from "../sources/hosts.ts"
 import { httpsHost, siteHost } from "../text/normalise.ts"
 import { DiscoverError } from "./discover.ts"
 import { readDiscovery } from "./files.ts"
-import { type CachedPage, findLinkPages, mergeLinkPages } from "./links.ts"
+import { bare, type CachedPage, findLinkPages, mergeLinkPages } from "./links.ts"
 import type { KommuneDiscovery } from "./types.ts"
 
 // The hosts only a link's text kept, for my one read before fetch runs again (ruling 8). Local:
@@ -32,8 +32,6 @@ export type LinksRun = {
 	newHosts: number
 	anchorOnlyHosts: number
 }
-
-const bare = (host: string) => host.replace(/^www\./, "")
 
 // Recall Fix 2's links step. It holds the page cache lock, so no fetch or discover runs alongside
 // it, reads every kommune's own pages the current fetch run keeps (stored by this run, or a copy
@@ -72,16 +70,12 @@ export function runLinks(o: {
 		if (runId === undefined) throw new DiscoverError("pages/run.json is missing: run fetch first")
 		const cache = new PageCache(pagesDir, { dryRun: true })
 		// Every host discover itself wrote, with or without www.: a link host outside it is new.
-		const hostOf = (url: string) => {
-			const h = siteHost(url)
-			return h === undefined ? [] : [h]
-		}
 		const discovered = new Set([
 			...found.kommuner.flatMap((k) => [
-				...k.pages.filter((p) => p.from !== "link").flatMap((p) => hostOf(p.url)),
-				...k.units.flatMap((u) => (u.website === undefined ? [] : hostOf(u.website))),
+				...k.pages.filter((p) => p.from !== "link").flatMap((p) => siteHost(p.url) ?? []),
+				...k.units.flatMap((u) => (u.website === undefined ? [] : (siteHost(u.website) ?? []))),
 			]),
-			...found.national.pages.flatMap((p) => hostOf(p.url)),
+			...found.national.pages.flatMap((p) => siteHost(p.url) ?? []),
 		])
 		// A struck host leaves the allow list only when links put it there. A provider host
 		// discover wrote (a unit's Brreg website) stays until discover itself drops it, since
@@ -101,23 +95,7 @@ export function runLinks(o: {
 		const updated: KommuneDiscovery[] = []
 		let uncached = 0
 		for (const k of selected) {
-			const own = k.site === undefined ? undefined : siteHost(`https://${k.site.host}/`)
-			const cached: CachedPage[] = []
-			let unreadable = 0
-			for (const p of k.pages) {
-				if (p.from === "link" || own === undefined) continue
-				const entry = cache.get(p.url)
-				if (
-					entry === undefined ||
-					!keptByResume(entry, runId, now) ||
-					siteHost(entry.finalUrl) !== own
-				) {
-					continue
-				}
-				const html = cache.read(entry)
-				if (html === undefined) unreadable++
-				else cached.push({ url: entry.url, finalUrl: entry.finalUrl, html })
-			}
+			const { cached, unreadable } = readOwnPages(k, cache, runId, now)
 			const result = findLinkPages(k, cached, notOwnSite)
 			// A host whose pages were all discovered already gives fetch nothing new to reach, so
 			// only the hosts of this run's link pages join the allow list.
@@ -168,6 +146,35 @@ export function runLinks(o: {
 	} finally {
 		held.release()
 	}
+}
+
+// The kommune's own pages the current fetch run keeps, as links reads them. A page whose file no
+// longer matches its entry is unreadable.
+function readOwnPages(
+	k: KommuneDiscovery,
+	cache: PageCache,
+	runId: string,
+	now: number
+): { cached: CachedPage[]; unreadable: number } {
+	const own = k.site === undefined ? undefined : siteHost(`https://${k.site.host}/`)
+	const cached: CachedPage[] = []
+	let unreadable = 0
+	if (own === undefined) return { cached, unreadable }
+	for (const p of k.pages) {
+		if (p.from === "link") continue
+		const entry = cache.get(p.url)
+		if (
+			entry === undefined ||
+			!keptByResume(entry, runId, now) ||
+			siteHost(entry.finalUrl) !== own
+		) {
+			continue
+		}
+		const html = cache.read(entry)
+		if (html === undefined) unreadable++
+		else cached.push({ url: entry.url, finalUrl: entry.finalUrl, html })
+	}
+	return { cached, unreadable }
 }
 
 const readLines = (path: string) =>
