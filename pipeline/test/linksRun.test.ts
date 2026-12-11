@@ -10,7 +10,6 @@ import { markRunFinished, PageCache, writeRunId } from "../src/io/pageCache.ts"
 import { CacheBusyError, holdCache } from "../src/io/runLock.ts"
 import { AllowList } from "../src/net/allowList.ts"
 import type { HostEntry } from "../src/sources/hosts.ts"
-import { fetched as fetchedPage } from "./verifyHelpers.ts"
 
 const RUN = "run-0000-links"
 const T = "2026-12-04T09:00:00Z"
@@ -40,8 +39,16 @@ const kommune = (): KommuneDiscovery => ({
 	pages: [{ url: PAGE, from: "sitemap" }],
 })
 
-// verifyHelpers' page, fetched at T unless a test says otherwise.
-const fetched = (url: string, body: string, fetchedAt = T) => fetchedPage(url, body, fetchedAt)
+const fetched = (url: string, body: string, fetchedAt = T) => ({
+	ok: true as const,
+	url,
+	finalUrl: url,
+	status: 200,
+	contentType: "text/html",
+	headers: {},
+	body,
+	fetchedAt,
+})
 
 // A cache as discover and one finished fetch leave it.
 function cacheDir(

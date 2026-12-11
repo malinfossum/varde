@@ -48,13 +48,6 @@ function dropped(
 	)
 }
 
-// The units a link names: its text namesMatch-es the unit's name (3 characters or more), unless
-// the text or the name is only the kommune's place words ("BUP Kongsvinger" never names
-// "KONGSVINGER SV"), or its host label (the registrable domain without its suffix, folded, 5 characters or more) sits in
-// the folded name, or the name (5 or more) sits in the label. A label that is only the kommune's
-// place ("lillehammer.com", "nordfron.com") ties nothing: it sits in every unit named after the
-// town. The hostname comes as punycode, so
-// the label goes back to Unicode first: "xn--hjelp-p-nett-zcb" never holds the å a name has.
 // A kommune's units, with the folding namedUnits needs worked out once per kommune, not per link.
 type NamedUnit = { orgNumber: string; name: string; squashed: string; placeOnly: boolean }
 type Kommune = { place: string; squashedPlace: string; units: readonly NamedUnit[] }
@@ -72,6 +65,13 @@ function kommuneNames(discovery: KommuneDiscovery): Kommune {
 	}
 }
 
+// The units a link names: its text namesMatch-es the unit's name (3 characters or more), unless
+// the text or the name is only the kommune's place words ("BUP Kongsvinger" never names
+// "KONGSVINGER SV"), or its host label (the registrable domain without its suffix, folded, 5 characters or more) sits in
+// the folded name, or the name (5 or more) sits in the label. A label that is only the kommune's
+// place ("lillehammer.com", "nordfron.com") ties nothing: it sits in every unit named after the
+// town. The hostname comes as punycode, so
+// the label goes back to Unicode first: "xn--hjelp-p-nett-zcb" never holds the å a name has.
 function namedUnits(text: string, host: string, k: Kommune) {
 	const textTies = text.length >= 3 && !onlyPlaceWords(text, k.place)
 	const label = squash(domainToUnicode(getDomainWithoutSuffix(host) ?? ""))
