@@ -6,7 +6,7 @@
 		"national": "sha256:2c385dff0ec7b633a034801ed9bb00ddbba916c4059673936380cf27311ca663",
 		"curated": "sha256:d2c5f998dbe15d2741812bf324dc5d860b73e426a36c1f86fd4120f423dcff88",
 		"nklm": "2026-01-01",
-		"rules": 38
+		"rules": 39
 	},
 	"units": [
 		{
@@ -34,7 +34,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:18:56Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -93,7 +93,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:47:45Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -152,7 +152,7 @@
 						"recordId": "825225692"
 					},
 					"fetchedAt": "2026-12-04T14:23:46Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -183,7 +183,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.hadeland.vgs.no/hovedmeny/for-elever/elevtjenesten-og-ppt/skolehelsetjenesten/",
 					"fetchedAt": "2026-12-04T14:23:46Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -223,7 +223,7 @@
 						]
 					},
 					"fetchedAt": "2026-12-04T14:23:46Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -261,7 +261,7 @@
 						]
 					},
 					"fetchedAt": "2026-12-04T14:23:46Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -298,7 +298,7 @@
 						]
 					},
 					"fetchedAt": "2026-12-04T14:23:46Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -356,7 +356,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.hadeland.vgs.no/hovedmeny/for-elever/elevtjenesten-og-ppt/skolehelsetjenesten/",
 					"fetchedAt": "2026-12-04T14:23:46Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -396,7 +396,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:47:09Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -436,7 +436,7 @@
 						]
 					},
 					"fetchedAt": "2026-12-04T14:23:46Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -474,7 +474,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:47:09Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -533,7 +533,7 @@
 						"recordId": "837234662"
 					},
 					"fetchedAt": "2026-12-04T14:23:46Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -564,7 +564,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.hadeland.vgs.no/hovedmeny/for-elever/elevtjenesten-og-ppt/skolehelsetjenesten/",
 					"fetchedAt": "2026-12-04T14:23:46Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -604,7 +604,7 @@
 						]
 					},
 					"fetchedAt": "2026-12-04T14:23:46Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -642,7 +642,7 @@
 						]
 					},
 					"fetchedAt": "2026-12-04T14:23:46Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -679,7 +679,7 @@
 						]
 					},
 					"fetchedAt": "2026-12-04T14:23:46Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -738,7 +738,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:47:18Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -797,7 +797,7 @@
 						"recordId": "911630060"
 					},
 					"fetchedAt": "2026-11-18T13:47:47Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -828,7 +828,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.landsbyenbrandbu.no/",
 					"fetchedAt": "2026-11-18T13:47:47Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -868,7 +868,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:47:47Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -927,7 +927,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:55:13Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -956,7 +956,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.gran.kommune.no/tjenester/helse-og-omsorg/legehjelp-og-vaksinering/legevakt",
 					"fetchedAt": "2026-11-18T13:55:13Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -996,7 +996,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:55:13Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1033,7 +1033,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:55:13Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1063,7 +1063,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.gran.kommune.no/tjenester/helse-og-omsorg/legehjelp-og-vaksinering/legevakt",
 					"fetchedAt": "2026-11-18T13:55:13Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1126,7 +1126,7 @@
 						"recordId": "912214540"
 					},
 					"fetchedAt": "2026-12-04T14:23:46Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1157,7 +1157,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.hadeland.vgs.no/hovedmeny/for-elever/elevtjenesten-og-ppt/skolehelsetjenesten/",
 					"fetchedAt": "2026-12-04T14:23:46Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1197,7 +1197,7 @@
 						]
 					},
 					"fetchedAt": "2026-12-04T14:23:46Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1235,7 +1235,7 @@
 						]
 					},
 					"fetchedAt": "2026-12-04T14:23:46Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1272,7 +1272,7 @@
 						]
 					},
 					"fetchedAt": "2026-12-04T14:23:46Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1330,7 +1330,7 @@
 						"recordId": "913002792"
 					},
 					"fetchedAt": "2026-12-04T14:23:46Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1364,7 +1364,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.hadeland.vgs.no/hovedmeny/for-elever/elevtjenesten-og-ppt/skolehelsetjenesten/",
 					"fetchedAt": "2026-12-04T14:23:46Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1404,7 +1404,7 @@
 						]
 					},
 					"fetchedAt": "2026-12-04T14:23:46Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1442,7 +1442,7 @@
 						]
 					},
 					"fetchedAt": "2026-12-04T14:23:46Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1479,7 +1479,7 @@
 						]
 					},
 					"fetchedAt": "2026-12-04T14:23:46Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1538,7 +1538,7 @@
 						"recordId": "915746381"
 					},
 					"fetchedAt": "2026-12-04T14:23:46Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1569,7 +1569,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.hadeland.vgs.no/hovedmeny/for-elever/elevtjenesten-og-ppt/skolehelsetjenesten/",
 					"fetchedAt": "2026-12-04T14:23:46Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1609,7 +1609,7 @@
 						]
 					},
 					"fetchedAt": "2026-12-04T14:23:46Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1647,7 +1647,7 @@
 						]
 					},
 					"fetchedAt": "2026-12-04T14:23:46Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1684,7 +1684,7 @@
 						]
 					},
 					"fetchedAt": "2026-12-04T14:23:46Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1735,7 +1735,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.hadeland.vgs.no/hovedmeny/for-elever/elevtjenesten-og-ppt/skolehelsetjenesten/",
 					"fetchedAt": "2026-12-04T14:23:46Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1775,7 +1775,7 @@
 						]
 					},
 					"fetchedAt": "2026-12-04T14:23:46Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1813,7 +1813,7 @@
 						]
 					},
 					"fetchedAt": "2026-12-04T14:23:46Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1850,7 +1850,7 @@
 						]
 					},
 					"fetchedAt": "2026-12-04T14:23:46Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1909,7 +1909,7 @@
 						"recordId": "917749957"
 					},
 					"fetchedAt": "2026-12-04T14:23:46Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1940,7 +1940,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.hadeland.vgs.no/hovedmeny/for-elever/elevtjenesten-og-ppt/skolehelsetjenesten/",
 					"fetchedAt": "2026-12-04T14:23:46Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1980,7 +1980,7 @@
 						]
 					},
 					"fetchedAt": "2026-12-04T14:23:46Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2018,7 +2018,7 @@
 						]
 					},
 					"fetchedAt": "2026-12-04T14:23:46Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2055,7 +2055,7 @@
 						]
 					},
 					"fetchedAt": "2026-12-04T14:23:46Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2106,7 +2106,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.hadeland.vgs.no/hovedmeny/for-elever/elevtjenesten-og-ppt/skolehelsetjenesten/",
 					"fetchedAt": "2026-12-04T14:23:46Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2146,7 +2146,7 @@
 						]
 					},
 					"fetchedAt": "2026-12-04T14:23:46Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2184,7 +2184,7 @@
 						]
 					},
 					"fetchedAt": "2026-12-04T14:23:46Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2221,7 +2221,7 @@
 						]
 					},
 					"fetchedAt": "2026-12-04T14:23:46Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2280,7 +2280,7 @@
 						"recordId": "922898545"
 					},
 					"fetchedAt": "2026-12-04T14:23:46Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2311,7 +2311,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.hadeland.vgs.no/hovedmeny/for-elever/elevtjenesten-og-ppt/skolehelsetjenesten/",
 					"fetchedAt": "2026-12-04T14:23:46Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2351,7 +2351,7 @@
 						]
 					},
 					"fetchedAt": "2026-12-04T14:23:46Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2389,7 +2389,7 @@
 						]
 					},
 					"fetchedAt": "2026-12-04T14:23:46Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2426,7 +2426,7 @@
 						]
 					},
 					"fetchedAt": "2026-12-04T14:23:46Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2485,7 +2485,7 @@
 						"recordId": "923677933"
 					},
 					"fetchedAt": "2026-12-04T14:23:46Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2516,7 +2516,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.hadeland.vgs.no/hovedmeny/for-elever/elevtjenesten-og-ppt/skolehelsetjenesten/",
 					"fetchedAt": "2026-12-04T14:23:46Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2556,7 +2556,7 @@
 						]
 					},
 					"fetchedAt": "2026-12-04T14:23:46Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2594,7 +2594,7 @@
 						]
 					},
 					"fetchedAt": "2026-12-04T14:23:46Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2631,7 +2631,7 @@
 						]
 					},
 					"fetchedAt": "2026-12-04T14:23:46Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2682,7 +2682,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.hadeland.vgs.no/hovedmeny/for-elever/elevtjenesten-og-ppt/skolehelsetjenesten/",
 					"fetchedAt": "2026-12-04T14:23:46Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2722,7 +2722,7 @@
 						]
 					},
 					"fetchedAt": "2026-12-04T14:23:46Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2760,7 +2760,7 @@
 						]
 					},
 					"fetchedAt": "2026-12-04T14:23:46Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2797,7 +2797,7 @@
 						]
 					},
 					"fetchedAt": "2026-12-04T14:23:46Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2856,7 +2856,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:48:02Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2907,7 +2907,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.hadeland.vgs.no/hovedmeny/for-elever/elevtjenesten-og-ppt/skolehelsetjenesten/",
 					"fetchedAt": "2026-12-04T14:23:46Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2947,7 +2947,7 @@
 						]
 					},
 					"fetchedAt": "2026-12-04T14:23:46Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -2985,7 +2985,7 @@
 						]
 					},
 					"fetchedAt": "2026-12-04T14:23:46Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3022,7 +3022,7 @@
 						]
 					},
 					"fetchedAt": "2026-12-04T14:23:46Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3073,7 +3073,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.hadeland.vgs.no/hovedmeny/for-elever/elevtjenesten-og-ppt/skolehelsetjenesten/",
 					"fetchedAt": "2026-12-04T14:23:46Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3113,7 +3113,7 @@
 						]
 					},
 					"fetchedAt": "2026-12-04T14:23:46Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3151,7 +3151,7 @@
 						]
 					},
 					"fetchedAt": "2026-12-04T14:23:46Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3188,7 +3188,7 @@
 						]
 					},
 					"fetchedAt": "2026-12-04T14:23:46Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3239,7 +3239,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.hadeland.vgs.no/hovedmeny/for-elever/elevtjenesten-og-ppt/skolehelsetjenesten/",
 					"fetchedAt": "2026-12-04T14:23:46Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3279,7 +3279,7 @@
 						]
 					},
 					"fetchedAt": "2026-12-04T14:23:46Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3317,7 +3317,7 @@
 						]
 					},
 					"fetchedAt": "2026-12-04T14:23:46Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3354,7 +3354,7 @@
 						]
 					},
 					"fetchedAt": "2026-12-04T14:23:46Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3409,7 +3409,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.hadeland.vgs.no/hovedmeny/for-elever/elevtjenesten-og-ppt/skolehelsetjenesten/",
 					"fetchedAt": "2026-12-04T14:23:46Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3449,7 +3449,7 @@
 						]
 					},
 					"fetchedAt": "2026-12-04T14:23:46Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3489,7 +3489,7 @@
 						]
 					},
 					"fetchedAt": "2026-12-04T14:23:46Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3526,7 +3526,7 @@
 						]
 					},
 					"fetchedAt": "2026-12-04T14:23:46Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3585,7 +3585,7 @@
 						"recordId": "931598473"
 					},
 					"fetchedAt": "2026-12-04T14:23:46Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3616,7 +3616,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.hadeland.vgs.no/hovedmeny/for-elever/elevtjenesten-og-ppt/skolehelsetjenesten/",
 					"fetchedAt": "2026-12-04T14:23:46Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3656,7 +3656,7 @@
 						]
 					},
 					"fetchedAt": "2026-12-04T14:23:46Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3694,7 +3694,7 @@
 						]
 					},
 					"fetchedAt": "2026-12-04T14:23:46Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3731,7 +3731,7 @@
 						]
 					},
 					"fetchedAt": "2026-12-04T14:23:46Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3798,7 +3798,7 @@
 						]
 					},
 					"fetchedAt": "2026-12-04T14:23:42Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3835,7 +3835,7 @@
 						"recordId": "932766604"
 					},
 					"fetchedAt": "2026-12-04T14:23:46Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3866,7 +3866,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.hadeland.vgs.no/hovedmeny/for-elever/elevtjenesten-og-ppt/skolehelsetjenesten/",
 					"fetchedAt": "2026-12-04T14:23:46Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3906,7 +3906,7 @@
 						]
 					},
 					"fetchedAt": "2026-12-04T14:23:46Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3946,7 +3946,7 @@
 						]
 					},
 					"fetchedAt": "2026-12-04T14:23:46Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -3983,7 +3983,7 @@
 						]
 					},
 					"fetchedAt": "2026-12-04T14:23:46Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4042,7 +4042,7 @@
 						"recordId": "933351599"
 					},
 					"fetchedAt": "2026-12-04T14:23:46Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4073,7 +4073,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.hadeland.vgs.no/hovedmeny/for-elever/elevtjenesten-og-ppt/skolehelsetjenesten/",
 					"fetchedAt": "2026-12-04T14:23:46Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4113,7 +4113,7 @@
 						]
 					},
 					"fetchedAt": "2026-12-04T14:23:46Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4151,7 +4151,7 @@
 						]
 					},
 					"fetchedAt": "2026-12-04T14:23:46Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4188,7 +4188,7 @@
 						]
 					},
 					"fetchedAt": "2026-12-04T14:23:46Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4247,7 +4247,7 @@
 						"recordId": "933387305"
 					},
 					"fetchedAt": "2026-12-04T14:23:46Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4278,7 +4278,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.hadeland.vgs.no/hovedmeny/for-elever/elevtjenesten-og-ppt/skolehelsetjenesten/",
 					"fetchedAt": "2026-12-04T14:23:46Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4318,7 +4318,7 @@
 						]
 					},
 					"fetchedAt": "2026-12-04T14:23:46Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4356,7 +4356,7 @@
 						]
 					},
 					"fetchedAt": "2026-12-04T14:23:46Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4393,7 +4393,7 @@
 						]
 					},
 					"fetchedAt": "2026-12-04T14:23:46Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4444,7 +4444,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.hadeland.vgs.no/hovedmeny/for-elever/elevtjenesten-og-ppt/skolehelsetjenesten/",
 					"fetchedAt": "2026-12-04T14:23:46Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4484,7 +4484,7 @@
 						]
 					},
 					"fetchedAt": "2026-12-04T14:23:46Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4522,7 +4522,7 @@
 						]
 					},
 					"fetchedAt": "2026-12-04T14:23:46Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4559,7 +4559,7 @@
 						]
 					},
 					"fetchedAt": "2026-12-04T14:23:46Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4618,7 +4618,7 @@
 						"recordId": "934548329"
 					},
 					"fetchedAt": "2026-12-04T14:23:46Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4649,7 +4649,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.hadeland.vgs.no/hovedmeny/for-elever/elevtjenesten-og-ppt/skolehelsetjenesten/",
 					"fetchedAt": "2026-12-04T14:23:46Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4689,7 +4689,7 @@
 						]
 					},
 					"fetchedAt": "2026-12-04T14:23:46Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4727,7 +4727,7 @@
 						]
 					},
 					"fetchedAt": "2026-12-04T14:23:46Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4764,7 +4764,7 @@
 						]
 					},
 					"fetchedAt": "2026-12-04T14:23:46Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4823,7 +4823,7 @@
 						"recordId": "935588723"
 					},
 					"fetchedAt": "2026-12-04T14:23:46Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4854,7 +4854,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.hadeland.vgs.no/hovedmeny/for-elever/elevtjenesten-og-ppt/skolehelsetjenesten/",
 					"fetchedAt": "2026-12-04T14:23:46Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4894,7 +4894,7 @@
 						]
 					},
 					"fetchedAt": "2026-12-04T14:23:46Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4932,7 +4932,7 @@
 						]
 					},
 					"fetchedAt": "2026-12-04T14:23:46Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -4969,7 +4969,7 @@
 						]
 					},
 					"fetchedAt": "2026-12-04T14:23:46Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5028,7 +5028,7 @@
 						"recordId": "936189962"
 					},
 					"fetchedAt": "2026-12-04T14:23:46Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5059,7 +5059,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.hadeland.vgs.no/hovedmeny/for-elever/elevtjenesten-og-ppt/skolehelsetjenesten/",
 					"fetchedAt": "2026-12-04T14:23:46Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5099,7 +5099,7 @@
 						]
 					},
 					"fetchedAt": "2026-12-04T14:23:46Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5137,7 +5137,7 @@
 						]
 					},
 					"fetchedAt": "2026-12-04T14:23:46Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5174,7 +5174,7 @@
 						]
 					},
 					"fetchedAt": "2026-12-04T14:23:46Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5233,7 +5233,7 @@
 						"recordId": "936596479"
 					},
 					"fetchedAt": "2026-12-04T14:23:46Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5264,7 +5264,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.hadeland.vgs.no/hovedmeny/for-elever/elevtjenesten-og-ppt/skolehelsetjenesten/",
 					"fetchedAt": "2026-12-04T14:23:46Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5304,7 +5304,7 @@
 						]
 					},
 					"fetchedAt": "2026-12-04T14:23:46Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5342,7 +5342,7 @@
 						]
 					},
 					"fetchedAt": "2026-12-04T14:23:46Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5379,7 +5379,7 @@
 						]
 					},
 					"fetchedAt": "2026-12-04T14:23:46Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5438,7 +5438,7 @@
 						"recordId": "936922147"
 					},
 					"fetchedAt": "2026-12-04T14:23:46Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5469,7 +5469,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.hadeland.vgs.no/hovedmeny/for-elever/elevtjenesten-og-ppt/skolehelsetjenesten/",
 					"fetchedAt": "2026-12-04T14:23:46Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5509,7 +5509,7 @@
 						]
 					},
 					"fetchedAt": "2026-12-04T14:23:46Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5547,7 +5547,7 @@
 						]
 					},
 					"fetchedAt": "2026-12-04T14:23:46Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5584,7 +5584,7 @@
 						]
 					},
 					"fetchedAt": "2026-12-04T14:23:46Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5643,7 +5643,7 @@
 						"recordId": "937037163"
 					},
 					"fetchedAt": "2026-12-04T14:23:46Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5674,7 +5674,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.hadeland.vgs.no/hovedmeny/for-elever/elevtjenesten-og-ppt/skolehelsetjenesten/",
 					"fetchedAt": "2026-12-04T14:23:46Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5714,7 +5714,7 @@
 						]
 					},
 					"fetchedAt": "2026-12-04T14:23:46Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5752,7 +5752,7 @@
 						]
 					},
 					"fetchedAt": "2026-12-04T14:23:46Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5789,7 +5789,7 @@
 						]
 					},
 					"fetchedAt": "2026-12-04T14:23:46Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5848,7 +5848,7 @@
 						"recordId": "937832737"
 					},
 					"fetchedAt": "2026-12-04T14:23:46Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5879,7 +5879,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.hadeland.vgs.no/hovedmeny/for-elever/elevtjenesten-og-ppt/skolehelsetjenesten/",
 					"fetchedAt": "2026-12-04T14:23:46Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5919,7 +5919,7 @@
 						]
 					},
 					"fetchedAt": "2026-12-04T14:23:46Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5957,7 +5957,7 @@
 						]
 					},
 					"fetchedAt": "2026-12-04T14:23:46Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -5994,7 +5994,7 @@
 						]
 					},
 					"fetchedAt": "2026-12-04T14:23:46Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -6045,7 +6045,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.hadeland.vgs.no/hovedmeny/for-elever/elevtjenesten-og-ppt/skolehelsetjenesten/",
 					"fetchedAt": "2026-12-04T14:23:46Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -6085,7 +6085,7 @@
 						]
 					},
 					"fetchedAt": "2026-12-04T14:23:46Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -6123,7 +6123,7 @@
 						]
 					},
 					"fetchedAt": "2026-12-04T14:23:46Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -6160,7 +6160,7 @@
 						]
 					},
 					"fetchedAt": "2026-12-04T14:23:46Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -6211,7 +6211,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.hadeland.vgs.no/hovedmeny/for-elever/elevtjenesten-og-ppt/skolehelsetjenesten/",
 					"fetchedAt": "2026-12-04T14:23:46Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -6251,7 +6251,7 @@
 						]
 					},
 					"fetchedAt": "2026-12-04T14:23:46Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -6289,7 +6289,7 @@
 						]
 					},
 					"fetchedAt": "2026-12-04T14:23:46Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -6326,7 +6326,7 @@
 						]
 					},
 					"fetchedAt": "2026-12-04T14:23:46Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -6377,7 +6377,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.hadeland.vgs.no/hovedmeny/for-elever/elevtjenesten-og-ppt/skolehelsetjenesten/",
 					"fetchedAt": "2026-12-04T14:23:46Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -6417,7 +6417,7 @@
 						]
 					},
 					"fetchedAt": "2026-12-04T14:23:46Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -6455,7 +6455,7 @@
 						]
 					},
 					"fetchedAt": "2026-12-04T14:23:46Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -6492,7 +6492,7 @@
 						]
 					},
 					"fetchedAt": "2026-12-04T14:23:46Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -6551,7 +6551,7 @@
 						"recordId": "979142552"
 					},
 					"fetchedAt": "2026-12-04T14:23:46Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -6582,7 +6582,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.hadeland.vgs.no/hovedmeny/for-elever/elevtjenesten-og-ppt/skolehelsetjenesten/",
 					"fetchedAt": "2026-12-04T14:23:46Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -6622,7 +6622,7 @@
 						]
 					},
 					"fetchedAt": "2026-12-04T14:23:46Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -6660,7 +6660,7 @@
 						]
 					},
 					"fetchedAt": "2026-12-04T14:23:46Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -6697,7 +6697,7 @@
 						]
 					},
 					"fetchedAt": "2026-12-04T14:23:46Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -6755,7 +6755,7 @@
 						"recordId": "981097807"
 					},
 					"fetchedAt": "2026-12-04T14:23:46Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -6789,7 +6789,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.hadeland.vgs.no/hovedmeny/for-elever/elevtjenesten-og-ppt/skolehelsetjenesten/",
 					"fetchedAt": "2026-12-04T14:23:46Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -6829,7 +6829,7 @@
 						]
 					},
 					"fetchedAt": "2026-12-04T14:23:46Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -6867,7 +6867,7 @@
 						]
 					},
 					"fetchedAt": "2026-12-04T14:23:46Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -6904,7 +6904,7 @@
 						]
 					},
 					"fetchedAt": "2026-12-04T14:23:46Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -6955,7 +6955,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.hadeland.vgs.no/hovedmeny/for-elever/elevtjenesten-og-ppt/skolehelsetjenesten/",
 					"fetchedAt": "2026-12-04T14:23:46Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -6995,7 +6995,7 @@
 						]
 					},
 					"fetchedAt": "2026-12-04T14:23:46Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -7033,7 +7033,7 @@
 						]
 					},
 					"fetchedAt": "2026-12-04T14:23:46Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -7070,7 +7070,7 @@
 						]
 					},
 					"fetchedAt": "2026-12-04T14:23:46Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -7129,7 +7129,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.hadeland.vgs.no/hovedmeny/for-elever/elevtjenesten-og-ppt/skolehelsetjenesten/",
 					"fetchedAt": "2026-12-04T14:23:46Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -7169,7 +7169,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:47:09Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -7209,7 +7209,7 @@
 						]
 					},
 					"fetchedAt": "2026-12-04T14:23:46Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -7247,7 +7247,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:47:09Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -7302,7 +7302,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.hadeland.vgs.no/hovedmeny/for-elever/elevtjenesten-og-ppt/skolehelsetjenesten/",
 					"fetchedAt": "2026-12-04T14:23:46Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -7342,7 +7342,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:30:09Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -7382,7 +7382,7 @@
 						]
 					},
 					"fetchedAt": "2026-12-04T14:23:46Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -7419,7 +7419,7 @@
 						]
 					},
 					"fetchedAt": "2026-12-04T14:23:46Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -7478,7 +7478,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:48:01Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -7537,7 +7537,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:47:55Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -7574,7 +7574,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:47:55Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -7606,7 +7606,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.museumsvenner.no/",
 					"fetchedAt": "2026-11-18T13:47:55Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -7646,7 +7646,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:47:55Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -7705,7 +7705,7 @@
 						"recordId": "993095796"
 					},
 					"fetchedAt": "2026-12-04T14:23:46Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -7736,7 +7736,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.hadeland.vgs.no/hovedmeny/for-elever/elevtjenesten-og-ppt/skolehelsetjenesten/",
 					"fetchedAt": "2026-12-04T14:23:46Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -7776,7 +7776,7 @@
 						]
 					},
 					"fetchedAt": "2026-12-04T14:23:46Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -7814,7 +7814,7 @@
 						]
 					},
 					"fetchedAt": "2026-12-04T14:23:46Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -7851,7 +7851,7 @@
 						]
 					},
 					"fetchedAt": "2026-12-04T14:23:46Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -7914,7 +7914,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:21:45Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -7953,7 +7953,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:21:45Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -7993,7 +7993,7 @@
 						]
 					},
 					"fetchedAt": "2026-12-04T14:23:46Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -8030,7 +8030,7 @@
 						]
 					},
 					"fetchedAt": "2026-12-04T14:23:46Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -8081,7 +8081,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.hadeland.vgs.no/hovedmeny/for-elever/elevtjenesten-og-ppt/skolehelsetjenesten/",
 					"fetchedAt": "2026-12-04T14:23:46Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -8121,7 +8121,7 @@
 						]
 					},
 					"fetchedAt": "2026-12-04T14:23:46Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -8159,7 +8159,7 @@
 						]
 					},
 					"fetchedAt": "2026-12-04T14:23:46Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -8196,7 +8196,7 @@
 						]
 					},
 					"fetchedAt": "2026-12-04T14:23:46Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -8243,10 +8243,6 @@
 				},
 				{
 					"kind": "page",
-					"ref": "https://www.hadeland.vgs.no/hovedmeny/for-elever/elevtjenesten-og-ppt/skolehelsetjenesten/"
-				},
-				{
-					"kind": "page",
 					"ref": "https://www.nav.no/kontor/nav-hadeland"
 				}
 			],
@@ -8263,7 +8259,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:23:47Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -8301,7 +8297,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:23:47Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -8338,7 +8334,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:23:47Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -8375,7 +8371,7 @@
 						"recordId": "0534"
 					},
 					"fetchedAt": "2026-11-18T13:23:47Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -8404,38 +8400,6 @@
 					],
 					"reason": "agreement: 1 other source(s) disagree"
 				},
-				"email": {
-					"status": "dropped",
-					"sourceUrl": "https://www.hadeland.vgs.no/hovedmeny/for-elever/elevtjenesten-og-ppt/skolehelsetjenesten/",
-					"fetchedAt": "2026-12-04T14:23:46Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": false,
-							"onFail": "drop",
-							"reason": "the email may be a person's own"
-						}
-					],
-					"reason": "safety: the email may be a person's own"
-				},
 				"website": {
 					"status": "accepted",
 					"value": "https://www.nav.no/kontor/nav-hadeland",
@@ -8448,7 +8412,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:23:47Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -8474,56 +8438,19 @@
 						}
 					]
 				},
-				"openingHours": {
-					"status": "accepted",
-					"value": "Mandag, onsdag, torsdag og fredag kl. 08:00–15:30.",
-					"origin": "unitPage",
-					"sourceUrl": "https://www.hadeland.vgs.no/hovedmeny/for-elever/elevtjenesten-og-ppt/skolehelsetjenesten/",
-					"evidence": {
-						"kind": "quote",
-						"quotes": [
-							"Mandag, onsdag, torsdag og fredag kl. 08.00 – 15.30."
-						]
-					},
-					"fetchedAt": "2026-12-04T14:23:46Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
-					"gates": [
-						{
-							"gate": "source",
-							"pass": true
-						},
-						{
-							"gate": "grounding",
-							"pass": true
-						},
-						{
-							"gate": "validity",
-							"pass": true
-						},
-						{
-							"gate": "agreement",
-							"pass": true,
-							"reason": "single source"
-						},
-						{
-							"gate": "safety",
-							"pass": true
-						}
-					]
-				},
 				"lowThreshold": {
 					"status": "accepted",
 					"value": false,
 					"origin": "unitPage",
-					"sourceUrl": "https://www.hadeland.vgs.no/hovedmeny/for-elever/elevtjenesten-og-ppt/skolehelsetjenesten/",
+					"sourceUrl": "https://www.nav.no/kontor/nav-hadeland",
 					"evidence": {
 						"kind": "quote",
 						"quotes": [
-							"[navn] har kontakt med det øvrige helsetjenestetilbudet i kommunene, og skal sørge for at de som har problemer som krever en bestemt fagkompetanse henvises til rett sted."
+							"[navn] finner informasjon om [navn] under [navn] http://www.nav.no/sosialhjelp/innsyn/utbetaling eller i vedtaksbrevet."
 						]
 					},
-					"fetchedAt": "2026-12-04T14:23:46Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"fetchedAt": "2026-11-18T13:23:47Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -8552,7 +8479,7 @@
 			},
 			"inclusion": {
 				"status": "review",
-				"reason": "two or more register units share the page",
+				"reason": "no known category",
 				"suggestedCategories": [],
 				"providerType": "offentlig"
 			}
@@ -8586,7 +8513,7 @@
 						"recordId": "994210351"
 					},
 					"fetchedAt": "2026-11-18T13:47:06Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -8617,7 +8544,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.hadeland.vgs.no/hovedmeny/for-elever/elevtjenesten-og-ppt/skolehelsetjenesten/",
 					"fetchedAt": "2026-12-04T14:23:46Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -8657,7 +8584,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:47:06Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -8697,7 +8624,7 @@
 						]
 					},
 					"fetchedAt": "2026-12-04T14:23:46Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -8734,7 +8661,7 @@
 						]
 					},
 					"fetchedAt": "2026-12-04T14:23:46Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -8793,7 +8720,7 @@
 						"recordId": "994427717"
 					},
 					"fetchedAt": "2026-12-04T14:23:46Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -8824,7 +8751,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.hadeland.vgs.no/hovedmeny/for-elever/elevtjenesten-og-ppt/skolehelsetjenesten/",
 					"fetchedAt": "2026-12-04T14:23:46Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -8864,7 +8791,7 @@
 						]
 					},
 					"fetchedAt": "2026-12-04T14:23:46Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -8902,7 +8829,7 @@
 						]
 					},
 					"fetchedAt": "2026-12-04T14:23:46Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -8939,7 +8866,7 @@
 						]
 					},
 					"fetchedAt": "2026-12-04T14:23:46Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -8998,7 +8925,7 @@
 						"recordId": "994746049"
 					},
 					"fetchedAt": "2026-12-04T14:23:46Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -9029,7 +8956,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.hadeland.vgs.no/hovedmeny/for-elever/elevtjenesten-og-ppt/skolehelsetjenesten/",
 					"fetchedAt": "2026-12-04T14:23:46Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -9069,7 +8996,7 @@
 						]
 					},
 					"fetchedAt": "2026-12-04T14:23:46Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -9107,7 +9034,7 @@
 						]
 					},
 					"fetchedAt": "2026-12-04T14:23:46Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -9144,7 +9071,7 @@
 						]
 					},
 					"fetchedAt": "2026-12-04T14:23:46Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -9202,7 +9129,7 @@
 						"recordId": "995433532"
 					},
 					"fetchedAt": "2026-12-04T14:23:46Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -9236,7 +9163,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.hadeland.vgs.no/hovedmeny/for-elever/elevtjenesten-og-ppt/skolehelsetjenesten/",
 					"fetchedAt": "2026-12-04T14:23:46Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -9276,7 +9203,7 @@
 						]
 					},
 					"fetchedAt": "2026-12-04T14:23:46Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -9314,7 +9241,7 @@
 						]
 					},
 					"fetchedAt": "2026-12-04T14:23:46Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -9351,7 +9278,7 @@
 						]
 					},
 					"fetchedAt": "2026-12-04T14:23:46Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -9406,7 +9333,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.hadeland.vgs.no/hovedmeny/for-elever/elevtjenesten-og-ppt/skolehelsetjenesten/",
 					"fetchedAt": "2026-12-04T14:23:46Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -9447,7 +9374,7 @@
 						]
 					},
 					"fetchedAt": "2026-12-04T14:23:46Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -9487,7 +9414,7 @@
 						]
 					},
 					"fetchedAt": "2026-12-04T14:23:46Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -9524,7 +9451,7 @@
 						]
 					},
 					"fetchedAt": "2026-12-04T14:23:46Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -9583,7 +9510,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:47:16Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -9620,7 +9547,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:47:16Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -9678,7 +9605,7 @@
 						"recordId": "995648180"
 					},
 					"fetchedAt": "2026-12-04T14:23:46Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -9712,7 +9639,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.hadeland.vgs.no/hovedmeny/for-elever/elevtjenesten-og-ppt/skolehelsetjenesten/",
 					"fetchedAt": "2026-12-04T14:23:46Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -9752,7 +9679,7 @@
 						]
 					},
 					"fetchedAt": "2026-12-04T14:23:46Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -9790,7 +9717,7 @@
 						]
 					},
 					"fetchedAt": "2026-12-04T14:23:46Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -9827,7 +9754,7 @@
 						]
 					},
 					"fetchedAt": "2026-12-04T14:23:46Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -9885,7 +9812,7 @@
 						"recordId": "995731207"
 					},
 					"fetchedAt": "2026-12-04T14:23:46Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -9919,7 +9846,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.hadeland.vgs.no/hovedmeny/for-elever/elevtjenesten-og-ppt/skolehelsetjenesten/",
 					"fetchedAt": "2026-12-04T14:23:46Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -9959,7 +9886,7 @@
 						]
 					},
 					"fetchedAt": "2026-12-04T14:23:46Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -9997,7 +9924,7 @@
 						]
 					},
 					"fetchedAt": "2026-12-04T14:23:46Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -10034,7 +9961,7 @@
 						]
 					},
 					"fetchedAt": "2026-12-04T14:23:46Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -10085,7 +10012,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.hadeland.vgs.no/hovedmeny/for-elever/elevtjenesten-og-ppt/skolehelsetjenesten/",
 					"fetchedAt": "2026-12-04T14:23:46Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -10125,7 +10052,7 @@
 						]
 					},
 					"fetchedAt": "2026-12-04T14:23:46Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -10163,7 +10090,7 @@
 						]
 					},
 					"fetchedAt": "2026-12-04T14:23:46Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -10200,7 +10127,7 @@
 						]
 					},
 					"fetchedAt": "2026-12-04T14:23:46Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -10259,7 +10186,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:21:55Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -10296,7 +10223,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:21:55Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -10347,7 +10274,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.hadeland.vgs.no/hovedmeny/for-elever/elevtjenesten-og-ppt/skolehelsetjenesten/",
 					"fetchedAt": "2026-12-04T14:23:46Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -10387,7 +10314,7 @@
 						]
 					},
 					"fetchedAt": "2026-12-04T14:23:46Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -10425,7 +10352,7 @@
 						]
 					},
 					"fetchedAt": "2026-12-04T14:23:46Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -10462,7 +10389,7 @@
 						]
 					},
 					"fetchedAt": "2026-12-04T14:23:46Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -10513,7 +10440,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.hadeland.vgs.no/hovedmeny/for-elever/elevtjenesten-og-ppt/skolehelsetjenesten/",
 					"fetchedAt": "2026-12-04T14:23:46Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -10553,7 +10480,7 @@
 						]
 					},
 					"fetchedAt": "2026-12-04T14:23:46Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -10591,7 +10518,7 @@
 						]
 					},
 					"fetchedAt": "2026-12-04T14:23:46Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -10628,7 +10555,7 @@
 						]
 					},
 					"fetchedAt": "2026-12-04T14:23:46Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -10687,7 +10614,7 @@
 						"recordId": "996363252"
 					},
 					"fetchedAt": "2026-12-04T14:23:46Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -10718,7 +10645,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.hadeland.vgs.no/hovedmeny/for-elever/elevtjenesten-og-ppt/skolehelsetjenesten/",
 					"fetchedAt": "2026-12-04T14:23:46Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -10758,7 +10685,7 @@
 						]
 					},
 					"fetchedAt": "2026-12-04T14:23:46Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -10796,7 +10723,7 @@
 						]
 					},
 					"fetchedAt": "2026-12-04T14:23:46Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -10833,7 +10760,7 @@
 						]
 					},
 					"fetchedAt": "2026-12-04T14:23:46Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -10896,7 +10823,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:47:09Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -10935,7 +10862,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:47:09Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -10994,7 +10921,7 @@
 						"recordId": "996829731"
 					},
 					"fetchedAt": "2026-11-18T13:21:44Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -11033,7 +10960,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:21:44Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -11084,7 +11011,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.hadeland.vgs.no/hovedmeny/for-elever/elevtjenesten-og-ppt/skolehelsetjenesten/",
 					"fetchedAt": "2026-12-04T14:23:46Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -11124,7 +11051,7 @@
 						]
 					},
 					"fetchedAt": "2026-12-04T14:23:46Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -11162,7 +11089,7 @@
 						]
 					},
 					"fetchedAt": "2026-12-04T14:23:46Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -11199,7 +11126,7 @@
 						]
 					},
 					"fetchedAt": "2026-12-04T14:23:46Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -11250,7 +11177,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.hadeland.vgs.no/hovedmeny/for-elever/elevtjenesten-og-ppt/skolehelsetjenesten/",
 					"fetchedAt": "2026-12-04T14:23:46Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -11290,7 +11217,7 @@
 						]
 					},
 					"fetchedAt": "2026-12-04T14:23:46Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -11328,7 +11255,7 @@
 						]
 					},
 					"fetchedAt": "2026-12-04T14:23:46Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -11365,7 +11292,7 @@
 						]
 					},
 					"fetchedAt": "2026-12-04T14:23:46Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -11416,7 +11343,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.hadeland.vgs.no/hovedmeny/for-elever/elevtjenesten-og-ppt/skolehelsetjenesten/",
 					"fetchedAt": "2026-12-04T14:23:46Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -11456,7 +11383,7 @@
 						]
 					},
 					"fetchedAt": "2026-12-04T14:23:46Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -11494,7 +11421,7 @@
 						]
 					},
 					"fetchedAt": "2026-12-04T14:23:46Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -11531,7 +11458,7 @@
 						]
 					},
 					"fetchedAt": "2026-12-04T14:23:46Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -11582,7 +11509,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.hadeland.vgs.no/hovedmeny/for-elever/elevtjenesten-og-ppt/skolehelsetjenesten/",
 					"fetchedAt": "2026-12-04T14:23:46Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -11622,7 +11549,7 @@
 						]
 					},
 					"fetchedAt": "2026-12-04T14:23:46Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -11660,7 +11587,7 @@
 						]
 					},
 					"fetchedAt": "2026-12-04T14:23:46Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -11697,7 +11624,7 @@
 						]
 					},
 					"fetchedAt": "2026-12-04T14:23:46Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -11752,7 +11679,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:47:27Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -11789,7 +11716,7 @@
 						"recordId": "961381541"
 					},
 					"fetchedAt": "2026-11-18T13:47:27Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -11828,7 +11755,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:47:27Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -11885,7 +11812,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:47:32Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -11922,7 +11849,7 @@
 						"recordId": "961381541"
 					},
 					"fetchedAt": "2026-11-18T13:47:32Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -11953,7 +11880,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.gran.kommune.no/kontaktpersoner/kontaktpersoner/2020-01-27-familievernkontoret-innlandet-vest",
 					"fetchedAt": "2026-11-18T13:47:32Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -11993,7 +11920,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:47:32Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -12087,7 +12014,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:47:32Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -12146,7 +12073,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:51:10Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -12183,7 +12110,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:51:10Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -12215,7 +12142,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.gran.kommune.no/tjenester/bolig-og-eiendom/kart",
 					"fetchedAt": "2026-11-18T13:51:10Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -12255,7 +12182,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:51:10Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -12293,7 +12220,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:51:10Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -12350,7 +12277,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:53:06Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -12387,7 +12314,7 @@
 						"recordId": "961381541"
 					},
 					"fetchedAt": "2026-11-18T13:53:06Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -12426,7 +12353,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:53:06Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -12483,7 +12410,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:53:11Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -12520,7 +12447,7 @@
 						"recordId": "961381541"
 					},
 					"fetchedAt": "2026-11-18T13:53:11Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -12551,7 +12478,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.gran.kommune.no/tjenester/familie-og-sosiale-tjenester/barnevern-og-krisesenter/familievern",
 					"fetchedAt": "2026-11-18T13:53:11Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -12591,7 +12518,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:53:11Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -12687,7 +12614,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:53:11Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -12746,7 +12673,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:53:17Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -12783,7 +12710,7 @@
 						"recordId": "961381541"
 					},
 					"fetchedAt": "2026-11-18T13:53:17Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -12822,7 +12749,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:53:17Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -12879,7 +12806,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:55:08Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -12916,7 +12843,7 @@
 						"recordId": "961381541"
 					},
 					"fetchedAt": "2026-11-18T13:55:08Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -12947,7 +12874,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.gran.kommune.no/tjenester/helse-og-omsorg/ergo--og-fysioterapitjenesten/frisklivssentralen",
 					"fetchedAt": "2026-11-18T13:55:08Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -12987,7 +12914,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:55:08Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -13042,7 +12969,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:55:29Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -13079,7 +13006,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:55:29Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -13119,7 +13046,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:55:29Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -13161,7 +13088,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:55:29Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -13216,7 +13143,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:56:12Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -13253,7 +13180,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:56:12Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -13286,7 +13213,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.gran.kommune.no/tjenester/helse-og-omsorg/psykisk-helse-og-rus/psykisk-helse--og-rustjeneste/behandlings--og-oppfolgingsteam",
 					"fetchedAt": "2026-11-18T13:56:12Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -13327,7 +13254,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:56:12Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -13366,7 +13293,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:56:12Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -13421,7 +13348,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:56:33Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -13458,7 +13385,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:56:33Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -13499,7 +13426,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:56:33Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -13581,7 +13508,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:56:33Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -13636,7 +13563,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:56:49Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -13673,7 +13600,7 @@
 						"recordId": "961381541"
 					},
 					"fetchedAt": "2026-11-18T13:56:49Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -13704,7 +13631,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.gran.kommune.no/tjenester/kultur-idrett-og-fritid/unghadeland/moteplasser/arena-lunner",
 					"fetchedAt": "2026-11-18T13:56:49Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -13744,7 +13671,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:56:49Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -13783,7 +13710,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:56:49Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -13820,7 +13747,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:56:49Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -13877,7 +13804,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:56:54Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -13914,7 +13841,7 @@
 						"recordId": "961381541"
 					},
 					"fetchedAt": "2026-11-18T13:56:54Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -13945,7 +13872,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.gran.kommune.no/tjenester/kultur-idrett-og-fritid/unghadeland/moteplasser/ungdommens-hus",
 					"fetchedAt": "2026-11-18T13:56:54Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -13985,7 +13912,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:56:54Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -14015,7 +13942,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.gran.kommune.no/tjenester/kultur-idrett-og-fritid/unghadeland/moteplasser/ungdommens-hus",
 					"fetchedAt": "2026-11-18T13:56:54Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -14072,7 +13999,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:57:05Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -14109,7 +14036,7 @@
 						"recordId": "961381541"
 					},
 					"fetchedAt": "2026-11-18T13:57:05Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -14148,7 +14075,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:57:05Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -14189,7 +14116,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:57:05Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -14228,7 +14155,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:57:05Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",

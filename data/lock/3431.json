@@ -6,7 +6,7 @@
 		"national": "sha256:2c385dff0ec7b633a034801ed9bb00ddbba916c4059673936380cf27311ca663",
 		"curated": "sha256:5ff94694b830c60845746dc42bb12c2ea9fd627b5c07f2a44ebdb89b2e03cac8",
 		"nklm": "2026-01-01",
-		"rules": 38
+		"rules": 39
 	},
 	"units": [
 		{
@@ -34,7 +34,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:20:53Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -85,7 +85,7 @@
 					"status": "dropped",
 					"sourceUrl": "https://www.hjerleid.no/",
 					"fetchedAt": "2026-11-18T13:41:42Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -126,7 +126,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:41:42Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -184,7 +184,7 @@
 						"recordId": "927095688"
 					},
 					"fetchedAt": "2026-11-18T13:41:36Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -226,7 +226,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:41:36Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -285,7 +285,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:41:50Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -348,7 +348,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:28:38Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -386,7 +386,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:28:38Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -423,7 +423,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:28:38Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -460,7 +460,7 @@
 						"recordId": "0511"
 					},
 					"fetchedAt": "2026-11-18T13:28:38Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -499,7 +499,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:28:38Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -536,7 +536,7 @@
 						"recordId": "0511"
 					},
 					"fetchedAt": "2026-11-18T13:28:38Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -575,7 +575,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:28:38Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -634,7 +634,7 @@
 						"recordId": "996149242"
 					},
 					"fetchedAt": "2026-11-18T13:37:04Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -673,7 +673,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:37:04Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -728,7 +728,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:41:56Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -765,7 +765,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:41:56Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -803,7 +803,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:41:56Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -857,7 +857,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:41:40Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -894,7 +894,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:41:40Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -932,7 +932,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:41:40Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -986,7 +986,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:42:07Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1023,7 +1023,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:42:07Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1061,7 +1061,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:42:07Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1115,7 +1115,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:42:38Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1152,7 +1152,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:42:38Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1190,7 +1190,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:42:38Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1227,7 +1227,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:42:38Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1284,7 +1284,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:42:44Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1321,7 +1321,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:42:44Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1359,7 +1359,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:42:44Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1419,7 +1419,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:41:35Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1457,7 +1457,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:41:35Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1495,7 +1495,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:41:35Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1532,7 +1532,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:41:35Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1591,7 +1591,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:44:20Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1628,7 +1628,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:44:20Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1666,7 +1666,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:44:20Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
@@ -1704,7 +1704,7 @@
 						]
 					},
 					"fetchedAt": "2026-11-18T13:44:20Z",
-					"verifiedAt": "2026-12-11T10:06:14Z",
+					"verifiedAt": "2026-12-11T16:42:13Z",
 					"gates": [
 						{
 							"gate": "source",
