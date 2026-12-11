@@ -535,7 +535,7 @@ describe("formatLinksSummary", () => {
 		const root = cacheDir({ runOfPage: "run-0000-older" })
 		const text = formatLinksSummary(runLinks({ root, only: ["3405"], now: LATER }))
 		expect(text).toContain(
-			"1 kommune not read (3405): this fetch run did not touch its own pages, so its link pages stay as they were. Run fetch with it first."
+			"1 kommune not read (3405): this fetch run did not touch its own pages, so its link pages stay as they were. If its host stopped in this run, run fetch --resume; otherwise run a fetch that includes it. Then run links again."
 		)
 		expect(text).toContain("No kommune was read.")
 		expect(text).not.toContain("cached already")

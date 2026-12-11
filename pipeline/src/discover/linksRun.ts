@@ -44,7 +44,7 @@ export type LinksRun = {
 //    pages, never pages on a host fetch refuses.
 // 2. run.json marked unfinished when fetch --resume would still fetch a link page: a stop after
 //    it makes verify and score refuse until fetch --resume has run, which is the safe side.
-// 3. the kommune files: the selected ones, and any other that holds a link page on a struck host.
+// 3. the kommune files: the ones it read, and any other that holds a link page on a struck host.
 // 4. hosts.json again, without the link hosts on the own-site deny list, once no kommune file
 //    holds a page on them. A strike takes effect here.
 // 5. the anchor-only host list. A run that reads only part of the pilot keeps the earlier lines
@@ -94,8 +94,8 @@ export function runLinks(o: {
 		const notFetched = readCrawlReport(join(pagesDir, "report.json"))?.notFetched ?? []
 		const tried = new Set(notFetched.map((n) => n.url))
 		// The pages this fetch run dealt with and could not store: a 404, a robots refusal, a host
-		// off the allow list. A page whose host stopped was left for later, so it does not show
-		// that the run reached its kommune.
+		// off the allow list. A page skipped because its host stopped was never asked for, so it
+		// does not show that the run reached its kommune.
 		const reached = new Set(notFetched.filter((n) => n.reason !== "hostSkipped").map((n) => n.url))
 		const newHosts = new Set<string>()
 		// Keyed by the bare host, so www. and bare spellings of one site make one line.
@@ -238,8 +238,8 @@ export function formatLinksSummary(r: LinksRun): string {
 			? []
 			: [
 					r.notRead.length === 1
-						? `1 kommune not read (${r.notRead[0]}): this fetch run did not touch its own pages, so its link pages stay as they were. Run fetch with it first.`
-						: `${r.notRead.length} kommuner not read (${r.notRead.join(", ")}): this fetch run did not touch their own pages, so their link pages stay as they were. Run fetch with them first.`,
+						? `1 kommune not read (${r.notRead[0]}): this fetch run did not touch its own pages, so its link pages stay as they were. If its host stopped in this run, run fetch --resume; otherwise run a fetch that includes it. Then run links again.`
+						: `${r.notRead.length} kommuner not read (${r.notRead.join(", ")}): this fetch run did not touch their own pages, so their link pages stay as they were. If their hosts stopped in this run, run fetch --resume; otherwise run a fetch that includes them. Then run links again.`,
 				]),
 		`${r.anchorOnlyHosts} new hosts kept on the link text alone, listed in ${ANCHOR_ONLY_FILE} in the cache folder.`,
 		r.uncached > 0
