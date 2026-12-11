@@ -135,6 +135,9 @@ const linkPagesOf = (root: string, kommune: string) =>
 	(JSON.parse(read(root, `discover/kommuner/${kommune}.json`)) as KommuneDiscovery).pages.filter(
 		(p) => p.from === "link"
 	)
+// The current fetch run's crawl report, with these pages listed as not fetched.
+const writeReport = (root: string, notFetched: unknown[]) =>
+	writeJsonAtomic(join(root, "pages", "report.json"), { hosts: [], notFetched })
 const read = (root: string, path: string) => readFileSync(join(root, path), "utf8")
 const hostsIn = (root: string) =>
 	(JSON.parse(read(root, "discover/hosts.json")) as HostEntry[]).map((e) => e.host)
@@ -206,10 +209,7 @@ describe("runLinks", () => {
 	it("does not mark the run unfinished for link pages this fetch run already tried", () => {
 		const root = cacheDir()
 		const miss = (url: string) => ({ ok: false, url, reason: "httpStatus", status: 404 })
-		writeJsonAtomic(join(root, "pages", "report.json"), {
-			hosts: [],
-			notFetched: [miss(LINKED), miss("https://www.annet-navn.no/")],
-		})
+		writeReport(root, [miss(LINKED), miss("https://www.annet-navn.no/")])
 		expect(runLinks({ root, only: ["3405"] }).uncached).toBe(0)
 		expect(JSON.parse(read(root, "pages/run.json"))).toEqual({ runId: RUN, finished: true })
 	})
@@ -301,17 +301,16 @@ describe("runLinks", () => {
 		expect(linkPagesOf(root, "3405")).toEqual([])
 	})
 
-	// A page whose host stopped was left for later, so the run did not touch the kommune. A 404 is
-	// an answer: the run reached the page, so links reads the kommune with what it has.
+	// A page skipped because its host stopped was never asked for, so the run did not touch the
+	// kommune. A 404 is an answer: the run reached the page, so links reads the kommune with what
+	// it has.
 	it("counts an own page this fetch run reached as touched, and a stopped host's page as not", () => {
 		const root = cacheDir({ runOfPage: "run-0000-older" })
 		runLinks({ root, only: ["3405"], now: Date.parse(T) + 3600_000 })
-		const report = (miss: unknown) =>
-			writeJsonAtomic(join(root, "pages", "report.json"), { hosts: [], notFetched: [miss] })
-		report({ ok: false, url: PAGE, reason: "hostSkipped" })
+		writeReport(root, [{ ok: false, url: PAGE, reason: "hostSkipped" }])
 		expect(runLinks({ root, only: ["3405"], now: LATER }).notRead).toEqual(["3405"])
 		expect(linkPagesOf(root, "3405")).toHaveLength(2)
-		report({ ok: false, url: PAGE, reason: "httpStatus", status: 404 })
+		writeReport(root, [{ ok: false, url: PAGE, reason: "httpStatus", status: 404 }])
 		const run = runLinks({ root, only: ["3405"], now: LATER })
 		expect(run.notRead).toEqual([])
 		expect(run.kommuner[0]).toMatchObject({ pagesRead: 0, linkPages: 0 })
@@ -539,5 +538,9 @@ describe("formatLinksSummary", () => {
 		)
 		expect(text).toContain("No kommune was read.")
 		expect(text).not.toContain("cached already")
+		const none = { kommuner: [], uncached: 0, newHosts: 0, anchorOnlyHosts: 0 }
+		expect(formatLinksSummary({ ...none, notRead: ["3405", "3407"] })).toContain(
+			"2 kommuner not read (3405, 3407): this fetch run did not touch their own pages, so their link pages stay as they were. If their hosts stopped in this run, run fetch --resume; otherwise run a fetch that includes them. Then run links again."
+		)
 	})
 })

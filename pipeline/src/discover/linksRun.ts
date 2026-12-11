@@ -151,7 +151,7 @@ export function runLinks(o: {
 		const grown = allow.entries()
 		const kept = grown.filter((e) => !(e.kind === "provider" && struck(e.host)))
 		const listed = new Map(anchorOnly)
-		if (read.size < found.kommuner.length) {
+		if (kommuner.length < found.kommuner.length) {
 			const allowed = new Set(kept.map((e) => e.host))
 			for (const host of readLines(join(o.root, ANCHOR_ONLY_FILE))) {
 				if (allowed.has(host) && !listed.has(bare(host))) listed.set(bare(host), host)
@@ -193,22 +193,22 @@ function readOwnPages(
 	let unreadable = 0
 	if (own === undefined) return { cached, unreadable, untouched: false }
 	const ownHost = (url: string) => siteHost(url) === own
-	let pages = 0
+	let wouldRead = false
 	let touched = false
 	for (const p of k.pages) {
 		if (p.from === "link") continue
 		const entry = cache.get(p.url)
-		if (!ownHost(p.url) && (entry === undefined || !ownHost(entry.finalUrl))) continue
-		pages++
-		if (reached.has(p.url)) touched = true
-		if (entry === undefined || !keptByResume(entry, runId, now)) continue
-		touched = true
-		if (!ownHost(entry.finalUrl)) continue
+		const landsOwn = entry !== undefined && ownHost(entry.finalUrl)
+		if (!landsOwn && !ownHost(p.url)) continue
+		wouldRead = true
+		const kept = entry !== undefined && keptByResume(entry, runId, now)
+		if (kept || reached.has(p.url)) touched = true
+		if (!kept || !landsOwn) continue
 		const html = cache.read(entry)
 		if (html === undefined) unreadable++
 		else cached.push({ url: entry.url, finalUrl: entry.finalUrl, html })
 	}
-	return { cached, unreadable, untouched: pages > 0 && !touched }
+	return { cached, unreadable, untouched: wouldRead && !touched }
 }
 
 const readLines = (path: string) =>
@@ -218,6 +218,12 @@ const readLines = (path: string) =>
 				.map((l) => l.trim())
 				.filter((l) => l !== "")
 		: []
+
+function notReadLine(notRead: readonly string[]): string {
+	const [kommune, its, it, host] =
+		notRead.length === 1 ? ["kommune", "its", "it", "host"] : ["kommuner", "their", "them", "hosts"]
+	return `${notRead.length} ${kommune} not read (${notRead.join(", ")}): this fetch run did not touch ${its} own pages, so ${its} link pages stay as they were. If ${its} ${host} stopped in this run, run fetch --resume; otherwise run a fetch that includes ${it}. Then run links again.`
+}
 
 // What the command prints. Actions logs are public: counts and kommune numbers only.
 export function formatLinksSummary(r: LinksRun): string {
@@ -234,13 +240,7 @@ export function formatLinksSummary(r: LinksRun): string {
 			// Each host once, not the sum: two kommuner linking to one host add one host.
 			newHosts: r.newHosts,
 		}),
-		...(r.notRead.length === 0
-			? []
-			: [
-					r.notRead.length === 1
-						? `1 kommune not read (${r.notRead[0]}): this fetch run did not touch its own pages, so its link pages stay as they were. If its host stopped in this run, run fetch --resume; otherwise run a fetch that includes it. Then run links again.`
-						: `${r.notRead.length} kommuner not read (${r.notRead.join(", ")}): this fetch run did not touch their own pages, so their link pages stay as they were. If their hosts stopped in this run, run fetch --resume; otherwise run a fetch that includes them. Then run links again.`,
-				]),
+		...(r.notRead.length === 0 ? [] : [notReadLine(r.notRead)]),
 		`${r.anchorOnlyHosts} new hosts kept on the link text alone, listed in ${ANCHOR_ONLY_FILE} in the cache folder.`,
 		r.uncached > 0
 			? `${r.uncached} link pages are not cached yet: run fetch --resume with the same selection.`
