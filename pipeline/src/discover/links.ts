@@ -22,7 +22,7 @@ export type LinkResult = {
 	frontOnly: string[]
 }
 
-const bare = (host: string) => host.replace(/^www\./, "")
+export const bare = (host: string) => host.replace(/^www\./, "")
 const squash = (text: string) => foldNorwegian(text).replace(/[^a-z0-9]/g, "")
 // A register or a catalog keeps its own kind: a link to one is never a provider's own site.
 const FIXED = new Set(FIXED_HOSTS.flatMap((h) => [h.host, wwwTwin(h.host)]))
@@ -55,18 +55,35 @@ function dropped(
 // place ("lillehammer.com", "nordfron.com") ties nothing: it sits in every unit named after the
 // town. The hostname comes as punycode, so
 // the label goes back to Unicode first: "xn--hjelp-p-nett-zcb" never holds the å a name has.
-function namedUnits(text: string, host: string, discovery: KommuneDiscovery) {
-	const textTies = text.length >= 3 && !onlyPlaceWords(text, discovery.name)
+// A kommune's units, with the folding namedUnits needs worked out once per kommune, not per link.
+type NamedUnit = { orgNumber: string; name: string; squashed: string; placeOnly: boolean }
+type Kommune = { place: string; squashedPlace: string; units: readonly NamedUnit[] }
+
+function kommuneNames(discovery: KommuneDiscovery): Kommune {
+	return {
+		place: discovery.name,
+		squashedPlace: squash(discovery.name),
+		units: discovery.units.map((u) => ({
+			orgNumber: u.orgNumber,
+			name: u.name,
+			squashed: squash(u.name),
+			placeOnly: onlyPlaceWords(u.name, discovery.name),
+		})),
+	}
+}
+
+function namedUnits(text: string, host: string, k: Kommune) {
+	const textTies = text.length >= 3 && !onlyPlaceWords(text, k.place)
 	const label = squash(domainToUnicode(getDomainWithoutSuffix(host) ?? ""))
 	const labelTies =
-		label.length >= 5 && label !== squash(discovery.name) && !onlyPlaceWords(label, discovery.name)
+		label.length >= 5 && label !== k.squashedPlace && !onlyPlaceWords(label, k.place)
 	const orgs: string[] = []
 	let byHost = false
-	for (const u of discovery.units) {
-		const name = squash(u.name)
+	for (const u of k.units) {
+		const name = u.squashed
 		const byLabel =
 			labelTies && (name.includes(label) || (name.length >= 5 && label.includes(name)))
-		const byText = textTies && !onlyPlaceWords(u.name, discovery.name) && namesMatch(text, u.name)
+		const byText = textTies && !u.placeOnly && namesMatch(text, u.name)
 		if (byLabel || byText) orgs.push(u.orgNumber)
 		if (byLabel) byHost = true
 	}
@@ -83,11 +100,30 @@ export function findLinkPages(
 	if (own === undefined) return { pages: [], hosts: [], linksKept: 0, frontOnly: [] }
 	const kommuneDomain = getDomain(own)
 	const brregHosts = new Set(
-		discovery.units.flatMap((u) => {
-			const h = u.website === undefined ? undefined : siteHost(u.website)
-			return h === undefined ? [] : [h]
-		})
+		discovery.units.flatMap((u) => (u.website === undefined ? [] : (siteHost(u.website) ?? [])))
 	)
+	const names = kommuneNames(discovery)
+	// Header and footer links repeat on every page: each host is judged, and each link text and
+	// host pair matched, once per kommune.
+	const droppedHosts = new Map<string, boolean>()
+	const isDropped = (host: string) => {
+		let d = droppedHosts.get(host)
+		if (d === undefined) {
+			d = dropped(host, kommuneDomain, brregHosts, notOwnSite)
+			droppedHosts.set(host, d)
+		}
+		return d
+	}
+	const named = new Map<string, ReturnType<typeof namedUnits>>()
+	const namedBy = (text: string, host: string) => {
+		const key = `${host}\u0000${text}`
+		let n = named.get(key)
+		if (n === undefined) {
+			n = namedUnits(text, host, names)
+			named.set(key, n)
+		}
+		return n
+	}
 	const known = new Set(
 		discovery.pages.filter((p) => p.from !== "link").map((p) => normaliseUrl(p.url))
 	)
@@ -120,9 +156,9 @@ export function findLinkPages(
 			// The allow list's own test: no port, no user info, no IP address, a registrable domain.
 			// Anything else the crawler refuses, and a credential in it must not reach a file.
 			const host = httpsHost(link.href)
-			if (host === undefined || dropped(host, kommuneDomain, brregHosts, notOwnSite)) return
+			if (host === undefined || isDropped(host)) return
 			const text = $(el).text().replace(/\s+/g, " ").trim()
-			const { orgs, byHost } = namedUnits(text, host, discovery)
+			const { orgs, byHost } = namedBy(text, host)
 			if (orgs.length === 0) return
 			linksKept++
 			add(link.href, orgs, false)
@@ -132,9 +168,12 @@ export function findLinkPages(
 	}
 	const entries = [...byKey.values()]
 	return {
-		pages: entries
-			.map((e): DiscoveredPage => ({ url: e.url, from: "link", linkedUnits: [...e.orgs].sort() }))
-			.sort((x, y) => (x.url < y.url ? -1 : x.url > y.url ? 1 : 0)),
+		// URLs are unique here (keyed by normaliseUrl), so sortPages only sorts.
+		pages: sortPages(
+			entries.map(
+				(e): DiscoveredPage => ({ url: e.url, from: "link", linkedUnits: [...e.orgs].sort() })
+			)
+		),
 		hosts: [...hosts]
 			.map(([host, anchorOnly]) => ({ host, anchorOnly }))
 			.sort((x, y) => (x.host < y.host ? -1 : 1)),

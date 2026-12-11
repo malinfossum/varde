@@ -68,8 +68,9 @@ export function resumeFilter(
 ): string[] {
 	return urls.filter((url) => {
 		const entry = cache.get(url)
-		if (entry === undefined || cache.read(entry) === undefined) return true
-		return !keptByResume(entry, runId, nowMs)
+		// Age first: a stale copy is fetched again whatever its file holds, so it is never read.
+		if (entry === undefined || !keptByResume(entry, runId, nowMs)) return true
+		return cache.read(entry) === undefined
 	})
 }
 
