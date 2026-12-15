@@ -81,16 +81,6 @@ Phone and hours still match: the own page prints "91 71 33 38" (the seed groups 
 as 917 13 338) and "Vi har telefontid: Mandag og onsdag fra klokken 11.30 til 13.00". This pass
 read only the address, so LastVerified does not move.
 
-## Noted, not changed
-
-- Row 17's opening hours read "Hverdager 09:00–15:00". The Housing First page gives
-  "Mandag til fredag kl. 08.00-15.30." as opening hours and "Hverdager kl. 09.00-15.00" as phone
-  hours. The seed matches the phone hours.
-- Row 225's first sentence says "for deg med rusutfordringer". The page says "for personer over
-  18 år med alvorlige og langvarige rusproblemer", so the seed leaves out the age limit.
-- Row 225's Website is `https://www.oslo.kommune.no`, the front page of the kommune, not the
-  Prindsen page.
-
 ## Row 15: Website (15.12.2026)
 
 | # | Name | Kommune | Field | Old value | New value | Source URL | Verified |
@@ -110,3 +100,15 @@ The page holds no text beyond the heading and those links. The details sit one c
 og tidsavgrenset tilbud til deg fra 16 år". The index does not link to that page, so the
 Website follows the index link, as for row 17. This pass read only the Website, so LastVerified
 does not move.
+
+## Noted, not changed
+
+- Row 17's opening hours read "Hverdager 09:00–15:00". The Housing First page gives
+  "Mandag til fredag kl. 08.00-15.30." as opening hours and "Hverdager kl. 09.00-15.00" as phone
+  hours. The seed matches the phone hours.
+- Row 225's first sentence says "for deg med rusutfordringer". The page says "for personer over
+  18 år med alvorlige og langvarige rusproblemer", so the seed leaves out the age limit.
+- Row 225's Website is `https://www.oslo.kommune.no`, the front page of the kommune, not the
+  Prindsen page.
+- Row 18 (Oppfølgingsteamet, Lillehammer kommune) still has the department index as its Website,
+  as rows 15 and 17 had. This doc did not check it.
