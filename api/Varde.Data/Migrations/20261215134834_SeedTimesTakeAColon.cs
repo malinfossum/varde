@@ -350,15 +350,15 @@ namespace Varde.Data.Migrations
                 table: "ResourceTranslations",
                 keyColumn: "Id",
                 keyValue: 105,
-                column: "OpeningHours",
-                value: "Drop-in mandag–fredag 11:00–15:00. Telefontid hverdager 09:00–15:00. Drop-in økonomirådgivning onsdager 09:00–11:00");
+                columns: new[] { "Description", "OpeningHours" },
+                values: new object[] { "Nav-kontoret for deg som bor i bydel Sagene, med hjelp til økonomisk sosialhjelp, arbeid, bolig og andre sosiale tjenester. Hver onsdag er det drop-in for økonomirådgivning kl. 09:00–11:00.", "Drop-in mandag–fredag 11:00–15:00. Telefontid hverdager 09:00–15:00. Drop-in økonomirådgivning onsdager 09:00–11:00" });
 
             migrationBuilder.UpdateData(
                 table: "ResourceTranslations",
                 keyColumn: "Id",
                 keyValue: 106,
-                column: "OpeningHours",
-                value: "Drop-in Monday–Friday 11:00–15:00. Phone hours weekdays 09:00–15:00. Money-advice drop-in Wednesdays 09:00–11:00");
+                columns: new[] { "Description", "OpeningHours" },
+                values: new object[] { "The Nav office for people living in the Sagene district, with help on financial assistance, work, housing and other social services. Every Wednesday there is a drop-in for money advice, 09:00–11:00.", "Drop-in Monday–Friday 11:00–15:00. Phone hours weekdays 09:00–15:00. Money-advice drop-in Wednesdays 09:00–11:00" });
 
             migrationBuilder.UpdateData(
                 table: "ResourceTranslations",
@@ -575,7 +575,7 @@ namespace Varde.Data.Migrations
                 keyColumn: "Id",
                 keyValue: 191,
                 columns: new[] { "Description", "OpeningHours" },
-                values: new object[] { "Møteplass i Hamar sentrum som kobler folk i nærmiljøet, med grupper, kafeer og tjenester. Her holder blant annet Skeiv kafé ungdom (onsdager 18:00–21:00) til, for 13 til 19 år.", "Man-tor kl 10:00–15:00; Fre kl 10:00–13:00" });
+                values: new object[] { "Møteplass i Hamar sentrum som kobler folk i nærmiljøet, med grupper, kafeer og tjenester. Her holder blant annet Skeiv kafé ungdom (onsdager 18:00–21:00) til, for 13 til 19 år.", "Man-tor kl. 10:00–15:00; Fre kl. 10:00–13:00" });
 
             migrationBuilder.UpdateData(
                 table: "ResourceTranslations",
@@ -631,7 +631,14 @@ namespace Varde.Data.Migrations
                 keyColumn: "Id",
                 keyValue: 199,
                 column: "OpeningHours",
-                value: "Mandag til fredag: 08:00 til 16:00");
+                value: "Mandag til fredag: 08:00–16:00");
+
+            migrationBuilder.UpdateData(
+                table: "ResourceTranslations",
+                keyColumn: "Id",
+                keyValue: 200,
+                column: "OpeningHours",
+                value: "Monday to Friday: 08:00–16:00");
 
             migrationBuilder.UpdateData(
                 table: "ResourceTranslations",
@@ -692,44 +699,65 @@ namespace Varde.Data.Migrations
             migrationBuilder.UpdateData(
                 table: "ResourceTranslations",
                 keyColumn: "Id",
+                keyValue: 213,
+                column: "OpeningHours",
+                value: "hver onsdag kl. 16:00");
+
+            migrationBuilder.UpdateData(
+                table: "ResourceTranslations",
+                keyColumn: "Id",
                 keyValue: 215,
                 column: "OpeningHours",
-                value: "Hver lørdag kl 09:30");
+                value: "Hver lørdag kl. 09:30");
 
             migrationBuilder.UpdateData(
                 table: "ResourceTranslations",
                 keyColumn: "Id",
                 keyValue: 217,
                 column: "OpeningHours",
-                value: "Mandag og fredag: klokken 09:30 til 15:00; Onsdager: klokken 09:30–15:00 denne dagen er det tur fra 11:30–15:00");
+                value: "Mandag og fredag: kl. 09:30–15:00; Onsdager: kl. 09:30–15:00, denne dagen er det tur kl. 11:30–15:00");
 
             migrationBuilder.UpdateData(
                 table: "ResourceTranslations",
                 keyColumn: "Id",
                 keyValue: 218,
                 column: "OpeningHours",
-                value: "Monday and Friday: 09:30 to 15:00; Wednesday: 09:30–15:00, on this day there is a trip from 11:30–15:00");
+                value: "Monday and Friday: 09:30–15:00; Wednesday: 09:30–15:00, on this day there is a trip 11:30–15:00");
 
             migrationBuilder.UpdateData(
                 table: "ResourceTranslations",
                 keyColumn: "Id",
                 keyValue: 219,
                 column: "OpeningHours",
-                value: "Mandager og torsdager fra 11:00 til 13:00 hele året");
+                value: "Mandager og torsdager kl. 11:00–13:00 hele året");
+
+            migrationBuilder.UpdateData(
+                table: "ResourceTranslations",
+                keyColumn: "Id",
+                keyValue: 220,
+                column: "OpeningHours",
+                value: "Mondays and Thursdays 11:00–13:00 all year");
 
             migrationBuilder.UpdateData(
                 table: "ResourceTranslations",
                 keyColumn: "Id",
                 keyValue: 221,
                 column: "OpeningHours",
-                value: "Vår kjernetid er fra mandag til torsdag 10:00 til 14:00. Fredag fra 10:00 til 13:00.");
+                value: "Vår kjernetid er fra mandag til torsdag kl. 10:00–14:00. Fredag kl. 10:00–13:00.");
+
+            migrationBuilder.UpdateData(
+                table: "ResourceTranslations",
+                keyColumn: "Id",
+                keyValue: 222,
+                column: "OpeningHours",
+                value: "Our core hours are Monday to Thursday 10:00–14:00. Friday 10:00–13:00.");
 
             migrationBuilder.UpdateData(
                 table: "ResourceTranslations",
                 keyColumn: "Id",
                 keyValue: 223,
                 column: "OpeningHours",
-                value: "Onsdagstreffen: Onsdager (kl.10:30 for trim) kl.11:00–13:00; Barnas Røde Kors: Onsdager 18:00–19:30; Norsktrening: Tirsdager 17:00–19:00");
+                value: "Onsdagstreffen: Onsdager (kl. 10:30 for trim) kl. 11:00–13:00; Barnas Røde Kors: Onsdager 18:00–19:30; Norsktrening: Tirsdager 17:00–19:00");
 
             migrationBuilder.UpdateData(
                 table: "ResourceTranslations",
@@ -757,7 +785,7 @@ namespace Varde.Data.Migrations
                 keyColumn: "Id",
                 keyValue: 227,
                 column: "OpeningHours",
-                value: "Mandag – fredag kl 08:00–15:30");
+                value: "Mandag – fredag kl. 08:00–15:30");
 
             migrationBuilder.UpdateData(
                 table: "ResourceTranslations",
@@ -778,7 +806,7 @@ namespace Varde.Data.Migrations
                 keyColumn: "Id",
                 keyValue: 230,
                 column: "Description",
-                value: "The volunteer centre in central Gjøvik is a meeting place that connects people in the local community. Regular offers include Globus café (Monday, Tuesday, Wednesday and Friday 11:00–15:00 and Thursdays 11:00–13:00), a coffee meeting at Sørbyen care centre (Thursdays 11:00–13:00, coffee and waffle 30 kr, no sign-up), a knitting café (Mondays in even weeks 11:00–14:00, refreshments 20 kr), a walking group (Tuesdays from 11:00), Kom og spis (Wednesdays, 120 kr, sign-up required) and free legal advice every other Wednesday 18:00–20:00.");
+                value: "The volunteer center in central Gjøvik is a meeting place that connects people in the local community. Regular offers include Globus café (Monday, Tuesday, Wednesday and Friday 11:00–15:00 and Thursdays 11:00–13:00), a coffee meeting at Sørbyen care center (Thursdays 11:00–13:00, coffee and waffle 30 kr, no sign-up), a knitting café (Mondays in even weeks 11:00–14:00, refreshments 20 kr), a walking group (Tuesdays from 11:00), Kom og spis (Wednesdays, 120 kr, sign-up required) and free legal advice every other Wednesday 18:00–20:00.");
 
             migrationBuilder.UpdateData(
                 table: "ResourceTranslations",
@@ -890,21 +918,21 @@ namespace Varde.Data.Migrations
                 keyColumn: "Id",
                 keyValue: 248,
                 columns: new[] { "Description", "OpeningHours" },
-                values: new object[] { "A volunteer centre in Moelv with regular meetings such as the Tuesday café every Tuesday 11:00–13:00 and a knitting café and hobby meeting every Thursday 11:00–13:00. Everyone is welcome, and coffee, waffles and rolls are sold at the café.", "Monday to Friday is our core time, 10:00–14:00." });
+                values: new object[] { "A volunteer center in Moelv with regular meetings such as the Tuesday café every Tuesday 11:00–13:00 and a knitting café and hobby meeting every Thursday 11:00–13:00. Everyone is welcome, and coffee, waffles and rolls are sold at the café.", "Monday to Friday is our core time, 10:00–14:00." });
 
             migrationBuilder.UpdateData(
                 table: "ResourceTranslations",
                 keyColumn: "Id",
                 keyValue: 249,
                 column: "OpeningHours",
-                value: "Tirsdager fra kl. 18:00–20:00");
+                value: "Tirsdager kl. 18:00–20:00");
 
             migrationBuilder.UpdateData(
                 table: "ResourceTranslations",
                 keyColumn: "Id",
                 keyValue: 250,
                 column: "OpeningHours",
-                value: "Tuesdays from 18:00–20:00");
+                value: "Tuesdays 18:00–20:00");
 
             migrationBuilder.UpdateData(
                 table: "ResourceTranslations",
@@ -995,14 +1023,21 @@ namespace Varde.Data.Migrations
                 keyColumn: "Id",
                 keyValue: 265,
                 column: "OpeningHours",
-                value: "Hver onsdag er det tilbud om fysisk aktivitet i Løtenhallen fra kl. 14:00–15:00.");
+                value: "Hver onsdag er det tilbud om fysisk aktivitet i Løtenhallen kl. 14:00–15:00.");
 
             migrationBuilder.UpdateData(
                 table: "ResourceTranslations",
                 keyColumn: "Id",
                 keyValue: 266,
                 column: "OpeningHours",
-                value: "Every Wednesday there is physical activity in Løtenhallen from 14:00–15:00.");
+                value: "Every Wednesday there is physical activity in Løtenhallen, 14:00–15:00.");
+
+            migrationBuilder.UpdateData(
+                table: "ResourceTranslations",
+                keyColumn: "Id",
+                keyValue: 269,
+                column: "OpeningHours",
+                value: "Frivilligkaféen: Åpningstiden er mellom kl. 10:00 og 14:00");
 
             migrationBuilder.UpdateData(
                 table: "ResourceTranslations",
@@ -1390,15 +1425,15 @@ namespace Varde.Data.Migrations
                 table: "ResourceTranslations",
                 keyColumn: "Id",
                 keyValue: 105,
-                column: "OpeningHours",
-                value: "Drop-in mandag–fredag 11.00–15.00. Telefontid hverdager 9–15. Drop-in økonomirådgivning onsdager 9–11");
+                columns: new[] { "Description", "OpeningHours" },
+                values: new object[] { "Nav-kontoret for deg som bor i bydel Sagene, med hjelp til økonomisk sosialhjelp, arbeid, bolig og andre sosiale tjenester. Hver onsdag er det drop-in for økonomirådgivning fra klokken 9 til 11.", "Drop-in mandag–fredag 11.00–15.00. Telefontid hverdager 9–15. Drop-in økonomirådgivning onsdager 9–11" });
 
             migrationBuilder.UpdateData(
                 table: "ResourceTranslations",
                 keyColumn: "Id",
                 keyValue: 106,
-                column: "OpeningHours",
-                value: "Drop-in Monday–Friday 11.00–15.00. Phone hours weekdays 9–15. Money-advice drop-in Wednesdays 9–11");
+                columns: new[] { "Description", "OpeningHours" },
+                values: new object[] { "The Nav office for people living in the Sagene district, with help on financial assistance, work, housing and other social services. Every Wednesday there is a drop-in for money advice from 9 to 11.", "Drop-in Monday–Friday 11.00–15.00. Phone hours weekdays 9–15. Money-advice drop-in Wednesdays 9–11" });
 
             migrationBuilder.UpdateData(
                 table: "ResourceTranslations",
@@ -1676,6 +1711,13 @@ namespace Varde.Data.Migrations
             migrationBuilder.UpdateData(
                 table: "ResourceTranslations",
                 keyColumn: "Id",
+                keyValue: 200,
+                column: "OpeningHours",
+                value: "Monday to Friday: 08:00 to 16:00");
+
+            migrationBuilder.UpdateData(
+                table: "ResourceTranslations",
+                keyColumn: "Id",
                 keyValue: 205,
                 column: "OpeningHours",
                 value: "Man., tors. og fred.: kl. 13.00-18.00.");
@@ -1732,6 +1774,13 @@ namespace Varde.Data.Migrations
             migrationBuilder.UpdateData(
                 table: "ResourceTranslations",
                 keyColumn: "Id",
+                keyValue: 213,
+                column: "OpeningHours",
+                value: "hver onsdag kl 16:00");
+
+            migrationBuilder.UpdateData(
+                table: "ResourceTranslations",
+                keyColumn: "Id",
                 keyValue: 215,
                 column: "OpeningHours",
                 value: "Hver lørdag kl 09.30");
@@ -1760,9 +1809,23 @@ namespace Varde.Data.Migrations
             migrationBuilder.UpdateData(
                 table: "ResourceTranslations",
                 keyColumn: "Id",
+                keyValue: 220,
+                column: "OpeningHours",
+                value: "Mondays and Thursdays from 11:00 to 13:00 all year");
+
+            migrationBuilder.UpdateData(
+                table: "ResourceTranslations",
+                keyColumn: "Id",
                 keyValue: 221,
                 column: "OpeningHours",
                 value: "Vår kjernetid er fra mandag til torsdag 10.00 til 14.00. Fredag fra 10.00 til 13.00.");
+
+            migrationBuilder.UpdateData(
+                table: "ResourceTranslations",
+                keyColumn: "Id",
+                keyValue: 222,
+                column: "OpeningHours",
+                value: "Our core hours are Monday to Thursday 10:00 to 14:00. Friday from 10:00 to 13:00.");
 
             migrationBuilder.UpdateData(
                 table: "ResourceTranslations",
@@ -2043,6 +2106,13 @@ namespace Varde.Data.Migrations
                 keyValue: 266,
                 column: "OpeningHours",
                 value: "Every Wednesday there is physical activity in Løtenhallen from 14.00-15.00.");
+
+            migrationBuilder.UpdateData(
+                table: "ResourceTranslations",
+                keyColumn: "Id",
+                keyValue: 269,
+                column: "OpeningHours",
+                value: "Frivilligkaféen: Åpningstiden er mellom kl 10:00 og 14:00");
 
             migrationBuilder.UpdateData(
                 table: "ResourceTranslations",

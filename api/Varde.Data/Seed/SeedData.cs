@@ -2847,7 +2847,7 @@ public static class SeedData
                 Id = 105,
                 ResourceId = 209,
                 LanguageCode = "nb",
-                Description = "Nav-kontoret for deg som bor i bydel Sagene, med hjelp til økonomisk sosialhjelp, arbeid, bolig og andre sosiale tjenester. Hver onsdag er det drop-in for økonomirådgivning fra klokken 9 til 11.",
+                Description = "Nav-kontoret for deg som bor i bydel Sagene, med hjelp til økonomisk sosialhjelp, arbeid, bolig og andre sosiale tjenester. Hver onsdag er det drop-in for økonomirådgivning kl. 09:00–11:00.",
                 OpeningHours = "Drop-in mandag–fredag 11:00–15:00. Telefontid hverdager 09:00–15:00. Drop-in økonomirådgivning onsdager 09:00–11:00",
             },
             new ResourceTranslation
@@ -2855,7 +2855,7 @@ public static class SeedData
                 Id = 106,
                 ResourceId = 209,
                 LanguageCode = "en",
-                Description = "The Nav office for people living in the Sagene district, with help on financial assistance, work, housing and other social services. Every Wednesday there is a drop-in for money advice from 9 to 11.",
+                Description = "The Nav office for people living in the Sagene district, with help on financial assistance, work, housing and other social services. Every Wednesday there is a drop-in for money advice, 09:00–11:00.",
                 OpeningHours = "Drop-in Monday–Friday 11:00–15:00. Phone hours weekdays 09:00–15:00. Money-advice drop-in Wednesdays 09:00–11:00",
             },
             new ResourceTranslation
@@ -3526,7 +3526,7 @@ public static class SeedData
                 ResourceId = 302,
                 LanguageCode = "nb",
                 Description = "Møteplass i Hamar sentrum som kobler folk i nærmiljøet, med grupper, kafeer og tjenester. Her holder blant annet Skeiv kafé ungdom (onsdager 18:00–21:00) til, for 13 til 19 år.",
-                OpeningHours = "Man-tor kl 10:00–15:00; Fre kl 10:00–13:00",
+                OpeningHours = "Man-tor kl. 10:00–15:00; Fre kl. 10:00–13:00",
             },
             new ResourceTranslation
             {
@@ -3590,7 +3590,7 @@ public static class SeedData
                 ResourceId = 306,
                 LanguageCode = "nb",
                 Description = "Møtested for familier med barn mellom 0 og 16 år og gravide, med lek, felles kjøkken, aktiviteter og samtaler. Du kan ta kontakt selv uten henvisning.",
-                OpeningHours = "Mandag til fredag: 08:00 til 16:00",
+                OpeningHours = "Mandag til fredag: 08:00–16:00",
                 CostNote = "Gratis lavterskeltilbud",
             },
             new ResourceTranslation
@@ -3599,7 +3599,7 @@ public static class SeedData
                 ResourceId = 306,
                 LanguageCode = "en",
                 Description = "A meeting place for families with children aged 0 to 16 and pregnant women, with play rooms, a shared kitchen, activities and conversations. You can get in touch yourself without a referral.",
-                OpeningHours = "Monday to Friday: 08:00 to 16:00",
+                OpeningHours = "Monday to Friday: 08:00–16:00",
                 CostNote = "Free low-threshold service",
             },
             new ResourceTranslation
@@ -3706,7 +3706,7 @@ public static class SeedData
                 ResourceId = 313,
                 LanguageCode = "nb",
                 Description = "Spillforening i Hamar for brettspill, rollespill, kortspill og miniatyrspill. Hver onsdag er det sosial brettspilling i Foajeen på Hamar Kulturhus, og alle er velkomne, også nybegynnere.",
-                OpeningHours = "hver onsdag kl 16:00",
+                OpeningHours = "hver onsdag kl. 16:00",
                 CostNote = "Spillkveldene våre på onsdager er helt gratis å delta på.",
             },
             new ResourceTranslation
@@ -3724,7 +3724,7 @@ public static class SeedData
                 ResourceId = 314,
                 LanguageCode = "nb",
                 Description = "Gratis ukentlig gå-, jogge- eller løpetilbud i Ankerskogen. Barn under 11 år kan løpe sammen med en voksen.",
-                OpeningHours = "Hver lørdag kl 09:30",
+                OpeningHours = "Hver lørdag kl. 09:30",
                 CostNote = "Gratis tilbud.",
             },
             new ResourceTranslation
@@ -3742,7 +3742,7 @@ public static class SeedData
                 ResourceId = 315,
                 LanguageCode = "nb",
                 Description = "Kommunalt møtested i Storgata 9B for deg over 18 år som har erfaring med psykiske helseutfordringer og vil være med i et fellesskap med aktivitet og struktur. Du kan komme som du er, uten påmelding.",
-                OpeningHours = "Mandag og fredag: klokken 09:30 til 15:00; Onsdager: klokken 09:30–15:00 denne dagen er det tur fra 11:30–15:00",
+                OpeningHours = "Mandag og fredag: kl. 09:30–15:00; Onsdager: kl. 09:30–15:00, denne dagen er det tur kl. 11:30–15:00",
                 CostNote = "Tilbudet er gratis, og du trenger ikke melde deg på.",
             },
             new ResourceTranslation
@@ -3751,7 +3751,7 @@ public static class SeedData
                 ResourceId = 315,
                 LanguageCode = "en",
                 Description = "A municipal meeting place at Storgata 9B for people over 18 who have experience with mental health challenges and want to take part in a community with activity and structure. You can come as you are, without signing up.",
-                OpeningHours = "Monday and Friday: 09:30 to 15:00; Wednesday: 09:30–15:00, on this day there is a trip from 11:30–15:00",
+                OpeningHours = "Monday and Friday: 09:30–15:00; Wednesday: 09:30–15:00, on this day there is a trip 11:30–15:00",
                 CostNote = "The service is free, and you do not need to sign up.",
             },
             new ResourceTranslation
@@ -3760,7 +3760,7 @@ public static class SeedData
                 ResourceId = 316,
                 LanguageCode = "nb",
                 Description = "Drop-in-tilbud i Gamlevegen 101 for deg som har rusutfordringer eller er pårørende. Du kan komme innom for lunsj og en prat, få veiledning og hjelp med praktiske ting, og hente brukerutstyr. Det kreves ikke rusfrihet.",
-                OpeningHours = "Mandager og torsdager fra 11:00 til 13:00 hele året",
+                OpeningHours = "Mandager og torsdager kl. 11:00–13:00 hele året",
                 CostNote = "Tilbudet er gratis",
             },
             new ResourceTranslation
@@ -3769,7 +3769,7 @@ public static class SeedData
                 ResourceId = 316,
                 LanguageCode = "en",
                 Description = "A drop-in service at Gamlevegen 101 for people with substance use challenges and their relatives. You can come by for lunch and a chat, get guidance and help with practical things, and collect user equipment. You do not need to be drug-free.",
-                OpeningHours = "Mondays and Thursdays from 11:00 to 13:00 all year",
+                OpeningHours = "Mondays and Thursdays 11:00–13:00 all year",
                 CostNote = "The service is free",
             },
             new ResourceTranslation
@@ -3778,7 +3778,7 @@ public static class SeedData
                 ResourceId = 317,
                 LanguageCode = "nb",
                 Description = "Møteplass i Lillehammer sentrum der du kan komme innom for kaffe og prat, kortspill, håndarbeid, språkkafé og andre fellesskap. Frivillige kan også hjelpe med besøksvenn, følge til lege, data og mobil, og skjemaer og brev fra det offentlige.",
-                OpeningHours = "Vår kjernetid er fra mandag til torsdag 10:00 til 14:00. Fredag fra 10:00 til 13:00.",
+                OpeningHours = "Vår kjernetid er fra mandag til torsdag kl. 10:00–14:00. Fredag kl. 10:00–13:00.",
                 CostNote = "Alle våre aktiviteter er gratis og krever ingen påmelding. Vi tar 5 kroner for A4, 10 kr for A3, laminering/fotopapir 15 kroner.",
             },
             new ResourceTranslation
@@ -3787,7 +3787,7 @@ public static class SeedData
                 ResourceId = 317,
                 LanguageCode = "en",
                 Description = "A meeting place in central Lillehammer where you can drop in for coffee and a chat, card games, handicrafts, a language café and other social groups. Volunteers can also help with a visiting friend, accompaniment to the doctor, computers and phones, and forms and letters from public bodies.",
-                OpeningHours = "Our core hours are Monday to Thursday 10:00 to 14:00. Friday from 10:00 to 13:00.",
+                OpeningHours = "Our core hours are Monday to Thursday 10:00–14:00. Friday 10:00–13:00.",
                 CostNote = "All our activities are free and need no sign-up. We charge 5 kroner for A4, 10 kr for A3, 15 kroner for laminating/photo paper.",
             },
             new ResourceTranslation
@@ -3796,7 +3796,7 @@ public static class SeedData
                 ResourceId = 318,
                 LanguageCode = "nb",
                 Description = "Lokalforeningen har faste møteplasser: Onsdagstreffen for seniorer med trim, kaffe og vafler, Barnas Røde Kors for barn i 1. til 7. klasse, og Norsktrening for deg som vil øve norsk. Besøksvenn-tilbudet er for deg som kjenner deg ensom.",
-                OpeningHours = "Onsdagstreffen: Onsdager (kl.10:30 for trim) kl.11:00–13:00; Barnas Røde Kors: Onsdager 18:00–19:30; Norsktrening: Tirsdager 17:00–19:00",
+                OpeningHours = "Onsdagstreffen: Onsdager (kl. 10:30 for trim) kl. 11:00–13:00; Barnas Røde Kors: Onsdager 18:00–19:30; Norsktrening: Tirsdager 17:00–19:00",
             },
             new ResourceTranslation
             {
@@ -3828,7 +3828,7 @@ public static class SeedData
                 ResourceId = 321,
                 LanguageCode = "nb",
                 Description = "Arbeidsfellesskap for deg som er 16 år eller eldre og har eller har hatt en psykisk helseutfordring. Du blir medlem gratis, uten henvisning, og kan bruke huset til arbeid, studier og sosialt fellesskap.",
-                OpeningHours = "Mandag – fredag kl 08:00–15:30",
+                OpeningHours = "Mandag – fredag kl. 08:00–15:30",
                 CostNote = "Å være medlem på Fontenehuset koster ingenting.",
             },
             new ResourceTranslation
@@ -3852,7 +3852,7 @@ public static class SeedData
                 Id = 230,
                 ResourceId = 322,
                 LanguageCode = "en",
-                Description = "The volunteer centre in central Gjøvik is a meeting place that connects people in the local community. Regular offers include Globus café (Monday, Tuesday, Wednesday and Friday 11:00–15:00 and Thursdays 11:00–13:00), a coffee meeting at Sørbyen care centre (Thursdays 11:00–13:00, coffee and waffle 30 kr, no sign-up), a knitting café (Mondays in even weeks 11:00–14:00, refreshments 20 kr), a walking group (Tuesdays from 11:00), Kom og spis (Wednesdays, 120 kr, sign-up required) and free legal advice every other Wednesday 18:00–20:00.",
+                Description = "The volunteer center in central Gjøvik is a meeting place that connects people in the local community. Regular offers include Globus café (Monday, Tuesday, Wednesday and Friday 11:00–15:00 and Thursdays 11:00–13:00), a coffee meeting at Sørbyen care center (Thursdays 11:00–13:00, coffee and waffle 30 kr, no sign-up), a knitting café (Mondays in even weeks 11:00–14:00, refreshments 20 kr), a walking group (Tuesdays from 11:00), Kom og spis (Wednesdays, 120 kr, sign-up required) and free legal advice every other Wednesday 18:00–20:00.",
             },
             new ResourceTranslation
             {
@@ -3997,7 +3997,7 @@ public static class SeedData
                 Id = 248,
                 ResourceId = 332,
                 LanguageCode = "en",
-                Description = "A volunteer centre in Moelv with regular meetings such as the Tuesday café every Tuesday 11:00–13:00 and a knitting café and hobby meeting every Thursday 11:00–13:00. Everyone is welcome, and coffee, waffles and rolls are sold at the café.",
+                Description = "A volunteer center in Moelv with regular meetings such as the Tuesday café every Tuesday 11:00–13:00 and a knitting café and hobby meeting every Thursday 11:00–13:00. Everyone is welcome, and coffee, waffles and rolls are sold at the café.",
                 OpeningHours = "Monday to Friday is our core time, 10:00–14:00.",
             },
             new ResourceTranslation
@@ -4006,7 +4006,7 @@ public static class SeedData
                 ResourceId = 333,
                 LanguageCode = "nb",
                 Description = "Åpen møteplass i Moelv der du kan øve muntlig norsk og bli kjent med andre, uansett hvor mye norsk du kan fra før. Du trenger ikke melde deg på, du møter bare opp på Kilde Skole.",
-                OpeningHours = "Tirsdager fra kl. 18:00–20:00",
+                OpeningHours = "Tirsdager kl. 18:00–20:00",
             },
             new ResourceTranslation
             {
@@ -4014,7 +4014,7 @@ public static class SeedData
                 ResourceId = 333,
                 LanguageCode = "en",
                 Description = "An open meeting place in Moelv where you can practise spoken Norwegian and get to know others, whatever your level of Norwegian. You do not need to sign up, you just turn up at Kilde Skole.",
-                OpeningHours = "Tuesdays from 18:00–20:00",
+                OpeningHours = "Tuesdays 18:00–20:00",
             },
             new ResourceTranslation
             {
@@ -4136,7 +4136,7 @@ public static class SeedData
                 ResourceId = 341,
                 LanguageCode = "nb",
                 Description = "Fysisk aktivitet i Løtenhallen med lekbetonte aktiviteter som lagleker, stafetter og lett styrketrening, drevet av psykisk helse- og rustjenesten. Aktivitetene tilpasses slik at alle kan delta.",
-                OpeningHours = "Hver onsdag er det tilbud om fysisk aktivitet i Løtenhallen fra kl. 14:00–15:00.",
+                OpeningHours = "Hver onsdag er det tilbud om fysisk aktivitet i Løtenhallen kl. 14:00–15:00.",
             },
             new ResourceTranslation
             {
@@ -4144,7 +4144,7 @@ public static class SeedData
                 ResourceId = 341,
                 LanguageCode = "en",
                 Description = "Physical activity in Løtenhallen with playful activities such as team games, relay races and light strength training, run by the mental health and substance use service. The activities are adapted so that everyone can take part.",
-                OpeningHours = "Every Wednesday there is physical activity in Løtenhallen from 14:00–15:00.",
+                OpeningHours = "Every Wednesday there is physical activity in Løtenhallen, 14:00–15:00.",
             },
             new ResourceTranslation
             {
@@ -4168,7 +4168,7 @@ public static class SeedData
                 ResourceId = 343,
                 LanguageCode = "nb",
                 Description = "Frivilligsentral med åpen frivilligkafé alle hverdager og grupper som hobbyklubb, trimgruppe og språkkafé. Du kan komme innom for en kaffe, en prat eller for å delta i aktivitetene.",
-                OpeningHours = "Frivilligkaféen: Åpningstiden er mellom kl 10:00 og 14:00",
+                OpeningHours = "Frivilligkaféen: Åpningstiden er mellom kl. 10:00 og 14:00",
             },
             new ResourceTranslation
             {

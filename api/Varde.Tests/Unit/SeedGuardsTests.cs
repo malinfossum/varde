@@ -105,6 +105,9 @@ public class SeedGuardsTests
             Hours(6, "Telefontid 08-15:30, klubb for 5 - 7. trinn"),
             Hours(7, "mandag til fredag kl.10.00", "Kafé annenhver mandag kl. 10-12"),
             Hours(8, "Stengt 17.05"),
+            Hours(9, "Mandag 08:00 til 16:00, Monday 08:00 to 16:00"),
+            Hours(10, "Man-tor kl 10:00–15:00", "Onsdager (kl.10:30 for trim) kl. 11:00–13:00"),
+            Hours(11, "Drop-in fra klokken 9", "Tur fra 11:30–15:00, trip from kl. 11:30–15:00, fra kl. 11:00"),
         ];
 
         Assert.Equal(
@@ -116,8 +119,16 @@ public class SeedGuardsTests
                 "row 5 nb OpeningHours: \"08:00-15:30\" takes an en dash with no spaces",
                 "row 6 nb OpeningHours: \"08-15:30\" takes minutes at both ends",
                 "row 7 nb OpeningHours: \"10.00\" takes a colon",
+                "row 7 nb OpeningHours: \"kl.10\" takes \"kl.\" and a space",
                 "row 7 nb Description: \"kl. 10-12\" takes minutes at both ends",
                 "row 8 nb OpeningHours: \"17.05\" takes a colon",
+                "row 9 nb OpeningHours: \"08:00 til 16:00\" takes an en dash with no spaces",
+                "row 9 nb OpeningHours: \"08:00 to 16:00\" takes an en dash with no spaces",
+                "row 10 nb OpeningHours: \"kl 10:00\" takes \"kl.\" and a space",
+                "row 10 nb Description: \"kl.10:30\" takes \"kl.\" and a space",
+                "row 11 nb OpeningHours: \"klokken\" is written \"kl.\"",
+                "row 11 nb Description: \"fra 11:30–15:00\" takes the range without \"fra\" or \"from\"",
+                "row 11 nb Description: \"from kl. 11:30–15:00\" takes the range without \"fra\" or \"from\"",
             ],
             SeedGuards.TimeProblems(rows));
     }
