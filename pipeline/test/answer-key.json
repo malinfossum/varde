@@ -1,5 +1,5 @@
 {
-	"frozenOn": "2026-11-17",
+	"frozenOn": "2026-12-15",
 	"source": "https://varde.pages.dev/data/resources.nb.json",
 	"rows": [
 		{
@@ -373,9 +373,9 @@
 			],
 			"fields": {
 				"phone": "917 13 338",
-				"address": null,
+				"address": "Industrigata 17, 3. etg., 2619 Lillehammer",
 				"email": null,
-				"website": "https://lillehammer.kommune.no/helse-og-velferd/psykisk-helse-og-rus/",
+				"website": "https://lillehammer.kommune.no/helse-og-velferd/psykisk-helse-og-rus/rask-psykisk-helsehjelp/informasjon-om-rask-psykisk-helsehjelp/",
 				"chatUrl": null,
 				"openingHours": "Mandag og onsdag 11:30–13:00",
 				"cost": "free",
@@ -450,7 +450,7 @@
 				"phone": "902 43 733",
 				"address": "Industrigata 17, 3. etg., 2619 Lillehammer",
 				"email": null,
-				"website": "https://lillehammer.kommune.no/helse-og-velferd/psykisk-helse-og-rus/",
+				"website": "https://lillehammer.kommune.no/helse-og-velferd/psykisk-helse-og-rus/om-psykisk-helse-og-rus/kontaktinformasjon/",
 				"chatUrl": null,
 				"openingHours": "Hver dag 09:00–21:00",
 				"cost": "free",
@@ -2150,14 +2150,14 @@
 			"national": false,
 			"servedKommuner": [],
 			"parentId": null,
-			"name": "Familievernkontoret Homansbyen",
-			"nameEn": "Familievernkontoret Homansbyen",
+			"name": "Familievernkontoret Adamstuen",
+			"nameEn": "Familievernkontoret Adamstuen",
 			"categories": [
 				"familie-og-barn"
 			],
 			"fields": {
 				"phone": "466 16 660",
-				"address": "Oscars gate 20, 0352 Oslo",
+				"address": "Ullevålsveien 68, bygg 8, 0454 Oslo",
 				"email": null,
 				"website": "https://www.bufdir.no",
 				"chatUrl": null,
@@ -2565,7 +2565,7 @@
 			],
 			"fields": {
 				"phone": "918 21 211",
-				"address": "Stormyrveien 9, 2315 HAMAR",
+				"address": "Stormyrvegen 9, 2315 HAMAR",
 				"email": "hamar@redcross.no",
 				"website": "https://www.rodekors.no/lokalforeninger/hedmark/hamar/",
 				"chatUrl": null,
