@@ -145,6 +145,50 @@ public static partial class SeedGuards
     [GeneratedRegex(@"\b(?:[Ff]ra|[Ff]rom) (?:kl\. )?\d{1,2}:\d{2}–\d{1,2}:\d{2}")]
     private static partial Regex FromDashRange();
 
+    /// <summary>
+    /// English text uses US spelling: "center", never "centre". Checks the en opening hours,
+    /// description and cost note for the British forms in <see cref="UsSpellings"/>.
+    /// </summary>
+    public static List<string> SpellingProblems(IEnumerable<Resource> resources)
+    {
+        var problems = new List<string>();
+        foreach (var r in resources)
+            foreach (var t in r.Translations.Where(t => t.LanguageCode == "en"))
+                foreach (var (field, text) in new[] { ("OpeningHours", t.OpeningHours), ("Description", t.Description), ("CostNote", t.CostNote) })
+                {
+                    if (text is null) continue;
+                    foreach (Match m in BritishWord().Matches(text))
+                        problems.Add($"row {r.Id} en {field}: \"{m.Value}\" is spelled \"{UsSpellings[m.Value.ToLowerInvariant()]}\"");
+                }
+
+        return problems;
+    }
+
+    // British form to US form. Keep the keys in sync with BritishWord.
+    private static readonly Dictionary<string, string> UsSpellings = new()
+    {
+        ["centre"] = "center",
+        ["centres"] = "centers",
+        ["counselling"] = "counseling",
+        ["counsellor"] = "counselor",
+        ["practise"] = "practice",
+        ["organisation"] = "organization",
+        ["organisations"] = "organizations",
+        ["organised"] = "organized",
+        ["colour"] = "color",
+        ["behaviour"] = "behavior",
+        ["neighbourhood"] = "neighborhood",
+        ["licence"] = "license",
+        ["programme"] = "program",
+        ["travelling"] = "traveling",
+        ["cancelled"] = "canceled",
+        ["catalogue"] = "catalog",
+        ["enrolment"] = "enrollment",
+    };
+
+    [GeneratedRegex(@"\b(?:centres?|counselling|counsellor|practise|organisations?|organised|colour|behaviour|neighbourhood|licence|programme|travelling|cancelled|catalogue|enrolment)\b", RegexOptions.IgnoreCase)]
+    private static partial Regex BritishWord();
+
     /// <summary>Category 10 lists places in a kommune, so a member is never national and always has one.</summary>
     public static List<string> Category10Problems(IEnumerable<Resource> resources)
     {

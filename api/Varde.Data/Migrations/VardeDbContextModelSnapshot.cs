@@ -4259,7 +4259,7 @@ namespace Varde.Data.Migrations
                         {
                             Id = 20,
                             CostNote = "The service is free.",
-                            Description = "A free service offering counselling, couples therapy and mediation for families, couples and individuals. No referral is needed to book an appointment.",
+                            Description = "A free service offering counseling, couples therapy and mediation for families, couples and individuals. No referral is needed to book an appointment.",
                             LanguageCode = "en",
                             OpeningHours = "08:30–15:00, reduced in summer",
                             ResourceId = 10
@@ -4292,8 +4292,8 @@ namespace Varde.Data.Migrations
                         new
                         {
                             Id = 24,
-                            CostNote = "Hamar interkommunale krisesenter is a free 24-hour emergency centre.",
-                            Description = "A free 24-hour service for women, men, children and older people affected by violence in close relationships. The centre offers both protected accommodation and counselling for those who do not need to stay.",
+                            CostNote = "Hamar interkommunale krisesenter is a free 24-hour emergency center.",
+                            Description = "A free 24-hour service for women, men, children and older people affected by violence in close relationships. The center offers both protected accommodation and counseling for those who do not need to stay.",
                             LanguageCode = "en",
                             OpeningHours = "Open 24 hours",
                             ResourceId = 12
@@ -4309,7 +4309,7 @@ namespace Varde.Data.Migrations
                         new
                         {
                             Id = 26,
-                            Description = "The municipality's service for adults with mental health or substance use difficulties, offering counselling, follow-up and practical everyday support. You can make contact yourself, without a doctor's referral.",
+                            Description = "The municipality's service for adults with mental health or substance use difficulties, offering counseling, follow-up and practical everyday support. You can make contact yourself, without a doctor's referral.",
                             LanguageCode = "en",
                             OpeningHours = "Daytime only",
                             ResourceId = 13
@@ -4359,7 +4359,7 @@ namespace Varde.Data.Migrations
                         new
                         {
                             Id = 32,
-                            Description = "A crisis centre for women, men and children affected by violence in close relationships. The service is free.",
+                            Description = "A crisis center for women, men and children affected by violence in close relationships. The service is free.",
                             LanguageCode = "en",
                             OpeningHours = "Open 24 hours",
                             ResourceId = 16
@@ -4489,7 +4489,7 @@ namespace Varde.Data.Migrations
                         new
                         {
                             Id = 48,
-                            Description = "The municipality's service for adults with mental health or substance use difficulties, offering counselling, follow-up and practical everyday support. You can have up to four conversations without a referral.",
+                            Description = "The municipality's service for adults with mental health or substance use difficulties, offering counseling, follow-up and practical everyday support. You can have up to four conversations without a referral.",
                             LanguageCode = "en",
                             OpeningHours = "Reachable between 08:00 and 15:30",
                             ResourceId = 102
@@ -4521,7 +4521,7 @@ namespace Varde.Data.Migrations
                         new
                         {
                             Id = 52,
-                            Description = "The Nav office for people living in Stange, offering help with financial assistance, work, housing and other social services. The guidance centre is open for self-service.",
+                            Description = "The Nav office for people living in Stange, offering help with financial assistance, work, housing and other social services. The guidance center is open for self-service.",
                             LanguageCode = "en",
                             OpeningHours = "Self-service reception Monday, Tuesday, Thursday and Friday 09:00–14:30 and Wednesday 12:00–14:30; staffed reception Wednesday 09:00–12:00",
                             ResourceId = 104
@@ -4588,7 +4588,7 @@ namespace Varde.Data.Migrations
                         new
                         {
                             Id = 60,
-                            Description = "The Nav office for people living in Løten, offering help with work, financial assistance, housing and managing your own money. The guidance centre has computers you can use, and you can book a meeting with an adviser.",
+                            Description = "The Nav office for people living in Løten, offering help with work, financial assistance, housing and managing your own money. The guidance center has computers you can use, and you can book a meeting with an adviser.",
                             LanguageCode = "en",
                             ResourceId = 108
                         },
@@ -4605,7 +4605,7 @@ namespace Varde.Data.Migrations
                         {
                             Id = 62,
                             CostNote = "This is a free service we offer to people who are staying in Løten kommune and who need it.",
-                            Description = "Free financial counselling for anyone struggling with debt or unable to make the budget add up. The adviser helps you get an overview and looks at options such as refinancing or a debt settlement.",
+                            Description = "Free financial counseling for anyone struggling with debt or unable to make the budget add up. The adviser helps you get an overview and looks at options such as refinancing or a debt settlement.",
                             LanguageCode = "en",
                             OpeningHours = "Monday, Wednesday and Friday 09:00–15:00; Tuesday and Thursday 09:00–13:00",
                             ResourceId = 109
@@ -4737,8 +4737,8 @@ namespace Varde.Data.Migrations
                         new
                         {
                             Id = 78,
-                            CostNote = "The service is free for residents because of the municipality's cooperation agreement with the centre, and the waiting time is short.",
-                            Description = "A resource centre for people who have experienced sexual abuse, and for their relatives. You can get conversations and support free of charge, without a referral and without having reported it.",
+                            CostNote = "The service is free for residents because of the municipality's cooperation agreement with the center, and the waiting time is short.",
+                            Description = "A resource center for people who have experienced sexual abuse, and for their relatives. You can get conversations and support free of charge, without a referral and without having reported it.",
                             LanguageCode = "en",
                             ResourceId = 117
                         },
@@ -4753,8 +4753,8 @@ namespace Varde.Data.Migrations
                         new
                         {
                             Id = 80,
-                            CostNote = "We are a multidisciplinary, free and low-threshold help service and support centre for people subjected to sexual abuse and their relatives.",
-                            Description = "A resource centre for people who have experienced sexual abuse or incest, and for their relatives. The service is free and no referral is needed.",
+                            CostNote = "We are a multidisciplinary, free and low-threshold help service and support center for people subjected to sexual abuse and their relatives.",
+                            Description = "A resource center for people who have experienced sexual abuse or incest, and for their relatives. The service is free and no referral is needed.",
                             LanguageCode = "en",
                             ResourceId = 118
                         },
@@ -5076,8 +5076,8 @@ namespace Varde.Data.Migrations
                         new
                         {
                             Id = 120,
-                            CostNote = "It costs nothing to stay at or get help from the crisis centre.",
-                            Description = "A free 24-hour service for anyone affected by violence in a close relationship. You can call for advice and guidance, and the centre also offers a place to stay. The address is kept secret for safety reasons.",
+                            CostNote = "It costs nothing to stay at or get help from the crisis center.",
+                            Description = "A free 24-hour service for anyone affected by violence in a close relationship. You can call for advice and guidance, and the center also offers a place to stay. The address is kept secret for safety reasons.",
                             LanguageCode = "en",
                             OpeningHours = "Open 24 hours",
                             ResourceId = 216
@@ -5146,7 +5146,7 @@ namespace Varde.Data.Migrations
                         new
                         {
                             Id = 128,
-                            Description = "A resource centre for people who have experienced sexual abuse or violence, offering counselling and guidance. You can get in touch by phone or text message.",
+                            Description = "A resource center for people who have experienced sexual abuse or violence, offering counseling and guidance. You can get in touch by phone or text message.",
                             LanguageCode = "en",
                             ResourceId = 220
                         },
@@ -5197,7 +5197,7 @@ namespace Varde.Data.Migrations
                         new
                         {
                             Id = 134,
-                            Description = "The City of Oslo's outreach service in the city centre, with a particular focus on young people up to 25. Patrols are out every day and evening, and you can also visit the advice service or call or text.",
+                            Description = "The City of Oslo's outreach service in the city center, with a particular focus on young people up to 25. Patrols are out every day and evening, and you can also visit the advice service or call or text.",
                             LanguageCode = "en",
                             OpeningHours = "Advice service at Maridalsveien 3 Monday–Friday 10:00–15:00",
                             ResourceId = 223
@@ -5227,7 +5227,7 @@ namespace Varde.Data.Migrations
                         new
                         {
                             Id = 138,
-                            Description = "A low-threshold centre with health and social services for people with substance use difficulties, offering a drug consumption room, field nursing, a doctor and emergency overnight accommodation. Field nursing offers free drop-in health services. An emergency bed needs a formal decision (vedtak): on weekdays 09:00–15:00 contact your district (bydel), at other times Oslo legevakt or the psychosocial emergency service.",
+                            Description = "A low-threshold center with health and social services for people with substance use difficulties, offering a drug consumption room, field nursing, a doctor and emergency overnight accommodation. Field nursing offers free drop-in health services. An emergency bed needs a formal decision (vedtak): on weekdays 09:00–15:00 contact your district (bydel), at other times Oslo legevakt or the psychosocial emergency service.",
                             LanguageCode = "en",
                             OpeningHours = "Consumption room Monday–Sunday 09:00–22:00. Field nursing Monday–Friday 09:00–22:00, Saturday–Sunday 10:00–20:00",
                             ResourceId = 225
@@ -5259,7 +5259,7 @@ namespace Varde.Data.Migrations
                         new
                         {
                             Id = 142,
-                            Description = "A drop-in centre for people over 18 with substance use problems, where you can get food, drink, clothes and a chance to wash. You can come without an appointment.",
+                            Description = "A drop-in center for people over 18 with substance use problems, where you can get food, drink, clothes and a chance to wash. You can come without an appointment.",
                             LanguageCode = "en",
                             OpeningHours = "Weekdays 09:00–14:30, Sundays 11:00–13:00",
                             ResourceId = 227
@@ -5275,7 +5275,7 @@ namespace Varde.Data.Migrations
                         new
                         {
                             Id = 144,
-                            Description = "A centre for self-help and coping, where you can get help starting or finding a self-help group. The service is free and needs no referral.",
+                            Description = "A center for self-help and coping, where you can get help starting or finding a self-help group. The service is free and needs no referral.",
                             LanguageCode = "en",
                             OpeningHours = "Phone weekdays 09:00–15:00",
                             ResourceId = 228
@@ -5413,7 +5413,7 @@ namespace Varde.Data.Migrations
                         new
                         {
                             Id = 162,
-                            Description = "A free service offering counselling, couples therapy, parenting guidance and mediation. No referral is needed to book. The office works with the Søndre Nordstrand, Nordstrand, Grünerløkka and Frogner districts.",
+                            Description = "A free service offering counseling, couples therapy, parenting guidance and mediation. No referral is needed to book. The office works with the Søndre Nordstrand, Nordstrand, Grünerløkka and Frogner districts.",
                             LanguageCode = "en",
                             OpeningHours = "Open 08:15–15:30, phone hours 08:30–15:00",
                             ResourceId = 237
@@ -5429,7 +5429,7 @@ namespace Varde.Data.Migrations
                         new
                         {
                             Id = 164,
-                            Description = "A free service offering counselling, couples therapy, parenting guidance and mediation. No referral is needed to book. The office works with the Alna, Gamle Oslo, Østensjø and Nordre Aker districts.",
+                            Description = "A free service offering counseling, couples therapy, parenting guidance and mediation. No referral is needed to book. The office works with the Alna, Gamle Oslo, Østensjø and Nordre Aker districts.",
                             LanguageCode = "en",
                             OpeningHours = "08:30–15:00",
                             ResourceId = 238
@@ -5445,7 +5445,7 @@ namespace Varde.Data.Migrations
                         new
                         {
                             Id = 166,
-                            Description = "A free service offering counselling, couples therapy, parenting guidance and mediation. The office was formerly called Homansbyen. No referral is needed to book. The office works with the St. Hanshaugen, Ullern, Sagene and Vestre Aker districts.",
+                            Description = "A free service offering counseling, couples therapy, parenting guidance and mediation. The office was formerly called Homansbyen. No referral is needed to book. The office works with the St. Hanshaugen, Ullern, Sagene and Vestre Aker districts.",
                             LanguageCode = "en",
                             OpeningHours = "08:30–15:00",
                             ResourceId = 239
@@ -5461,7 +5461,7 @@ namespace Varde.Data.Migrations
                         new
                         {
                             Id = 168,
-                            Description = "A free service offering counselling, couples therapy, parenting guidance and mediation. No referral is needed to book. The office works with the Bjerke, Grorud and Stovner districts.",
+                            Description = "A free service offering counseling, couples therapy, parenting guidance and mediation. No referral is needed to book. The office works with the Bjerke, Grorud and Stovner districts.",
                             LanguageCode = "en",
                             OpeningHours = "08:30–15:30. Phone hours 08:30–14:00",
                             ResourceId = 240
@@ -5562,7 +5562,7 @@ namespace Varde.Data.Migrations
                         new
                         {
                             Id = 182,
-                            Description = "Kirkens Bymisjon's centre at Grønland, with meeting places, activities and follow-up for people in difficult life situations.",
+                            Description = "Kirkens Bymisjon's center at Grønland, with meeting places, activities and follow-up for people in difficult life situations.",
                             LanguageCode = "en",
                             ResourceId = 247
                         },
@@ -5625,7 +5625,7 @@ namespace Varde.Data.Migrations
                         new
                         {
                             Id = 190,
-                            Description = "A user-run centre in Hamar with a café, creative and music workshops, outdoor activities and work training. All activities are drug-free, and you can get in touch yourself.",
+                            Description = "A user-run center in Hamar with a café, creative and music workshops, outdoor activities and work training. All activities are drug-free, and you can get in touch yourself.",
                             LanguageCode = "en",
                             OpeningHours = "Monday to Friday, 08:00–15:30 (office). Monday to Thursday, 11:30–13:00 (café).",
                             ResourceId = 301
@@ -5689,7 +5689,7 @@ namespace Varde.Data.Migrations
                         new
                         {
                             Id = 198,
-                            Description = "A contact centre in Torggata for people struggling with drug use. Food is handed out every Wednesday, dinner is served in the contact café, and you can talk to a social worker.",
+                            Description = "A contact center in Torggata for people struggling with drug use. Food is handed out every Wednesday, dinner is served in the contact café, and you can talk to a social worker.",
                             LanguageCode = "en",
                             OpeningHours = "every Wednesday 12:00–16:00",
                             ResourceId = 305
@@ -5722,7 +5722,7 @@ namespace Varde.Data.Migrations
                         new
                         {
                             Id = 202,
-                            Description = "A new support centre for relatives and bereaved of people with an incurable illness, opened on 28 September 2026. It is meant to be an open meeting place at Høyensalgata 74.",
+                            Description = "A new support center for relatives and bereaved of people with an incurable illness, opened on 28 September 2026. It is meant to be an open meeting place at Høyensalgata 74.",
                             LanguageCode = "en",
                             ResourceId = 307
                         },
@@ -5771,7 +5771,7 @@ namespace Varde.Data.Migrations
                         {
                             Id = 208,
                             CostNote = "Price kr 10 per child per day, bring your own food and drink, coffee / tea can be bought.",
-                            Description = "An open kindergarten for children under school age together with an adult, with a set song time and free play at the volunteer centre's premises. Bring your own food and drink.",
+                            Description = "An open kindergarten for children under school age together with an adult, with a set song time and free play at the volunteer center's premises. Bring your own food and drink.",
                             LanguageCode = "en",
                             OpeningHours = "Wednesdays and Thursdays 10:00–14:00",
                             ResourceId = 310
@@ -5911,7 +5911,7 @@ namespace Varde.Data.Migrations
                         new
                         {
                             Id = 224,
-                            Description = "The local branch runs regular meeting places: Onsdagstreffen for seniors with light exercise, coffee and waffles, Barnas Røde Kors for children in grades 1 to 7, and Norsktrening for people who want to practise Norwegian. The Besøksvenn visiting service is for people who feel lonely.",
+                            Description = "The local branch runs regular meeting places: Onsdagstreffen for seniors with light exercise, coffee and waffles, Barnas Røde Kors for children in grades 1 to 7, and Norsktrening for people who want to practice Norwegian. The Besøksvenn visiting service is for people who feel lonely.",
                             LanguageCode = "en",
                             OpeningHours = "Onsdagstreffen: Wednesdays (10:30 for exercise) 11:00–13:00; Barnas Røde Kors: Wednesdays 18:00–19:30; Norsktrening: Tuesdays 17:00–19:00",
                             ResourceId = 318
@@ -5975,7 +5975,7 @@ namespace Varde.Data.Migrations
                         new
                         {
                             Id = 232,
-                            Description = "The Øverby branch of the volunteer centre runs the Øverby café and a Thursday meeting at Øverbyvegen 95, run by volunteers. You can drop in during opening hours.",
+                            Description = "The Øverby branch of the volunteer center runs the Øverby café and a Thursday meeting at Øverbyvegen 95, run by volunteers. You can drop in during opening hours.",
                             LanguageCode = "en",
                             OpeningHours = "Mondays: 11:00–13:30 Thursdays: 10:00–13:00 Sundays: 11:00–14:00",
                             ResourceId = 323
@@ -6039,7 +6039,7 @@ namespace Varde.Data.Migrations
                         new
                         {
                             Id = 240,
-                            Description = "A weekly meeting where you can practise Norwegian in safe, informal settings with volunteers from the local community, as a supplement to formal Norwegian classes. You do not need to sign up, you just turn up.",
+                            Description = "A weekly meeting where you can practice Norwegian in safe, informal settings with volunteers from the local community, as a supplement to formal Norwegian classes. You do not need to sign up, you just turn up.",
                             LanguageCode = "en",
                             OpeningHours = "every Tuesday after school between 14:30 and 16:30",
                             ResourceId = 328
@@ -6073,7 +6073,7 @@ namespace Varde.Data.Migrations
                         new
                         {
                             Id = 244,
-                            Description = "The local Mental Helse association runs a regular open meeting place every Tuesday in the premises of Brumunddal volunteer centre. You can come to meet others, have lunch and a coffee.",
+                            Description = "The local Mental Helse association runs a regular open meeting place every Tuesday in the premises of Brumunddal volunteer center. You can come to meet others, have lunch and a coffee.",
                             LanguageCode = "en",
                             OpeningHours = "Tuesday 10:00–14:00",
                             ResourceId = 330
@@ -6090,7 +6090,7 @@ namespace Varde.Data.Migrations
                         {
                             Id = 246,
                             CostNote = "All group events are open to everyone and free to take part in.",
-                            Description = "A volunteer centre in Brumunddal meant to be a meeting place across generations. The groups are open to everyone, including a walking group on Wednesdays and a knitting café every other Thursday.",
+                            Description = "A volunteer center in Brumunddal meant to be a meeting place across generations. The groups are open to everyone, including a walking group on Wednesdays and a knitting café every other Thursday.",
                             LanguageCode = "en",
                             ResourceId = 331
                         },
@@ -6121,7 +6121,7 @@ namespace Varde.Data.Migrations
                         new
                         {
                             Id = 250,
-                            Description = "An open meeting place in Moelv where you can practise spoken Norwegian and get to know others, whatever your level of Norwegian. You do not need to sign up, you just turn up at Kilde Skole.",
+                            Description = "An open meeting place in Moelv where you can practice spoken Norwegian and get to know others, whatever your level of Norwegian. You do not need to sign up, you just turn up at Kilde Skole.",
                             LanguageCode = "en",
                             OpeningHours = "Tuesdays 18:00–20:00",
                             ResourceId = 333
@@ -6139,7 +6139,7 @@ namespace Varde.Data.Migrations
                         {
                             Id = 252,
                             CostNote = "The exercise session is free and open to everyone.",
-                            Description = "A weekly exercise hour at Buttekvern activity centre in Brumunddal to raise your pulse and get your body moving. The session is free and open to everyone.",
+                            Description = "A weekly exercise hour at Buttekvern activity center in Brumunddal to raise your pulse and get your body moving. The session is free and open to everyone.",
                             LanguageCode = "en",
                             OpeningHours = "Weekly 11:00–13:00",
                             ResourceId = 334
@@ -6171,7 +6171,7 @@ namespace Varde.Data.Migrations
                         new
                         {
                             Id = 256,
-                            Description = "The volunteer centre in Ottestad is an open meeting place in the Fløi building at Kjonerudtunet, run by the kommune. It holds activities and gatherings through the year, some for set groups and others for everyone, and welcomes people who want to volunteer.",
+                            Description = "The volunteer center in Ottestad is an open meeting place in the Fløi building at Kjonerudtunet, run by the kommune. It holds activities and gatherings through the year, some for set groups and others for everyone, and welcomes people who want to volunteer.",
                             LanguageCode = "en",
                             OpeningHours = "Monday to Thursday 10:00–14:00",
                             ResourceId = 336
@@ -6219,7 +6219,7 @@ namespace Varde.Data.Migrations
                         new
                         {
                             Id = 262,
-                            Description = "The volunteer centre is a social meeting place in Løten with regular offers such as a café on Mondays, a walking group on Tuesdays, a meeting for older people on Wednesdays and a mobile and computer help hour on Fridays. You can also get a volunteer to accompany you to appointments, or sign up as a volunteer yourself.",
+                            Description = "The volunteer center is a social meeting place in Løten with regular offers such as a café on Mondays, a walking group on Tuesdays, a meeting for older people on Wednesdays and a mobile and computer help hour on Fridays. You can also get a volunteer to accompany you to appointments, or sign up as a volunteer yourself.",
                             LanguageCode = "en",
                             OpeningHours = "Monday to Friday 10:00–14:00",
                             ResourceId = 339
@@ -6283,7 +6283,7 @@ namespace Varde.Data.Migrations
                         new
                         {
                             Id = 270,
-                            Description = "A volunteer centre with an open café every weekday and groups such as the hobby club, exercise group and language café. You can drop in for a coffee, a chat or to join the activities.",
+                            Description = "A volunteer center with an open café every weekday and groups such as the hobby club, exercise group and language café. You can drop in for a coffee, a chat or to join the activities.",
                             LanguageCode = "en",
                             OpeningHours = "The volunteer café: opening hours are between 10:00 and 14:00",
                             ResourceId = 343
@@ -6299,7 +6299,7 @@ namespace Varde.Data.Migrations
                         new
                         {
                             Id = 272,
-                            Description = "An open meeting place for toddlers, seniors and everyone in between, with a café on weekdays, hobby groups, boccia, a singing café, courses and outings. It is run by a voluntary organisation and is based in the Folkvang municipal building.",
+                            Description = "An open meeting place for toddlers, seniors and everyone in between, with a café on weekdays, hobby groups, boccia, a singing café, courses and outings. It is run by a voluntary organization and is based in the Folkvang municipal building.",
                             LanguageCode = "en",
                             OpeningHours = "Monday to Friday 09:00–15:00. Café: Monday to Friday 09:00–15:00, Thursday until 15:30.",
                             ResourceId = 344
@@ -6333,7 +6333,7 @@ namespace Varde.Data.Migrations
                         {
                             Id = 276,
                             CostNote = "You can join a whole bunch of activities here, and it is free.",
-                            Description = "A free youth club in the town centre for young people aged 10 to 18, with gaming, board games, music, dance, homework help and skating. On Tuesdays there is a junior club for grades 5 to 7.",
+                            Description = "A free youth club in the town center for young people aged 10 to 18, with gaming, board games, music, dance, homework help and skating. On Tuesdays there is a junior club for grades 5 to 7.",
                             LanguageCode = "en",
                             OpeningHours = "Monday 14:00–20:45; Tuesday 14:00–20:00 (junior club for grades 5 - 7); Wednesday 14:00–20:45; Thursday 14:00–20:45; Friday 14:00–20:45",
                             ResourceId = 346

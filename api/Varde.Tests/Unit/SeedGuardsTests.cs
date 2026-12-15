@@ -134,6 +134,35 @@ public class SeedGuardsTests
     }
 
     [Fact]
+    public void English_text_uses_US_spelling()
+    {
+        static Resource Text(int id, string lang, string description, string? costNote = null) => new()
+        {
+            Id = id,
+            Name = $"Row {id}",
+            Translations = [new ResourceTranslation { LanguageCode = lang, Description = description, CostNote = costNote }],
+        };
+
+        Resource[] rows =
+        [
+            Text(1, "en", "A volunteer center offering counseling"),
+            Text(2, "nb", "Et senter i regi av en frivillig organisasjon, centre"),
+            Text(3, "en", "A crisis centre's counselling", "Free for the Centre's members"),
+            Text(4, "en", "Practise Norwegian with a local organisation"),
+        ];
+
+        Assert.Equal(
+            [
+                "row 3 en Description: \"centre\" is spelled \"center\"",
+                "row 3 en Description: \"counselling\" is spelled \"counseling\"",
+                "row 3 en CostNote: \"Centre\" is spelled \"center\"",
+                "row 4 en Description: \"Practise\" is spelled \"practice\"",
+                "row 4 en Description: \"organisation\" is spelled \"organization\"",
+            ],
+            SeedGuards.SpellingProblems(rows));
+    }
+
+    [Fact]
     public void Category_10_rows_must_sit_in_a_kommune_and_not_be_national()
     {
         static Resource Member(int id, int? municipalityId, bool national) => new()

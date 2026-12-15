@@ -2145,7 +2145,7 @@ public static class SeedData
                 Id = 20,
                 ResourceId = 10,
                 LanguageCode = "en",
-                Description = "A free service offering counselling, couples therapy and mediation for families, couples and individuals. No referral is needed to book an appointment.",
+                Description = "A free service offering counseling, couples therapy and mediation for families, couples and individuals. No referral is needed to book an appointment.",
                 OpeningHours = "08:30–15:00, reduced in summer",
                 CostNote = "The service is free.",
             },
@@ -2179,9 +2179,9 @@ public static class SeedData
                 Id = 24,
                 ResourceId = 12,
                 LanguageCode = "en",
-                Description = "A free 24-hour service for women, men, children and older people affected by violence in close relationships. The centre offers both protected accommodation and counselling for those who do not need to stay.",
+                Description = "A free 24-hour service for women, men, children and older people affected by violence in close relationships. The center offers both protected accommodation and counseling for those who do not need to stay.",
                 OpeningHours = "Open 24 hours",
-                CostNote = "Hamar interkommunale krisesenter is a free 24-hour emergency centre.",
+                CostNote = "Hamar interkommunale krisesenter is a free 24-hour emergency center.",
             },
             new ResourceTranslation
             {
@@ -2196,7 +2196,7 @@ public static class SeedData
                 Id = 26,
                 ResourceId = 13,
                 LanguageCode = "en",
-                Description = "The municipality's service for adults with mental health or substance use difficulties, offering counselling, follow-up and practical everyday support. You can make contact yourself, without a doctor's referral.",
+                Description = "The municipality's service for adults with mental health or substance use difficulties, offering counseling, follow-up and practical everyday support. You can make contact yourself, without a doctor's referral.",
                 OpeningHours = "Daytime only",
             },
             new ResourceTranslation
@@ -2246,7 +2246,7 @@ public static class SeedData
                 Id = 32,
                 ResourceId = 16,
                 LanguageCode = "en",
-                Description = "A crisis centre for women, men and children affected by violence in close relationships. The service is free.",
+                Description = "A crisis center for women, men and children affected by violence in close relationships. The service is free.",
                 OpeningHours = "Open 24 hours",
             },
             new ResourceTranslation
@@ -2376,7 +2376,7 @@ public static class SeedData
                 Id = 48,
                 ResourceId = 102,
                 LanguageCode = "en",
-                Description = "The municipality's service for adults with mental health or substance use difficulties, offering counselling, follow-up and practical everyday support. You can have up to four conversations without a referral.",
+                Description = "The municipality's service for adults with mental health or substance use difficulties, offering counseling, follow-up and practical everyday support. You can have up to four conversations without a referral.",
                 OpeningHours = "Reachable between 08:00 and 15:30",
             },
             new ResourceTranslation
@@ -2408,7 +2408,7 @@ public static class SeedData
                 Id = 52,
                 ResourceId = 104,
                 LanguageCode = "en",
-                Description = "The Nav office for people living in Stange, offering help with financial assistance, work, housing and other social services. The guidance centre is open for self-service.",
+                Description = "The Nav office for people living in Stange, offering help with financial assistance, work, housing and other social services. The guidance center is open for self-service.",
                 OpeningHours = "Self-service reception Monday, Tuesday, Thursday and Friday 09:00–14:30 and Wednesday 12:00–14:30; staffed reception Wednesday 09:00–12:00",
             },
             new ResourceTranslation
@@ -2480,7 +2480,7 @@ public static class SeedData
                 Id = 60,
                 ResourceId = 108,
                 LanguageCode = "en",
-                Description = "The Nav office for people living in Løten, offering help with work, financial assistance, housing and managing your own money. The guidance centre has computers you can use, and you can book a meeting with an adviser.",
+                Description = "The Nav office for people living in Løten, offering help with work, financial assistance, housing and managing your own money. The guidance center has computers you can use, and you can book a meeting with an adviser.",
             },
             new ResourceTranslation
             {
@@ -2496,7 +2496,7 @@ public static class SeedData
                 Id = 62,
                 ResourceId = 109,
                 LanguageCode = "en",
-                Description = "Free financial counselling for anyone struggling with debt or unable to make the budget add up. The adviser helps you get an overview and looks at options such as refinancing or a debt settlement.",
+                Description = "Free financial counseling for anyone struggling with debt or unable to make the budget add up. The adviser helps you get an overview and looks at options such as refinancing or a debt settlement.",
                 OpeningHours = "Monday, Wednesday and Friday 09:00–15:00; Tuesday and Thursday 09:00–13:00",
                 CostNote = "This is a free service we offer to people who are staying in Løten kommune and who need it.",
             },
@@ -2629,8 +2629,8 @@ public static class SeedData
                 Id = 78,
                 ResourceId = 117,
                 LanguageCode = "en",
-                Description = "A resource centre for people who have experienced sexual abuse, and for their relatives. You can get conversations and support free of charge, without a referral and without having reported it.",
-                CostNote = "The service is free for residents because of the municipality's cooperation agreement with the centre, and the waiting time is short.",
+                Description = "A resource center for people who have experienced sexual abuse, and for their relatives. You can get conversations and support free of charge, without a referral and without having reported it.",
+                CostNote = "The service is free for residents because of the municipality's cooperation agreement with the center, and the waiting time is short.",
             },
             new ResourceTranslation
             {
@@ -2645,8 +2645,8 @@ public static class SeedData
                 Id = 80,
                 ResourceId = 118,
                 LanguageCode = "en",
-                Description = "A resource centre for people who have experienced sexual abuse or incest, and for their relatives. The service is free and no referral is needed.",
-                CostNote = "We are a multidisciplinary, free and low-threshold help service and support centre for people subjected to sexual abuse and their relatives.",
+                Description = "A resource center for people who have experienced sexual abuse or incest, and for their relatives. The service is free and no referral is needed.",
+                CostNote = "We are a multidisciplinary, free and low-threshold help service and support center for people subjected to sexual abuse and their relatives.",
             },
             new ResourceTranslation
             {
@@ -2968,9 +2968,9 @@ public static class SeedData
                 Id = 120,
                 ResourceId = 216,
                 LanguageCode = "en",
-                Description = "A free 24-hour service for anyone affected by violence in a close relationship. You can call for advice and guidance, and the centre also offers a place to stay. The address is kept secret for safety reasons.",
+                Description = "A free 24-hour service for anyone affected by violence in a close relationship. You can call for advice and guidance, and the center also offers a place to stay. The address is kept secret for safety reasons.",
                 OpeningHours = "Open 24 hours",
-                CostNote = "It costs nothing to stay at or get help from the crisis centre.",
+                CostNote = "It costs nothing to stay at or get help from the crisis center.",
             },
             new ResourceTranslation
             {
@@ -3038,7 +3038,7 @@ public static class SeedData
                 Id = 128,
                 ResourceId = 220,
                 LanguageCode = "en",
-                Description = "A resource centre for people who have experienced sexual abuse or violence, offering counselling and guidance. You can get in touch by phone or text message.",
+                Description = "A resource center for people who have experienced sexual abuse or violence, offering counseling and guidance. You can get in touch by phone or text message.",
             },
             new ResourceTranslation
             {
@@ -3089,7 +3089,7 @@ public static class SeedData
                 Id = 134,
                 ResourceId = 223,
                 LanguageCode = "en",
-                Description = "The City of Oslo's outreach service in the city centre, with a particular focus on young people up to 25. Patrols are out every day and evening, and you can also visit the advice service or call or text.",
+                Description = "The City of Oslo's outreach service in the city center, with a particular focus on young people up to 25. Patrols are out every day and evening, and you can also visit the advice service or call or text.",
                 OpeningHours = "Advice service at Maridalsveien 3 Monday–Friday 10:00–15:00",
             },
             new ResourceTranslation
@@ -3119,7 +3119,7 @@ public static class SeedData
                 Id = 138,
                 ResourceId = 225,
                 LanguageCode = "en",
-                Description = "A low-threshold centre with health and social services for people with substance use difficulties, offering a drug consumption room, field nursing, a doctor and emergency overnight accommodation. Field nursing offers free drop-in health services. An emergency bed needs a formal decision (vedtak): on weekdays 09:00–15:00 contact your district (bydel), at other times Oslo legevakt or the psychosocial emergency service.",
+                Description = "A low-threshold center with health and social services for people with substance use difficulties, offering a drug consumption room, field nursing, a doctor and emergency overnight accommodation. Field nursing offers free drop-in health services. An emergency bed needs a formal decision (vedtak): on weekdays 09:00–15:00 contact your district (bydel), at other times Oslo legevakt or the psychosocial emergency service.",
                 OpeningHours = "Consumption room Monday–Sunday 09:00–22:00. Field nursing Monday–Friday 09:00–22:00, Saturday–Sunday 10:00–20:00",
             },
             new ResourceTranslation
@@ -3151,7 +3151,7 @@ public static class SeedData
                 Id = 142,
                 ResourceId = 227,
                 LanguageCode = "en",
-                Description = "A drop-in centre for people over 18 with substance use problems, where you can get food, drink, clothes and a chance to wash. You can come without an appointment.",
+                Description = "A drop-in center for people over 18 with substance use problems, where you can get food, drink, clothes and a chance to wash. You can come without an appointment.",
                 OpeningHours = "Weekdays 09:00–14:30, Sundays 11:00–13:00",
             },
             new ResourceTranslation
@@ -3167,7 +3167,7 @@ public static class SeedData
                 Id = 144,
                 ResourceId = 228,
                 LanguageCode = "en",
-                Description = "A centre for self-help and coping, where you can get help starting or finding a self-help group. The service is free and needs no referral.",
+                Description = "A center for self-help and coping, where you can get help starting or finding a self-help group. The service is free and needs no referral.",
                 OpeningHours = "Phone weekdays 09:00–15:00",
             },
             new ResourceTranslation
@@ -3305,7 +3305,7 @@ public static class SeedData
                 Id = 162,
                 ResourceId = 237,
                 LanguageCode = "en",
-                Description = "A free service offering counselling, couples therapy, parenting guidance and mediation. No referral is needed to book. The office works with the Søndre Nordstrand, Nordstrand, Grünerløkka and Frogner districts.",
+                Description = "A free service offering counseling, couples therapy, parenting guidance and mediation. No referral is needed to book. The office works with the Søndre Nordstrand, Nordstrand, Grünerløkka and Frogner districts.",
                 OpeningHours = "Open 08:15–15:30, phone hours 08:30–15:00",
             },
             new ResourceTranslation
@@ -3321,7 +3321,7 @@ public static class SeedData
                 Id = 164,
                 ResourceId = 238,
                 LanguageCode = "en",
-                Description = "A free service offering counselling, couples therapy, parenting guidance and mediation. No referral is needed to book. The office works with the Alna, Gamle Oslo, Østensjø and Nordre Aker districts.",
+                Description = "A free service offering counseling, couples therapy, parenting guidance and mediation. No referral is needed to book. The office works with the Alna, Gamle Oslo, Østensjø and Nordre Aker districts.",
                 OpeningHours = "08:30–15:00",
             },
             new ResourceTranslation
@@ -3337,7 +3337,7 @@ public static class SeedData
                 Id = 166,
                 ResourceId = 239,
                 LanguageCode = "en",
-                Description = "A free service offering counselling, couples therapy, parenting guidance and mediation. The office was formerly called Homansbyen. No referral is needed to book. The office works with the St. Hanshaugen, Ullern, Sagene and Vestre Aker districts.",
+                Description = "A free service offering counseling, couples therapy, parenting guidance and mediation. The office was formerly called Homansbyen. No referral is needed to book. The office works with the St. Hanshaugen, Ullern, Sagene and Vestre Aker districts.",
                 OpeningHours = "08:30–15:00",
             },
             new ResourceTranslation
@@ -3353,7 +3353,7 @@ public static class SeedData
                 Id = 168,
                 ResourceId = 240,
                 LanguageCode = "en",
-                Description = "A free service offering counselling, couples therapy, parenting guidance and mediation. No referral is needed to book. The office works with the Bjerke, Grorud and Stovner districts.",
+                Description = "A free service offering counseling, couples therapy, parenting guidance and mediation. No referral is needed to book. The office works with the Bjerke, Grorud and Stovner districts.",
                 OpeningHours = "08:30–15:30. Phone hours 08:30–14:00",
             },
             new ResourceTranslation
@@ -3454,7 +3454,7 @@ public static class SeedData
                 Id = 182,
                 ResourceId = 247,
                 LanguageCode = "en",
-                Description = "Kirkens Bymisjon's centre at Grønland, with meeting places, activities and follow-up for people in difficult life situations.",
+                Description = "Kirkens Bymisjon's center at Grønland, with meeting places, activities and follow-up for people in difficult life situations.",
             },
             new ResourceTranslation
             {
@@ -3517,7 +3517,7 @@ public static class SeedData
                 Id = 190,
                 ResourceId = 301,
                 LanguageCode = "en",
-                Description = "A user-run centre in Hamar with a café, creative and music workshops, outdoor activities and work training. All activities are drug-free, and you can get in touch yourself.",
+                Description = "A user-run center in Hamar with a café, creative and music workshops, outdoor activities and work training. All activities are drug-free, and you can get in touch yourself.",
                 OpeningHours = "Monday to Friday, 08:00–15:30 (office). Monday to Thursday, 11:30–13:00 (café).",
             },
             new ResourceTranslation
@@ -3581,7 +3581,7 @@ public static class SeedData
                 Id = 198,
                 ResourceId = 305,
                 LanguageCode = "en",
-                Description = "A contact centre in Torggata for people struggling with drug use. Food is handed out every Wednesday, dinner is served in the contact café, and you can talk to a social worker.",
+                Description = "A contact center in Torggata for people struggling with drug use. Food is handed out every Wednesday, dinner is served in the contact café, and you can talk to a social worker.",
                 OpeningHours = "every Wednesday 12:00–16:00",
             },
             new ResourceTranslation
@@ -3614,7 +3614,7 @@ public static class SeedData
                 Id = 202,
                 ResourceId = 307,
                 LanguageCode = "en",
-                Description = "A new support centre for relatives and bereaved of people with an incurable illness, opened on 28 September 2026. It is meant to be an open meeting place at Høyensalgata 74.",
+                Description = "A new support center for relatives and bereaved of people with an incurable illness, opened on 28 September 2026. It is meant to be an open meeting place at Høyensalgata 74.",
             },
             new ResourceTranslation
             {
@@ -3662,7 +3662,7 @@ public static class SeedData
                 Id = 208,
                 ResourceId = 310,
                 LanguageCode = "en",
-                Description = "An open kindergarten for children under school age together with an adult, with a set song time and free play at the volunteer centre's premises. Bring your own food and drink.",
+                Description = "An open kindergarten for children under school age together with an adult, with a set song time and free play at the volunteer center's premises. Bring your own food and drink.",
                 OpeningHours = "Wednesdays and Thursdays 10:00–14:00",
                 CostNote = "Price kr 10 per child per day, bring your own food and drink, coffee / tea can be bought.",
             },
@@ -3803,7 +3803,7 @@ public static class SeedData
                 Id = 224,
                 ResourceId = 318,
                 LanguageCode = "en",
-                Description = "The local branch runs regular meeting places: Onsdagstreffen for seniors with light exercise, coffee and waffles, Barnas Røde Kors for children in grades 1 to 7, and Norsktrening for people who want to practise Norwegian. The Besøksvenn visiting service is for people who feel lonely.",
+                Description = "The local branch runs regular meeting places: Onsdagstreffen for seniors with light exercise, coffee and waffles, Barnas Røde Kors for children in grades 1 to 7, and Norsktrening for people who want to practice Norwegian. The Besøksvenn visiting service is for people who feel lonely.",
                 OpeningHours = "Onsdagstreffen: Wednesdays (10:30 for exercise) 11:00–13:00; Barnas Røde Kors: Wednesdays 18:00–19:30; Norsktrening: Tuesdays 17:00–19:00",
             },
             new ResourceTranslation
@@ -3867,7 +3867,7 @@ public static class SeedData
                 Id = 232,
                 ResourceId = 323,
                 LanguageCode = "en",
-                Description = "The Øverby branch of the volunteer centre runs the Øverby café and a Thursday meeting at Øverbyvegen 95, run by volunteers. You can drop in during opening hours.",
+                Description = "The Øverby branch of the volunteer center runs the Øverby café and a Thursday meeting at Øverbyvegen 95, run by volunteers. You can drop in during opening hours.",
                 OpeningHours = "Mondays: 11:00–13:30 Thursdays: 10:00–13:00 Sundays: 11:00–14:00",
             },
             new ResourceTranslation
@@ -3931,7 +3931,7 @@ public static class SeedData
                 Id = 240,
                 ResourceId = 328,
                 LanguageCode = "en",
-                Description = "A weekly meeting where you can practise Norwegian in safe, informal settings with volunteers from the local community, as a supplement to formal Norwegian classes. You do not need to sign up, you just turn up.",
+                Description = "A weekly meeting where you can practice Norwegian in safe, informal settings with volunteers from the local community, as a supplement to formal Norwegian classes. You do not need to sign up, you just turn up.",
                 OpeningHours = "every Tuesday after school between 14:30 and 16:30",
             },
             new ResourceTranslation
@@ -3965,7 +3965,7 @@ public static class SeedData
                 Id = 244,
                 ResourceId = 330,
                 LanguageCode = "en",
-                Description = "The local Mental Helse association runs a regular open meeting place every Tuesday in the premises of Brumunddal volunteer centre. You can come to meet others, have lunch and a coffee.",
+                Description = "The local Mental Helse association runs a regular open meeting place every Tuesday in the premises of Brumunddal volunteer center. You can come to meet others, have lunch and a coffee.",
                 OpeningHours = "Tuesday 10:00–14:00",
             },
             new ResourceTranslation
@@ -3981,7 +3981,7 @@ public static class SeedData
                 Id = 246,
                 ResourceId = 331,
                 LanguageCode = "en",
-                Description = "A volunteer centre in Brumunddal meant to be a meeting place across generations. The groups are open to everyone, including a walking group on Wednesdays and a knitting café every other Thursday.",
+                Description = "A volunteer center in Brumunddal meant to be a meeting place across generations. The groups are open to everyone, including a walking group on Wednesdays and a knitting café every other Thursday.",
                 CostNote = "All group events are open to everyone and free to take part in.",
             },
             new ResourceTranslation
@@ -4013,7 +4013,7 @@ public static class SeedData
                 Id = 250,
                 ResourceId = 333,
                 LanguageCode = "en",
-                Description = "An open meeting place in Moelv where you can practise spoken Norwegian and get to know others, whatever your level of Norwegian. You do not need to sign up, you just turn up at Kilde Skole.",
+                Description = "An open meeting place in Moelv where you can practice spoken Norwegian and get to know others, whatever your level of Norwegian. You do not need to sign up, you just turn up at Kilde Skole.",
                 OpeningHours = "Tuesdays 18:00–20:00",
             },
             new ResourceTranslation
@@ -4030,7 +4030,7 @@ public static class SeedData
                 Id = 252,
                 ResourceId = 334,
                 LanguageCode = "en",
-                Description = "A weekly exercise hour at Buttekvern activity centre in Brumunddal to raise your pulse and get your body moving. The session is free and open to everyone.",
+                Description = "A weekly exercise hour at Buttekvern activity center in Brumunddal to raise your pulse and get your body moving. The session is free and open to everyone.",
                 OpeningHours = "Weekly 11:00–13:00",
                 CostNote = "The exercise session is free and open to everyone.",
             },
@@ -4063,7 +4063,7 @@ public static class SeedData
                 Id = 256,
                 ResourceId = 336,
                 LanguageCode = "en",
-                Description = "The volunteer centre in Ottestad is an open meeting place in the Fløi building at Kjonerudtunet, run by the kommune. It holds activities and gatherings through the year, some for set groups and others for everyone, and welcomes people who want to volunteer.",
+                Description = "The volunteer center in Ottestad is an open meeting place in the Fløi building at Kjonerudtunet, run by the kommune. It holds activities and gatherings through the year, some for set groups and others for everyone, and welcomes people who want to volunteer.",
                 OpeningHours = "Monday to Thursday 10:00–14:00",
             },
             new ResourceTranslation
@@ -4111,7 +4111,7 @@ public static class SeedData
                 Id = 262,
                 ResourceId = 339,
                 LanguageCode = "en",
-                Description = "The volunteer centre is a social meeting place in Løten with regular offers such as a café on Mondays, a walking group on Tuesdays, a meeting for older people on Wednesdays and a mobile and computer help hour on Fridays. You can also get a volunteer to accompany you to appointments, or sign up as a volunteer yourself.",
+                Description = "The volunteer center is a social meeting place in Løten with regular offers such as a café on Mondays, a walking group on Tuesdays, a meeting for older people on Wednesdays and a mobile and computer help hour on Fridays. You can also get a volunteer to accompany you to appointments, or sign up as a volunteer yourself.",
                 OpeningHours = "Monday to Friday 10:00–14:00",
             },
             new ResourceTranslation
@@ -4175,7 +4175,7 @@ public static class SeedData
                 Id = 270,
                 ResourceId = 343,
                 LanguageCode = "en",
-                Description = "A volunteer centre with an open café every weekday and groups such as the hobby club, exercise group and language café. You can drop in for a coffee, a chat or to join the activities.",
+                Description = "A volunteer center with an open café every weekday and groups such as the hobby club, exercise group and language café. You can drop in for a coffee, a chat or to join the activities.",
                 OpeningHours = "The volunteer café: opening hours are between 10:00 and 14:00",
             },
             new ResourceTranslation
@@ -4191,7 +4191,7 @@ public static class SeedData
                 Id = 272,
                 ResourceId = 344,
                 LanguageCode = "en",
-                Description = "An open meeting place for toddlers, seniors and everyone in between, with a café on weekdays, hobby groups, boccia, a singing café, courses and outings. It is run by a voluntary organisation and is based in the Folkvang municipal building.",
+                Description = "An open meeting place for toddlers, seniors and everyone in between, with a café on weekdays, hobby groups, boccia, a singing café, courses and outings. It is run by a voluntary organization and is based in the Folkvang municipal building.",
                 OpeningHours = "Monday to Friday 09:00–15:00. Café: Monday to Friday 09:00–15:00, Thursday until 15:30.",
             },
             new ResourceTranslation
@@ -4224,7 +4224,7 @@ public static class SeedData
                 Id = 276,
                 ResourceId = 346,
                 LanguageCode = "en",
-                Description = "A free youth club in the town centre for young people aged 10 to 18, with gaming, board games, music, dance, homework help and skating. On Tuesdays there is a junior club for grades 5 to 7.",
+                Description = "A free youth club in the town center for young people aged 10 to 18, with gaming, board games, music, dance, homework help and skating. On Tuesdays there is a junior club for grades 5 to 7.",
                 OpeningHours = "Monday 14:00–20:45; Tuesday 14:00–20:00 (junior club for grades 5 - 7); Wednesday 14:00–20:45; Thursday 14:00–20:45; Friday 14:00–20:45",
                 CostNote = "You can join a whole bunch of activities here, and it is free.",
             });
