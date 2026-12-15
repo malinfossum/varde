@@ -150,6 +150,7 @@ public class SeedGuardsTests
             Text(3, "en", "A crisis centre's counselling", "Free for the Centre's members"),
             Text(4, "en", "Practise Norwegian with a local organisation"),
             Text(5, "en", "Keep practising with counsellors in colourful rooms; an organism and a programmer pass"),
+            Text(6, "en", "A specialised team in a reorganised service", "Under the Norwegian Licence for Open Government Data"),
         ];
         Category[] categories =
         [
@@ -167,6 +168,8 @@ public class SeedGuardsTests
                 "row 5 en Description: \"counsellors\" is spelled \"counselors\"",
                 "row 5 en Description: \"practising\" is spelled \"practicing\"",
                 "row 5 en Description: \"colourful\" is spelled \"colorful\"",
+                "row 6 en Description: \"reorganised\" is spelled \"reorganized\"",
+                "row 6 en Description: \"specialised\" is spelled \"specialized\"",
                 "category 1 en Name: \"centres\" is spelled \"centers\"",
             ],
             SeedGuards.SpellingProblems(rows, categories));
