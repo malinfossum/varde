@@ -86,6 +86,65 @@ public static partial class SeedGuards
     [GeneratedRegex(@"\d+")]
     private static partial Regex Digits();
 
+    /// <summary>
+    /// Times take a colon and ranges an en dash with no spaces: "08:00–15:30", never "08.00",
+    /// "08:00 - 15:30" or "08:00 til 15:30". "kl." takes a space before the time ("kl. 10:00"),
+    /// "klokken" is written "kl." and a dash range stands without "fra" or "from". Checks the
+    /// text a person reads (opening hours, description, cost note) in every language. A date with
+    /// a year ("28.10.2026") passes. A date without one reads as a time when its day could be an
+    /// hour ("17.05"), so write it in words ("17. mai") or add the year.
+    /// </summary>
+    public static List<string> TimeProblems(IEnumerable<Resource> resources)
+    {
+        var problems = new List<string>();
+        foreach (var r in resources)
+            foreach (var t in r.Translations)
+                foreach (var (field, text) in new[] { ("OpeningHours", t.OpeningHours), ("Description", t.Description), ("CostNote", t.CostNote) })
+                {
+                    if (text is null) continue;
+                    foreach (Match m in PeriodTime().Matches(text))
+                        problems.Add($"row {r.Id} {t.LanguageCode} {field}: \"{m.Value}\" takes a colon");
+                    foreach (Match m in LooseRange().Matches(text))
+                        problems.Add($"row {r.Id} {t.LanguageCode} {field}: \"{m.Value}\" takes an en dash with no spaces");
+                    foreach (Match m in MixedRange().Matches(text))
+                        problems.Add($"row {r.Id} {t.LanguageCode} {field}: \"{m.Value}\" takes minutes at both ends");
+                    foreach (Match m in KlNoSpace().Matches(text))
+                        problems.Add($"row {r.Id} {t.LanguageCode} {field}: \"{m.Value}\" takes \"kl.\" and a space");
+                    foreach (Match m in Klokken().Matches(text))
+                        problems.Add($"row {r.Id} {t.LanguageCode} {field}: \"{m.Value}\" is written \"kl.\"");
+                    foreach (Match m in FromDashRange().Matches(text))
+                        problems.Add($"row {r.Id} {t.LanguageCode} {field}: \"{m.Value}\" takes the range without \"fra\" or \"from\"");
+                }
+
+        return problems;
+    }
+
+    // An hour 0-23, a period and two minute digits, with no digit or "d." before it and no digit or
+    // further ".d" after it, so "28.10.2026" stays out and "kl.10.00" is caught.
+    [GeneratedRegex(@"(?<!\d|\d\.|:)([01]?\d|2[0-3])\.[0-5]\d(?!\d|[.:]\d)")]
+    private static partial Regex PeriodTime();
+
+    // Two colon times joined by anything but a bare en dash, words included ("til", "to").
+    [GeneratedRegex(@"\d{1,2}:\d{2}(?: [-–—] ?| ?[-–—] |[-—]| (?:til|to) )\d{1,2}:\d{2}")]
+    private static partial Regex LooseRange();
+
+    // A range with minutes at one end only ("08-15:30"), or a bare range after "kl." ("kl. 10-12").
+    // Other bare ranges ("9-15") are not checked: "grades 5 - 7" and "13-20 år" look the same.
+    [GeneratedRegex(@"(?<![\d:.])\d{1,2} ?[-–—] ?\d{1,2}:\d{2}|\d{1,2}:\d{2} ?[-–—] ?\d{1,2}(?![\d:]|\.\d)|kl\.? ?\d{1,2} ?[-–—] ?\d{1,2}(?![\d:]|\.\d)")]
+    private static partial Regex MixedRange();
+
+    // "kl" and a time without the period and the space between them: "kl 10:00", "kl.10:00", "kl10".
+    [GeneratedRegex(@"\b[Kk]l[. ]?\d{1,2}(?::\d{2})?")]
+    private static partial Regex KlNoSpace();
+
+    // "klokken" before a number: "klokken 9", "klokken 09:30".
+    [GeneratedRegex(@"\b[Kk]lokken(?= \d)")]
+    private static partial Regex Klokken();
+
+    // "fra" or "from" before a dash range: "fra 11:30–15:00", "from kl. 11:30–15:00".
+    [GeneratedRegex(@"\b(?:[Ff]ra|[Ff]rom) (?:kl\. )?\d{1,2}:\d{2}–\d{1,2}:\d{2}")]
+    private static partial Regex FromDashRange();
+
     /// <summary>Category 10 lists places in a kommune, so a member is never national and always has one.</summary>
     public static List<string> Category10Problems(IEnumerable<Resource> resources)
     {

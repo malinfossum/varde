@@ -86,6 +86,54 @@ public class SeedGuardsTests
     }
 
     [Fact]
+    public void Times_take_a_colon_and_ranges_an_en_dash_with_no_spaces()
+    {
+        static Resource Hours(int id, string nb, string? description = null) => new()
+        {
+            Id = id,
+            Name = $"Row {id}",
+            Translations = [new ResourceTranslation { LanguageCode = "nb", Description = description ?? "nb", OpeningHours = nb }],
+        };
+
+        Resource[] rows =
+        [
+            Hours(1, "Mandag–fredag kl. 08:00–15:30"),
+            Hours(2, "Stengt 29.06, åpent igjen 28.10.2026"),
+            Hours(3, "Hverdager 9.00–15.00"),
+            Hours(4, "Hverdager 08:00 - 15:30", "Kom innom kl. 10.30"),
+            Hours(5, "Hverdager 08:00-15:30"),
+            Hours(6, "Telefontid 08-15:30, klubb for 5 - 7. trinn"),
+            Hours(7, "mandag til fredag kl.10.00", "Kafé annenhver mandag kl. 10-12"),
+            Hours(8, "Stengt 17.05"),
+            Hours(9, "Mandag 08:00 til 16:00, Monday 08:00 to 16:00"),
+            Hours(10, "Man-tor kl 10:00–15:00", "Onsdager (kl.10:30 for trim) kl. 11:00–13:00"),
+            Hours(11, "Drop-in fra klokken 9", "Tur fra 11:30–15:00, trip from kl. 11:30–15:00, fra kl. 11:00"),
+        ];
+
+        Assert.Equal(
+            [
+                "row 3 nb OpeningHours: \"9.00\" takes a colon",
+                "row 3 nb OpeningHours: \"15.00\" takes a colon",
+                "row 4 nb OpeningHours: \"08:00 - 15:30\" takes an en dash with no spaces",
+                "row 4 nb Description: \"10.30\" takes a colon",
+                "row 5 nb OpeningHours: \"08:00-15:30\" takes an en dash with no spaces",
+                "row 6 nb OpeningHours: \"08-15:30\" takes minutes at both ends",
+                "row 7 nb OpeningHours: \"10.00\" takes a colon",
+                "row 7 nb OpeningHours: \"kl.10\" takes \"kl.\" and a space",
+                "row 7 nb Description: \"kl. 10-12\" takes minutes at both ends",
+                "row 8 nb OpeningHours: \"17.05\" takes a colon",
+                "row 9 nb OpeningHours: \"08:00 til 16:00\" takes an en dash with no spaces",
+                "row 9 nb OpeningHours: \"08:00 to 16:00\" takes an en dash with no spaces",
+                "row 10 nb OpeningHours: \"kl 10:00\" takes \"kl.\" and a space",
+                "row 10 nb Description: \"kl.10:30\" takes \"kl.\" and a space",
+                "row 11 nb OpeningHours: \"klokken\" is written \"kl.\"",
+                "row 11 nb Description: \"fra 11:30–15:00\" takes the range without \"fra\" or \"from\"",
+                "row 11 nb Description: \"from kl. 11:30–15:00\" takes the range without \"fra\" or \"from\"",
+            ],
+            SeedGuards.TimeProblems(rows));
+    }
+
+    [Fact]
     public void Category_10_rows_must_sit_in_a_kommune_and_not_be_national()
     {
         static Resource Member(int id, int? municipalityId, bool national) => new()

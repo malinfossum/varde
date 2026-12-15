@@ -284,6 +284,17 @@ public class SeedDataTests
     }
 
     [DbFact]
+    public async Task Every_seeded_time_takes_a_colon_and_every_range_an_en_dash()
+    {
+        using var factory = new VardeApiFactory { KeepSeedData = true };
+        using var scope = factory.NewScope();
+        var db = scope.ServiceProvider.GetRequiredService<VardeDbContext>();
+        var resources = await db.Resources.Include(r => r.Translations).ToListAsync();
+
+        Assert.Empty(SeedGuards.TimeProblems(resources));
+    }
+
+    [DbFact]
     public async Task Cost_and_cost_notes_agree_and_keep_their_numbers_across_languages()
     {
         using var factory = new VardeApiFactory { KeepSeedData = true };
