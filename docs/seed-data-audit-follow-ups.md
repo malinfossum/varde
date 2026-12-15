@@ -6,6 +6,8 @@ docs/verification/seed-data-audit-follow-ups-check.md.
 
 **Time format (15.12.2026):** times below are written the way the source printed them (`08.00`, `kl 10`, `9-15`). The seed writes the same times with a colon and every range with an en dash (`kl. 10:00`, `08:00–15:30`), so `SeedData.cs` wins for how a time is written. No time value changed.
 
+**Spelling (15.12.2026):** English text below keeps the British spelling it was written in (`centre`, `counselling`). The seed uses US spelling, so `SeedData.cs` wins for how an English word is spelled.
+
 **Rows 15 and 18 (15.12.2026):** the address pass and the Website pass read their pages on the
 live site with curl and a local tag strip. Neither pass had an independent check; the
 verification file covers only rows 17 and 225.

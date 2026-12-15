@@ -248,6 +248,6 @@ posture in `docs/superpowers/specs/2026-08-12-varde-design.md`. The current depl
 is `docs/superpowers/specs/2026-09-15-varde-static-first-design.md`. The earlier Azure design
 (`2026-08-19-varde-deploy-design.md`) is kept as a record and no longer describes production.
 
-## Licence
+## License
 
 Code: MIT. The Varde name and mark: all rights reserved, see `LICENSE`.

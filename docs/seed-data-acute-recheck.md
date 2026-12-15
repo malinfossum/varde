@@ -5,6 +5,8 @@ so the rows below are ready to seed.
 
 **Time format (15.12.2026):** times below are written the way the source printed them (`08.00`, `kl 10`, `9-15`). The seed writes the same times with a colon and every range with an en dash (`kl. 10:00`, `08:00–15:30`), so `SeedData.cs` wins for how a time is written. No time value changed.
 
+**Spelling (15.12.2026):** English text below keeps the British spelling it was written in (`centre`, `counselling`). The seed uses US spelling, so `SeedData.cs` wins for how an English word is spelled.
+
 Every acute row (category `nodtjenester`: 3, 4, 5, 12, 14, 16, 19, 21, 23, 24, 25, 216, 218, 221,
 222, 236) was read again on 04.11.2026 against the pages its seed doc cites. Every seeded field
 was checked: name, phone, phone menu option, email, website, chat URL, address, IsAlwaysOpen,

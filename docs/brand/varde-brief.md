@@ -76,15 +76,15 @@ banners, and the GitHub social preview. All built by `npm run brand` from one ge
 
 ## Constraints
 
-- No gradients on interactive controls. The hero's two soft radial colour blooms behind the
+- No gradients on interactive controls. The hero's two soft radial color blooms behind the
   headline are the one place decoration is allowed, and even those are CSS, not images.
 - One accent family. `accent` carries all the "this is interactive or important" meaning;
-  don't introduce a second brand colour that competes with it.
+  don't introduce a second brand color that competes with it.
 - The contrast floors are load-bearing, not a suggestion: text on ground ≥ 7:1, muted on
   ground ≥ 4.5:1, accent as text on ground ≥ 4.5:1, on-accent on accent ≥ 4.5:1, akutt as text
   on ground ≥ 4.5:1, border against ground ≥ 1.3:1. Anything the pack adds that sits on these
   backgrounds needs to clear the same bars. A mark drawn only in `accent` on `ground`, for
   instance, already does.
-- No colour carries meaning alone anywhere in the app (the akutt badge always has the word
+- No color carries meaning alone anywhere in the app (the akutt badge always has the word
   next to it, the active chip always has a checkmark). Keep that principle if the pack adds
-  any status or category colouring later.
+  any status or category coloring later.
