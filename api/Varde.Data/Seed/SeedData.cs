@@ -328,7 +328,7 @@ public static class SeedData
                 // Moved in December 2026 (docs/seed-data-audit-follow-ups.md, row 15).
                 Address = "Industrigata 17, 3. etg., 2619 Lillehammer",
                 Phone = "917 13 338",
-                Website = "https://lillehammer.kommune.no/helse-og-velferd/psykisk-helse-og-rus/",
+                Website = "https://lillehammer.kommune.no/helse-og-velferd/psykisk-helse-og-rus/rask-psykisk-helsehjelp/informasjon-om-rask-psykisk-helsehjelp/",
                 LastVerified = Verified,
                 CreatedAt = SeededAt,
                 UpdatedAt = SeededAt,
@@ -368,7 +368,7 @@ public static class SeedData
                 MunicipalityId = Lillehammer,
                 Address = "Industrigata 17, 3. etg., 2619 Lillehammer",
                 Phone = "902 43 733",
-                Website = "https://lillehammer.kommune.no/helse-og-velferd/psykisk-helse-og-rus/",
+                Website = "https://lillehammer.kommune.no/helse-og-velferd/psykisk-helse-og-rus/om-psykisk-helse-og-rus/kontaktinformasjon/",
                 LastVerified = Verified,
                 CreatedAt = SeededAt,
                 UpdatedAt = SeededAt,
