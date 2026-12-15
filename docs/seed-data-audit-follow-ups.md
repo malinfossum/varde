@@ -4,11 +4,13 @@
 10.11.2026 with curl and a local tag strip. Checked in
 docs/verification/seed-data-audit-follow-ups-check.md.
 
-**Row 15 (15.12.2026):** both pages read on the live site with curl and a local tag strip. This
-pass had no independent check; the verification file covers only rows 17 and 225.
+**Row 15 (15.12.2026):** the address pass and the Website pass read their pages on the live site
+with curl and a local tag strip. Neither pass had an independent check; the verification file
+covers only rows 17 and 225.
 
 **LastVerified:** the 10.11.2026 pass read only the Website of row 17 and the description of row
-225, and the 15.12.2026 pass read only the address of row 15. Neither moves LastVerified.
+225, and the 15.12.2026 passes read only the address and the Website of row 15. None of them
+moves LastVerified.
 
 docs/seed-data-lavterskel-audit.md listed three follow-ups. This doc settled two of them on
 10.11.2026. Row 15 stayed a dated check and is settled below, on 15.12.2026. Nothing is written
@@ -88,3 +90,23 @@ read only the address, so LastVerified does not move.
   18 år med alvorlige og langvarige rusproblemer", so the seed leaves out the age limit.
 - Row 225's Website is `https://www.oslo.kommune.no`, the front page of the kommune, not the
   Prindsen page.
+
+## Row 15: Website (15.12.2026)
+
+| # | Name | Kommune | Field | Old value | New value | Source URL | Verified |
+|---|---|---|---|---|---|---|---|
+| 15 | Rask psykisk helsehjelp, Lillehammer kommune | Lillehammer | Website | https://lillehammer.kommune.no/helse-og-velferd/psykisk-helse-og-rus/ | https://lillehammer.kommune.no/helse-og-velferd/psykisk-helse-og-rus/rask-psykisk-helsehjelp/ | https://lillehammer.kommune.no/helse-og-velferd/psykisk-helse-og-rus/ | 2026-12-15 |
+
+The old value is the department index, as row 17's was. That index links to the new page in its
+menu, under the link text "Rask psykisk helsehjelp". The link is copied from the index as
+printed, with the default port `:443` left out. The new page is the unit's own page:
+
+- Its heading is "Rask psykisk helsehjelp".
+- Its four links all lead to the unit's own pages: "Informasjon om Rask psykisk helsehjelp",
+  "Informasjon og påmelding til kurs", "Assistert selvhjelp" and "Studenter".
+
+The page holds no text beyond the heading and those links. The details sit one click down, on
+"Informasjon om Rask psykisk helsehjelp", which opens with "Rask psykisk helsehjelp er et gratis
+og tidsavgrenset tilbud til deg fra 16 år". The index does not link to that page, so the
+Website follows the index link, as for row 17. This pass read only the Website, so LastVerified
+does not move.

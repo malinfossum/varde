@@ -640,7 +640,7 @@ namespace Varde.Data.Migrations
                             Name = "Rask psykisk helsehjelp, Lillehammer kommune",
                             Phone = "917 13 338",
                             UpdatedAt = new DateTime(2026, 8, 17, 0, 0, 0, 0, DateTimeKind.Utc),
-                            Website = "https://lillehammer.kommune.no/helse-og-velferd/psykisk-helse-og-rus/"
+                            Website = "https://lillehammer.kommune.no/helse-og-velferd/psykisk-helse-og-rus/rask-psykisk-helsehjelp/"
                         },
                         new
                         {
