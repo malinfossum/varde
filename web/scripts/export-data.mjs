@@ -2,7 +2,7 @@
 // Pulls everything the site needs out of the API once, at build time, into public/data/.
 // The API only ever runs inside the deploy workflow (or on my machine for `npm run data`).
 import { mkdirSync, writeFileSync } from "node:fs"
-import { join } from "node:path"
+import { join, resolve } from "node:path"
 import { fileURLToPath, pathToFileURL } from "node:url"
 import { attachNumbers, checkPlaces, readPlaceFiles } from "./places.mjs"
 import { kommunerWithPages } from "./slug.mjs"
@@ -83,8 +83,12 @@ export async function exportData({
 }
 
 if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
+	// An optional second argument writes somewhere else: `npm run fixtures` refreshes the e2e
+	// snapshot (e2e/fixtures/data), which FixtureDriftTests holds to the seed.
 	const baseUrl = process.argv[2] ?? "http://localhost:5005"
-	const outDir = join(fileURLToPath(new URL("../public/data/", import.meta.url)))
+	const outDir = process.argv[3]
+		? resolve(process.argv[3])
+		: join(fileURLToPath(new URL("../public/data/", import.meta.url)))
 	exportData({ baseUrl, outDir }).catch((error) => {
 		console.error(error.message)
 		process.exit(1)
