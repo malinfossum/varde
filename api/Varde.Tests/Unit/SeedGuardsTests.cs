@@ -149,6 +149,12 @@ public class SeedGuardsTests
             Text(2, "nb", "Et senter i regi av en frivillig organisasjon, centre"),
             Text(3, "en", "A crisis centre's counselling", "Free for the Centre's members"),
             Text(4, "en", "Practise Norwegian with a local organisation"),
+            Text(5, "en", "Keep practising with counsellors in colourful rooms; an organism and a programmer pass"),
+        ];
+        Category[] categories =
+        [
+            new() { Id = 1, Slug = "a", Translations = [new CategoryTranslation { LanguageCode = "en", Name = "Crisis centres" }] },
+            new() { Id = 2, Slug = "b", Translations = [new CategoryTranslation { LanguageCode = "nb", Name = "Krisesentre" }] },
         ];
 
         Assert.Equal(
@@ -158,8 +164,12 @@ public class SeedGuardsTests
                 "row 3 en CostNote: \"Centre\" is spelled \"center\"",
                 "row 4 en Description: \"Practise\" is spelled \"practice\"",
                 "row 4 en Description: \"organisation\" is spelled \"organization\"",
+                "row 5 en Description: \"counsellors\" is spelled \"counselors\"",
+                "row 5 en Description: \"practising\" is spelled \"practicing\"",
+                "row 5 en Description: \"colourful\" is spelled \"colorful\"",
+                "category 1 en Name: \"centres\" is spelled \"centers\"",
             ],
-            SeedGuards.SpellingProblems(rows));
+            SeedGuards.SpellingProblems(rows, categories));
     }
 
     [Fact]

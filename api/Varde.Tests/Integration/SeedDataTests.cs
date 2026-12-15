@@ -302,7 +302,9 @@ public class SeedDataTests
         var db = scope.ServiceProvider.GetRequiredService<VardeDbContext>();
         var resources = await db.Resources.Include(r => r.Translations).ToListAsync();
 
-        Assert.Empty(SeedGuards.SpellingProblems(resources));
+        var categories = await db.Categories.Include(c => c.Translations).ToListAsync();
+
+        Assert.Empty(SeedGuards.SpellingProblems(resources, categories));
     }
 
     [DbFact]

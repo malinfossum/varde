@@ -147,47 +147,51 @@ public static partial class SeedGuards
 
     /// <summary>
     /// English text uses US spelling: "center", never "centre". Checks the en opening hours,
-    /// description and cost note for the British forms in <see cref="UsSpellings"/>.
+    /// description and cost note of every resource, and the en name of every category, for the
+    /// British forms in <see cref="UsForms"/>, inflections included ("practising", "colours").
     /// </summary>
-    public static List<string> SpellingProblems(IEnumerable<Resource> resources)
+    public static List<string> SpellingProblems(IEnumerable<Resource> resources, IEnumerable<Category> categories)
     {
         var problems = new List<string>();
         foreach (var r in resources)
             foreach (var t in r.Translations.Where(t => t.LanguageCode == "en"))
                 foreach (var (field, text) in new[] { ("OpeningHours", t.OpeningHours), ("Description", t.Description), ("CostNote", t.CostNote) })
-                {
-                    if (text is null) continue;
-                    foreach (Match m in BritishWord().Matches(text))
-                        problems.Add($"row {r.Id} en {field}: \"{m.Value}\" is spelled \"{UsSpellings[m.Value.ToLowerInvariant()]}\"");
-                }
+                    problems.AddRange(BritishWords(text).Select(w => $"row {r.Id} en {field}: {w}"));
+        foreach (var c in categories)
+            foreach (var t in c.Translations.Where(t => t.LanguageCode == "en"))
+                problems.AddRange(BritishWords(t.Name).Select(w => $"category {c.Id} en Name: {w}"));
 
         return problems;
     }
 
-    // British form to US form. Keep the keys in sync with BritishWord.
-    private static readonly Dictionary<string, string> UsSpellings = new()
-    {
-        ["centre"] = "center",
-        ["centres"] = "centers",
-        ["counselling"] = "counseling",
-        ["counsellor"] = "counselor",
-        ["practise"] = "practice",
-        ["organisation"] = "organization",
-        ["organisations"] = "organizations",
-        ["organised"] = "organized",
-        ["colour"] = "color",
-        ["behaviour"] = "behavior",
-        ["neighbourhood"] = "neighborhood",
-        ["licence"] = "license",
-        ["programme"] = "program",
-        ["travelling"] = "traveling",
-        ["cancelled"] = "canceled",
-        ["catalogue"] = "catalog",
-        ["enrolment"] = "enrollment",
-    };
+    private static IEnumerable<string> BritishWords(string? text) =>
+        text is null
+            ? []
+            : UsForms.SelectMany(form => form.British.Matches(text).Select(m =>
+                $"\"{m.Value}\" is spelled \"{form.British.Replace(m.Value.ToLowerInvariant(), form.Us)}\""));
 
-    [GeneratedRegex(@"\b(?:centres?|counselling|counsellor|practise|organisations?|organised|colour|behaviour|neighbourhood|licence|programme|travelling|cancelled|catalogue|enrolment)\b", RegexOptions.IgnoreCase)]
-    private static partial Regex BritishWord();
+    // Each British stem with the endings it takes, and the US replacement. A pattern matches whole
+    // words only, so "organism" and "programmer" pass, and "cancellation" is US spelling already.
+    private static readonly (Regex British, string Us)[] UsForms = new (string British, string Us)[]
+    {
+        (@"centre(s?)", "center$1"),
+        (@"centred", "centered"),
+        (@"counsell(ing|or|ors|ed)", "counsel$1"),
+        (@"practis(e|ed|es|ing)", "practic$1"),
+        (@"organis(e|ed|es|ing|ation|ations|er|ers)", "organiz$1"),
+        (@"colour(s|ed|ful|ing)?", "color$1"),
+        (@"behaviour(s|al)?", "behavior$1"),
+        (@"neighbour(s|hood|hoods|ing)?", "neighbor$1"),
+        (@"favour(s|ed|ite|ites|able)?", "favor$1"),
+        (@"labour", "labor"),
+        (@"licence(s?)", "license$1"),
+        (@"programme(s?)", "program$1"),
+        (@"travell(ed|ing|er|ers)", "travel$1"),
+        (@"cancell(ed|ing)", "cancel$1"),
+        (@"labell(ed|ing)", "label$1"),
+        (@"catalogue(s?)", "catalog$1"),
+        (@"enrolment(s?)", "enrollment$1"),
+    }.Select(f => (new Regex($@"\b{f.British}\b", RegexOptions.IgnoreCase), f.Us)).ToArray();
 
     /// <summary>Category 10 lists places in a kommune, so a member is never national and always has one.</summary>
     public static List<string> Category10Problems(IEnumerable<Resource> resources)
