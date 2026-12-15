@@ -12,8 +12,8 @@ using Varde.Data;
 namespace Varde.Data.Migrations
 {
     [DbContext(typeof(VardeDbContext))]
-    [Migration("20261215121450_Row15WebsiteOwnPage")]
-    partial class Row15WebsiteOwnPage
+    [Migration("20261215123617_Rows15And18WebsiteDetailPages")]
+    partial class Rows15And18WebsiteDetailPages
     {
         /// <inheritdoc />
         protected override void BuildTargetModel(ModelBuilder modelBuilder)
@@ -643,7 +643,7 @@ namespace Varde.Data.Migrations
                             Name = "Rask psykisk helsehjelp, Lillehammer kommune",
                             Phone = "917 13 338",
                             UpdatedAt = new DateTime(2026, 8, 17, 0, 0, 0, 0, DateTimeKind.Utc),
-                            Website = "https://lillehammer.kommune.no/helse-og-velferd/psykisk-helse-og-rus/rask-psykisk-helsehjelp/"
+                            Website = "https://lillehammer.kommune.no/helse-og-velferd/psykisk-helse-og-rus/rask-psykisk-helsehjelp/informasjon-om-rask-psykisk-helsehjelp/"
                         },
                         new
                         {
@@ -691,7 +691,7 @@ namespace Varde.Data.Migrations
                             Name = "Oppfølgingsteamet, Lillehammer kommune",
                             Phone = "902 43 733",
                             UpdatedAt = new DateTime(2026, 8, 17, 0, 0, 0, 0, DateTimeKind.Utc),
-                            Website = "https://lillehammer.kommune.no/helse-og-velferd/psykisk-helse-og-rus/"
+                            Website = "https://lillehammer.kommune.no/helse-og-velferd/psykisk-helse-og-rus/om-psykisk-helse-og-rus/kontaktinformasjon/"
                         },
                         new
                         {
