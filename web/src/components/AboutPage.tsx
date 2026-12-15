@@ -4,6 +4,7 @@ import { useTranslation } from "../i18n/LanguageProvider.tsx"
 import { generalReportHref } from "../services/contactActions.ts"
 import { CREDITS } from "../services/credits.ts"
 import { CreditsSection } from "./CreditsSection.tsx"
+import { HistoryTipProto } from "./HistoryTipProto.tsx"
 import { ManagerNotice } from "./ManagerNotice.tsx"
 import { PageHead } from "./PageHead.tsx"
 import { ReportAddress } from "./ReportAddress.tsx"
@@ -77,6 +78,7 @@ export function AboutPage({ arrival }: { arrival: number }) {
 				<p>{t("about.privacyBody")}</p>
 				<ManagerNotice />
 			</section>
+			<HistoryTipProto />
 			<section aria-labelledby="about-source" className="grid gap-2">
 				<h2 id="about-source" className="text-2xl">
 					{t("about.sourceHeading")}
