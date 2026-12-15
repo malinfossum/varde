@@ -103,6 +103,8 @@ public class SeedGuardsTests
             Hours(4, "Hverdager 08:00 - 15:30", "Kom innom kl. 10.30"),
             Hours(5, "Hverdager 08:00-15:30"),
             Hours(6, "Telefontid 08-15:30, klubb for 5 - 7. trinn"),
+            Hours(7, "mandag til fredag kl.10.00", "Kafé annenhver mandag kl. 10-12"),
+            Hours(8, "Stengt 17.05"),
         ];
 
         Assert.Equal(
@@ -113,6 +115,9 @@ public class SeedGuardsTests
                 "row 4 nb Description: \"10.30\" takes a colon",
                 "row 5 nb OpeningHours: \"08:00-15:30\" takes an en dash with no spaces",
                 "row 6 nb OpeningHours: \"08-15:30\" takes minutes at both ends",
+                "row 7 nb OpeningHours: \"10.00\" takes a colon",
+                "row 7 nb Description: \"kl. 10-12\" takes minutes at both ends",
+                "row 8 nb OpeningHours: \"17.05\" takes a colon",
             ],
             SeedGuards.TimeProblems(rows));
     }

@@ -5983,7 +5983,7 @@ namespace Varde.Data.Migrations
                         new
                         {
                             Id = 233,
-                            Description = "Værested og kafé for alle, særlig for deg som er ensom, innvandrer eller har en åndelig lengsel. Det er blant annet kreativ kafé og baby- og småbarnskafé på torsdager, kulturkafé annenhver torsdag og FredagsPULS annenhver fredag. På samme adresse holder Frelsesarmeen også Åpent Hus Velferd annenhver mandag kl. 10-12, et treffpunkt uten krav og forventninger for folk bosatt i Gjøvik, Vestre Toten og Østre Toten. Der kan du bli med på dagsturer, sang og musikk og kurs i selvhjelp, få hjelp med jobbsøknader og bruke PC, og det finnes en gratis samtale- og veiledningstjeneste.",
+                            Description = "Værested og kafé for alle, særlig for deg som er ensom, innvandrer eller har en åndelig lengsel. Det er blant annet kreativ kafé og baby- og småbarnskafé på torsdager, kulturkafé annenhver torsdag og FredagsPULS annenhver fredag. På samme adresse holder Frelsesarmeen også Åpent Hus Velferd annenhver mandag kl. 10:00–12:00, et treffpunkt uten krav og forventninger for folk bosatt i Gjøvik, Vestre Toten og Østre Toten. Der kan du bli med på dagsturer, sang og musikk og kurs i selvhjelp, få hjelp med jobbsøknader og bruke PC, og det finnes en gratis samtale- og veiledningstjeneste.",
                             LanguageCode = "nb",
                             OpeningHours = "Onsdag og fredag kl. 11:00–15:00. Torsdag kl. 11:00–18:00 de torsdagene det er Kulturkafé. Ellers til kl. 15:00.",
                             ResourceId = 324
@@ -5991,7 +5991,7 @@ namespace Varde.Data.Migrations
                         new
                         {
                             Id = 234,
-                            Description = "A drop-in place and café open to everyone, especially people who are lonely, immigrants or have a spiritual longing. It has a creative café and a baby and toddler café on Thursdays, a culture café every other Thursday and FredagsPULS every other Friday. At the same address Frelsesarmeen also runs Åpent Hus Velferd every other Monday 10-12, a meeting point without demands or expectations for people living in Gjøvik, Vestre Toten and Østre Toten. You can join day trips, singing and music and self-help courses, get help with job applications and use a PC, and there is a free conversation and guidance service.",
+                            Description = "A drop-in place and café open to everyone, especially people who are lonely, immigrants or have a spiritual longing. It has a creative café and a baby and toddler café on Thursdays, a culture café every other Thursday and FredagsPULS every other Friday. At the same address Frelsesarmeen also runs Åpent Hus Velferd every other Monday 10:00–12:00, a meeting point without demands or expectations for people living in Gjøvik, Vestre Toten and Østre Toten. You can join day trips, singing and music and self-help courses, get help with job applications and use a PC, and there is a free conversation and guidance service.",
                             LanguageCode = "en",
                             OpeningHours = "Wednesday and Friday 11:00–15:00. Thursday 11:00–18:00 on the Thursdays with a culture café, otherwise until 15:00.",
                             ResourceId = 324
@@ -6213,7 +6213,7 @@ namespace Varde.Data.Migrations
                             Id = 261,
                             Description = "Frivilligsentralen er en sosial møteplass i Løten med faste tilbud som allværskafé på mandager, gågruppe på tirsdager, eldretreff på onsdager og nett-treff på fredager. Du kan også få en frivillig som følger deg til timer, eller selv melde deg som frivillig.",
                             LanguageCode = "nb",
-                            OpeningHours = "mandag til fredag kl.10.00 – kl.14.00",
+                            OpeningHours = "mandag til fredag kl. 10:00–14:00",
                             ResourceId = 339
                         },
                         new

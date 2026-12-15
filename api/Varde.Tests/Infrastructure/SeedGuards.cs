@@ -89,7 +89,8 @@ public static partial class SeedGuards
     /// <summary>
     /// Times take a colon and ranges an en dash with no spaces: "08:00–15:30", never "08.00" or
     /// "08:00 - 15:30". Checks the text a person reads (opening hours, description, cost note) in
-    /// every language. A date ("28.10.2026", "29.06") is not a time and passes.
+    /// every language. A date with a year ("28.10.2026") passes. A date without one reads as a time
+    /// when its day could be an hour ("17.05"), so write it in words ("17. mai") or add the year.
     /// </summary>
     public static List<string> TimeProblems(IEnumerable<Resource> resources)
     {
@@ -110,18 +111,18 @@ public static partial class SeedGuards
         return problems;
     }
 
-    // An hour 0-23, a period and two minute digits, with no digit or further ".dd" on either side,
-    // so dates such as "28.10.2026" and "29.06" stay out (29 is no hour).
-    [GeneratedRegex(@"(?<![\d.:])([01]?\d|2[0-3])\.[0-5]\d(?!\d|[.:]\d)")]
+    // An hour 0-23, a period and two minute digits, with no digit or "d." before it and no digit or
+    // further ".d" after it, so "28.10.2026" stays out and "kl.10.00" is caught.
+    [GeneratedRegex(@"(?<!\d|\d\.|:)([01]?\d|2[0-3])\.[0-5]\d(?!\d|[.:]\d)")]
     private static partial Regex PeriodTime();
 
     // Two colon times joined by anything but a bare en dash.
     [GeneratedRegex(@"\d{1,2}:\d{2}(?: [-–—] ?| ?[-–—] |[-—])\d{1,2}:\d{2}")]
     private static partial Regex LooseRange();
 
-    // A range with minutes at one end only ("08-15:30"). A bare range ("9-15") is not checked:
-    // "grades 5 - 7" and "13-20 år" look the same.
-    [GeneratedRegex(@"(?<![\d:.])\d{1,2} ?[-–—] ?\d{1,2}:\d{2}|\d{1,2}:\d{2} ?[-–—] ?\d{1,2}(?![\d:]|\.\d)")]
+    // A range with minutes at one end only ("08-15:30"), or a bare range after "kl." ("kl. 10-12").
+    // Other bare ranges ("9-15") are not checked: "grades 5 - 7" and "13-20 år" look the same.
+    [GeneratedRegex(@"(?<![\d:.])\d{1,2} ?[-–—] ?\d{1,2}:\d{2}|\d{1,2}:\d{2} ?[-–—] ?\d{1,2}(?![\d:]|\.\d)|kl\.? ?\d{1,2} ?[-–—] ?\d{1,2}(?![\d:]|\.\d)")]
     private static partial Regex MixedRange();
 
     /// <summary>Category 10 lists places in a kommune, so a member is never national and always has one.</summary>

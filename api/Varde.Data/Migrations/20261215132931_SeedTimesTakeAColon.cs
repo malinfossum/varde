@@ -798,15 +798,15 @@ namespace Varde.Data.Migrations
                 table: "ResourceTranslations",
                 keyColumn: "Id",
                 keyValue: 233,
-                column: "OpeningHours",
-                value: "Onsdag og fredag kl. 11:00–15:00. Torsdag kl. 11:00–18:00 de torsdagene det er Kulturkafé. Ellers til kl. 15:00.");
+                columns: new[] { "Description", "OpeningHours" },
+                values: new object[] { "Værested og kafé for alle, særlig for deg som er ensom, innvandrer eller har en åndelig lengsel. Det er blant annet kreativ kafé og baby- og småbarnskafé på torsdager, kulturkafé annenhver torsdag og FredagsPULS annenhver fredag. På samme adresse holder Frelsesarmeen også Åpent Hus Velferd annenhver mandag kl. 10:00–12:00, et treffpunkt uten krav og forventninger for folk bosatt i Gjøvik, Vestre Toten og Østre Toten. Der kan du bli med på dagsturer, sang og musikk og kurs i selvhjelp, få hjelp med jobbsøknader og bruke PC, og det finnes en gratis samtale- og veiledningstjeneste.", "Onsdag og fredag kl. 11:00–15:00. Torsdag kl. 11:00–18:00 de torsdagene det er Kulturkafé. Ellers til kl. 15:00." });
 
             migrationBuilder.UpdateData(
                 table: "ResourceTranslations",
                 keyColumn: "Id",
                 keyValue: 234,
-                column: "OpeningHours",
-                value: "Wednesday and Friday 11:00–15:00. Thursday 11:00–18:00 on the Thursdays with a culture café, otherwise until 15:00.");
+                columns: new[] { "Description", "OpeningHours" },
+                values: new object[] { "A drop-in place and café open to everyone, especially people who are lonely, immigrants or have a spiritual longing. It has a creative café and a baby and toddler café on Thursdays, a culture café every other Thursday and FredagsPULS every other Friday. At the same address Frelsesarmeen also runs Åpent Hus Velferd every other Monday 10:00–12:00, a meeting point without demands or expectations for people living in Gjøvik, Vestre Toten and Østre Toten. You can join day trips, singing and music and self-help courses, get help with job applications and use a PC, and there is a free conversation and guidance service.", "Wednesday and Friday 11:00–15:00. Thursday 11:00–18:00 on the Thursdays with a culture café, otherwise until 15:00." });
 
             migrationBuilder.UpdateData(
                 table: "ResourceTranslations",
@@ -975,6 +975,13 @@ namespace Varde.Data.Migrations
                 keyValue: 260,
                 column: "OpeningHours",
                 value: "Monday 14:00–21:00, Tuesday 14:00–21:00, Wednesday 17:00–20:00");
+
+            migrationBuilder.UpdateData(
+                table: "ResourceTranslations",
+                keyColumn: "Id",
+                keyValue: 261,
+                column: "OpeningHours",
+                value: "mandag til fredag kl. 10:00–14:00");
 
             migrationBuilder.UpdateData(
                 table: "ResourceTranslations",
@@ -1831,15 +1838,15 @@ namespace Varde.Data.Migrations
                 table: "ResourceTranslations",
                 keyColumn: "Id",
                 keyValue: 233,
-                column: "OpeningHours",
-                value: "Onsdag og fredag kl. 11.00-15.00. Torsdag kl. 11.00-18.00 de torsdagene det er Kulturkafé. Ellers til kl. 15.00.");
+                columns: new[] { "Description", "OpeningHours" },
+                values: new object[] { "Værested og kafé for alle, særlig for deg som er ensom, innvandrer eller har en åndelig lengsel. Det er blant annet kreativ kafé og baby- og småbarnskafé på torsdager, kulturkafé annenhver torsdag og FredagsPULS annenhver fredag. På samme adresse holder Frelsesarmeen også Åpent Hus Velferd annenhver mandag kl. 10-12, et treffpunkt uten krav og forventninger for folk bosatt i Gjøvik, Vestre Toten og Østre Toten. Der kan du bli med på dagsturer, sang og musikk og kurs i selvhjelp, få hjelp med jobbsøknader og bruke PC, og det finnes en gratis samtale- og veiledningstjeneste.", "Onsdag og fredag kl. 11.00-15.00. Torsdag kl. 11.00-18.00 de torsdagene det er Kulturkafé. Ellers til kl. 15.00." });
 
             migrationBuilder.UpdateData(
                 table: "ResourceTranslations",
                 keyColumn: "Id",
                 keyValue: 234,
-                column: "OpeningHours",
-                value: "Wednesday and Friday 11.00-15.00. Thursday 11.00-18.00 on the Thursdays with a culture café, otherwise until 15.00.");
+                columns: new[] { "Description", "OpeningHours" },
+                values: new object[] { "A drop-in place and café open to everyone, especially people who are lonely, immigrants or have a spiritual longing. It has a creative café and a baby and toddler café on Thursdays, a culture café every other Thursday and FredagsPULS every other Friday. At the same address Frelsesarmeen also runs Åpent Hus Velferd every other Monday 10-12, a meeting point without demands or expectations for people living in Gjøvik, Vestre Toten and Østre Toten. You can join day trips, singing and music and self-help courses, get help with job applications and use a PC, and there is a free conversation and guidance service.", "Wednesday and Friday 11.00-15.00. Thursday 11.00-18.00 on the Thursdays with a culture café, otherwise until 15.00." });
 
             migrationBuilder.UpdateData(
                 table: "ResourceTranslations",
@@ -2008,6 +2015,13 @@ namespace Varde.Data.Migrations
                 keyValue: 260,
                 column: "OpeningHours",
                 value: "Monday 14.00-21.00, Tuesday 14.00-21.00, Wednesday 17.00-20.00");
+
+            migrationBuilder.UpdateData(
+                table: "ResourceTranslations",
+                keyColumn: "Id",
+                keyValue: 261,
+                column: "OpeningHours",
+                value: "mandag til fredag kl.10.00 – kl.14.00");
 
             migrationBuilder.UpdateData(
                 table: "ResourceTranslations",

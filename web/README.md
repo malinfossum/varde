@@ -18,8 +18,8 @@ npm test
 prerenders the full static site, the same step the deploy workflow runs.
 
 The e2e suite runs on a snapshot of that export in `e2e/fixtures/data`. An API test
-(`FixtureDriftTests`) fails when the snapshot no longer matches the seed, so a data PR refreshes
-it: start the API against a database migrated to the branch, then run `npm run fixtures`.
+(`FixtureDriftTests`) fails when the snapshot's resources or categories no longer match the seed,
+so a data PR refreshes it: start the API against a database migrated to the branch, then run `npm run fixtures`.
 
 ## Specs
 

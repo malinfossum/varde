@@ -5,9 +5,10 @@ namespace Varde.Tests.Integration;
 
 /// <summary>
 /// The web e2e suite runs on a data snapshot (web/e2e/fixtures/data), because public/data is
-/// gitignored and normally comes from the API at deploy time. These tests export the seed through
-/// the API, the way web/scripts/export-data.mjs does, and fail when the snapshot no longer matches,
-/// so a data PR cannot leave e2e measuring rows that no longer ship.
+/// gitignored and normally comes from the API at deploy time. These tests export resources and
+/// categories through the API, the way web/scripts/export-data.mjs does, and fail when the snapshot
+/// no longer matches, so a data PR cannot leave e2e measuring rows that no longer ship. The place
+/// files (municipalities, kommuner, counties, aliases) are built in JavaScript and not checked here.
 ///
 /// Rows are compared by id, not by position: the API sorts by name, and name order depends on the
 /// database collation (æ, ø and å sort differently on Windows and in CI).
