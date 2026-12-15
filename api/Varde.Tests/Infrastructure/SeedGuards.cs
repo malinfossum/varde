@@ -98,23 +98,23 @@ public static partial class SeedGuards
     {
         var problems = new List<string>();
         foreach (var r in resources)
-        foreach (var t in r.Translations)
-        foreach (var (field, text) in new[] { ("OpeningHours", t.OpeningHours), ("Description", t.Description), ("CostNote", t.CostNote) })
-        {
-            if (text is null) continue;
-            foreach (Match m in PeriodTime().Matches(text))
-                problems.Add($"row {r.Id} {t.LanguageCode} {field}: \"{m.Value}\" takes a colon");
-            foreach (Match m in LooseRange().Matches(text))
-                problems.Add($"row {r.Id} {t.LanguageCode} {field}: \"{m.Value}\" takes an en dash with no spaces");
-            foreach (Match m in MixedRange().Matches(text))
-                problems.Add($"row {r.Id} {t.LanguageCode} {field}: \"{m.Value}\" takes minutes at both ends");
-            foreach (Match m in KlNoSpace().Matches(text))
-                problems.Add($"row {r.Id} {t.LanguageCode} {field}: \"{m.Value}\" takes \"kl.\" and a space");
-            foreach (Match m in Klokken().Matches(text))
-                problems.Add($"row {r.Id} {t.LanguageCode} {field}: \"{m.Value}\" is written \"kl.\"");
-            foreach (Match m in FromDashRange().Matches(text))
-                problems.Add($"row {r.Id} {t.LanguageCode} {field}: \"{m.Value}\" takes the range without \"fra\" or \"from\"");
-        }
+            foreach (var t in r.Translations)
+                foreach (var (field, text) in new[] { ("OpeningHours", t.OpeningHours), ("Description", t.Description), ("CostNote", t.CostNote) })
+                {
+                    if (text is null) continue;
+                    foreach (Match m in PeriodTime().Matches(text))
+                        problems.Add($"row {r.Id} {t.LanguageCode} {field}: \"{m.Value}\" takes a colon");
+                    foreach (Match m in LooseRange().Matches(text))
+                        problems.Add($"row {r.Id} {t.LanguageCode} {field}: \"{m.Value}\" takes an en dash with no spaces");
+                    foreach (Match m in MixedRange().Matches(text))
+                        problems.Add($"row {r.Id} {t.LanguageCode} {field}: \"{m.Value}\" takes minutes at both ends");
+                    foreach (Match m in KlNoSpace().Matches(text))
+                        problems.Add($"row {r.Id} {t.LanguageCode} {field}: \"{m.Value}\" takes \"kl.\" and a space");
+                    foreach (Match m in Klokken().Matches(text))
+                        problems.Add($"row {r.Id} {t.LanguageCode} {field}: \"{m.Value}\" is written \"kl.\"");
+                    foreach (Match m in FromDashRange().Matches(text))
+                        problems.Add($"row {r.Id} {t.LanguageCode} {field}: \"{m.Value}\" takes the range without \"fra\" or \"from\"");
+                }
 
         return problems;
     }
