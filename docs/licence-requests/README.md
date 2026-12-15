@@ -13,7 +13,7 @@ provider's own page and to cross-check, and takes the facts from that page or a 
 | Norges Frivilligsentraler | The frivilligsentral register | [norges-frivilligsentraler.md](norges-frivilligsentraler.md) | 03.11.2026 | |
 | Kirkens Bymisjon | The tilbud list | [kirkens-bymisjon.md](kirkens-bymisjon.md) | 03.11.2026 | 20.11.2026: yes, from their IT service desk on behalf of their communications director, on two conditions: Varde shows that the information comes from their website, and keeps to information about the tilbud. Automated regular updates are welcome (granted) |
 
-When an answer comes, I record it here and set the host's license status in the pipeline:
+When an answer comes, I record it here and set the host's `licence` field in the pipeline:
 `pipeline/src/sources/hosts.ts` for catalogs, `pipeline/src/sources/registers.ts` for
 registers (`granted`, or leave it `pending`).
 
