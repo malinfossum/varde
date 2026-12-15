@@ -325,6 +325,8 @@ public static class SeedData
                 IsLowThreshold = true,
                 Cost = ResourceCost.Free,
                 MunicipalityId = Lillehammer,
+                // Moved in December 2026 (docs/seed-data-audit-follow-ups.md, row 15).
+                Address = "Industrigata 17, 3. etg., 2619 Lillehammer",
                 Phone = "917 13 338",
                 Website = "https://lillehammer.kommune.no/helse-og-velferd/psykisk-helse-og-rus/",
                 LastVerified = Verified,

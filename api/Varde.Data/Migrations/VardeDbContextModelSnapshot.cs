@@ -629,6 +629,7 @@ namespace Varde.Data.Migrations
                         new
                         {
                             Id = 15,
+                            Address = "Industrigata 17, 3. etg., 2619 Lillehammer",
                             Cost = 1,
                             CreatedAt = new DateTime(2026, 8, 17, 0, 0, 0, 0, DateTimeKind.Utc),
                             IsAlwaysOpen = false,

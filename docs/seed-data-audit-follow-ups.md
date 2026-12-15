@@ -1,14 +1,18 @@
-# Seed data: two follow-ups from the lavterskel badge audit
+# Seed data: follow-ups from the lavterskel badge audit
 
-**Status: VERIFICATION GATE CLOSED 10.11.2026.** Both pages were read on the live site on
+**Status: VERIFICATION GATE CLOSED 10.11.2026 (rows 17 and 225).** Both pages were read on the live site on
 10.11.2026 with curl and a local tag strip. Checked in
 docs/verification/seed-data-audit-follow-ups-check.md.
 
-**LastVerified:** this pass read only the Website of row 17 and the description of row 225. It
-does not move LastVerified.
+**Row 15 (15.12.2026):** both pages read on the live site with curl and a local tag strip. This
+pass had no independent check; the verification file covers only rows 17 and 225.
 
-docs/seed-data-lavterskel-audit.md listed three follow-ups. This doc settles two of them. Row 15
-moves to Industrigata 17 in December and stays a dated check. Nothing is written from memory.
+**LastVerified:** the 10.11.2026 pass read only the Website of row 17 and the description of row
+225, and the 15.12.2026 pass read only the address of row 15. Neither moves LastVerified.
+
+docs/seed-data-lavterskel-audit.md listed three follow-ups. This doc settled two of them on
+10.11.2026. Row 15 stayed a dated check and is settled below, on 15.12.2026. Nothing is written
+from memory.
 
 ## Row 17: Website
 
@@ -57,6 +61,23 @@ rusproblemer." (docs/seed-data-lavterskel-retag.md and docs/seed-data-lavterskel
 | Field | nb | en |
 |---|---|---|
 | Description | Lavterskeltilbud med helse- og sosialtjenester for deg med rusutfordringer, med brukerrom, feltpleie, lege og akutt overnatting. Feltpleien har gratis drop-in helsetjenester. For en akuttplass trenger du et vedtak: på hverdager kl. 09:00–15:00 kontakter du bydelen din, ellers Oslo legevakt eller psykososial akuttjeneste. | A low-threshold centre with health and social services for people with substance use difficulties, offering a drug consumption room, field nursing, a doctor and emergency overnight accommodation. Field nursing offers free drop-in health services. An emergency bed needs a formal decision (vedtak): on weekdays 09:00–15:00 contact your district (bydel), at other times Oslo legevakt or the psychosocial emergency service. |
+
+## Row 15: address (15.12.2026)
+
+| # | Name | Kommune | Field | Old value | New value | Source URL | Verified |
+|---|---|---|---|---|---|---|---|
+| 15 | Rask psykisk helsehjelp, Lillehammer kommune | Lillehammer | Address | (none) | Industrigata 17, 3. etg., 2619 Lillehammer | https://lillehammer.kommune.no/helse-og-velferd/psykisk-helse-og-rus/rask-psykisk-helsehjelp/informasjon-om-rask-psykisk-helsehjelp/ https://lillehammer.kommune.no/helse-og-velferd/psykisk-helse-og-rus/om-psykisk-helse-og-rus/vi-flytter-til-nye-lokaler/ | 2026-12-15 |
+
+Both pages were read on the live site on 15.12.2026 with curl and a local tag strip. The unit's
+own page now prints "Adresse: Industrigata 17, 3. etasje. Vi deler inngang med El-installasjon."
+The notice page is now titled "Vi har flyttet til nye lokaler" and says "Rask psykisk helsehjelp
+startet flyttingen i løpet av desember." It gives the address as "Industrigata 17, 3. etasje,
+2619 Lillehammer." The own page prints no postcode, so 2619 comes from the notice page. The value
+uses the same form as rows 17 and 18, which are in the same building.
+
+Phone and hours still match: the own page prints "91 71 33 38" (the seed groups the same digits
+as 917 13 338) and "Vi har telefontid: Mandag og onsdag fra klokken 11.30 til 13.00". This pass
+read only the address, so LastVerified does not move.
 
 ## Noted, not changed
 
