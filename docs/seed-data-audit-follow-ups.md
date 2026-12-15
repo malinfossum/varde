@@ -1,11 +1,14 @@
 # Seed data: follow-ups from the lavterskel badge audit
 
-**Status: VERIFICATION GATE CLOSED 10.11.2026.** Both pages were read on the live site on
+**Status: VERIFICATION GATE CLOSED 10.11.2026 (rows 17 and 225).** Both pages were read on the live site on
 10.11.2026 with curl and a local tag strip. Checked in
 docs/verification/seed-data-audit-follow-ups-check.md.
 
-**LastVerified:** this pass read only the Website of row 17 and the description of row 225. It
-does not move LastVerified.
+**Row 15 (15.12.2026):** both pages read on the live site with curl and a local tag strip. This
+pass had no independent check; the verification file covers only rows 17 and 225.
+
+**LastVerified:** the 10.11.2026 pass read only the Website of row 17 and the description of row
+225, and the 15.12.2026 pass read only the address of row 15. Neither moves LastVerified.
 
 docs/seed-data-lavterskel-audit.md listed three follow-ups. This doc settled two of them on
 10.11.2026. Row 15 stayed a dated check and is settled below, on 15.12.2026. Nothing is written
