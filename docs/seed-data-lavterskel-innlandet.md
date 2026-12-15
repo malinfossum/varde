@@ -2,6 +2,8 @@
 
 **Status: VERIFICATION GATE CLOSED 2026-10-27.** I resolved every item below on 2026-10-27; rows marked NOT SEEDED keep their number and are not seeded.
 
+**Time format (15.12.2026):** times below are written the way the source printed them (`08.00`, `kl 10`, `9-15`). The seed writes the same times with a colon and every range with an en dash (`kl. 10:00`, `08:00–15:30`), so `SeedData.cs` wins for how a time is written. No time value changed.
+
 **Row 308 address (11.12.2026):** the street name now follows Brreg and Kartverket (Stormyrvegen, not Stormyrveien), see Verify 62.
 
 **Lavterskel badge audit (10.11.2026):** rows 305 and 335 were read again against their own page in docs/seed-data-lavterskel-audit.md. That doc wins for their Referral quote, and both lose the badge.

@@ -3,6 +3,8 @@
 **Status: VERIFICATION GATE CLOSED 2026-08-17** — bulk-accepted by me under the no-calls
 policy (see seed-data.md's status block for the full rule).
 
+**Time format (15.12.2026):** times below are written the way the source printed them (`08.00`, `kl 10`, `9-15`). The seed writes the same times with a colon and every range with an en dash (`kl. 10:00`, `08:00–15:30`), so `SeedData.cs` wins for how a time is written. No time value changed.
+
 Row numbers continue from `docs/seed-data.md` and start at 101, so nothing here collides with the
 existing 22 rows. That file is untouched. `Verified` is the date each value was read off the cited
 source page; `Checked` stays unticked until the row passes the verification gate. (Policy change
