@@ -9,8 +9,8 @@ live site with curl and a local tag strip. Neither pass had an independent check
 verification file covers only rows 17 and 225.
 
 **LastVerified:** the 10.11.2026 pass read only the Website of row 17 and the description of row
-225, and the 15.12.2026 passes read only the address and the Website of row 15 and the Website
-of row 18. None of them moves LastVerified.
+225. The 15.12.2026 passes set out to settle the address and the Website of row 15 and the
+Website of row 18, and did not re-read every field. None of them moves LastVerified.
 
 docs/seed-data-lavterskel-audit.md listed three follow-ups. This doc settled two of them on
 10.11.2026. Row 15 stayed a dated check and is settled below, on 15.12.2026. Row 18's Website
@@ -101,7 +101,8 @@ should land where the details are (my ruling, 15.12.2026). The new page is the u
 - It carries the unit's contact block: "Telefon: 91 71 33 38", "Vi har telefontid: Mandag og
   onsdag fra klokken 11.30 til 13.00" and "Adresse: Industrigata 17, 3. etasje."
 
-This pass read only the Website, so LastVerified does not move.
+Phone, hours and address on that page still match the seed. This pass set out to settle the
+Website and did not re-read every field, so LastVerified does not move.
 
 ## Row 18: Website (15.12.2026)
 
@@ -119,7 +120,8 @@ left out. Under the same ruling as row 15, the Website is the page with the team
 - Its block gives "902 43 733 (mandag til søndag 09:00-21:00)" and the visiting address
   "Industrigata 17, 3. etasje". Phone, hours and address match the seed.
 
-This pass read only the Website, so LastVerified does not move.
+This pass set out to settle the Website and did not re-read every field, so LastVerified does
+not move.
 
 ## Noted, not changed
 
