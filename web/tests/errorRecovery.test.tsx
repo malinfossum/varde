@@ -114,7 +114,7 @@ test.each(["/resources/999", "/kommune/nope"])(
 		window.history.replaceState({ idx: 0, href: "/sok" }, "", path)
 		window.history.pushState({ idx: 1 }, "", "/om")
 		render(<App />)
-		await screen.findByRole("heading", { level: 1, name: "Om Varde" })
+		await screen.findByRole("heading", { level: 1, name: "Om Varde og ansvar" })
 		act(() => window.history.back())
 		await screen.findByRole("heading", { name: "Noe gikk galt" })
 		vi.mocked(globalThis.fetch).mockRestore()

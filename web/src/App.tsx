@@ -43,6 +43,12 @@ const KommunePage = lazy(() =>
 const AboutPage = lazy(() =>
 	import("./components/AboutPage.tsx").then((m) => ({ default: m.AboutPage }))
 )
+const PrivacyPage = lazy(() =>
+	import("./components/PrivacyPage.tsx").then((m) => ({ default: m.PrivacyPage }))
+)
+const SourcesPage = lazy(() =>
+	import("./components/SourcesPage.tsx").then((m) => ({ default: m.SourcesPage }))
+)
 const KommuneIndexPage = lazy(() =>
 	import("./components/KommuneIndexPage.tsx").then((m) => ({ default: m.KommuneIndexPage }))
 )
@@ -113,6 +119,8 @@ const Page = memo(function Page({
 			{route.kind === "landing" && <LandingPage arrival={arrival} />}
 			{route.kind === "list" && <ListPage filters={filters} arrival={arrival} />}
 			{route.kind === "about" && <AboutPage arrival={arrival} />}
+			{route.kind === "privacy" && <PrivacyPage arrival={arrival} />}
+			{route.kind === "sources" && <SourcesPage arrival={arrival} />}
 			{/* Keyed by language and id: a detail page owns its resource, so another id or the
 			    other language is a new page. Without the id, Back from a parent to a directly
 			    loaded child kept showing the parent; without the language, a switch back to the

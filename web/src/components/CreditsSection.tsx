@@ -7,9 +7,10 @@ function linkText(link: string): string {
 	return new URL(link).host.replace(/^www\./, "")
 }
 
-// «Kilder og lisenser»: the credit lines from data/credits.json in file order, then the two
-// licenses. The lines are Norwegian on both language pages, so the list is lang="nb". With no
-// lines the section is left out, heading included, so no intro points at an empty list.
+// The credits on /kilder: the lines from data/credits.json in file order, then the two licenses
+// and the changes note, directly under the h1 (an h2 would repeat the page name). The lines are
+// Norwegian on both language pages, so the list is lang="nb". With no lines the block is left
+// out, so no intro points at an empty list.
 export function CreditsSection({ credits }: { credits: readonly Credit[] }) {
 	const t = useTranslation()
 	if (credits.length === 0) return null
@@ -19,11 +20,8 @@ export function CreditsSection({ credits }: { credits: readonly Credit[] }) {
 		</a>
 	)
 	return (
-		<section aria-labelledby="kilder-og-lisenser" className="grid gap-2">
-			<h2 id="kilder-og-lisenser" className="text-2xl">
-				{t("about.creditsHeading")}
-			</h2>
-			<p>{t("about.creditsIntro")}</p>
+		<div className="grid gap-3">
+			<p>{t("sources.creditsIntro")}</p>
 			<ul
 				// biome-ignore lint/a11y/noRedundantRoles: VoiceOver drops it when list-style is none
 				role="list"
@@ -48,12 +46,12 @@ export function CreditsSection({ credits }: { credits: readonly Credit[] }) {
 				))}
 			</ul>
 			<p>
-				{fillNodes(t("about.creditsLicenses"), {
-					nlod: license("about.nlodName", "about.nlodUrl"),
-					ccBy: license("about.ccByName", "about.ccByUrl"),
+				{fillNodes(t("sources.creditsLicenses"), {
+					nlod: license("sources.nlodName", "sources.nlodUrl"),
+					ccBy: license("sources.ccByName", "sources.ccByUrl"),
 				})}
 			</p>
-			<p>{t("about.creditsChanges")}</p>
-		</section>
+			<p>{t("sources.creditsChanges")}</p>
+		</div>
 	)
 }

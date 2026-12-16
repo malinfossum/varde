@@ -214,7 +214,7 @@ test("Forward onto the last entry disables itself in the same render that restor
 	render(<App />)
 	// Wait for the page's own heading. The loading fallback has an h1 too, and a traversal made
 	// before the lazy page mounts restores no focus, so focus fell to <body> under a slow import.
-	await screen.findByRole("heading", { level: 1, name: "Om Varde" })
+	await screen.findByRole("heading", { level: 1, name: "Om Varde og ansvar" })
 	const [, forward] = screen.getAllByRole("button", { name: "Fremover" })
 	if (!forward) throw new Error("missing Forward button")
 	// A fragment link makes a second entry on the same route; Back then leaves it ahead.

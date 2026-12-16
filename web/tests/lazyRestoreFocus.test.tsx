@@ -45,10 +45,10 @@ test("Forward pressed while the page chunk loads moves focus to the heading once
 	forward.focus()
 	fireEvent.click(forward)
 	await waitFor(() => expect(forward).toBeDisabled())
-	expect(screen.queryByRole("heading", { level: 1, name: "Om Varde" })).toBeNull()
+	expect(screen.queryByRole("heading", { level: 1, name: "Om Varde og ansvar" })).toBeNull()
 	// Chromium moves focus off a button that has just become disabled; jsdom does not.
 	forward.blur()
 	gate.open()
-	const heading = await screen.findByRole("heading", { level: 1, name: "Om Varde" })
+	const heading = await screen.findByRole("heading", { level: 1, name: "Om Varde og ansvar" })
 	await waitFor(() => expect(heading).toHaveFocus())
 })
