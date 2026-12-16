@@ -77,14 +77,21 @@ describe("safety gate: krisesenter, injection, Lavterskel", () => {
 			value: "Storgata 1, 2317 Hamar",
 			origin: "unitContact",
 		})
-		expect(safetyGate(own, ctx).pass).toBe(true)
+		expect(safetyGate(own, ctx)).toMatchObject({
+			pass: true,
+			reason: "a krisesenter address the center publishes itself",
+		})
 		const register = candidate({
 			field: "address",
 			value: "Storgata 1, 2317 Hamar",
 			origin: "register",
 			evidence: { kind: "register", register: "brreg", recordId: "999999999" },
 		})
-		expect(safetyGate(register, ctx)).toMatchObject({ pass: false, onFail: "drop" })
+		expect(safetyGate(register, ctx)).toMatchObject({
+			pass: false,
+			onFail: "drop",
+			reason: "a krisesenter address not from the center's own page",
+		})
 		const article = candidate({
 			field: "address",
 			value: "Storgata 1, 2317 Hamar",
