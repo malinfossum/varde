@@ -84,7 +84,7 @@ export const groundingGate: Gate = (c, ctx) => {
 			if (c.value === "partly") return review("grounding", "partly free always needs my eye")
 			// Yes only from a plain free claim with clean neighbours (the allowlist).
 			if (c.value === "free" && !plainlyFree(quotes)) {
-				return review("grounding", "the free quotes are not a plain claim with clean neighbours")
+				return review("grounding", "the free quotes are not a plain claim with clean neighbors")
 			}
 			// The denylist stays as a second net. "Gratis." beside "Egenandel gjelder." or
 			// "Tilbudet er lagt ned." is not plainly free.
@@ -104,7 +104,7 @@ export const groundingGate: Gate = (c, ctx) => {
 			if (!plainlyAlwaysOpen(quotes)) {
 				return review(
 					"grounding",
-					"the always-open quotes are not a plain claim with clean neighbours"
+					"the always-open quotes are not a plain claim with clean neighbors"
 				)
 			}
 			// The denylist stays as a second net.

@@ -95,8 +95,8 @@ export const safetyGate: Gate = (c, ctx) => {
 			return (c.evidence.kind === "quote" || c.evidence.kind === "decision") &&
 				evidenceQuotes(c.evidence).length > 0 &&
 				(c.origin === "unitContact" || c.origin === "unitPage")
-				? pass("safety", "a krisesenter address the centre publishes itself")
-				: drop("safety", "a krisesenter address not from the centre's own page")
+				? pass("safety", "a krisesenter address the center publishes itself")
+				: drop("safety", "a krisesenter address not from the center's own page")
 		case "lowThreshold": {
 			const rule = lavterskel(quotes, ctx.unit.cost)
 			// A question the rule leaves open (silent or unclear quotes) is mine to answer, so my

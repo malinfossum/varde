@@ -200,7 +200,7 @@ describe("discover", () => {
 			findings: 0,
 			complete: false,
 		})
-		expect(result.problems).toContain("catalogue frivilligsentral: 0 rows, not complete")
+		expect(result.problems).toContain("catalog frivilligsentral: 0 rows, not complete")
 		expect(report.hosts.find((h) => h.host === "frivilligsentral.no")?.stopped).toBe("visitTime")
 	})
 

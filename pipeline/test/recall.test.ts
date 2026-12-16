@@ -117,7 +117,7 @@ describe("recall over the key", () => {
 		kommuner: ["3405"],
 		renumberings: [],
 		nameMismatches: [],
-		problems: ["catalogue frivilligsentral: 0 rows, not complete"],
+		problems: ["catalog frivilligsentral: 0 rows, not complete"],
 		hosts: [{ host: "frivilligsentral.no", requests: 1, stopped: "visitTime" }],
 		notFetched: [],
 	}
@@ -177,7 +177,7 @@ describe("recall over the key", () => {
 	it("gives each miss its likely reason", () => {
 		expect(result.misses.map((m) => [m.id, m.reason])).toEqual([
 			[2, "in the sitemap, but the path words filtered it out"],
-			[3, "`lillehammer.frivilligsentral.no` was not found by any register, sitemap or catalogue"],
+			[3, "`lillehammer.frivilligsentral.no` was not found by any register, sitemap or catalog"],
 			[4, "`frivilligsentral.no` was skipped: outside its Visit-time window"],
 			[5, "not in the sitemap of `lillehammer.kommune.no`"],
 			[7, "the key's website is not a valid URL"],

@@ -120,7 +120,7 @@ describe("source gate: register evidence", () => {
 			expect(sourceGate(c, ctx)).toMatchObject({
 				pass: false,
 				onFail: "drop",
-				reason: "the nklm licence is still pending",
+				reason: "the nklm license is still pending",
 			})
 		} finally {
 			;(REGISTER_SOURCES.nklm as { licence: string }).licence = granted
