@@ -2,6 +2,7 @@ import { useId } from "react"
 import { useDismissibleTips } from "../hooks/useDismissibleTips.ts"
 import { useLanguage, useTranslation } from "../i18n/LanguageProvider.tsx"
 import { emergencyLines, telHref } from "../services/emergency.ts"
+import { focusPageTop } from "../services/pageTop.ts"
 import { pathFor } from "../services/urlState.ts"
 import { GitHubIcon } from "./icons.tsx"
 import { Link } from "./Link.tsx"
@@ -11,11 +12,18 @@ import type { ThemeApi } from "./ThemeRows.tsx"
 // 113 comes from emergency.ts, which tests/emergency.test.ts checks against the seed.
 const ambulance = emergencyLines.find((line) => line.id === "ambulanse")
 
+// On /personvern the note is the current page's link: no new history entry (a same-route push
+// is no arrival), so it goes back to the top and focuses the page's h1 itself.
+function toPageTop(): false {
+	focusPageTop()
+	return false
+}
+
 // The footer (spec: docs/superpowers/specs/2026-10-16-varde-footer-design.md). One
 // DOM order at every width: liability, the links, the note, then the icon controls. Below
 // 1024 px it stacks; from 1280 px it is one 44 px row and stays 69 px tall, which the landing
 // needs to fit one 1920 x 950 screen. Between 1024 and about 1100 px whole groups wrap.
-export function Footer({ theme }: { theme: ThemeApi }) {
+export function Footer({ theme, atPrivacy }: { theme: ThemeApi; atPrivacy: boolean }) {
 	const t = useTranslation()
 	const { lang } = useLanguage()
 	const tips = useDismissibleTips()
@@ -63,13 +71,24 @@ export function Footer({ theme }: { theme: ThemeApi }) {
 						</a>
 					</span>
 				</nav>
-				{/* Two short lines of small text. The dot is decoration, so readers skip it;
-				    the space between the lines keeps the words apart for them. */}
+				{/* Two short lines of small text. The dot is decoration, so readers skip it. Until the
+				    footer redesign, the two sentences are the link to /personvern (spec 2026-12-16,
+				    Interim footer): inline, with 15 px block padding so each line is a 44 px target
+				    and the footer keeps its height. The visible text never says "personvern", so a
+				    hidden suffix names the page; the space before <br> keeps the sentences apart in
+				    the link's name. */}
 				<p className="footer-note lg:flex-none">
-					<span className="block">
-						© Varde <span aria-hidden="true">·</span> {t("footer.noTracking")}
-					</span>{" "}
-					<span className="block">{t("footer.noCookies")}</span>
+					© Varde <span aria-hidden="true">·</span>{" "}
+					<Link
+						to="/personvern"
+						className="footer-note-link"
+						aria-current={atPrivacy ? "page" : undefined}
+						onNavigate={atPrivacy ? toPageTop : undefined}
+					>
+						{t("footer.noTracking")} <br />
+						{t("footer.noCookies")}
+						<span className="visually-hidden"> ({t("footer.privacy").toLowerCase()})</span>
+					</Link>
 				</p>
 				<div className="footer-bar flex items-center justify-between lg:flex-none lg:gap-3">
 					{/* -ml-3 below 1024 px lines the glyph up with the text edge; the 44 px target stays

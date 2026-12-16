@@ -2,6 +2,7 @@ import type { ReactNode } from "react"
 import { useArrivalFocus } from "../hooks/useArrivalFocus.ts"
 import { fill } from "../i18n/fill.ts"
 import { useTranslation } from "../i18n/LanguageProvider.tsx"
+import { focusPageTop } from "../services/pageTop.ts"
 import { AboutNav, type AboutPageId } from "./AboutNav.tsx"
 import { PageHead } from "./PageHead.tsx"
 
@@ -38,10 +39,7 @@ export function AboutLayout({
 	const t = useTranslation()
 	const { ref } = useArrivalFocus<HTMLHeadingElement>(arrival, true)
 	// The current page's side-nav link: back to the top with focus on the h1, as an arrival.
-	const toTop = () => {
-		window.scrollTo({ top: 0 })
-		ref.current?.focus({ preventScroll: true })
-	}
+	const toTop = () => focusPageTop(ref.current)
 	return (
 		<div className="about-layout">
 			<PageHead title={title} description={description} path={path} />

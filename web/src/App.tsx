@@ -93,7 +93,7 @@ function Shell({ route, filters, arrival }: { route: Route; filters: Filters; ar
 			>
 				<Page route={route} filters={filters} arrival={arrival} />
 			</main>
-			<Footer theme={theme} />
+			<Footer theme={theme} atPrivacy={route.kind === "privacy"} />
 			{/* After the footer, so Tab reaches the bar last, in the order it is seen. */}
 			<HistoryButtons layout="bar" atLanding={route.kind === "landing"} />
 		</div>

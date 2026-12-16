@@ -686,6 +686,13 @@
 	.footer-note {
 		overflow-wrap: anywhere;
 	}
+	/* The interim link to /personvern. The padding makes each of its two lines a 44 px target
+	   without moving the line boxes, so the footer keeps its measured height. */
+	.footer-note-link {
+		padding-block: 15px;
+		color: var(--accent);
+		text-decoration: underline;
+	}
 	/* Footer tooltips open above their control, because the footer sits at the bottom of the
 	   screen. The 6 px gap is the tooltip's own transparent padding, so the pointer can move onto
 	   the bubble without leaving the hover area (WCAG 1.4.13). Start and end alignment keep the

@@ -38,6 +38,12 @@ test.each(["/", "/sok", "/om", "/nope"])(
 		const note = f.querySelector(".footer-note") as HTMLElement
 		expect(note).toHaveTextContent("© Varde · Ingen sporing. Ingen informasjonskapsler.")
 		expect(within(note).getByText("·")).toHaveAttribute("aria-hidden", "true")
+		// The visible words start the name, and a hidden suffix names the page (WCAG 2.5.3).
+		const privacy = within(note).getByRole("link", {
+			name: /^Ingen sporing\.\s+Ingen informasjonskapsler\.\s*\(personvern\)$/,
+		})
+		expect(privacy).toHaveAttribute("href", "/personvern")
+		expect(privacy).not.toHaveAttribute("aria-current")
 	}
 )
 
@@ -59,7 +65,19 @@ test("the English footer is in English", () => {
 		"/en/om"
 	)
 	expect(within(f).getByRole("link", { name: "Source code on GitHub" })).toBeInTheDocument()
-	expect(f.querySelector(".footer-note")).toHaveTextContent("© Varde · No tracking. No cookies.")
+	const note = f.querySelector(".footer-note") as HTMLElement
+	expect(note).toHaveTextContent("© Varde · No tracking. No cookies.")
+	expect(
+		within(note).getByRole("link", { name: /^No tracking\.\s+No cookies\.\s*\(privacy\)$/ })
+	).toHaveAttribute("href", "/en/personvern")
+})
+
+test("on /personvern the note link says it is the current page", async () => {
+	stubDataFiles()
+	window.history.replaceState(null, "", "/personvern")
+	render(<App />)
+	const note = footer().querySelector(".footer-note") as HTMLElement
+	expect(within(note).getByRole("link")).toHaveAttribute("aria-current", "page")
 })
 
 test("Escape hides the footer tooltips until focus returns to a footer control", () => {

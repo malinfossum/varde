@@ -1,5 +1,5 @@
 import { expect, type Page, test } from "@playwright/test"
-import { noHorizontalScroll, setTheme, settle, THEMES } from "./helpers.ts"
+import { hydrated, noHorizontalScroll, setTheme, settle, THEMES } from "./helpers.ts"
 
 // 1920: the footer is one row there, so the 113 target must not reach the links.
 const widths = [375, 1280, 1920]
@@ -60,12 +60,12 @@ for (const width of widths) {
 
 type Box = { label: string; top: number; bottom: number; height: number }
 
-// Every footer control except the 113 link, whose own box is the 20 px glyph (its 44 px target
-// is an ::after box, checked above).
+// Every footer control except the 113 link (its 44 px target is an ::after box, checked above)
+// and the note link (two lines, checked below).
 async function footerControls(page: Page): Promise<Box[]> {
 	return page.evaluate(() =>
 		[...document.querySelectorAll<HTMLElement>("footer a, footer button")]
-			.filter((el) => !el.closest(".footer-liability"))
+			.filter((el) => !el.closest(".footer-liability") && !el.closest(".footer-note"))
 			.map((el) => {
 				const r = el.getBoundingClientRect()
 				return {
@@ -227,3 +227,73 @@ test("the GitHub tooltip shows on keyboard focus", async ({ page }) => {
 	await expect(github).toBeFocused()
 	await expect(github.locator(".footer-tip")).toBeVisible()
 })
+
+// Spec 2026-12-16 (Interim footer): the note link must not change the footer's height.
+const heights = [
+	[320, 265],
+	[375, 265],
+	[768, 245],
+	[1024, 69],
+	[1280, 69],
+] as const
+for (const [width, height] of heights) {
+	test(`the footer is ${height} px tall at ${width} px`, async ({ page }) => {
+		await page.setViewportSize({ width, height: 900 })
+		await page.goto("/")
+		await settle(page)
+		const h = await page.locator("footer").evaluate((f) => f.getBoundingClientRect().height)
+		expect(Math.round(h)).toBe(height)
+	})
+}
+
+// Each line of the note link is a 44 px target (its inline padding), at every width.
+for (const width of [320, 375, 768, 1024, 1280, 1920]) {
+	test(`the note link's lines are 44 px at ${width} px`, async ({ page }) => {
+		await page.setViewportSize({ width, height: 900 })
+		await page.goto("/")
+		await settle(page)
+		const lines = await page
+			.locator("footer .footer-note-link")
+			.evaluate((a) => [...a.getClientRects()].map((r) => r.height))
+		expect(lines.length).toBeGreaterThanOrEqual(2)
+		for (const h of lines) expect(h).toBeCloseTo(44, 0)
+	})
+}
+
+// On /personvern the note is the current page's link: a press adds no history entry.
+test("on /personvern the note link goes to the top without a new history entry", async ({
+	page,
+}) => {
+	await page.setViewportSize({ width: 375, height: 812 })
+	await page.goto("/personvern")
+	await settle(page)
+	await hydrated(page)
+	const before = await page.evaluate(() => history.length)
+	await page.locator("footer .footer-note-link").click()
+	await expect(page.getByRole("heading", { level: 1, name: "Personvern" })).toBeFocused()
+	expect(await page.evaluate(() => Math.round(window.scrollY))).toBe(0)
+	expect(await page.evaluate(() => history.length)).toBe(before)
+})
+
+// The padded box must not steal a tap from the controls around it on the stacked layouts.
+for (const width of [320, 375, 768]) {
+	test(`at ${width} px the note link steals no hits from Meld feil or the GitHub icon`, async ({
+		page,
+	}) => {
+		await page.setViewportSize({ width, height: 900 })
+		await page.goto("/")
+		await settle(page)
+		await page.locator("footer").scrollIntoViewIfNeeded()
+		const hits = await page.evaluate(() => {
+			const hitsItself = (el: Element) => {
+				const r = el.getBoundingClientRect()
+				const at = document.elementFromPoint(r.left + r.width / 2, r.top + r.height / 2)
+				return !!at && el.contains(at)
+			}
+			const report = document.querySelector("footer nav a[href$='#meld-feil']") as Element
+			const github = document.querySelector("footer .footer-bar a") as Element
+			return { report: hitsItself(report), github: hitsItself(github) }
+		})
+		expect(hits).toEqual({ report: true, github: true })
+	})
+}
