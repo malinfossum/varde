@@ -1,3 +1,4 @@
+import { createRequire } from "node:module"
 import type { Page } from "@playwright/test"
 
 export const THEMES = ["light", "dark"] as const
@@ -78,4 +79,19 @@ export function rowsOf(boxes: Box[]): Box[][] {
 		else rows.push([box])
 	}
 	return rows
+}
+
+// Runs axe-core in the page, where contrast and link-in-text-block can be measured, and returns
+// one "rule: selectors" line per violation (empty when the page is clean).
+const axePath = createRequire(import.meta.url).resolve("axe-core/axe.min.js")
+export async function axeViolations(page: Page): Promise<string[]> {
+	await page.addScriptTag({ path: axePath })
+	return page.evaluate(async () => {
+		type Result = { violations: { id: string; nodes: { target: string[] }[] }[] }
+		const { axe } = window as unknown as { axe: { run(): Promise<Result> } }
+		const result = await axe.run()
+		return result.violations.map(
+			(v) => `${v.id}: ${v.nodes.map((n) => n.target.join(" ")).join(", ")}`
+		)
+	})
 }

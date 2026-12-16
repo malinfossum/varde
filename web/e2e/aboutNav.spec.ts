@@ -1,0 +1,163 @@
+import { expect, type Page, test } from "@playwright/test"
+import { axeViolations, hydrated, noHorizontalScroll, setTheme, settle, THEMES } from "./helpers.ts"
+
+const PATHS = ["/om", "/en/om", "/personvern", "/en/personvern", "/kilder", "/en/kilder"]
+const nav = (page: Page) => page.getByRole("navigation", { name: "Sider om Varde" })
+
+async function open(page: Page, path: string, width: number, height = 900) {
+	await page.setViewportSize({ width, height })
+	await page.goto(path)
+	await settle(page)
+	await hydrated(page)
+}
+
+// The nav lines up with the header brand; from 1600 px the text starts at card column 2
+// (measured in the brainstorm: 444 px at 1600, 524 px at 1920).
+for (const width of [1024, 1280, 1600, 1920]) {
+	test(`at ${width} px the side nav starts at the brand's left edge`, async ({ page }) => {
+		await open(page, "/personvern", width)
+		const m = await page.evaluate(() => {
+			const brand = document.querySelector("header .header-row > a") as HTMLElement
+			const navEl = document.querySelector(".about-nav") as HTMLElement
+			const article = document.querySelector(".about-article") as HTMLElement
+			const main = document.querySelector("main") as HTMLElement
+			const cs = getComputedStyle(main)
+			const padL = Number.parseFloat(cs.paddingLeft)
+			const padR = Number.parseFloat(cs.paddingRight)
+			const contentLeft = main.getBoundingClientRect().left + padL
+			const col = (main.clientWidth - padL - padR - 3 * 16) / 4
+			return {
+				brand: brand.getBoundingClientRect().left,
+				nav: navEl.getBoundingClientRect().left,
+				text: article.getBoundingClientRect().left,
+				col2: contentLeft + col + 16,
+			}
+		})
+		expect(Math.abs(m.nav - m.brand)).toBeLessThanOrEqual(1)
+		if (width >= 1600) {
+			expect(Math.abs(m.text - m.col2)).toBeLessThanOrEqual(1)
+			expect(Math.round(m.text)).toBe(width === 1600 ? 444 : 524)
+		}
+	})
+}
+
+for (const width of [375, 768]) {
+	test(`at ${width} px the side nav is not in the accessibility tree`, async ({ page }) => {
+		await open(page, "/personvern", width)
+		await expect(nav(page)).toHaveCount(0)
+		await expect(page.locator(".about-nav")).toBeHidden()
+	})
+}
+
+// Rhythm: 48 px between the h1, each section and the bottom lines.
+for (const width of [375, 1280]) {
+	test(`at ${width} px every section gap on /om is 48 px`, async ({ page }) => {
+		await open(page, "/om", width)
+		const gaps = await page.evaluate(() => {
+			const kids = [...(document.querySelector(".about-article") as HTMLElement).children]
+			return kids.slice(1).map((el, i) => {
+				const prev = (kids[i] as HTMLElement).getBoundingClientRect()
+				return Math.round(el.getBoundingClientRect().top - prev.bottom)
+			})
+		})
+		expect(gaps.length).toBeGreaterThan(4)
+		for (const gap of gaps) expect(gap).toBe(48)
+	})
+}
+
+test("a side-nav click moves focus to the new page's h1", async ({ page }) => {
+	await open(page, "/om", 1280)
+	await nav(page).getByRole("link", { name: "Personvern" }).click()
+	await expect(page).toHaveURL(/\/personvern$/)
+	await expect(page.getByRole("heading", { level: 1, name: "Personvern" })).toBeFocused()
+})
+
+// Pressing the current page's link adds no history entry, scrolls to the top and focuses the h1.
+// Review Focus 5: Enter does the same as a click.
+for (const how of ["click", "Enter"] as const) {
+	test(`the current page's link (${how}) goes to the top without a new history entry`, async ({
+		page,
+	}) => {
+		await open(page, "/personvern", 1280, 720)
+		await page.evaluate(() => window.scrollTo(0, 800))
+		await expect.poll(() => page.evaluate(() => Math.round(window.scrollY))).toBeGreaterThan(0)
+		const before = await page.evaluate(() => history.length)
+		const current = nav(page).getByRole("link", { name: "Personvern" })
+		if (how === "click") await current.click()
+		else {
+			await current.focus()
+			await page.keyboard.press("Enter")
+		}
+		await expect(page.getByRole("heading", { level: 1, name: "Personvern" })).toBeFocused()
+		expect(await page.evaluate(() => Math.round(window.scrollY))).toBe(0)
+		expect(await page.evaluate(() => history.length)).toBe(before)
+		await expect(page).toHaveURL(/\/personvern$/)
+	})
+}
+
+// Review Focus 4: Back returns to the page left, with focus on a visible link to the page the
+// visitor came back from (the router's return-to-link rule), never on <body>.
+test("Back after a side-nav move returns to /om with focus on a link to /personvern", async ({
+	page,
+}) => {
+	await open(page, "/om", 1280)
+	await nav(page).getByRole("link", { name: "Personvern" }).click()
+	await expect(page).toHaveURL(/\/personvern$/)
+	await page.goBack()
+	await expect(page).toHaveURL(/\/om$/)
+	await expect
+		.poll(() => page.evaluate(() => document.activeElement?.getAttribute("href")))
+		.toBe("/personvern")
+})
+
+test("under forced colors only the current link keeps its bar", async ({ page }) => {
+	await page.emulateMedia({ forcedColors: "active" })
+	await open(page, "/kilder", 1280)
+	const bars = await nav(page)
+		.getByRole("link")
+		.evaluateAll((links) =>
+			links.map((a) => {
+				const s = getComputedStyle(a)
+				return {
+					current: a.getAttribute("aria-current") === "page",
+					style: s.borderInlineStartStyle,
+					width: Number.parseFloat(s.borderInlineStartWidth),
+				}
+			})
+		)
+	expect(bars).toEqual([
+		{ current: false, style: "none", width: 0 },
+		{ current: false, style: "none", width: 0 },
+		{ current: true, style: "solid", width: 3 },
+	])
+})
+
+// Full axe in a real browser, where contrast and link-in-text-block can be measured. It includes
+// landmark-unique: every navigation landmark has its own name (the footer's «Om nettstedet», the
+// header's «Hovedmeny», the side nav's «Sider om Varde»).
+for (const theme of THEMES) {
+	for (const width of [375, 1280]) {
+		for (const path of PATHS) {
+			test(`${path} at ${width} px (${theme}) passes axe`, async ({ page }) => {
+				await setTheme(page, theme)
+				await open(page, path, width)
+				const violations = await axeViolations(page)
+				expect(violations).toEqual([])
+			})
+		}
+	}
+}
+
+// 200 % text, not zoom: the 15rem nav takes 480 px, and nothing may scroll sideways.
+for (const width of [1024, 1280]) {
+	for (const path of PATHS) {
+		test(`${path} at ${width} px with a 32 px root font never scrolls sideways`, async ({
+			page,
+		}) => {
+			await open(page, path, width)
+			await page.addStyleTag({ content: "html { font-size: 32px }" })
+			await page.evaluate(() => document.fonts.ready)
+			expect(await noHorizontalScroll(page)).toBe(true)
+		})
+	}
+}

@@ -1,6 +1,6 @@
-import { createRequire } from "node:module"
 import { expect, type Page, test } from "@playwright/test"
 import {
+	axeViolations,
 	forceInstalled,
 	headerControls,
 	hydrated,
@@ -258,7 +258,6 @@ test("print hides both layouts", async ({ page }) => {
 })
 
 // axe in a real browser, where the contrast of the dimmed disabled state can be measured.
-const axePath = createRequire(import.meta.url).resolve("axe-core/axe.min.js")
 for (const theme of THEMES) {
 	for (const width of [375, 1280]) {
 		test(`axe passes in installed mode at ${width} px (${theme})`, async ({ page }) => {
@@ -268,15 +267,7 @@ for (const theme of THEMES) {
 			await page.goto("/resources/1")
 			await settle(page)
 			await hydrated(page)
-			await page.addScriptTag({ path: axePath })
-			const violations = await page.evaluate(async () => {
-				type Result = { violations: { id: string; nodes: { target: string[] }[] }[] }
-				const { axe } = window as unknown as { axe: { run(): Promise<Result> } }
-				const result = await axe.run()
-				return result.violations.map(
-					(v) => `${v.id}: ${v.nodes.map((n) => n.target.join(" ")).join(", ")}`
-				)
-			})
+			const violations = await axeViolations(page)
 			expect(violations).toEqual([])
 		})
 	}
