@@ -41,6 +41,17 @@ for (const width of [1024, 1280, 1600, 1920]) {
 	})
 }
 
+// Each link row is a 44 px target (spec, Layout), measured on the rendered rows.
+for (const width of [1024, 1600]) {
+	test(`at ${width} px every side-nav row is 44 px tall`, async ({ page }) => {
+		await open(page, "/personvern", width)
+		const heights = await nav(page)
+			.getByRole("link")
+			.evaluateAll((links) => links.map((a) => a.getBoundingClientRect().height))
+		expect(heights).toEqual([44, 44, 44])
+	})
+}
+
 for (const width of [375, 768]) {
 	test(`at ${width} px the side nav is not in the accessibility tree`, async ({ page }) => {
 		await open(page, "/personvern", width)
