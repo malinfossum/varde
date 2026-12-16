@@ -296,7 +296,9 @@ for (const lang of ["nb", "en"]) {
 		if (!out["sources.botWhat"].endsWith(before)) throw new Error("en botWhat changed upstream")
 		out["sources.botWhat"] = out["sources.botWhat"].replace(before, "with a link here.")
 	}
-	writeFileSync(file, `${JSON.stringify(out, null, "\t")}\n`)
+	// JSON.stringify would turn the soft hyphens and no-break spaces into invisible literals.
+	const json = JSON.stringify(out, null, "\t").replace(/\u00AD/g, "\\u00AD").replace(/\u00A0/g, "\\u00a0")
+	writeFileSync(file, `${json}\n`)
 	console.log(lang, "keys", Object.keys(strings).length, "->", Object.keys(out).length, "moved", moved)
 }
 ```
@@ -311,7 +313,7 @@ en keys 220 -> 232 moved 42
 
 (220 keys, 2 dropped, 14 added; 28 keys move to `privacy.`, 14 to `sources.`.)
 
-Then: `git diff --stat src/i18n` shows only the two JSON files, and `npx biome format src/i18n` reports no changes needed. Read the diff of `en.json` around `sources.botWhat`: it now ends "VardeBot/1.0, with a link here." The nb `sources.botWhat` is unchanged («med lenke hit» stays).
+Then: `grep -c '\\u' src/i18n/nb.json src/i18n/en.json` still prints 4 and 2 (the soft hyphens and no-break spaces stay escaped), `git diff --stat src/i18n` shows only the two JSON files, and `npx biome format src/i18n` reports no changes needed. Read the diff of `en.json` around `sources.botWhat`: it now ends "VardeBot/1.0, with a link here." The nb `sources.botWhat` is unchanged («med lenke hit» stays).
 
 - [ ] **Step 2: Shared test helpers**
 
@@ -379,7 +381,7 @@ import { screen, within } from "@testing-library/react"
 import { afterEach, expect, test } from "vitest"
 import { ABOUT_UPDATED } from "../src/components/AboutPage.tsx"
 import { REPORT_ADDRESS } from "../src/services/contactActions.ts"
-import { h2sIn, type Lang, pageTextHash, renderAt, text } from "./aboutPages.tsx"
+import { h2sIn, pageTextHash, renderAt, text } from "./aboutPages.tsx"
 
 afterEach(() => {
 	window.history.replaceState(null, "", "/")
@@ -1579,6 +1581,12 @@ In `web/src/styles/main.css`, inside `@layer components`, after the `.about :not
 	.about-article > section > h2 + * {
 		margin-block-start: -0.25rem;
 	}
+	/* A link inside a sentence differs from the text around it by more than hue: the accent on
+	   muted text is about 1.1:1, so without the underline it fails WCAG 1.4.1 (axe
+	   link-in-text-block). Tailwind's preflight removes the underline from every link. */
+	.about-article p a:not(.inline-flex) {
+		text-decoration: underline;
+	}
 	.about-nav {
 		display: none;
 	}
@@ -1655,7 +1663,7 @@ Create `web/e2e/aboutNav.spec.ts`:
 ```ts
 import { createRequire } from "node:module"
 import { expect, type Page, test } from "@playwright/test"
-import { hydrated, noHorizontalScroll, settle } from "./helpers.ts"
+import { hydrated, noHorizontalScroll, setTheme, settle, THEMES } from "./helpers.ts"
 
 const PATHS = ["/om", "/en/om", "/personvern", "/en/personvern", "/kilder", "/en/kilder"]
 const nav = (page: Page) => page.getByRole("navigation", { name: "Sider om Varde" })
@@ -1788,25 +1796,29 @@ test("under forced colors only the current link keeps its bar", async ({ page })
 	])
 })
 
-// Every navigation landmark on a page has its own name (the footer's «Om nettstedet», the
+// Full axe in a real browser, where contrast and link-in-text-block can be measured. It includes
+// landmark-unique: every navigation landmark has its own name (the footer's «Om nettstedet», the
 // header's «Hovedmeny», the side nav's «Sider om Varde»).
 const axePath = createRequire(import.meta.url).resolve("axe-core/axe.min.js")
-for (const path of PATHS) {
-	test(`${path} at 1280 px has unique landmarks`, async ({ page }) => {
-		await open(page, path, 1280)
-		await page.addScriptTag({ path: axePath })
-		const violations = await page.evaluate(async () => {
-			type Result = { violations: { id: string; nodes: { target: string[] }[] }[] }
-			const { axe } = window as unknown as {
-				axe: { run(context: Document, options: object): Promise<Result> }
-			}
-			const result = await axe.run(document, {
-				runOnly: { type: "rule", values: ["landmark-unique"] },
+for (const theme of THEMES) {
+	for (const width of [375, 1280]) {
+		for (const path of PATHS) {
+			test(`${path} at ${width} px (${theme}) passes axe`, async ({ page }) => {
+				await setTheme(page, theme)
+				await open(page, path, width)
+				await page.addScriptTag({ path: axePath })
+				const violations = await page.evaluate(async () => {
+					type Result = { violations: { id: string; nodes: { target: string[] }[] }[] }
+					const { axe } = window as unknown as { axe: { run(): Promise<Result> } }
+					const result = await axe.run()
+					return result.violations.map(
+						(v) => `${v.id}: ${v.nodes.map((n) => n.target.join(" ")).join(", ")}`
+					)
+				})
+				expect(violations).toEqual([])
 			})
-			return result.violations.map((v) => `${v.id}: ${v.nodes.map((n) => n.target.join(" ")).join(", ")}`)
-		})
-		expect(violations).toEqual([])
-	})
+		}
+	}
 }
 
 // 200 % text, not zoom: the 15rem nav takes 480 px, and nothing may scroll sideways.
@@ -1943,12 +1955,25 @@ Expected: FAIL, the note has no link.
 						to="/personvern"
 						className="footer-note-link"
 						aria-current={atPrivacy ? "page" : undefined}
+						onNavigate={atPrivacy ? toPageTop : undefined}
 					>
 						{t("footer.noTracking")} <br />
 						{t("footer.noCookies")}
 						<span className="visually-hidden"> ({t("footer.privacy")})</span>
 					</Link>
 				</p>
+```
+
+Above the component, the handler for a press on the note while on `/personvern` (the same rule as the side nav's current link: no duplicate history entry, back to the top, focus on the h1):
+
+```tsx
+// On /personvern the note is the current page's link: no new history entry (a same-route push
+// is no arrival), so it goes back to the top and focuses the page's h1 itself.
+function toPageTop(): false {
+	window.scrollTo({ top: 0 })
+	document.querySelector<HTMLElement>("main h1[tabindex='-1']")?.focus({ preventScroll: true })
+	return false
+}
 ```
 
 `web/src/App.tsx`: `<Footer theme={theme} atPrivacy={route.kind === "privacy"} />`.
@@ -1963,6 +1988,7 @@ The suffix reuses `footer.privacy`, so it reads « (Personvern)» with a capital
 	.footer-note-link {
 		padding-block: 15px;
 		color: var(--accent);
+		text-decoration: underline;
 	}
 ```
 
@@ -1997,6 +2023,19 @@ for (const width of [320, 375, 768, 1024, 1280, 1920]) {
 		for (const h of lines) expect(h).toBeCloseTo(44, 0)
 	})
 }
+
+// On /personvern the note is the current page's link: a press adds no history entry.
+test("on /personvern the note link goes to the top without a new history entry", async ({ page }) => {
+	await page.setViewportSize({ width: 375, height: 812 })
+	await page.goto("/personvern")
+	await settle(page)
+	await page.locator('.theme-pill [aria-pressed="true"]').waitFor({ state: "attached" })
+	const before = await page.evaluate(() => history.length)
+	await page.locator("footer .footer-note-link").click()
+	await expect(page.getByRole("heading", { level: 1, name: "Personvern" })).toBeFocused()
+	expect(await page.evaluate(() => Math.round(window.scrollY))).toBe(0)
+	expect(await page.evaluate(() => history.length)).toBe(before)
+})
 
 // The padded box must not steal a tap from the controls around it on the stacked layouts.
 for (const width of [320, 375, 768]) {
@@ -2041,7 +2080,7 @@ git commit -m "feat(web): the footer note links to /personvern until the footer 
 **Files:**
 - Modify: `pipeline/src/net/types.ts:2`, `pipeline/test/networkBoundary.test.ts:99`, `pipeline/README.md:215`
 - Modify: `data/README.md:18-25`, `:53`, `:116-117`
-- Modify: `pipeline/src/check/credits.ts:12-13`, `:160`, `:182-183`; `web/src/services/contactActions.ts:34-36`
+- Modify: `pipeline/src/check/credits.ts:12-13`, `:160`, `:182-183`; `web/src/services/credits.ts:3`; `web/src/services/contactActions.ts:34-36`
 - Modify: `docs/licence-requests/README.md` (one dated line after line 35)
 
 **Interfaces:**
@@ -2089,6 +2128,7 @@ Edit each line so it names the page the content lives on now. Exact replacements
 - `pipeline/src/check/credits.ts:12-13`: `// data/credits.json: the lines the /kilder page shows, each with the hosts whose values it` / `// credits. The publish gate reads it; the /kilder page renders it.`
 - `pipeline/src/check/credits.ts:160`: "since the Om Varde section renders it" becomes "since the /kilder page renders it".
 - `pipeline/src/check/credits.ts:182-183`: "since Om Varde renders that file under «Kilder og lisenser»" becomes "since the page «Kilder og lisenser» renders that file".
+- `web/src/services/credits.ts:3`: `// data/credits.json, the lines the page «Kilder og lisenser» (/kilder) shows. The publish gate in`
 - `web/src/services/contactActions.ts:34-36`: `// accounts (spec: Om Varde, Meld feil). It also carries privacy requests and VardeBot opt-outs` / `// (the pages «Personvern» and «Kilder og lisenser»), so it is replaced, never just switched off.`
 - `docs/licence-requests/README.md`, a new paragraph after the Kirkens Bymisjon paragraph (run `date +%d.%m.%Y` for the date; it is the PR's build day):
 
@@ -2103,7 +2143,7 @@ Then: `grep -rn "Om Varde" data/README.md pipeline/src pipeline/README.md web/sr
 - [ ] **Step 6: Commit**
 
 ```bash
-git add pipeline/src/net/types.ts pipeline/test/networkBoundary.test.ts pipeline/README.md data/README.md pipeline/src/check/credits.ts web/src/services/contactActions.ts docs/licence-requests/README.md
+git add pipeline/src/net/types.ts pipeline/test/networkBoundary.test.ts pipeline/README.md data/README.md pipeline/src/check/credits.ts web/src/services/credits.ts web/src/services/contactActions.ts docs/licence-requests/README.md
 git commit -m "feat(pipeline): VardeBot's user agent points at /kilder#vardebot; docs name the new pages"
 ```
 
@@ -2262,7 +2302,9 @@ for (const lang of ["nb", "en"]) {
 		out[key] = key === "privacy.description" ? DESCRIPTION[lang] : value
 		if (key === "privacy.useBody") Object.assign(out, guide)
 	}
-	writeFileSync(file, `${JSON.stringify(out, null, "\t")}\n`)
+	// JSON.stringify would turn the soft hyphens and no-break spaces into invisible literals.
+	const json = JSON.stringify(out, null, "\t").replace(/\u00AD/g, "\\u00AD").replace(/\u00A0/g, "\\u00a0")
+	writeFileSync(file, `${json}\n`)
 	console.log(lang, "guide keys", Object.keys(guide).length, "total", Object.keys(out).length)
 }
 ```
@@ -2640,3 +2682,20 @@ Spec: `docs/superpowers/specs/2026-12-16-varde-om-varde-split-design.md` (The hi
 ```
 
 Merging waits for Malin's go. The footer redesign (`docs/footer-spec`) comes next; its spec needs the targets from this spec's Order of work written in before its plan runs.
+
+---
+
+## Stress test (16.12.2026)
+
+**Applied**
+1. In-text links on the three pages and the footer note link are underlined (`.about-article p a:not(.inline-flex)`, `.footer-note-link`): accent on muted text is about 1.1:1, so hue alone failed WCAG 1.4.1. The e2e axe run on the six paths is now full axe at 375 and 1280 px in both themes, not `landmark-unique` only, so `link-in-text-block` and contrast are measured.
+2. The footer note on `/personvern` gets the side nav's current-page rule: no duplicate history entry, back to the top, focus on the h1. Pinned by a footer e2e test.
+3. `about.test.tsx` no longer imports an unused `type Lang` (`noUnusedLocals` would fail the typecheck).
+4. Both key scripts keep the soft hyphens and no-break spaces escaped (`­`, ` `); `JSON.stringify` would have written them as invisible literals. Task 2 checks the escape count.
+5. `web/src/services/credits.ts:3` joins Task 6's doc edits and its `git add`.
+
+**Open: Malin's call**
+1. **Back focuses the sticky side-nav link, not the link followed.** `returnToLink` focuses the first visible link with the saved href, and the sticky nav comes first in the DOM. Following «Se alle kilder og lisenser» on `/om` at 1280 px and pressing Back lands focus on the nav's «Kilder og lisenser». Recommended: a follow-up issue (the fix changes `Link` and `returnFocus.ts`, router scope). Alternative: fold it into Task 4 (`Link` saves which occurrence was clicked; `returnToLink` tries it first).
+2. **"Slett bare Varde" leaves Varde's site data.** The language and theme choice (`varde.lang`, `theme` in local storage) stay after the Chrome and Safari single-site steps. Recommended: accept and record it (the keys exist only after a toggle, and no other site can read them). Alternative: one added line in the guide copy, which reopens the approved copy.
+
+> Stress-tested 2026-12-16 (skill 963c211): 5 applied, 0 adapted, 2 decided by me (open).
