@@ -2691,7 +2691,7 @@ Merging waits for Malin's go. The footer redesign (`docs/footer-spec`) comes nex
 1. In-text links on the three pages and the footer note link are underlined (`.about-article p a:not(.inline-flex)`, `.footer-note-link`): accent on muted text is about 1.1:1, so hue alone failed WCAG 1.4.1. The e2e axe run on the six paths is now full axe at 375 and 1280 px in both themes, not `landmark-unique` only, so `link-in-text-block` and contrast are measured.
 2. The footer note on `/personvern` gets the side nav's current-page rule: no duplicate history entry, back to the top, focus on the h1. Pinned by a footer e2e test.
 3. `about.test.tsx` no longer imports an unused `type Lang` (`noUnusedLocals` would fail the typecheck).
-4. Both key scripts keep the soft hyphens and no-break spaces escaped (`­`, ` `); `JSON.stringify` would have written them as invisible literals. Task 2 checks the escape count.
+4. Both key scripts keep the soft hyphens and no-break spaces escaped (`\u00AD`, `\u00a0`); `JSON.stringify` would have written them as invisible literals. Task 2 checks the escape count.
 5. `web/src/services/credits.ts:3` joins Task 6's doc edits and its `git add`.
 
 **Open: Malin's call**
