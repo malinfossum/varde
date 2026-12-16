@@ -72,12 +72,16 @@ test("urlList covers landing, search, every resource and kommune in both languag
 		"/",
 		"/sok",
 		"/om",
+		"/personvern",
+		"/kilder",
 		"/kommune",
 		"/resources/5",
 		"/kommune/hamar",
 		"/en/",
 		"/en/sok",
 		"/en/om",
+		"/en/personvern",
+		"/en/kilder",
 		"/en/kommune",
 		"/en/resources/5",
 		"/en/kommune/hamar",
@@ -106,7 +110,7 @@ test("writes every page as a file (except / and /en/) with head, data block, lan
 		siteOrigin: "https://varde.pages.dev",
 		log: () => {},
 	})
-	expect(result.pages).toHaveLength(12)
+	expect(result.pages).toHaveLength(16)
 	const detail = readFileSync(join(distDir, "en/resources/5.html"), "utf8")
 	expect(detail).toContain('<html lang="en">')
 	expect(detail).toContain("<title>T /en/resources/5</title>")
@@ -134,6 +138,10 @@ test("writes every page as a file (except / and /en/) with head, data block, lan
 	expect(readFileSync(join(distDir, "sitemap.xml"), "utf8")).toContain(
 		"<loc>https://varde.pages.dev/om</loc>"
 	)
+	for (const file of ["personvern.html", "kilder.html", "en/personvern.html", "en/kilder.html"])
+		expect(existsSync(join(distDir, file)), file).toBe(true)
+	for (const path of ["/personvern", "/kilder", "/en/personvern", "/en/kilder"])
+		expect(sitemap).toContain(`<loc>https://varde.pages.dev${path}</loc>`)
 })
 
 test("a trailing slash on siteOrigin never doubles up in a canonical URL", async () => {
@@ -289,7 +297,7 @@ test("every page carries the share-card tags, absolute and escaped", async () =>
 		siteOrigin: "https://varde.pages.dev",
 		log: () => {},
 	})
-	expect(pages).toHaveLength(12)
+	expect(pages).toHaveLength(16)
 	for (const url of pages) {
 		const file = url.endsWith("/") ? join(distDir, url, "index.html") : `${join(distDir, url)}.html`
 		const html = readFileSync(file, "utf8")
@@ -544,7 +552,7 @@ test("the manifest lists every page once, keys sorted, values sha256 hex, no 404
 	const hashes = await manifestFor([row, rowB], [hamar])
 	const keys = Object.keys(hashes)
 	expect(keys).toEqual([...keys].sort())
-	expect(keys).toHaveLength(14)
+	expect(keys).toHaveLength(18)
 	expect(keys).toContain("/kommune")
 	expect(keys).not.toContain("/404")
 	for (const value of Object.values(hashes)) expect(value).toMatch(/^[a-f0-9]{64}$/)
