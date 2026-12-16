@@ -2694,8 +2694,10 @@ Merging waits for Malin's go. The footer redesign (`docs/footer-spec`) comes nex
 4. Both key scripts keep the soft hyphens and no-break spaces escaped (`\u00AD`, `\u00a0`); `JSON.stringify` would have written them as invisible literals. Task 2 checks the escape count.
 5. `web/src/services/credits.ts:3` joins Task 6's doc edits and its `git add`.
 
-**Open: Malin's call**
+**Decided by Malin (16.12.2026): both recommendations**
 1. **Back focuses the sticky side-nav link, not the link followed.** `returnToLink` focuses the first visible link with the saved href, and the sticky nav comes first in the DOM. Following «Se alle kilder og lisenser» on `/om` at 1280 px and pressing Back lands focus on the nav's «Kilder og lisenser». Recommended: a follow-up issue (the fix changes `Link` and `returnFocus.ts`, router scope). Alternative: fold it into Task 4 (`Link` saves which occurrence was clicked; `returnToLink` tries it first).
 2. **"Slett bare Varde" leaves Varde's site data.** The language and theme choice (`varde.lang`, `theme` in local storage) stay after the Chrome and Safari single-site steps. Recommended: accept and record it (the keys exist only after a toggle, and no other site can read them). Alternative: one added line in the guide copy, which reopens the approved copy.
 
-> Stress-tested 2026-12-16 (skill 963c211): 5 applied, 0 adapted, 2 decided by me (open).
+Rulings: (1) Back focus goes to a follow-up issue, outside this plan. (2) The leftover `varde.lang` and `theme` keys are accepted; the guide copy stays as approved.
+
+> Stress-tested 2026-12-16 (skill 963c211): 5 applied, 0 adapted, 2 decided by me (ruled 16.12.2026).
