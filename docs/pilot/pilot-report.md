@@ -329,7 +329,7 @@ Rask psykisk helsehjelp – Bydel Alna
 - Pipeline value: `Mandag kl. 11:00–15:00, Tirsdag kl. 11:00–15:00, Onsdag kl. 11:00–15:00, Torsdag kl. 11:00–15:00, Fredag kl. 11:00–15:00`
 - Source: `https://www.nav.no/kontor/nav-alna`
 - Proposed ruling: none
-- My ruling: right. Live page table "Åpningstider når du ikke har avtale" shows Mon-Fri 11.00-15.00, matching the pipeline. The key adds the national contact centre phone time (weekdays 9-15), which the page lists under the phone number, not as office hours.
+- My ruling: right. Live page table "Åpningstider når du ikke har avtale" shows Mon-Fri 11:00–15:00, matching the pipeline. The key adds the national contact center phone time (weekdays 09:00–15:00), which the page lists under the phone number, not as office hours.
 
 No quote: the value comes from a register.
 
@@ -355,7 +355,7 @@ Nav Alna
 - Pipeline value: `Mandag kl. 11:00–15:00, Tirsdag kl. 11:00–15:00, Onsdag kl. 11:00–15:00, Torsdag kl. 11:00–15:00, Fredag kl. 11:00–15:00`
 - Source: `https://www.nav.no/kontor/nav-bjerke`
 - Proposed ruling: none
-- My ruling: right. Live page table "Åpningstider når du ikke har avtale" shows Mon-Fri 11.00-15.00, matching the pipeline. The key adds the national contact centre phone time (weekdays 9-15), which the page lists under the phone number, not as office hours.
+- My ruling: right. Live page table "Åpningstider når du ikke har avtale" shows Mon-Fri 11:00–15:00, matching the pipeline. The key adds the national contact center phone time (weekdays 09:00–15:00), which the page lists under the phone number, not as office hours.
 
 No quote: the value comes from a register.
 
@@ -392,7 +392,7 @@ No quote: the value comes from a register.
 - Pipeline value: `Mandag kl. 11:00–15:00, Tirsdag kl. 11:00–15:00, Onsdag kl. 11:00–15:00, Torsdag kl. 11:00–15:00, Fredag kl. 11:00–15:00`
 - Source: `https://www.nav.no/kontor/nav-sagene`
 - Proposed ruling: none
-- My ruling: pipeline wrong. Live page shows Mon-Fri 11.00-15.00 as in the pipeline, but also "every Wednesday drop-in for economy advice 9 to 11", which the key has and the pipeline misses (partial).
+- My ruling: pipeline wrong. Live page shows Mon-Fri 11:00–15:00 as in the pipeline, but also "every Wednesday drop-in for economy advice 9 to 11", which the key has and the pipeline misses (partial).
 
 No quote: the value comes from a register.
 
@@ -429,7 +429,7 @@ No quote: the value comes from a register.
 - Pipeline value: `Fredag kl. 11:00–15:00, Mandag kl. 11:00–15:00, Tirsdag kl. 11:00–15:00, Onsdag kl. 11:00–15:00, Torsdag kl. 11:00–15:00`
 - Source: `https://www.nav.no/kontor/nav-nordre-aker`
 - Proposed ruling: none
-- My ruling: right. Live page shows Mon-Fri 11.00-15.00, matching the pipeline values. Day order in the pipeline starts with Fredag (cosmetic). Key adds the national phone time, listed on the page under the phone number.
+- My ruling: right. Live page shows Mon-Fri 11:00–15:00, matching the pipeline values. Day order in the pipeline starts with Fredag (cosmetic). Key adds the national phone time, listed on the page under the phone number.
 
 No quote: the value comes from a register.
 
@@ -455,7 +455,7 @@ Nav Nordre Aker
 - Pipeline value: `Mandag kl. 11:00–15:00, Tirsdag kl. 11:00–15:00, Onsdag kl. 11:00–15:00, Torsdag kl. 11:00–15:00, Fredag kl. 11:00–15:00`
 - Source: `https://www.nav.no/kontor/nav-frogner`
 - Proposed ruling: none
-- My ruling: right. Live page table "Åpningstider når du ikke har avtale" shows Mon-Fri 11.00-15.00, matching the pipeline. The key adds the national contact centre phone time (weekdays 9-15), which the page lists under the phone number, not as office hours.
+- My ruling: right. Live page table "Åpningstider når du ikke har avtale" shows Mon-Fri 11:00–15:00, matching the pipeline. The key adds the national contact center phone time (weekdays 09:00–15:00), which the page lists under the phone number, not as office hours.
 
 No quote: the value comes from a register.
 
@@ -492,7 +492,7 @@ No quote: the value comes from a register.
 - Pipeline value: `Mandag kl. 11:00–15:00, Tirsdag kl. 11:00–15:00, Onsdag kl. 11:00–15:00, Torsdag kl. 11:00–15:00, Fredag kl. 11:00–15:00`
 - Source: `https://www.nav.no/kontor/nav-vestre-aker`
 - Proposed ruling: none
-- My ruling: right. Live page: Åpningstider når du ikke har avtale, Mandag to Fredag 11.00–15.00, matching the pipeline. The key adds telefontid 9–15, which belongs to the national Nav phone line, not drop-in hours. Same hours written differently.
+- My ruling: right. Live page: Åpningstider når du ikke har avtale, Mandag to Fredag 11:00–15:00, matching the pipeline. The key adds telefontid 09:00–15:00, which belongs to the national Nav phone line, not drop-in hours. Same hours written differently.
 
 No quote: the value comes from a register.
 
@@ -518,7 +518,7 @@ Nav Vestre Aker
 - Pipeline value: `Mandag kl. 11:00–15:00, Tirsdag kl. 11:00–15:00, Onsdag kl. 11:00–15:00, Torsdag kl. 11:00–15:00, Fredag kl. 11:00–15:00`
 - Source: `https://www.nav.no/kontor/nav-ullern`
 - Proposed ruling: none
-- My ruling: right. Live page: Åpningstider når du ikke har avtale, Mandag to Fredag 11.00–15.00, matching the pipeline. The key adds telefontid 9–15, which belongs to the national Nav phone line, not drop-in hours. Same hours written differently.
+- My ruling: right. Live page: Åpningstider når du ikke har avtale, Mandag to Fredag 11:00–15:00, matching the pipeline. The key adds telefontid 09:00–15:00, which belongs to the national Nav phone line, not drop-in hours. Same hours written differently.
 
 No quote: the value comes from a register.
 
@@ -544,7 +544,7 @@ Nav Ullern
 - Pipeline value: `Mandag kl. 11:00–15:00, Tirsdag kl. 11:00–15:00, Onsdag kl. 11:00–15:00, Torsdag kl. 11:00–15:00, Fredag kl. 11:00–15:00`
 - Source: `https://www.nav.no/kontor/nav-grorud`
 - Proposed ruling: none
-- My ruling: right. Live page: Åpningstider når du ikke har avtale, Mandag to Fredag 11.00–15.00, matching the pipeline. The key adds telefontid 9–15, which belongs to the national Nav phone line, not drop-in hours. Same hours written differently.
+- My ruling: right. Live page: Åpningstider når du ikke har avtale, Mandag to Fredag 11:00–15:00, matching the pipeline. The key adds telefontid 09:00–15:00, which belongs to the national Nav phone line, not drop-in hours. Same hours written differently.
 
 No quote: the value comes from a register.
 
@@ -570,7 +570,7 @@ Nav Grorud
 - Pipeline value: `Mandag kl. 11:00–15:00, Tirsdag kl. 11:00–15:00, Onsdag kl. 11:00–15:00, Torsdag kl. 11:00–15:00, Fredag kl. 11:00–15:00`
 - Source: `https://www.nav.no/kontor/nav-stovner`
 - Proposed ruling: none
-- My ruling: right. Live page: Åpningstider når du ikke har avtale, Mandag to Fredag 11.00–15.00, matching the pipeline. The key adds telefontid 9–15, which belongs to the national Nav phone line, not drop-in hours. Same hours written differently.
+- My ruling: right. Live page: Åpningstider når du ikke har avtale, Mandag to Fredag 11:00–15:00, matching the pipeline. The key adds telefontid 09:00–15:00, which belongs to the national Nav phone line, not drop-in hours. Same hours written differently.
 
 No quote: the value comes from a register.
 
@@ -596,7 +596,7 @@ Nav Stovner
 - Pipeline value: `Mandag kl. 11:00–15:00, Tirsdag kl. 11:00–15:00, Onsdag kl. 11:00–15:00, Torsdag kl. 11:00–15:00, Fredag kl. 11:00–15:00`
 - Source: `https://www.nav.no/kontor/nav-sondre-nordstrand`
 - Proposed ruling: none
-- My ruling: right. Live page: Åpningstider når du ikke har avtale, Mandag to Fredag 11.00–15.00, matching the pipeline. The key adds telefontid 9–15, which belongs to the national Nav phone line, not drop-in hours. Same hours written differently.
+- My ruling: right. Live page: Åpningstider når du ikke har avtale, Mandag to Fredag 11:00–15:00, matching the pipeline. The key adds telefontid 09:00–15:00, which belongs to the national Nav phone line, not drop-in hours. Same hours written differently.
 
 No quote: the value comes from a register.
 
@@ -622,7 +622,7 @@ Nav Søndre Nordstrand
 - Pipeline value: `Mandag kl. 11:00–15:00, Tirsdag kl. 11:00–15:00, Onsdag kl. 11:00–15:00, Torsdag kl. 11:00–15:00, Fredag kl. 11:00–15:00`
 - Source: `https://www.nav.no/kontor/nav-ostensjo`
 - Proposed ruling: none
-- My ruling: right. Live page: Åpningstider når du ikke har avtale, Mandag to Fredag 11.00–15.00, matching the pipeline. The key adds telefontid 9–15, which belongs to the national Nav phone line, not drop-in hours. Same hours written differently.
+- My ruling: right. Live page: Åpningstider når du ikke har avtale, Mandag to Fredag 11:00–15:00, matching the pipeline. The key adds telefontid 09:00–15:00, which belongs to the national Nav phone line, not drop-in hours. Same hours written differently.
 
 No quote: the value comes from a register.
 
@@ -648,7 +648,7 @@ Nav Østensjø
 - Pipeline value: `Mandag kl. 11:00–15:00, Tirsdag kl. 11:00–15:00, Onsdag kl. 11:00–15:00, Torsdag kl. 11:00–15:00, Fredag kl. 11:00–15:00`
 - Source: `https://www.nav.no/kontor/nav-grunerlokka`
 - Proposed ruling: none
-- My ruling: right. Live page: Åpningstider når du ikke har avtale, Mandag to Fredag 11.00–15.00, matching the pipeline. The key adds telefontid 9–15, which belongs to the national Nav phone line, not drop-in hours. Same hours written differently.
+- My ruling: right. Live page: Åpningstider når du ikke har avtale, Mandag to Fredag 11:00–15:00, matching the pipeline. The key adds telefontid 09:00–15:00, which belongs to the national Nav phone line, not drop-in hours. Same hours written differently.
 
 No quote: the value comes from a register.
 
@@ -674,7 +674,7 @@ Nav Grünerløkka
 - Pipeline value: `Mandag kl. 11:00–15:00, Tirsdag kl. 11:00–15:00, Onsdag kl. 11:00–15:00, Torsdag kl. 11:00–15:00, Fredag kl. 11:00–15:00`
 - Source: `https://www.nav.no/kontor/nav-nordstrand`
 - Proposed ruling: none
-- My ruling: right. Live Nav Nordstrand page lists drop-in Monday to Friday 11.00-15.00, matching the pipeline. The key's phone time (weekdays 9-15) belongs to Nav's national phone line, so same hours written differently.
+- My ruling: right. Live Nav Nordstrand page lists drop-in Monday to Friday 11:00–15:00, matching the pipeline. The key's phone time (weekdays 09:00–15:00) belongs to Nav's national phone line, so same hours written differently.
 
 No quote: the value comes from a register.
 
@@ -700,7 +700,7 @@ Nav Nordstrand
 - Pipeline value: `Mandag kl. 11:00–15:00, Tirsdag kl. 11:00–15:00, Onsdag kl. 11:00–15:00, Torsdag kl. 11:00–15:00, Fredag kl. 11:00–15:00`
 - Source: `https://www.nav.no/kontor/nav-gamle-oslo`
 - Proposed ruling: none
-- My ruling: right. Live Nav Gamle Oslo page lists drop-in Monday to Friday 11.00-15.00, matching the pipeline. The key's phone time (weekdays 9-15) belongs to Nav's national phone line, so same hours written differently.
+- My ruling: right. Live Nav Gamle Oslo page lists drop-in Monday to Friday 11:00–15:00, matching the pipeline. The key's phone time (weekdays 09:00–15:00) belongs to Nav's national phone line, so same hours written differently.
 
 No quote: the value comes from a register.
 
@@ -824,7 +824,7 @@ Lillehammer Røde Kors
 - Pipeline value: `Mandag kl. 12:00–14:00, Onsdag kl. 12:00–14:00, Fredag kl. 10:00–12:00`
 - Source: `https://www.nav.no/kontor/nav-ringsaker`
 - Proposed ruling: none
-- My ruling: pipeline wrong. Live Nav Ringsaker page (org number matches) now shows Monday 12.00-13.00, Wednesday 12.00-13.00, Friday 10.00-11.00, Tue/Thu appointment only. Pipeline and key both hold the older 12-14/10-12 hours: outdated.
+- My ruling: pipeline wrong. Live Nav Ringsaker page (org number matches) now shows Monday 12:00–13:00, Wednesday 12:00–13:00, Friday 10:00–11:00, Tue/Thu appointment only. Pipeline and key both hold the older 12:00–14:00 and 10:00–12:00 hours: outdated.
 
 No quote: the value comes from a register.
 
