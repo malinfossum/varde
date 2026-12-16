@@ -48,11 +48,16 @@ describe("source gate", () => {
 	it("drops a host with no licence status recorded", () => {
 		const result = sourceGate(candidate(), context({ licence: () => undefined }))
 		expect(result).toMatchObject({ pass: false, onFail: "drop" })
+		expect(result.reason).toMatch(/^no license status recorded for /)
 	})
 
 	it("drops a value taken from a catalogue that has not said yes", () => {
 		const result = sourceGate(candidate({ sourceUrl: "https://dinutvei.no/hjelp/1" }), context())
-		expect(result).toMatchObject({ pass: false, onFail: "drop" })
+		expect(result).toMatchObject({
+			pass: false,
+			onFail: "drop",
+			reason: "dinutvei.no is a catalog without a license yet: cross-check only",
+		})
 	})
 })
 

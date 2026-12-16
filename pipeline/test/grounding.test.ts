@@ -307,6 +307,17 @@ describe("final fixes 3 A1: free and always-open read yes only from a plain clai
 		}
 	})
 
+	it("says why a claim that is not plain goes to review", () => {
+		expect(ground("cost", "free", ["Gratis etter avtale."])).toMatchObject({
+			...toReview,
+			reason: "the free quotes are not a plain claim with clean neighbors",
+		})
+		expect(ground("alwaysOpen", true, ["Døgnåpent fra fredag til mandag."])).toMatchObject({
+			...toReview,
+			reason: "the always-open quotes are not a plain claim with clean neighbors",
+		})
+	})
+
 	it("sends a free claim to review when another quote holds a negator or a qualifier", () => {
 		for (const quotes of [
 			["Gratis.", "Ikke for alle."],

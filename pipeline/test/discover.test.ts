@@ -215,6 +215,7 @@ describe("discover", () => {
 		const summary = formatDiscoverSummary(result, report)
 		expect(summary).toContain("3405 Lillehammer")
 		expect(summary).toContain("frivilligsentral.no (visitTime)")
+		expect(summary).toContain("Catalogs: ")
 		for (const secret of ["HELSESTASJON", "999999991", "62 00 00 00", "Kari", "https://"]) {
 			expect(summary).not.toContain(secret)
 		}
