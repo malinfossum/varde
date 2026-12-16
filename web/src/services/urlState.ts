@@ -4,6 +4,8 @@ export type Route =
 	| { kind: "landing" }
 	| { kind: "list" }
 	| { kind: "about" }
+	| { kind: "privacy" }
+	| { kind: "sources" }
 	| { kind: "kommuneIndex" }
 	| { kind: "detail"; id: number }
 	| { kind: "kommune"; slug: string }
@@ -21,6 +23,8 @@ export function parseRoute(pathname: string): Route {
 	if (pathname === "/") return { kind: "landing" }
 	if (pathname === "/sok") return { kind: "list" }
 	if (pathname === "/om") return { kind: "about" }
+	if (pathname === "/personvern") return { kind: "privacy" }
+	if (pathname === "/kilder") return { kind: "sources" }
 	if (pathname === "/kommune") return { kind: "kommuneIndex" }
 	const detail = pathname.match(/^\/resources\/(\d+)$/)
 	if (detail) return { kind: "detail", id: Number(detail[1]) }
@@ -52,6 +56,10 @@ export function routePath(route: Route): string {
 			return "/sok"
 		case "about":
 			return "/om"
+		case "privacy":
+			return "/personvern"
+		case "sources":
+			return "/kilder"
 		case "detail":
 			return `/resources/${route.id}`
 		case "kommuneIndex":

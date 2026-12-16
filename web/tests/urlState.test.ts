@@ -137,6 +137,23 @@ test("/om is the About page in both languages", () => {
 	expect(routePath({ kind: "about" })).toBe("/om")
 })
 
+test("/personvern and /kilder are the privacy and sources pages in both languages", () => {
+	expect(parseRoute("/personvern")).toEqual({ kind: "privacy" })
+	expect(parseRoute("/kilder")).toEqual({ kind: "sources" })
+	expect(parseUrl("/en/personvern")).toEqual({ lang: "en", route: { kind: "privacy" } })
+	expect(parseUrl("/en/kilder")).toEqual({ lang: "en", route: { kind: "sources" } })
+	expect(routePath({ kind: "privacy" })).toBe("/personvern")
+	expect(routePath({ kind: "sources" })).toBe("/kilder")
+})
+
+// Review Focus 2: the language picker keeps the visitor on the page they are reading.
+test("a language switch on the privacy and sources pages stays on the page", () => {
+	expect(switchLangPath("/personvern", "en")).toBe("/en/personvern")
+	expect(switchLangPath("/en/personvern", "nb")).toBe("/personvern")
+	expect(switchLangPath("/kilder", "en")).toBe("/en/kilder")
+	expect(switchLangPath("/en/kilder", "nb")).toBe("/kilder")
+})
+
 test("/kommune is the kommune index in both languages, and a slashed form is not", () => {
 	expect(parseUrl("/kommune")).toEqual({ lang: "nb", route: { kind: "kommuneIndex" } })
 	expect(parseUrl("/en/kommune")).toEqual({ lang: "en", route: { kind: "kommuneIndex" } })
