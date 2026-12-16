@@ -104,7 +104,7 @@ describe("data:check --publish", () => {
 
 // Kirkens Bymisjon said yes on the condition that Varde shows the information comes from their
 // site, and every register under NLOD or CC BY asks for a credit line: none of their values may
-// publish before Om Varde shows that line under «Kilder og lisenser».
+// publish before the /kilder page («Kilder og lisenser») shows that line.
 describe("data:check --publish credit lines", () => {
 	const has = (host: string) => `data/credits.json has no line for ${host}`
 
@@ -247,7 +247,7 @@ describe("data:check --publish credit lines", () => {
 		expect(checkData(repo(NONE, { credits: null, locks: owingLocks }))).toEqual([])
 	})
 
-	// The Om Varde section renders the file, so every PR's check reads its shape, and an unknown
+	// The /kilder page renders the file, so every PR's check reads its shape, and an unknown
 	// key is named by kind, never by its text.
 	it("checks the credits file's shape without --publish too", () => {
 		const url = { credits: [line(["https://kirkensbymisjon.no"])] }

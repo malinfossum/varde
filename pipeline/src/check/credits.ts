@@ -9,8 +9,8 @@ import { FIXED_HOSTS } from "../sources/hosts.ts"
 import { REGISTER_SOURCES } from "../sources/registers.ts"
 import { httpsHost } from "../text/normalise.ts"
 
-// data/credits.json: the lines Om Varde shows under «Kilder og lisenser», each with the hosts
-// whose values it credits. The publish gate reads it; the Om Varde section renders it.
+// data/credits.json: the lines the /kilder page shows, each with the hosts whose values it
+// credits. The publish gate reads it; the /kilder page renders it.
 export const CreditsFile = z.strictObject({
 	credits: z.array(
 		z.strictObject({
@@ -157,7 +157,7 @@ export type CreditsRead =
 	| { kind: "broken"; problems: string[] }
 	| { kind: "ok"; file: CreditsFile }
 
-// Reads data/credits.json. Every check reads its shape, since the Om Varde section renders it; a
+// Reads data/credits.json. Every check reads its shape, since the /kilder page renders it; a
 // problem names the file and the path, never the file's text (an unknown key is named by kind).
 export function readCredits(path: string): CreditsRead {
 	if (!existsSync(path)) return { kind: "missing" }
@@ -179,7 +179,7 @@ export function readCredits(path: string): CreditsRead {
 }
 
 // The publish gate, part two. Every source that owes a credit line needs one in data/credits.json
-// before its values publish, since Om Varde renders that file under «Kilder og lisenser». A
+// before its values publish, since the page «Kilder og lisenser» renders that file. A
 // missing file fails too; a broken one is already reported by every check.
 export function creditProblems(credits: CreditsRead, owed: OwedCredits): string[] {
 	if (credits.kind === "missing") return ["data/credits.json is missing"]

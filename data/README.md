@@ -15,15 +15,15 @@ baseline (PR 4, see `docs/pilot/pilot-report.md`); they are scored, not publishe
 
 Check the files: `cd pipeline && npm run data:check`.
 
-`credits.json` holds the lines Om Varde shows under «Kilder og lisenser», each with the hosts
+`credits.json` holds the lines the page «Kilder og lisenser» (`/kilder`) shows, each with the hosts
 whose values it credits. `npm run data:check -- --publish` fails while an accepted lock value or
 an included curated unit comes from a source that owes a line and has none: the NLOD and CC BY
 registers (Kartverket and KLASS through their address ids and kommune numbers), a catalog whose
 owner said yes, NKLM for every kommune verify checked against its file (today that is every
-kommune), and Nav. The Om Varde section renders this file at build time, so a line here shows
-on the site after the next deploy, and a line goes in only when it is ready to show. A new or
-changed line also means moving `ABOUT_UPDATED` (`web/src/components/AboutPage.tsx`) and
-`ABOUT_TEXT_PIN` (`web/tests/about.test.tsx`): the web tests fail until both match.
+kommune), and Nav. The page «Kilder og lisenser» renders this file at build time, so a line here
+shows on the site after the next deploy, and a line goes in only when it is ready to show. A new
+or changed line also means moving `SOURCES_UPDATED` (`web/src/components/SourcesPage.tsx`) and
+`SOURCES_TEXT_PIN` (`web/tests/sources.test.tsx`): the web tests fail until both match.
 
 ## Sources and licenses
 
@@ -50,8 +50,8 @@ number that a kommune or a service publishes as a unit's contact, when it belong
 It is stored with the person's role ("avdelingsleder"), never with their name. Names on the
 source pages are redacted from every stored quote before a file is written, and I read a list of
 the capitalized words left before each commit. A rule can still miss a name; if you find one,
-write to me and I remove it. Om Varde gives this notice in nb and en, under «Personvern», with
-the «Meld feil» address as the contact; this file keeps my dev address for the repository.
+write to me and I remove it. The page «Personvern» (`/personvern`) gives this notice in nb and en,
+with the «Meld feil» address as the contact; this file keeps my dev address for the repository.
 
 - **Who is responsible:** Malin Fossum, a private person who runs Varde as a free,
   non-commercial directory. Contact: malinfossum.dev@proton.me.
@@ -114,7 +114,7 @@ the «Meld feil» address as the contact; this file keeps my dev address for the
 
 I honor an email opt-out when it comes from an address on the site's own domain, or when an
 address on that site confirms it by reply. Otherwise I point the sender to the robots.txt lines
-on Om Varde («VardeBot»). An opt-out I honor goes into `OPTED_OUT_HOSTS`
+under «VardeBot» on the page «Kilder og lisenser». An opt-out I honor goes into `OPTED_OUT_HOSTS`
 (`pipeline/src/net/optOut.ts`) with the date of the email, never the sender's address. From the
 next run the crawler treats that site as `Disallow: /` and never reads its robots.txt or follows
 a redirect onto it. The page cache hides every cached page from the site as soon as the entry is
