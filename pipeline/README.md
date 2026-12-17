@@ -44,8 +44,8 @@ data folder at a time: each holds `<data>/.pipeline.lock` while it runs and refu
 when the file is there. A run that was killed outright can leave the file behind; delete it
 when no verify or review is running. `verify --nklm-fetch` downloads NKLM's legevakt file from
 `NKLM_FILE_URL`, which redirects to `www.norceresearch.no` (on the host allow-list). It keeps the
-file only when its hash matches an edition the licence covers; any other file stops the NKLM
-step until I record the licence in `docs/licence-requests/README.md`. `--nklm-file` names a
+file only when its hash matches an edition the license covers; any other file stops the NKLM
+step until I record the license in `docs/licence-requests/README.md`. `--nklm-file` names a
 file I downloaded myself and goes through the same hash check. `verify` also takes `--dry-run`,
 which reads and counts and writes nothing to `--data`. With `--nklm-fetch` it still saves the
 NKLM file in the cache. Both commands take `--cache <dir>` (default `.cache/` at the repo root)
@@ -188,7 +188,7 @@ A mobile with no role offers no `a`: the safety gate passes it only with a role,
 (with a role) or `r` settles it. For "include this unit?" the keys are y (then pick categories)
 and n (then type why). Every question takes q, every answer prints one "Saved: ..." line, and a
 second Ctrl+C leaves at once. An item verify could not settle with my earlier answer comes back,
-labelled "my answer of <date> did not settle it".
+labeled "my answer of <date> did not settle it".
 
 A reason or a role I type is stored in the curated file, which is public once committed. Review
 refuses one with a hidden character, and shows back a possible person name and keeps it only
@@ -196,7 +196,7 @@ when I type `keep`.
 
 Page text is stripped of control codes, escape sequences, bidi, zero-width and other hidden
 characters before it is shown, and the item says how many characters it removed. `NO_COLOR`
-turns colour off, and meaning never rests on colour. `review` refuses to run without an
+turns color off, and meaning never rests on color. `review` refuses to run without an
 interactive terminal. Git Bash's own window is not one to Node: run it in PowerShell or Windows
 Terminal, or start it as `winpty npm run review -- --data <dir>`.
 
@@ -208,7 +208,7 @@ selection with no pages exits with code 2 and leaves `pages/report.json` as it w
 (default `.cache/` at the repo root); `extract` and `recall-report` take `--cache <dir>` too,
 and `extract` also takes `--dry-run`. `discover` also takes `--date YYYY-MM-DD` (the day KLASS
 codes are read for). `fetch` takes `--limit N` (at most N pages per kommune, and per national
-source) and `--national`, which adds Nav offices and catalogue findings.
+source) and `--national`, which adds Nav offices and catalog findings.
 
 ## How it fetches
 
@@ -218,7 +218,7 @@ source) and `--national`, which adds Nav offices and catalogue findings.
 - It reads robots.txt (`Disallow`, `Allow`, `Crawl-delay`, `Visit-time`, `Sitemap`) and waits
   5 seconds or the host's crawl delay, whichever is longer, between two requests to one host.
   A crawl delay over 60 seconds keeps the host out for the run.
-- Kommune, catalogue and provider hosts are read strictly to RFC 9309: a robots.txt that
+- Kommune, catalog and provider hosts are read strictly to RFC 9309: a robots.txt that
   cannot be read keeps the host out. The register hosts (Brreg, SSB's KLASS on `data.ssb.no`
   and `www.ssb.no`, Kartverket and nav.no) are documented open APIs, so there I treat a
   robots.txt that cannot be read as no rules. Their readable rules, the 5-second floor,
@@ -257,7 +257,7 @@ source) and `--national`, which adds Nav offices and catalogue findings.
   street is theirs. So is a line that opens with "co" or "att", and a lower-case "ved" before a
   capital. A place written after "v/" loses its address too; the rule stays simple so no person
   slips through. Discover files written before this come back without such an address.
-- A catalogue only points to a provider's own page; no value is taken from it.
+- A catalog only points to a provider's own page; no value is taken from it.
 - Do not open or print cached pages. If an AI tool helps with this code, it must never see a
   page from a kommune that blocks ClaudeBot.
 - No AI session opens, prints, quotes or reviews these, since they hold text from the pages of

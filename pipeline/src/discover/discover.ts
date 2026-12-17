@@ -196,7 +196,7 @@ export async function discover(o: DiscoverOptions): Promise<DiscoverRun> {
 		readSitemaps(o.get, "www.nav.no", []),
 	])
 	for (const c of catalogues) {
-		if (!c.complete) problems.push(`catalogue ${c.name}: ${c.rows} rows, not complete`)
+		if (!c.complete) problems.push(`catalog ${c.name}: ${c.rows} rows, not complete`)
 		for (const f of c.findings) addProvider(o.allowList, f.url)
 	}
 	const navOffices = [...new Set(nav.urls.map((u) => u.loc).filter(isNavOfficeUrl))]
@@ -267,7 +267,7 @@ export function formatDiscoverSummary(run: DiscoverRun, report: DiscoverReport):
 		lines.push(`${k.kommune} ${k.name}: ${k.units.length} units, ${k.pages.length} pages, ${site}`)
 	}
 	lines.push(
-		`Catalogues: ${run.national.catalogues
+		`Catalogs: ${run.national.catalogues
 			.map(
 				(c) =>
 					`${c.name} ${c.rows} rows, ${c.findings} provider pages${c.complete ? "" : " (not complete)"}`

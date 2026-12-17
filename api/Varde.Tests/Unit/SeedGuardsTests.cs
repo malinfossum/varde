@@ -134,6 +134,48 @@ public class SeedGuardsTests
     }
 
     [Fact]
+    public void English_text_uses_US_spelling()
+    {
+        static Resource Text(int id, string lang, string description, string? costNote = null) => new()
+        {
+            Id = id,
+            Name = $"Row {id}",
+            Translations = [new ResourceTranslation { LanguageCode = lang, Description = description, CostNote = costNote }],
+        };
+
+        Resource[] rows =
+        [
+            Text(1, "en", "A volunteer center offering counseling"),
+            Text(2, "nb", "Et senter i regi av en frivillig organisasjon, centre"),
+            Text(3, "en", "A crisis centre's counselling", "Free for the Centre's members"),
+            Text(4, "en", "Practise Norwegian with a local organisation"),
+            Text(5, "en", "Keep practising with counsellors in colourful rooms; an organism and a programmer pass"),
+            Text(6, "en", "A specialised team in a reorganised service", "Under the Norwegian Licence for Open Government Data"),
+        ];
+        Category[] categories =
+        [
+            new() { Id = 1, Slug = "a", Translations = [new CategoryTranslation { LanguageCode = "en", Name = "Crisis centres" }] },
+            new() { Id = 2, Slug = "b", Translations = [new CategoryTranslation { LanguageCode = "nb", Name = "Krisesentre" }] },
+        ];
+
+        Assert.Equal(
+            [
+                "row 3 en Description: \"centre\" is spelled \"center\"",
+                "row 3 en Description: \"counselling\" is spelled \"counseling\"",
+                "row 3 en CostNote: \"Centre\" is spelled \"center\"",
+                "row 4 en Description: \"Practise\" is spelled \"practice\"",
+                "row 4 en Description: \"organisation\" is spelled \"organization\"",
+                "row 5 en Description: \"counsellors\" is spelled \"counselors\"",
+                "row 5 en Description: \"practising\" is spelled \"practicing\"",
+                "row 5 en Description: \"colourful\" is spelled \"colorful\"",
+                "row 6 en Description: \"reorganised\" is spelled \"reorganized\"",
+                "row 6 en Description: \"specialised\" is spelled \"specialized\"",
+                "category 1 en Name: \"centres\" is spelled \"centers\"",
+            ],
+            SeedGuards.SpellingProblems(rows, categories));
+    }
+
+    [Fact]
     public void Category_10_rows_must_sit_in_a_kommune_and_not_be_national()
     {
         static Resource Member(int id, int? municipalityId, bool national) => new()

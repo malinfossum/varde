@@ -79,7 +79,7 @@ describe("readNklm", () => {
 		const newer = buildXlsx([...rows, ["Ny legevakt", "Lillehammer", "62 00 00 02", ""]])
 		expect(readNklm(newer, lookup, EDITIONS, COLUMNS)).toEqual({
 			ok: false,
-			reason: "new NKLM edition: licence check needed",
+			reason: "new NKLM edition: license check needed",
 		})
 	})
 
@@ -145,7 +145,7 @@ describe("loadNklm and fetchNklm", () => {
 		const newer = buildXlsx([...rows, ["Ny legevakt", "Lillehammer", "62 00 00 02", ""]])
 		expect(await fetchNklm(serve(newer), dir, NOW, source)).toEqual({
 			ok: false,
-			reason: "new NKLM edition: licence check needed",
+			reason: "new NKLM edition: license check needed",
 		})
 		expect(loadNklm(dir)).toEqual(new Uint8Array(bytes))
 	})

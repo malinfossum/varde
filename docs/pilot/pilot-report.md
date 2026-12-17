@@ -1,12 +1,12 @@
 # Pilot report
 
-I score the committed lock and curated files with `npm run score`, against the answer key frozen on 17.11.2026, `test/lavterskel-changes.json` and my checks in `test/pilot-checks.json`. The oldest cached page behind these locks was fetched on 17.11.2026. Nothing in this report is on the live site.
+I score the committed lock and curated files with `npm run score`, against the answer key frozen on 15.12.2026, `test/lavterskel-changes.json` and my checks in `test/pilot-checks.json`. The oldest cached page behind these locks was fetched on 17.11.2026. Nothing in this report is on the live site.
 
 ## 1. Pass mark
 
 | Rule | Measured | Target | Result |
 |---|---|---|---|
-| 1. Zero wrong values in the key kommuner | 4 wrong. Differ from the key: 45; ruled key stale or right by me: 41 | 0 | fail |
+| 1. Zero wrong values in the key kommuner | 4 wrong. Differ from the key: 44; ruled key stale or right by me: 40 | 0 | fail |
 | 2. At most 1 unit in 10 with a field in review, in all pilot kommuner | 5 of 6 units (83.3%). Waiting for their inclusion answer, not counted: 2544 | at most 1 in 10 | fail |
 | 3. At least 9 in 10 key rows found in the key kommuner | 36 of 121 (29.8%) | at least 109 of 121 | fail |
 | 4. Lavterskel badges match the key, apart from the rows I decide once | rows that differ: none | none | pass |
@@ -14,7 +14,7 @@ I score the committed lock and curated files with `npm run score`, against the a
 
 Overall: **not passed yet**.
 
-Done when every disagreement has my ruling and every sampled field my check: disagreements ruled by me 45 of 45; sampled fields checked by me 5 of 5. Left to check by hand in the kommuner that block ClaudeBot: 0.
+Done when every disagreement has my ruling and every sampled field my check: disagreements ruled by me 44 of 44; sampled fields checked by me 5 of 5. Left to check by hand in the kommuner that block ClaudeBot: 0.
 
 ## 2. Per kommune
 
@@ -108,7 +108,7 @@ Done when every disagreement has my ruling and every sampled field my check: dis
 | 2 | safety | no quote on cost |
 | 1 | agreement | 12 other source(s) disagree |
 | 1 | agreement | 16 other source(s) disagree |
-| 1 | grounding | the always-open quotes are not a plain claim with clean neighbours |
+| 1 | grounding | the always-open quotes are not a plain claim with clean neighbors |
 | 1 | rule | Nav lists a note on the hours |
 | 1 | rule | Nav lists appointment-only hours |
 | 1 | rule | Nav lists more than one reception |
@@ -188,7 +188,7 @@ Found 36 of 121 key rows in the key kommuner. A row counts as found while its un
 - Row 235 in 0301, Gatejuristen. Lost at discover: kirkensbymisjon.no is known, but discover lists no page at this address. Website: `https://kirkensbymisjon.no/gatejuristen/`
 - Row 236 in 0301, Barnevernvakten i Oslo. Lost at extract: no values extracted. Website: `https://www.barnevernvakten.no/kommuner/oslo-kommune`
 - Row 238 in 0301, Familievernkontoret Enerhaugen. Lost at verify (no match): a unit was built from its page, but no lock unit matches it by name, or by address and phone. Website: `https://www.bufdir.no`
-- Row 239 in 0301, Familievernkontoret Homansbyen. Lost at verify (no match): a unit was built from its page, but no lock unit matches it by name, or by address and phone. Website: `https://www.bufdir.no`
+- Row 239 in 0301, Familievernkontoret Adamstuen. Lost at verify (no match): a unit was built from its page, but no lock unit matches it by name, or by address and phone. Website: `https://www.bufdir.no`
 - Row 240 in 0301, Familievernkontoret Oslo Nord. Lost at verify (no match): a unit was built from its page, but no lock unit matches it by name, or by address and phone. Website: `https://www.bufdir.no`
 - Row 242 in 0301, Helsestasjon for ungdom (HFU) i Oslo. Lost at discover: the key's website is the kommune's front page. Website: `https://www.oslo.kommune.no`
 - Row 243 in 0301, Oslohjelpa. Lost at discover: the key's website is the kommune's front page. Website: `https://www.oslo.kommune.no`
@@ -202,20 +202,20 @@ Found 36 of 121 key rows in the key kommuner. A row counts as found while its un
 - Row 118 in 3403, Nok. Hamar. Lost at extract: no values extracted. Website: `https://www.nokhamar.no`
 - Row 301 in 3403, Sagatun Brukerstyrt Senter. Lost at extract: no values extracted. Website: `https://sagatun.no/`
 - Row 303 in 3403, Høbben, et sted for ungdom. Lost at discover: not in the sitemap of hamar.kommune.no. Website: `https://www.hamar.kommune.no/hobben/hobben-et-sted-for-ungdom`
-- Row 304 in 3403, CRUX Arbeideren. Lost at discover: stiftelsencrux.no was not found by any register, sitemap or catalogue. Website: `https://stiftelsencrux.no/vare-virksomheter/hamartiltakene/crux-arbeideren`
+- Row 304 in 3403, CRUX Arbeideren. Lost at discover: stiftelsencrux.no was not found by any register, sitemap or catalog. Website: `https://stiftelsencrux.no/vare-virksomheter/hamartiltakene/crux-arbeideren`
 - Row 305 in 3403, Evangeliesenteret kontaktsenter Hamar. Lost at discover: evangeliesenteret.no is known, but discover lists no page at this address. Website: `https://www.evangeliesenteret.no/kontaktsenter/hamar`
 - Row 306 in 3403, Blå Kors barnas stasjon Hamar. Lost at fetch: not fetched: the server answered with an error (HTTP 403). Website: `https://www.blakors.no/barnas-stasjon/hamar/`
-- Row 307 in 3403, Støttesenter for pårørende, Hospice Sangen. Lost at discover: haraldsplass.org was not found by any register, sitemap or catalogue. Website: `https://www.haraldsplass.org/hospice-sangen/`
-- Row 309 in 3403, BUA Hamar. Lost at discover: stiftelsencrux.no was not found by any register, sitemap or catalogue. Website: `https://stiftelsencrux.no/vare-virksomheter/hamartiltakene/bua-hamar`
+- Row 307 in 3403, Støttesenter for pårørende, Hospice Sangen. Lost at discover: haraldsplass.org was not found by any register, sitemap or catalog. Website: `https://www.haraldsplass.org/hospice-sangen/`
+- Row 309 in 3403, BUA Hamar. Lost at discover: stiftelsencrux.no was not found by any register, sitemap or catalog. Website: `https://stiftelsencrux.no/vare-virksomheter/hamartiltakene/bua-hamar`
 - Row 310 in 3403, Åpen barnehage (Ankerløkken barnehage). Lost at discover: not in the sitemap of hamar.kommune.no. Website: `https://www.hamar.kommune.no/category1034.html`
 - Row 311 in 3403, Prestrud ungdomsklubb. Lost at discover: no website in the key, and no unit matched by name and address.
 - Row 312 in 3403, Fritidsklubb Wiik. Lost at discover: no website in the key, and no unit matched by name and address.
 - Row 313 in 3403, Terningkast 7. Lost at discover: terningkast7.no is known, but discover lists no page at this address. Website: `https://www.terningkast7.no/`
-- Row 314 in 3403, Parkrun Ankerskogen. Lost at discover: parkrun.no was not found by any register, sitemap or catalogue. Website: `https://www.parkrun.no/ankerskogen/`
-- Row 15 in 3405, Rask psykisk helsehjelp, Lillehammer kommune. Lost at verify (no unit): fetched, no unit id. Website: `https://lillehammer.kommune.no/helse-og-velferd/psykisk-helse-og-rus/`
+- Row 314 in 3403, Parkrun Ankerskogen. Lost at discover: parkrun.no was not found by any register, sitemap or catalog. Website: `https://www.parkrun.no/ankerskogen/`
+- Row 15 in 3405, Rask psykisk helsehjelp, Lillehammer kommune. Lost at verify (no match): a unit was built from its page, but no lock unit matches it by name, or by address and phone. Website: `https://lillehammer.kommune.no/helse-og-velferd/psykisk-helse-og-rus/rask-psykisk-helsehjelp/informasjon-om-rask-psykisk-helsehjelp/`
 - Row 16 in 3405, Gudbrandsdal Krisesenter IKS. Lost at extract: no values extracted. Website: `https://gudbrandsdal-krisesenter.no`
 - Row 17 in 3405, Housing First, Lillehammer kommune. Lost at verify (no unit): fetched, no unit id. Website: `https://lillehammer.kommune.no/helse-og-velferd/psykisk-helse-og-rus/housing-first/`
-- Row 18 in 3405, Oppfølgingsteamet, Lillehammer kommune. Lost at verify (no unit): fetched, no unit id. Website: `https://lillehammer.kommune.no/helse-og-velferd/psykisk-helse-og-rus/`
+- Row 18 in 3405, Oppfølgingsteamet, Lillehammer kommune. Lost at verify (no unit): fetched, no unit id. Website: `https://lillehammer.kommune.no/helse-og-velferd/psykisk-helse-og-rus/om-psykisk-helse-og-rus/kontaktinformasjon/`
 - Row 19 in 3405, Mottak for seksuelle overgrep, Lillehammer. Lost at discover: in the sitemap, but the path words filtered it out. Website: `https://lillehammer.kommune.no/om-kommunen/kontakt-oss/nod-og-vakttelefoner/`
 - Row 316 in 3405, Lavterskeltilbud Gamlevegen 101. Lost at verify (no unit): fetched, no unit id. Website: `https://lillehammer.kommune.no/helse-og-velferd/psykisk-helse-og-rus/lavterskeltilbud-for-personer-med-rusutfordringer/`
 - Row 317 in 3405, Lillehammer Frivilligsentral. Lost at fetch: not fetched: its host was stopped. Website: `https://lillehammer.frivilligsentral.no/`
@@ -223,12 +223,12 @@ Found 36 of 121 key rows in the key kommuner. A row counts as found while its un
 - Row 21 in 3407, Gjøvik Krisesenter IKS. Lost at extract: no values extracted. Website: `https://www.krisesenteret-gjovik.no`
 - Row 22 in 3407, Jobbhus Gjøvik. Lost at discover: in the sitemap, but the path words filtered it out. Website: `https://www.gjovik.kommune.no/jobbhus/jeg-onsker-jobb/`
 - Row 320 in 3407, Blå Kors gatenært Gjøvik (Kafe Kampen). Lost at fetch: not fetched: the server answered with an error (HTTP 403). Website: `https://www.blakors.no/gatenaert/kampen/`
-- Row 321 in 3407, Fontenehuset Gjøvik. Lost at discover: fontenehusetgjovik.no was not found by any register, sitemap or catalogue. Website: `https://www.fontenehusetgjovik.no/`
+- Row 321 in 3407, Fontenehuset Gjøvik. Lost at discover: fontenehusetgjovik.no was not found by any register, sitemap or catalog. Website: `https://www.fontenehusetgjovik.no/`
 - Row 322 in 3407, Gjøvik frivilligsentral avd. Sentrum. Lost at fetch: not fetched: its host was stopped. Website: `https://gjovik.frivilligsentral.no/`
 - Row 323 in 3407, Gjøvik frivilligsentral avd. Øverby (Øverbykafeen og Torsdagstreff). Lost at discover: gjovik.frivilligsentral.no is known, but discover lists no page at this address. Website: `https://gjovik.frivilligsentral.no/overby`
 - Row 324 in 3407, PULS - ditt værested (Frelsesarmeen Gjøvik og Toten). Lost at discover: frelsesarmeen.no is known, but discover lists no page at this address. Website: `https://frelsesarmeen.no/korps/puls-ditt-vaerested`
 - Row 326 in 3407, Ung i Gjøvik (Ungdommens hus). Lost at verify (no match): a unit was built from its page, but no lock unit matches it by name, or by address and phone. Website: `https://www.gjovik.kommune.no/tjenester/barn-ungdom-og-familie/ung-i-gjovik/`
-- Row 327 in 3407, Hverdag - Mat & Mening. Lost at discover: ashverdag.no was not found by any register, sitemap or catalogue. Website: `https://www.ashverdag.no/`
+- Row 327 in 3407, Hverdag - Mat & Mening. Lost at discover: ashverdag.no was not found by any register, sitemap or catalog. Website: `https://www.ashverdag.no/`
 - Row 328 in 3407, Norsktrening (Gjøvik Røde Kors). Lost at discover: rodekors.no is known, but discover lists no page at this address. Website: `https://www.rodekors.no/lokalforeninger/oppland/gjovik/`
 - Row 102 in 3411, Psykisk helse- og rustjenester, Ringsaker kommune. Lost at discover: ringsaker.kommune.no has no sitemap. Website: `https://www.ringsaker.kommune.no/tjenester/helse-og-omsorg/psykisk-helse-og-rustjenester`
 - Row 103 in 3411, Barneverntjenesten i Ringsaker. Lost at discover: ringsaker.kommune.no has no sitemap. Website: `https://www.ringsaker.kommune.no/tjenester/barn-oppvekst-og-laering/barnevern/melding-til-barneverntjenesten`
@@ -260,7 +260,7 @@ Found 36 of 121 key rows in the key kommuner. A row counts as found while its un
 
 ## 6. Disagreements
 
-45 accepted values differ from the key. 45 have my ruling, and 0 wait for a check by hand.
+44 accepted values differ from the key. 44 have my ruling, and 0 wait for a check by hand.
 
 ### Row 241, website, in 0301
 
@@ -325,11 +325,11 @@ Rask psykisk helsehjelp – Bydel Alna
 ### Row 201, openingHours, in 0301
 
 - Unit: `org:892517002`
-- Key value: `Drop-in mandag–fredag 11.00–15.00. Telefontid hverdager 9–15`
+- Key value: `Drop-in mandag–fredag 11:00–15:00. Telefontid hverdager 09:00–15:00`
 - Pipeline value: `Mandag kl. 11:00–15:00, Tirsdag kl. 11:00–15:00, Onsdag kl. 11:00–15:00, Torsdag kl. 11:00–15:00, Fredag kl. 11:00–15:00`
 - Source: `https://www.nav.no/kontor/nav-alna`
 - Proposed ruling: none
-- My ruling: right. Live page table "Åpningstider når du ikke har avtale" shows Mon-Fri 11.00-15.00, matching the pipeline. The key adds the national contact centre phone time (weekdays 9-15), which the page lists under the phone number, not as office hours.
+- My ruling: right. Live page table "Åpningstider når du ikke har avtale" shows Mon-Fri 11:00–15:00, matching the pipeline. The key adds the national contact center phone time (weekdays 09:00–15:00), which the page lists under the phone number, not as office hours.
 
 No quote: the value comes from a register.
 
@@ -351,11 +351,11 @@ Nav Alna
 ### Row 202, openingHours, in 0301
 
 - Unit: `org:892517142`
-- Key value: `Drop-in mandag–fredag 11.00–15.00. Telefontid hverdager 9–15`
+- Key value: `Drop-in mandag–fredag 11:00–15:00. Telefontid hverdager 09:00–15:00`
 - Pipeline value: `Mandag kl. 11:00–15:00, Tirsdag kl. 11:00–15:00, Onsdag kl. 11:00–15:00, Torsdag kl. 11:00–15:00, Fredag kl. 11:00–15:00`
 - Source: `https://www.nav.no/kontor/nav-bjerke`
 - Proposed ruling: none
-- My ruling: right. Live page table "Åpningstider når du ikke har avtale" shows Mon-Fri 11.00-15.00, matching the pipeline. The key adds the national contact centre phone time (weekdays 9-15), which the page lists under the phone number, not as office hours.
+- My ruling: right. Live page table "Åpningstider når du ikke har avtale" shows Mon-Fri 11:00–15:00, matching the pipeline. The key adds the national contact center phone time (weekdays 09:00–15:00), which the page lists under the phone number, not as office hours.
 
 No quote: the value comes from a register.
 
@@ -388,11 +388,11 @@ No quote: the value comes from a register.
 ### Row 209, openingHours, in 0301
 
 - Unit: `org:990228884`
-- Key value: `Drop-in mandag–fredag 11.00–15.00. Telefontid hverdager 9–15. Drop-in økonomirådgivning onsdager 9–11`
+- Key value: `Drop-in mandag–fredag 11:00–15:00. Telefontid hverdager 09:00–15:00. Drop-in økonomirådgivning onsdager 09:00–11:00`
 - Pipeline value: `Mandag kl. 11:00–15:00, Tirsdag kl. 11:00–15:00, Onsdag kl. 11:00–15:00, Torsdag kl. 11:00–15:00, Fredag kl. 11:00–15:00`
 - Source: `https://www.nav.no/kontor/nav-sagene`
 - Proposed ruling: none
-- My ruling: pipeline wrong. Live page shows Mon-Fri 11.00-15.00 as in the pipeline, but also "every Wednesday drop-in for economy advice 9 to 11", which the key has and the pipeline misses (partial).
+- My ruling: pipeline wrong. Live page shows Mon-Fri 11:00–15:00 as in the pipeline, but also "every Wednesday drop-in for economy advice 9 to 11", which the key has and the pipeline misses (partial).
 
 No quote: the value comes from a register.
 
@@ -425,11 +425,11 @@ No quote: the value comes from a register.
 ### Row 207, openingHours, in 0301
 
 - Unit: `org:990228949`
-- Key value: `Drop-in mandag–fredag 11.00–15.00. Telefontid hverdager 9–15`
+- Key value: `Drop-in mandag–fredag 11:00–15:00. Telefontid hverdager 09:00–15:00`
 - Pipeline value: `Fredag kl. 11:00–15:00, Mandag kl. 11:00–15:00, Tirsdag kl. 11:00–15:00, Onsdag kl. 11:00–15:00, Torsdag kl. 11:00–15:00`
 - Source: `https://www.nav.no/kontor/nav-nordre-aker`
 - Proposed ruling: none
-- My ruling: right. Live page shows Mon-Fri 11.00-15.00, matching the pipeline values. Day order in the pipeline starts with Fredag (cosmetic). Key adds the national phone time, listed on the page under the phone number.
+- My ruling: right. Live page shows Mon-Fri 11:00–15:00, matching the pipeline values. Day order in the pipeline starts with Fredag (cosmetic). Key adds the national phone time, listed on the page under the phone number.
 
 No quote: the value comes from a register.
 
@@ -451,11 +451,11 @@ Nav Nordre Aker
 ### Row 203, openingHours, in 0301
 
 - Unit: `org:991381163`
-- Key value: `Drop-in mandag–fredag 11.00–15.00. Telefontid hverdager 9–15`
+- Key value: `Drop-in mandag–fredag 11:00–15:00. Telefontid hverdager 09:00–15:00`
 - Pipeline value: `Mandag kl. 11:00–15:00, Tirsdag kl. 11:00–15:00, Onsdag kl. 11:00–15:00, Torsdag kl. 11:00–15:00, Fredag kl. 11:00–15:00`
 - Source: `https://www.nav.no/kontor/nav-frogner`
 - Proposed ruling: none
-- My ruling: right. Live page table "Åpningstider når du ikke har avtale" shows Mon-Fri 11.00-15.00, matching the pipeline. The key adds the national contact centre phone time (weekdays 9-15), which the page lists under the phone number, not as office hours.
+- My ruling: right. Live page table "Åpningstider når du ikke har avtale" shows Mon-Fri 11:00–15:00, matching the pipeline. The key adds the national contact center phone time (weekdays 09:00–15:00), which the page lists under the phone number, not as office hours.
 
 No quote: the value comes from a register.
 
@@ -488,11 +488,11 @@ No quote: the value comes from a register.
 ### Row 214, openingHours, in 0301
 
 - Unit: `org:991381295`
-- Key value: `Drop-in mandag–fredag 11.00–15.00. Telefontid hverdager 9–15`
+- Key value: `Drop-in mandag–fredag 11:00–15:00. Telefontid hverdager 09:00–15:00`
 - Pipeline value: `Mandag kl. 11:00–15:00, Tirsdag kl. 11:00–15:00, Onsdag kl. 11:00–15:00, Torsdag kl. 11:00–15:00, Fredag kl. 11:00–15:00`
 - Source: `https://www.nav.no/kontor/nav-vestre-aker`
 - Proposed ruling: none
-- My ruling: right. Live page: Åpningstider når du ikke har avtale, Mandag to Fredag 11.00–15.00, matching the pipeline. The key adds telefontid 9–15, which belongs to the national Nav phone line, not drop-in hours. Same hours written differently.
+- My ruling: right. Live page: Åpningstider når du ikke har avtale, Mandag to Fredag 11:00–15:00, matching the pipeline. The key adds telefontid 09:00–15:00, which belongs to the national Nav phone line, not drop-in hours. Same hours written differently.
 
 No quote: the value comes from a register.
 
@@ -514,11 +514,11 @@ Nav Vestre Aker
 ### Row 213, openingHours, in 0301
 
 - Unit: `org:992515422`
-- Key value: `Drop-in mandag–fredag 11.00–15.00. Telefontid hverdager 9–15`
+- Key value: `Drop-in mandag–fredag 11:00–15:00. Telefontid hverdager 09:00–15:00`
 - Pipeline value: `Mandag kl. 11:00–15:00, Tirsdag kl. 11:00–15:00, Onsdag kl. 11:00–15:00, Torsdag kl. 11:00–15:00, Fredag kl. 11:00–15:00`
 - Source: `https://www.nav.no/kontor/nav-ullern`
 - Proposed ruling: none
-- My ruling: right. Live page: Åpningstider når du ikke har avtale, Mandag to Fredag 11.00–15.00, matching the pipeline. The key adds telefontid 9–15, which belongs to the national Nav phone line, not drop-in hours. Same hours written differently.
+- My ruling: right. Live page: Åpningstider når du ikke har avtale, Mandag to Fredag 11:00–15:00, matching the pipeline. The key adds telefontid 09:00–15:00, which belongs to the national Nav phone line, not drop-in hours. Same hours written differently.
 
 No quote: the value comes from a register.
 
@@ -540,11 +540,11 @@ Nav Ullern
 ### Row 205, openingHours, in 0301
 
 - Unit: `org:992516100`
-- Key value: `Drop-in mandag–fredag 11.00–15.00. Telefontid hverdager 9–15`
+- Key value: `Drop-in mandag–fredag 11:00–15:00. Telefontid hverdager 09:00–15:00`
 - Pipeline value: `Mandag kl. 11:00–15:00, Tirsdag kl. 11:00–15:00, Onsdag kl. 11:00–15:00, Torsdag kl. 11:00–15:00, Fredag kl. 11:00–15:00`
 - Source: `https://www.nav.no/kontor/nav-grorud`
 - Proposed ruling: none
-- My ruling: right. Live page: Åpningstider når du ikke har avtale, Mandag to Fredag 11.00–15.00, matching the pipeline. The key adds telefontid 9–15, which belongs to the national Nav phone line, not drop-in hours. Same hours written differently.
+- My ruling: right. Live page: Åpningstider når du ikke har avtale, Mandag to Fredag 11:00–15:00, matching the pipeline. The key adds telefontid 09:00–15:00, which belongs to the national Nav phone line, not drop-in hours. Same hours written differently.
 
 No quote: the value comes from a register.
 
@@ -566,11 +566,11 @@ Nav Grorud
 ### Row 211, openingHours, in 0301
 
 - Unit: `org:992517239`
-- Key value: `Drop-in mandag–fredag 11.00–15.00. Telefontid hverdager 9–15`
+- Key value: `Drop-in mandag–fredag 11:00–15:00. Telefontid hverdager 09:00–15:00`
 - Pipeline value: `Mandag kl. 11:00–15:00, Tirsdag kl. 11:00–15:00, Onsdag kl. 11:00–15:00, Torsdag kl. 11:00–15:00, Fredag kl. 11:00–15:00`
 - Source: `https://www.nav.no/kontor/nav-stovner`
 - Proposed ruling: none
-- My ruling: right. Live page: Åpningstider når du ikke har avtale, Mandag to Fredag 11.00–15.00, matching the pipeline. The key adds telefontid 9–15, which belongs to the national Nav phone line, not drop-in hours. Same hours written differently.
+- My ruling: right. Live page: Åpningstider når du ikke har avtale, Mandag to Fredag 11:00–15:00, matching the pipeline. The key adds telefontid 09:00–15:00, which belongs to the national Nav phone line, not drop-in hours. Same hours written differently.
 
 No quote: the value comes from a register.
 
@@ -592,11 +592,11 @@ Nav Stovner
 ### Row 212, openingHours, in 0301
 
 - Unit: `org:992517301`
-- Key value: `Drop-in mandag–fredag 11.00–15.00. Telefontid hverdager 9–15`
+- Key value: `Drop-in mandag–fredag 11:00–15:00. Telefontid hverdager 09:00–15:00`
 - Pipeline value: `Mandag kl. 11:00–15:00, Tirsdag kl. 11:00–15:00, Onsdag kl. 11:00–15:00, Torsdag kl. 11:00–15:00, Fredag kl. 11:00–15:00`
 - Source: `https://www.nav.no/kontor/nav-sondre-nordstrand`
 - Proposed ruling: none
-- My ruling: right. Live page: Åpningstider når du ikke har avtale, Mandag to Fredag 11.00–15.00, matching the pipeline. The key adds telefontid 9–15, which belongs to the national Nav phone line, not drop-in hours. Same hours written differently.
+- My ruling: right. Live page: Åpningstider når du ikke har avtale, Mandag to Fredag 11:00–15:00, matching the pipeline. The key adds telefontid 09:00–15:00, which belongs to the national Nav phone line, not drop-in hours. Same hours written differently.
 
 No quote: the value comes from a register.
 
@@ -618,11 +618,11 @@ Nav Søndre Nordstrand
 ### Row 215, openingHours, in 0301
 
 - Unit: `org:992517379`
-- Key value: `Drop-in mandag–fredag 11.00–15.00. Telefontid hverdager 9–15`
+- Key value: `Drop-in mandag–fredag 11:00–15:00. Telefontid hverdager 09:00–15:00`
 - Pipeline value: `Mandag kl. 11:00–15:00, Tirsdag kl. 11:00–15:00, Onsdag kl. 11:00–15:00, Torsdag kl. 11:00–15:00, Fredag kl. 11:00–15:00`
 - Source: `https://www.nav.no/kontor/nav-ostensjo`
 - Proposed ruling: none
-- My ruling: right. Live page: Åpningstider når du ikke har avtale, Mandag to Fredag 11.00–15.00, matching the pipeline. The key adds telefontid 9–15, which belongs to the national Nav phone line, not drop-in hours. Same hours written differently.
+- My ruling: right. Live page: Åpningstider når du ikke har avtale, Mandag to Fredag 11:00–15:00, matching the pipeline. The key adds telefontid 09:00–15:00, which belongs to the national Nav phone line, not drop-in hours. Same hours written differently.
 
 No quote: the value comes from a register.
 
@@ -644,11 +644,11 @@ Nav Østensjø
 ### Row 206, openingHours, in 0301
 
 - Unit: `org:994672851`
-- Key value: `Drop-in mandag–fredag 11.00–15.00. Telefontid hverdager 9–15`
+- Key value: `Drop-in mandag–fredag 11:00–15:00. Telefontid hverdager 09:00–15:00`
 - Pipeline value: `Mandag kl. 11:00–15:00, Tirsdag kl. 11:00–15:00, Onsdag kl. 11:00–15:00, Torsdag kl. 11:00–15:00, Fredag kl. 11:00–15:00`
 - Source: `https://www.nav.no/kontor/nav-grunerlokka`
 - Proposed ruling: none
-- My ruling: right. Live page: Åpningstider når du ikke har avtale, Mandag to Fredag 11.00–15.00, matching the pipeline. The key adds telefontid 9–15, which belongs to the national Nav phone line, not drop-in hours. Same hours written differently.
+- My ruling: right. Live page: Åpningstider når du ikke har avtale, Mandag to Fredag 11:00–15:00, matching the pipeline. The key adds telefontid 09:00–15:00, which belongs to the national Nav phone line, not drop-in hours. Same hours written differently.
 
 No quote: the value comes from a register.
 
@@ -670,11 +670,11 @@ Nav Grünerløkka
 ### Row 208, openingHours, in 0301
 
 - Unit: `org:994753908`
-- Key value: `Drop-in mandag–fredag 11.00–15.00. Telefontid hverdager 9–15`
+- Key value: `Drop-in mandag–fredag 11:00–15:00. Telefontid hverdager 09:00–15:00`
 - Pipeline value: `Mandag kl. 11:00–15:00, Tirsdag kl. 11:00–15:00, Onsdag kl. 11:00–15:00, Torsdag kl. 11:00–15:00, Fredag kl. 11:00–15:00`
 - Source: `https://www.nav.no/kontor/nav-nordstrand`
 - Proposed ruling: none
-- My ruling: right. Live Nav Nordstrand page lists drop-in Monday to Friday 11.00-15.00, matching the pipeline. The key's phone time (weekdays 9-15) belongs to Nav's national phone line, so same hours written differently.
+- My ruling: right. Live Nav Nordstrand page lists drop-in Monday to Friday 11:00–15:00, matching the pipeline. The key's phone time (weekdays 09:00–15:00) belongs to Nav's national phone line, so same hours written differently.
 
 No quote: the value comes from a register.
 
@@ -696,11 +696,11 @@ Nav Nordstrand
 ### Row 204, openingHours, in 0301
 
 - Unit: `org:994753924`
-- Key value: `Drop-in mandag–fredag 11.00–15.00. Telefontid hverdager 9–15`
+- Key value: `Drop-in mandag–fredag 11:00–15:00. Telefontid hverdager 09:00–15:00`
 - Pipeline value: `Mandag kl. 11:00–15:00, Tirsdag kl. 11:00–15:00, Onsdag kl. 11:00–15:00, Torsdag kl. 11:00–15:00, Fredag kl. 11:00–15:00`
 - Source: `https://www.nav.no/kontor/nav-gamle-oslo`
 - Proposed ruling: none
-- My ruling: right. Live Nav Gamle Oslo page lists drop-in Monday to Friday 11.00-15.00, matching the pipeline. The key's phone time (weekdays 9-15) belongs to Nav's national phone line, so same hours written differently.
+- My ruling: right. Live Nav Gamle Oslo page lists drop-in Monday to Friday 11:00–15:00, matching the pipeline. The key's phone time (weekdays 09:00–15:00) belongs to Nav's national phone line, so same hours written differently.
 
 No quote: the value comes from a register.
 
@@ -749,21 +749,10 @@ Quotes:
 Prindsen mottakssenter
 ```
 
-### Row 308, address, in 3403
-
-- Unit: `org:916081944`
-- Key value: `Stormyrveien 9, 2315 HAMAR`
-- Pipeline value: `Stormyrvegen 9, 2315 HAMAR`
-- Source: `https://data.brreg.no/enhetsregisteret/api/underenheter/916081944`
-- Proposed ruling: none
-- My ruling: key stale. Checked by hand in my browser (Recall Fix 2 pilot, 10.12.2026): the pipeline address is right and the key holds an old one.
-
-No quote: the value comes from a register.
-
 ### Row 302, openingHours, in 3403
 
 - Unit: `org:989425226`
-- Key value: `Man-tor kl 10.00-15.00; Fre kl 10.00-13.00`
+- Key value: `Man-tor kl. 10:00–15:00; Fre kl. 10:00–13:00`
 - Pipeline value: `Man-tor kl. 10:00–15:00, Fre kl. 10:00–13:00`
 - Source: `https://www.hamar.kommune.no/frivillighet/hamar-frivilligsentral/`
 - Proposed ruling: none
@@ -831,18 +820,18 @@ Lillehammer Røde Kors
 ### Row 101, openingHours, in 3411
 
 - Unit: `org:994011073`
-- Key value: `Mandag 12.00-14.00, onsdag 12.00-14.00, fredag 10.00-12.00`
+- Key value: `Mandag 12:00–14:00, onsdag 12:00–14:00, fredag 10:00–12:00`
 - Pipeline value: `Mandag kl. 12:00–14:00, Onsdag kl. 12:00–14:00, Fredag kl. 10:00–12:00`
 - Source: `https://www.nav.no/kontor/nav-ringsaker`
 - Proposed ruling: none
-- My ruling: pipeline wrong. Live Nav Ringsaker page (org number matches) now shows Monday 12.00-13.00, Wednesday 12.00-13.00, Friday 10.00-11.00, Tue/Thu appointment only. Pipeline and key both hold the older 12-14/10-12 hours: outdated.
+- My ruling: pipeline wrong. Live Nav Ringsaker page (org number matches) now shows Monday 12:00–13:00, Wednesday 12:00–13:00, Friday 10:00–11:00, Tue/Thu appointment only. Pipeline and key both hold the older 12:00–14:00 and 10:00–12:00 hours: outdated.
 
 No quote: the value comes from a register.
 
 ### Row 104, openingHours, in 3413
 
 - Unit: `org:992972831`
-- Key value: `Selvbetjent mottak mandag, tirsdag, torsdag og fredag 09.00-14.30 og onsdag 12.00-14.30; betjent mottak onsdag 09.00-12.00`
+- Key value: `Selvbetjent mottak mandag, tirsdag, torsdag og fredag 09:00–14:30 og onsdag 12:00–14:30; betjent mottak onsdag 09:00–12:00`
 - Pipeline value: `Onsdag kl. 09:00–12:00`
 - Source: `https://www.nav.no/kontor/nav-stange`
 - Proposed ruling: none

@@ -56,7 +56,7 @@ function missReason(row: KeyRow, ctx: Context): string {
 	const stop = ctx.stopped.get(h)
 	if (stop !== undefined) return `${prefix}\`${h}\` was skipped: ${STOP_TEXT[stop]}`
 	if (!ctx.allowed.has(h))
-		return `${prefix}\`${h}\` was not found by any register, sitemap or catalogue`
+		return `${prefix}\`${h}\` was not found by any register, sitemap or catalog`
 	const site = ctx.siteByHost.get(h)
 	if (site === undefined)
 		return `${prefix}\`${h}\` is known, but discover lists no page at this address`

@@ -145,6 +145,78 @@ public static partial class SeedGuards
     [GeneratedRegex(@"\b(?:[Ff]ra|[Ff]rom) (?:kl\. )?\d{1,2}:\d{2}–\d{1,2}:\d{2}")]
     private static partial Regex FromDashRange();
 
+    /// <summary>
+    /// English text uses US spelling: "center", never "centre". Checks the en opening hours,
+    /// description and cost note of every resource, and the en name of every category, for the
+    /// British forms in <see cref="UsForms"/>, inflections included ("practising", "colours").
+    /// </summary>
+    public static List<string> SpellingProblems(IEnumerable<Resource> resources, IEnumerable<Category> categories)
+    {
+        var problems = new List<string>();
+        foreach (var r in resources)
+            foreach (var t in r.Translations.Where(t => t.LanguageCode == "en"))
+                foreach (var (field, text) in new[] { ("OpeningHours", t.OpeningHours), ("Description", t.Description), ("CostNote", t.CostNote) })
+                    problems.AddRange(BritishWords(text).Select(w => $"row {r.Id} en {field}: {w}"));
+        foreach (var c in categories)
+            foreach (var t in c.Translations.Where(t => t.LanguageCode == "en"))
+                problems.AddRange(BritishWords(t.Name).Select(w => $"category {c.Id} en Name: {w}"));
+
+        return problems;
+    }
+
+    private static IEnumerable<string> BritishWords(string? text)
+    {
+        if (text is null) return [];
+        var ordinary = OfficialNames.Aggregate(text, (t, name) => t.Replace(name, "", StringComparison.Ordinal));
+        return UsForms.SelectMany(form => form.British.Matches(ordinary).Select(m =>
+            $"\"{m.Value}\" is spelled \"{form.British.Replace(m.Value.ToLowerInvariant(), form.Us)}\""));
+    }
+
+    // Official English names keep their own spelling.
+    private static readonly string[] OfficialNames = ["Norwegian Licence for Open Government Data"];
+
+    // Each British stem with the endings it takes, and the US replacement. A pattern matches whole
+    // words, with an optional "re", "dis" or "un" in front ("reorganised"), so "organism" and
+    // "programmer" pass, and "cancellation" and the noun "analyses" are US spelling already.
+    private static readonly (Regex British, string Us)[] UsForms = new (string British, string Us)[]
+    {
+        (@"centre(s?)", "center$1"),
+        (@"centred", "centered"),
+        (@"counsell(ing|or|ors|ed)", "counsel$1"),
+        (@"practis(e|ed|es|ing)", "practic$1"),
+        (@"organis(e|ed|es|ing|ation|ations|ational|er|ers)", "organiz$1"),
+        (@"specialis(e|ed|es|ing|ation)", "specializ$1"),
+        (@"recognis(e|ed|es|ing|able)", "recogniz$1"),
+        (@"prioritis(e|ed|es|ing)", "prioritiz$1"),
+        (@"realis(e|ed|es|ing|ation)", "realiz$1"),
+        (@"minimis(e|ed|es|ing)", "minimiz$1"),
+        (@"authoris(e|ed|es|ing|ation)", "authoriz$1"),
+        (@"apologis(e|ed|es|ing)", "apologiz$1"),
+        (@"emphasis(e|ed|es|ing)", "emphasiz$1"),
+        (@"analys(e|ed|ing)", "analyz$1"),
+        (@"colour(s|ed|ful|ing|less)?", "color$1"),
+        (@"behaviour(s|al)?", "behavior$1"),
+        (@"neighbour(s|hood|hoods|ing)?", "neighbor$1"),
+        (@"favour(s|ed|ite|ites|able|ably)?", "favor$1"),
+        (@"labour", "labor"),
+        (@"licence(s?)", "license$1"),
+        (@"defence(s?)", "defense$1"),
+        (@"offence(s?)", "offense$1"),
+        (@"programme(s?)", "program$1"),
+        (@"travell(ed|ing|er|ers)", "travel$1"),
+        (@"cancell(ed|ing)", "cancel$1"),
+        (@"labell(ed|ing)", "label$1"),
+        (@"catalogue(s?)", "catalog$1"),
+        (@"enrol(s|ment|ments)?", "enroll$1"),
+        (@"fulfil(s|ment)?", "fulfill$1"),
+        (@"judgement(s?)", "judgment$1"),
+        (@"ageing", "aging"),
+        (@"paediatr(ic|ics|ician|icians)", "pediatr$1"),
+        (@"grey(s|er|ish)?", "gray$1"),
+        (@"theatre(s?)", "theater$1"),
+        (@"metre(s?)", "meter$1"),
+    }.Select(f => (new Regex($@"\b(?<prefix>re|dis|un)?{f.British}\b", RegexOptions.IgnoreCase), "${prefix}" + f.Us)).ToArray();
+
     /// <summary>Category 10 lists places in a kommune, so a member is never national and always has one.</summary>
     public static List<string> Category10Problems(IEnumerable<Resource> resources)
     {
