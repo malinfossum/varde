@@ -12,13 +12,6 @@ import type { ThemeApi } from "./ThemeRows.tsx"
 // 113 comes from emergency.ts, which tests/emergency.test.ts checks against the seed.
 const ambulance = emergencyLines.find((line) => line.id === "ambulanse")
 
-// On /personvern the note is the current page's link: no new history entry (a same-route push
-// is no arrival), so it goes back to the top and focuses the page's h1 itself.
-function toPageTop(): false {
-	focusPageTop()
-	return false
-}
-
 // The footer (spec: docs/superpowers/specs/2026-10-16-varde-footer-design.md). One
 // DOM order at every width: liability, the links, the note, then the icon controls. Below
 // 1024 px it stacks; from 1280 px it is one 44 px row and stays 69 px tall, which the landing
@@ -83,7 +76,7 @@ export function Footer({ theme, atPrivacy }: { theme: ThemeApi; atPrivacy: boole
 						to="/personvern"
 						className="footer-note-link"
 						aria-current={atPrivacy ? "page" : undefined}
-						onNavigate={atPrivacy ? toPageTop : undefined}
+						onNavigate={atPrivacy ? focusPageTop : undefined}
 					>
 						{t("footer.noTracking")} <br />
 						{t("footer.noCookies")}

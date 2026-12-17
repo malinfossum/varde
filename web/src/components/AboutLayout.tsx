@@ -38,12 +38,10 @@ export function AboutLayout({
 }) {
 	const t = useTranslation()
 	const { ref } = useArrivalFocus<HTMLHeadingElement>(arrival, true)
-	// The current page's side-nav link: back to the top with focus on the h1, as an arrival.
-	const toTop = () => focusPageTop(ref.current)
 	return (
 		<div className="about-layout">
 			<PageHead title={title} description={description} path={path} />
-			<AboutNav current={current} onCurrent={toTop} />
+			<AboutNav current={current} onCurrent={focusPageTop} />
 			<article className="about about-article grid gap-12 wrap-anywhere">
 				<h1 ref={ref} tabIndex={-1} className="text-4xl">
 					{heading}

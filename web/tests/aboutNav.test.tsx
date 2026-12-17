@@ -1,12 +1,11 @@
 import { fireEvent, render, screen, within } from "@testing-library/react"
 import { expect, test, vi } from "vitest"
-import type { AboutPageId } from "../src/components/AboutNav.tsx"
-import { AboutNav } from "../src/components/AboutNav.tsx"
+import { AboutNav, type AboutPageId } from "../src/components/AboutNav.tsx"
 import { LanguageProvider } from "../src/i18n/LanguageProvider.tsx"
 import { NavigationContext } from "../src/navigation.ts"
 
 function renderNav(lang: "nb" | "en", current: AboutPageId) {
-	const onCurrent = vi.fn()
+	const onCurrent = vi.fn((): false => false)
 	const navigate = vi.fn()
 	render(
 		<LanguageProvider lang={lang}>
