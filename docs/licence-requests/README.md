@@ -34,6 +34,6 @@ removed: `data:check --publish` fails while a lock holds an accepted value from
 kirkensbymisjon.no (or its www twin), or an included curated unit lists one of their pages, and
 `data/credits.json` has no line for that host.
 
-16.12.2026: Om Varde is split into three pages. The credits now sit on the page «Kilder og
+17.12.2026: Om Varde is split into three pages. The credits now sit on the page «Kilder og
 lisenser» (`/kilder`), linked from `/om` under «Hvor opplysningene kommer fra». The requests above
 stay as they were sent.

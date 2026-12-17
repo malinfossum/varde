@@ -120,7 +120,7 @@ function sourcesTextHash(credits: readonly Credit[]): string {
 // date here.
 const SOURCES_TEXT_PIN = {
 	hash: "44f4555f4aa4794334da62ebe01c02d09bde1c56b020c237bde01d38d99d7116",
-	date: "2026-12-16",
+	date: "2026-12-17",
 }
 
 test("the /kilder date was bumped with the last change to its text", () => {

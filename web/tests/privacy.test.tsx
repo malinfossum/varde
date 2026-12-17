@@ -75,7 +75,7 @@ test("/personvern says when its text last changed", async () => {
 // PrivacyPage.tsx to today, then copy the new hash and that date here.
 const PRIVACY_TEXT_PIN = {
 	hash: "7fdf8d0f411e384f588e9b8df3016eb6ce1256e7a625146bd897048a290024e5",
-	date: "2026-12-16",
+	date: "2026-12-17",
 }
 
 test("the /personvern date was bumped with the last change to its text", () => {

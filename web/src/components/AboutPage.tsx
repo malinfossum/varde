@@ -10,7 +10,7 @@ import { ReportAddress } from "./ReportAddress.tsx"
 // The day the /om text last changed, as ISO. Bump it in the same commit as any edit to the
 // about.* strings (in both languages) or to REPORT_ADDRESS. tests/about.test.tsx pins a hash of
 // both and fails until the date and the hash are updated together.
-export const ABOUT_UPDATED = "2026-12-16"
+export const ABOUT_UPDATED = "2026-12-17"
 
 // A heading and one paragraph, read from about.<id>Heading and about.<id>Body, for example
 // about.whatHeading. `children` adds paragraphs after the body.

@@ -99,7 +99,7 @@ test("the new alias replaces the old one, and /om says when its text last change
 // fails: set ABOUT_UPDATED in AboutPage.tsx to today, then copy the new hash and that date here.
 const ABOUT_TEXT_PIN = {
 	hash: "ca0c61393a8ca14ad22ca2fdb29cd6e990852e70a5ca8f06cc39476dd0509b0c",
-	date: "2026-12-16",
+	date: "2026-12-17",
 }
 
 test("the /om date was bumped with the last change to its text", () => {
