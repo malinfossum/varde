@@ -12,9 +12,7 @@ import {
 export type { Catalog }
 
 export type CatalogState =
-	| { kind: "loading" }
-	| { kind: "error" }
-	| { kind: "ready"; catalog: Catalog }
+	{ kind: "loading" } | { kind: "error" } | { kind: "ready"; catalog: Catalog }
 
 function toReady(index: Index): CatalogState {
 	return { kind: "ready", catalog: catalogOf(index) }

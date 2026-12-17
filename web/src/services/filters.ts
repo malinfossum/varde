@@ -163,8 +163,7 @@ export function applyPatch(filters: Filters, patch: Partial<Filters>): Filters {
 // What a picked search suggestion or a category link adds. Lavterskeltilbud ticks the
 // Egenskap instead of a category (filter spec, decision 5).
 export type FilterPick =
-	| { kind: "municipality"; number: string }
-	| { kind: "category"; slug: string }
+	{ kind: "municipality"; number: string } | { kind: "category"; slug: string }
 
 export function suggestionPatch(filters: Filters, pick: FilterPick): Partial<Filters> {
 	if (pick.kind === "municipality")

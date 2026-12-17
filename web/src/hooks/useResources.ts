@@ -18,9 +18,7 @@ export type FilterResult = {
 }
 
 export type ResourcesState =
-	| { kind: "loading" }
-	| { kind: "error" }
-	| ({ kind: "ready" } & FilterResult)
+	{ kind: "loading" } | { kind: "error" } | ({ kind: "ready" } & FilterResult)
 
 // The kommuner with rows depend on the index alone, so I work them out once per index and not
 // on every keystroke. They read every row, not loadRows: once spec B loads only the picked
