@@ -15,12 +15,10 @@ const CHUNK = 16 * 1024
 
 export type XlsxError = "notAZip" | "tooLarge" | "noSheet" | "unreadable"
 export type XlsxResult =
-	| { ok: true; sheetNames: string[]; rows: string[][] }
-	| { ok: false; error: XlsxError }
+	{ ok: true; sheetNames: string[]; rows: string[][] } | { ok: false; error: XlsxError }
 
 type Unpacked =
-	| { ok: true; files: Map<string, Uint8Array>; used: number }
-	| { ok: false; error: XlsxError }
+	{ ok: true; files: Map<string, Uint8Array>; used: number } | { ok: false; error: XlsxError }
 
 // One pass over the zip, keeping only the entries named. budget is what is left of the limit.
 function unpack(bytes: Uint8Array, wanted: readonly string[], budget: number): Unpacked {
