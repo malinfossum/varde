@@ -4,8 +4,8 @@ import { ReportAddress } from "./ReportAddress.tsx"
 
 // The Art. 14 notice for managers' phone numbers, the only personal data Varde collects about
 // anyone else. The term in each pair is set apart from its value: smaller, bolder, muted. Each
-// pair reads the keys about.notice<Pair>Term and about.notice<Pair>Text, for example
-// about.noticeControllerTerm.
+// pair reads the keys privacy.notice<Pair>Term and privacy.notice<Pair>Text, for example
+// privacy.noticeControllerTerm.
 const pairs = [
 	"Controller",
 	"Purpose",
@@ -24,29 +24,31 @@ export function ManagerNotice() {
 	const nodes = {
 		address: <ReportAddress />,
 		datatilsynet: (
-			<a href={t("about.datatilsynetUrl")} rel="noopener noreferrer">
-				{t("about.datatilsynetName")}
+			<a href={t("privacy.datatilsynetUrl")} rel="noopener noreferrer">
+				{t("privacy.datatilsynetName")}
 			</a>
 		),
 	}
 	return (
-		<>
-			<h3 id="personvern-ledere">{t("about.managersHeading")}</h3>
+		<section aria-labelledby="personvern-ledere" className="grid gap-3">
+			<h2 id="personvern-ledere" className="text-2xl">
+				{t("privacy.managersHeading")}
+			</h2>
 			{/* The role word is Norwegian on both pages, so a screen reader says it in Norwegian. */}
 			<p>
-				{fillNodes(t("about.managersBody"), {
-					role: <span lang="nb">{t("about.managersRoleExample")}</span>,
+				{fillNodes(t("privacy.managersBody"), {
+					role: <span lang="nb">{t("privacy.managersRoleExample")}</span>,
 				})}
 			</p>
-			<p>{t("about.managersNames")}</p>
+			<p>{t("privacy.managersNames")}</p>
 			<dl className="grid gap-4">
 				{pairs.map((pair) => (
 					<div key={pair} className="grid gap-1">
-						<dt className="text-sm font-semibold text-muted">{t(`about.notice${pair}Term`)}</dt>
-						<dd>{fillNodes(t(`about.notice${pair}Text`), nodes)}</dd>
+						<dt className="text-sm font-semibold text-muted">{t(`privacy.notice${pair}Term`)}</dt>
+						<dd>{fillNodes(t(`privacy.notice${pair}Text`), nodes)}</dd>
 					</div>
 				))}
 			</dl>
-		</>
+		</section>
 	)
 }

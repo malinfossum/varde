@@ -66,6 +66,8 @@ const pages: [string, string, Mode, RegExp][] = [
 	["not found", "/nope", "ok", /Fant ikke/],
 	["kommune", "/kommune/hamar", "ok", /Hjelpetjenester i Hamar/],
 	["about", "/om", "ok", /Om Varde/],
+	["privacy", "/personvern", "ok", /^Personvern$/],
+	["sources", "/kilder", "ok", /^Kilder og lisenser$/],
 ]
 
 afterEach(() => {

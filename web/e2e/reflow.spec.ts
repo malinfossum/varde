@@ -10,6 +10,10 @@ const paths = [
 	"/en/resources/1",
 	"/om",
 	"/en/om",
+	"/personvern",
+	"/en/personvern",
+	"/kilder",
+	"/en/kilder",
 	"/kommune",
 	"/en/kommune",
 ]
@@ -31,9 +35,20 @@ for (const theme of THEMES) {
 // At 200 % text on a phone a single long word was wider than its column: the report address on
 // /om (page 505 px wide), the labels and description on the detail card (334 px) and the
 // letter-spaced eyebrow on the landing page (333 px). Long words now break instead, and on the
-// landing page no chip or emergency button label leaves its box either. On /om the robots.txt
+// landing page no chip or emergency button label leaves its box either. On /kilder the robots.txt
 // block wraps instead of scrolling (spec: Om Varde sources, Layout).
-for (const path of ["/", "/en/", "/om", "/en/om", "/resources/1", "/en/resources/1"]) {
+for (const path of [
+	"/",
+	"/en/",
+	"/om",
+	"/en/om",
+	"/personvern",
+	"/en/personvern",
+	"/kilder",
+	"/en/kilder",
+	"/resources/1",
+	"/en/resources/1",
+]) {
 	test(`${path} reflows at 320 px and 200 % text`, async ({ page }) => {
 		await page.goto(path)
 		await page.addStyleTag({ content: "html { font-size: 200% }" })

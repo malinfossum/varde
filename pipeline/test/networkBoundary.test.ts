@@ -96,7 +96,7 @@ describe("network boundary", () => {
 	})
 
 	it("the real transport sends VardeBot's user agent", () => {
-		expect(USER_AGENT).toBe("VardeBot/1.0 (+https://varde.pages.dev/om)")
+		expect(USER_AGENT).toBe("VardeBot/1.0 (+https://varde.pages.dev/kilder#vardebot)")
 		expect(read(join(ROOT, "src/net/http.ts"))).toContain('"user-agent": USER_AGENT')
 	})
 

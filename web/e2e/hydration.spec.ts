@@ -13,6 +13,10 @@ for (const path of [
 	"/en/kommune/hamar",
 	"/om",
 	"/en/om",
+	"/personvern",
+	"/en/personvern",
+	"/kilder",
+	"/en/kilder",
 	"/kommune",
 	"/en/kommune",
 ]) {

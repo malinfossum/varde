@@ -33,7 +33,7 @@ export async function copyText(text: string, nav: ShareTarget): Promise<boolean>
 
 // A dedicated forwarding alias for error reports, separate from the one tied to deploy
 // accounts (spec: Om Varde, Meld feil). It also carries privacy requests and VardeBot opt-outs
-// (Om Varde, «Personvern» and «VardeBot»), so it is replaced, never just switched off.
+// (the pages «Personvern» and «Kilder og lisenser»), so it is replaced, never just switched off.
 export const REPORT_ADDRESS = "varde.purely709@passmail.com"
 
 export function reportHref(id: number, name: string): string {

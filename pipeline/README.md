@@ -212,7 +212,7 @@ source) and `--national`, which adds Nav offices and catalog findings.
 
 ## How it fetches
 
-- Only `src/net/` touches the network. It sends `VardeBot/1.0 (+https://varde.pages.dev/om)`,
+- Only `src/net/` touches the network. It sends `VardeBot/1.0 (+https://varde.pages.dev/kilder#vardebot)`,
   HTTPS only, to allow-listed hosts only (no port, no user info in the URL), and refuses any
   host that resolves to a private address.
 - It reads robots.txt (`Disallow`, `Allow`, `Crawl-delay`, `Visit-time`, `Sitemap`) and waits

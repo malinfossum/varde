@@ -68,6 +68,8 @@ const CHUNKS = {
 	detail: "src/components/ResourceDetail.tsx",
 	kommune: "src/components/KommunePage.tsx",
 	about: "src/components/AboutPage.tsx",
+	privacy: "src/components/PrivacyPage.tsx",
+	sources: "src/components/SourcesPage.tsx",
 	kommuneIndex: "src/components/KommuneIndexPage.tsx",
 }
 
@@ -98,6 +100,8 @@ export function urlList(kommuner, resourcesByLang) {
 		out.push({ url: `${p}/`, data: {}, lang, landing: true })
 		out.push({ url: `${p}/sok`, data: {}, lang, chunk: CHUNKS.list })
 		out.push({ url: `${p}/om`, data: {}, lang, chunk: CHUNKS.about })
+		out.push({ url: `${p}/personvern`, data: {}, lang, chunk: CHUNKS.privacy })
+		out.push({ url: `${p}/kilder`, data: {}, lang, chunk: CHUNKS.sources })
 		out.push({
 			url: `${p}/kommune`,
 			data: {},
