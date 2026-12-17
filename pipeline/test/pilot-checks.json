@@ -27,7 +27,7 @@
 			"field": "openingHours",
 			"fingerprint": "sha256:577be5ddf84d822899d39d26f17cc93cc43472cc52a222e590c6f8fdad279d59",
 			"ruling": "pipelineWrong",
-			"note": "Live Nav Ringsaker page (org number matches) now shows Monday 12.00-13.00, Wednesday 12.00-13.00, Friday 10.00-11.00, Tue/Thu appointment only. Pipeline and key both hold the older 12-14/10-12 hours: outdated.",
+			"note": "Live Nav Ringsaker page (org number matches) now shows Monday 12:00–13:00, Wednesday 12:00–13:00, Friday 10:00–11:00, Tue/Thu appointment only. Pipeline and key both hold the older 12:00–14:00 and 10:00–12:00 hours: outdated.",
 			"by": "me"
 		},
 		{
@@ -47,7 +47,7 @@
 			"field": "openingHours",
 			"fingerprint": "sha256:f1c3166aaf78cb197d3406d67b790eac5468e3d1718c592c15ee5477a484fe38",
 			"ruling": "right",
-			"note": "Live page table \"Åpningstider når du ikke har avtale\" shows Mon-Fri 11.00-15.00, matching the pipeline. The key adds the national contact centre phone time (weekdays 9-15), which the page lists under the phone number, not as office hours.",
+			"note": "Live page table \"Åpningstider når du ikke har avtale\" shows Mon-Fri 11:00–15:00, matching the pipeline. The key adds the national contact center phone time (weekdays 09:00–15:00), which the page lists under the phone number, not as office hours.",
 			"by": "me"
 		},
 		{
@@ -67,7 +67,7 @@
 			"field": "openingHours",
 			"fingerprint": "sha256:f1c3166aaf78cb197d3406d67b790eac5468e3d1718c592c15ee5477a484fe38",
 			"ruling": "right",
-			"note": "Live page table \"Åpningstider når du ikke har avtale\" shows Mon-Fri 11.00-15.00, matching the pipeline. The key adds the national contact centre phone time (weekdays 9-15), which the page lists under the phone number, not as office hours.",
+			"note": "Live page table \"Åpningstider når du ikke har avtale\" shows Mon-Fri 11:00–15:00, matching the pipeline. The key adds the national contact center phone time (weekdays 09:00–15:00), which the page lists under the phone number, not as office hours.",
 			"by": "me"
 		},
 		{
@@ -87,7 +87,7 @@
 			"field": "openingHours",
 			"fingerprint": "sha256:f1c3166aaf78cb197d3406d67b790eac5468e3d1718c592c15ee5477a484fe38",
 			"ruling": "right",
-			"note": "Live page table \"Åpningstider når du ikke har avtale\" shows Mon-Fri 11.00-15.00, matching the pipeline. The key adds the national contact centre phone time (weekdays 9-15), which the page lists under the phone number, not as office hours.",
+			"note": "Live page table \"Åpningstider når du ikke har avtale\" shows Mon-Fri 11:00–15:00, matching the pipeline. The key adds the national contact center phone time (weekdays 09:00–15:00), which the page lists under the phone number, not as office hours.",
 			"by": "me"
 		},
 		{
@@ -107,7 +107,7 @@
 			"field": "openingHours",
 			"fingerprint": "sha256:f1c3166aaf78cb197d3406d67b790eac5468e3d1718c592c15ee5477a484fe38",
 			"ruling": "right",
-			"note": "Live Nav Gamle Oslo page lists drop-in Monday to Friday 11.00-15.00, matching the pipeline. The key's phone time (weekdays 9-15) belongs to Nav's national phone line, so same hours written differently.",
+			"note": "Live Nav Gamle Oslo page lists drop-in Monday to Friday 11:00–15:00, matching the pipeline. The key's phone time (weekdays 09:00–15:00) belongs to Nav's national phone line, so same hours written differently.",
 			"by": "me"
 		},
 		{
@@ -127,7 +127,7 @@
 			"field": "openingHours",
 			"fingerprint": "sha256:f1c3166aaf78cb197d3406d67b790eac5468e3d1718c592c15ee5477a484fe38",
 			"ruling": "right",
-			"note": "Live page: Åpningstider når du ikke har avtale, Mandag to Fredag 11.00–15.00, matching the pipeline. The key adds telefontid 9–15, which belongs to the national Nav phone line, not drop-in hours. Same hours written differently.",
+			"note": "Live page: Åpningstider når du ikke har avtale, Mandag to Fredag 11:00–15:00, matching the pipeline. The key adds telefontid 09:00–15:00, which belongs to the national Nav phone line, not drop-in hours. Same hours written differently.",
 			"by": "me"
 		},
 		{
@@ -147,7 +147,7 @@
 			"field": "openingHours",
 			"fingerprint": "sha256:f1c3166aaf78cb197d3406d67b790eac5468e3d1718c592c15ee5477a484fe38",
 			"ruling": "right",
-			"note": "Live page: Åpningstider når du ikke har avtale, Mandag to Fredag 11.00–15.00, matching the pipeline. The key adds telefontid 9–15, which belongs to the national Nav phone line, not drop-in hours. Same hours written differently.",
+			"note": "Live page: Åpningstider når du ikke har avtale, Mandag to Fredag 11:00–15:00, matching the pipeline. The key adds telefontid 09:00–15:00, which belongs to the national Nav phone line, not drop-in hours. Same hours written differently.",
 			"by": "me"
 		},
 		{
@@ -177,7 +177,7 @@
 			"field": "openingHours",
 			"fingerprint": "sha256:3e7d0e121d3ceb3b6d348489e1c008a5480af5400013945c87ec56528d99009a",
 			"ruling": "right",
-			"note": "Live page shows Mon-Fri 11.00-15.00, matching the pipeline values. Day order in the pipeline starts with Fredag (cosmetic). Key adds the national phone time, listed on the page under the phone number.",
+			"note": "Live page shows Mon-Fri 11:00–15:00, matching the pipeline values. Day order in the pipeline starts with Fredag (cosmetic). Key adds the national phone time, listed on the page under the phone number.",
 			"by": "me"
 		},
 		{
@@ -197,7 +197,7 @@
 			"field": "openingHours",
 			"fingerprint": "sha256:f1c3166aaf78cb197d3406d67b790eac5468e3d1718c592c15ee5477a484fe38",
 			"ruling": "right",
-			"note": "Live Nav Nordstrand page lists drop-in Monday to Friday 11.00-15.00, matching the pipeline. The key's phone time (weekdays 9-15) belongs to Nav's national phone line, so same hours written differently.",
+			"note": "Live Nav Nordstrand page lists drop-in Monday to Friday 11:00–15:00, matching the pipeline. The key's phone time (weekdays 09:00–15:00) belongs to Nav's national phone line, so same hours written differently.",
 			"by": "me"
 		},
 		{
@@ -217,7 +217,7 @@
 			"field": "openingHours",
 			"fingerprint": "sha256:f1c3166aaf78cb197d3406d67b790eac5468e3d1718c592c15ee5477a484fe38",
 			"ruling": "pipelineWrong",
-			"note": "Live page shows Mon-Fri 11.00-15.00 as in the pipeline, but also \"every Wednesday drop-in for economy advice 9 to 11\", which the key has and the pipeline misses (partial).",
+			"note": "Live page shows Mon-Fri 11:00–15:00 as in the pipeline, but also \"every Wednesday drop-in for economy advice 9 to 11\", which the key has and the pipeline misses (partial).",
 			"by": "me"
 		},
 		{
@@ -237,7 +237,7 @@
 			"field": "openingHours",
 			"fingerprint": "sha256:f1c3166aaf78cb197d3406d67b790eac5468e3d1718c592c15ee5477a484fe38",
 			"ruling": "right",
-			"note": "Live page: Åpningstider når du ikke har avtale, Mandag to Fredag 11.00–15.00, matching the pipeline. The key adds telefontid 9–15, which belongs to the national Nav phone line, not drop-in hours. Same hours written differently.",
+			"note": "Live page: Åpningstider når du ikke har avtale, Mandag to Fredag 11:00–15:00, matching the pipeline. The key adds telefontid 09:00–15:00, which belongs to the national Nav phone line, not drop-in hours. Same hours written differently.",
 			"by": "me"
 		},
 		{
@@ -257,7 +257,7 @@
 			"field": "openingHours",
 			"fingerprint": "sha256:f1c3166aaf78cb197d3406d67b790eac5468e3d1718c592c15ee5477a484fe38",
 			"ruling": "right",
-			"note": "Live page: Åpningstider når du ikke har avtale, Mandag to Fredag 11.00–15.00, matching the pipeline. The key adds telefontid 9–15, which belongs to the national Nav phone line, not drop-in hours. Same hours written differently.",
+			"note": "Live page: Åpningstider når du ikke har avtale, Mandag to Fredag 11:00–15:00, matching the pipeline. The key adds telefontid 09:00–15:00, which belongs to the national Nav phone line, not drop-in hours. Same hours written differently.",
 			"by": "me"
 		},
 		{
@@ -277,7 +277,7 @@
 			"field": "openingHours",
 			"fingerprint": "sha256:f1c3166aaf78cb197d3406d67b790eac5468e3d1718c592c15ee5477a484fe38",
 			"ruling": "right",
-			"note": "Live page: Åpningstider når du ikke har avtale, Mandag to Fredag 11.00–15.00, matching the pipeline. The key adds telefontid 9–15, which belongs to the national Nav phone line, not drop-in hours. Same hours written differently.",
+			"note": "Live page: Åpningstider når du ikke har avtale, Mandag to Fredag 11:00–15:00, matching the pipeline. The key adds telefontid 09:00–15:00, which belongs to the national Nav phone line, not drop-in hours. Same hours written differently.",
 			"by": "me"
 		},
 		{
@@ -307,7 +307,7 @@
 			"field": "openingHours",
 			"fingerprint": "sha256:f1c3166aaf78cb197d3406d67b790eac5468e3d1718c592c15ee5477a484fe38",
 			"ruling": "right",
-			"note": "Live page: Åpningstider når du ikke har avtale, Mandag to Fredag 11.00–15.00, matching the pipeline. The key adds telefontid 9–15, which belongs to the national Nav phone line, not drop-in hours. Same hours written differently.",
+			"note": "Live page: Åpningstider når du ikke har avtale, Mandag to Fredag 11:00–15:00, matching the pipeline. The key adds telefontid 09:00–15:00, which belongs to the national Nav phone line, not drop-in hours. Same hours written differently.",
 			"by": "me"
 		},
 		{
@@ -327,7 +327,7 @@
 			"field": "openingHours",
 			"fingerprint": "sha256:f1c3166aaf78cb197d3406d67b790eac5468e3d1718c592c15ee5477a484fe38",
 			"ruling": "right",
-			"note": "Live page: Åpningstider når du ikke har avtale, Mandag to Fredag 11.00–15.00, matching the pipeline. The key adds telefontid 9–15, which belongs to the national Nav phone line, not drop-in hours. Same hours written differently.",
+			"note": "Live page: Åpningstider når du ikke har avtale, Mandag to Fredag 11:00–15:00, matching the pipeline. The key adds telefontid 09:00–15:00, which belongs to the national Nav phone line, not drop-in hours. Same hours written differently.",
 			"by": "me"
 		},
 		{
@@ -483,16 +483,6 @@
 			"fingerprint": "sha256:ae3e57a6e46700b6167d2c43868571ec3f51ea975a0766a7d8ffa54fd6f62a52",
 			"ruling": "pipelineWrong",
 			"note": "Checked by hand in my browser (Recall Fix 2 pilot, 10.12.2026): the key address is right and the pipeline address is wrong.",
-			"by": "me"
-		},
-		{
-			"kind": "disagreement",
-			"keyId": 308,
-			"unitId": "org:916081944",
-			"field": "address",
-			"fingerprint": "sha256:839967688769353513d6aac7c6eba50f35420b3e3f94d3a920d29f7d2e0b473d",
-			"ruling": "keyStale",
-			"note": "Checked by hand in my browser (Recall Fix 2 pilot, 10.12.2026): the pipeline address is right and the key holds an old one.",
 			"by": "me"
 		}
 	]

@@ -81,7 +81,8 @@ The other badged rows rest on the unit's own page, or on a kommune page that nam
 ## Follow-ups (not in this PR)
 
 - Row 15 (Rask psykisk helsehjelp, Lillehammer kommune) moves to Industrigata 17 in December: "Rask
-  psykisk helsehjelp starter flyttingen i løpet av desember." Dated check then.
+  psykisk helsehjelp starter flyttingen i løpet av desember." Dated check then. DONE 15.12.2026
+  in docs/seed-data-audit-follow-ups.md.
 - Row 17's Website still points to the department index; Housing First now has its own page.
   DONE 10.11.2026 in docs/seed-data-audit-follow-ups.md.
 - Row 225's description says "Du trenger ikke henvisning for å komme", which also reads as

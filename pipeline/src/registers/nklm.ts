@@ -101,7 +101,7 @@ export function readNklm(
 	columns: NklmColumns = NKLM_COLUMNS
 ): NklmRead {
 	const edition = editions.find((e) => e.sha256 === sha256Hex(bytes))
-	if (edition === undefined) return { ok: false, reason: "new NKLM edition: licence check needed" }
+	if (edition === undefined) return { ok: false, reason: "new NKLM edition: license check needed" }
 	const sheet = readFirstSheet(bytes)
 	if (!sheet.ok) return { ok: false, reason: `the NKLM file could not be read: ${sheet.error}` }
 	const headerAt = sheet.rows.findIndex((r) => r.some((c) => c.trim() === columns.name))
@@ -183,6 +183,6 @@ export async function fetchNklm(
 	const date = source.editions.find((e) => e.sha256 === sha256)?.date
 	if (date !== undefined) writeFileAtomic(join(dir, FILE), bytes)
 	writeJsonAtomic(statePath, { date: date ?? null, sha256, url: source.url, savedAt: now })
-	if (date === undefined) return { ok: false, reason: "new NKLM edition: licence check needed" }
+	if (date === undefined) return { ok: false, reason: "new NKLM edition: license check needed" }
 	return { ok: true, changed: before.sha256 !== sha256 }
 }

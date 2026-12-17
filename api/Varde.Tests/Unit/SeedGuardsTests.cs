@@ -86,6 +86,96 @@ public class SeedGuardsTests
     }
 
     [Fact]
+    public void Times_take_a_colon_and_ranges_an_en_dash_with_no_spaces()
+    {
+        static Resource Hours(int id, string nb, string? description = null) => new()
+        {
+            Id = id,
+            Name = $"Row {id}",
+            Translations = [new ResourceTranslation { LanguageCode = "nb", Description = description ?? "nb", OpeningHours = nb }],
+        };
+
+        Resource[] rows =
+        [
+            Hours(1, "Mandag–fredag kl. 08:00–15:30"),
+            Hours(2, "Stengt 29.06, åpent igjen 28.10.2026"),
+            Hours(3, "Hverdager 9.00–15.00"),
+            Hours(4, "Hverdager 08:00 - 15:30", "Kom innom kl. 10.30"),
+            Hours(5, "Hverdager 08:00-15:30"),
+            Hours(6, "Telefontid 08-15:30, klubb for 5 - 7. trinn"),
+            Hours(7, "mandag til fredag kl.10.00", "Kafé annenhver mandag kl. 10-12"),
+            Hours(8, "Stengt 17.05"),
+            Hours(9, "Mandag 08:00 til 16:00, Monday 08:00 to 16:00"),
+            Hours(10, "Man-tor kl 10:00–15:00", "Onsdager (kl.10:30 for trim) kl. 11:00–13:00"),
+            Hours(11, "Drop-in fra klokken 9", "Tur fra 11:30–15:00, trip from kl. 11:30–15:00, fra kl. 11:00"),
+        ];
+
+        Assert.Equal(
+            [
+                "row 3 nb OpeningHours: \"9.00\" takes a colon",
+                "row 3 nb OpeningHours: \"15.00\" takes a colon",
+                "row 4 nb OpeningHours: \"08:00 - 15:30\" takes an en dash with no spaces",
+                "row 4 nb Description: \"10.30\" takes a colon",
+                "row 5 nb OpeningHours: \"08:00-15:30\" takes an en dash with no spaces",
+                "row 6 nb OpeningHours: \"08-15:30\" takes minutes at both ends",
+                "row 7 nb OpeningHours: \"10.00\" takes a colon",
+                "row 7 nb OpeningHours: \"kl.10\" takes \"kl.\" and a space",
+                "row 7 nb Description: \"kl. 10-12\" takes minutes at both ends",
+                "row 8 nb OpeningHours: \"17.05\" takes a colon",
+                "row 9 nb OpeningHours: \"08:00 til 16:00\" takes an en dash with no spaces",
+                "row 9 nb OpeningHours: \"08:00 to 16:00\" takes an en dash with no spaces",
+                "row 10 nb OpeningHours: \"kl 10:00\" takes \"kl.\" and a space",
+                "row 10 nb Description: \"kl.10:30\" takes \"kl.\" and a space",
+                "row 11 nb OpeningHours: \"klokken\" is written \"kl.\"",
+                "row 11 nb Description: \"fra 11:30–15:00\" takes the range without \"fra\" or \"from\"",
+                "row 11 nb Description: \"from kl. 11:30–15:00\" takes the range without \"fra\" or \"from\"",
+            ],
+            SeedGuards.TimeProblems(rows));
+    }
+
+    [Fact]
+    public void English_text_uses_US_spelling()
+    {
+        static Resource Text(int id, string lang, string description, string? costNote = null) => new()
+        {
+            Id = id,
+            Name = $"Row {id}",
+            Translations = [new ResourceTranslation { LanguageCode = lang, Description = description, CostNote = costNote }],
+        };
+
+        Resource[] rows =
+        [
+            Text(1, "en", "A volunteer center offering counseling"),
+            Text(2, "nb", "Et senter i regi av en frivillig organisasjon, centre"),
+            Text(3, "en", "A crisis centre's counselling", "Free for the Centre's members"),
+            Text(4, "en", "Practise Norwegian with a local organisation"),
+            Text(5, "en", "Keep practising with counsellors in colourful rooms; an organism and a programmer pass"),
+            Text(6, "en", "A specialised team in a reorganised service", "Under the Norwegian Licence for Open Government Data"),
+        ];
+        Category[] categories =
+        [
+            new() { Id = 1, Slug = "a", Translations = [new CategoryTranslation { LanguageCode = "en", Name = "Crisis centres" }] },
+            new() { Id = 2, Slug = "b", Translations = [new CategoryTranslation { LanguageCode = "nb", Name = "Krisesentre" }] },
+        ];
+
+        Assert.Equal(
+            [
+                "row 3 en Description: \"centre\" is spelled \"center\"",
+                "row 3 en Description: \"counselling\" is spelled \"counseling\"",
+                "row 3 en CostNote: \"Centre\" is spelled \"center\"",
+                "row 4 en Description: \"Practise\" is spelled \"practice\"",
+                "row 4 en Description: \"organisation\" is spelled \"organization\"",
+                "row 5 en Description: \"counsellors\" is spelled \"counselors\"",
+                "row 5 en Description: \"practising\" is spelled \"practicing\"",
+                "row 5 en Description: \"colourful\" is spelled \"colorful\"",
+                "row 6 en Description: \"reorganised\" is spelled \"reorganized\"",
+                "row 6 en Description: \"specialised\" is spelled \"specialized\"",
+                "category 1 en Name: \"centres\" is spelled \"centers\"",
+            ],
+            SeedGuards.SpellingProblems(rows, categories));
+    }
+
+    [Fact]
     public void Category_10_rows_must_sit_in_a_kommune_and_not_be_national()
     {
         static Resource Member(int id, int? municipalityId, bool national) => new()

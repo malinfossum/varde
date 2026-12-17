@@ -3,6 +3,10 @@
 **Status: VERIFICATION GATE CLOSED 03.11.2026.** I resolved every item under "Verify these first",
 so the rows below are ready to seed.
 
+**Time format (15.12.2026):** times below are written the way the source printed them (`08.00`, `kl 10`, `9-15`). The seed writes the same times with a colon and every range with an en dash (`kl. 10:00`, `08:00–15:30`), so `SeedData.cs` wins for how a time is written. No time value changed.
+
+**Spelling (15.12.2026):** English text below keeps the British spelling it was written in (`centre`, `counselling`). The seed uses US spelling, so `SeedData.cs` wins for how an English word is spelled.
+
 **LastVerified (04.11.2026):** this pass read only topic categories and the referral quote, so it no longer moves LastVerified. Its rows keep the date of their last full read; see the SeedData summary.
 
 Accepted badge phrases: "ikke krav om henvisning", "ingen formell henvisning"

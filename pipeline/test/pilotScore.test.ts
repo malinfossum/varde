@@ -478,7 +478,7 @@ describe("recall", () => {
 			[
 				25,
 				"discover",
-				"ukjent.eksempel.kommune.no was not found by any register, sitemap or catalogue",
+				"ukjent.eksempel.kommune.no was not found by any register, sitemap or catalog",
 			],
 		])
 		expect(s.recall.lost[0]?.website).toBe(page("tjeneste-21"))

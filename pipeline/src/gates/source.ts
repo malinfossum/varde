@@ -33,14 +33,14 @@ export const sourceGate: Gate = (c, ctx) => {
 			return drop("source", `${evidence.register} evidence from ${host}, not ${register.host}`)
 		}
 		if (register.licence === "pending") {
-			return drop("source", `the ${evidence.register} licence is still pending`)
+			return drop("source", `the ${evidence.register} license is still pending`)
 		}
 		return pass("source", `register ${evidence.register} (${register.licence})`)
 	}
 	const licence = ctx.licence(host)
-	if (licence === undefined) return drop("source", `no licence status recorded for ${host}`)
+	if (licence === undefined) return drop("source", `no license status recorded for ${host}`)
 	if (licence === "pending") {
-		return drop("source", `${host} is a catalogue without a licence yet: cross-check only`)
+		return drop("source", `${host} is a catalog without a license yet: cross-check only`)
 	}
 	// A catalogue page must never pass for the unit's own page (a krisesenter address, for one).
 	if (OWN_PAGE_ORIGINS.has(c.origin) && !ctx.unit.ownHosts.has(siteHost(c.sourceUrl) ?? "")) {
