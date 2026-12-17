@@ -4,7 +4,9 @@ import { afterEach, beforeEach, expect, test, vi } from "vitest"
 import { AboutPage } from "../src/components/AboutPage.tsx"
 import { PrivacyPage } from "../src/components/PrivacyPage.tsx"
 import { SourcesPage } from "../src/components/SourcesPage.tsx"
+import en from "../src/i18n/en.json"
 import { LanguageProvider, useTranslation } from "../src/i18n/LanguageProvider.tsx"
+import nb from "../src/i18n/nb.json"
 
 // Every key t() is called with while a page renders. Template-literal keys arrive resolved,
 // which a scan of the source would miss.
@@ -83,5 +85,18 @@ test.each(pages)("the %s page shows no raw key in either language", (_prefix, pa
 		const { container, unmount } = renderIn(lang, page())
 		expect(container.textContent ?? "").not.toMatch(KEY_SHAPED)
 		unmount()
+	}
+})
+
+// PageHead writes the title and description into <head>, which the body check above never reads.
+// A typo inside the right prefix would ship as the tab title, so every key a page reads must exist.
+test.each(pages)("every key the %s page reads exists in both languages", (_prefix, page) => {
+	for (const lang of ["nb", "en"] as const) {
+		const { unmount } = renderIn(lang, page())
+		unmount()
+	}
+	for (const key of seen) {
+		expect(Object.hasOwn(nb, key), `${key} missing in nb.json`).toBe(true)
+		expect(Object.hasOwn(en, key), `${key} missing in en.json`).toBe(true)
 	}
 })

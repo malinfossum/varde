@@ -73,9 +73,9 @@
 		font-size: 0;
 		user-select: none;
 	}
-	/* Subheadings on Om Varde. Scoped to the page: Helplines and the kommune page's cards set
-	   their own h3. One under its h2 keeps the section's 8 px gap; one after body text gets
-	   8 px more, so it reads as the start of a new part. */
+	/* Subheadings on Om Varde. No page uses an h3 yet. The rules are kept for the history guide
+	   (Part 2), and scoped to the page because Helplines and the kommune page's cards set their
+	   own h3. An h3 after body text gets 8 px more space above, so it reads as a new part. */
 	.about h3 {
 		@apply text-lg font-semibold;
 	}
@@ -96,12 +96,6 @@
 	}
 	.about-article > section > h2 + * {
 		margin-block-start: -0.25rem;
-	}
-	/* A link inside a sentence differs from the text around it by more than hue: the accent on
-	   muted text is about 1.1:1, so without the underline it fails WCAG 1.4.1 (axe
-	   link-in-text-block). Tailwind's preflight removes the underline from every link. */
-	.about-article :is(p, dd) a:not(.inline-flex) {
-		text-decoration: underline;
 	}
 	.about-nav {
 		display: none;
@@ -132,6 +126,12 @@
 		border-inline-start-color: var(--accent);
 		color: var(--text);
 		font-weight: 600;
+	}
+	/* A link inside a sentence differs from the text around it by more than hue: the accent on
+	   muted text is about 1.1:1, so without the underline it fails WCAG 1.4.1 (axe
+	   link-in-text-block). Tailwind's preflight removes the underline from every link. */
+	.about-article :is(p, dd) a:not(.inline-flex) {
+		text-decoration: underline;
 	}
 	/* Forced colors paint every border in one system color, so the gray bars would look like the
 	   current one. Only the current link keeps its bar there; the others keep their text inset. */
