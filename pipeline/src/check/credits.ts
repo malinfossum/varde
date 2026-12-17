@@ -153,9 +153,7 @@ function count(n: number, noun: string): string {
 }
 
 export type CreditsRead =
-	| { kind: "missing" }
-	| { kind: "broken"; problems: string[] }
-	| { kind: "ok"; file: CreditsFile }
+	{ kind: "missing" } | { kind: "broken"; problems: string[] } | { kind: "ok"; file: CreditsFile }
 
 // Reads data/credits.json. Every check reads its shape, since the Om Varde section renders it; a
 // problem names the file and the path, never the file's text (an unknown key is named by kind).
