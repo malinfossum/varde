@@ -1,6 +1,8 @@
 import { act, fireEvent, render, screen, within } from "@testing-library/react"
 import { afterEach, expect, test } from "vitest"
 import { App } from "../src/App.tsx"
+import en from "../src/i18n/en.json"
+import nb from "../src/i18n/nb.json"
 import { stubDataFiles } from "./stubData.ts"
 
 afterEach(() => {
@@ -9,75 +11,111 @@ afterEach(() => {
 
 const footer = () => screen.getByRole("contentinfo")
 
-test.each(["/", "/sok", "/om", "/nope"])(
-	"%s carries the liability line, the footer nav, the note and the GitHub icon",
-	(path) => {
-		stubDataFiles()
-		window.history.replaceState(null, "", path)
-		render(<App />)
-		const f = footer()
-		expect(f).toHaveTextContent(
-			"Varde er en oversikt, ikke en nødtjeneste. Ved fare for liv og helse, ring 113."
-		)
-		expect(within(f).getByRole("link", { name: "113" })).toHaveAttribute("href", "tel:113")
-		const nav = within(f).getByRole("navigation", { name: "Om nettstedet" })
-		expect(within(nav).getByRole("link", { name: "Om Varde og ansvar" })).toHaveAttribute(
-			"href",
-			"/om"
-		)
-		expect(within(nav).getByRole("link", { name: "Meld feil" })).toHaveAttribute(
-			"href",
-			"/om#meld-feil"
-		)
-		const github = within(f).getByRole("link", { name: "Kildekode på GitHub" })
-		expect(github).toHaveAttribute("href", "https://github.com/malinfossum/varde")
-		expect(github).toHaveAttribute("rel", "noopener noreferrer")
-		expect(github.querySelector("svg")).toHaveAttribute("aria-hidden", "true")
-		// The name comes from the hidden span; the tooltip repeats it and is hidden from readers.
-		expect(github.querySelector(".footer-tip")).toHaveAttribute("aria-hidden", "true")
-		const note = f.querySelector(".footer-note") as HTMLElement
-		expect(note).toHaveTextContent("© Varde · Ingen sporing. Ingen informasjonskapsler.")
-		expect(within(note).getByText("·")).toHaveAttribute("aria-hidden", "true")
-		// The visible words start the name, and a hidden suffix names the page (WCAG 2.5.3).
-		const privacy = within(note).getByRole("link", {
-			name: /^Ingen sporing\.\s+Ingen informasjonskapsler\.\s*\(personvern\)$/,
-		})
-		expect(privacy).toHaveAttribute("href", "/personvern")
-		expect(privacy).not.toHaveAttribute("aria-current")
-	}
-)
+const copy = {
+	nb: {
+		path: "/",
+		prefix: "",
+		liability: "Varde er en oversikt, ikke en nødtjeneste. Ved fare for liv og helse, ring 113.",
+		about: "Om nettstedet",
+		privacy: "Personvern",
+		links: {
+			about: "Om Varde og ansvar",
+			sources: "Kilder og lisenser",
+			privacy: /^Ingen sporing\.\s+Ingen informasjonskapsler\.\s*\(personvern\)$/,
+			history: "Slik sletter du historikken",
+			report: "Meld feil",
+			github: "Kildekode på GitHub",
+		},
+	},
+	en: {
+		path: "/en/",
+		prefix: "/en",
+		liability:
+			"Varde is a directory, not an emergency service. If life or health is in danger, call 113.",
+		about: "About this site",
+		privacy: "Privacy",
+		links: {
+			about: "About Varde and liability",
+			sources: "Sources and licenses",
+			privacy: /^No tracking\.\s+No cookies\.\s*\(privacy\)$/,
+			history: "How to clear your history",
+			report: "Report an error",
+			github: "Source code on GitHub",
+		},
+	},
+} as const
 
-test("the English footer is in English", () => {
+test.each(["nb", "en"] as const)("the footer (%s): four groups, every target", (lang) => {
+	const c = copy[lang]
 	stubDataFiles()
-	window.history.replaceState(null, "", "/en/")
+	window.history.replaceState(null, "", c.path)
 	render(<App />)
 	const f = footer()
-	expect(f).toHaveTextContent(
-		"Varde is a directory, not an emergency service. If life or health is in danger, call 113."
-	)
-	const nav = within(f).getByRole("navigation", { name: "About this site" })
-	expect(within(nav).getByRole("link", { name: "Report an error" })).toHaveAttribute(
-		"href",
-		"/en/om#meld-feil"
-	)
-	expect(within(nav).getByRole("link", { name: "About Varde and liability" })).toHaveAttribute(
-		"href",
-		"/en/om"
-	)
-	expect(within(f).getByRole("link", { name: "Source code on GitHub" })).toBeInTheDocument()
-	const note = f.querySelector(".footer-note") as HTMLElement
-	expect(note).toHaveTextContent("© Varde · No tracking. No cookies.")
-	expect(
-		within(note).getByRole("link", { name: /^No tracking\.\s+No cookies\.\s*\(privacy\)$/ })
-	).toHaveAttribute("href", "/en/personvern")
+	const row = f.querySelector(".footer-row") as HTMLElement
+	// One DOM order at every width: brand, Om nettstedet, Personvern, toolbar.
+	const groups = [...row.children]
+	expect(groups.map((g) => g.className.split(" ")[0])).toEqual([
+		"footer-brand",
+		"footer-col",
+		"footer-col",
+		"footer-bar",
+	])
+	const brand = groups[0] as HTMLElement
+	expect(brand).toHaveTextContent("© Varde")
+	expect(brand).toHaveTextContent(c.liability)
+	expect(within(brand).getByRole("link", { name: "113" })).toHaveAttribute("href", "tel:113")
+	const about = within(f).getByRole("navigation", { name: c.about })
+	const privacy = within(f).getByRole("navigation", { name: c.privacy })
+	expect([groups[1], groups[2]]).toEqual([about, privacy])
+	const href = (scope: HTMLElement, name: string | RegExp) =>
+		within(scope).getByRole("link", { name }).getAttribute("href")
+	expect(href(about, c.links.about)).toBe(`${c.prefix}/om`)
+	expect(href(about, c.links.sources)).toBe(`${c.prefix}/kilder`)
+	expect(href(privacy, c.links.privacy)).toBe(`${c.prefix}/personvern`)
+	expect(href(privacy, c.links.history)).toBe(`${c.prefix}/personvern#slett-historikk`)
+	const bar = groups[3] as HTMLElement
+	expect(href(bar, c.links.report)).toBe(`${c.prefix}/om#meld-feil`)
+	const github = within(bar).getByRole("link", { name: c.links.github })
+	expect(github).toHaveAttribute("href", "https://github.com/malinfossum/varde")
+	expect(github).toHaveAttribute("rel", "noopener noreferrer")
+	// The icons are named by hidden text; the tooltip repeats the name and is hidden from readers.
+	for (const name of [c.links.report, c.links.github]) {
+		const link = within(bar).getByRole("link", { name })
+		expect(link.querySelector("svg")).toHaveAttribute("aria-hidden", "true")
+		expect(link.querySelector(".footer-tip")).toHaveAttribute("aria-hidden", "true")
+	}
+	expect(within(bar).getAllByRole("button")).toHaveLength(3)
+	// Nothing is the current page on the landing.
+	expect(f.querySelector("[aria-current]")).toBeNull()
 })
 
-test("on /personvern the note link says it is the current page", async () => {
+test.each([
+	["/om", "about", "Om Varde og ansvar"],
+	["/kilder", "sources", "Kilder og lisenser"],
+	["/personvern", "privacy", /^Ingen sporing/],
+] as const)("on %s the footer marks its link as the current page", (path, _id, name) => {
 	stubDataFiles()
-	window.history.replaceState(null, "", "/personvern")
+	window.history.replaceState(null, "", path)
 	render(<App />)
-	const note = footer().querySelector(".footer-note") as HTMLElement
-	expect(within(note).getByRole("link")).toHaveAttribute("aria-current", "page")
+	const current = footer().querySelectorAll("[aria-current]")
+	expect(current).toHaveLength(1)
+	expect(within(footer()).getByRole("link", { name })).toHaveAttribute("aria-current", "page")
+})
+
+test("on /en/kilder the English link is the current page", () => {
+	stubDataFiles()
+	window.history.replaceState(null, "", "/en/kilder")
+	render(<App />)
+	expect(within(footer()).getByRole("link", { name: "Sources and licenses" })).toHaveAttribute(
+		"aria-current",
+		"page"
+	)
+})
+
+// Her ruling: the label is the guide's heading, in both languages.
+test("footer.history equals privacy.historyHeading in both languages", () => {
+	expect(nb["footer.history"]).toBe(nb["privacy.historyHeading"])
+	expect(en["footer.history"]).toBe(en["privacy.historyHeading"])
 })
 
 test("Escape hides the footer tooltips until focus returns to a footer control", () => {
@@ -89,7 +127,7 @@ test("Escape hides the footer tooltips until focus returns to a footer control",
 	})
 	expect(row).toHaveAttribute("data-tips", "hidden")
 	act(() => {
-		within(footer()).getByRole("link", { name: "Kildekode på GitHub" }).focus()
+		within(footer()).getByRole("link", { name: "Meld feil" }).focus()
 	})
 	expect(row).not.toHaveAttribute("data-tips")
 })
