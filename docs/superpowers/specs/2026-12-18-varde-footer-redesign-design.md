@@ -40,7 +40,10 @@ English paths follow `pathFor` (`/en/om`, `/en/kilder`, `/en/personvern`).
   Both names differ from the side nav's «Sider om Varde».
 - **The Personvern line stays the `/personvern` link** with its hidden suffix « (personvern)» /
   " (privacy)" (split spec, Interim footer), so the link list still finds the privacy page by
-  name. It no longer sits after «© Varde ·», which moves to the brand group.
+  name. It no longer sits after «© Varde ·», which moves to the brand group. Its type changes to
+  the approved mockup's: sentence case at `text-sm` (14/20 px), styled like the other column
+  links, not the small uppercase note style. The `.footer-note` and `.footer-note-link` classes
+  go; the uppercase tracked word «INFORMASJONSKAPSLER.» would not fit a half column at 320 px.
 - **New key `footer.history`**: «Slik sletter du historikken» / "How to clear your history". It
   must equal `privacy.historyHeading` in both languages (her ruling: the label is the heading),
   and a unit test pins that.
@@ -61,10 +64,10 @@ at every width); the build re-measures them.
 
 | Width | Layout | Footer height |
 |---|---|---|
-| below 768 px | Brand full width. Om nettstedet and Personvern side by side in two columns. Toolbar full width: flag and GitHub left (glyph pulled 12 px left so it lines up with the text edge, 44 px target kept whole), pill right. | 283 at 320, 291 at 375 |
+| below 768 px | Grid `1fr 1fr`, gap 16 px rows / 20 px columns. Brand full width. Om nettstedet and Personvern side by side. Toolbar full width: flag and GitHub left, 4 px apart (glyph pulled 12 px left so it lines up with the text edge, 44 px target kept whole), pill right. | 283 at 320, 291 at 375 |
 | 768–1023 px | Grid `1.4fr 1fr 1fr`, gap 12 px rows / 32 px columns. Brand and toolbar stack in column 1; Om nettstedet and Personvern span both rows in columns 2 and 3. | 168 |
 | 1024–1599 px | One row: grid `1.5fr 1fr 1.2fr auto`, gap 32 px, toolbar at the right edge, pulled up 10 px so its controls sit level with the first link row. | 149 at 1024, 150 at 1280 |
-| from 1600 px | The footer uses the page's card grid: `repeat(4, minmax(0, 1fr))`, gap 16 px, the same as `.kommune-grid` and the `min-[100rem]:grid-cols-4` lists. Each group's left edge is a card column's left edge; the toolbar ends at card 4's right edge. | 150 at 1600, 151 at 1920 |
+| from 1600 px | The footer uses the card lists' grid: `repeat(4, minmax(0, 1fr))`, gap 16 px, the same as the `gap-4 min-[100rem]:grid-cols-4` result list (`ListPage.tsx`). `.kommune-grid` is not the reference: its gap is 12 px. Groups 1 to 3 start at card columns 1 to 3; the toolbar ends at card 4's right edge. | 150 at 1600, 151 at 1920 |
 
 - The liability sentence is two lines at 320, 768 and 1024 px.
 - «Slik sletter du historikken» wraps to two lines inside its 44 px target at 320 px and fits one
@@ -74,6 +77,13 @@ at every width); the build re-measures them.
   groups, so there is nothing to align with.
 - The column links are `inline-flex` with `justify-self: start`, so the hit area and the focus
   ring hug the text (106 x 44 px for «Kilder og lisenser»), not the whole column.
+- Both columns get `overflow-wrap: anywhere`, so a long word at 200 % text wraps inside its half
+  column instead of running into the other one.
+- The heights and wraps above are Norwegian. The build measures English at the same widths and
+  writes both into the height guard.
+- The landing keeps its `--air` rule (`main.css`). With a footer about 80 px taller, the landing
+  scrolls by that much on windows from 900 px tall; the helpline groups still end on the first
+  screen at 1920 x 950.
 
 ## Tooltips, focus and forced colors
 
@@ -84,8 +94,11 @@ at every width); the build re-measures them.
   start-aligned); the last pill button's tip stays end-aligned; the System tip keeps saying what
   System resolves to. Measured: the tips stay 16 px from the frame edge at 320 px, level with the
   text edge.
-- **Known gap, accepted:** touch has no tooltip, so a sighted phone user sees the flag unnamed.
-  Screen readers get the name, and the tap lands on `/om#meld-feil`, which explains it.
+- **Known gap, accepted (her ruling 03.12 and 15.12: «Meld feil» as an icon):** touch has no
+  tooltip, so a sighted phone user sees the flag unnamed, and a speech-input user (Voice Access,
+  Voice Control) can't see the name to say it; they reach it by "show numbers" or by its spoken
+  name if they know it. Screen readers get the name, and the tap lands on `/om#meld-feil`, which
+  explains it. The `/om` page keeps its own «Meld feil» section as the visible way in.
 - **Focus** uses the global 3 px accent ring. Tab order follows the DOM order at every width:
   brand, Om nettstedet, Personvern, toolbar. At 768 px focus jumps back to column 1 for the
   toolbar, accepted as content first, then controls.
@@ -103,19 +116,38 @@ around it with `focusPageTop` (`services/pageTop.ts`): the side nav's current li
 interim footer note on `/personvern`. The footer's «Om Varde og ansvar» link on `/om` has no
 workaround and pushes the duplicate today. The new footer would add two more such links.
 
-The rule: in `navigate`, when the target path and query equal the current location's (and the
-call is not a `replace`), write no history entry. Count it as an arrival by push instead: bump
-`arrival` with `via: "push"`, so `useArrivalFocus` shows the page from its top and focuses its
-heading, as it does for any arrival. A same-route change to a different URL (a new filter on
-`/sok`) stays what it is today.
+The rule is opt-in and only `Link` opts in. `NavigateOptions` gains `sameUrl: "arrive"`, which
+`Link.tsx` passes. When it is set and the target is the page already shown, `navigate` writes no
+history entry and counts the press as an arrival by push instead: it bumps `arrival` and sets
+`via: "push"`, so `useArrivalFocus` shows the page from its top and focuses its heading, as for
+any arrival.
 
+- **"The page already shown"** compares parsed state, not strings: the same language, the same
+  route (`sameRoute`) and equal filters, from the router's own parser on both sides. A query
+  that differs only in encoding (`%20` against `+`) or order then still matches. The hash is
+  ignored.
+- **What the press does to history:** nothing new. No `scrollY` or `href` is written to the
+  current entry (so Back's return to the followed link is unchanged), forward entries survive,
+  and `clearPress()` runs as for any navigation. If the address has a hash (after a full load of
+  `/personvern#slett-historikk`), one `history.replaceState(history.state, "", target)` drops
+  it and keeps the entry's state.
+- **Other `navigate` callers keep today's behavior:** the `/sok` filter controls through
+  `ListPage`'s `apply` and `applySearch`, `LandingSearch`, and the history-button fallback in
+  `useHistoryButtons`. A filter press that rebuilds the URL already shown must never pull focus
+  out of the search box (`ListPage.tsx`).
 - `pageTop.ts` is deleted. `AboutNav` loses `onCurrent`; `AboutLayout` and `Footer` stop
   passing handlers.
-- The rule covers every `Link`, so the header's links and the brand link on their own page
-  behave the same way: no entry, top of page, focus on the heading.
+- The rule covers every `Link`, so the header's links, the Meny's links, the brand link and the
+  acute strip on their own page behave the same way: no entry, top of page, focus on the
+  heading. In the Meny that replaces "focus stays on the trigger" for a link to the URL already
+  shown.
 - `LanguageRows` keeps its own handler for the language you are already in: it stores the
   choice, announces it and returns `false` before `navigate` runs.
-- `AboutNav.tsx`, `pageTop.ts`'s callers and the router's comments are updated to say so.
+- **Comments that become false and change in the same PR:** `AboutNav.tsx` (onCurrent),
+  `HeaderMenu.tsx` (a link to the route already shown leaves focus on the trigger),
+  `navigation.ts` (a change that stays on the route leaves focus as it was), `LanguageRows.tsx`
+  (a navigation would push a duplicate entry), `HeaderLinks.tsx`, the `sync` comment in
+  `useUrlState.ts`, and `Footer.tsx`'s header comment (old spec, "stays 69 px tall").
 
 ## Guards and tests
 
@@ -127,18 +159,24 @@ Footer, replacing today's footer-only guards:
   groups end at 822/823 px (nb/en), the footer starts at 881.
 - **Height** (`e2e/footer.spec.ts`): "one row, 69 px at most" and "the footer is N px tall"
   become: at 1024, 1280, 1600 and 1920 px the four groups share one row and the footer is at
-  most 152 px tall; at 320, 375 and 768 px the heights above, within 2 px.
+  most 152 px tall; at 320, 375 and 768 px the measured heights, nb and en, within 2 px.
 - **Targets and rows:** every footer control is 44 px tall with one bottom edge per row at 320,
   375, 768, 1024, 1280 and 1920 px, and the Om nettstedet and Personvern rows share their bottom
   edges.
 - **Glyph edge:** the flag glyph lines up with the text edge at 320, 375 and 768 px (replaces
   the GitHub glyph test).
-- **Tooltips:** all five hosts at 320, 375, 768, 1024 and 1920 px, each bubble at least 15 px
-  from both viewport edges; the flag tip shows on keyboard focus (replaces the GitHub one).
+- **Tooltips:** all five hosts at 320, 375, 768, 1024 and 1920 px, on `/` and `/en/`, each
+  bubble at least 15 px from both viewport edges (the centered English GitHub tip is the tight
+  one); the flag tip shows on keyboard focus (replaces the GitHub one).
 - **Link boxes:** each column link's box is as wide as its text, within 1 px.
-- **Wide alignment:** at 1600 and 1920 px, on the kommune index, each group's left edge equals a
-  `.kommune-grid` column's left edge within 1 px.
-- **Reflow:** text at 200 % never scrolls the footer sideways at 320, 768 and 1280 px.
+- **Wide alignment:** at 1600 and 1920 px, on `/sok` with results, groups 1 to 3 start at the
+  left edges of card columns 1 to 3 and the toolbar ends at card column 4's right edge, each
+  within 1 px.
+- **Reflow:** text at 200 % never scrolls the footer sideways at 320, 768 and 1280 px. At 320
+  and 375 px, nb and en, at 100 % and 200 % text, no footer link overflows its own box
+  (`scrollWidth <= clientWidth`) and the two column boxes don't overlap, since a word spilling
+  into the next column never moves the document's width. Red case: without `overflow-wrap` the
+  320 px, 200 % run fails.
 - **Forced colors:** the divider has a solid border of at least 1 px; a focused footer control's
   `outline-color` is `Highlight`; the pressed pill button stays marked (kept).
 - **Kept:** the 113 tight-spacing and 44 px target test; the hit test (each footer control's
@@ -152,16 +190,40 @@ Footer, replacing today's footer-only guards:
 
 Router:
 
-- **Unit** (`tests/useUrlState.test.tsx`): `navigate` to the current path and query adds no
-  history entry, bumps `arrival` and sets `via` to `"push"`; a filter change on the same route
-  still pushes without an arrival.
+- **Unit** (`tests/useUrlState.test.tsx`), starting from a traversed state (a popstate to
+  another route, so `via` is `"traverse"` and the test can fail): `navigate` with
+  `sameUrl: "arrive"` to the page shown adds no entry, leaves `history.state` deep-equal, bumps
+  `arrival` and flips `via` to `"push"`; the same with the query in another encoding; a hash in
+  the address is dropped. Without the option, `navigate` to the current URL leaves `arrival`
+  unchanged, and a filter change on the same route still pushes without an arrival.
+- **Unit** (`tests/list.test.tsx`): a filter control that rebuilds the URL already shown keeps
+  focus on that control.
 - **e2e:** on `/om`, `/kilder` and `/personvern`, pressing the footer link to the current page
   leaves `history.length` unchanged, scrolls to 0 and focuses the h1 (replaces "on /personvern
-  the note link goes to the top without a new history entry"); the same for the side nav's
-  current link at 1280 px.
+  the note link goes to the top without a new history entry"). The same for the side nav's
+  current link at 1280 px, the brand on `/` and `/en/`, «Alle tjenester» on `/sok`, «Kommuner»
+  on `/kommune` (desktop nav and Meny) and the acute strip on `/sok?category=nodtjenester`
+  (results heading focused). On `/om` after a Back, the in-app Forward button is still enabled
+  after the press.
 
 ## Out of scope
 
 - The site-wide cleanup (its own brainstorm, next).
 - #211 (Back focuses the first link with the saved href).
 - Any new copy beyond `footer.history`.
+
+## Considered and rejected (stress test)
+
+- **A same-URL press while the page is still loading.** The pending arrival is set when
+  `arrival` changes and consumed once the page is ready (`useArrivalFocus.ts`), so a second
+  bump during a chunk load is harmless.
+- **The restore counters.** An arrival outranks a waiting restore in `useArrivalFocus.ts`, and a
+  push leaves `handled.restore` alone.
+- **Callers that rely on `onNavigate` returning `false`.** Only `AboutNav` and `Footer` (both
+  lose it) and `LanguageRows` (kept) return `false`; `HeaderLinks` returns `undefined`.
+- **The trailing slash on `/en/`.** Prerender writes `en/index.html`, so `/en/` is the served
+  URL and matches `pathFor("en", "/")` (`scripts/prerender.mjs`, `services/urlState.ts`).
+- **Tab order at 768 px.** Accepted above (Tooltips, focus and forced colors): content first,
+  then controls, which keeps the meaning (WCAG 2.4.3).
+
+> Stress-tested 2026-12-18 (skill 963c211): 7 applied, 1 adapted, 0 decided by me.
