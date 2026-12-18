@@ -66,8 +66,8 @@ at every width); the build re-measures them.
 |---|---|---|
 | below 768 px | Grid `1fr 1fr`, gap 16 px rows / 20 px columns. Brand full width. Om nettstedet and Personvern side by side. Toolbar full width: flag and GitHub left, 4 px apart (glyph pulled 12 px left so it lines up with the text edge, 44 px target kept whole), pill right. | 283 at 320, 291 at 375 |
 | 768–1023 px | Grid `1.4fr 1fr 1fr`, gap 12 px rows / 32 px columns. Brand and toolbar stack in column 1; Om nettstedet and Personvern span both rows in columns 2 and 3. | 168 |
-| 1024–1599 px | One row: grid `1.5fr 1fr 1.2fr auto`, gap 32 px, toolbar at the right edge, pulled up 10 px so its controls sit level with the first link row. | 149 at 1024, 150 at 1280 |
-| from 1600 px | The footer uses the card lists' grid: `repeat(4, minmax(0, 1fr))`, gap 16 px, the same as the `gap-4 min-[100rem]:grid-cols-4` result list (`ListPage.tsx`). `.kommune-grid` is not the reference: its gap is 12 px. Groups 1 to 3 start at card columns 1 to 3; the toolbar ends at card 4's right edge. | 150 at 1600, 151 at 1920 |
+| 1024–1599 px | One row: grid `1.5fr 1fr 1.2fr auto`, gap 32 px, toolbar at the right edge, pulled up 10 px so its controls sit level with the column labels and the brand mark (as in the approved mockup). | 149 at 1024, 150 at 1280 |
+| from 1600 px | The footer uses the page's four columns: `repeat(4, minmax(0, 1fr))`, gap 16 px (the card grids' `gap-4`), the grid `.about-layout` lays out on `/om`, `/personvern` and `/kilder`. `.kommune-grid` is not the reference (its gap is 12 px), nor is `/sok` (its cards sit beside a 280 px filter sidebar). Groups 1 to 3 start at columns 1 to 3; the toolbar ends at the content box's right edge. | 150 at 1600, 151 at 1920 |
 
 - The liability sentence is two lines at 320, 768 and 1024 px.
 - «Slik sletter du historikken» wraps to two lines inside its 44 px target at 320 px and fits one
@@ -90,8 +90,8 @@ at every width); the build re-measures them.
 - **Tooltips** keep today's model: above the control, inside the host, shown on hover with a
   fine pointer or on `:focus-visible`; Escape hides them until focus returns
   (`useDismissibleTips`). Alignment: the flag tip starts at the glyph edge
-  (`inset-inline-start: 12px`, one rule at every width); the GitHub tip is centered (it was
-  start-aligned); the last pill button's tip stays end-aligned; the System tip keeps saying what
+  (`inset-inline-start: 12px`, one rule at every width); the GitHub tip starts at its glyph below 1024 px and is centered from 1024 px (her ruling
+  18.12: centered, it sat 9 px (nb) and 4 px (en) from the screen edge on phones); the last pill button's tip stays end-aligned; the System tip keeps saying what
   System resolves to. Measured: the tips stay 16 px from the frame edge at 320 px, level with the
   text edge.
 - **Known gap, accepted (her ruling 03.12 and 15.12: «Meld feil» as an icon):** touch has no
@@ -169,9 +169,9 @@ Footer, replacing today's footer-only guards:
   bubble at least 15 px from both viewport edges (the centered English GitHub tip is the tight
   one); the flag tip shows on keyboard focus (replaces the GitHub one).
 - **Link boxes:** each column link's box is as wide as its text, within 1 px.
-- **Wide alignment:** at 1600 and 1920 px, on `/sok` with results, groups 1 to 3 start at the
-  left edges of card columns 1 to 3 and the toolbar ends at card column 4's right edge, each
-  within 1 px.
+- **Wide alignment:** at 1600 and 1920 px, on `/personvern`, groups 1 to 3 start at the left
+  edges of the page's columns 1 to 3 (group 1 at the side nav, group 2 at the article) and the
+  toolbar ends at the content box's right edge, each within 1 px.
 - **Reflow:** text at 200 % never scrolls the footer sideways at 320, 768 and 1280 px. At 320
   and 375 px, nb and en, at 100 % and 200 % text, no footer link overflows its own box
   (`scrollWidth <= clientWidth`) and the two column boxes don't overlap, since a word spilling
