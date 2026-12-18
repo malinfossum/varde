@@ -141,6 +141,55 @@
 			padding-inline-start: 15px;
 		}
 	}
+	/* The history guide on /personvern. Each browser is a 44 px summary row with a chevron; the
+	   browser name is 18 px, the h3s inside 16 px in the muted color. */
+	.history-summary {
+		display: flex;
+		min-block-size: 2.75rem;
+		align-items: center;
+		justify-content: space-between;
+		gap: 0.5rem;
+		font-size: 1.125rem;
+		font-weight: 600;
+		cursor: pointer;
+		list-style: none;
+	}
+	.history-summary::-webkit-details-marker {
+		display: none;
+	}
+	.history-chevron {
+		flex: none;
+		transition: transform 0.15s;
+	}
+	details[open] > .history-summary .history-chevron {
+		transform: rotate(180deg);
+	}
+	@media (prefers-reduced-motion: reduce) {
+		.history-chevron {
+			transition: none;
+		}
+	}
+	.history-body {
+		display: grid;
+		gap: 0.75rem;
+		padding-block-end: 1.5rem;
+	}
+	.about .history-body h3 {
+		font-size: 1rem;
+		color: var(--muted);
+	}
+	.history-body h3:not(:first-child) {
+		margin-block-start: 0.5rem;
+	}
+	.history-body h3 + * {
+		margin-block-start: -0.25rem;
+	}
+	.history-steps {
+		display: grid;
+		gap: 0.5rem;
+		list-style: decimal;
+		padding-inline-start: 1.5rem;
+	}
 	/* From 1024 px: the nav beside the text, 15rem wide with a 48 px gap. It sticks 24 px below
 	   the header, whose height is its 44 px controls, 8 px above and below, and a 1 px border. */
 	@media (min-width: 1024px) {

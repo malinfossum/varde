@@ -16,9 +16,15 @@ test.each(["nb", "en"] as const)(
 		renderAt(pathOf[lang])
 		const h2s = await h2sIn(screen.getByRole("main"))
 		expect(h2s.map((h) => h.textContent)).toEqual(
-			["privacy.useHeading", "privacy.managersHeading"].map((key) => text(lang, key))
+			["privacy.useHeading", "privacy.historyHeading", "privacy.managersHeading"].map((key) =>
+				text(lang, key)
+			)
 		)
-		expect(h2s.map((h) => h.id)).toEqual(["personvern-bruk", "personvern-ledere"])
+		expect(h2s.map((h) => h.id)).toEqual([
+			"personvern-bruk",
+			"slett-historikk",
+			"personvern-ledere",
+		])
 		expect(screen.getByRole("heading", { level: 1 })).toHaveTextContent(
 			text(lang, "privacy.heading")
 		)
@@ -74,8 +80,8 @@ test("/personvern says when its text last changed", async () => {
 // Edit any privacy.* string or REPORT_ADDRESS and this fails: set PRIVACY_UPDATED in
 // PrivacyPage.tsx to today, then copy the new hash and that date here.
 const PRIVACY_TEXT_PIN = {
-	hash: "7fdf8d0f411e384f588e9b8df3016eb6ce1256e7a625146bd897048a290024e5",
-	date: "2026-12-17",
+	hash: "948cb1419421520ff2035d8c1de143ddc9bf0518b6fccd562d2400d05634c313",
+	date: "2026-12-18",
 }
 
 test("the /personvern date was bumped with the last change to its text", () => {
