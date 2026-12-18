@@ -172,3 +172,24 @@ for (const width of [1024, 1280]) {
 		})
 	}
 }
+
+// The history guide (spec: The history guide).
+for (const width of [320, 375, 1280]) {
+	test(`at ${width} px every browser row in the guide is at least 44 px tall`, async ({ page }) => {
+		await open(page, "/personvern", width)
+		const heights = await page
+			.locator("section[aria-labelledby='slett-historikk'] summary")
+			.evaluateAll((els) => els.map((el) => el.getBoundingClientRect().height))
+		expect(heights).toHaveLength(4)
+		for (const h of heights) expect(h).toBeGreaterThanOrEqual(44)
+	})
+}
+
+test("under reduced motion the guide's chevron does not animate", async ({ page }) => {
+	await page.emulateMedia({ reducedMotion: "reduce" })
+	await open(page, "/personvern", 1280)
+	const durations = await page
+		.locator(".history-chevron")
+		.evaluateAll((els) => els.map((el) => getComputedStyle(el).transitionDuration))
+	expect(durations).toEqual(["0s", "0s", "0s", "0s"])
+})
