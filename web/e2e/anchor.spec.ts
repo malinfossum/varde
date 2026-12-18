@@ -9,7 +9,14 @@ const sizes = [
 	{ width: 375, height: 812 },
 	{ width: 1280, height: 720 },
 ]
-const paths = ["/om#meld-feil", "/en/om#meld-feil", "/kilder#vardebot", "/en/kilder#vardebot"]
+const paths = [
+	"/om#meld-feil",
+	"/en/om#meld-feil",
+	"/kilder#vardebot",
+	"/en/kilder#vardebot",
+	"/personvern#slett-historikk",
+	"/en/personvern#slett-historikk",
+]
 
 for (const size of sizes) {
 	for (const path of paths) {

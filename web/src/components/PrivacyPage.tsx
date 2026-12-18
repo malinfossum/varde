@@ -1,11 +1,12 @@
 import { useTranslation } from "../i18n/LanguageProvider.tsx"
 import { AboutLayout } from "./AboutLayout.tsx"
+import { HistoryGuide } from "./HistoryGuide.tsx"
 import { ManagerNotice } from "./ManagerNotice.tsx"
 
 // The day the /personvern text last changed, as ISO. Bump it in the same commit as any edit to
 // the privacy.* strings (in both languages) or to REPORT_ADDRESS. tests/privacy.test.tsx pins a
 // hash of both and fails until the date and the hash are updated together.
-export const PRIVACY_UPDATED = "2026-12-17"
+export const PRIVACY_UPDATED = "2026-12-18"
 
 export function PrivacyPage({ arrival }: { arrival: number }) {
 	const t = useTranslation()
@@ -25,6 +26,7 @@ export function PrivacyPage({ arrival }: { arrival: number }) {
 				</h2>
 				<p>{t("privacy.useBody")}</p>
 			</section>
+			<HistoryGuide />
 			<ManagerNotice />
 		</AboutLayout>
 	)

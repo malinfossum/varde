@@ -172,3 +172,44 @@ for (const width of [1024, 1280]) {
 		})
 	}
 }
+
+// The history guide (spec: The history guide).
+for (const width of [320, 375, 1280]) {
+	test(`at ${width} px every browser row in the guide is at least 44 px tall`, async ({ page }) => {
+		await open(page, "/personvern", width)
+		const heights = await page
+			.locator("section[aria-labelledby='slett-historikk'] summary")
+			.evaluateAll((els) => els.map((el) => el.getBoundingClientRect().height))
+		expect(heights).toHaveLength(4)
+		for (const h of heights) expect(h).toBeGreaterThanOrEqual(44)
+	})
+}
+
+test("under reduced motion the guide's chevron does not animate", async ({ page }) => {
+	await page.emulateMedia({ reducedMotion: "reduce" })
+	await open(page, "/personvern", 1280)
+	const durations = await page
+		.locator(".history-chevron")
+		.evaluateAll((els) => els.map((el) => getComputedStyle(el).transitionDuration))
+	expect(durations).toEqual(["0s", "0s", "0s", "0s"])
+})
+
+// The checks above run with every block closed, and axe skips what does not render. Open them
+// all so the muted h3s, the steps and the source links are measured too.
+for (const theme of THEMES) {
+	for (const width of [320, 1280]) {
+		test(`the guide with every block open at ${width} px (${theme}) passes axe and never scrolls sideways`, async ({
+			page,
+		}) => {
+			await setTheme(page, theme)
+			await open(page, "/personvern", width)
+			await page
+				.locator("section[aria-labelledby='slett-historikk'] details")
+				.evaluateAll((els) => {
+					for (const el of els) (el as HTMLDetailsElement).open = true
+				})
+			expect(await noHorizontalScroll(page)).toBe(true)
+			expect(await axeViolations(page)).toEqual([])
+		})
+	}
+}
