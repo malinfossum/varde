@@ -1,62 +1,22 @@
 import { describe, expect, test } from "vitest"
+import { buildSearch, EMPTY_FILTERS } from "../src/services/filters.ts"
 import {
-	applyPatch,
-	buildSearch,
 	canHydrate,
 	legacyRedirect,
-	parseFilters,
 	parseRoute,
 	parseUrl,
 	pathFor,
 	routePath,
 	switchLangPath,
+	systemLang,
 } from "../src/services/urlState.ts"
 
-// "/" is the landing now that results live at /sok — see the dedicated route test below for
+// "/" is the landing now that results live at /sok. See the dedicated route test below for
 // the full landing/list/detail/notFound matrix. This one keeps covering detail and not-found.
 test("detail and not-found routes", () => {
 	expect(parseRoute("/resources/42")).toEqual({ kind: "detail", id: 42 })
 	expect(parseRoute("/resources/abc")).toEqual({ kind: "notFound" })
 	expect(parseRoute("/nope")).toEqual({ kind: "notFound" })
-})
-
-test("filters parse defensively", () => {
-	const filters = parseFilters(
-		new URLSearchParams("search=rus&category=rus&category=bolig&municipality=4&page=3")
-	)
-	expect(filters).toEqual({
-		search: "rus",
-		categories: ["rus", "bolig"],
-		municipality: 4,
-		national: false,
-		page: 3,
-	})
-	const junk = parseFilters(new URLSearchParams("municipality=abc&page=-1&national=whatever"))
-	expect(junk.municipality).toBeNull()
-	expect(junk.page).toBe(1)
-	expect(junk.national).toBe(false)
-})
-
-test("any filter change resets page to 1", () => {
-	const base: ReturnType<typeof parseFilters> = {
-		search: "",
-		categories: [],
-		municipality: null,
-		national: false,
-		page: 3,
-	}
-	expect(applyPatch(base, { search: "nav" }).page).toBe(1)
-	expect(applyPatch(base, { categories: ["rus"] }).page).toBe(1)
-	expect(applyPatch(base, { page: 4 }).page).toBe(4) // explicit paging does not reset itself
-})
-
-test("municipality and national are mutually exclusive", () => {
-	const base = { search: "", categories: [], municipality: null, national: true, page: 1 }
-	const picked = applyPatch(base, { municipality: 4 })
-	expect(picked.national).toBe(false)
-	const backToNational = applyPatch(picked, { national: true })
-	expect(backToNational.municipality).toBeNull()
-	expect(buildSearch({ ...base, municipality: 4, national: true })).not.toContain("municipality")
 })
 
 test("root is the landing, /sok is the list, detail and unknown are unchanged", () => {
@@ -90,13 +50,12 @@ describe("language prefix", () => {
 
 	test("buildSearch never emits lang", () => {
 		const search = buildSearch({
+			...EMPTY_FILTERS,
 			search: "nav",
-			categories: [],
-			municipality: 3,
-			national: false,
+			municipalities: ["3407"],
 			page: 2,
 		})
-		expect(search).toBe("?search=nav&municipality=3&page=2")
+		expect(search).toBe("?search=nav&municipality=3407&page=2")
 	})
 })
 
@@ -109,7 +68,7 @@ describe("legacyRedirect", () => {
 	})
 	test("?lang=nb is stripped and never redirected by the stored preference", () => {
 		// "/" used to return "/" (the stripped path), which then had to reload as a fresh
-		// navigation just to drop the query string — a navigation on which the stored-preference
+		// navigation just to drop the query string, a navigation on which the stored-preference
 		// rule below would fire and bounce the explicit "nb" choice to /en/. Returning null here
 		// means the explicit choice is honoured with no second hop at all. /resources/5 was never
 		// at risk (the stored-preference rule only ever fires on a bare "/"), so it still gets
@@ -130,10 +89,32 @@ describe("legacyRedirect", () => {
 	test("nothing to do returns null", () => {
 		expect(legacyRedirect("/sok", "?search=nav", null)).toBeNull()
 	})
+	test("a stored System choice follows the browser, and only on bare /", () => {
+		expect(legacyRedirect("/", "", "system", ["en-GB"])).toBe("/en/")
+		expect(legacyRedirect("/", "", "system", ["nb-NO", "en"])).toBeNull()
+		expect(legacyRedirect("/resources/2", "", "system", ["en-GB"])).toBeNull()
+		expect(legacyRedirect("/en/", "", "system", ["nb-NO"])).toBeNull()
+		expect(legacyRedirect("/", "?lang=nb", "system", ["en-GB"])).toBeNull()
+	})
+})
+
+// System (#80): the first Norwegian or English entry in navigator.languages decides; a browser
+// that lists neither gets English, the language most readers of a non-Norwegian browser share.
+test.each([
+	[["nb-NO"], "nb"],
+	[["nn"], "nb"],
+	[["no"], "nb"],
+	[["en-GB"], "en"],
+	[["pl", "nb"], "nb"],
+	[["pl", "EN-us", "nb"], "en"],
+	[["pl"], "en"],
+	[[], "en"],
+] as [string[], string][])("systemLang(%j) is %s", (languages, lang) => {
+	expect(systemLang(languages)).toBe(lang)
 })
 
 // /sok is prerendered once, as the no-query page. A results URL like /sok?search=nav must not
-// hydrate that markup — the client's first render is the filtered list, and React would
+// hydrate that markup. The client's first render is the filtered list, and React would
 // throw a hydration mismatch (#418) against the unfiltered HTML. Every other route's
 // prerender matches its client render exactly, including /sok with no query.
 test.each([
@@ -154,4 +135,29 @@ test("/om is the About page in both languages", () => {
 	expect(parseRoute("/om")).toEqual({ kind: "about" })
 	expect(parseUrl("/en/om")).toEqual({ lang: "en", route: { kind: "about" } })
 	expect(routePath({ kind: "about" })).toBe("/om")
+})
+
+test("/personvern and /kilder are the privacy and sources pages in both languages", () => {
+	expect(parseRoute("/personvern")).toEqual({ kind: "privacy" })
+	expect(parseRoute("/kilder")).toEqual({ kind: "sources" })
+	expect(parseUrl("/en/personvern")).toEqual({ lang: "en", route: { kind: "privacy" } })
+	expect(parseUrl("/en/kilder")).toEqual({ lang: "en", route: { kind: "sources" } })
+	expect(routePath({ kind: "privacy" })).toBe("/personvern")
+	expect(routePath({ kind: "sources" })).toBe("/kilder")
+})
+
+// Review Focus 2: the language picker keeps the visitor on the page they are reading.
+test("a language switch on the privacy and sources pages stays on the page", () => {
+	expect(switchLangPath("/personvern", "en")).toBe("/en/personvern")
+	expect(switchLangPath("/en/personvern", "nb")).toBe("/personvern")
+	expect(switchLangPath("/kilder", "en")).toBe("/en/kilder")
+	expect(switchLangPath("/en/kilder", "nb")).toBe("/kilder")
+})
+
+test("/kommune is the kommune index in both languages, and a slashed form is not", () => {
+	expect(parseUrl("/kommune")).toEqual({ lang: "nb", route: { kind: "kommuneIndex" } })
+	expect(parseUrl("/en/kommune")).toEqual({ lang: "en", route: { kind: "kommuneIndex" } })
+	expect(parseUrl("/kommune/")).toEqual({ lang: "nb", route: { kind: "notFound" } })
+	expect(routePath({ kind: "kommuneIndex" })).toBe("/kommune")
+	expect(switchLangPath("/kommune", "en")).toBe("/en/kommune")
 })

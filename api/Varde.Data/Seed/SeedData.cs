@@ -38,8 +38,47 @@ namespace Varde.Data.Seed;
 /// (91 71 33 38 -> 917 13 338). Every regrouping is confirmed against an alternate grouping of
 /// the same digits already present in the row's own Notes in docs/seed-data.md.
 ///
+/// C2a (2026-10-16) adds ParentId and PhoneMenuOption from docs/seed-data.md's "Parents and phone
+/// menu options" table: rows 9 and 122 hang off row 1, and row 9's "tast 3" moved out of its
+/// descriptions into PhoneMenuOption.
+///
 /// IsAlwaysOpen (added plan 2) is true exactly where the nb OpeningHours reads "Døgnåpent" — the
 /// SeedDataTests guard enforces both directions.
+///
+/// Sub-project C1 (2026-10-15 spec) re-read every live row for its referral statement and price
+/// wording: docs/seed-data-lavterskel-retag.md, checked in
+/// docs/verification/seed-data-lavterskel-retag-check.md. IsLowThreshold, Cost and the
+/// CostNote translations come from that doc, as does category 10 membership. SeedDataTests checks every badge against the doc's referral quote.
+///
+/// C1 batch 1 adds rows 301 and up from docs/seed-data-lavterskel-innlandet.md (checked in
+/// docs/verification/seed-data-lavterskel-innlandet-check.md): meeting places and activity
+/// providers in the seven Innlandet kommuner.
+///
+/// The lavterskel reconcile (filter spec, 30.10.2026) settled every category 10 row's topic
+/// categories and Lavterskel flag: docs/seed-data-lavterskel-reconcile.md, checked in
+/// docs/verification/seed-data-lavterskel-reconcile-check.md. That doc overrides the referral
+/// quote of its rows.
+///
+/// The three-month re-check of the acute rows (category nodtjenester) re-read every seeded field
+/// of rows 3, 4, 5, 12, 14, 16, 19, 21, 23, 24, 25, 216, 218, 221, 222 and 236:
+/// docs/seed-data-acute-recheck.md, checked in docs/verification/seed-data-acute-recheck-check.md.
+/// All 16 rows carry VerifiedAcuteRecheck.
+///
+/// The lavterskel badge audit (10.11.2026) re-read the nine badged rows whose quote came from an
+/// umbrella intro, a wider body or a "fra lege" sentence: docs/seed-data-lavterskel-audit.md,
+/// checked in docs/verification/seed-data-lavterskel-audit-check.md. It turns the badge off on
+/// rows 17, 18, 305 and 335, gives rows 17 and 18 their new address, and rewrites row 17's
+/// description and cost note from the unit's own page. That doc overrides the referral quote of
+/// its rows. It read only some fields, so LastVerified does not move.
+///
+/// Two of its follow-ups (10.11.2026): row 17's Website now points to the Housing First page, and
+/// row 225's description no longer says no referral is needed (the akuttplass needs a vedtak):
+/// docs/seed-data-audit-follow-ups.md, checked in docs/verification/seed-data-audit-follow-ups-check.md.
+/// It read only those fields, so LastVerified does not move.
+///
+/// LastVerified moves only when a pass re-reads every seeded field of a row (04.11.2026). The C1
+/// re-read and the lavterskel reconcile read only some fields, so their rows keep the date of
+/// their last full read.
 /// </summary>
 public static class SeedData
 {
@@ -47,16 +86,22 @@ public static class SeedData
     private static readonly DateOnly Verified = new(2026, 8, 13);
 
     // Row 118 (Nok. Hamar) was re-verified 2026-08-17, a source-hierarchy re-check that landed
-    // after the rest of the ring batch — see docs/seed-data-innlandet-ring.md row 118's Notes.
+    // after the rest of the ring batch (docs/seed-data-innlandet-ring.md, row 118's Notes).
     private static readonly DateOnly VerifiedRow118 = new(2026, 8, 17);
 
-    // Row 3 (Legevakt) was re-verified 2026-09-07 for opening hours only: helsenorge.no/legevakt
-    // prints "Du kan ringe 116 117 hele døgnet", so the row now carries Døgnåpent + IsAlwaysOpen
-    // — see docs/seed-data.md row 3's Notes. Phone and website unchanged.
-    private static readonly DateOnly VerifiedRow3 = new(2026, 9, 7);
+    // C1 batch 1 (docs/seed-data-lavterskel-innlandet.md, gate closed 2026-10-27).
+    private static readonly DateTime SeededAtLavterskelInnlandet = new(2026, 10, 27, 0, 0, 0, DateTimeKind.Utc);
+    private static readonly DateOnly VerifiedLavterskelInnlandet = new(2026, 10, 27);
 
-    // Rows 23-25 (nødnumre) were added and verified 2026-09-09 — see docs/seed-data.md.
-    private static readonly DateOnly VerifiedRows23To25 = new(2026, 9, 9);
+    // The three-month re-check of the 16 acute rows (docs/seed-data-acute-recheck.md, gate closed
+    // 2026-11-04) re-read every seeded field of every acute row, so all 16 carry this date,
+    // changed or not.
+    private static readonly DateOnly VerifiedAcuteRecheck = new(2026, 11, 4);
+
+    // Row 211 (Nav Stovner) got a full re-read on 2026-11-09, the day its temporary "Kun
+    // timeavtale" notice ended (docs/seed-data-lavterskel-retag.md, Verify item 24). Every
+    // seeded field still matched the office page.
+    private static readonly DateOnly VerifiedRow211 = new(2026, 11, 9);
 
     // Municipality ids — county = Innlandet for 1-7, Oslo for 8.
     private const int Hamar = 1;
@@ -90,6 +135,7 @@ public static class SeedData
                 Name = "Hjelpetelefonen (Mental Helse)",
                 IsNational = true,
                 IsAlwaysOpen = true,
+                Cost = ResourceCost.Free,
                 MunicipalityId = null,
                 Phone = "116 123",
                 Website = "https://mentalhelse.no",
@@ -103,6 +149,7 @@ public static class SeedData
                 Name = "Kirkens SOS",
                 IsNational = true,
                 IsAlwaysOpen = true,
+                Cost = ResourceCost.Free,
                 MunicipalityId = null,
                 Phone = "22 40 00 40",
                 Website = "https://www.kirkens-sos.no",
@@ -117,10 +164,11 @@ public static class SeedData
                 Name = "Legevakt",
                 IsNational = true,
                 IsAlwaysOpen = true,
+                Cost = ResourceCost.Paid,
                 MunicipalityId = null,
                 Phone = "116 117",
-                Website = "https://www.helsenorge.no/legevakt/",
-                LastVerified = VerifiedRow3,
+                Website = "https://www.helsenorge.no/hjelpetilbud-i-kommunene/legevakt/",
+                LastVerified = VerifiedAcuteRecheck,
                 CreatedAt = SeededAt,
                 UpdatedAt = SeededAt,
             },
@@ -130,11 +178,12 @@ public static class SeedData
                 Name = "Alarmtelefonen for barn og unge",
                 IsNational = true,
                 IsAlwaysOpen = true,
+                Cost = ResourceCost.Free,
                 MunicipalityId = null,
                 Phone = "116 111",
                 Website = "https://www.116111.no",
                 ChatUrl = "https://www.116111.no",
-                LastVerified = Verified,
+                LastVerified = VerifiedAcuteRecheck,
                 CreatedAt = SeededAt,
                 UpdatedAt = SeededAt,
             },
@@ -144,11 +193,12 @@ public static class SeedData
                 Name = "VO-linjen",
                 IsNational = true,
                 IsAlwaysOpen = true,
+                Cost = ResourceCost.Free,
                 MunicipalityId = null,
                 Phone = "116 006",
                 Website = "https://www.volinjen.no",
                 ChatUrl = "https://www.volinjen.no",
-                LastVerified = Verified,
+                LastVerified = VerifiedAcuteRecheck,
                 CreatedAt = SeededAt,
                 UpdatedAt = SeededAt,
             },
@@ -157,6 +207,7 @@ public static class SeedData
                 Id = 6,
                 Name = "Navs økonomi- og gjeldsveiledningstelefon",
                 IsNational = true,
+                Cost = ResourceCost.Free,
                 MunicipalityId = null,
                 Phone = "55 55 33 39",
                 Website = "https://www.nav.no",
@@ -169,6 +220,7 @@ public static class SeedData
                 Id = 7,
                 Name = "Jussbuss",
                 IsNational = true,
+                Cost = ResourceCost.Free,
                 MunicipalityId = null,
                 Phone = "22 84 29 00",
                 Website = "https://foreninger.uio.no/jussbuss/",
@@ -195,6 +247,8 @@ public static class SeedData
                 IsNational = true,
                 MunicipalityId = null,
                 Phone = "116 123",
+                ParentId = 1,
+                PhoneMenuOption = 3,
                 Website = "https://mentalhelse.no",
                 LastVerified = Verified,
                 CreatedAt = SeededAt,
@@ -204,6 +258,8 @@ public static class SeedData
             {
                 Id = 10,
                 Name = "Familievernkontoret Innlandet Øst, avdeling Hamar",
+                IsLowThreshold = true,
+                Cost = ResourceCost.Free,
                 MunicipalityId = Hamar,
                 Address = "Vangsvegen 121, 2318 Hamar",
                 Phone = "466 17 130",
@@ -229,11 +285,13 @@ public static class SeedData
                 Id = 12,
                 Name = "Hamar interkommunale krisesenter",
                 IsAlwaysOpen = true,
+                IsLowThreshold = true,
+                Cost = ResourceCost.Free,
                 MunicipalityId = Hamar,
-                Address = "Kronborgveien 23, 2318 Hamar",
+                Address = "Kronborgvegen 23, 2318 Hamar",
                 Phone = "62 56 18 30",
-                Website = "https://www.hamar.kommune.no/familiehjelp-oversikt-over-tilbud/krisesenter/",
-                LastVerified = Verified,
+                Website = "https://www.hamar.kommune.no/krisesenter/",
+                LastVerified = VerifiedAcuteRecheck,
                 CreatedAt = SeededAt,
                 UpdatedAt = SeededAt,
             },
@@ -255,8 +313,8 @@ public static class SeedData
                 Name = "Ringsaker interkommunale barnevernvakt",
                 MunicipalityId = Hamar,
                 Phone = "404 04 015",
-                Website = "https://www.hamar.kommune.no/familiehjelp-oversikt-over-tilbud/hjelpetelefoner-for-familier-og-barn-unge/",
-                LastVerified = Verified,
+                Website = "https://www.ringsaker.kommune.no/tjenester/barn-oppvekst-og-laering/barnevern/melding-til-barneverntjenesten",
+                LastVerified = VerifiedAcuteRecheck,
                 CreatedAt = SeededAt,
                 UpdatedAt = SeededAt,
             },
@@ -264,9 +322,13 @@ public static class SeedData
             {
                 Id = 15,
                 Name = "Rask psykisk helsehjelp, Lillehammer kommune",
+                IsLowThreshold = true,
+                Cost = ResourceCost.Free,
                 MunicipalityId = Lillehammer,
+                // Moved in December 2026 (docs/seed-data-audit-follow-ups.md, row 15).
+                Address = "Industrigata 17, 3. etg., 2619 Lillehammer",
                 Phone = "917 13 338",
-                Website = "https://lillehammer.kommune.no/helse-og-velferd/psykisk-helse-og-rus/",
+                Website = "https://lillehammer.kommune.no/helse-og-velferd/psykisk-helse-og-rus/rask-psykisk-helsehjelp/informasjon-om-rask-psykisk-helsehjelp/",
                 LastVerified = Verified,
                 CreatedAt = SeededAt,
                 UpdatedAt = SeededAt,
@@ -275,11 +337,13 @@ public static class SeedData
             {
                 Id = 16,
                 Name = "Gudbrandsdal Krisesenter IKS",
+                IsAlwaysOpen = true,
+                Cost = ResourceCost.Free,
                 MunicipalityId = Lillehammer,
                 Address = "Skoletorget 6 D, 2609 Lillehammer",
                 Phone = "414 81 220",
                 Website = "https://gudbrandsdal-krisesenter.no",
-                LastVerified = Verified,
+                LastVerified = VerifiedAcuteRecheck,
                 CreatedAt = SeededAt,
                 UpdatedAt = SeededAt,
             },
@@ -287,9 +351,11 @@ public static class SeedData
             {
                 Id = 17,
                 Name = "Housing First, Lillehammer kommune",
+                Cost = ResourceCost.Free,
                 MunicipalityId = Lillehammer,
+                Address = "Industrigata 17, 3. etg., 2619 Lillehammer",
                 Phone = "451 64 131",
-                Website = "https://lillehammer.kommune.no/helse-og-velferd/psykisk-helse-og-rus/",
+                Website = "https://lillehammer.kommune.no/helse-og-velferd/psykisk-helse-og-rus/housing-first/",
                 LastVerified = Verified,
                 CreatedAt = SeededAt,
                 UpdatedAt = SeededAt,
@@ -298,9 +364,11 @@ public static class SeedData
             {
                 Id = 18,
                 Name = "Oppfølgingsteamet, Lillehammer kommune",
+                Cost = ResourceCost.Free,
                 MunicipalityId = Lillehammer,
+                Address = "Industrigata 17, 3. etg., 2619 Lillehammer",
                 Phone = "902 43 733",
-                Website = "https://lillehammer.kommune.no/helse-og-velferd/psykisk-helse-og-rus/",
+                Website = "https://lillehammer.kommune.no/helse-og-velferd/psykisk-helse-og-rus/om-psykisk-helse-og-rus/kontaktinformasjon/",
                 LastVerified = Verified,
                 CreatedAt = SeededAt,
                 UpdatedAt = SeededAt,
@@ -312,7 +380,7 @@ public static class SeedData
                 MunicipalityId = Lillehammer,
                 Phone = "61 27 22 16",
                 Website = "https://lillehammer.kommune.no/om-kommunen/kontakt-oss/nod-og-vakttelefoner/",
-                LastVerified = Verified,
+                LastVerified = VerifiedAcuteRecheck,
                 CreatedAt = SeededAt,
                 UpdatedAt = SeededAt,
             },
@@ -333,13 +401,15 @@ public static class SeedData
                 Id = 21,
                 Name = "Gjøvik Krisesenter IKS",
                 IsAlwaysOpen = true,
+                IsLowThreshold = true,
+                Cost = ResourceCost.Free,
                 MunicipalityId = Gjovik,
                 // Address deliberately withheld — the centre gives its visiting address only on
                 // contact, for safety. See docs/seed-data.md row 21's Notes. Not missing data.
                 Address = null,
                 Phone = "61 17 55 60",
                 Website = "https://www.krisesenteret-gjovik.no",
-                LastVerified = Verified,
+                LastVerified = VerifiedAcuteRecheck,
                 CreatedAt = SeededAt,
                 UpdatedAt = SeededAt,
             },
@@ -366,7 +436,7 @@ public static class SeedData
                 MunicipalityId = null,
                 Phone = "110",
                 Website = "https://www.dsb.no/brannsikkerhet/nodmelding/110-sentralene/",
-                LastVerified = VerifiedRows23To25,
+                LastVerified = VerifiedAcuteRecheck,
                 CreatedAt = SeededAt,
                 UpdatedAt = SeededAt,
             },
@@ -379,7 +449,7 @@ public static class SeedData
                 MunicipalityId = null,
                 Phone = "112",
                 Website = "https://www.politiet.no/kontakt-politiet/ring-politiet",
-                LastVerified = VerifiedRows23To25,
+                LastVerified = VerifiedAcuteRecheck,
                 CreatedAt = SeededAt,
                 UpdatedAt = SeededAt,
             },
@@ -392,7 +462,7 @@ public static class SeedData
                 MunicipalityId = null,
                 Phone = "113",
                 Website = "https://www.helsenorge.no/forstehjelp",
-                LastVerified = VerifiedRows23To25,
+                LastVerified = VerifiedAcuteRecheck,
                 CreatedAt = SeededAt,
                 UpdatedAt = SeededAt,
             },
@@ -416,6 +486,7 @@ public static class SeedData
             {
                 Id = 102,
                 Name = "Psykisk helse- og rustjenester, Ringsaker kommune",
+                IsLowThreshold = true,
                 MunicipalityId = Ringsaker,
                 Address = "Brugata 3, 2380 Brumunddal",
                 Email = "postmottak.psykisk.helse@ringsaker.kommune.no",
@@ -457,6 +528,8 @@ public static class SeedData
             {
                 Id = 105,
                 Name = "Stangehjelpa (avdeling for psykisk helse og rus), Stange kommune",
+                IsLowThreshold = true,
+                Cost = ResourceCost.Free,
                 MunicipalityId = Stange,
                 Phone = "62 56 23 00",
                 Website = "https://www.stange.kommune.no/helse-og-mestring/psykisk-helse-og-rus/stangehjelpa/",
@@ -468,6 +541,7 @@ public static class SeedData
             {
                 Id = 106,
                 Name = "Psykososial krisehjelp, Stange kommune",
+                Cost = ResourceCost.Free,
                 MunicipalityId = Stange,
                 Phone = "908 05 567",
                 Website = "https://www.stange.kommune.no/helse-og-mestring/psykisk-helse-og-rus/psykososial-krisehjelp/",
@@ -503,6 +577,7 @@ public static class SeedData
             {
                 Id = 109,
                 Name = "Økonomisk rådgivning, Nav Løten",
+                Cost = ResourceCost.Free,
                 MunicipalityId = Loten,
                 Phone = "55 55 33 33",
                 Website = "https://www.loten.kommune.no/helse-sosial-og-familie/sosiale-tjenester-og-nav/okonomisk-radgivning/",
@@ -513,7 +588,8 @@ public static class SeedData
             new Resource
             {
                 Id = 110,
-                Name = "Psykisk helse og rus-teamet (ROP-team), Løten kommune",
+                Name = "Psykisk helse-team, Løten kommune",
+                Cost = ResourceCost.Free,
                 MunicipalityId = Loten,
                 Phone = "904 74 982",
                 Website = "https://www.loten.kommune.no/helse-sosial-og-familie/psykisk-helse-og-rus/psykisk-helse-og-rus-kategori/",
@@ -536,6 +612,8 @@ public static class SeedData
             {
                 Id = 112,
                 Name = "Rask psykisk helsehjelp (RPH), Løten kommune",
+                IsLowThreshold = true,
+                Cost = ResourceCost.Free,
                 MunicipalityId = Loten,
                 Address = "Kildevegen 1, 2340 Løten",
                 // Phone deliberately empty — the only numbers on the page sit under two
@@ -575,6 +653,8 @@ public static class SeedData
             {
                 Id = 115,
                 Name = "Lavterskel rus- og psykisk helsehjelp (Annekset og Grip), Elverum kommune",
+                IsLowThreshold = true,
+                Cost = ResourceCost.Free,
                 MunicipalityId = Elverum,
                 Phone = "993 72 609",
                 Website = "https://www.elverum.kommune.no/vare-tjenester/helse-omsorg-og-sosiale-tjenester/rus-og-psykisk-helsetjenester/lavterskel-rus-og-psykisk-helsehjelp/",
@@ -597,11 +677,13 @@ public static class SeedData
             {
                 Id = 117,
                 Name = "Nok. Elverum Ressurssenter",
+                IsLowThreshold = true,
+                Cost = ResourceCost.Free,
                 MunicipalityId = Elverum,
                 Address = "Storgata 10, 2408 Elverum",
                 Email = "post@nokelverum.no",
                 Phone = "971 59 810",
-                Website = "https://www.nokelverum.no",
+                Website = "https://nokelverum.no",
                 LastVerified = Verified,
                 CreatedAt = SeededAt,
                 UpdatedAt = SeededAt,
@@ -610,6 +692,8 @@ public static class SeedData
             {
                 Id = 118,
                 Name = "Nok. Hamar",
+                IsLowThreshold = true,
+                Cost = ResourceCost.Free,
                 MunicipalityId = Hamar,
                 Email = "post@nokhamar.no",
                 Phone = "916 91 714",
@@ -648,6 +732,7 @@ public static class SeedData
                 Id = 121,
                 Name = "Kors på halsen (Røde Kors)",
                 IsNational = true,
+                Cost = ResourceCost.Free,
                 MunicipalityId = null,
                 Phone = "800 33 321",
                 Website = "https://www.korspahalsen.no",
@@ -661,7 +746,9 @@ public static class SeedData
                 Id = 122,
                 Name = "Sidetmedord (Mental Helse)",
                 IsNational = true,
+                Cost = ResourceCost.Free,
                 MunicipalityId = null,
+                ParentId = 1,
                 Website = "https://sidetmedord.mentalhelse.no/",
                 ChatUrl = "https://mentalhelse.no/hjelpechat/",
                 LastVerified = Verified,
@@ -799,7 +886,7 @@ public static class SeedData
                 Address = "Stovner Senter 17, 0985 Oslo",
                 Phone = "55 55 33 33",
                 Website = "https://www.nav.no",
-                LastVerified = Verified,
+                LastVerified = VerifiedRow211,
                 CreatedAt = SeededAt,
                 UpdatedAt = SeededAt,
             },
@@ -856,6 +943,8 @@ public static class SeedData
                 Id = 216,
                 Name = "Oslo Krisesenter",
                 IsAlwaysOpen = true,
+                IsLowThreshold = true,
+                Cost = ResourceCost.Free,
                 MunicipalityId = Oslo,
                 // Address deliberately null — hemmelig adresse for safety. The Postboks in the
                 // doc's Notes is a postal address, not a visiting address, so it is not seeded
@@ -863,7 +952,7 @@ public static class SeedData
                 Address = null,
                 Phone = "22 48 03 80",
                 Website = "https://www.oslokrisesenter.no",
-                LastVerified = Verified,
+                LastVerified = VerifiedAcuteRecheck,
                 CreatedAt = SeededAt,
                 UpdatedAt = SeededAt,
             },
@@ -872,6 +961,7 @@ public static class SeedData
                 Id = 217,
                 Name = "Unge Relasjoner",
                 IsNational = true,
+                Cost = ResourceCost.Free,
                 MunicipalityId = null,
                 Website = "https://www.ungerelasjoner.no",
                 ChatUrl = "https://www.ungerelasjoner.no/",
@@ -884,6 +974,8 @@ public static class SeedData
                 Id = 218,
                 Name = "Overgrepsmottaket, Legevakten i Oslo",
                 IsAlwaysOpen = true,
+                IsLowThreshold = true,
+                Cost = ResourceCost.Free,
                 MunicipalityId = Oslo,
                 Address = "Trondheimsveien 233 (Aker sykehus), 0587 Oslo",
                 // Number shared with row 221 (Psykososial akuttjeneste) — two real services
@@ -891,8 +983,8 @@ public static class SeedData
                 // and barnemottaket (22 98 91 40) are named in the doc's Notes but deliberately
                 // not seeded: staff-only / a different service.
                 Phone = "23 04 05 00",
-                Website = "https://www.oslo.kommune.no",
-                LastVerified = Verified,
+                Website = "https://www.oslo.kommune.no/helse-og-omsorg/akutt-helsehjelp-og-legevakt/legevakt-oslo/overgrepsmottaket/",
+                LastVerified = VerifiedAcuteRecheck,
                 CreatedAt = SeededAt,
                 UpdatedAt = SeededAt,
             },
@@ -900,6 +992,8 @@ public static class SeedData
             {
                 Id = 219,
                 Name = "Alternativ til Vold (ATV) Oslo",
+                IsLowThreshold = true,
+                Cost = ResourceCost.Paid,
                 MunicipalityId = Oslo,
                 Address = "Brugata 19, 0186 Oslo",
                 Phone = "22 40 11 10",
@@ -913,9 +1007,9 @@ public static class SeedData
                 Id = 220,
                 Name = "Vake kirkelig ressurssenter mot seksuelle overgrep",
                 MunicipalityId = Oslo,
-                Address = "Lovisenberggata 15 C, 0456 Oslo",
+                Address = "Lovisenberggata 15A, 0456 Oslo",
                 Phone = "23 22 79 30",
-                Website = "https://www.kirkeligressurssenter.no",
+                Website = "https://www.ressurssenteret.no",
                 LastVerified = Verified,
                 CreatedAt = SeededAt,
                 UpdatedAt = SeededAt,
@@ -925,12 +1019,14 @@ public static class SeedData
                 Id = 221,
                 Name = "Psykososial akuttjeneste, Legevakten i Oslo",
                 IsAlwaysOpen = true,
+                IsLowThreshold = true,
+                Cost = ResourceCost.Free,
                 MunicipalityId = Oslo,
                 Address = "Trondheimsveien 233 (Aker sykehus), 0587 Oslo",
                 // Same number as row 218 — see that row's note.
                 Phone = "23 04 05 00",
-                Website = "https://www.oslo.kommune.no",
-                LastVerified = Verified,
+                Website = "https://www.oslo.kommune.no/helse-og-omsorg/akutt-helsehjelp-og-legevakt/psykososial-akuttjeneste/",
+                LastVerified = VerifiedAcuteRecheck,
                 CreatedAt = SeededAt,
                 UpdatedAt = SeededAt,
             },
@@ -938,14 +1034,16 @@ public static class SeedData
             {
                 Id = 222,
                 Name = "Legevakten i Oslo",
+                IsAlwaysOpen = true,
+                Cost = ResourceCost.Paid,
                 MunicipalityId = Oslo,
                 Address = "Trondheimsveien 233 (Aker sykehus)",
                 // 116 117 shown per the 2026-08-17 no-calls resolution — the number on the
                 // service's own page. A second Oslo-specific number (23 48 72 00) is
                 // note-only, not seeded. Overlaps with national row 3 in seed-data.md.
                 Phone = "116 117",
-                Website = "https://www.oslo.kommune.no",
-                LastVerified = Verified,
+                Website = "https://www.oslo.kommune.no/helse-og-omsorg/akutt-helsehjelp-og-legevakt/legevakt-oslo/",
+                LastVerified = VerifiedAcuteRecheck,
                 CreatedAt = SeededAt,
                 UpdatedAt = SeededAt,
             },
@@ -967,6 +1065,7 @@ public static class SeedData
             {
                 Id = 224,
                 Name = "Uteseksjonens psykologtjeneste",
+                IsLowThreshold = true,
                 MunicipalityId = Oslo,
                 Address = "Maridalsveien 3, 0178 Oslo",
                 Phone = "913 03 913",
@@ -979,6 +1078,8 @@ public static class SeedData
             {
                 Id = 225,
                 Name = "Prindsen mottakssenter",
+                IsLowThreshold = true,
+                Cost = ResourceCost.Free,
                 MunicipalityId = Oslo,
                 Address = "Hausmannsgate 11, 0182 Oslo",
                 // A second number (23 04 05 00, the legevakt/psykososial line — rows 218/221)
@@ -995,6 +1096,7 @@ public static class SeedData
             {
                 Id = 226,
                 Name = "Feltpleien i Oslo (Frelsesarmeen)",
+                IsLowThreshold = true,
                 MunicipalityId = Oslo,
                 Address = "Urtegata 16 A, 0187 Oslo",
                 Phone = "22 67 43 45",
@@ -1007,6 +1109,7 @@ public static class SeedData
             {
                 Id = 227,
                 Name = "Fyrlyset, Oslo (Frelsesarmeen)",
+                IsLowThreshold = true,
                 MunicipalityId = Oslo,
                 Address = "Urtegata 16 A, 0187 Oslo",
                 Email = "fyrlyset.oslo@frelsesarmeen.no",
@@ -1020,6 +1123,7 @@ public static class SeedData
             {
                 Id = 228,
                 Name = "LINK Oslo",
+                Cost = ResourceCost.Free,
                 MunicipalityId = Oslo,
                 Address = "Lilletorget 1, 5. etasje",
                 Phone = "940 30 488",
@@ -1032,6 +1136,8 @@ public static class SeedData
             {
                 Id = 229,
                 Name = "Rask psykisk helsehjelp – Bydel Alna",
+                IsLowThreshold = true,
+                Cost = ResourceCost.Free,
                 MunicipalityId = Oslo,
                 Address = "Trygve Lies Plass 6, 1051 Oslo",
                 Phone = "22 30 77 12",
@@ -1044,6 +1150,8 @@ public static class SeedData
             {
                 Id = 230,
                 Name = "Rask psykisk helsehjelp – Bydel Ullern",
+                IsLowThreshold = true,
+                Cost = ResourceCost.Free,
                 MunicipalityId = Oslo,
                 Address = "Hoffsveien 48, 0377 Oslo",
                 Phone = "95 29 83 22",
@@ -1056,6 +1164,7 @@ public static class SeedData
             {
                 Id = 231,
                 Name = "Rask psykisk helsehjelp – Bydel Vestre Aker",
+                Cost = ResourceCost.Free,
                 MunicipalityId = Oslo,
                 Address = "Sørkedalsveien 150 A, 0754 Oslo",
                 Phone = "47 78 13 15",
@@ -1068,6 +1177,8 @@ public static class SeedData
             {
                 Id = 232,
                 Name = "Ung Arena Oslo sentrum",
+                IsLowThreshold = true,
+                Cost = ResourceCost.Free,
                 MunicipalityId = Oslo,
                 Address = "Hagegata 32, 0653 Oslo",
                 Phone = "904 15 388",
@@ -1093,6 +1204,7 @@ public static class SeedData
             {
                 Id = 234,
                 Name = "JURK – Juridisk rådgivning for kvinner",
+                Cost = ResourceCost.Free,
                 MunicipalityId = Oslo,
                 Address = "Skippergata 23, 0154 Oslo",
                 Phone = "22 84 29 50",
@@ -1105,6 +1217,7 @@ public static class SeedData
             {
                 Id = 235,
                 Name = "Gatejuristen",
+                Cost = ResourceCost.Free,
                 MunicipalityId = Oslo,
                 // No phone, address or hours found on the source page — deliberately
                 // contactless, ships website-only. See docs/seed-data-oslo.md row 235's Notes.
@@ -1117,11 +1230,15 @@ public static class SeedData
             {
                 Id = 236,
                 Name = "Barnevernvakten i Oslo",
+                IsAlwaysOpen = true,
                 MunicipalityId = Oslo,
-                // Address and hours NOT FOUND per the doc — no dedicated service page found.
+                // Address and hours from barnevernvakten.no, the service page Oslo kommune links as
+                // "Kontakt Barnevernvakten" (docs/seed-data-acute-recheck.md items 12 and 13). The
+                // page's functional email is deliberately not seeded.
+                Address = "Grønlandsleiret 44 (Politihuset i Oslo), 0190 Oslo",
                 Phone = "40 42 77 77",
-                Website = "https://www.oslo.kommune.no",
-                LastVerified = Verified,
+                Website = "https://www.barnevernvakten.no/kommuner/oslo-kommune",
+                LastVerified = VerifiedAcuteRecheck,
                 CreatedAt = SeededAt,
                 UpdatedAt = SeededAt,
             },
@@ -1129,6 +1246,8 @@ public static class SeedData
             {
                 Id = 237,
                 Name = "Familievernkontoret Christiania",
+                IsLowThreshold = true,
+                Cost = ResourceCost.Free,
                 MunicipalityId = Oslo,
                 Address = "Dronningens gate 8 A, 0152 Oslo",
                 Phone = "23 28 39 40",
@@ -1141,6 +1260,8 @@ public static class SeedData
             {
                 Id = 238,
                 Name = "Familievernkontoret Enerhaugen",
+                IsLowThreshold = true,
+                Cost = ResourceCost.Free,
                 MunicipalityId = Oslo,
                 Address = "Grønlandsleiret 25, 0190 Oslo",
                 Phone = "466 17 010",
@@ -1152,9 +1273,12 @@ public static class SeedData
             new Resource
             {
                 Id = 239,
-                Name = "Familievernkontoret Homansbyen",
+                // Moved and renamed on 2026-12-08 (docs/seed-data-lavterskel-retag.md, Verify item 34).
+                Name = "Familievernkontoret Adamstuen",
+                IsLowThreshold = true,
+                Cost = ResourceCost.Free,
                 MunicipalityId = Oslo,
-                Address = "Oscars gate 20, 0352 Oslo",
+                Address = "Ullevålsveien 68, bygg 8, 0454 Oslo",
                 Phone = "466 16 660",
                 Website = "https://www.bufdir.no",
                 LastVerified = Verified,
@@ -1165,6 +1289,8 @@ public static class SeedData
             {
                 Id = 240,
                 Name = "Familievernkontoret Oslo Nord",
+                IsLowThreshold = true,
+                Cost = ResourceCost.Free,
                 MunicipalityId = Oslo,
                 Address = "Kabelgata 2, 0581 Oslo",
                 Phone = "46 61 51 20",
@@ -1176,13 +1302,15 @@ public static class SeedData
             new Resource
             {
                 Id = 241,
-                Name = "Gamle Oslo helsestasjon for ungdom (HFU)",
+                Name = "Sentrum helsestasjon for ungdom (HFU)",
+                Cost = ResourceCost.Free,
                 MunicipalityId = Oslo,
-                // Seeded as Gamle Oslo per my 2026-08-17 resolution: page content (title +
+                // Renamed Sentrum 2026-10-26 (docs/seed-data-lavterskel-retag.md row 241). Seeded as
+                // Gamle Oslo per my 2026-08-17 resolution: page content (title +
                 // Hagegata 32, postcode consistent with Gamle Oslo) wins over the URL slug,
                 // which said "grunerlokka". See docs/seed-data-oslo.md's "Verify these first" §1.
                 Address = "Hagegata 32, 0653 Oslo",
-                Phone = "415 65 535",
+                Phone = "23 43 19 04",
                 Website = "https://www.oslo.kommune.no",
                 LastVerified = Verified,
                 CreatedAt = SeededAt,
@@ -1192,6 +1320,7 @@ public static class SeedData
             {
                 Id = 242,
                 Name = "Helsestasjon for ungdom (HFU) i Oslo",
+                Cost = ResourceCost.Free,
                 MunicipalityId = Oslo,
                 // City-level overview row — no phone number or per-station contact printed on
                 // the central page. Ships website-only, consistent with the Jobbhus/RPH
@@ -1205,6 +1334,8 @@ public static class SeedData
             {
                 Id = 243,
                 Name = "Oslohjelpa",
+                IsLowThreshold = true,
+                Cost = ResourceCost.Free,
                 MunicipalityId = Oslo,
                 // No phone number printed — the page only says to contact Oslohjelpa in your
                 // own bydel, without listing per-bydel numbers.
@@ -1262,6 +1393,583 @@ public static class SeedData
                 LastVerified = Verified,
                 CreatedAt = SeededAt,
                 UpdatedAt = SeededAt,
+            },
+            new Resource
+            {
+                Id = 301,
+                Name = "Sagatun Brukerstyrt Senter",
+                IsLowThreshold = true,
+                MunicipalityId = Hamar,
+                Address = "Sagatunvegen 47A, 2317 Hamar",
+                Phone = "62 50 97 55",
+                Email = "post@sagatun.no",
+                Website = "https://sagatun.no/",
+                LastVerified = VerifiedLavterskelInnlandet,
+                CreatedAt = SeededAtLavterskelInnlandet,
+                UpdatedAt = SeededAtLavterskelInnlandet,
+            },
+            new Resource
+            {
+                Id = 302,
+                Name = "Hamar Frivilligsentral",
+                MunicipalityId = Hamar,
+                Address = "Torggata 73, 2317 Hamar",
+                Phone = "62 51 00 96",
+                Email = "hamar@frivillighet.no",
+                Website = "https://hamar.frivilligsentral.no/",
+                LastVerified = VerifiedLavterskelInnlandet,
+                CreatedAt = SeededAtLavterskelInnlandet,
+                UpdatedAt = SeededAtLavterskelInnlandet,
+            },
+            new Resource
+            {
+                Id = 303,
+                Name = "Høbben, et sted for ungdom",
+                MunicipalityId = Hamar,
+                Address = "Torggata 83, 2317 Hamar",
+                Phone = "477 86 203",
+                Email = "postmottak@hamar.kommune.no",
+                Website = "https://www.hamar.kommune.no/hobben/hobben-et-sted-for-ungdom",
+                LastVerified = VerifiedLavterskelInnlandet,
+                CreatedAt = SeededAtLavterskelInnlandet,
+                UpdatedAt = SeededAtLavterskelInnlandet,
+            },
+            new Resource
+            {
+                Id = 304,
+                Name = "CRUX Arbeideren",
+                MunicipalityId = Hamar,
+                Address = "Grønnegt. 51, inngang Håkons gate, 2317 Hamar",
+                Email = "hamartiltakene@stiftelsencrux.no",
+                Website = "https://stiftelsencrux.no/vare-virksomheter/hamartiltakene/crux-arbeideren",
+                LastVerified = VerifiedLavterskelInnlandet,
+                CreatedAt = SeededAtLavterskelInnlandet,
+                UpdatedAt = SeededAtLavterskelInnlandet,
+            },
+            new Resource
+            {
+                Id = 305,
+                Name = "Evangeliesenteret kontaktsenter Hamar",
+                MunicipalityId = Hamar,
+                Address = "Torggata 71, Hamar",
+                Phone = "21 00 49 00",
+                Email = "post@evangeliesenteret.no",
+                Website = "https://www.evangeliesenteret.no/kontaktsenter/hamar",
+                LastVerified = VerifiedLavterskelInnlandet,
+                CreatedAt = SeededAtLavterskelInnlandet,
+                UpdatedAt = SeededAtLavterskelInnlandet,
+            },
+            new Resource
+            {
+                Id = 306,
+                Name = "Blå Kors barnas stasjon Hamar",
+                IsLowThreshold = true,
+                Cost = ResourceCost.Free,
+                MunicipalityId = Hamar,
+                Address = "Grønnegata 134, 2317 Hamar",
+                Phone = "990 93 994",
+                Email = "barnasstasjonhamar@bks.no",
+                Website = "https://www.blakors.no/barnas-stasjon/hamar/",
+                LastVerified = VerifiedLavterskelInnlandet,
+                CreatedAt = SeededAtLavterskelInnlandet,
+                UpdatedAt = SeededAtLavterskelInnlandet,
+            },
+            new Resource
+            {
+                Id = 307,
+                Name = "Støttesenter for pårørende, Hospice Sangen",
+                IsLowThreshold = true,
+                MunicipalityId = Hamar,
+                Address = "Høyensalgata 74, 2317 Hamar",
+                Phone = "62 54 20 90",
+                Email = "hei@sangen.no",
+                Website = "https://www.haraldsplass.org/hospice-sangen/",
+                LastVerified = VerifiedLavterskelInnlandet,
+                CreatedAt = SeededAtLavterskelInnlandet,
+                UpdatedAt = SeededAtLavterskelInnlandet,
+            },
+            new Resource
+            {
+                Id = 308,
+                Name = "Hamar Røde Kors",
+                MunicipalityId = Hamar,
+                // Street name as Brreg and Kartverket spell it (docs/seed-data-lavterskel-innlandet.md, Verify item 62).
+                Address = "Stormyrvegen 9, 2315 HAMAR",
+                Phone = "918 21 211",
+                Email = "hamar@redcross.no",
+                Website = "https://www.rodekors.no/lokalforeninger/hedmark/hamar/",
+                LastVerified = VerifiedLavterskelInnlandet,
+                CreatedAt = SeededAtLavterskelInnlandet,
+                UpdatedAt = SeededAtLavterskelInnlandet,
+            },
+            new Resource
+            {
+                Id = 309,
+                Name = "BUA Hamar",
+                Cost = ResourceCost.Free,
+                MunicipalityId = Hamar,
+                Address = "Torggata 83, på Torghjørnet ved Stortorget, Hamar",
+                Phone = "477 76 977",
+                Email = "buahamar101@gmail.com",
+                Website = "https://stiftelsencrux.no/vare-virksomheter/hamartiltakene/bua-hamar",
+                LastVerified = VerifiedLavterskelInnlandet,
+                CreatedAt = SeededAtLavterskelInnlandet,
+                UpdatedAt = SeededAtLavterskelInnlandet,
+            },
+            new Resource
+            {
+                Id = 310,
+                Name = "Åpen barnehage (Ankerløkken barnehage)",
+                Cost = ResourceCost.Paid,
+                MunicipalityId = Hamar,
+                Address = "Frivilligsentralens lokaler, Torggata 73, 2317 Hamar",
+                Phone = "909 98 617",
+                Website = "https://www.hamar.kommune.no/category1034.html",
+                LastVerified = VerifiedLavterskelInnlandet,
+                CreatedAt = SeededAtLavterskelInnlandet,
+                UpdatedAt = SeededAtLavterskelInnlandet,
+            },
+            new Resource
+            {
+                Id = 311,
+                Name = "Prestrud ungdomsklubb",
+                MunicipalityId = Hamar,
+                Address = "Møtested for ungdommer på iskroa i CC amfi/hockeyhallen",
+                Phone = "950 39 833",
+                LastVerified = VerifiedLavterskelInnlandet,
+                CreatedAt = SeededAtLavterskelInnlandet,
+                UpdatedAt = SeededAtLavterskelInnlandet,
+            },
+            new Resource
+            {
+                Id = 312,
+                Name = "Fritidsklubb Wiik",
+                Cost = ResourceCost.Paid,
+                MunicipalityId = Hamar,
+                Address = "Øvre Vang samfunnshus",
+                Phone = "950 39 833",
+                LastVerified = VerifiedLavterskelInnlandet,
+                CreatedAt = SeededAtLavterskelInnlandet,
+                UpdatedAt = SeededAtLavterskelInnlandet,
+            },
+            new Resource
+            {
+                Id = 313,
+                Name = "Terningkast 7",
+                Cost = ResourceCost.Free,
+                MunicipalityId = Hamar,
+                Address = "Foajeen, Hamar Kulturhus, Torggata 100, 2317 Hamar",
+                Email = "post@terningkast7.org",
+                Website = "https://www.terningkast7.no/",
+                LastVerified = VerifiedLavterskelInnlandet,
+                CreatedAt = SeededAtLavterskelInnlandet,
+                UpdatedAt = SeededAtLavterskelInnlandet,
+            },
+            new Resource
+            {
+                Id = 314,
+                Name = "Parkrun Ankerskogen",
+                Cost = ResourceCost.Free,
+                MunicipalityId = Hamar,
+                Address = "Ankerskogen",
+                Website = "https://www.parkrun.no/ankerskogen/",
+                LastVerified = VerifiedLavterskelInnlandet,
+                CreatedAt = SeededAtLavterskelInnlandet,
+                UpdatedAt = SeededAtLavterskelInnlandet,
+            },
+            new Resource
+            {
+                Id = 315,
+                Name = "Lavterskeltilbud Storgata 9B",
+                IsLowThreshold = true,
+                Cost = ResourceCost.Free,
+                MunicipalityId = Lillehammer,
+                Address = "Storgata 9B",
+                Phone = "949 74 618",
+                Website = "https://lillehammer.kommune.no/helse-og-velferd/psykisk-helse-og-rus/arbeid-og-aktivitetstilbud/lavterskeltilbud-storgata-9b/",
+                LastVerified = VerifiedLavterskelInnlandet,
+                CreatedAt = SeededAtLavterskelInnlandet,
+                UpdatedAt = SeededAtLavterskelInnlandet,
+            },
+            new Resource
+            {
+                Id = 316,
+                Name = "Lavterskeltilbud Gamlevegen 101",
+                IsLowThreshold = true,
+                Cost = ResourceCost.Free,
+                MunicipalityId = Lillehammer,
+                Address = "Gamlevegen 101",
+                Phone = "902 43 733",
+                Website = "https://lillehammer.kommune.no/helse-og-velferd/psykisk-helse-og-rus/lavterskeltilbud-for-personer-med-rusutfordringer/",
+                LastVerified = VerifiedLavterskelInnlandet,
+                CreatedAt = SeededAtLavterskelInnlandet,
+                UpdatedAt = SeededAtLavterskelInnlandet,
+            },
+            new Resource
+            {
+                Id = 317,
+                Name = "Lillehammer Frivilligsentral",
+                Cost = ResourceCost.Partly,
+                MunicipalityId = Lillehammer,
+                Address = "Brubakken 14, 2615 Lillehammer",
+                Phone = "992 69 600",
+                Email = "post@lillehammer.frivilligsentral.no",
+                Website = "https://lillehammer.frivilligsentral.no/",
+                LastVerified = VerifiedLavterskelInnlandet,
+                CreatedAt = SeededAtLavterskelInnlandet,
+                UpdatedAt = SeededAtLavterskelInnlandet,
+            },
+            new Resource
+            {
+                Id = 318,
+                Name = "Lillehammer Røde Kors",
+                MunicipalityId = Lillehammer,
+                Address = "Anne Mouruds veg 10 G, 2615 Lillehammer",
+                Phone = "415 80 011",
+                Email = "lillehammer@rodekors.org",
+                Website = "https://www.rodekors.no/lokalforeninger/oppland/lillehammer/",
+                LastVerified = VerifiedLavterskelInnlandet,
+                CreatedAt = SeededAtLavterskelInnlandet,
+                UpdatedAt = SeededAtLavterskelInnlandet,
+            },
+            new Resource
+            {
+                Id = 320,
+                Name = "Blå Kors gatenært Gjøvik (Kafe Kampen)",
+                IsLowThreshold = true,
+                MunicipalityId = Gjovik,
+                Address = "Øvre Torvgate 8, 2815 Gjøvik",
+                Phone = "61 17 04 80",
+                Website = "https://www.blakors.no/gatenaert/kampen/",
+                LastVerified = VerifiedLavterskelInnlandet,
+                CreatedAt = SeededAtLavterskelInnlandet,
+                UpdatedAt = SeededAtLavterskelInnlandet,
+            },
+            new Resource
+            {
+                Id = 321,
+                Name = "Fontenehuset Gjøvik",
+                IsLowThreshold = true,
+                Cost = ResourceCost.Free,
+                MunicipalityId = Gjovik,
+                Address = "Strandgata 38, 2821 Gjøvik",
+                Phone = "977 30 330",
+                Email = "post@fontenehusetgjovik.no",
+                Website = "https://www.fontenehusetgjovik.no/",
+                LastVerified = VerifiedLavterskelInnlandet,
+                CreatedAt = SeededAtLavterskelInnlandet,
+                UpdatedAt = SeededAtLavterskelInnlandet,
+            },
+            new Resource
+            {
+                Id = 322,
+                Name = "Gjøvik frivilligsentral avd. Sentrum",
+                MunicipalityId = Gjovik,
+                Address = "Øvre Torvgate 2, Gjøvik",
+                Phone = "61 15 85 55",
+                Email = "frivilligsentral@gjovik.kommune.no",
+                Website = "https://gjovik.frivilligsentral.no/",
+                LastVerified = VerifiedLavterskelInnlandet,
+                CreatedAt = SeededAtLavterskelInnlandet,
+                UpdatedAt = SeededAtLavterskelInnlandet,
+            },
+            new Resource
+            {
+                Id = 323,
+                Name = "Gjøvik frivilligsentral avd. Øverby (Øverbykafeen og Torsdagstreff)",
+                MunicipalityId = Gjovik,
+                Address = "Øverbyvegen 95, Gjøvik",
+                Phone = "61 15 85 55",
+                Email = "frivilligsentral@gjovik.kommune.no",
+                Website = "https://gjovik.frivilligsentral.no/overby",
+                LastVerified = VerifiedLavterskelInnlandet,
+                CreatedAt = SeededAtLavterskelInnlandet,
+                UpdatedAt = SeededAtLavterskelInnlandet,
+            },
+            new Resource
+            {
+                Id = 324,
+                Name = "PULS - ditt værested (Frelsesarmeen Gjøvik og Toten)",
+                MunicipalityId = Gjovik,
+                Address = "Bakkegata 14, 2821 Gjøvik",
+                Phone = "409 12 050",
+                Email = "puls@frelsesarmeen.no",
+                Website = "https://frelsesarmeen.no/korps/puls-ditt-vaerested",
+                LastVerified = VerifiedLavterskelInnlandet,
+                CreatedAt = SeededAtLavterskelInnlandet,
+                UpdatedAt = SeededAtLavterskelInnlandet,
+            },
+            new Resource
+            {
+                Id = 326,
+                Name = "Ung i Gjøvik (Ungdommens hus)",
+                MunicipalityId = Gjovik,
+                Address = "Trondhjemsvegen 8, 2821 Gjøvik",
+                Website = "https://www.gjovik.kommune.no/tjenester/barn-ungdom-og-familie/ung-i-gjovik/",
+                LastVerified = VerifiedLavterskelInnlandet,
+                CreatedAt = SeededAtLavterskelInnlandet,
+                UpdatedAt = SeededAtLavterskelInnlandet,
+            },
+            new Resource
+            {
+                Id = 327,
+                Name = "Hverdag - Mat & Mening",
+                MunicipalityId = Gjovik,
+                Address = "Mimes veg 3, 2817 Gjøvik",
+                Phone = "929 29 994",
+                Email = "post@ashverdag.no",
+                Website = "https://www.ashverdag.no/",
+                LastVerified = VerifiedLavterskelInnlandet,
+                CreatedAt = SeededAtLavterskelInnlandet,
+                UpdatedAt = SeededAtLavterskelInnlandet,
+            },
+            new Resource
+            {
+                Id = 328,
+                Name = "Norsktrening (Gjøvik Røde Kors)",
+                IsLowThreshold = true,
+                MunicipalityId = Gjovik,
+                Address = "Gjøvik Læringssenter, Teknologiveien 8, Kallerud, Gjøvik",
+                Email = "gjovik.rode.kors@gmail.com",
+                Website = "https://www.rodekors.no/lokalforeninger/oppland/gjovik/",
+                LastVerified = VerifiedLavterskelInnlandet,
+                CreatedAt = SeededAtLavterskelInnlandet,
+                UpdatedAt = SeededAtLavterskelInnlandet,
+            },
+            new Resource
+            {
+                Id = 329,
+                Name = "Solsia aktivitetshus",
+                Cost = ResourceCost.Free,
+                MunicipalityId = Ringsaker,
+                Address = "Nordåsveien 6, 2380 Brumunddal",
+                Phone = "907 78 510",
+                Website = "https://www.ringsaker.kommune.no/tjenester/helse-og-omsorg/psykisk-helse-og-rustjenester/kortvarig-psykisk-helsehjelp",
+                LastVerified = VerifiedLavterskelInnlandet,
+                CreatedAt = SeededAtLavterskelInnlandet,
+                UpdatedAt = SeededAtLavterskelInnlandet,
+            },
+            new Resource
+            {
+                Id = 330,
+                Name = "Mental Helse Ringsaker",
+                MunicipalityId = Ringsaker,
+                Address = "Sjurstuvegen 2B, 2383 Brumunddal",
+                Email = "ringsaker@mentalhelse.no",
+                Website = "https://mentalhelse.no/ringsaker/",
+                LastVerified = VerifiedLavterskelInnlandet,
+                CreatedAt = SeededAtLavterskelInnlandet,
+                UpdatedAt = SeededAtLavterskelInnlandet,
+            },
+            new Resource
+            {
+                Id = 331,
+                Name = "Brumunddal frivilligsentral",
+                Cost = ResourceCost.Free,
+                MunicipalityId = Ringsaker,
+                Address = "Sjurstuvegen 2B, 2383 Brumunddal",
+                Phone = "973 47 717",
+                Email = "brumunddal@frivillighet.no",
+                Website = "https://brumunddal.frivilligsentral.no/",
+                LastVerified = VerifiedLavterskelInnlandet,
+                CreatedAt = SeededAtLavterskelInnlandet,
+                UpdatedAt = SeededAtLavterskelInnlandet,
+            },
+            new Resource
+            {
+                Id = 332,
+                Name = "Moelv frivilligsentral",
+                MunicipalityId = Ringsaker,
+                Address = "Storgata 119, 2390 Moelv",
+                Phone = "974 34 918",
+                Email = "post@moelvfrivilligsentral.no",
+                Website = "https://moelvfrivilligsentral.no",
+                LastVerified = VerifiedLavterskelInnlandet,
+                CreatedAt = SeededAtLavterskelInnlandet,
+                UpdatedAt = SeededAtLavterskelInnlandet,
+            },
+            new Resource
+            {
+                Id = 333,
+                Name = "Ringsaker Røde Kors: Norsktrening",
+                IsLowThreshold = true,
+                MunicipalityId = Ringsaker,
+                Address = "Kilde Skole, Storgate 31, 2390 Moelv",
+                Email = "ringsaker@rodekors.org",
+                Website = "https://www.rodekors.no/lokalforeninger/hedmark/ringsaker/",
+                LastVerified = VerifiedLavterskelInnlandet,
+                CreatedAt = SeededAtLavterskelInnlandet,
+                UpdatedAt = SeededAtLavterskelInnlandet,
+            },
+            new Resource
+            {
+                Id = 334,
+                Name = "LHL Ringsaker: lavterskeltrim i Brumunddal",
+                IsLowThreshold = true,
+                Cost = ResourceCost.Free,
+                MunicipalityId = Ringsaker,
+                Address = "Buttekvern Aktivitetssenter, Buttekvernveien 1, Brumunddal",
+                Phone = "22 79 90 00",
+                Website = "https://www.lhl.no/lokallag/lhl-innlandet/lhl-ringsaker/fysisk-aktivitet-brumunddal77/",
+                LastVerified = VerifiedLavterskelInnlandet,
+                CreatedAt = SeededAtLavterskelInnlandet,
+                UpdatedAt = SeededAtLavterskelInnlandet,
+            },
+            new Resource
+            {
+                Id = 335,
+                Name = "Stangehjelpa aktivitetshus",
+                MunicipalityId = Stange,
+                Address = "Skolegata 13, 2335 Stange",
+                Phone = "911 65 956",
+                Website = "https://www.stange.kommune.no/helse-og-mestring/psykisk-helse-og-rus/stangehjelpa/voksne/stangehjelpa-aktivitetshus/",
+                LastVerified = VerifiedLavterskelInnlandet,
+                CreatedAt = SeededAtLavterskelInnlandet,
+                UpdatedAt = SeededAtLavterskelInnlandet,
+            },
+            new Resource
+            {
+                Id = 336,
+                Name = "Ottestad frivilligsentral",
+                MunicipalityId = Stange,
+                Address = "Kjonerudvegen 9, 2312 Ottestad (2. etasje Amtmannsbygget)",
+                Phone = "940 93 665",
+                Email = "ST-frivilligsentralen@stange.kommune.no",
+                Website = "https://www.stange.kommune.no/kultur-og-frivillighet/frivillighet/ottestad-frivilligsentral/",
+                LastVerified = VerifiedLavterskelInnlandet,
+                CreatedAt = SeededAtLavterskelInnlandet,
+                UpdatedAt = SeededAtLavterskelInnlandet,
+            },
+            new Resource
+            {
+                Id = 337,
+                Name = "Ungdomshuset i Ottestad",
+                IsLowThreshold = true,
+                Cost = ResourceCost.Free,
+                MunicipalityId = Stange,
+                Address = "Statsminister Otto Blehrs 2, 2312 Ottestad",
+                Website = "https://www.stange.kommune.no/kultur-og-frivillighet/aktiviteter-for-ungdom/",
+                LastVerified = VerifiedLavterskelInnlandet,
+                CreatedAt = SeededAtLavterskelInnlandet,
+                UpdatedAt = SeededAtLavterskelInnlandet,
+            },
+            new Resource
+            {
+                Id = 338,
+                Name = "Stange musikkverksted",
+                IsLowThreshold = true,
+                Cost = ResourceCost.Free,
+                MunicipalityId = Stange,
+                Address = "Skolegata 13, 2335 Stange",
+                Website = "https://www.stange.kommune.no/kultur-og-frivillighet/aktiviteter-for-ungdom/",
+                LastVerified = VerifiedLavterskelInnlandet,
+                CreatedAt = SeededAtLavterskelInnlandet,
+                UpdatedAt = SeededAtLavterskelInnlandet,
+            },
+            new Resource
+            {
+                Id = 339,
+                Name = "Løten Frivilligsentral",
+                MunicipalityId = Loten,
+                Address = "Stasjonsvegen 23, Bøndernes Hus, 2340 Løten",
+                Phone = "481 41 769",
+                Email = "post@loten.frivilligsentral.no",
+                Website = "https://loten.frivilligsentral.no/",
+                LastVerified = VerifiedLavterskelInnlandet,
+                CreatedAt = SeededAtLavterskelInnlandet,
+                UpdatedAt = SeededAtLavterskelInnlandet,
+            },
+            new Resource
+            {
+                Id = 340,
+                Name = "Ungdommens hus",
+                MunicipalityId = Loten,
+                Address = "Venslivegen 13, 2340 Løten",
+                Phone = "62 56 40 00",
+                Email = "post@loten.kommune.no",
+                Website = "https://www.loten.kommune.no/helse-sosial-og-familie/barn-unge-og-familie/ungdom/ungdommens-hus/",
+                LastVerified = VerifiedLavterskelInnlandet,
+                CreatedAt = SeededAtLavterskelInnlandet,
+                UpdatedAt = SeededAtLavterskelInnlandet,
+            },
+            new Resource
+            {
+                Id = 341,
+                Name = "Felles aktivitet i Løtenhallen",
+                MunicipalityId = Loten,
+                Address = "Løtenhallen",
+                Phone = "62 56 40 00",
+                Email = "post@loten.kommune.no",
+                Website = "https://www.loten.kommune.no/helse-sosial-og-familie/psykisk-helse-og-rustjenesten/aktiviteter-og-kurs/felles-aktivitet-i-lotenhallen/",
+                LastVerified = VerifiedLavterskelInnlandet,
+                CreatedAt = SeededAtLavterskelInnlandet,
+                UpdatedAt = SeededAtLavterskelInnlandet,
+            },
+            new Resource
+            {
+                Id = 342,
+                Name = "BUA Løten",
+                Cost = ResourceCost.Free,
+                MunicipalityId = Loten,
+                Address = "Skolevegen 6, 2340 Løten",
+                Phone = "990 80 167",
+                Email = "post@loten.kommune.no",
+                Website = "https://www.loten.kommune.no/kultur-og-aktivitet/fritidstilbud/bua-loten/",
+                LastVerified = VerifiedLavterskelInnlandet,
+                CreatedAt = SeededAtLavterskelInnlandet,
+                UpdatedAt = SeededAtLavterskelInnlandet,
+            },
+            new Resource
+            {
+                Id = 343,
+                Name = "Elverum frivilligsentral",
+                MunicipalityId = Elverum,
+                Address = "Lærerskolealleen 1, 2408 Elverum",
+                Phone = "62 43 64 55",
+                Email = "post@elverumfrivilligsentral.no",
+                Website = "https://elverum.frivilligsentral.no/",
+                LastVerified = VerifiedLavterskelInnlandet,
+                CreatedAt = SeededAtLavterskelInnlandet,
+                UpdatedAt = SeededAtLavterskelInnlandet,
+            },
+            new Resource
+            {
+                Id = 344,
+                Name = "Møteplassen Elverum",
+                MunicipalityId = Elverum,
+                Address = "Lærerskolealléen 1, 2408 Elverum",
+                Phone = "911 84 893",
+                Email = "post@moteplassen.elverum.no",
+                Website = "https://moteplassen.elverum.no/",
+                LastVerified = VerifiedLavterskelInnlandet,
+                CreatedAt = SeededAtLavterskelInnlandet,
+                UpdatedAt = SeededAtLavterskelInnlandet,
+            },
+            new Resource
+            {
+                Id = 345,
+                Name = "Treffpunktet (Møteplassen Elverum)",
+                IsLowThreshold = true,
+                MunicipalityId = Elverum,
+                Address = "Lærerskolealléen 1, 2408 Elverum",
+                Phone = "942 02 575",
+                Website = "https://moteplassen.elverum.no/index.php/treffpunkt",
+                LastVerified = VerifiedLavterskelInnlandet,
+                CreatedAt = SeededAtLavterskelInnlandet,
+                UpdatedAt = SeededAtLavterskelInnlandet,
+            },
+            new Resource
+            {
+                Id = 346,
+                Name = "Ungdommens hus",
+                Cost = ResourceCost.Free,
+                MunicipalityId = Elverum,
+                Address = "St. Olavsgate 6, 2414 Elverum",
+                Phone = "489 57 545",
+                Website = "https://www.elverum.kommune.no/vare-tjenester/barn-og-familie/ungdommens-hus/",
+                LastVerified = VerifiedLavterskelInnlandet,
+                CreatedAt = SeededAtLavterskelInnlandet,
+                UpdatedAt = SeededAtLavterskelInnlandet,
             });
 
         modelBuilder.Entity<ResourceTranslation>().HasData(
@@ -1272,6 +1980,7 @@ public static class SeedData
                 LanguageCode = "nb",
                 Description = "Gratis og døgnåpen telefontjeneste for alle som trenger noen å snakke med om det som er vanskelig. Du kan være anonym, og de som svarer har taushetsplikt.",
                 OpeningHours = "Døgnåpent",
+                CostNote = "116 123 er en gratis og døgnåpen telefontjeneste for alle som trenger noen å snakke med.",
             },
             new ResourceTranslation
             {
@@ -1280,6 +1989,7 @@ public static class SeedData
                 LanguageCode = "en",
                 Description = "A free 24-hour phone line for anyone who needs someone to talk to about what is difficult. You can stay anonymous, and everyone who answers is bound by confidentiality.",
                 OpeningHours = "Open 24 hours",
+                CostNote = "116 123 is a free, 24-hour phone service for anyone who needs someone to talk to.",
             },
             new ResourceTranslation
             {
@@ -1288,6 +1998,7 @@ public static class SeedData
                 LanguageCode = "nb",
                 Description = "Døgnåpen krisetelefon for deg som har det vanskelig eller tenker på selvmord. Tjenesten er anonym, og du trenger ikke ha en bestemt grunn for å ringe.",
                 OpeningHours = "Døgnåpent",
+                CostNote = "Kirkens SOS tar seg ikke betalt for tjenesten og tjener ingenting på tellerskrittene.",
             },
             new ResourceTranslation
             {
@@ -1296,6 +2007,7 @@ public static class SeedData
                 LanguageCode = "en",
                 Description = "A 24-hour crisis line for anyone in distress or having thoughts of suicide. The service is anonymous, and you do not need a particular reason to call.",
                 OpeningHours = "Open 24 hours",
+                CostNote = "Kirkens SOS does not charge for the service and earns nothing from the call charges.",
             },
             new ResourceTranslation
             {
@@ -1304,6 +2016,7 @@ public static class SeedData
                 LanguageCode = "nb",
                 Description = "Nasjonalt nummer som setter deg over til legevaktsentralen der du befinner deg, når fastlegen er stengt og du trenger hjelp raskt. Ved akutt livsfare skal du ringe 113.",
                 OpeningHours = "Døgnåpent",
+                CostNote = "Når du bruker tjenester fra legevakt må du betale en egenandel hvis du ikke har frikort.",
             },
             new ResourceTranslation
             {
@@ -1312,6 +2025,7 @@ public static class SeedData
                 LanguageCode = "en",
                 Description = "A national number that connects you to the out-of-hours medical service where you are, when your regular doctor is closed and you need help quickly. In a life-threatening emergency, call 113 instead.",
                 OpeningHours = "Open 24 hours",
+                CostNote = "When you use out-of-hours medical services you must pay a co-payment if you do not have an exemption card.",
             },
             new ResourceTranslation
             {
@@ -1320,6 +2034,7 @@ public static class SeedData
                 LanguageCode = "nb",
                 Description = "Gratis døgnåpen telefon for barn og unge som opplever vold, overgrep eller omsorgssvikt. Voksne som er bekymret for et barn kan også ringe.",
                 OpeningHours = "Døgnåpent",
+                CostNote = "Alarmtelefonen er en gratis tjeneste der du kan henvende deg anonymt.",
             },
             new ResourceTranslation
             {
@@ -1328,6 +2043,7 @@ public static class SeedData
                 LanguageCode = "en",
                 Description = "A free 24-hour phone line for children and young people experiencing violence, abuse or neglect. Adults who are worried about a child can call too.",
                 OpeningHours = "Open 24 hours",
+                CostNote = "The Alarm Phone is a free service where you can get in touch anonymously.",
             },
             new ResourceTranslation
             {
@@ -1336,6 +2052,7 @@ public static class SeedData
                 LanguageCode = "nb",
                 Description = "Hjelpelinje for deg som opplever vold eller overgrep i nære relasjoner. Også for pårørende og hjelpere, og du kan være helt anonym.",
                 OpeningHours = "Døgnåpent",
+                CostNote = "Helt gratis og anonymt.",
             },
             new ResourceTranslation
             {
@@ -1344,6 +2061,7 @@ public static class SeedData
                 LanguageCode = "en",
                 Description = "A helpline for anyone experiencing violence or abuse in a close relationship. It is also for relatives and professionals, and you can remain completely anonymous.",
                 OpeningHours = "Open 24 hours",
+                CostNote = "Completely free and anonymous.",
             },
             new ResourceTranslation
             {
@@ -1352,6 +2070,7 @@ public static class SeedData
                 LanguageCode = "nb",
                 Description = "Gratis veiledning for deg som har økonomiske problemer eller gjeld du ikke klarer å betjene. Du kan få hjelp til å få oversikt over økonomien og sette opp et realistisk budsjett.",
                 OpeningHours = "Hverdager 09:00–15:00",
+                CostNote = "Tjenesten er gratis, og du bør søke hjelp så tidlig som mulig.",
             },
             new ResourceTranslation
             {
@@ -1360,6 +2079,7 @@ public static class SeedData
                 LanguageCode = "en",
                 Description = "Free guidance for anyone with money problems or debt they cannot manage. You can get help mapping out your finances and building a budget you can actually live with.",
                 OpeningHours = "Weekdays 09:00–15:00",
+                CostNote = "The service is free, and you should seek help as early as possible.",
             },
             new ResourceTranslation
             {
@@ -1368,6 +2088,7 @@ public static class SeedData
                 LanguageCode = "nb",
                 Description = "Gratis rettshjelp fra jusstudenter i saker om blant annet husleie, gjeld, trygd, arbeid, utlendingsrett og fengsel. Du trenger ikke advokat for å ta kontakt.",
                 OpeningHours = "Mandag 17:00–20:00 og tirsdag 10:00–15:00",
+                CostNote = "Jussbuss gir gratis rettshjelp i enkeltsaker, og er drevet av jusstudenter.",
             },
             new ResourceTranslation
             {
@@ -1376,6 +2097,7 @@ public static class SeedData
                 LanguageCode = "en",
                 Description = "Free legal aid from law students in areas such as rent, debt, benefits, employment, immigration and prison law. You do not need a lawyer to get in touch.",
                 OpeningHours = "Monday 17:00–20:00 and Tuesday 10:00–15:00",
+                CostNote = "Jussbuss gives free legal aid in individual cases, and is run by law students.",
             },
             new ResourceTranslation
             {
@@ -1398,14 +2120,16 @@ public static class SeedData
                 Id = 17,
                 ResourceId = 9,
                 LanguageCode = "nb",
-                Description = "Rådgivning om vanskelige forhold på jobben, som konflikt, mobbing, sykefravær eller oppsigelse. Åpen for arbeidstakere, ledere, tillitsvalgte og arbeidssøkere. Velg tast 3 i menyen.",
+                Description = "Rådgivning om vanskelige forhold på jobben, som konflikt, mobbing, sykefravær eller oppsigelse. Åpen for arbeidstakere, ledere, tillitsvalgte og arbeidssøkere.",
+                OpeningHours = "Mandag, tirsdag, onsdag og fredag 08:30–16:00, torsdag 08:30–18:00",
             },
             new ResourceTranslation
             {
                 Id = 18,
                 ResourceId = 9,
                 LanguageCode = "en",
-                Description = "Advice about difficult situations at work, such as conflict, bullying, sick leave or dismissal. Open to employees, managers, union representatives and jobseekers. Choose option 3 in the menu.",
+                Description = "Advice about difficult situations at work, such as conflict, bullying, sick leave or dismissal. Open to employees, managers, union representatives and jobseekers.",
+                OpeningHours = "Monday, Tuesday, Wednesday and Friday 08:30–16:00, Thursday 08:30–18:00",
             },
             new ResourceTranslation
             {
@@ -1414,14 +2138,16 @@ public static class SeedData
                 LanguageCode = "nb",
                 Description = "Gratis tilbud om samtale, parterapi og mekling for familier, par og enkeltpersoner. Du trenger ingen henvisning for å bestille time.",
                 OpeningHours = "08:30–15:00, redusert om sommeren",
+                CostNote = "Tilbudet er gratis.",
             },
             new ResourceTranslation
             {
                 Id = 20,
                 ResourceId = 10,
                 LanguageCode = "en",
-                Description = "A free service offering counselling, couples therapy and mediation for families, couples and individuals. No referral is needed to book an appointment.",
+                Description = "A free service offering counseling, couples therapy and mediation for families, couples and individuals. No referral is needed to book an appointment.",
                 OpeningHours = "08:30–15:00, reduced in summer",
+                CostNote = "The service is free.",
             },
             new ResourceTranslation
             {
@@ -1446,14 +2172,16 @@ public static class SeedData
                 LanguageCode = "nb",
                 Description = "Gratis døgnåpent tilbud til kvinner, menn, barn og eldre som er utsatt for vold i nære relasjoner. Senteret tilbyr både beskyttet botilbud og samtaler for dem som ikke trenger å bo der.",
                 OpeningHours = "Døgnåpent",
+                CostNote = "Hamar interkommunale krisesenter er et gratis døgnåpent akuttsenter.",
             },
             new ResourceTranslation
             {
                 Id = 24,
                 ResourceId = 12,
                 LanguageCode = "en",
-                Description = "A free 24-hour service for women, men, children and older people affected by violence in close relationships. The centre offers both protected accommodation and counselling for those who do not need to stay.",
+                Description = "A free 24-hour service for women, men, children and older people affected by violence in close relationships. The center offers both protected accommodation and counseling for those who do not need to stay.",
                 OpeningHours = "Open 24 hours",
+                CostNote = "Hamar interkommunale krisesenter is a free 24-hour emergency center.",
             },
             new ResourceTranslation
             {
@@ -1468,7 +2196,7 @@ public static class SeedData
                 Id = 26,
                 ResourceId = 13,
                 LanguageCode = "en",
-                Description = "The municipality's service for adults with mental health or substance use difficulties, offering counselling, follow-up and practical everyday support. You can make contact yourself, without a doctor's referral.",
+                Description = "The municipality's service for adults with mental health or substance use difficulties, offering counseling, follow-up and practical everyday support. You can make contact yourself, without a doctor's referral.",
                 OpeningHours = "Daytime only",
             },
             new ResourceTranslation
@@ -1476,7 +2204,7 @@ public static class SeedData
                 Id = 27,
                 ResourceId = 14,
                 LanguageCode = "nb",
-                Description = "Barnevernets akuttberedskap på kveld, natt, helg og helligdager for barn og unge i akutte situasjoner. Både barn selv og voksne som er bekymret kan ringe.",
+                Description = "Barnevernvakt for henvendelser utenfor alminnelig kontortid. Du kan ringe for generelle råd og veiledning eller for å melde en bekymring.",
                 OpeningHours = "Kveld og natt 15:30–08:00, samt helger og helligdager",
             },
             new ResourceTranslation
@@ -1484,7 +2212,7 @@ public static class SeedData
                 Id = 28,
                 ResourceId = 14,
                 LanguageCode = "en",
-                Description = "The child welfare emergency service, staffed evenings, nights, weekends and public holidays for children and young people in urgent situations. Both children themselves and worried adults can call.",
+                Description = "The child welfare out-of-hours service, for enquiries outside normal office hours. You can call for general advice and guidance or to report a concern.",
                 OpeningHours = "Evenings and nights 15:30–08:00 plus weekends and holidays",
             },
             new ResourceTranslation
@@ -1494,6 +2222,7 @@ public static class SeedData
                 LanguageCode = "nb",
                 Description = "Korttidsbehandling for deg fra 16 år med lettere angst, depresjon, søvnvansker eller begynnende rusproblemer. Tilbudet er gratis, og du trenger ikke henvisning fra fastlegen.",
                 OpeningHours = "Mandag og onsdag 11:30–13:00",
+                CostNote = "Rask psykisk helsehjelp er et gratis og tidsavgrenset tilbud til deg fra 16 år som ønsker hjelp med begynnende og/eller lettere former for angst, depresjon, søvnvansker og alkohol-/rusproblemer.",
             },
             new ResourceTranslation
             {
@@ -1502,36 +2231,41 @@ public static class SeedData
                 LanguageCode = "en",
                 Description = "Short-term treatment for people aged 16 and over with mild anxiety, depression, sleep problems or early substance use difficulties. The service is free and needs no referral from your doctor.",
                 OpeningHours = "Monday and Wednesday 11:30–13:00",
+                CostNote = "Rask psykisk helsehjelp (rapid mental health help) is a free, time-limited service for you from age 16 who want help with early and/or milder forms of anxiety, depression, sleep problems and alcohol or drug problems.",
             },
             new ResourceTranslation
             {
                 Id = 31,
                 ResourceId = 16,
                 LanguageCode = "nb",
-                Description = "Krisesenter for kvinner, menn og barn som er utsatt for vold eller trusler om vold i nære relasjoner. Tilbudet er gratis, og du trenger ingen henvisning.",
+                Description = "Krisesenter for kvinner, menn og barn som er utsatt for vold i nære relasjoner. Tilbudet er gratis.",
+                OpeningHours = "Døgnåpent",
             },
             new ResourceTranslation
             {
                 Id = 32,
                 ResourceId = 16,
                 LanguageCode = "en",
-                Description = "A crisis centre for women, men and children affected by violence or threats of violence in close relationships. The service is free and needs no referral.",
+                Description = "A crisis center for women, men and children affected by violence in close relationships. The service is free.",
+                OpeningHours = "Open 24 hours",
             },
             new ResourceTranslation
             {
                 Id = 33,
                 ResourceId = 17,
                 LanguageCode = "nb",
-                Description = "Tilbud til bostedsløse med rus- eller psykiske helseutfordringer, der du først får en varig bolig og deretter oppfølging der du bor. Målet er en stabil bosituasjon uten krav om rusfrihet på forhånd.",
+                Description = "Støtte til å mestre eget boforhold for deg som er fylt 18 år og har langvarige utfordringer knyttet til rus og/eller psykisk lidelse. Teamet følger deg opp enten du bor i kommunal bolig, leier privat eller eier egen bolig. Teamet disponerer ikke boliger og tildeler ikke kommunale boliger. Søker du kommunal bolig, kan du skrive i søknaden at du ønsker vurdering av deltakelse i Housing First. Ta kontakt for en informasjonssamtale før du søker. Skal du delta, får du et vedtak.",
                 OpeningHours = "Hverdager 09:00–15:00",
+                CostNote = "Tilbudet er gratis.",
             },
             new ResourceTranslation
             {
                 Id = 34,
                 ResourceId = 17,
                 LanguageCode = "en",
-                Description = "A service for homeless people with substance use or mental health difficulties, where you first get permanent housing and then receive support where you live. The aim is a stable home without requiring sobriety first.",
+                Description = "Support to manage your own home for people aged 18 or over with long-term difficulties related to substance use and/or mental illness. The team follows you up whether you live in municipal housing, rent privately or own your home. The team does not hold or allocate municipal housing. If you apply for municipal housing, you can write in the application that you want to be assessed for Housing First. Get in touch for an information talk before you apply. If you join, you get a formal decision (vedtak).",
                 OpeningHours = "Weekdays 09:00–15:00",
+                CostNote = "The service is free.",
             },
             new ResourceTranslation
             {
@@ -1540,6 +2274,7 @@ public static class SeedData
                 LanguageCode = "nb",
                 Description = "Team som gir tett oppfølging til voksne med rusproblemer eller psykiske helseutfordringer i hverdagen. Teamet har lang åpningstid, også i helgene.",
                 OpeningHours = "Hver dag 09:00–21:00",
+                CostNote = "Våre tjenester er gratis.",
             },
             new ResourceTranslation
             {
@@ -1548,6 +2283,7 @@ public static class SeedData
                 LanguageCode = "en",
                 Description = "A team providing close everyday follow-up for adults with substance use or mental health difficulties. The team has long opening hours, including weekends.",
                 OpeningHours = "Every day 09:00–21:00",
+                CostNote = "Our services are free.",
             },
             new ResourceTranslation
             {
@@ -1584,16 +2320,18 @@ public static class SeedData
                 Id = 41,
                 ResourceId = 21,
                 LanguageCode = "nb",
-                Description = "Gratis døgnåpent tilbud til kvinner, menn og barn som er utsatt for vold i nære relasjoner, voldtekt eller tvangsekteskap. Adressen oppgis først når du tar kontakt, av hensyn til sikkerheten.",
+                Description = "Gratis døgnåpent tilbud til kvinner, menn og barn som er utsatt for vold i nære relasjoner. Adressen oppgis først når du tar kontakt, av hensyn til sikkerheten.",
                 OpeningHours = "Døgnåpent",
+                CostNote = "Tilbudet er gratis.",
             },
             new ResourceTranslation
             {
                 Id = 42,
                 ResourceId = 21,
                 LanguageCode = "en",
-                Description = "A free 24-hour service for women, men and children affected by violence in close relationships, rape or forced marriage. The address is only given when you make contact, for safety reasons.",
+                Description = "A free 24-hour service for women, men and children affected by violence in close relationships. The address is only given when you make contact, for safety reasons.",
                 OpeningHours = "Open 24 hours",
+                CostNote = "The service is free.",
             },
             new ResourceTranslation
             {
@@ -1615,7 +2353,7 @@ public static class SeedData
                 ResourceId = 101,
                 LanguageCode = "nb",
                 Description = "Nav-kontoret for innbyggere i Ringsaker, med hjelp til økonomisk sosialhjelp, arbeid, bolig og andre sosiale tjenester. Du kan møte opp uten avtale i drop-in-tiden, eller avtale time på forhånd.",
-                OpeningHours = "Mandag 12.00-14.00, onsdag 12.00-14.00, fredag 10.00-12.00",
+                OpeningHours = "Mandag 12:00–14:00, onsdag 12:00–14:00, fredag 10:00–12:00",
             },
             new ResourceTranslation
             {
@@ -1623,7 +2361,7 @@ public static class SeedData
                 ResourceId = 101,
                 LanguageCode = "en",
                 Description = "The Nav office for people living in Ringsaker, offering help with financial assistance, work, housing and other social services. You can come without an appointment during drop-in hours, or book a time in advance.",
-                OpeningHours = "Monday 12.00-14.00, Wednesday 12.00-14.00, Friday 10.00-12.00",
+                OpeningHours = "Monday 12:00–14:00, Wednesday 12:00–14:00, Friday 10:00–12:00",
             },
             new ResourceTranslation
             {
@@ -1631,15 +2369,15 @@ public static class SeedData
                 ResourceId = 102,
                 LanguageCode = "nb",
                 Description = "Kommunens tilbud til voksne med psykiske vansker eller rusproblemer, med samtaler, oppfølging og praktisk hjelp i hverdagen. Du kan få inntil fire samtaler uten henvisning.",
-                OpeningHours = "Kan kontaktes i tidsrommet 08-15.30",
+                OpeningHours = "Kan kontaktes i tidsrommet 08:00–15:30",
             },
             new ResourceTranslation
             {
                 Id = 48,
                 ResourceId = 102,
                 LanguageCode = "en",
-                Description = "The municipality's service for adults with mental health or substance use difficulties, offering counselling, follow-up and practical everyday support. You can have up to four conversations without a referral.",
-                OpeningHours = "Reachable between 08.00 and 15.30",
+                Description = "The municipality's service for adults with mental health or substance use difficulties, offering counseling, follow-up and practical everyday support. You can have up to four conversations without a referral.",
+                OpeningHours = "Reachable between 08:00 and 15:30",
             },
             new ResourceTranslation
             {
@@ -1647,7 +2385,7 @@ public static class SeedData
                 ResourceId = 103,
                 LanguageCode = "nb",
                 Description = "Kommunens barneverntjeneste, som tar imot bekymringsmeldinger og gir hjelp til barn, unge og familier som har det vanskelig. Du kan ringe for å drøfte en bekymring før du melder.",
-                OpeningHours = "Hverdager 08.00–15.30",
+                OpeningHours = "Hverdager 08:00–15:30",
             },
             new ResourceTranslation
             {
@@ -1655,23 +2393,23 @@ public static class SeedData
                 ResourceId = 103,
                 LanguageCode = "en",
                 Description = "The municipal child welfare service, which receives reports of concern and helps children, young people and families in difficulty. You can call to discuss a worry before making a formal report.",
-                OpeningHours = "Weekdays 08.00–15.30",
+                OpeningHours = "Weekdays 08:00–15:30",
             },
             new ResourceTranslation
             {
                 Id = 51,
                 ResourceId = 104,
                 LanguageCode = "nb",
-                Description = "Nav-kontoret for innbyggere i Stange, med hjelp til økonomisk sosialhjelp, arbeid, bolig og andre sosiale tjenester. Veiledningssenteret er åpent for selvbetjening, og du kan komme innom i drop-in-tiden.",
-                OpeningHours = "Drop-in mandag, onsdag og fredag 10.00-12.00; selvbetjening hverdager 09.00-14.30",
+                Description = "Nav-kontoret for innbyggere i Stange, med hjelp til økonomisk sosialhjelp, arbeid, bolig og andre sosiale tjenester. Veiledningssenteret er åpent for selvbetjening.",
+                OpeningHours = "Selvbetjent mottak mandag, tirsdag, torsdag og fredag 09:00–14:30 og onsdag 12:00–14:30; betjent mottak onsdag 09:00–12:00",
             },
             new ResourceTranslation
             {
                 Id = 52,
                 ResourceId = 104,
                 LanguageCode = "en",
-                Description = "The Nav office for people living in Stange, offering help with financial assistance, work, housing and other social services. The guidance centre is open for self-service, and you can come by during drop-in hours.",
-                OpeningHours = "Drop-in Monday, Wednesday and Friday 10.00-12.00; self-service weekdays 09.00-14.30",
+                Description = "The Nav office for people living in Stange, offering help with financial assistance, work, housing and other social services. The guidance center is open for self-service.",
+                OpeningHours = "Self-service reception Monday, Tuesday, Thursday and Friday 09:00–14:30 and Wednesday 12:00–14:30; staffed reception Wednesday 09:00–12:00",
             },
             new ResourceTranslation
             {
@@ -1679,7 +2417,8 @@ public static class SeedData
                 ResourceId = 105,
                 LanguageCode = "nb",
                 Description = "Stange kommunes samlede lavterskeltilbud innen psykisk helse og rus, for både barn, unge og voksne. Du trenger ingen henvisning, og kan ta kontakt selv i telefontiden.",
-                OpeningHours = "Telefontid hverdager 09.00-15.00 (stengt 11.00-11.45)",
+                OpeningHours = "Telefontid hverdager 09:00–15:00 (stengt 11:00–11:45)",
+                CostNote = "Det er gratis å motta hjelp hos oss.",
             },
             new ResourceTranslation
             {
@@ -1687,7 +2426,8 @@ public static class SeedData
                 ResourceId = 105,
                 LanguageCode = "en",
                 Description = "Stange municipality's combined low-threshold service for mental health and substance use, for children, young people and adults alike. No referral is needed, and you can get in touch yourself during phone hours.",
-                OpeningHours = "Phone hours weekdays 09.00-15.00 (closed 11.00-11.45)",
+                OpeningHours = "Phone hours weekdays 09:00–15:00 (closed 11:00–11:45)",
+                CostNote = "It is free to receive help from us.",
             },
             new ResourceTranslation
             {
@@ -1695,7 +2435,8 @@ public static class SeedData
                 ResourceId = 106,
                 LanguageCode = "nb",
                 Description = "Kommunens telefon for deg som står i en akutt psykisk krise og trenger noen å snakke med nå. På dagtid settes du over til Stangehjelpa, og i helgene til det interkommunale kriseteamet.",
-                OpeningHours = "Hverdager til 15.30 (16.00 fredag) settes over til Stangehjelpa",
+                OpeningHours = "Hverdager til 15:30 (16:00 fredag) settes over til Stangehjelpa",
+                CostNote = "Kriseteam tilbyr gratis hjelp og støtte etter spesielt vanskelige hendelser.",
             },
             new ResourceTranslation
             {
@@ -1703,7 +2444,8 @@ public static class SeedData
                 ResourceId = 106,
                 LanguageCode = "en",
                 Description = "The municipality's line for anyone in an acute mental health crisis who needs to talk to someone now. During the day you are put through to Stangehjelpa, and at weekends to the intermunicipal crisis team.",
-                OpeningHours = "Weekdays until 15.30 (16.00 on Fridays) the call goes through to Stangehjelpa",
+                OpeningHours = "Weekdays until 15:30 (16:00 on Fridays) the call goes through to Stangehjelpa",
+                CostNote = "The crisis team offers free help and support after especially difficult events.",
             },
             new ResourceTranslation
             {
@@ -1711,7 +2453,7 @@ public static class SeedData
                 ResourceId = 107,
                 LanguageCode = "nb",
                 Description = "Kommunens barneverntjeneste, som tar imot bekymringsmeldinger og følger opp barn, unge og familier. Vakttelefonen er bemannet på dagtid i ukedagene.",
-                OpeningHours = "Vakttelefon mandag–fredag 08.30–15.30",
+                OpeningHours = "Vakttelefon mandag–fredag 08:30–15:00",
             },
             new ResourceTranslation
             {
@@ -1719,7 +2461,7 @@ public static class SeedData
                 ResourceId = 107,
                 LanguageCode = "en",
                 Description = "The municipal child welfare service, which receives reports of concern and follows up children, young people and families. The duty phone is staffed during weekday daytime hours.",
-                OpeningHours = "Duty phone Monday–Friday 08.30–15.30",
+                OpeningHours = "Duty phone Monday–Friday 08:30–15:00",
             },
             new ResourceTranslation
             {
@@ -1738,7 +2480,7 @@ public static class SeedData
                 Id = 60,
                 ResourceId = 108,
                 LanguageCode = "en",
-                Description = "The Nav office for people living in Løten, offering help with work, financial assistance, housing and managing your own money. The guidance centre has computers you can use, and you can book a meeting with an adviser.",
+                Description = "The Nav office for people living in Løten, offering help with work, financial assistance, housing and managing your own money. The guidance center has computers you can use, and you can book a meeting with an adviser.",
             },
             new ResourceTranslation
             {
@@ -1746,15 +2488,17 @@ public static class SeedData
                 ResourceId = 109,
                 LanguageCode = "nb",
                 Description = "Gratis økonomisk rådgivning for deg som sliter med gjeld eller ikke får budsjettet til å gå opp. Rådgiveren hjelper deg med å få oversikt og ser på muligheter som refinansiering eller gjeldsordning.",
-                OpeningHours = "Mandag, onsdag og fredag 09.00 – 15.00; tirsdag og torsdag 09.00 – 13.00",
+                OpeningHours = "Mandag, onsdag og fredag 09:00–15:00; tirsdag og torsdag 09:00–13:00",
+                CostNote = "Dette er en gratis tjeneste vi tilbyr personer som oppholder seg i Løten kommune, som har behov for det.",
             },
             new ResourceTranslation
             {
                 Id = 62,
                 ResourceId = 109,
                 LanguageCode = "en",
-                Description = "Free financial counselling for anyone struggling with debt or unable to make the budget add up. The adviser helps you get an overview and looks at options such as refinancing or a debt settlement.",
-                OpeningHours = "Monday, Wednesday and Friday 09.00 – 15.00; Tuesday and Thursday 09.00 – 13.00",
+                Description = "Free financial counseling for anyone struggling with debt or unable to make the budget add up. The adviser helps you get an overview and looks at options such as refinancing or a debt settlement.",
+                OpeningHours = "Monday, Wednesday and Friday 09:00–15:00; Tuesday and Thursday 09:00–13:00",
+                CostNote = "This is a free service we offer to people who are staying in Løten kommune and who need it.",
             },
             new ResourceTranslation
             {
@@ -1762,7 +2506,8 @@ public static class SeedData
                 ResourceId = 110,
                 LanguageCode = "nb",
                 Description = "Kommunens team for voksne med psykiske vansker, rusproblemer eller begge deler. Krisetelefonen er åpen på dagtid i ukedagene, og bemannes av teamet selv.",
-                OpeningHours = "Krisetelefon mandag – fredag kl. 08.00-15.00",
+                OpeningHours = "Krisetelefon mandag – fredag kl. 08:00–15:00",
+                CostNote = "Tjenesten er gratis.",
             },
             new ResourceTranslation
             {
@@ -1770,7 +2515,8 @@ public static class SeedData
                 ResourceId = 110,
                 LanguageCode = "en",
                 Description = "The municipality's team for adults with mental health difficulties, substance use problems or both. The crisis line is open during weekday daytime hours and is staffed by the team itself.",
-                OpeningHours = "Crisis line Monday – Friday 08.00-15.00",
+                OpeningHours = "Crisis line Monday – Friday 08:00–15:00",
+                CostNote = "The service is free.",
             },
             new ResourceTranslation
             {
@@ -1778,7 +2524,7 @@ public static class SeedData
                 ResourceId = 111,
                 LanguageCode = "nb",
                 Description = "Kommunens barneverntjeneste, som tar imot bekymringsmeldinger og gir hjelp til barn, unge og familier. Resepsjonen kan svare på spørsmål og sette deg i kontakt med rett person.",
-                OpeningHours = "Mandag - fredag kl. 08:00-15:30",
+                OpeningHours = "Mandag - fredag kl. 08:00–15:30",
             },
             new ResourceTranslation
             {
@@ -1786,7 +2532,7 @@ public static class SeedData
                 ResourceId = 111,
                 LanguageCode = "en",
                 Description = "The municipal child welfare service, which receives reports of concern and helps children, young people and families. Reception can answer questions and put you through to the right person.",
-                OpeningHours = "Monday - Friday 08:00-15:30",
+                OpeningHours = "Monday - Friday 08:00–15:30",
             },
             new ResourceTranslation
             {
@@ -1794,7 +2540,8 @@ public static class SeedData
                 ResourceId = 112,
                 LanguageCode = "nb",
                 Description = "Gratis korttidsbehandling for deg fra 16 år med lettere angst, nedstemthet, stress eller søvnvansker. Hjelpen gis ofte over telefon, med veiledet selvhjelp, og du trenger ingen henvisning.",
-                OpeningHours = "kl. 08.00-15.30",
+                OpeningHours = "kl. 08:00–15:30",
+                CostNote = "Rask psykisk helsehjelp er gratis hjelp for deg over 16 år med milde til moderate psykiske plager.",
             },
             new ResourceTranslation
             {
@@ -1802,23 +2549,24 @@ public static class SeedData
                 ResourceId = 112,
                 LanguageCode = "en",
                 Description = "Free short-term treatment for people aged 16 and over with mild anxiety, low mood, stress or sleep problems. Help is often given by phone, using guided self-help, and no referral is needed.",
-                OpeningHours = "08.00-15.30",
+                OpeningHours = "08:00–15:30",
+                CostNote = "Rask psykisk helsehjelp is free help for you over 16 years with mild to moderate mental health problems.",
             },
             new ResourceTranslation
             {
                 Id = 69,
                 ResourceId = 113,
                 LanguageCode = "nb",
-                Description = "Nav-kontoret for innbyggere i Elverum, med hjelp til arbeid, økonomisk sosialhjelp, bolig og sosiale tjenester. Er du i en krisesituasjon uten penger til mat, medisin eller strøm, skal du ta kontakt med en gang. Merk: mottaket er midlertidig stengt for ombygging (ca. 12 uker fra 3. august 2026) — ring eller bruk nav.no i denne perioden.",
-                OpeningHours = "Telefontid hverdager kl. 09 - 15",
+                Description = "Nav-kontoret for innbyggere i Elverum, med hjelp til arbeid, økonomisk sosialhjelp, bolig og sosiale tjenester. Er du i en krisesituasjon uten penger til mat, medisin eller strøm, skal du ta kontakt med en gang.",
+                OpeningHours = "Telefontid hverdager kl. 09:00–15:00",
             },
             new ResourceTranslation
             {
                 Id = 70,
                 ResourceId = 113,
                 LanguageCode = "en",
-                Description = "The Nav office for people living in Elverum, offering help with work, financial assistance, housing and social services. If you are in a crisis with no money for food, medicine or electricity, get in touch straight away. Note: the reception is temporarily closed for renovation (about 12 weeks from 3 August 2026) — call or use nav.no during this period.",
-                OpeningHours = "Phone hours weekdays 09.00 - 15.00",
+                Description = "The Nav office for people living in Elverum, offering help with work, financial assistance, housing and social services. If you are in a crisis with no money for food, medicine or electricity, get in touch straight away.",
+                OpeningHours = "Phone hours weekdays 09:00–15:00",
             },
             new ResourceTranslation
             {
@@ -1826,7 +2574,7 @@ public static class SeedData
                 ResourceId = 114,
                 LanguageCode = "nb",
                 Description = "Kommunens barneverntjeneste, som tar imot bekymringsmeldinger og følger opp barn, unge og familier som trenger hjelp. Både barn selv og voksne som er bekymret kan ta kontakt.",
-                OpeningHours = "Mandag - fredag kl. 08 - 15",
+                OpeningHours = "Mandag - fredag kl. 08:00–15:00",
             },
             new ResourceTranslation
             {
@@ -1834,7 +2582,7 @@ public static class SeedData
                 ResourceId = 114,
                 LanguageCode = "en",
                 Description = "The municipal child welfare service, which receives reports of concern and follows up children, young people and families who need help. Both children themselves and worried adults can get in touch.",
-                OpeningHours = "Monday - Friday 08.00 - 15.00",
+                OpeningHours = "Monday - Friday 08:00–15:00",
             },
             new ResourceTranslation
             {
@@ -1842,6 +2590,7 @@ public static class SeedData
                 ResourceId = 115,
                 LanguageCode = "nb",
                 Description = "Kommunens lavterskeltilbud til voksne med rusproblemer eller psykiske helseutfordringer, med samtaler og oppfølging. Tilbudet er gratis, og du kan ta kontakt selv.",
+                CostNote = "Våre tjenester er gratis.",
             },
             new ResourceTranslation
             {
@@ -1849,6 +2598,7 @@ public static class SeedData
                 ResourceId = 115,
                 LanguageCode = "en",
                 Description = "The municipality's low-threshold service for adults with substance use or mental health difficulties, offering conversations and follow-up. The service is free and you can make contact yourself.",
+                CostNote = "Our services are free.",
             },
             new ResourceTranslation
             {
@@ -1856,7 +2606,7 @@ public static class SeedData
                 ResourceId = 116,
                 LanguageCode = "nb",
                 Description = "Akutteam i spesialisthelsetjenesten for deg som står i en alvorlig psykisk krise og trenger rask vurdering. Teamet kan komme til deg, og er tilgjengelig på dagtid i ukedagene.",
-                OpeningHours = "Mandag – fredag kl. 07.30 - 15.30",
+                OpeningHours = "Mandag – fredag kl. 07:30–15:30",
             },
             new ResourceTranslation
             {
@@ -1864,7 +2614,7 @@ public static class SeedData
                 ResourceId = 116,
                 LanguageCode = "en",
                 Description = "An acute team within the specialist health service for people in a serious mental health crisis who need a rapid assessment. The team can come to you and is available during weekday daytime hours.",
-                OpeningHours = "Monday – Friday 07.30 - 15.30",
+                OpeningHours = "Monday – Friday 07:30–15:30",
             },
             new ResourceTranslation
             {
@@ -1872,13 +2622,15 @@ public static class SeedData
                 ResourceId = 117,
                 LanguageCode = "nb",
                 Description = "Ressurssenter for deg som har opplevd seksuelle overgrep, og for pårørende. Du kan få samtaler og støtte gratis, uten henvisning og uten å ha anmeldt forholdet.",
+                CostNote = "Tilbudet er gratis for innbyggerne på grunn av kommunens samarbeidsavtale med senteret, og det er kort ventetid.",
             },
             new ResourceTranslation
             {
                 Id = 78,
                 ResourceId = 117,
                 LanguageCode = "en",
-                Description = "A resource centre for people who have experienced sexual abuse, and for their relatives. You can get conversations and support free of charge, without a referral and without having reported it.",
+                Description = "A resource center for people who have experienced sexual abuse, and for their relatives. You can get conversations and support free of charge, without a referral and without having reported it.",
+                CostNote = "The service is free for residents because of the municipality's cooperation agreement with the center, and the waiting time is short.",
             },
             new ResourceTranslation
             {
@@ -1886,13 +2638,15 @@ public static class SeedData
                 ResourceId = 118,
                 LanguageCode = "nb",
                 Description = "Ressurssenter for deg som har opplevd seksuelle overgrep eller incest, og for pårørende. Tilbudet er gratis, og du trenger ingen henvisning.",
+                CostNote = "Vi er et tverrfaglig, gratis og lavterskel hjelpetilbud og støttesenter for utsatte av seksuelle overgrep og deres pårørende.",
             },
             new ResourceTranslation
             {
                 Id = 80,
                 ResourceId = 118,
                 LanguageCode = "en",
-                Description = "A resource centre for people who have experienced sexual abuse or incest, and for their relatives. The service is free and no referral is needed.",
+                Description = "A resource center for people who have experienced sexual abuse or incest, and for their relatives. The service is free and no referral is needed.",
+                CostNote = "We are a multidisciplinary, free and low-threshold help service and support center for people subjected to sexual abuse and their relatives.",
             },
             new ResourceTranslation
             {
@@ -1900,7 +2654,7 @@ public static class SeedData
                 ResourceId = 119,
                 LanguageCode = "nb",
                 Description = "Statens virkemiddel i boligpolitikken, med bostøtte til deg som har lav inntekt og høye boutgifter, og startlån og tilskudd til å kjøpe eller beholde bolig. Startlån søker du om gjennom kommunen din.",
-                OpeningHours = "Mandag - fredag, kl. 08.00 - 15.45 (15. september - 14. mai); mandag - fredag, kl. 08.00 - 15.00 (15. mai - 14. september)",
+                OpeningHours = "Mandag - fredag, kl. 08:00–15:45 (15. september - 14. mai); mandag - fredag, kl. 08:00–15:00 (15. mai - 14. september)",
             },
             new ResourceTranslation
             {
@@ -1908,7 +2662,7 @@ public static class SeedData
                 ResourceId = 119,
                 LanguageCode = "en",
                 Description = "The state housing bank, with housing benefit for people on low incomes with high housing costs, and start-up loans and grants to buy or keep a home. Start-up loans are applied for through your municipality.",
-                OpeningHours = "Monday - Friday 08.00 - 15.45 (15 September - 14 May); Monday - Friday 08.00 - 15.00 (15 May - 14 September)",
+                OpeningHours = "Monday - Friday 08:00–15:45 (15 September - 14 May); Monday - Friday 08:00–15:00 (15 May - 14 September)",
             },
             new ResourceTranslation
             {
@@ -1916,7 +2670,7 @@ public static class SeedData
                 ResourceId = 120,
                 LanguageCode = "nb",
                 Description = "Statlig etat med ansvar for skatt, skattemelding og Folkeregisteret. Hit henvender du deg om skattekort, restskatt, flytting, navneendring og attester fra folkeregisteret.",
-                OpeningHours = "Åpningstiden vår er 09:00–14:30 alle hverdager",
+                OpeningHours = "Åpningstiden vår er 09:00–15:00 alle hverdager",
             },
             new ResourceTranslation
             {
@@ -1924,7 +2678,7 @@ public static class SeedData
                 ResourceId = 120,
                 LanguageCode = "en",
                 Description = "The national tax administration, responsible for tax, tax returns and the National Population Register. Contact them about tax cards, underpaid tax, changes of address, name changes and registry certificates.",
-                OpeningHours = "Open 09:00–14:30 every weekday",
+                OpeningHours = "Open 09:00–15:00 every weekday",
             },
             new ResourceTranslation
             {
@@ -1932,7 +2686,8 @@ public static class SeedData
                 ResourceId = 121,
                 LanguageCode = "nb",
                 Description = "Gratis og anonymt samtaletilbud for barn og unge under 18 år, på telefon, chat og e-post. Du kan snakke med en voksen om akkurat det du har på hjertet, uansett hvor stort eller lite det er.",
-                OpeningHours = "Åpent alle dager, hele året, kl. 14-22 (jule- og sommerferie 16-22)",
+                OpeningHours = "Åpent alle dager, hele året, kl. 14:00–22:00 (jule- og sommerferie 16:00–22:00)",
+                CostNote = "Tilbudet er gratis og du kan være anonym.",
             },
             new ResourceTranslation
             {
@@ -1940,7 +2695,8 @@ public static class SeedData
                 ResourceId = 121,
                 LanguageCode = "en",
                 Description = "A free and anonymous talking service for children and young people under 18, by phone, chat and email. You can talk to an adult about whatever is on your mind, however big or small.",
-                OpeningHours = "Open every day, all year, 14.00-22.00 (16.00-22.00 during the Christmas and summer holidays)",
+                OpeningHours = "Open every day, all year, 14:00–22:00 (16:00–22:00 during the Christmas and summer holidays)",
+                CostNote = "The service is free and you can be anonymous.",
             },
             new ResourceTranslation
             {
@@ -1948,6 +2704,7 @@ public static class SeedData
                 ResourceId = 122,
                 LanguageCode = "nb",
                 Description = "Mental Helses nettsted der du kan skrive anonymt om det som er vanskelig, i chat eller i forum. Du kan lese om temaer som ensomhet, angst, depresjon og økonomi, og få svar fra andre.",
+                CostNote = "Ta kontakt med våre gratis og anonyme svartjenester: Hjelpetelefonen, Arbeidslivstelefonen, Sidetmedord.no eller Foreldresupport.",
             },
             new ResourceTranslation
             {
@@ -1955,6 +2712,7 @@ public static class SeedData
                 ResourceId = 122,
                 LanguageCode = "en",
                 Description = "Mental Helse's website where you can write anonymously about what is difficult, in chat or on the forum. You can read about topics such as loneliness, anxiety, depression and money, and get replies from others.",
+                CostNote = "Get in touch with our free and anonymous answer services: Hjelpetelefonen, Arbeidslivstelefonen, Sidetmedord.no or Foreldresupport.",
             },
             new ResourceTranslation
             {
@@ -1962,7 +2720,7 @@ public static class SeedData
                 ResourceId = 201,
                 LanguageCode = "nb",
                 Description = "Nav-kontoret for deg som bor i bydel Alna, med hjelp til økonomisk sosialhjelp, arbeid, bolig og andre sosiale tjenester. Du kan møte opp uten avtale i åpningstiden.",
-                OpeningHours = "Drop-in mandag–fredag 11.00–15.00. Telefontid hverdager 9–15",
+                OpeningHours = "Drop-in mandag–fredag 11:00–15:00. Telefontid hverdager 09:00–15:00",
             },
             new ResourceTranslation
             {
@@ -1970,7 +2728,7 @@ public static class SeedData
                 ResourceId = 201,
                 LanguageCode = "en",
                 Description = "The Nav office for people living in the Alna district, with help on financial assistance, work, housing and other social services. You can come without an appointment during opening hours.",
-                OpeningHours = "Drop-in Monday–Friday 11.00–15.00. Phone hours weekdays 9–15",
+                OpeningHours = "Drop-in Monday–Friday 11:00–15:00. Phone hours weekdays 09:00–15:00",
             },
             new ResourceTranslation
             {
@@ -1978,7 +2736,7 @@ public static class SeedData
                 ResourceId = 202,
                 LanguageCode = "nb",
                 Description = "Nav-kontoret for deg som bor i bydel Bjerke, med hjelp til økonomisk sosialhjelp, arbeid, bolig og andre sosiale tjenester. Du kan møte opp uten avtale i åpningstiden.",
-                OpeningHours = "Drop-in mandag–fredag 11.00–15.00. Telefontid hverdager 9–15",
+                OpeningHours = "Drop-in mandag–fredag 11:00–15:00. Telefontid hverdager 09:00–15:00",
             },
             new ResourceTranslation
             {
@@ -1986,7 +2744,7 @@ public static class SeedData
                 ResourceId = 202,
                 LanguageCode = "en",
                 Description = "The Nav office for people living in the Bjerke district, with help on financial assistance, work, housing and other social services. You can come without an appointment during opening hours.",
-                OpeningHours = "Drop-in Monday–Friday 11.00–15.00. Phone hours weekdays 9–15",
+                OpeningHours = "Drop-in Monday–Friday 11:00–15:00. Phone hours weekdays 09:00–15:00",
             },
             new ResourceTranslation
             {
@@ -1994,7 +2752,7 @@ public static class SeedData
                 ResourceId = 203,
                 LanguageCode = "nb",
                 Description = "Nav-kontoret for deg som bor i bydel Frogner, med hjelp til økonomisk sosialhjelp, arbeid, bolig og andre sosiale tjenester. Du kan møte opp uten avtale i åpningstiden.",
-                OpeningHours = "Drop-in mandag–fredag 11.00–15.00. Telefontid hverdager 9–15",
+                OpeningHours = "Drop-in mandag–fredag 11:00–15:00. Telefontid hverdager 09:00–15:00",
             },
             new ResourceTranslation
             {
@@ -2002,7 +2760,7 @@ public static class SeedData
                 ResourceId = 203,
                 LanguageCode = "en",
                 Description = "The Nav office for people living in the Frogner district, with help on financial assistance, work, housing and other social services. You can come without an appointment during opening hours.",
-                OpeningHours = "Drop-in Monday–Friday 11.00–15.00. Phone hours weekdays 9–15",
+                OpeningHours = "Drop-in Monday–Friday 11:00–15:00. Phone hours weekdays 09:00–15:00",
             },
             new ResourceTranslation
             {
@@ -2010,7 +2768,7 @@ public static class SeedData
                 ResourceId = 204,
                 LanguageCode = "nb",
                 Description = "Nav-kontoret for deg som bor i bydel Gamle Oslo, med hjelp til økonomisk sosialhjelp, arbeid, bolig og andre sosiale tjenester. Du kan møte opp uten avtale i åpningstiden.",
-                OpeningHours = "Drop-in mandag–fredag 11.00–15.00. Telefontid hverdager 9–15",
+                OpeningHours = "Drop-in mandag–fredag 11:00–15:00. Telefontid hverdager 09:00–15:00",
             },
             new ResourceTranslation
             {
@@ -2018,7 +2776,7 @@ public static class SeedData
                 ResourceId = 204,
                 LanguageCode = "en",
                 Description = "The Nav office for people living in the Gamle Oslo district, with help on financial assistance, work, housing and other social services. You can come without an appointment during opening hours.",
-                OpeningHours = "Drop-in Monday–Friday 11.00–15.00. Phone hours weekdays 9–15",
+                OpeningHours = "Drop-in Monday–Friday 11:00–15:00. Phone hours weekdays 09:00–15:00",
             },
             new ResourceTranslation
             {
@@ -2026,7 +2784,7 @@ public static class SeedData
                 ResourceId = 205,
                 LanguageCode = "nb",
                 Description = "Nav-kontoret for deg som bor i bydel Grorud, med hjelp til økonomisk sosialhjelp, arbeid, bolig og andre sosiale tjenester. Du kan møte opp uten avtale i åpningstiden.",
-                OpeningHours = "Drop-in mandag–fredag 11.00–15.00. Telefontid hverdager 9–15",
+                OpeningHours = "Drop-in mandag–fredag 11:00–15:00. Telefontid hverdager 09:00–15:00",
             },
             new ResourceTranslation
             {
@@ -2034,7 +2792,7 @@ public static class SeedData
                 ResourceId = 205,
                 LanguageCode = "en",
                 Description = "The Nav office for people living in the Grorud district, with help on financial assistance, work, housing and other social services. You can come without an appointment during opening hours.",
-                OpeningHours = "Drop-in Monday–Friday 11.00–15.00. Phone hours weekdays 9–15",
+                OpeningHours = "Drop-in Monday–Friday 11:00–15:00. Phone hours weekdays 09:00–15:00",
             },
             new ResourceTranslation
             {
@@ -2042,7 +2800,7 @@ public static class SeedData
                 ResourceId = 206,
                 LanguageCode = "nb",
                 Description = "Nav-kontoret for deg som bor i bydel Grünerløkka. Kontoret hjelper med arbeid, nødhjelp, økonomisk rådgivning, bolig, flyktningtjeneste og oppfølging ved rusproblemer.",
-                OpeningHours = "Drop-in mandag–fredag 11.00–15.00. Telefontid hverdager 9–15",
+                OpeningHours = "Drop-in mandag–fredag 11:00–15:00. Telefontid hverdager 09:00–15:00",
             },
             new ResourceTranslation
             {
@@ -2050,7 +2808,7 @@ public static class SeedData
                 ResourceId = 206,
                 LanguageCode = "en",
                 Description = "The Nav office for people living in the Grünerløkka district. The office helps with work, emergency assistance, money advice, housing, refugee services and substance use follow-up.",
-                OpeningHours = "Drop-in Monday–Friday 11.00–15.00. Phone hours weekdays 9–15",
+                OpeningHours = "Drop-in Monday–Friday 11:00–15:00. Phone hours weekdays 09:00–15:00",
             },
             new ResourceTranslation
             {
@@ -2058,7 +2816,7 @@ public static class SeedData
                 ResourceId = 207,
                 LanguageCode = "nb",
                 Description = "Nav-kontoret for deg som bor i bydel Nordre Aker, med hjelp til økonomisk sosialhjelp, arbeid, bolig og andre sosiale tjenester. Du kan møte opp uten avtale i åpningstiden.",
-                OpeningHours = "Drop-in mandag–fredag 11.00–15.00. Telefontid hverdager 9–15",
+                OpeningHours = "Drop-in mandag–fredag 11:00–15:00. Telefontid hverdager 09:00–15:00",
             },
             new ResourceTranslation
             {
@@ -2066,7 +2824,7 @@ public static class SeedData
                 ResourceId = 207,
                 LanguageCode = "en",
                 Description = "The Nav office for people living in the Nordre Aker district, with help on financial assistance, work, housing and other social services. You can come without an appointment during opening hours.",
-                OpeningHours = "Drop-in Monday–Friday 11.00–15.00. Phone hours weekdays 9–15",
+                OpeningHours = "Drop-in Monday–Friday 11:00–15:00. Phone hours weekdays 09:00–15:00",
             },
             new ResourceTranslation
             {
@@ -2074,7 +2832,7 @@ public static class SeedData
                 ResourceId = 208,
                 LanguageCode = "nb",
                 Description = "Nav-kontoret for deg som bor i bydel Nordstrand, med hjelp til økonomisk sosialhjelp, arbeid, bolig og andre sosiale tjenester. Du kan møte opp uten avtale i åpningstiden.",
-                OpeningHours = "Drop-in mandag–fredag 11.00–15.00. Telefontid hverdager 9–15",
+                OpeningHours = "Drop-in mandag–fredag 11:00–15:00. Telefontid hverdager 09:00–15:00",
             },
             new ResourceTranslation
             {
@@ -2082,23 +2840,23 @@ public static class SeedData
                 ResourceId = 208,
                 LanguageCode = "en",
                 Description = "The Nav office for people living in the Nordstrand district, with help on financial assistance, work, housing and other social services. You can come without an appointment during opening hours.",
-                OpeningHours = "Drop-in Monday–Friday 11.00–15.00. Phone hours weekdays 9–15",
+                OpeningHours = "Drop-in Monday–Friday 11:00–15:00. Phone hours weekdays 09:00–15:00",
             },
             new ResourceTranslation
             {
                 Id = 105,
                 ResourceId = 209,
                 LanguageCode = "nb",
-                Description = "Nav-kontoret for deg som bor i bydel Sagene, med hjelp til økonomisk sosialhjelp, arbeid, bolig og andre sosiale tjenester. Hver onsdag er det drop-in for økonomirådgivning fra klokken 9 til 11.",
-                OpeningHours = "Drop-in mandag–fredag 11.00–15.00. Telefontid hverdager 9–15. Drop-in økonomirådgivning onsdager 9–11",
+                Description = "Nav-kontoret for deg som bor i bydel Sagene, med hjelp til økonomisk sosialhjelp, arbeid, bolig og andre sosiale tjenester. Hver onsdag er det drop-in for økonomirådgivning kl. 09:00–11:00.",
+                OpeningHours = "Drop-in mandag–fredag 11:00–15:00. Telefontid hverdager 09:00–15:00. Drop-in økonomirådgivning onsdager 09:00–11:00",
             },
             new ResourceTranslation
             {
                 Id = 106,
                 ResourceId = 209,
                 LanguageCode = "en",
-                Description = "The Nav office for people living in the Sagene district, with help on financial assistance, work, housing and other social services. Every Wednesday there is a drop-in for money advice from 9 to 11.",
-                OpeningHours = "Drop-in Monday–Friday 11.00–15.00. Phone hours weekdays 9–15. Money-advice drop-in Wednesdays 9–11",
+                Description = "The Nav office for people living in the Sagene district, with help on financial assistance, work, housing and other social services. Every Wednesday there is a drop-in for money advice, 09:00–11:00.",
+                OpeningHours = "Drop-in Monday–Friday 11:00–15:00. Phone hours weekdays 09:00–15:00. Money-advice drop-in Wednesdays 09:00–11:00",
             },
             new ResourceTranslation
             {
@@ -2106,7 +2864,7 @@ public static class SeedData
                 ResourceId = 210,
                 LanguageCode = "nb",
                 Description = "Nav-kontoret for deg som bor i bydel St. Hanshaugen, med hjelp til økonomisk sosialhjelp, arbeid, bolig og andre sosiale tjenester. Du kan møte opp uten avtale i åpningstiden.",
-                OpeningHours = "Drop-in mandag–fredag 11.00–15.00. Telefontid hverdager 9–15",
+                OpeningHours = "Drop-in mandag–fredag 11:00–15:00. Telefontid hverdager 09:00–15:00",
             },
             new ResourceTranslation
             {
@@ -2114,7 +2872,7 @@ public static class SeedData
                 ResourceId = 210,
                 LanguageCode = "en",
                 Description = "The Nav office for people living in the St. Hanshaugen district, with help on financial assistance, work, housing and other social services. You can come without an appointment during opening hours.",
-                OpeningHours = "Drop-in Monday–Friday 11.00–15.00. Phone hours weekdays 9–15",
+                OpeningHours = "Drop-in Monday–Friday 11:00–15:00. Phone hours weekdays 09:00–15:00",
             },
             new ResourceTranslation
             {
@@ -2122,7 +2880,7 @@ public static class SeedData
                 ResourceId = 211,
                 LanguageCode = "nb",
                 Description = "Nav-kontoret for deg som bor i bydel Stovner, med hjelp til økonomisk sosialhjelp, arbeid, bolig og andre sosiale tjenester. Du kan møte opp uten avtale i åpningstiden.",
-                OpeningHours = "Drop-in mandag–fredag 11.00–15.00. Telefontid hverdager 9–15",
+                OpeningHours = "Drop-in mandag–fredag 11:00–15:00. Telefontid hverdager 09:00–15:00",
             },
             new ResourceTranslation
             {
@@ -2130,7 +2888,7 @@ public static class SeedData
                 ResourceId = 211,
                 LanguageCode = "en",
                 Description = "The Nav office for people living in the Stovner district, with help on financial assistance, work, housing and other social services. You can come without an appointment during opening hours.",
-                OpeningHours = "Drop-in Monday–Friday 11.00–15.00. Phone hours weekdays 9–15",
+                OpeningHours = "Drop-in Monday–Friday 11:00–15:00. Phone hours weekdays 09:00–15:00",
             },
             new ResourceTranslation
             {
@@ -2138,7 +2896,7 @@ public static class SeedData
                 ResourceId = 212,
                 LanguageCode = "nb",
                 Description = "Nav-kontoret for deg som bor i bydel Søndre Nordstrand, med hjelp til økonomisk sosialhjelp, arbeid, bolig og andre sosiale tjenester. Du kan møte opp uten avtale i åpningstiden.",
-                OpeningHours = "Drop-in mandag–fredag 11.00–15.00. Telefontid hverdager 9–15",
+                OpeningHours = "Drop-in mandag–fredag 11:00–15:00. Telefontid hverdager 09:00–15:00",
             },
             new ResourceTranslation
             {
@@ -2146,7 +2904,7 @@ public static class SeedData
                 ResourceId = 212,
                 LanguageCode = "en",
                 Description = "The Nav office for people living in the Søndre Nordstrand district, with help on financial assistance, work, housing and other social services. You can come without an appointment during opening hours.",
-                OpeningHours = "Drop-in Monday–Friday 11.00–15.00. Phone hours weekdays 9–15",
+                OpeningHours = "Drop-in Monday–Friday 11:00–15:00. Phone hours weekdays 09:00–15:00",
             },
             new ResourceTranslation
             {
@@ -2154,7 +2912,7 @@ public static class SeedData
                 ResourceId = 213,
                 LanguageCode = "nb",
                 Description = "Nav-kontoret for deg som bor i bydel Ullern, med hjelp til økonomisk sosialhjelp, arbeid, bolig og andre sosiale tjenester. Du kan møte opp uten avtale i åpningstiden.",
-                OpeningHours = "Drop-in mandag–fredag 11.00–15.00. Telefontid hverdager 9–15",
+                OpeningHours = "Drop-in mandag–fredag 11:00–15:00. Telefontid hverdager 09:00–15:00",
             },
             new ResourceTranslation
             {
@@ -2162,7 +2920,7 @@ public static class SeedData
                 ResourceId = 213,
                 LanguageCode = "en",
                 Description = "The Nav office for people living in the Ullern district, with help on financial assistance, work, housing and other social services. You can come without an appointment during opening hours.",
-                OpeningHours = "Drop-in Monday–Friday 11.00–15.00. Phone hours weekdays 9–15",
+                OpeningHours = "Drop-in Monday–Friday 11:00–15:00. Phone hours weekdays 09:00–15:00",
             },
             new ResourceTranslation
             {
@@ -2170,7 +2928,7 @@ public static class SeedData
                 ResourceId = 214,
                 LanguageCode = "nb",
                 Description = "Nav-kontoret for deg som bor i bydel Vestre Aker, med hjelp til økonomisk sosialhjelp, arbeid, bolig og andre sosiale tjenester. Du kan møte opp uten avtale i åpningstiden.",
-                OpeningHours = "Drop-in mandag–fredag 11.00–15.00. Telefontid hverdager 9–15",
+                OpeningHours = "Drop-in mandag–fredag 11:00–15:00. Telefontid hverdager 09:00–15:00",
             },
             new ResourceTranslation
             {
@@ -2178,7 +2936,7 @@ public static class SeedData
                 ResourceId = 214,
                 LanguageCode = "en",
                 Description = "The Nav office for people living in the Vestre Aker district, with help on financial assistance, work, housing and other social services. You can come without an appointment during opening hours.",
-                OpeningHours = "Drop-in Monday–Friday 11.00–15.00. Phone hours weekdays 9–15",
+                OpeningHours = "Drop-in Monday–Friday 11:00–15:00. Phone hours weekdays 09:00–15:00",
             },
             new ResourceTranslation
             {
@@ -2186,7 +2944,7 @@ public static class SeedData
                 ResourceId = 215,
                 LanguageCode = "nb",
                 Description = "Nav-kontoret for deg som bor i bydel Østensjø, med hjelp til økonomisk sosialhjelp, arbeid, bolig og andre sosiale tjenester. Du kan møte opp uten avtale i åpningstiden.",
-                OpeningHours = "Drop-in mandag–fredag 11.00–15.00. Telefontid hverdager 9–15",
+                OpeningHours = "Drop-in mandag–fredag 11:00–15:00. Telefontid hverdager 09:00–15:00",
             },
             new ResourceTranslation
             {
@@ -2194,7 +2952,7 @@ public static class SeedData
                 ResourceId = 215,
                 LanguageCode = "en",
                 Description = "The Nav office for people living in the Østensjø district, with help on financial assistance, work, housing and other social services. You can come without an appointment during opening hours.",
-                OpeningHours = "Drop-in Monday–Friday 11.00–15.00. Phone hours weekdays 9–15",
+                OpeningHours = "Drop-in Monday–Friday 11:00–15:00. Phone hours weekdays 09:00–15:00",
             },
             new ResourceTranslation
             {
@@ -2203,14 +2961,16 @@ public static class SeedData
                 LanguageCode = "nb",
                 Description = "Gratis døgnåpent tilbud til deg som er utsatt for vold i nære relasjoner. Du kan ringe for råd og veiledning, og senteret har også botilbud. Adressen er hemmelig av hensyn til sikkerheten.",
                 OpeningHours = "Døgnåpent",
+                CostNote = "Det koster ingenting å bo på eller få hjelp av krisesenteret.",
             },
             new ResourceTranslation
             {
                 Id = 120,
                 ResourceId = 216,
                 LanguageCode = "en",
-                Description = "A free 24-hour service for anyone affected by violence in a close relationship. You can call for advice and guidance, and the centre also offers a place to stay. The address is kept secret for safety reasons.",
+                Description = "A free 24-hour service for anyone affected by violence in a close relationship. You can call for advice and guidance, and the center also offers a place to stay. The address is kept secret for safety reasons.",
                 OpeningHours = "Open 24 hours",
+                CostNote = "It costs nothing to stay at or get help from the crisis center.",
             },
             new ResourceTranslation
             {
@@ -2218,7 +2978,8 @@ public static class SeedData
                 ResourceId = 217,
                 LanguageCode = "nb",
                 Description = "Anonym chat for deg mellom 16 og 25 år som er i en usunn relasjon. Du chatter med fagpersoner som har lang erfaring med vold i nære relasjoner.",
-                OpeningHours = "Chat tirsdag 12–20 og fredag 12–15",
+                OpeningHours = "Chat tirsdag 12:00–20:00 og fredag 12:00–15:00",
+                CostNote = "Tjenesten vår er helt gratis å bruke, og du kan ta kontakt så mange ganger du vil.",
             },
             new ResourceTranslation
             {
@@ -2226,7 +2987,8 @@ public static class SeedData
                 ResourceId = 217,
                 LanguageCode = "en",
                 Description = "An anonymous chat for people aged 16 to 25 who are in an unhealthy relationship. You chat with professionals who have long experience with violence in close relationships.",
-                OpeningHours = "Chat Tuesday 12–20 and Friday 12–15",
+                OpeningHours = "Chat Tuesday 12:00–20:00 and Friday 12:00–15:00",
+                CostNote = "Our service is completely free to use, and you can get in touch as many times as you like.",
             },
             new ResourceTranslation
             {
@@ -2235,6 +2997,7 @@ public static class SeedData
                 LanguageCode = "nb",
                 Description = "Gratis døgnåpent helsetilbud for deg fra 14 år som har vært utsatt for voldtekt, voldtektsforsøk eller andre seksuelle overgrep. Du kan komme uten å ha anmeldt forholdet til politiet. Gjelder det et barn under 14 år, skal henvendelsen gå til barnemottaket.",
                 OpeningHours = "Døgnåpent",
+                CostNote = "Mottaket tilbyr gratis medisinsk og psykososial akuttbehandling, krisehjelp og rettsmedisinske undersøkelser.",
             },
             new ResourceTranslation
             {
@@ -2243,6 +3006,7 @@ public static class SeedData
                 LanguageCode = "en",
                 Description = "A free 24-hour health service for people aged 14 and over who have experienced rape, attempted rape or other sexual assault. You can come without having reported it to the police. For a child under 14, the enquiry goes to the children's unit instead.",
                 OpeningHours = "Open 24 hours",
+                CostNote = "The reception offers free medical and psychosocial emergency treatment, crisis help and forensic examinations.",
             },
             new ResourceTranslation
             {
@@ -2250,7 +3014,8 @@ public static class SeedData
                 ResourceId = 219,
                 LanguageCode = "nb",
                 Description = "Behandlingstilbud til deg over 18 år som bruker vold eller har problemer med sinne og aggresjon. Både kvinner og menn kan få behandling, individuelt eller i gruppe.",
-                OpeningHours = "Telefontid mandag–fredag 09.00–15.00",
+                OpeningHours = "Telefontid mandag–fredag 09:00–15:00",
+                CostNote = "ATV har en egenandel på kr 350,- for voksne utøverklienter i individualterapi. For gruppebehandling vil egenandelen variere uavhengig hva slags gruppe det dreier seg om. Mange av tilbudene på ATV har en egenandelsbetaling, mens enkelte kontorer og tilbud er gratis.",
             },
             new ResourceTranslation
             {
@@ -2258,7 +3023,8 @@ public static class SeedData
                 ResourceId = 219,
                 LanguageCode = "en",
                 Description = "A treatment service for people over 18 who use violence or struggle with anger and aggression. Both women and men can receive treatment, individually or in a group.",
-                OpeningHours = "Phone hours Monday–Friday 09.00–15.00",
+                OpeningHours = "Phone hours Monday–Friday 09:00–15:00",
+                CostNote = "ATV has a co-payment of kr 350,- for adult perpetrator clients in individual therapy. For group treatment the co-payment will vary regardless of what kind of group it is. Many of ATV's services have a co-payment, while some offices and services are free.",
             },
             new ResourceTranslation
             {
@@ -2272,7 +3038,7 @@ public static class SeedData
                 Id = 128,
                 ResourceId = 220,
                 LanguageCode = "en",
-                Description = "A resource centre for people who have experienced sexual abuse or violence, offering counselling and guidance. You can get in touch by phone or text message.",
+                Description = "A resource center for people who have experienced sexual abuse or violence, offering counseling and guidance. You can get in touch by phone or text message.",
             },
             new ResourceTranslation
             {
@@ -2281,6 +3047,7 @@ public static class SeedData
                 LanguageCode = "nb",
                 Description = "Kommunens døgnåpne tjeneste ved akutt oppståtte kriser. Du kan få samtale på legevakten, på telefon eller video, og tjenesten kan også komme hjem til deg. Du trenger ikke henvisning, og tilbudet er gratis.",
                 OpeningHours = "Døgnåpent",
+                CostNote = "Tjenesten er gratis, krever ikke henvisning og de ansatte har taushetsplikt etter helsepersonelloven.",
             },
             new ResourceTranslation
             {
@@ -2289,6 +3056,7 @@ public static class SeedData
                 LanguageCode = "en",
                 Description = "The city's 24-hour service for people in an acute crisis. You can talk at the emergency clinic, by phone or by video, and the service can also come to your home. No referral is needed and it is free.",
                 OpeningHours = "Open 24 hours",
+                CostNote = "The service is free, requires no referral, and the staff are bound by confidentiality under the Health Personnel Act.",
             },
             new ResourceTranslation
             {
@@ -2296,7 +3064,8 @@ public static class SeedData
                 ResourceId = 222,
                 LanguageCode = "nb",
                 Description = "Legevakten i Oslo er åpen hele døgnet for deg som trenger rask helsehjelp når fastlegen er stengt. Ved fare for liv og helse skal du ringe 113.",
-                OpeningHours = "Åpent 00–24",
+                OpeningHours = "Døgnåpent",
+                CostNote = "Du må som hovedregel betale egenandel for behandling på legevakten. Det er ulike priser for behandling på allmennlegevakten, skadelegevakten og psykiatrisk legevakt.",
             },
             new ResourceTranslation
             {
@@ -2305,6 +3074,7 @@ public static class SeedData
                 LanguageCode = "en",
                 Description = "The Oslo emergency clinic is open around the clock for anyone needing urgent medical help when their regular doctor is closed. If there is danger to life, call 113 instead.",
                 OpeningHours = "Open 24 hours",
+                CostNote = "As a rule you must pay a co-payment for treatment at the emergency clinic. There are different prices for treatment at the general emergency clinic, the injury emergency clinic and the psychiatric emergency clinic.",
             },
             new ResourceTranslation
             {
@@ -2319,7 +3089,7 @@ public static class SeedData
                 Id = 134,
                 ResourceId = 223,
                 LanguageCode = "en",
-                Description = "The City of Oslo's outreach service in the city centre, with a particular focus on young people up to 25. Patrols are out every day and evening, and you can also visit the advice service or call or text.",
+                Description = "The City of Oslo's outreach service in the city center, with a particular focus on young people up to 25. Patrols are out every day and evening, and you can also visit the advice service or call or text.",
                 OpeningHours = "Advice service at Maridalsveien 3 Monday–Friday 10:00–15:00",
             },
             new ResourceTranslation
@@ -2341,7 +3111,7 @@ public static class SeedData
                 Id = 137,
                 ResourceId = 225,
                 LanguageCode = "nb",
-                Description = "Lavterskeltilbud med helse- og sosialtjenester for deg med rusutfordringer, med brukerrom, feltpleie, lege og akutt overnatting. Du trenger ikke henvisning for å komme.",
+                Description = "Lavterskeltilbud med helse- og sosialtjenester for deg med rusutfordringer, med brukerrom, feltpleie, lege og akutt overnatting. Feltpleien har gratis drop-in helsetjenester. For en akuttplass trenger du et vedtak: på hverdager kl. 09:00–15:00 kontakter du bydelen din, ellers Oslo legevakt eller psykososial akuttjeneste.",
                 OpeningHours = "Brukerrom mandag–søndag 09:00–22:00. Feltpleie mandag–fredag 09:00–22:00, lørdag–søndag 10:00–20:00",
             },
             new ResourceTranslation
@@ -2349,7 +3119,7 @@ public static class SeedData
                 Id = 138,
                 ResourceId = 225,
                 LanguageCode = "en",
-                Description = "A low-threshold centre with health and social services for people with substance use difficulties, offering a drug consumption room, field nursing, a doctor and emergency overnight accommodation. No referral is needed.",
+                Description = "A low-threshold center with health and social services for people with substance use difficulties, offering a drug consumption room, field nursing, a doctor and emergency overnight accommodation. Field nursing offers free drop-in health services. An emergency bed needs a formal decision (vedtak): on weekdays 09:00–15:00 contact your district (bydel), at other times Oslo legevakt or the psychosocial emergency service.",
                 OpeningHours = "Consumption room Monday–Sunday 09:00–22:00. Field nursing Monday–Friday 09:00–22:00, Saturday–Sunday 10:00–20:00",
             },
             new ResourceTranslation
@@ -2358,7 +3128,7 @@ public static class SeedData
                 ResourceId = 226,
                 LanguageCode = "nb",
                 Description = "Helsehjelp for deg som lever med rusproblemer, med sårstell, prevensjon og andre helsetjenester uten timeavtale. Lege er til stede onsdag og fredag.",
-                OpeningHours = "Mandag–fredag 09.00–15.00",
+                OpeningHours = "Mandag–fredag 09:00–15:00",
             },
             new ResourceTranslation
             {
@@ -2366,7 +3136,7 @@ public static class SeedData
                 ResourceId = 226,
                 LanguageCode = "en",
                 Description = "Health care for people living with substance use problems, with wound care, contraception and other health services without an appointment. A doctor is present on Wednesdays and Fridays.",
-                OpeningHours = "Monday–Friday 09.00–15.00",
+                OpeningHours = "Monday–Friday 09:00–15:00",
             },
             new ResourceTranslation
             {
@@ -2374,15 +3144,15 @@ public static class SeedData
                 ResourceId = 227,
                 LanguageCode = "nb",
                 Description = "Kontaktsenter for deg over 18 år med rusproblemer, der du kan få mat, drikke, klær og mulighet til å vaske deg. Du kan komme innom uten avtale.",
-                OpeningHours = "Hverdager 09.00–14.30, søndager 11.00–13.00",
+                OpeningHours = "Hverdager 09:00–14:30, søndager 11:00–13:00",
             },
             new ResourceTranslation
             {
                 Id = 142,
                 ResourceId = 227,
                 LanguageCode = "en",
-                Description = "A drop-in centre for people over 18 with substance use problems, where you can get food, drink, clothes and a chance to wash. You can come without an appointment.",
-                OpeningHours = "Weekdays 09.00–14.30, Sundays 11.00–13.00",
+                Description = "A drop-in center for people over 18 with substance use problems, where you can get food, drink, clothes and a chance to wash. You can come without an appointment.",
+                OpeningHours = "Weekdays 09:00–14:30, Sundays 11:00–13:00",
             },
             new ResourceTranslation
             {
@@ -2390,15 +3160,15 @@ public static class SeedData
                 ResourceId = 228,
                 LanguageCode = "nb",
                 Description = "Senter for selvhjelp og mestring, der du kan få hjelp til å starte eller finne en selvhjelpsgruppe. Tilbudet er gratis og du trenger ingen henvisning.",
-                OpeningHours = "Telefon hverdager 9–15",
+                OpeningHours = "Telefon hverdager 09:00–15:00",
             },
             new ResourceTranslation
             {
                 Id = 144,
                 ResourceId = 228,
                 LanguageCode = "en",
-                Description = "A centre for self-help and coping, where you can get help starting or finding a self-help group. The service is free and needs no referral.",
-                OpeningHours = "Phone weekdays 9–15",
+                Description = "A center for self-help and coping, where you can get help starting or finding a self-help group. The service is free and needs no referral.",
+                OpeningHours = "Phone weekdays 09:00–15:00",
             },
             new ResourceTranslation
             {
@@ -2511,14 +3281,16 @@ public static class SeedData
                 Id = 159,
                 ResourceId = 236,
                 LanguageCode = "nb",
-                Description = "Barnevernets akuttberedskap for barn og unge i akutte situasjoner. Både barn selv og voksne som er bekymret for et barn kan ta kontakt.",
+                Description = "Barnevernets akuttberedskap for barn og unge. Du kan ta kontakt hvis du selv blir utsatt for vold, seksuelle overgrep eller omsorgssvikt, eller kjenner til at barn eller unge blir det.",
+                OpeningHours = "Døgnåpent",
             },
             new ResourceTranslation
             {
                 Id = 160,
                 ResourceId = 236,
                 LanguageCode = "en",
-                Description = "The child welfare emergency service for children and young people in urgent situations. Both children themselves and adults worried about a child can get in touch.",
+                Description = "The child welfare emergency service for children and young people. You can get in touch if you are exposed to violence, sexual abuse or neglect yourself, or know of children or young people who are.",
+                OpeningHours = "Open 24 hours",
             },
             new ResourceTranslation
             {
@@ -2526,15 +3298,15 @@ public static class SeedData
                 ResourceId = 237,
                 LanguageCode = "nb",
                 Description = "Gratis tilbud om samtale, parterapi, foreldreveiledning og mekling. Du trenger ingen henvisning for å bestille time. Kontoret samarbeider med bydelene Søndre Nordstrand, Nordstrand, Grünerløkka og Frogner.",
-                OpeningHours = "Åpent 08.15–15.30, telefontid 08.30–15.00",
+                OpeningHours = "Åpent 08:15–15:30, telefontid 08:30–15:00",
             },
             new ResourceTranslation
             {
                 Id = 162,
                 ResourceId = 237,
                 LanguageCode = "en",
-                Description = "A free service offering counselling, couples therapy, parenting guidance and mediation. No referral is needed to book. The office works with the Søndre Nordstrand, Nordstrand, Grünerløkka and Frogner districts.",
-                OpeningHours = "Open 08.15–15.30, phone hours 08.30–15.00",
+                Description = "A free service offering counseling, couples therapy, parenting guidance and mediation. No referral is needed to book. The office works with the Søndre Nordstrand, Nordstrand, Grünerløkka and Frogner districts.",
+                OpeningHours = "Open 08:15–15:30, phone hours 08:30–15:00",
             },
             new ResourceTranslation
             {
@@ -2542,31 +3314,31 @@ public static class SeedData
                 ResourceId = 238,
                 LanguageCode = "nb",
                 Description = "Gratis tilbud om samtale, parterapi, foreldreveiledning og mekling. Du trenger ingen henvisning for å bestille time. Kontoret samarbeider med bydelene Alna, Gamle Oslo, Østensjø og Nordre Aker.",
-                OpeningHours = "08.30–15.00",
+                OpeningHours = "08:30–15:00",
             },
             new ResourceTranslation
             {
                 Id = 164,
                 ResourceId = 238,
                 LanguageCode = "en",
-                Description = "A free service offering counselling, couples therapy, parenting guidance and mediation. No referral is needed to book. The office works with the Alna, Gamle Oslo, Østensjø and Nordre Aker districts.",
-                OpeningHours = "08.30–15.00",
+                Description = "A free service offering counseling, couples therapy, parenting guidance and mediation. No referral is needed to book. The office works with the Alna, Gamle Oslo, Østensjø and Nordre Aker districts.",
+                OpeningHours = "08:30–15:00",
             },
             new ResourceTranslation
             {
                 Id = 165,
                 ResourceId = 239,
                 LanguageCode = "nb",
-                Description = "Gratis tilbud om samtale, parterapi, foreldreveiledning og mekling. Du trenger ingen henvisning for å bestille time. Kontoret samarbeider med bydelene St. Hanshaugen, Ullern, Sagene og Vestre Aker.",
-                OpeningHours = "08.30–15.00",
+                Description = "Gratis tilbud om samtale, parterapi, foreldreveiledning og mekling. Kontoret het tidligere Homansbyen. Du trenger ingen henvisning for å bestille time. Kontoret samarbeider med bydelene St. Hanshaugen, Ullern, Sagene og Vestre Aker.",
+                OpeningHours = "08:30–15:00",
             },
             new ResourceTranslation
             {
                 Id = 166,
                 ResourceId = 239,
                 LanguageCode = "en",
-                Description = "A free service offering counselling, couples therapy, parenting guidance and mediation. No referral is needed to book. The office works with the St. Hanshaugen, Ullern, Sagene and Vestre Aker districts.",
-                OpeningHours = "08.30–15.00",
+                Description = "A free service offering counseling, couples therapy, parenting guidance and mediation. The office was formerly called Homansbyen. No referral is needed to book. The office works with the St. Hanshaugen, Ullern, Sagene and Vestre Aker districts.",
+                OpeningHours = "08:30–15:00",
             },
             new ResourceTranslation
             {
@@ -2574,15 +3346,15 @@ public static class SeedData
                 ResourceId = 240,
                 LanguageCode = "nb",
                 Description = "Gratis tilbud om samtale, parterapi, foreldreveiledning og mekling. Du trenger ingen henvisning for å bestille time. Kontoret samarbeider med bydelene Bjerke, Grorud og Stovner.",
-                OpeningHours = "08.30–15.30",
+                OpeningHours = "08:30–15:30. Telefontider 08:30–14:00",
             },
             new ResourceTranslation
             {
                 Id = 168,
                 ResourceId = 240,
                 LanguageCode = "en",
-                Description = "A free service offering counselling, couples therapy, parenting guidance and mediation. No referral is needed to book. The office works with the Bjerke, Grorud and Stovner districts.",
-                OpeningHours = "08.30–15.30",
+                Description = "A free service offering counseling, couples therapy, parenting guidance and mediation. No referral is needed to book. The office works with the Bjerke, Grorud and Stovner districts.",
+                OpeningHours = "08:30–15:30. Phone hours 08:30–14:00",
             },
             new ResourceTranslation
             {
@@ -2682,7 +3454,7 @@ public static class SeedData
                 Id = 182,
                 ResourceId = 247,
                 LanguageCode = "en",
-                Description = "Kirkens Bymisjon's centre at Grønland, with meeting places, activities and follow-up for people in difficult life situations.",
+                Description = "Kirkens Bymisjon's center at Grønland, with meeting places, activities and follow-up for people in difficult life situations.",
             },
             new ResourceTranslation
             {
@@ -2731,6 +3503,730 @@ public static class SeedData
                 LanguageCode = "en",
                 Description = "Call 113 when the situation is critical and life or health is at risk.",
                 OpeningHours = "Open 24 hours",
+            },
+            new ResourceTranslation
+            {
+                Id = 189,
+                ResourceId = 301,
+                LanguageCode = "nb",
+                Description = "Brukerstyrt senter i Hamar med kafé, kreative og musikalske verksteder, friluftsliv og arbeidstrening. Alle aktiviteter er rusfrie, og du kan ta kontakt selv.",
+                OpeningHours = "Mandag til fredag, 08:00–15:30 (kontor). Mandag til torsdag, 11:30–13:00 (kafé).",
+            },
+            new ResourceTranslation
+            {
+                Id = 190,
+                ResourceId = 301,
+                LanguageCode = "en",
+                Description = "A user-run center in Hamar with a café, creative and music workshops, outdoor activities and work training. All activities are drug-free, and you can get in touch yourself.",
+                OpeningHours = "Monday to Friday, 08:00–15:30 (office). Monday to Thursday, 11:30–13:00 (café).",
+            },
+            new ResourceTranslation
+            {
+                Id = 191,
+                ResourceId = 302,
+                LanguageCode = "nb",
+                Description = "Møteplass i Hamar sentrum som kobler folk i nærmiljøet, med grupper, kafeer og tjenester. Her holder blant annet Skeiv kafé ungdom (onsdager 18:00–21:00) til, for 13 til 19 år.",
+                OpeningHours = "Man-tor kl. 10:00–15:00; Fre kl. 10:00–13:00",
+            },
+            new ResourceTranslation
+            {
+                Id = 192,
+                ResourceId = 302,
+                LanguageCode = "en",
+                Description = "A meeting place in central Hamar that connects people locally, with groups, cafés and services. Skeiv kafé for young people (Wednesdays 18:00–21:00) is held here, for ages 13 to 19.",
+                OpeningHours = "Monday to Thursday 10:00–15:00; Friday 10:00–13:00",
+            },
+            new ResourceTranslation
+            {
+                Id = 193,
+                ResourceId = 303,
+                LanguageCode = "nb",
+                Description = "Ungdomshus på Torghjørnet for ungdom på ungdomsskolen og videregående. Du kan komme innom for å møte trygge voksne, delta på aktiviteter eller bare være sammen med andre, og tilbudet er rusfritt.",
+                OpeningHours = "Mandag og onsdag klokka 14:30–21:30. Fredag klokka 14:30–22:00. Lørdag klokka 16:00–22:00.",
+            },
+            new ResourceTranslation
+            {
+                Id = 194,
+                ResourceId = 303,
+                LanguageCode = "en",
+                Description = "A youth house at Torghjørnet for pupils at lower and upper secondary school. You can drop in to meet safe adults, join activities or just spend time with others, and it is drug-free.",
+                OpeningHours = "Monday and Wednesday 14:30–21:30. Friday 14:30–22:00. Saturday 16:00–22:00.",
+            },
+            new ResourceTranslation
+            {
+                Id = 195,
+                ResourceId = 304,
+                LanguageCode = "nb",
+                Description = "Tilbud i Hamar sentrum for aktive rusmiddelavhengige over 18 år fra Hamar og Stange. Du kan få mat, sprøytebytte, sårstell og prevensjon, og juridisk hjelp.",
+                OpeningHours = "Tirsdag og torsdag: kl. 10:00–14:30. Onsdag: stengt. Mandag og fredag: kl. 09:00–15:00 (brukerutstyr).",
+            },
+            new ResourceTranslation
+            {
+                Id = 196,
+                ResourceId = 304,
+                LanguageCode = "en",
+                Description = "A service in central Hamar for active drug users over 18 from Hamar and Stange. You can get food, syringe exchange, wound care and contraception, and legal help.",
+                OpeningHours = "Tuesday and Thursday: 10:00–14:30. Wednesday: closed. Monday and Friday: 09:00–15:00 (user equipment).",
+            },
+            new ResourceTranslation
+            {
+                Id = 197,
+                ResourceId = 305,
+                LanguageCode = "nb",
+                Description = "Kontaktsenter i Torggata for mennesker som sliter med rus. Det deles ut mat hver onsdag, det serveres middag i kontaktkafeen, og du kan få samtale med sosionom.",
+                OpeningHours = "hver onsdag kl. 12:00–16:00",
+            },
+            new ResourceTranslation
+            {
+                Id = 198,
+                ResourceId = 305,
+                LanguageCode = "en",
+                Description = "A contact center in Torggata for people struggling with drug use. Food is handed out every Wednesday, dinner is served in the contact café, and you can talk to a social worker.",
+                OpeningHours = "every Wednesday 12:00–16:00",
+            },
+            new ResourceTranslation
+            {
+                Id = 199,
+                ResourceId = 306,
+                LanguageCode = "nb",
+                Description = "Møtested for familier med barn mellom 0 og 16 år og gravide, med lek, felles kjøkken, aktiviteter og samtaler. Du kan ta kontakt selv uten henvisning.",
+                OpeningHours = "Mandag til fredag: 08:00–16:00",
+                CostNote = "Gratis lavterskeltilbud",
+            },
+            new ResourceTranslation
+            {
+                Id = 200,
+                ResourceId = 306,
+                LanguageCode = "en",
+                Description = "A meeting place for families with children aged 0 to 16 and pregnant women, with play rooms, a shared kitchen, activities and conversations. You can get in touch yourself without a referral.",
+                OpeningHours = "Monday to Friday: 08:00–16:00",
+                CostNote = "Free low-threshold service",
+            },
+            new ResourceTranslation
+            {
+                Id = 201,
+                ResourceId = 307,
+                LanguageCode = "nb",
+                Description = "Nytt støttesenter for pårørende og etterlatte til mennesker med uhelbredelig sykdom, åpnet 28. september 2026. Det skal være en åpen møteplass i Høyensalgata 74.",
+            },
+            new ResourceTranslation
+            {
+                Id = 202,
+                ResourceId = 307,
+                LanguageCode = "en",
+                Description = "A new support center for relatives and bereaved of people with an incurable illness, opened on 28 September 2026. It is meant to be an open meeting place at Høyensalgata 74.",
+            },
+            new ResourceTranslation
+            {
+                Id = 203,
+                ResourceId = 308,
+                LanguageCode = "nb",
+                Description = "Lokalforening med faste ukentlige tilbud som Onsdagsgjengen for voksne mot sosial isolasjon, leksehjelp og Barnas Røde Kors for barn i 1. til 7. trinn, og besøkstjeneste.",
+            },
+            new ResourceTranslation
+            {
+                Id = 204,
+                ResourceId = 308,
+                LanguageCode = "en",
+                Description = "A local association with weekly offers such as Onsdagsgjengen for adults against social isolation, homework help and Barnas Røde Kors for children in grades 1 to 7, and a visiting service.",
+            },
+            new ResourceTranslation
+            {
+                Id = 205,
+                ResourceId = 309,
+                LanguageCode = "nb",
+                Description = "Gratis utlån av sports- og friluftsutstyr for sommer og vinter, åpent for alle. Utlånet er på Torghjørnet ved Stortorget.",
+                OpeningHours = "Man., tors. og fred.: kl. 13:00–18:00.",
+                CostNote = "helt gratis",
+            },
+            new ResourceTranslation
+            {
+                Id = 206,
+                ResourceId = 309,
+                LanguageCode = "en",
+                Description = "Free lending of sports and outdoor equipment for summer and winter, open to everyone. The lending point is at Torghjørnet by Stortorget.",
+                OpeningHours = "Monday, Thursday and Friday: 13:00–18:00.",
+                CostNote = "completely free",
+            },
+            new ResourceTranslation
+            {
+                Id = 207,
+                ResourceId = 310,
+                LanguageCode = "nb",
+                Description = "Åpen barnehage for barn under skolealder sammen med en voksen, med fast sangstund og frilek i Frivilligsentralens lokaler. Ta med mat og drikke selv.",
+                OpeningHours = "Onsdager og torsdager kl. 10:00–14:00",
+                CostNote = "Pris kr 10 pr barn pr dag, ha med mat og drikke selv, kaffe / te kan kjøpes.",
+            },
+            new ResourceTranslation
+            {
+                Id = 208,
+                ResourceId = 310,
+                LanguageCode = "en",
+                Description = "An open kindergarten for children under school age together with an adult, with a set song time and free play at the volunteer center's premises. Bring your own food and drink.",
+                OpeningHours = "Wednesdays and Thursdays 10:00–14:00",
+                CostNote = "Price kr 10 per child per day, bring your own food and drink, coffee / tea can be bought.",
+            },
+            new ResourceTranslation
+            {
+                Id = 209,
+                ResourceId = 311,
+                LanguageCode = "nb",
+                Description = "Ungdomsklubb for 13 til 18 år på iskroa i CC amfi/hockeyhallen, med biljard, bordtennis, airhockey, matlaging, gaming og diskotek.",
+                OpeningHours = "Mandag og onsdag klokka 17:30–21:00, fredag klokka 18:00–23:00.",
+            },
+            new ResourceTranslation
+            {
+                Id = 210,
+                ResourceId = 311,
+                LanguageCode = "en",
+                Description = "A youth club for ages 13 to 18 at iskroa in CC amfi/the hockey hall, with pool, table tennis, air hockey, cooking, gaming and discos.",
+                OpeningHours = "Monday and Wednesday 17:30–21:00, Friday 18:00–23:00.",
+            },
+            new ResourceTranslation
+            {
+                Id = 211,
+                ResourceId = 312,
+                LanguageCode = "nb",
+                Description = "Ungdomsklubb for 13 til 18 år i Øvre Vang samfunnshus, med biljard, bordtennis, kortspill, dansematte, TV-spill og diskotek.",
+                OpeningHours = "Åpen mandag, tirsdag og torsdag klokka 18:00–22:00.",
+                CostNote = "Medlemskap kr 120,- pr skoleår.",
+            },
+            new ResourceTranslation
+            {
+                Id = 212,
+                ResourceId = 312,
+                LanguageCode = "en",
+                Description = "A youth club for ages 13 to 18 at Øvre Vang samfunnshus, with pool, table tennis, card games, a dance mat, video games and discos.",
+                OpeningHours = "Open Monday, Tuesday and Thursday 18:00–22:00.",
+                CostNote = "Membership kr 120,- per school year.",
+            },
+            new ResourceTranslation
+            {
+                Id = 213,
+                ResourceId = 313,
+                LanguageCode = "nb",
+                Description = "Spillforening i Hamar for brettspill, rollespill, kortspill og miniatyrspill. Hver onsdag er det sosial brettspilling i Foajeen på Hamar Kulturhus, og alle er velkomne, også nybegynnere.",
+                OpeningHours = "hver onsdag kl. 16:00",
+                CostNote = "Spillkveldene våre på onsdager er helt gratis å delta på.",
+            },
+            new ResourceTranslation
+            {
+                Id = 214,
+                ResourceId = 313,
+                LanguageCode = "en",
+                Description = "A gaming club in Hamar for board games, role-playing, card games and miniature games. Every Wednesday there is social board gaming in the foyer at Hamar Kulturhus, and everyone is welcome, beginners too.",
+                OpeningHours = "every Wednesday at 16:00",
+                CostNote = "Our game nights on Wednesdays are completely free to join.",
+            },
+            new ResourceTranslation
+            {
+                Id = 215,
+                ResourceId = 314,
+                LanguageCode = "nb",
+                Description = "Gratis ukentlig gå-, jogge- eller løpetilbud i Ankerskogen. Barn under 11 år kan løpe sammen med en voksen.",
+                OpeningHours = "Hver lørdag kl. 09:30",
+                CostNote = "Gratis tilbud.",
+            },
+            new ResourceTranslation
+            {
+                Id = 216,
+                ResourceId = 314,
+                LanguageCode = "en",
+                Description = "A free weekly walk, jog or run in Ankerskogen. Children under 11 can run together with an adult.",
+                OpeningHours = "Every Saturday at 09:30",
+                CostNote = "Free of charge.",
+            },
+            new ResourceTranslation
+            {
+                Id = 217,
+                ResourceId = 315,
+                LanguageCode = "nb",
+                Description = "Kommunalt møtested i Storgata 9B for deg over 18 år som har erfaring med psykiske helseutfordringer og vil være med i et fellesskap med aktivitet og struktur. Du kan komme som du er, uten påmelding.",
+                OpeningHours = "Mandag og fredag: kl. 09:30–15:00; Onsdager: kl. 09:30–15:00, denne dagen er det tur kl. 11:30–15:00",
+                CostNote = "Tilbudet er gratis, og du trenger ikke melde deg på.",
+            },
+            new ResourceTranslation
+            {
+                Id = 218,
+                ResourceId = 315,
+                LanguageCode = "en",
+                Description = "A municipal meeting place at Storgata 9B for people over 18 who have experience with mental health challenges and want to take part in a community with activity and structure. You can come as you are, without signing up.",
+                OpeningHours = "Monday and Friday: 09:30–15:00; Wednesday: 09:30–15:00, on this day there is a trip 11:30–15:00",
+                CostNote = "The service is free, and you do not need to sign up.",
+            },
+            new ResourceTranslation
+            {
+                Id = 219,
+                ResourceId = 316,
+                LanguageCode = "nb",
+                Description = "Drop-in-tilbud i Gamlevegen 101 for deg som har rusutfordringer eller er pårørende. Du kan komme innom for lunsj og en prat, få veiledning og hjelp med praktiske ting, og hente brukerutstyr. Det kreves ikke rusfrihet.",
+                OpeningHours = "Mandager og torsdager kl. 11:00–13:00 hele året",
+                CostNote = "Tilbudet er gratis",
+            },
+            new ResourceTranslation
+            {
+                Id = 220,
+                ResourceId = 316,
+                LanguageCode = "en",
+                Description = "A drop-in service at Gamlevegen 101 for people with substance use challenges and their relatives. You can come by for lunch and a chat, get guidance and help with practical things, and collect user equipment. You do not need to be drug-free.",
+                OpeningHours = "Mondays and Thursdays 11:00–13:00 all year",
+                CostNote = "The service is free",
+            },
+            new ResourceTranslation
+            {
+                Id = 221,
+                ResourceId = 317,
+                LanguageCode = "nb",
+                Description = "Møteplass i Lillehammer sentrum der du kan komme innom for kaffe og prat, kortspill, håndarbeid, språkkafé og andre fellesskap. Frivillige kan også hjelpe med besøksvenn, følge til lege, data og mobil, og skjemaer og brev fra det offentlige.",
+                OpeningHours = "Vår kjernetid er fra mandag til torsdag kl. 10:00–14:00. Fredag kl. 10:00–13:00.",
+                CostNote = "Alle våre aktiviteter er gratis og krever ingen påmelding. Vi tar 5 kroner for A4, 10 kr for A3, laminering/fotopapir 15 kroner.",
+            },
+            new ResourceTranslation
+            {
+                Id = 222,
+                ResourceId = 317,
+                LanguageCode = "en",
+                Description = "A meeting place in central Lillehammer where you can drop in for coffee and a chat, card games, handicrafts, a language café and other social groups. Volunteers can also help with a visiting friend, accompaniment to the doctor, computers and phones, and forms and letters from public bodies.",
+                OpeningHours = "Our core hours are Monday to Thursday 10:00–14:00. Friday 10:00–13:00.",
+                CostNote = "All our activities are free and need no sign-up. We charge 5 kroner for A4, 10 kr for A3, 15 kroner for laminating/photo paper.",
+            },
+            new ResourceTranslation
+            {
+                Id = 223,
+                ResourceId = 318,
+                LanguageCode = "nb",
+                Description = "Lokalforeningen har faste møteplasser: Onsdagstreffen for seniorer med trim, kaffe og vafler, Barnas Røde Kors for barn i 1. til 7. klasse, og Norsktrening for deg som vil øve norsk. Besøksvenn-tilbudet er for deg som kjenner deg ensom.",
+                OpeningHours = "Onsdagstreffen: Onsdager (kl. 10:30 for trim) kl. 11:00–13:00; Barnas Røde Kors: Onsdager 18:00–19:30; Norsktrening: Tirsdager 17:00–19:00",
+            },
+            new ResourceTranslation
+            {
+                Id = 224,
+                ResourceId = 318,
+                LanguageCode = "en",
+                Description = "The local branch runs regular meeting places: Onsdagstreffen for seniors with light exercise, coffee and waffles, Barnas Røde Kors for children in grades 1 to 7, and Norsktrening for people who want to practice Norwegian. The Besøksvenn visiting service is for people who feel lonely.",
+                OpeningHours = "Onsdagstreffen: Wednesdays (10:30 for exercise) 11:00–13:00; Barnas Røde Kors: Wednesdays 18:00–19:30; Norsktrening: Tuesdays 17:00–19:00",
+            },
+            new ResourceTranslation
+            {
+                Id = 225,
+                ResourceId = 320,
+                LanguageCode = "nb",
+                Description = "Kafé og møtested i Gjøvik sentrum for rusavhengige og bostedsløse, med frokost, middag, kaffe og gratis aktiviteter som brettspill, quiz og kino. Du kan også snakke med en sosionom om livssituasjonen din.",
+                OpeningHours = "Mandag til fredag 12:00–15:00",
+            },
+            new ResourceTranslation
+            {
+                Id = 226,
+                ResourceId = 320,
+                LanguageCode = "en",
+                Description = "A café and meeting place in central Gjøvik for people with substance dependence and people without housing, with breakfast, dinner, coffee and free activities such as board games, quiz and cinema. You can also talk to a social worker about your situation.",
+                OpeningHours = "Monday to Friday 12:00–15:00",
+            },
+            new ResourceTranslation
+            {
+                Id = 227,
+                ResourceId = 321,
+                LanguageCode = "nb",
+                Description = "Arbeidsfellesskap for deg som er 16 år eller eldre og har eller har hatt en psykisk helseutfordring. Du blir medlem gratis, uten henvisning, og kan bruke huset til arbeid, studier og sosialt fellesskap.",
+                OpeningHours = "Mandag – fredag kl. 08:00–15:30",
+                CostNote = "Å være medlem på Fontenehuset koster ingenting.",
+            },
+            new ResourceTranslation
+            {
+                Id = 228,
+                ResourceId = 321,
+                LanguageCode = "en",
+                Description = "A work community for people aged 16 or older who have or have had a mental health challenge. Membership is free and needs no referral, and you can use the house for work, studies and social community.",
+                OpeningHours = "Monday – Friday 08:00–15:30",
+                CostNote = "Being a member of Fontenehuset costs nothing.",
+            },
+            new ResourceTranslation
+            {
+                Id = 229,
+                ResourceId = 322,
+                LanguageCode = "nb",
+                Description = "Frivilligsentralen i Gjøvik sentrum er en møteplass som formidler kontakt mellom folk i lokalmiljøet. Faste tilbud er blant annet Globus kafé (mandag, tirsdag, onsdag og fredag kl. 11:00–15:00 og torsdager kl. 11:00–13:00), Kaffetreff på Sørbyen omsorgssenter (torsdager kl. 11:00–13:00, kaffe og vaffel 30 kr, ingen påmelding), Strikkekafé (mandager på like uker kl. 11:00–14:00, servering 20 kr), Turgruppa (tirsdager fra kl. 11:00), Kom og spis (onsdager, 120 kr, krever påmelding) og gratis advokathjelp annenhver onsdag kl. 18:00–20:00.",
+            },
+            new ResourceTranslation
+            {
+                Id = 230,
+                ResourceId = 322,
+                LanguageCode = "en",
+                Description = "The volunteer center in central Gjøvik is a meeting place that connects people in the local community. Regular offers include Globus café (Monday, Tuesday, Wednesday and Friday 11:00–15:00 and Thursdays 11:00–13:00), a coffee meeting at Sørbyen care center (Thursdays 11:00–13:00, coffee and waffle 30 kr, no sign-up), a knitting café (Mondays in even weeks 11:00–14:00, refreshments 20 kr), a walking group (Tuesdays from 11:00), Kom og spis (Wednesdays, 120 kr, sign-up required) and free legal advice every other Wednesday 18:00–20:00.",
+            },
+            new ResourceTranslation
+            {
+                Id = 231,
+                ResourceId = 323,
+                LanguageCode = "nb",
+                Description = "Avdeling Øverby av frivilligsentralen driver Øverbykafeen og Torsdagstreff i Øverbyvegen 95, drevet av frivillige. Du kan komme innom i åpningstiden.",
+                OpeningHours = "Mandager: 11:00–13:30 Torsdager: 10:00–13:00 Søndager: 11:00–14:00",
+            },
+            new ResourceTranslation
+            {
+                Id = 232,
+                ResourceId = 323,
+                LanguageCode = "en",
+                Description = "The Øverby branch of the volunteer center runs the Øverby café and a Thursday meeting at Øverbyvegen 95, run by volunteers. You can drop in during opening hours.",
+                OpeningHours = "Mondays: 11:00–13:30 Thursdays: 10:00–13:00 Sundays: 11:00–14:00",
+            },
+            new ResourceTranslation
+            {
+                Id = 233,
+                ResourceId = 324,
+                LanguageCode = "nb",
+                Description = "Værested og kafé for alle, særlig for deg som er ensom, innvandrer eller har en åndelig lengsel. Det er blant annet kreativ kafé og baby- og småbarnskafé på torsdager, kulturkafé annenhver torsdag og FredagsPULS annenhver fredag. På samme adresse holder Frelsesarmeen også Åpent Hus Velferd annenhver mandag kl. 10:00–12:00, et treffpunkt uten krav og forventninger for folk bosatt i Gjøvik, Vestre Toten og Østre Toten. Der kan du bli med på dagsturer, sang og musikk og kurs i selvhjelp, få hjelp med jobbsøknader og bruke PC, og det finnes en gratis samtale- og veiledningstjeneste.",
+                OpeningHours = "Onsdag og fredag kl. 11:00–15:00. Torsdag kl. 11:00–18:00 de torsdagene det er Kulturkafé. Ellers til kl. 15:00.",
+            },
+            new ResourceTranslation
+            {
+                Id = 234,
+                ResourceId = 324,
+                LanguageCode = "en",
+                Description = "A drop-in place and café open to everyone, especially people who are lonely, immigrants or have a spiritual longing. It has a creative café and a baby and toddler café on Thursdays, a culture café every other Thursday and FredagsPULS every other Friday. At the same address Frelsesarmeen also runs Åpent Hus Velferd every other Monday 10:00–12:00, a meeting point without demands or expectations for people living in Gjøvik, Vestre Toten and Østre Toten. You can join day trips, singing and music and self-help courses, get help with job applications and use a PC, and there is a free conversation and guidance service.",
+                OpeningHours = "Wednesday and Friday 11:00–15:00. Thursday 11:00–18:00 on the Thursdays with a culture café, otherwise until 15:00.",
+            },
+            new ResourceTranslation
+            {
+                Id = 235,
+                ResourceId = 326,
+                LanguageCode = "nb",
+                Description = "Ungdommens hus er et samlingspunkt for ungdom i Gjøvik med møteplasser, aktiviteter, turer og arrangementer, alltid med en trygg voksen til stede. Huset er åpent for deg som går på ungdomsskolen eller videregående.",
+                OpeningHours = "Mandag Stengt, Tirsdag 14:00–18:00, Onsdag 14:00–18:00, Torsdag 14:00–21:00, Fredag Stengt, Lørdag-søndag Stengt",
+            },
+            new ResourceTranslation
+            {
+                Id = 236,
+                ResourceId = 326,
+                LanguageCode = "en",
+                Description = "The youth house is a gathering place for young people in Gjøvik with meeting places, activities, trips and events, always with a trusted adult present. It is open to pupils at lower and upper secondary school.",
+                OpeningHours = "Monday closed, Tuesday 14:00–18:00, Wednesday 14:00–18:00, Thursday 14:00–21:00, Friday closed, Saturday-Sunday closed",
+            },
+            new ResourceTranslation
+            {
+                Id = 237,
+                ResourceId = 327,
+                LanguageCode = "nb",
+                Description = "Kafé, catering og utleie i Sørbyen, drevet av frivillige og folk på arbeidstrening. Hver onsdag er det langåpent med familievennlig middag og kulturelle opplevelser på kvelden.",
+                OpeningHours = "Onsdag: 11:00–18:00 Kjøkkenet stenger kl. 17:30 Torsdag: 11:00–16:00 Kjøkkenet stenger kl. 15:30 Fredag: 11:00–16:00 Kjøkkenet stenger kl. 15:30",
+            },
+            new ResourceTranslation
+            {
+                Id = 238,
+                ResourceId = 327,
+                LanguageCode = "en",
+                Description = "A café, catering and venue hire in Sørbyen, run by volunteers and people in work training. Every Wednesday it stays open late with a family-friendly dinner and cultural events in the evening.",
+                OpeningHours = "Wednesday: 11:00–18:00 the kitchen closes at 17:30 Thursday: 11:00–16:00 the kitchen closes at 15:30 Friday: 11:00–16:00 the kitchen closes at 15:30",
+            },
+            new ResourceTranslation
+            {
+                Id = 239,
+                ResourceId = 328,
+                LanguageCode = "nb",
+                Description = "Ukentlig møte der du kan øve på norsk i trygge og uformelle rammer sammen med frivillige fra lokalmiljøet, som et tillegg til norskundervisningen. Du trenger ikke melde deg på, det er bare å møte opp.",
+                OpeningHours = "hver tirsdag etter skoletid mellom 14:30 og 16:30",
+            },
+            new ResourceTranslation
+            {
+                Id = 240,
+                ResourceId = 328,
+                LanguageCode = "en",
+                Description = "A weekly meeting where you can practice Norwegian in safe, informal settings with volunteers from the local community, as a supplement to formal Norwegian classes. You do not need to sign up, you just turn up.",
+                OpeningHours = "every Tuesday after school between 14:30 and 16:30",
+            },
+            new ResourceTranslation
+            {
+                Id = 241,
+                ResourceId = 329,
+                LanguageCode = "nb",
+                Description = "Aktivitetshus i Brumunddal for deg over 18 år som har utfordringer med psykisk helse og/eller rus og vil ha et sted å møte andre. Du velger selv hvilke aktiviteter du vil delta på, blant annet friluftsgruppe, trening og fredagsgruppe for unge voksne. Mandag og onsdag er åpent for alle, og torsdag er for deg med rusutfordringer. Én tirsdagskveld i måneden er det kveldsåpent for deg med rusutfordringer.",
+                OpeningHours = "Tidspunkt: 10:00–14:00 (unntatt tirsdag 17:00–19:00)",
+                CostNote = "Solsia aktivitetshus er gratis tilbud for deg over 18 år",
+            },
+            new ResourceTranslation
+            {
+                Id = 242,
+                ResourceId = 329,
+                LanguageCode = "en",
+                Description = "An activity house in Brumunddal for people over 18 who face mental health and/or substance use challenges and want a place to meet others. You choose which activities to join, including an outdoor group, exercise and a Friday group for young adults. Monday and Wednesday are open to everyone, and Thursday is for people with substance use challenges. One Tuesday evening a month is open to people with substance use challenges.",
+                OpeningHours = "Time: 10:00–14:00 (except Tuesday 17:00–19:00)",
+                CostNote = "Solsia activity house is a free offer for you over 18 years old",
+            },
+            new ResourceTranslation
+            {
+                Id = 243,
+                ResourceId = 330,
+                LanguageCode = "nb",
+                Description = "Den lokale foreningen Mental Helse har en fast, åpen møteplass i lokalene til Brumunddal frivilligsentral hver tirsdag. Du kan komme for å treffe andre, spise lunsj og ta en kaffe.",
+                OpeningHours = "Tirsdag kl. 10:00–14:00",
+            },
+            new ResourceTranslation
+            {
+                Id = 244,
+                ResourceId = 330,
+                LanguageCode = "en",
+                Description = "The local Mental Helse association runs a regular open meeting place every Tuesday in the premises of Brumunddal volunteer center. You can come to meet others, have lunch and a coffee.",
+                OpeningHours = "Tuesday 10:00–14:00",
+            },
+            new ResourceTranslation
+            {
+                Id = 245,
+                ResourceId = 331,
+                LanguageCode = "nb",
+                Description = "Frivilligsentral i Brumunddal som skal være en møteplass på tvers av generasjoner. Gruppene er åpne for alle, blant annet en turgruppe på onsdager og strikkekafé annenhver torsdag.",
+                CostNote = "Alle gruppearrangement er åpne for alle og gratis å delta på.",
+            },
+            new ResourceTranslation
+            {
+                Id = 246,
+                ResourceId = 331,
+                LanguageCode = "en",
+                Description = "A volunteer center in Brumunddal meant to be a meeting place across generations. The groups are open to everyone, including a walking group on Wednesdays and a knitting café every other Thursday.",
+                CostNote = "All group events are open to everyone and free to take part in.",
+            },
+            new ResourceTranslation
+            {
+                Id = 247,
+                ResourceId = 332,
+                LanguageCode = "nb",
+                Description = "Frivilligsentral i Moelv med faste møter som Tirsdagskafé hver tirsdag kl. 11:00–13:00 og Strikkekafé og Hobbytreff hver torsdag kl. 11:00–13:00. Alle er velkommen, og kaffe, vafler og rundstykker selges i kafeen.",
+                OpeningHours = "Mandag til fredag er vår kjernetiden kl. 10:00–14:00.",
+            },
+            new ResourceTranslation
+            {
+                Id = 248,
+                ResourceId = 332,
+                LanguageCode = "en",
+                Description = "A volunteer center in Moelv with regular meetings such as the Tuesday café every Tuesday 11:00–13:00 and a knitting café and hobby meeting every Thursday 11:00–13:00. Everyone is welcome, and coffee, waffles and rolls are sold at the café.",
+                OpeningHours = "Monday to Friday is our core time, 10:00–14:00.",
+            },
+            new ResourceTranslation
+            {
+                Id = 249,
+                ResourceId = 333,
+                LanguageCode = "nb",
+                Description = "Åpen møteplass i Moelv der du kan øve muntlig norsk og bli kjent med andre, uansett hvor mye norsk du kan fra før. Du trenger ikke melde deg på, du møter bare opp på Kilde Skole.",
+                OpeningHours = "Tirsdager kl. 18:00–20:00",
+            },
+            new ResourceTranslation
+            {
+                Id = 250,
+                ResourceId = 333,
+                LanguageCode = "en",
+                Description = "An open meeting place in Moelv where you can practice spoken Norwegian and get to know others, whatever your level of Norwegian. You do not need to sign up, you just turn up at Kilde Skole.",
+                OpeningHours = "Tuesdays 18:00–20:00",
+            },
+            new ResourceTranslation
+            {
+                Id = 251,
+                ResourceId = 334,
+                LanguageCode = "nb",
+                Description = "Ukentlig treningstime på Buttekvern Aktivitetssenter i Brumunddal som skal få opp pulsen og få kroppen i bevegelse. Trimmen er gratis og åpen for alle.",
+                OpeningHours = "Ukentlig kl. 11:00–13:00",
+                CostNote = "Trimmen er gratis og åpen for alle.",
+            },
+            new ResourceTranslation
+            {
+                Id = 252,
+                ResourceId = 334,
+                LanguageCode = "en",
+                Description = "A weekly exercise hour at Buttekvern activity center in Brumunddal to raise your pulse and get your body moving. The session is free and open to everyone.",
+                OpeningHours = "Weekly 11:00–13:00",
+                CostNote = "The exercise session is free and open to everyone.",
+            },
+            new ResourceTranslation
+            {
+                Id = 253,
+                ResourceId = 335,
+                LanguageCode = "nb",
+                Description = "Aktivitetshuset i Stange er et sted for mennesker med ulike livsutfordringer, med sosialt samvær, lunsj, kreative aktiviteter, kurs, hyggekvelder, sykkelverksted og bruktbutikken Loppa. Du kan ta direkte kontakt selv, og det finnes gratis transport for deg som trenger det.",
+                OpeningHours = "Allaktivitetshuset: mandag-fredag 09:00–15:00, Kjernetid (10:00–14:00). Loppa: mandag, onsdag, fredag 10:00–14:00. Sykkelverkstedet: mandag, onsdag, torsdag 10:00–14:00",
+            },
+            new ResourceTranslation
+            {
+                Id = 254,
+                ResourceId = 335,
+                LanguageCode = "en",
+                Description = "The activity house in Stange is a place for people with different life challenges, with social time, lunch, creative activities, courses, evening get-togethers, a bike workshop and the second-hand shop Loppa. You can contact them yourself, and free transport is available if you need it.",
+                OpeningHours = "Activity house: Monday to Friday 09:00–15:00, core hours 10:00–14:00. The second-hand shop Loppa: Monday, Wednesday, Friday 10:00–14:00. The bike workshop: Monday, Wednesday, Thursday 10:00–14:00",
+            },
+            new ResourceTranslation
+            {
+                Id = 255,
+                ResourceId = 336,
+                LanguageCode = "nb",
+                Description = "Frivilligsentralen i Ottestad er en åpen møteplass i Fløibygningen på Kjonerudtunet, drevet av kommunen. Den arrangerer aktiviteter og sammenkomster gjennom året, noen for bestemte grupper og andre for alle, og tar imot dem som vil bidra som frivillige.",
+                OpeningHours = "Mandag - torsdag kl. 10:00–14:00",
+            },
+            new ResourceTranslation
+            {
+                Id = 256,
+                ResourceId = 336,
+                LanguageCode = "en",
+                Description = "The volunteer center in Ottestad is an open meeting place in the Fløi building at Kjonerudtunet, run by the kommune. It holds activities and gatherings through the year, some for set groups and others for everyone, and welcomes people who want to volunteer.",
+                OpeningHours = "Monday to Thursday 10:00–14:00",
+            },
+            new ResourceTranslation
+            {
+                Id = 257,
+                ResourceId = 337,
+                LanguageCode = "nb",
+                Description = "Ungdomshuset i Ottestad er et kommunalt tilbud om aktivitet og sosialt samvær for ungdom mellom 13 og 18 år. Der finnes biljard, bordtennis og et musikkverksted, og ungdommene kan være med på å påvirke aktivitetene.",
+                OpeningHours = "Mandag 15:00–21:00, Torsdag 15:00–21:00",
+            },
+            new ResourceTranslation
+            {
+                Id = 258,
+                ResourceId = 337,
+                LanguageCode = "en",
+                Description = "The youth house in Ottestad is a municipal offer of activities and social time for young people aged 13 to 18. It has a pool table, table tennis and a music workshop, and the young people can help shape the activities.",
+                OpeningHours = "Monday 15:00–21:00, Thursday 15:00–21:00",
+            },
+            new ResourceTranslation
+            {
+                Id = 259,
+                ResourceId = 338,
+                LanguageCode = "nb",
+                Description = "Musikkverkstedet i Stange er et tilbud for unge som holder på med musikk, med fullt utstyrt øvingslokale, studio for innspilling og veiledning. Det vil også være en møteplass for unge musikere.",
+                OpeningHours = "Mandag 14:00–21:00, Tirsdag 14:00–21:00, Onsdag 17:00–20:00",
+            },
+            new ResourceTranslation
+            {
+                Id = 260,
+                ResourceId = 338,
+                LanguageCode = "en",
+                Description = "The music workshop in Stange is an offer for young people who play music, with a fully equipped rehearsal room, a recording studio and guidance. It also aims to be a meeting place for young musicians.",
+                OpeningHours = "Monday 14:00–21:00, Tuesday 14:00–21:00, Wednesday 17:00–20:00",
+            },
+            new ResourceTranslation
+            {
+                Id = 261,
+                ResourceId = 339,
+                LanguageCode = "nb",
+                Description = "Frivilligsentralen er en sosial møteplass i Løten med faste tilbud som allværskafé på mandager, gågruppe på tirsdager, eldretreff på onsdager og nett-treff på fredager. Du kan også få en frivillig som følger deg til timer, eller selv melde deg som frivillig.",
+                OpeningHours = "mandag til fredag kl. 10:00–14:00",
+            },
+            new ResourceTranslation
+            {
+                Id = 262,
+                ResourceId = 339,
+                LanguageCode = "en",
+                Description = "The volunteer center is a social meeting place in Løten with regular offers such as a café on Mondays, a walking group on Tuesdays, a meeting for older people on Wednesdays and a mobile and computer help hour on Fridays. You can also get a volunteer to accompany you to appointments, or sign up as a volunteer yourself.",
+                OpeningHours = "Monday to Friday 10:00–14:00",
+            },
+            new ResourceTranslation
+            {
+                Id = 263,
+                ResourceId = 340,
+                LanguageCode = "nb",
+                Description = "Ungdomsklubb i Løten for barn og unge fra 5. klasse til 18 år, delt i juniorklubb og ungdomsklubb. Der kan du spille bordtennis, biljard og spill, høre på musikk og være ute ved bålpanner og diskgolfmål, med voksne til stede.",
+                OpeningHours = "Det er åpent mandag, tirsdag og torsdag.",
+            },
+            new ResourceTranslation
+            {
+                Id = 264,
+                ResourceId = 340,
+                LanguageCode = "en",
+                Description = "A youth club in Løten for children and young people from 5th grade up to age 18, split into a junior club and a youth club. You can play table tennis, billiards and games, listen to music and be outdoors at the fire pits and disc golf target, with adults present.",
+                OpeningHours = "Open Monday, Tuesday and Thursday.",
+            },
+            new ResourceTranslation
+            {
+                Id = 265,
+                ResourceId = 341,
+                LanguageCode = "nb",
+                Description = "Fysisk aktivitet i Løtenhallen med lekbetonte aktiviteter som lagleker, stafetter og lett styrketrening, drevet av psykisk helse- og rustjenesten. Aktivitetene tilpasses slik at alle kan delta.",
+                OpeningHours = "Hver onsdag er det tilbud om fysisk aktivitet i Løtenhallen kl. 14:00–15:00.",
+            },
+            new ResourceTranslation
+            {
+                Id = 266,
+                ResourceId = 341,
+                LanguageCode = "en",
+                Description = "Physical activity in Løtenhallen with playful activities such as team games, relay races and light strength training, run by the mental health and substance use service. The activities are adapted so that everyone can take part.",
+                OpeningHours = "Every Wednesday there is physical activity in Løtenhallen, 14:00–15:00.",
+            },
+            new ResourceTranslation
+            {
+                Id = 267,
+                ResourceId = 342,
+                LanguageCode = "nb",
+                Description = "Utlån av sports- og friluftsutstyr i Løten, som sykler, kajakker og telt om våren og sommeren og ski, skøyter og alpinutstyr om høsten og vinteren. Du må registrere en profil først.",
+                CostNote = "helt gratis!",
+            },
+            new ResourceTranslation
+            {
+                Id = 268,
+                ResourceId = 342,
+                LanguageCode = "en",
+                Description = "Lending of sports and outdoor equipment in Løten, such as bikes, kayaks and tents in spring and summer and skis, skates and alpine gear in autumn and winter. You have to register a profile first.",
+                CostNote = "completely free!",
+            },
+            new ResourceTranslation
+            {
+                Id = 269,
+                ResourceId = 343,
+                LanguageCode = "nb",
+                Description = "Frivilligsentral med åpen frivilligkafé alle hverdager og grupper som hobbyklubb, trimgruppe og språkkafé. Du kan komme innom for en kaffe, en prat eller for å delta i aktivitetene.",
+                OpeningHours = "Frivilligkaféen: Åpningstiden er mellom kl. 10:00 og 14:00",
+            },
+            new ResourceTranslation
+            {
+                Id = 270,
+                ResourceId = 343,
+                LanguageCode = "en",
+                Description = "A volunteer center with an open café every weekday and groups such as the hobby club, exercise group and language café. You can drop in for a coffee, a chat or to join the activities.",
+                OpeningHours = "The volunteer café: opening hours are between 10:00 and 14:00",
+            },
+            new ResourceTranslation
+            {
+                Id = 271,
+                ResourceId = 344,
+                LanguageCode = "nb",
+                Description = "Åpent møtested for småbarn, seniorer og alle som er midt imellom, med kafé på hverdager, hobbygrupper, boccia, sangkafé, kurs og turer. Stedet drives av en frivillig organisasjon og holder til i kommunehuset Folkvang.",
+                OpeningHours = "Mandag-fredag 09:00–15:00. Kafé: mandag - fredag 09:00–15:00, torsdag til 15:30.",
+            },
+            new ResourceTranslation
+            {
+                Id = 272,
+                ResourceId = 344,
+                LanguageCode = "en",
+                Description = "An open meeting place for toddlers, seniors and everyone in between, with a café on weekdays, hobby groups, boccia, a singing café, courses and outings. It is run by a voluntary organization and is based in the Folkvang municipal building.",
+                OpeningHours = "Monday to Friday 09:00–15:00. Café: Monday to Friday 09:00–15:00, Thursday until 15:30.",
+            },
+            new ResourceTranslation
+            {
+                Id = 273,
+                ResourceId = 345,
+                LanguageCode = "nb",
+                Description = "Dagtilbud for deg som har eller har hatt psykiske utfordringer og trenger hjelp til å komme i aktivitet og gjenoppta et sosialt liv. Det er et sosialt fellesskap, ikke behandling, og det anbefales å ringe først.",
+                OpeningHours = "Mandag, onsdag, torsdag og fredag kl. 10:00–14:00",
+            },
+            new ResourceTranslation
+            {
+                Id = 274,
+                ResourceId = 345,
+                LanguageCode = "en",
+                Description = "A day offer for people who have or have had psychological challenges and need help to get into activity and take up a social life again. It is a social community, not treatment, and the page recommends calling first.",
+                OpeningHours = "Monday, Wednesday, Thursday and Friday 10:00–14:00",
+            },
+            new ResourceTranslation
+            {
+                Id = 275,
+                ResourceId = 346,
+                LanguageCode = "nb",
+                Description = "Gratis ungdomsklubb i sentrum for ungdom mellom 10 og 18 år, med blant annet spill, brettspill, musikk, dans, leksehjelp og skating. Tirsdag er det juniorklubb for 5. til 7. trinn.",
+                OpeningHours = "Mandag kl. 14:00–20:45; Tirsdag kl. 14:00–20:00 (Juniorklubben 5. - 7. trinn); Onsdag kl. 14:00–20:45; Torsdag kl. 14:00–20:45; Fredag kl. 14:00–20:45",
+                CostNote = "Her kan du være med på en hel haug med aktiviteter, og det er gratis.",
+            },
+            new ResourceTranslation
+            {
+                Id = 276,
+                ResourceId = 346,
+                LanguageCode = "en",
+                Description = "A free youth club in the town center for young people aged 10 to 18, with gaming, board games, music, dance, homework help and skating. On Tuesdays there is a junior club for grades 5 to 7.",
+                OpeningHours = "Monday 14:00–20:45; Tuesday 14:00–20:00 (junior club for grades 5 - 7); Wednesday 14:00–20:45; Thursday 14:00–20:45; Friday 14:00–20:45",
+                CostNote = "You can join a whole bunch of activities here, and it is free.",
             });
 
         modelBuilder.Entity<ResourceCategory>().HasData(
@@ -2804,7 +4300,6 @@ public static class SeedData
             new ResourceCategory { ResourceId = 113, CategoryId = Categories.Bolig },
             new ResourceCategory { ResourceId = 114, CategoryId = Categories.FamilieOgBarn },
             new ResourceCategory { ResourceId = 115, CategoryId = Categories.Rus },
-            new ResourceCategory { ResourceId = 115, CategoryId = Categories.PsykiskHelse },
             new ResourceCategory { ResourceId = 116, CategoryId = Categories.PsykiskHelse },
             new ResourceCategory { ResourceId = 117, CategoryId = Categories.VoldOgOvergrep },
             new ResourceCategory { ResourceId = 118, CategoryId = Categories.VoldOgOvergrep },
@@ -2885,7 +4380,6 @@ public static class SeedData
             new ResourceCategory { ResourceId = 225, CategoryId = Categories.PsykiskHelse },
             new ResourceCategory { ResourceId = 226, CategoryId = Categories.Rus },
             new ResourceCategory { ResourceId = 227, CategoryId = Categories.Rus },
-            new ResourceCategory { ResourceId = 227, CategoryId = Categories.Bolig },
             new ResourceCategory { ResourceId = 228, CategoryId = Categories.PsykiskHelse },
             new ResourceCategory { ResourceId = 229, CategoryId = Categories.PsykiskHelse },
             new ResourceCategory { ResourceId = 229, CategoryId = Categories.Rus },
@@ -2919,8 +4413,107 @@ public static class SeedData
             new ResourceCategory { ResourceId = 244, CategoryId = Categories.Bolig },
             new ResourceCategory { ResourceId = 245, CategoryId = Categories.Bolig },
             new ResourceCategory { ResourceId = 246, CategoryId = Categories.Okonomi },
-            new ResourceCategory { ResourceId = 247, CategoryId = Categories.PsykiskHelse },
-            new ResourceCategory { ResourceId = 247, CategoryId = Categories.Rus });
+            // Category 10 members from docs/seed-data-lavterskel-retag.md's "Category 10" section.
+            new ResourceCategory { ResourceId = 115, CategoryId = Categories.Lavterskeltilbud },
+            new ResourceCategory { ResourceId = 227, CategoryId = Categories.Lavterskeltilbud },
+            new ResourceCategory { ResourceId = 228, CategoryId = Categories.Lavterskeltilbud },
+            new ResourceCategory { ResourceId = 247, CategoryId = Categories.Lavterskeltilbud },
+            new ResourceCategory { ResourceId = 247, CategoryId = Categories.Bolig },
+            // Rows 301 and up: categories from docs/seed-data-lavterskel-innlandet.md.
+            new ResourceCategory { ResourceId = 301, CategoryId = Categories.Lavterskeltilbud },
+            new ResourceCategory { ResourceId = 301, CategoryId = Categories.Arbeid },
+            new ResourceCategory { ResourceId = 301, CategoryId = Categories.PsykiskHelse },
+            new ResourceCategory { ResourceId = 302, CategoryId = Categories.Lavterskeltilbud },
+            new ResourceCategory { ResourceId = 302, CategoryId = Categories.PsykiskHelse },
+            new ResourceCategory { ResourceId = 302, CategoryId = Categories.FamilieOgBarn },
+            new ResourceCategory { ResourceId = 302, CategoryId = Categories.Arbeid },
+            new ResourceCategory { ResourceId = 302, CategoryId = Categories.JuridiskHjelp },
+            new ResourceCategory { ResourceId = 303, CategoryId = Categories.Lavterskeltilbud },
+            new ResourceCategory { ResourceId = 303, CategoryId = Categories.FamilieOgBarn },
+            new ResourceCategory { ResourceId = 304, CategoryId = Categories.Lavterskeltilbud },
+            new ResourceCategory { ResourceId = 304, CategoryId = Categories.PsykiskHelse },
+            new ResourceCategory { ResourceId = 304, CategoryId = Categories.Arbeid },
+            new ResourceCategory { ResourceId = 304, CategoryId = Categories.JuridiskHjelp },
+            new ResourceCategory { ResourceId = 304, CategoryId = Categories.Rus },
+            new ResourceCategory { ResourceId = 305, CategoryId = Categories.Lavterskeltilbud },
+            new ResourceCategory { ResourceId = 305, CategoryId = Categories.Rus },
+            new ResourceCategory { ResourceId = 306, CategoryId = Categories.Lavterskeltilbud },
+            new ResourceCategory { ResourceId = 306, CategoryId = Categories.PsykiskHelse },
+            new ResourceCategory { ResourceId = 306, CategoryId = Categories.Rus },
+            new ResourceCategory { ResourceId = 306, CategoryId = Categories.FamilieOgBarn },
+            new ResourceCategory { ResourceId = 307, CategoryId = Categories.Lavterskeltilbud },
+            new ResourceCategory { ResourceId = 307, CategoryId = Categories.PsykiskHelse },
+            new ResourceCategory { ResourceId = 308, CategoryId = Categories.Lavterskeltilbud },
+            new ResourceCategory { ResourceId = 308, CategoryId = Categories.Okonomi },
+            new ResourceCategory { ResourceId = 308, CategoryId = Categories.FamilieOgBarn },
+            new ResourceCategory { ResourceId = 309, CategoryId = Categories.Lavterskeltilbud },
+            new ResourceCategory { ResourceId = 309, CategoryId = Categories.Arbeid },
+            new ResourceCategory { ResourceId = 310, CategoryId = Categories.Lavterskeltilbud },
+            new ResourceCategory { ResourceId = 310, CategoryId = Categories.FamilieOgBarn },
+            new ResourceCategory { ResourceId = 311, CategoryId = Categories.Lavterskeltilbud },
+            new ResourceCategory { ResourceId = 311, CategoryId = Categories.FamilieOgBarn },
+            new ResourceCategory { ResourceId = 312, CategoryId = Categories.Lavterskeltilbud },
+            new ResourceCategory { ResourceId = 312, CategoryId = Categories.FamilieOgBarn },
+            new ResourceCategory { ResourceId = 313, CategoryId = Categories.Lavterskeltilbud },
+            new ResourceCategory { ResourceId = 314, CategoryId = Categories.Lavterskeltilbud },
+            new ResourceCategory { ResourceId = 315, CategoryId = Categories.Lavterskeltilbud },
+            new ResourceCategory { ResourceId = 315, CategoryId = Categories.PsykiskHelse },
+            new ResourceCategory { ResourceId = 316, CategoryId = Categories.Lavterskeltilbud },
+            new ResourceCategory { ResourceId = 316, CategoryId = Categories.Rus },
+            new ResourceCategory { ResourceId = 317, CategoryId = Categories.Lavterskeltilbud },
+            new ResourceCategory { ResourceId = 317, CategoryId = Categories.PsykiskHelse },
+            new ResourceCategory { ResourceId = 317, CategoryId = Categories.FamilieOgBarn },
+            new ResourceCategory { ResourceId = 318, CategoryId = Categories.Lavterskeltilbud },
+            new ResourceCategory { ResourceId = 318, CategoryId = Categories.FamilieOgBarn },
+            new ResourceCategory { ResourceId = 318, CategoryId = Categories.JuridiskHjelp },
+            new ResourceCategory { ResourceId = 320, CategoryId = Categories.Lavterskeltilbud },
+            new ResourceCategory { ResourceId = 320, CategoryId = Categories.Okonomi },
+            new ResourceCategory { ResourceId = 320, CategoryId = Categories.Bolig },
+            new ResourceCategory { ResourceId = 320, CategoryId = Categories.Rus },
+            new ResourceCategory { ResourceId = 321, CategoryId = Categories.Lavterskeltilbud },
+            new ResourceCategory { ResourceId = 321, CategoryId = Categories.Arbeid },
+            new ResourceCategory { ResourceId = 321, CategoryId = Categories.PsykiskHelse },
+            new ResourceCategory { ResourceId = 322, CategoryId = Categories.Lavterskeltilbud },
+            new ResourceCategory { ResourceId = 322, CategoryId = Categories.FamilieOgBarn },
+            new ResourceCategory { ResourceId = 322, CategoryId = Categories.JuridiskHjelp },
+            new ResourceCategory { ResourceId = 323, CategoryId = Categories.Lavterskeltilbud },
+            new ResourceCategory { ResourceId = 324, CategoryId = Categories.Lavterskeltilbud },
+            new ResourceCategory { ResourceId = 324, CategoryId = Categories.Arbeid },
+            new ResourceCategory { ResourceId = 326, CategoryId = Categories.Lavterskeltilbud },
+            new ResourceCategory { ResourceId = 326, CategoryId = Categories.FamilieOgBarn },
+            new ResourceCategory { ResourceId = 327, CategoryId = Categories.Lavterskeltilbud },
+            new ResourceCategory { ResourceId = 327, CategoryId = Categories.Arbeid },
+            new ResourceCategory { ResourceId = 328, CategoryId = Categories.Lavterskeltilbud },
+            new ResourceCategory { ResourceId = 329, CategoryId = Categories.Lavterskeltilbud },
+            new ResourceCategory { ResourceId = 329, CategoryId = Categories.PsykiskHelse },
+            new ResourceCategory { ResourceId = 329, CategoryId = Categories.Rus },
+            new ResourceCategory { ResourceId = 330, CategoryId = Categories.Lavterskeltilbud },
+            new ResourceCategory { ResourceId = 330, CategoryId = Categories.PsykiskHelse },
+            new ResourceCategory { ResourceId = 331, CategoryId = Categories.Lavterskeltilbud },
+            new ResourceCategory { ResourceId = 331, CategoryId = Categories.PsykiskHelse },
+            new ResourceCategory { ResourceId = 332, CategoryId = Categories.Lavterskeltilbud },
+            new ResourceCategory { ResourceId = 333, CategoryId = Categories.Lavterskeltilbud },
+            new ResourceCategory { ResourceId = 334, CategoryId = Categories.Lavterskeltilbud },
+            new ResourceCategory { ResourceId = 335, CategoryId = Categories.Lavterskeltilbud },
+            new ResourceCategory { ResourceId = 336, CategoryId = Categories.Lavterskeltilbud },
+            new ResourceCategory { ResourceId = 337, CategoryId = Categories.Lavterskeltilbud },
+            new ResourceCategory { ResourceId = 337, CategoryId = Categories.FamilieOgBarn },
+            new ResourceCategory { ResourceId = 338, CategoryId = Categories.Lavterskeltilbud },
+            new ResourceCategory { ResourceId = 339, CategoryId = Categories.Lavterskeltilbud },
+            new ResourceCategory { ResourceId = 339, CategoryId = Categories.FamilieOgBarn },
+            new ResourceCategory { ResourceId = 340, CategoryId = Categories.Lavterskeltilbud },
+            new ResourceCategory { ResourceId = 340, CategoryId = Categories.FamilieOgBarn },
+            new ResourceCategory { ResourceId = 341, CategoryId = Categories.Lavterskeltilbud },
+            new ResourceCategory { ResourceId = 341, CategoryId = Categories.Rus },
+            new ResourceCategory { ResourceId = 341, CategoryId = Categories.PsykiskHelse },
+            new ResourceCategory { ResourceId = 342, CategoryId = Categories.Lavterskeltilbud },
+            new ResourceCategory { ResourceId = 343, CategoryId = Categories.Lavterskeltilbud },
+            new ResourceCategory { ResourceId = 344, CategoryId = Categories.Lavterskeltilbud },
+            new ResourceCategory { ResourceId = 344, CategoryId = Categories.PsykiskHelse },
+            new ResourceCategory { ResourceId = 345, CategoryId = Categories.Lavterskeltilbud },
+            new ResourceCategory { ResourceId = 345, CategoryId = Categories.PsykiskHelse },
+            new ResourceCategory { ResourceId = 346, CategoryId = Categories.Lavterskeltilbud },
+            new ResourceCategory { ResourceId = 346, CategoryId = Categories.FamilieOgBarn });
 
         // Coverage joins from docs/seed-data-innlandet-ring.md's "## Coverage map" section, for
         // non-national resources only. National resources (rows 1, 2, 3, 4, 5, 6, 8, 9, 119, 120,
@@ -2941,6 +4534,15 @@ public static class SeedData
             new ResourceMunicipality { ResourceId = 14, MunicipalityId = Elverum },
             // Row 118 — Nok. Hamar, per its own Serves cell (Løten kommune's kriseberedskap
             // page is the sole source for this coverage claim).
-            new ResourceMunicipality { ResourceId = 118, MunicipalityId = Loten });
+            new ResourceMunicipality { ResourceId = 118, MunicipalityId = Loten },
+            // Row 304, CRUX Arbeideren: its Serves cell in docs/seed-data-lavterskel-innlandet.md.
+            new ResourceMunicipality { ResourceId = 304, MunicipalityId = Stange },
+            // Row 321, Fontenehuset Gjøvik: its Serves cell in docs/seed-data-lavterskel-innlandet.md.
+            new ResourceMunicipality { ResourceId = 321, MunicipalityId = Hamar },
+            new ResourceMunicipality { ResourceId = 321, MunicipalityId = Lillehammer },
+            new ResourceMunicipality { ResourceId = 321, MunicipalityId = Ringsaker },
+            new ResourceMunicipality { ResourceId = 321, MunicipalityId = Stange },
+            new ResourceMunicipality { ResourceId = 321, MunicipalityId = Loten },
+            new ResourceMunicipality { ResourceId = 321, MunicipalityId = Elverum });
     }
 }

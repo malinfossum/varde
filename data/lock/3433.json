@@ -1,0 +1,900 @@
+{
+	"kommune": "3433",
+	"inputs": {
+		"extraction": "sha256:6876b2386dbd18e298ebcee2f563bcfdd57de9957cd52b9be698cc963ade5907",
+		"discover": "sha256:9437bd8594be07f5ec55fd7de9f1bccc6b41d7b2b3adf45d693b33156ea0dd5c",
+		"national": "sha256:2c385dff0ec7b633a034801ed9bb00ddbba916c4059673936380cf27311ca663",
+		"curated": "sha256:a0446597403434ab801cde39e9b63cb68481b1ad7c48fc100b0dc3305a601488",
+		"nklm": "2026-01-01",
+		"rules": 42
+	},
+	"units": [
+		{
+			"unitId": "org:917212953",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "917212953"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.janmagnusbruheim.no/"
+				}
+			],
+			"fields": {
+				"website": {
+					"status": "accepted",
+					"value": "https://www.janmagnusbruheim.no/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.janmagnusbruheim.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] navigation https://www.janmagnusbruheim.no/#wrapper"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:42:08Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"lowThreshold": {
+					"status": "accepted",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://www.janmagnusbruheim.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"\"[navn] og andre [navn]\" kr 150",
+							"\"[navn] i utval\" kr 250,-",
+							"[navn] postkort kr 10,-"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:42:08Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true,
+							"reason": "the service itself costs money"
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no known category",
+				"suggestedCategories": [],
+				"providerType": "frivillig"
+			}
+		},
+		{
+			"unitId": "org:990229198",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "990229198"
+				},
+				{
+					"kind": "nav",
+					"ref": "0513"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.nav.no/kontor/nav-lom-skjak"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.skjaak.kommune.no/helse-og-meistring/nav-og-sosiale-tenester/nav-lom-og-skjak/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "review",
+					"value": "Nav Lom-Skjåk",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.nav.no/kontor/nav-lom-skjak",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Nav Lom-Skjåk"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:29:29Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": false,
+							"onFail": "review",
+							"reason": "1 other source(s) disagree"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "agreement: 1 other source(s) disagree"
+				},
+				"phone": {
+					"status": "accepted",
+					"value": "55 55 33 33",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.nav.no/kontor/nav-lom-skjak",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Telefonnummeret til Nav er",
+							"55 55 33 33"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:29:29Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phoneHours": {
+					"status": "accepted",
+					"value": "kvardagar kl. 09:00–15:00",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.nav.no/kontor/nav-lom-skjak",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Telefontid kvardagar kl 9–15. [navn] kontaktsenter kan hjelpe deg, eller sette deg i kontakt med [navn] ditt."
+						]
+					},
+					"fetchedAt": "2026-11-18T13:29:29Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"address": {
+					"status": "accepted",
+					"value": "Industrivegen 13, 2690 Skjåk",
+					"origin": "register",
+					"addressId": "482332550",
+					"sourceUrl": "https://www.nav.no/kontor/nav-lom-skjak",
+					"evidence": {
+						"kind": "register",
+						"register": "nav",
+						"recordId": "0513"
+					},
+					"fetchedAt": "2026-11-18T13:29:29Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register nav (ownPage)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register nav"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "2 sources agree"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.nav.no/kontor/nav-lom-skjak",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.nav.no/kontor/nav-lom-skjak",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Nav Lom-Skjåk"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:29:29Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"lowThreshold": {
+					"status": "accepted",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://www.nav.no/kontor/nav-lom-skjak",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] finn informasjon om [navn] under [navn] http://www.nav.no/sosialhjelp/innsyn/utbetaling eller i vedtaksbrevet."
+						]
+					},
+					"fetchedAt": "2026-11-18T13:29:29Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true,
+							"reason": "needs a vedtak or a referral"
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no known category",
+				"suggestedCategories": [],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "org:992660074",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "992660074"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.dnt.no/dnt-der-du-er/dnt-gudbrandsdalen/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "DNT Gudbrandsdalen",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.dnt.no/dnt-der-du-er/dnt-gudbrandsdalen/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"DNT Gudbrandsdalen"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:12:05Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"address": {
+					"status": "accepted",
+					"value": "Industrivegen 10, 2690 SKJÅK",
+					"origin": "register",
+					"addressId": "52388256",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/992660074",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "992660074"
+					},
+					"fetchedAt": "2026-11-18T13:12:05Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.dnt.no/dnt-der-du-er/dnt-gudbrandsdalen/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.dnt.no/dnt-der-du-er/dnt-gudbrandsdalen/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"DNT Gudbrandsdalen"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:12:05Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no known category",
+				"suggestedCategories": [],
+				"providerType": "frivillig"
+			}
+		},
+		{
+			"unitId": "url:skjaak.kommune.no/helse-og-meistring/barnevern",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.skjaak.kommune.no/helse-og-meistring/barnevern/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Barneverntenesta Sel, Lom, Skjåk og Vågå",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.skjaak.kommune.no/helse-og-meistring/barnevern/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Barneverntenesta Sel, Lom, Skjåk og Vågå"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:42:14Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "accepted",
+					"value": "61 21 70 00",
+					"role": "Sentralbord",
+					"origin": "register",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/961381096",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "961381096"
+					},
+					"fetchedAt": "2026-11-18T13:42:14Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"email": {
+					"status": "dropped",
+					"sourceUrl": "https://www.skjaak.kommune.no/helse-og-meistring/barnevern/",
+					"fetchedAt": "2026-11-18T13:42:14Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "drop",
+							"reason": "the email may be a person's own"
+						}
+					],
+					"reason": "safety: the email may be a person's own"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.skjaak.kommune.no/helse-og-meistring/barnevern/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.skjaak.kommune.no/helse-og-meistring/barnevern/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Barneverntenesta Sel, Lom, Skjåk og Vågå"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:42:14Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [
+					"familie-og-barn"
+				],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "url:skjaak.kommune.no/helse-og-meistring/gudbrandsdal-krisesenter",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.skjaak.kommune.no/helse-og-meistring/gudbrandsdal-krisesenter/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Gudbrandsdal krisesenter",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.skjaak.kommune.no/helse-og-meistring/gudbrandsdal-krisesenter/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Gudbrandsdal krisesenter"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:42:25Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.skjaak.kommune.no/helse-og-meistring/gudbrandsdal-krisesenter/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.skjaak.kommune.no/helse-og-meistring/gudbrandsdal-krisesenter/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Gudbrandsdal krisesenter"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:42:25Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"lowThreshold": {
+					"status": "review",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://www.skjaak.kommune.no/helse-og-meistring/gudbrandsdal-krisesenter/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] er gratis og tilgjengeleg for alle som treng eit trygt opphald i kortare periodar, uavhengig av kjønn og alder.",
+							"[navn] - gratis - alle dagar"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:42:25Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "no quote on referral"
+						}
+					],
+					"reason": "safety: no quote on referral"
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [
+					"vold-og-overgrep",
+					"nodtjenester"
+				],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "url:skjaak.kommune.no/helse-og-meistring/legetenester-og-akutt-hjelp/legevakt",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.skjaak.kommune.no/helse-og-meistring/legetenester-og-akutt-hjelp/legevakt/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Legevakt",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.skjaak.kommune.no/helse-og-meistring/legetenester-og-akutt-hjelp/legevakt/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Legevakt"
+						]
+					},
+					"fetchedAt": "2026-11-18T20:05:07Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.skjaak.kommune.no/helse-og-meistring/legetenester-og-akutt-hjelp/legevakt/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.skjaak.kommune.no/helse-og-meistring/legetenester-og-akutt-hjelp/legevakt/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Legevakt"
+						]
+					},
+					"fetchedAt": "2026-11-18T20:05:07Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [
+					"nodtjenester"
+				],
+				"providerType": "offentlig"
+			}
+		}
+	]
+}

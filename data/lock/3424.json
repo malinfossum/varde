@@ -1,0 +1,406 @@
+{
+	"kommune": "3424",
+	"inputs": {
+		"extraction": "sha256:fed8e8fd15e0fab893c499af1594fd229a1aa516212b9a4102e6add200d72857",
+		"discover": "sha256:4282a85ddda48825c0b846a1c94d7f8c61112be16a54c76f07b2f1ba9f78ef8d",
+		"national": "sha256:2c385dff0ec7b633a034801ed9bb00ddbba916c4059673936380cf27311ca663",
+		"curated": "sha256:26bb2cdbbb826febad6a9b7f4d8748679785d1fa054b612b38369ca8d5575260",
+		"nklm": "2026-01-01",
+		"rules": 42
+	},
+	"units": [
+		{
+			"unitId": "org:926062999",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "926062999"
+				},
+				{
+					"kind": "page",
+					"ref": "https://rsf.klubb247.no/"
+				}
+			],
+			"fields": {
+				"website": {
+					"status": "accepted",
+					"value": "https://rsf.klubb247.no/",
+					"origin": "unitPage",
+					"sourceUrl": "https://rsf.klubb247.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] har fått ny hjemmeside!"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:37:09Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no known category",
+				"suggestedCategories": [],
+				"providerType": "frivillig"
+			}
+		},
+		{
+			"unitId": "org:979718756",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "979718756"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.fosterhjemsforening.no/"
+				}
+			],
+			"fields": {
+				"address": {
+					"status": "accepted",
+					"value": "Hårennveien 1142, 2485 RENDALEN",
+					"origin": "register",
+					"addressId": "173165800",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/979718756",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "979718756"
+					},
+					"fetchedAt": "2026-11-18T13:05:17Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.fosterhjemsforening.no/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.fosterhjemsforening.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] for alle fosterhjem, besøkshjem og beredskapshjem"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:05:17Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no known category",
+				"suggestedCategories": [],
+				"providerType": "frivillig"
+			}
+		},
+		{
+			"unitId": "org:984073267",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "984073267"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.njff.no/hedmark/ytrerendal"
+				}
+			],
+			"fields": {
+				"website": {
+					"status": "accepted",
+					"value": "https://www.njff.no/hedmark/ytrerendal",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.njff.no/hedmark/ytrerendal",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn]"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:20:47Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no known category",
+				"suggestedCategories": [],
+				"providerType": "frivillig"
+			}
+		},
+		{
+			"unitId": "org:991924957",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "991924957"
+				},
+				{
+					"kind": "page",
+					"ref": "https://mentalhelse.no/"
+				}
+			],
+			"fields": {
+				"website": {
+					"status": "accepted",
+					"value": "https://mentalhelse.no/",
+					"origin": "unitPage",
+					"sourceUrl": "https://mentalhelse.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] som redder liv"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:06:36Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "two or more register units share the page",
+				"suggestedCategories": [],
+				"providerType": "frivillig"
+			}
+		},
+		{
+			"unitId": "org:994068172",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "994068172"
+				},
+				{
+					"kind": "page",
+					"ref": "https://mentalhelse.no/"
+				}
+			],
+			"fields": {
+				"website": {
+					"status": "accepted",
+					"value": "https://mentalhelse.no/",
+					"origin": "unitPage",
+					"sourceUrl": "https://mentalhelse.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] som redder liv"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:06:36Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "two or more register units share the page",
+				"suggestedCategories": [],
+				"providerType": "frivillig"
+			}
+		},
+		{
+			"unitId": "org:994263625",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "994263625"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.rendalennaturligvis.no/"
+				}
+			],
+			"fields": {
+				"website": {
+					"status": "accepted",
+					"value": "https://www.rendalennaturligvis.no/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.rendalennaturligvis.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] rike byr på mange hemmeligheter"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:37:43Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no known category",
+				"suggestedCategories": [],
+				"providerType": "frivillig"
+			}
+		}
+	]
+}

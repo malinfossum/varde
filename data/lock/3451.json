@@ -1,0 +1,1112 @@
+{
+	"kommune": "3451",
+	"inputs": {
+		"extraction": "sha256:48c42f1b9f1f17fef8a59e05670a02bb36e81b28de0dfde8d2394ab3823fc957",
+		"discover": "sha256:18a7e03648b4b4df52437833bfe4365d989862c2be295c556ea278ab357a1595",
+		"national": "sha256:2c385dff0ec7b633a034801ed9bb00ddbba916c4059673936380cf27311ca663",
+		"curated": "sha256:8df42941cdbf3773a779a28a35405421b67a05170d7796a3d5fadfbc5db5ab99",
+		"nklm": "2026-01-01",
+		"rules": 42
+	},
+	"units": [
+		{
+			"unitId": "org:894925892",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "894925892"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.nmkvaldres.no/"
+				}
+			],
+			"fields": {
+				"email": {
+					"status": "accepted",
+					"value": "post@nmkvaldres.no",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.nmkvaldres.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"post@nmkvaldres.no"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:49:28Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.nmkvaldres.no/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.nmkvaldres.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"https://www.nmkvaldres.no/informasjon/nyheter/vis/?T=[navn]%C3%B8p%202026&[navn]=63731&af=1&"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:49:28Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no known category",
+				"suggestedCategories": [],
+				"providerType": "frivillig"
+			}
+		},
+		{
+			"unitId": "org:926108786",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "926108786"
+				},
+				{
+					"kind": "page",
+					"ref": "https://stepsnepal.org/"
+				}
+			],
+			"fields": {
+				"website": {
+					"status": "accepted",
+					"value": "https://stepsnepal.org/",
+					"origin": "unitPage",
+					"sourceUrl": "https://stepsnepal.org/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] for equality – [navn] by [navn]"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:49:23Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no known category",
+				"suggestedCategories": [],
+				"providerType": "frivillig"
+			}
+		},
+		{
+			"unitId": "org:970157077",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "970157077"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.fagerneshandelsstand.no/"
+				}
+			],
+			"fields": {
+				"address": {
+					"status": "accepted",
+					"value": "Valdresvegen 6, 2900 FAGERNES",
+					"origin": "register",
+					"addressId": "184959011",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/970157077",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "970157077"
+					},
+					"fetchedAt": "2026-11-18T13:49:26Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.fagerneshandelsstand.no/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.fagerneshandelsstand.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"I hjertet av [navn]"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:49:26Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no known category",
+				"suggestedCategories": [],
+				"providerType": "frivillig"
+			}
+		},
+		{
+			"unitId": "org:972255033",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "972255033"
+				},
+				{
+					"kind": "page",
+					"ref": "https://vas-as.no/"
+				}
+			],
+			"fields": {
+				"address": {
+					"status": "accepted",
+					"value": "Kongsvegen 80, 2920 LEIRA I VALDRES",
+					"origin": "register",
+					"addressId": "184961365",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/underenheter/972255033",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "972255033"
+					},
+					"fetchedAt": "2026-11-18T13:50:14Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://vas-as.no/",
+					"origin": "unitPage",
+					"sourceUrl": "https://vas-as.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] tilrettelagt arbeidsplass for personlig utvikling"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:50:14Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no known category",
+				"suggestedCategories": []
+			}
+		},
+		{
+			"unitId": "org:983944809",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "983944809"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.valdresflyklubb.no/"
+				}
+			],
+			"fields": {
+				"address": {
+					"status": "accepted",
+					"value": "Flyplassvegen 87, 2900 FAGERNES",
+					"origin": "register",
+					"addressId": "184958084",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/983944809",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "983944809"
+					},
+					"fetchedAt": "2026-11-18T13:49:46Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.valdresflyklubb.no/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.valdresflyklubb.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn]"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:49:46Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no known category",
+				"suggestedCategories": [],
+				"providerType": "frivillig"
+			}
+		},
+		{
+			"unitId": "org:994057790",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "994057790"
+				},
+				{
+					"kind": "nav",
+					"ref": "0542"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.nav.no/kontor/nav-valdres"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Nav Valdres",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.nav.no/kontor/nav-valdres",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Nav Valdres"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:39:10Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "accepted",
+					"value": "55 55 33 33",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.nav.no/kontor/nav-valdres",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Telefonnummeret til Nav er",
+							"55 55 33 33"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:39:10Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phoneHours": {
+					"status": "accepted",
+					"value": "kvardagar kl. 09:00–15:00",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.nav.no/kontor/nav-valdres",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Telefontid kvardagar kl 9–15. [navn] kontaktsenter kan hjelpe deg, eller sette deg i kontakt med [navn] ditt."
+						]
+					},
+					"fetchedAt": "2026-11-18T13:39:10Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"address": {
+					"status": "accepted",
+					"value": "Jernbanevegen 22, 2900 Fagernes",
+					"origin": "register",
+					"addressId": "184959004",
+					"sourceUrl": "https://www.nav.no/kontor/nav-valdres",
+					"evidence": {
+						"kind": "register",
+						"register": "nav",
+						"recordId": "0542"
+					},
+					"fetchedAt": "2026-11-18T13:39:10Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register nav (ownPage)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register nav"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "2 sources agree"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.nav.no/kontor/nav-valdres",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.nav.no/kontor/nav-valdres",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Nav Valdres"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:39:10Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"lowThreshold": {
+					"status": "accepted",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://www.nav.no/kontor/nav-valdres",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] finn informasjon om [navn] under [navn] http://www.nav.no/sosialhjelp/innsyn/utbetaling eller i vedtaksbrevet."
+						]
+					},
+					"fetchedAt": "2026-11-18T13:39:10Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true,
+							"reason": "needs a vedtak or a referral"
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no known category",
+				"suggestedCategories": [],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "org:994431811",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "994431811"
+				},
+				{
+					"kind": "page",
+					"ref": "https://valdresmusea.no/"
+				}
+			],
+			"fields": {
+				"address": {
+					"status": "accepted",
+					"value": "Tyinvegen 27, 2900 FAGERNES",
+					"origin": "register",
+					"addressId": "184959168",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/994431811",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "994431811"
+					},
+					"fetchedAt": "2026-11-18T13:49:00Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://valdresmusea.no/",
+					"origin": "unitPage",
+					"sourceUrl": "https://valdresmusea.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] framoverKurs, konsertar, foredrag, omvisingar og arrangement https://valdresmusea.no/kalender"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:49:00Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no known category",
+				"suggestedCategories": [],
+				"providerType": "frivillig"
+			}
+		},
+		{
+			"unitId": "url:nord-aurdal.kommune.no/tjenester/familie-helse-og-omsorg/barnevern",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.nord-aurdal.kommune.no/tjenester/familie-helse-og-omsorg/barnevern/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Interkommunal barneverntjeneste i Valdres",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.nord-aurdal.kommune.no/tjenester/familie-helse-og-omsorg/barnevern/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Interkommunal barneverntjeneste i Valdres"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:49:47Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "accepted",
+					"value": "61 35 90 00",
+					"role": "Sentralbord",
+					"origin": "register",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/961381908",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "961381908"
+					},
+					"fetchedAt": "2026-11-18T13:49:47Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.nord-aurdal.kommune.no/tjenester/familie-helse-og-omsorg/barnevern/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.nord-aurdal.kommune.no/tjenester/familie-helse-og-omsorg/barnevern/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] barneverntjeneste i [navn]"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:49:47Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [
+					"familie-og-barn"
+				],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "url:nord-aurdal.kommune.no/tjenester/familie-helse-og-omsorg/vlms-valdres-lokalmedisinske-senter",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.nord-aurdal.kommune.no/tjenester/familie-helse-og-omsorg/vlms-valdres-lokalmedisinske-senter/"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.nord-aurdal.kommune.no/tjenester/familie-helse-og-omsorg/vlms-valdres-lokalmedisinske-senter/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "review",
+					"value": "VLMS - Valdres lokalmedisinske senter",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.nord-aurdal.kommune.no/tjenester/familie-helse-og-omsorg/vlms-valdres-lokalmedisinske-senter/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"VLMS - Valdres lokalmedisinske senter"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:53:47Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "the page is shared by 2 units"
+				},
+				"phone": {
+					"status": "accepted",
+					"value": "61 35 90 00",
+					"role": "Sentralbord",
+					"origin": "register",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/961381908",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "961381908"
+					},
+					"fetchedAt": "2026-11-18T13:53:47Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.nord-aurdal.kommune.no/tjenester/familie-helse-og-omsorg/vlms-valdres-lokalmedisinske-senter/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.nord-aurdal.kommune.no/tjenester/familie-helse-og-omsorg/vlms-valdres-lokalmedisinske-senter/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"VLMS - Valdres lokalmedisinske senter"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:53:47Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"openingHours": {
+					"status": "dropped",
+					"sourceUrl": "https://www.nord-aurdal.kommune.no/tjenester/familie-helse-og-omsorg/vlms-valdres-lokalmedisinske-senter/",
+					"fetchedAt": "2026-11-18T13:53:47Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": false,
+							"onFail": "review",
+							"reason": "hours are longer than 200 characters"
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "the hours text may hold a person name"
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [],
+				"providerType": "offentlig"
+			}
+		}
+	]
+}

@@ -19,13 +19,16 @@ dials it. Varde treats contact data as safety-critical.
 
 ## Status
 
-Phase 1, the API, is complete: 94 services across 8 municipalities (Innlandet and Oslo)
+Phase 1, the API, is complete: 138 services across 8 municipalities (Innlandet and Oslo)
 plus national services, described in Norwegian and English. Phase 2, the web frontend,
 is complete. Phase 3, deployment, went live 2026-09-04. The current design (light-first,
 self-hosted type, a search-first landing page) shipped 2026-09-09, and the site went static on
 Cloudflare Pages 2026-09-18.
 
 **Live:** https://varde.pages.dev
+
+How the parts fit together, as one overview and six domain stories: [docs/domain-stories/](docs/domain-stories/).
+The words Varde uses for its own parts: [docs/glossary.md](docs/glossary.md).
 
 The site is static. Every page is prerendered from the database once a day and on every
 push, so nothing waits on a server. Search runs in the browser over a small JSON index.
@@ -37,11 +40,14 @@ independent verification passes, with conflicts resolved by source hierarchy (a 
 own site outranks a re-listing) and unconfirmable details left empty rather than guessed.
 The full audit trail is in [docs/verification/](docs/verification/). Phone numbers
 belonging to named individuals are never published, and shelters that withhold their
-address for safety are listed without one by design. Every row is re-verified against its
-source every six months, and the date shown as "Sist bekreftet" is the date of that check.
+address for safety are listed without one by design. Acute lines (krisesentre, legevakt and
+nødtjenester) are re-verified against their source every three months, and every other row
+every six months. The date shown as "Sist bekreftet" is the date of that check. Only a pass
+that re-reads every field of a row moves that date.
 The four numbers on the acute strip live in `web/src/services/emergency.ts` as constants
-(the landing page fetches nothing) and are re-verified in the same six-month pass as the
-rows; a test keeps them identical to seed rows 3 and 23–25.
+(the landing page fetches nothing) and are re-verified in the same three-month pass as the
+acute rows; a test keeps them identical to seed rows 3 and 23–25. Once the national pipeline
+takes a kommune over, its own schedule replaces the manual pass there.
 
 **Report an error.** Every resource page has a "report wrong information" `mailto:` link
 that goes to a forwarding alias, `varde.purely709@passmail.com`, so a stale number or
@@ -66,7 +72,7 @@ application logs record result counts, never search terms.
 
 ## Web
 
-The landing page is search-first: one box, nine category chips, and no data fetched until
+The landing page is search-first: one box, two featured category chips over a grid of eight, and no data fetched until
 you act on it. Above every page sits an acute strip with the four emergency numbers as
 hardcoded constants, so it renders before any JavaScript or data loads. Unified search across
 name, category and municipality, with suggestions and a national toggle. Details on the
@@ -102,7 +108,9 @@ Tests create disposable `varde_test_<guid>` databases. The connection defaults t
 standard local development setup (`localhost`, `postgres`/`postgres`); override it with the
 `VARDE_TEST_PG` environment variable. `npm run data` exports the API's data into
 `web/public/data/` so the dev server has something to search over; re-run it whenever the
-underlying data changes. Run `npm run build:site` instead of `npm run dev` for the full prerender.
+underlying data changes. When I add a kommune to the C# seed (`api/Varde.Data/Seed/SeedData.cs`),
+I add its row to `web/data/places.json` in the same PR, because `tests/places.test.ts` and the
+deploy's export fail otherwise. Run `npm run build:site` instead of `npm run dev` for the full prerender.
 It builds the client and server bundles and writes a static `web/dist/` with one page per
 URL, matching what the deploy workflow produces. `vite preview` over that `dist/` can't
 validate routing, though: it serves the file-form pages directly by path, but only Cloudflare
@@ -225,7 +233,7 @@ Five GitHub Actions workflows drive the repo:
 
 | Workflow | Trigger | Does |
 |---|---|---|
-| `ci.yml` | every pull request | API integration tests against Postgres (`api-tests`, a required merge check) and Playwright layout checks (`web-e2e`); the web unit tests, lint and build moved to `ward.yml` |
+| `ci.yml` | every pull request | API integration tests against Postgres (`api-tests`, a required merge check) Playwright layout checks (`web-e2e`) and the pipeline's lint, types, tests and data check (`pipeline`); the web unit tests, lint and build moved to `ward.yml` |
 | `build-test.yml` | pull request and push to `main` | format check, API build and tests, vulnerable-package report; on `main` it also pushes the API image to GHCR |
 | `deploy-web.yml` | push to `main`, daily cron, manual dispatch | run the API against Neon, export data, build, prerender, deploy to Cloudflare Pages |
 | `ward.yml` | pull request, push to `main`, weekly cron, manual dispatch | shared CI and security checks via `malinfossum/ward`; auto-merges Dependabot PRs |
@@ -240,6 +248,6 @@ posture in `docs/superpowers/specs/2026-08-12-varde-design.md`. The current depl
 is `docs/superpowers/specs/2026-09-15-varde-static-first-design.md`. The earlier Azure design
 (`2026-08-19-varde-deploy-design.md`) is kept as a record and no longer describes production.
 
-## Licence
+## License
 
 Code: MIT. The Varde name and mark: all rights reserved, see `LICENSE`.

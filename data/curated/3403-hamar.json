@@ -1,0 +1,23 @@
+{
+	"kommune": "3403",
+	"name": "Hamar",
+	"units": [
+		{
+			"unitId": "org:873466022",
+			"name": "Hamar interkommunale krisesenter",
+			"include": true,
+			"sources": {
+				"orgNumber": "873466022",
+				"pages": [
+					"https://www.hamar.kommune.no/krisesenter/"
+				]
+			},
+			"categories": [
+				"vold-og-overgrep",
+				"nodtjenester"
+			],
+			"providerType": "offentlig",
+			"decisions": []
+		}
+	]
+}

@@ -1,34 +1,5 @@
 import { expect, type Page, test } from "@playwright/test"
-import { noHorizontalScroll, setTheme, settle, THEMES } from "./helpers.ts"
-
-type Box = { label: string; top: number; bottom: number; height: number }
-
-async function headerControls(page: Page): Promise<Box[]> {
-	return page.evaluate(() =>
-		[...document.querySelectorAll<HTMLElement>("header a, header button, header summary")]
-			// Rows inside a closed picker or the closed Meny still have boxes in Chromium
-			// (content-visibility: hidden, not display: none), so skip the lists outright.
-			// checkVisibility() drops whichever layout is display: none at this width.
-			.filter((el) => !el.closest(".picker-list") && el.checkVisibility())
-			.map((el) => {
-				const r = el.getBoundingClientRect()
-				const label = `${el.tagName} ${(el.textContent ?? "").trim().slice(0, 24)}`
-				return { label, top: r.top, bottom: r.bottom, height: r.height }
-			})
-	)
-}
-
-// Controls whose vertical centres sit within 22 px of each other share a row.
-function rowsOf(boxes: Box[]): Box[][] {
-	const rows: Box[][] = []
-	const centre = (b: Box) => (b.top + b.bottom) / 2
-	for (const box of [...boxes].sort((a, b) => centre(a) - centre(b))) {
-		const row = rows.find((r) => Math.abs(centre(r[0]) - centre(box)) < 22)
-		if (row) row.push(box)
-		else rows.push([box])
-	}
-	return rows
-}
+import { headerControls, noHorizontalScroll, rowsOf, setTheme, settle, THEMES } from "./helpers.ts"
 
 async function tabTo(page: Page, selector: string) {
 	for (let i = 0; i < 30; i++) {
@@ -46,8 +17,8 @@ const activeName = (page: Page) =>
 
 // One row at every width (spec: The header row rule). 320 and 375 run the 320 px fallback, 360
 // is the brand word's breakpoint and the tightest fit (English needs 347.2 px of the 360),
-// 1023 and 1024 sit either side of the switch between the Meny and the desktop nav, and a
-// first visit (nothing stored) shows the widest theme value, "System (lyst)", from 1024 px.
+// 1023 and 1024 sit either side of the switch between the Meny and the desktop nav. I also run
+// a first visit (nothing stored), because the header must fit before any theme is saved.
 for (const width of [320, 360, 375, 1023, 1024, 1280, 1920]) {
 	for (const theme of [...THEMES, "system"] as const) {
 		for (const path of ["/", "/en/"]) {
@@ -58,10 +29,6 @@ for (const width of [320, 360, 375, 1023, 1024, 1280, 1920]) {
 				if (theme !== "system") await setTheme(page, theme)
 				await page.goto(path)
 				await settle(page)
-				// The theme value fills in after mount; measure the real, hydrated width.
-				await page
-					.locator("header .visually-hidden", { hasText: /^(Tema|Theme): / })
-					.waitFor({ state: "attached" })
 				const boxes = await headerControls(page)
 				const rows = rowsOf(boxes)
 				expect(rows.length, boxes.map((b) => b.label).join(" | ")).toBe(1)
@@ -78,7 +45,7 @@ for (const [width, menuShown] of [
 	[1023, true],
 	[1024, false],
 ] as const) {
-	test(`at ${width} px only ${menuShown ? "the Meny" : "the nav and the pickers"} is shown`, async ({
+	test(`at ${width} px only ${menuShown ? "the Meny" : "the nav and the language picker"} is shown`, async ({
 		page,
 	}) => {
 		await page.setViewportSize({ width, height: 800 })

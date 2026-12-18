@@ -1,11 +1,18 @@
 import "@testing-library/jest-dom/vitest"
-import { cleanup } from "@testing-library/react"
+import { cleanup, configure } from "@testing-library/react"
 import { afterEach, expect } from "vitest"
 import type { AxeMatchers } from "vitest-axe/matchers"
 import * as axeMatchers from "vitest-axe/matchers"
 import { clearIndexCache } from "../src/services/data.ts"
 
 expect.extend(axeMatchers)
+
+// Every findBy and waitFor gets 5 s instead of Testing Library's 1 s. A page's first render
+// waits for its lazy chunk, and React 19 holds a Suspense boundary's content back for 300 ms
+// after its fallback showed (FALLBACK_THROTTLE_MS). Under the full parallel run that one wait
+// slowed 13x on 03.12.2026 and failed (#176). The budget is spent only by a wait that is
+// failing anyway, so a green run is no slower.
+configure({ asyncUtilTimeout: 5000 })
 
 // vitest-axe@0.1.0 ships its `toHaveNoViolations` typing against the old `Vi` namespace, so
 // its own `vitest-axe/extend-expect` import is a no-op here. Declaring it ourselves is the only
@@ -60,6 +67,12 @@ if (typeof window !== "undefined" && typeof window.localStorage === "undefined")
 // jsdom does no layout and ships no scrollIntoView. ListPage calls it after paging; a no-op
 // keeps that path runnable, and tests spy on it to assert the scroll happened.
 Element.prototype.scrollIntoView ??= () => {}
+
+// jsdom has no checkVisibility. A [hidden] ancestor is the one invisibility the tests need: a
+// link inside a closed menu must never take focus back (spec: Focus and scroll).
+Element.prototype.checkVisibility ??= function (this: Element) {
+	return this.closest("[hidden]") === null
+}
 
 // react-aria-components' popover positioning observes the trigger's size; jsdom has no
 // ResizeObserver at all.

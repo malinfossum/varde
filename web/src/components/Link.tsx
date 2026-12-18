@@ -19,7 +19,7 @@ export function Link({
 	// Runs before navigating; returning false keeps the link a link but cancels the navigation.
 	onNavigate?: () => undefined | false
 	"aria-label"?: string
-	"aria-current"?: "page"
+	"aria-current"?: "page" | "true"
 }) {
 	const navigate = useNavigate()
 	const { lang: current } = useLanguage()
@@ -33,7 +33,7 @@ export function Link({
 		event.preventDefault()
 		if (onNavigate?.() === false) return
 		const url = new URL(to, window.location.origin)
-		navigate(url.pathname, url.search, { lang: target })
+		navigate(url.pathname, url.search, { lang: target, href })
 	}
 	return (
 		<a

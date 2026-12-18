@@ -1,0 +1,22 @@
+{
+	"kommune": "3412",
+	"name": "Løten",
+	"units": [
+		{
+			"unitId": "org:976665961",
+			"name": "Barnevern",
+			"include": true,
+			"sources": {
+				"orgNumber": "976665961",
+				"pages": [
+					"https://www.loten.kommune.no/helse-sosial-og-familie/barn-unge-og-familie/barnevern/"
+				]
+			},
+			"categories": [
+				"familie-og-barn"
+			],
+			"providerType": "offentlig",
+			"decisions": []
+		}
+	]
+}

@@ -1,0 +1,1102 @@
+{
+	"kommune": "3422",
+	"inputs": {
+		"extraction": "sha256:5a5b841a0e3f9229d51bd30ef52ca6116dc5a0855cb4e2bba82d22e863ba0dea",
+		"discover": "sha256:9a930b7d45b30fbb86e9db17c25be2138da499a9918bcc5a0acb6fbfe499d7d7",
+		"national": "sha256:2c385dff0ec7b633a034801ed9bb00ddbba916c4059673936380cf27311ca663",
+		"curated": "sha256:936a08fcd32f549f245c28ab7cb9051823444b1443c6a972cb2b2831efaac505",
+		"nklm": "2026-01-01",
+		"rules": 42
+	},
+	"units": [
+		{
+			"unitId": "org:984261721",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "984261721"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.gunners.no/"
+				}
+			],
+			"fields": {
+				"website": {
+					"status": "accepted",
+					"value": "https://www.gunners.no/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.gunners.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Gunners"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:36:32Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no known category",
+				"suggestedCategories": [],
+				"providerType": "frivillig"
+			}
+		},
+		{
+			"unitId": "org:993841331",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "993841331"
+				},
+				{
+					"kind": "nav",
+					"ref": "0429"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.nav.no/kontor/nav-amot"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Nav Åmot",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.nav.no/kontor/nav-amot",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Nav Åmot"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:18:51Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "accepted",
+					"value": "55 55 33 33",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.nav.no/kontor/nav-amot",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Telefonnummeret til Nav er",
+							"55 55 33 33"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:18:51Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phoneHours": {
+					"status": "accepted",
+					"value": "hverdager kl. 09:00–15:00",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.nav.no/kontor/nav-amot",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Telefontid hverdager kl. 9–15. [navn] kontaktsenter kan hjelpe deg, eller sette deg i kontakt med [navn] ditt."
+						]
+					},
+					"fetchedAt": "2026-11-18T13:18:51Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"address": {
+					"status": "review",
+					"value": "Torget 1, 2450 Rena",
+					"origin": "register",
+					"addressId": "227979208",
+					"sourceUrl": "https://www.nav.no/kontor/nav-amot",
+					"evidence": {
+						"kind": "register",
+						"register": "nav",
+						"recordId": "0429"
+					},
+					"fetchedAt": "2026-11-18T13:18:51Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register nav (ownPage)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register nav"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": false,
+							"onFail": "review",
+							"reason": "1 other source(s) disagree"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "agreement: 1 other source(s) disagree"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.nav.no/kontor/nav-amot",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.nav.no/kontor/nav-amot",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Nav Åmot"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:18:51Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"lowThreshold": {
+					"status": "accepted",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://www.nav.no/kontor/nav-amot",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] finner informasjon om [navn] under [navn] http://www.nav.no/sosialhjelp/innsyn/utbetaling eller i vedtaksbrevet."
+						]
+					},
+					"fetchedAt": "2026-11-18T13:18:51Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true,
+							"reason": "needs a vedtak or a referral"
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no known category",
+				"suggestedCategories": [],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "url:amot.kommune.no/tjenester/helse-og-velferd/barn-og-familie/barnevern/kontakt-barnevernet",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.amot.kommune.no/tjenester/helse-og-velferd/barn-og-familie/barnevern/kontakt-barnevernet/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Kontakt barnevernet",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.amot.kommune.no/tjenester/helse-og-velferd/barn-og-familie/barnevern/kontakt-barnevernet/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Kontakt barnevernet"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:36:46Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "accepted",
+					"value": "62 43 40 00",
+					"role": "Sentralbord",
+					"origin": "register",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/940152496",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "940152496"
+					},
+					"fetchedAt": "2026-11-18T13:36:46Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.amot.kommune.no/tjenester/helse-og-velferd/barn-og-familie/barnevern/kontakt-barnevernet/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.amot.kommune.no/tjenester/helse-og-velferd/barn-og-familie/barnevern/kontakt-barnevernet/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Kontakt barnevernet"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:36:46Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [
+					"familie-og-barn"
+				],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "url:amot.kommune.no/tjenester/helse-og-velferd/barn-og-familie/barnevern/om-barnevernet",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.amot.kommune.no/tjenester/helse-og-velferd/barn-og-familie/barnevern/om-barnevernet/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Om barnevernet",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.amot.kommune.no/tjenester/helse-og-velferd/barn-og-familie/barnevern/om-barnevernet/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Om barnevernet"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:36:52Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "accepted",
+					"value": "62 43 40 00",
+					"role": "Sentralbord",
+					"origin": "register",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/940152496",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "940152496"
+					},
+					"fetchedAt": "2026-11-18T13:36:52Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.amot.kommune.no/tjenester/helse-og-velferd/barn-og-familie/barnevern/om-barnevernet/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.amot.kommune.no/tjenester/helse-og-velferd/barn-og-familie/barnevern/om-barnevernet/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Om barnevernet"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:36:52Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"lowThreshold": {
+					"status": "review",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://www.amot.kommune.no/tjenester/helse-og-velferd/barn-og-familie/barnevern/om-barnevernet/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] vi at barneverntjenesten ikke kan hjelpe [navn], vil bekymringsmeldingen bli henlagt og foreldre kan bli henvist til å ta kontakt med andre hjelpeinstanser.",
+							"[navn] lages en plan for den hjelpen som skal gis, og dere har rett til å få [navn] planen og få [navn] skriftlig.",
+							"[navn] har krav på en begrunnelse for vårt vedtak.",
+							"[navn] foreldre og barn over 15 år har mulighet for å klage på vedtak til fylkesmannen.",
+							"[navn] vedtak mot foreldrenes vilje",
+							"[navn] barneverntjenesten [navn] at barnet lever i en alvorlig omsorgssviktsituasjon, kan [navn] for barnevern og sosiale saker [navn] vedtak mot foreldrenes vilje.",
+							"[navn] kan være at barnet skal bo i fosterhjem eller på institusjon."
+						]
+					},
+					"fetchedAt": "2026-11-18T13:36:52Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "the referral quotes disagree or the negation is unclear"
+						}
+					],
+					"reason": "safety: the referral quotes disagree or the negation is unclear"
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [
+					"familie-og-barn"
+				],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "url:amot.kommune.no/tjenester/helse-og-velferd/lege/legevakt",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.amot.kommune.no/tjenester/helse-og-velferd/lege/legevakt/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Legevakt",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.amot.kommune.no/tjenester/helse-og-velferd/lege/legevakt/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Legevakt"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:38:56Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.amot.kommune.no/tjenester/helse-og-velferd/lege/legevakt/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.amot.kommune.no/tjenester/helse-og-velferd/lege/legevakt/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Legevakt"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:38:56Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"openingHours": {
+					"status": "dropped",
+					"sourceUrl": "https://www.amot.kommune.no/tjenester/helse-og-velferd/lege/legevakt/",
+					"fetchedAt": "2026-11-18T13:38:56Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "the hours text may hold a person name"
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [
+					"nodtjenester"
+				],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "url:amot.kommune.no/tjenester/helse-og-velferd/psykisk-helse-og-rus/krisesenter",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.amot.kommune.no/tjenester/helse-og-velferd/psykisk-helse-og-rus/krisesenter/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Krisesenter",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.amot.kommune.no/tjenester/helse-og-velferd/psykisk-helse-og-rus/krisesenter/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Krisesenter"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:39:16Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.amot.kommune.no/tjenester/helse-og-velferd/psykisk-helse-og-rus/krisesenter/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.amot.kommune.no/tjenester/helse-og-velferd/psykisk-helse-og-rus/krisesenter/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Krisesenter"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:39:16Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"lowThreshold": {
+					"status": "review",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://www.amot.kommune.no/tjenester/helse-og-velferd/psykisk-helse-og-rus/krisesenter/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Hamar interkommunale krisesenter er et gratis døgnåpnet akuttsenter som gir krisesentertilbud til innbyggerne i Hamar, Ringsaker, Løten, Stange, Elverum, Engerdal, Våler, Trysil og Åmot kommune.",
+							"[navn] er gratis å få hjelp og gratis å bo på krisesenteret",
+							"[navn] trenger ingen henvisning eller timeavtale for å kontakte senteret"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:39:16Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "the referral quotes disagree or the negation is unclear"
+						}
+					],
+					"reason": "safety: the referral quotes disagree or the negation is unclear"
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [
+					"vold-og-overgrep",
+					"nodtjenester"
+				],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "url:amot.kommune.no/tjenester/kultur-idrett-og-fritid/frivilligsentralen/byttesentralen",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.amot.kommune.no/tjenester/kultur-idrett-og-fritid/frivilligsentralen/byttesentralen/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Byttesentralen",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.amot.kommune.no/tjenester/kultur-idrett-og-fritid/frivilligsentralen/byttesentralen/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Byttesentralen"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:40:24Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "accepted",
+					"value": "62 43 40 00",
+					"role": "Sentralbord",
+					"origin": "register",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/940152496",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "940152496"
+					},
+					"fetchedAt": "2026-11-18T13:40:24Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.amot.kommune.no/tjenester/kultur-idrett-og-fritid/frivilligsentralen/byttesentralen/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.amot.kommune.no/tjenester/kultur-idrett-og-fritid/frivilligsentralen/byttesentralen/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Byttesentralen"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:40:24Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"openingHours": {
+					"status": "dropped",
+					"sourceUrl": "https://www.amot.kommune.no/tjenester/kultur-idrett-og-fritid/frivilligsentralen/byttesentralen/",
+					"fetchedAt": "2026-11-18T13:40:24Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": false,
+							"onFail": "review",
+							"reason": "hours are longer than 200 characters"
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "the hours text may hold a person name"
+				},
+				"lowThreshold": {
+					"status": "review",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://www.amot.kommune.no/tjenester/kultur-idrett-og-fritid/frivilligsentralen/byttesentralen/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] er et populært lavterskeltilbud som holder til i nord i [navn] gate."
+						]
+					},
+					"fetchedAt": "2026-11-18T13:40:24Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "the referral quotes disagree or the negation is unclear"
+						}
+					],
+					"reason": "safety: the referral quotes disagree or the negation is unclear"
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [],
+				"providerType": "offentlig"
+			}
+		}
+	]
+}

@@ -1,0 +1,1188 @@
+{
+	"kommune": "3439",
+	"inputs": {
+		"extraction": "sha256:6c05054b1ee77083466f1d0186b7da9d2404788b0c8e5fbd88411a8d51c6f260",
+		"discover": "sha256:27e14f954e82c7dfa047b6062379ed425024c6628ab7a3377c7d1280d1ede30c",
+		"national": "sha256:2c385dff0ec7b633a034801ed9bb00ddbba916c4059673936380cf27311ca663",
+		"curated": "sha256:015857c9cb1aaae4ce8d920b99fbb79d7059eae3a02a87b6e7c63d3a7dbe712d",
+		"nklm": "2026-01-01",
+		"rules": 42
+	},
+	"units": [
+		{
+			"unitId": "org:916623798",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "916623798"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.rodekors.no/"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.rodekors.no/forstehjelp/tema/hlr/"
+				}
+			],
+			"fields": {
+				"address": {
+					"status": "accepted",
+					"value": "Brugata 37, 2630 RINGEBU",
+					"origin": "register",
+					"addressId": "149074949",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/916623798",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "916623798"
+					},
+					"fetchedAt": "2026-11-18T13:30:01Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"email": {
+					"status": "dropped",
+					"sourceUrl": "https://www.rodekors.no/forstehjelp/tema/hlr/",
+					"fetchedAt": "2026-12-04T14:18:52Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "drop",
+							"reason": "the email may be a person's own"
+						}
+					],
+					"reason": "safety: the email may be a person's own"
+				},
+				"website": {
+					"status": "review",
+					"value": "https://www.rodekors.no/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.rodekors.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Røde Kors startsiden"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:30:01Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": false,
+							"onFail": "review",
+							"reason": "1 other source(s) disagree"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "agreement: 1 other source(s) disagree"
+				},
+				"lowThreshold": {
+					"status": "review",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://www.rodekors.no/forstehjelp/tema/hlr/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] du sesongbaserte førstehjelpstips, invitasjon til gratis førstehjelpskurs og aktuell førstehjelpsinformasjon?"
+						]
+					},
+					"fetchedAt": "2026-12-04T14:18:52Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "no quote on referral"
+						}
+					],
+					"reason": "safety: no quote on referral"
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "found only through a kommune link",
+				"suggestedCategories": [],
+				"providerType": "frivillig"
+			}
+		},
+		{
+			"unitId": "url:ringebu.kommune.no/barn-og-familie/hjelp-og-radgivning-til-familier/midt-gudbrandsdal-barneverntjeneste",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.ringebu.kommune.no/barn-og-familie/hjelp-og-radgivning-til-familier/midt-gudbrandsdal-barneverntjeneste/"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.ringebu.kommune.no/barn-og-familie/hjelp-og-radgivning-til-familier/midt-gudbrandsdal-barneverntjeneste/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "review",
+					"value": "Midt-Gudbrandsdal Barneverntjeneste",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.ringebu.kommune.no/barn-og-familie/hjelp-og-radgivning-til-familier/midt-gudbrandsdal-barneverntjeneste/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Midt-Gudbrandsdal Barneverntjeneste"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:45:19Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "the page is shared by 2 units"
+				},
+				"phone": {
+					"status": "accepted",
+					"value": "61 28 30 00",
+					"role": "Sentralbord",
+					"origin": "register",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/939864970",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "939864970"
+					},
+					"fetchedAt": "2026-11-18T13:45:19Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.ringebu.kommune.no/barn-og-familie/hjelp-og-radgivning-til-familier/midt-gudbrandsdal-barneverntjeneste/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.ringebu.kommune.no/barn-og-familie/hjelp-og-radgivning-til-familier/midt-gudbrandsdal-barneverntjeneste/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Midt-Gudbrandsdal Barneverntjeneste"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:45:19Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [
+					"familie-og-barn"
+				],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "url:ringebu.kommune.no/barn-og-familie/hjelp-og-radgivning-til-familier/midt-gudbrandsdal-barneverntjeneste/barnevernet-trenger-deg",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.ringebu.kommune.no/barn-og-familie/hjelp-og-radgivning-til-familier/midt-gudbrandsdal-barneverntjeneste/barnevernet-trenger-deg/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Barnevernet trenger deg!",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.ringebu.kommune.no/barn-og-familie/hjelp-og-radgivning-til-familier/midt-gudbrandsdal-barneverntjeneste/barnevernet-trenger-deg/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Barnevernet trenger deg!"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:45:24Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "accepted",
+					"value": "61 28 30 00",
+					"role": "Sentralbord",
+					"origin": "register",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/939864970",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "939864970"
+					},
+					"fetchedAt": "2026-11-18T13:45:24Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.ringebu.kommune.no/barn-og-familie/hjelp-og-radgivning-til-familier/midt-gudbrandsdal-barneverntjeneste/barnevernet-trenger-deg/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.ringebu.kommune.no/barn-og-familie/hjelp-og-radgivning-til-familier/midt-gudbrandsdal-barneverntjeneste/barnevernet-trenger-deg/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Barnevernet trenger deg!"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:45:24Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [
+					"familie-og-barn"
+				],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "url:ringebu.kommune.no/barn-og-familie/hjelp-og-radgivning-til-familier/midt-gudbrandsdal-barneverntjeneste/hva-gjor-barnevernstjenesten",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.ringebu.kommune.no/barn-og-familie/hjelp-og-radgivning-til-familier/midt-gudbrandsdal-barneverntjeneste/hva-gjor-barnevernstjenesten/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Hva gjør barnevernstjenesten?",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.ringebu.kommune.no/barn-og-familie/hjelp-og-radgivning-til-familier/midt-gudbrandsdal-barneverntjeneste/hva-gjor-barnevernstjenesten/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Hva gjør barnevernstjenesten?"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:45:55Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "accepted",
+					"value": "61 28 30 00",
+					"role": "Sentralbord",
+					"origin": "register",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/939864970",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "939864970"
+					},
+					"fetchedAt": "2026-11-18T13:45:55Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.ringebu.kommune.no/barn-og-familie/hjelp-og-radgivning-til-familier/midt-gudbrandsdal-barneverntjeneste/hva-gjor-barnevernstjenesten/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.ringebu.kommune.no/barn-og-familie/hjelp-og-radgivning-til-familier/midt-gudbrandsdal-barneverntjeneste/hva-gjor-barnevernstjenesten/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Hva gjør barnevernstjenesten?"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:45:55Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [
+					"familie-og-barn"
+				],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "url:ringebu.kommune.no/barn-og-familie/hjelp-og-radgivning-til-familier/midt-gudbrandsdal-barneverntjeneste/hvordan-kan-barnevernstjenesten-hjelpe-deg",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.ringebu.kommune.no/barn-og-familie/hjelp-og-radgivning-til-familier/midt-gudbrandsdal-barneverntjeneste/hvordan-kan-barnevernstjenesten-hjelpe-deg/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Hvordan kan barnevernstjenesten hjelpe deg?",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.ringebu.kommune.no/barn-og-familie/hjelp-og-radgivning-til-familier/midt-gudbrandsdal-barneverntjeneste/hvordan-kan-barnevernstjenesten-hjelpe-deg/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Hvordan kan barnevernstjenesten hjelpe deg?"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:46:00Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "accepted",
+					"value": "61 28 30 00",
+					"role": "Sentralbord",
+					"origin": "register",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/939864970",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "939864970"
+					},
+					"fetchedAt": "2026-11-18T13:46:00Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.ringebu.kommune.no/barn-og-familie/hjelp-og-radgivning-til-familier/midt-gudbrandsdal-barneverntjeneste/hvordan-kan-barnevernstjenesten-hjelpe-deg/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.ringebu.kommune.no/barn-og-familie/hjelp-og-radgivning-til-familier/midt-gudbrandsdal-barneverntjeneste/hvordan-kan-barnevernstjenesten-hjelpe-deg/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Hvordan kan barnevernstjenesten hjelpe deg?"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:46:00Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [
+					"familie-og-barn"
+				],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "url:ringebu.kommune.no/barn-og-familie/hjelp-og-radgivning-til-familier/midt-gudbrandsdal-barneverntjeneste/onsker-du-a-melde-bekymring-til-barnevernet",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.ringebu.kommune.no/barn-og-familie/hjelp-og-radgivning-til-familier/midt-gudbrandsdal-barneverntjeneste/onsker-du-a-melde-bekymring-til-barnevernet/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Ønsker du å melde bekymring til barnevernet?",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.ringebu.kommune.no/barn-og-familie/hjelp-og-radgivning-til-familier/midt-gudbrandsdal-barneverntjeneste/onsker-du-a-melde-bekymring-til-barnevernet/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Ønsker du å melde bekymring til barnevernet?"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:46:11Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "accepted",
+					"value": "61 28 30 00",
+					"role": "Sentralbord",
+					"origin": "register",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/939864970",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "939864970"
+					},
+					"fetchedAt": "2026-11-18T13:46:11Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.ringebu.kommune.no/barn-og-familie/hjelp-og-radgivning-til-familier/midt-gudbrandsdal-barneverntjeneste/onsker-du-a-melde-bekymring-til-barnevernet/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.ringebu.kommune.no/barn-og-familie/hjelp-og-radgivning-til-familier/midt-gudbrandsdal-barneverntjeneste/onsker-du-a-melde-bekymring-til-barnevernet/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Ønsker du å melde bekymring til barnevernet?"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:46:11Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [
+					"familie-og-barn"
+				],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "url:ringebu.kommune.no/kultur-ungdom-og-fritid/ringebu-bibliotek/apningstider",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.ringebu.kommune.no/kultur-ungdom-og-fritid/ringebu-bibliotek/apningstider/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Åpningstider",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.ringebu.kommune.no/kultur-ungdom-og-fritid/ringebu-bibliotek/apningstider/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Åpningstider"
+						]
+					},
+					"fetchedAt": "2026-11-18T14:14:37Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "accepted",
+					"value": "61 28 30 00",
+					"role": "Sentralbord",
+					"origin": "register",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/939864970",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "939864970"
+					},
+					"fetchedAt": "2026-11-18T14:14:37Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.ringebu.kommune.no/kultur-ungdom-og-fritid/ringebu-bibliotek/apningstider/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.ringebu.kommune.no/kultur-ungdom-og-fritid/ringebu-bibliotek/apningstider/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Åpningstider"
+						]
+					},
+					"fetchedAt": "2026-11-18T14:14:37Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"openingHours": {
+					"status": "dropped",
+					"sourceUrl": "https://www.ringebu.kommune.no/kultur-ungdom-og-fritid/ringebu-bibliotek/apningstider/",
+					"fetchedAt": "2026-11-18T14:14:37Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": false,
+							"onFail": "review",
+							"reason": "hours are longer than 200 characters"
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "the hours text may hold a person name"
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "url:sykehuset-innlandet.no/avdelinger/bup-innlandet",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.sykehuset-innlandet.no/avdelinger/bup-innlandet/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "BUP Innlandet",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.sykehuset-innlandet.no/avdelinger/bup-innlandet/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"BUP Innlandet"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:47:13Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"email": {
+					"status": "accepted",
+					"value": "postmottak@sykehuset-innlandet.no",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.sykehuset-innlandet.no/avdelinger/bup-innlandet/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"postmottak@sykehuset-innlandet.no"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:47:13Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.sykehuset-innlandet.no/avdelinger/bup-innlandet/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.sykehuset-innlandet.no/avdelinger/bup-innlandet/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"BUP Innlandet"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:47:13Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"lowThreshold": {
+					"status": "accepted",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://www.sykehuset-innlandet.no/avdelinger/bup-innlandet/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] til [navn] må komme fra fastlege, annen lege, psykolog eller barneverntjenesten."
+						]
+					},
+					"fetchedAt": "2026-11-18T13:47:13Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true,
+							"reason": "needs a vedtak or a referral"
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": []
+			}
+		}
+	]
+}

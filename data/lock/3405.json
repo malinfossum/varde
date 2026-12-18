@@ -1,0 +1,7089 @@
+{
+	"kommune": "3405",
+	"inputs": {
+		"extraction": "sha256:68716cf4fd7b16be9109c53c0c2c3cffd67830168644abab55dd0a0a74207f05",
+		"discover": "sha256:e31ea2649b73a38c745ea9e96073965ab8ab8f5fec55c46d4d188010f4413f64",
+		"national": "sha256:2c385dff0ec7b633a034801ed9bb00ddbba916c4059673936380cf27311ca663",
+		"curated": "sha256:c1503a6012bbca225535d4b6519ae80e95c4b11f69b4134010a8ec6032ef0a2e",
+		"nklm": "2026-01-01",
+		"rules": 42
+	},
+	"units": [
+		{
+			"unitId": "org:826639512",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "826639512"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.obiterdictum.org/"
+				}
+			],
+			"fields": {
+				"address": {
+					"status": "accepted",
+					"value": "Vormstuguvegen 2, 2624 LILLEHAMMER",
+					"origin": "register",
+					"addressId": "100914237",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/826639512",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "826639512"
+					},
+					"fetchedAt": "2026-11-18T13:29:55Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.obiterdictum.org/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.obiterdictum.org/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] til Obiter Dictum"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:29:55Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"lowThreshold": {
+					"status": "accepted",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://www.obiterdictum.org/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] artikler vil ofte inneha direkte henvisninger til forfatter (fotnoter, [navn] e.l.), samt en fullstendig litteraturliste."
+						]
+					},
+					"fetchedAt": "2026-11-18T13:29:55Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true,
+							"reason": "needs a vedtak or a referral"
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no known category",
+				"suggestedCategories": [],
+				"providerType": "frivillig"
+			}
+		},
+		{
+			"unitId": "org:875555642",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "875555642"
+				},
+				{
+					"kind": "page",
+					"ref": "https://husflid.no/lag/oppland-husflidslag/lillehammer-husflidslag/"
+				}
+			],
+			"fields": {
+				"address": {
+					"status": "accepted",
+					"value": "Fåberggata 102, 2615 LILLEHAMMER",
+					"origin": "register",
+					"addressId": "100913601",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/875555642",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "875555642"
+					},
+					"fetchedAt": "2026-11-18T13:06:24Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"email": {
+					"status": "dropped",
+					"sourceUrl": "https://husflid.no/lag/oppland-husflidslag/lillehammer-husflidslag/",
+					"fetchedAt": "2026-11-18T13:06:24Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": false,
+							"onFail": "review",
+							"reason": "9 other source(s) disagree"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "drop",
+							"reason": "the email may be a person's own"
+						}
+					],
+					"reason": "safety: the email may be a person's own"
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no known category",
+				"suggestedCategories": [],
+				"providerType": "frivillig"
+			}
+		},
+		{
+			"unitId": "org:884416612",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "884416612"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.revmatiker.no/ditt-lokallag/oppland/lillehammer-2/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Lillehammer Revmatikerforening",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.revmatiker.no/ditt-lokallag/oppland/lillehammer-2/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Lillehammer Revmatikerforening"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:24:08Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "review",
+					"value": "928 92 063",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.revmatiker.no/ditt-lokallag/oppland/lillehammer-2/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"928 92 063"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:24:08Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": false,
+							"onFail": "review",
+							"reason": "1 other source(s) disagree"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "a mobile on the unit page needs its role label"
+						}
+					],
+					"reason": "agreement: 1 other source(s) disagree; safety: a mobile on the unit page needs its role label"
+				},
+				"email": {
+					"status": "dropped",
+					"sourceUrl": "https://www.revmatiker.no/ditt-lokallag/oppland/lillehammer-2/",
+					"fetchedAt": "2026-11-18T13:24:08Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "drop",
+							"reason": "the email may be a person's own"
+						}
+					],
+					"reason": "safety: the email may be a person's own"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.revmatiker.no/ditt-lokallag/oppland/lillehammer-2/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.revmatiker.no/ditt-lokallag/oppland/lillehammer-2/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Lillehammer Revmatikerforening"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:24:08Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no known category",
+				"suggestedCategories": [],
+				"providerType": "frivillig"
+			}
+		},
+		{
+			"unitId": "org:889439882",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "889439882"
+				},
+				{
+					"kind": "page",
+					"ref": "https://mentalhelse.no/"
+				},
+				{
+					"kind": "page",
+					"ref": "https://mentalhelse.no/innlandet/"
+				}
+			],
+			"fields": {
+				"address": {
+					"status": "review",
+					"value": "Storgata 9",
+					"origin": "register",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/889439882",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "889439882"
+					},
+					"fetchedAt": "2026-11-18T13:06:16Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": false,
+							"onFail": "review",
+							"reason": "Kartverket does not know the address"
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "validity: Kartverket does not know the address"
+				},
+				"website": {
+					"status": "review",
+					"value": "https://mentalhelse.no/",
+					"origin": "unitPage",
+					"sourceUrl": "https://mentalhelse.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] som redder liv"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:06:16Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": false,
+							"onFail": "review",
+							"reason": "1 other source(s) disagree"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "agreement: 1 other source(s) disagree"
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "found only through a kommune link",
+				"suggestedCategories": [],
+				"providerType": "frivillig"
+			}
+		},
+		{
+			"unitId": "org:889584092",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "889584092"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.lillehammerbaatforening.no/"
+				}
+			],
+			"fields": {
+				"address": {
+					"status": "review",
+					"value": "B Lundgaardsgate",
+					"origin": "register",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/889584092",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "889584092"
+					},
+					"fetchedAt": "2026-11-18T13:29:26Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": false,
+							"onFail": "review",
+							"reason": "Kartverket does not know the address"
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "validity: Kartverket does not know the address"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.lillehammerbaatforening.no/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.lillehammerbaatforening.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn]"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:29:26Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no known category",
+				"suggestedCategories": [],
+				"providerType": "frivillig"
+			}
+		},
+		{
+			"unitId": "org:890332382",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "890332382"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.sanitetskvinnene.no/"
+				}
+			],
+			"fields": {
+				"website": {
+					"status": "accepted",
+					"value": "https://www.sanitetskvinnene.no/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.sanitetskvinnene.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn]"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:23:44Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"lowThreshold": {
+					"status": "review",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://www.sanitetskvinnene.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] er et lavterskel samtaletilbud for pårørende i alle aldersgrupper.",
+							"[navn] tilbyr gratis aktiviteter og trygge møteplasser."
+						]
+					},
+					"fetchedAt": "2026-11-18T13:23:44Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "the referral quotes disagree or the negation is unclear"
+						}
+					],
+					"reason": "safety: the referral quotes disagree or the negation is unclear"
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no known category",
+				"suggestedCategories": [],
+				"providerType": "frivillig"
+			}
+		},
+		{
+			"unitId": "org:893922202",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "893922202"
+				},
+				{
+					"kind": "page",
+					"ref": "https://nbfhedopp.no/"
+				}
+			],
+			"fields": {
+				"website": {
+					"status": "accepted",
+					"value": "https://nbfhedopp.no/",
+					"origin": "unitPage",
+					"sourceUrl": "https://nbfhedopp.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"https://bridge.c.digimaker.com/var/file/w/wgr/upload-1251756517-referat_fra_styrem_te_15.04.25.pdf"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:29:57Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no known category",
+				"suggestedCategories": [],
+				"providerType": "frivillig"
+			}
+		},
+		{
+			"unitId": "org:894021942",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "894021942"
+				},
+				{
+					"kind": "page",
+					"ref": "https://slektogdata.no/nb/slekt-og-data-der-du-bor/oppland"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Slekt og Data Oppland",
+					"origin": "unitPage",
+					"sourceUrl": "https://slektogdata.no/nb/slekt-og-data-der-du-bor/oppland",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Slekt og Data Oppland"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:25:08Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://slektogdata.no/nb/slekt-og-data-der-du-bor/oppland",
+					"origin": "unitPage",
+					"sourceUrl": "https://slektogdata.no/nb/slekt-og-data-der-du-bor/oppland",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Slekt og Data Oppland"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:25:08Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no known category",
+				"suggestedCategories": [],
+				"providerType": "frivillig"
+			}
+		},
+		{
+			"unitId": "org:894853522",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "894853522"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.naaf.no/"
+				}
+			],
+			"fields": {
+				"website": {
+					"status": "accepted",
+					"value": "https://www.naaf.no/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.naaf.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] dag https://www.naaf.no/arrangementer/[navn]-dag-2"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:06:49Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "two or more register units share the page",
+				"suggestedCategories": [],
+				"providerType": "frivillig"
+			}
+		},
+		{
+			"unitId": "org:911747464",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "911747464"
+				},
+				{
+					"kind": "page",
+					"ref": "https://sor-gudbrandsdal.nvio.no/"
+				}
+			],
+			"fields": {
+				"email": {
+					"status": "accepted",
+					"value": "post@sor-gudbrandsdal.nvio.no",
+					"origin": "unitContact",
+					"sourceUrl": "https://sor-gudbrandsdal.nvio.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"post@sor-gudbrandsdal.nvio.no"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:21:14Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://sor-gudbrandsdal.nvio.no/",
+					"origin": "unitPage",
+					"sourceUrl": "https://sor-gudbrandsdal.nvio.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn]"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:21:14Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no known category",
+				"suggestedCategories": [],
+				"providerType": "frivillig"
+			}
+		},
+		{
+			"unitId": "org:912093921",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "912093921"
+				},
+				{
+					"kind": "page",
+					"ref": "https://fnf-nett.no/innlandet/"
+				}
+			],
+			"fields": {
+				"address": {
+					"status": "accepted",
+					"value": "Vormstuguvegen 40, 2624 LILLEHAMMER",
+					"origin": "register",
+					"addressId": "100932170",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/912093921",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "912093921"
+					},
+					"fetchedAt": "2026-11-18T13:05:17Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://fnf-nett.no/innlandet/",
+					"origin": "unitPage",
+					"sourceUrl": "https://fnf-nett.no/innlandet/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn]"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:05:17Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no known category",
+				"suggestedCategories": [],
+				"providerType": "frivillig"
+			}
+		},
+		{
+			"unitId": "org:912364828",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "912364828"
+				},
+				{
+					"kind": "page",
+					"ref": "https://mentalhelse.no/"
+				},
+				{
+					"kind": "page",
+					"ref": "https://mentalhelse.no/innlandet/"
+				}
+			],
+			"fields": {
+				"website": {
+					"status": "review",
+					"value": "https://mentalhelse.no/",
+					"origin": "unitPage",
+					"sourceUrl": "https://mentalhelse.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] som redder liv"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:06:16Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": false,
+							"onFail": "review",
+							"reason": "1 other source(s) disagree"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "agreement: 1 other source(s) disagree"
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "found only through a kommune link",
+				"suggestedCategories": [],
+				"providerType": "frivillig"
+			}
+		},
+		{
+			"unitId": "org:912411192",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "912411192"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.nbu.no/"
+				}
+			],
+			"fields": {
+				"website": {
+					"status": "accepted",
+					"value": "https://www.nbu.no/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.nbu.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] på levende bygder"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:18:41Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no known category",
+				"suggestedCategories": [],
+				"providerType": "frivillig"
+			}
+		},
+		{
+			"unitId": "org:912777049",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "912777049"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.siaktiv.no/"
+				}
+			],
+			"fields": {
+				"address": {
+					"status": "review",
+					"value": "Sykehuset Innlandet Lillehammer",
+					"origin": "register",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/912777049",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "912777049"
+					},
+					"fetchedAt": "2026-11-18T13:30:01Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": false,
+							"onFail": "review",
+							"reason": "Kartverket does not know the address"
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "validity: Kartverket does not know the address"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.siaktiv.no/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.siaktiv.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] drar i samme retning"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:30:01Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no known category",
+				"suggestedCategories": [],
+				"providerType": "frivillig"
+			}
+		},
+		{
+			"unitId": "org:913552571",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "913552571"
+				},
+				{
+					"kind": "page",
+					"ref": "https://telepensjonistene.no/"
+				}
+			],
+			"fields": {
+				"email": {
+					"status": "dropped",
+					"sourceUrl": "https://telepensjonistene.no/",
+					"fetchedAt": "2026-11-18T13:26:15Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "drop",
+							"reason": "the email may be a person's own"
+						}
+					],
+					"reason": "safety: the email may be a person's own"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://telepensjonistene.no/",
+					"origin": "unitPage",
+					"sourceUrl": "https://telepensjonistene.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] medlem https://telepensjonistene.no/[navn]-medlem-innmeldingsskjema/"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:26:15Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"lowThreshold": {
+					"status": "accepted",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://telepensjonistene.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] krever i tillegg et ekstra kronetillegg, og økt minstepensjon gjennom revidert nasjonalbudsjett og i midten av juni fatter stortinget endelig vedtak om oppregulering av alderspensjon, minstepensjon, garantipensjon, uføretrygd og grunnbeløpet som utbetales 19."
+						]
+					},
+					"fetchedAt": "2026-11-18T13:26:15Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true,
+							"reason": "needs a vedtak or a referral"
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no known category",
+				"suggestedCategories": [],
+				"providerType": "frivillig"
+			}
+		},
+		{
+			"unitId": "org:913598482",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "913598482"
+				},
+				{
+					"kind": "page",
+					"ref": "https://dolafe.no/"
+				}
+			],
+			"fields": {
+				"website": {
+					"status": "accepted",
+					"value": "https://dolafe.no/",
+					"origin": "unitPage",
+					"sourceUrl": "https://dolafe.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] er som de andre gamle norske kurasene svært dyktig til å ta seg fram i bratt og vanskelig terreng, samt å utnytte deler av beitet som moderne kyr helst vil vrake. [navn] egenskapene gjør at mange fortsatt ønsker å satse på dølakua til kjøtt- og mjølkeproduksjon på grunnlag av utmarksbeite. [navn] er denne vakre kurasen en dyktig landskapspleier."
+						]
+					},
+					"fetchedAt": "2026-11-18T13:29:35Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no known category",
+				"suggestedCategories": [],
+				"providerType": "frivillig"
+			}
+		},
+		{
+			"unitId": "org:914368413",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "914368413"
+				},
+				{
+					"kind": "page",
+					"ref": "https://melsjoen.no/"
+				}
+			],
+			"fields": {
+				"website": {
+					"status": "accepted",
+					"value": "https://melsjoen.no/",
+					"origin": "unitPage",
+					"sourceUrl": "https://melsjoen.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] 3. juni 20263. juni 2026 https://melsjoen.no/2026/06/03/arsmote-2026/ av terje https://melsjoen.no/author/cjwni/ — [navn] igjen en kommentar https://melsjoen.no/2026/06/03/arsmote-2026/#respond"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:29:45Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no known category",
+				"suggestedCategories": [],
+				"providerType": "frivillig"
+			}
+		},
+		{
+			"unitId": "org:915532365",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "915532365"
+				},
+				{
+					"kind": "page",
+					"ref": "https://nasjonalforeningen.no/"
+				}
+			],
+			"fields": {
+				"website": {
+					"status": "accepted",
+					"value": "https://nasjonalforeningen.no/",
+					"origin": "unitPage",
+					"sourceUrl": "https://nasjonalforeningen.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] medlemskap ut året!"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:18:30Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no known category",
+				"suggestedCategories": [],
+				"providerType": "frivillig"
+			}
+		},
+		{
+			"unitId": "org:916556063",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "916556063"
+				},
+				{
+					"kind": "page",
+					"ref": "https://nansenskolen.no/"
+				}
+			],
+			"fields": {
+				"address": {
+					"status": "review",
+					"value": "Bjørnstjerne Bjørnsons gate 2",
+					"origin": "register",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/916556063",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "916556063"
+					},
+					"fetchedAt": "2026-11-18T13:29:55Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": false,
+							"onFail": "review",
+							"reason": "Kartverket does not know the address"
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "validity: Kartverket does not know the address"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://nansenskolen.no/",
+					"origin": "unitPage",
+					"sourceUrl": "https://nansenskolen.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] annerledes folkehøgskole"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:29:55Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no known category",
+				"suggestedCategories": [],
+				"providerType": "frivillig"
+			}
+		},
+		{
+			"unitId": "org:924895039",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "924895039"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.laagendeltaetsvenner.no/"
+				}
+			],
+			"fields": {
+				"address": {
+					"status": "accepted",
+					"value": "Gardvegen 16B, 2615 LILLEHAMMER",
+					"origin": "register",
+					"addressId": "100914030",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/924895039",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "924895039"
+					},
+					"fetchedAt": "2026-11-18T13:29:30Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.laagendeltaetsvenner.no/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.laagendeltaetsvenner.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] du være med på aksjoner? [navn] her! https://docs.google.com/forms/d/e/1FAIpQLSdddggw8xTKS3Lps1oDVLT9nTD4JAtiV9MLxrm_hsO837Uihg/viewform?usp=sf_link"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:29:30Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no known category",
+				"suggestedCategories": [],
+				"providerType": "frivillig"
+			}
+		},
+		{
+			"unitId": "org:925518220",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "925518220"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.lillehammermosteri.no/"
+				}
+			],
+			"fields": {
+				"address": {
+					"status": "accepted",
+					"value": "Nordsetervegen 63, 2618 LILLEHAMMER",
+					"origin": "register",
+					"addressId": "100918097",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/925518220",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "925518220"
+					},
+					"fetchedAt": "2026-11-18T13:29:36Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.lillehammermosteri.no/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.lillehammermosteri.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"https://www.facebook.com/groups/128581021838657/"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:29:36Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no known category",
+				"suggestedCategories": [],
+				"providerType": "frivillig"
+			}
+		},
+		{
+			"unitId": "org:929029992",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "929029992"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.seniornett.no/lokalforening/lillehammer/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Seniornett Lillehammer",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.seniornett.no/lokalforening/lillehammer/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Seniornett Lillehammer"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:24:03Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"email": {
+					"status": "dropped",
+					"sourceUrl": "https://www.seniornett.no/lokalforening/lillehammer/",
+					"fetchedAt": "2026-11-18T13:24:03Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "drop",
+							"reason": "the email may be a person's own"
+						}
+					],
+					"reason": "safety: the email may be a person's own"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.seniornett.no/lokalforening/lillehammer/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.seniornett.no/lokalforening/lillehammer/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Seniornett Lillehammer"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:24:03Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no known category",
+				"suggestedCategories": [],
+				"providerType": "frivillig"
+			}
+		},
+		{
+			"unitId": "org:929190122",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "929190122"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.spisfo.no/"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.spisfo.no/oss"
+				}
+			],
+			"fields": {
+				"address": {
+					"status": "accepted",
+					"value": "Storgata 9B, 2609 LILLEHAMMER",
+					"origin": "register",
+					"addressId": "6242566309",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/underenheter/929190122",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "929190122"
+					},
+					"fetchedAt": "2026-11-18T13:25:21Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "review",
+					"value": "https://www.spisfo.no/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.spisfo.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn], velkommen til SPISFO"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:25:21Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": false,
+							"onFail": "review",
+							"reason": "1 other source(s) disagree"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "agreement: 1 other source(s) disagree"
+				},
+				"lowThreshold": {
+					"status": "review",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://www.spisfo.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] du fått avslag på henvisning?",
+							"[navn] du fått avslag på henvisning til utredning eller behandling for spiseproblematikk?",
+							"[navn] driver ikke med behandling, men tilbyr forskjellige lavterskeltilbud som råd- og veiledningssamtaler, nasjonal informasjons- og støttetelefon, nasjonal anonym chat, temakvelder og diverse selvhjelpstilbud som blant annet samtale- og pårørendegrupper og det å bidra med frivillig arbeid i våre fylkeslag."
+						]
+					},
+					"fetchedAt": "2026-11-18T13:25:21Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "the referral quotes disagree or the negation is unclear"
+						}
+					],
+					"reason": "safety: the referral quotes disagree or the negation is unclear"
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "found only through a kommune link",
+				"suggestedCategories": []
+			}
+		},
+		{
+			"unitId": "org:936722385",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "936722385"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.afterbeat.art/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "AfterBeat*",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.afterbeat.art/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"AfterBeat*"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:29:19Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"address": {
+					"status": "accepted",
+					"value": "Einar Sandbergs veg 16A, 2614 LILLEHAMMER",
+					"origin": "register",
+					"addressId": "100912676",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/936722385",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "936722385"
+					},
+					"fetchedAt": "2026-11-18T13:29:19Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.afterbeat.art/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.afterbeat.art/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"AfterBeat*"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:29:19Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no known category",
+				"suggestedCategories": [],
+				"providerType": "frivillig"
+			}
+		},
+		{
+			"unitId": "org:956204860",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "956204860"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.sinn.no/"
+				}
+			],
+			"fields": {
+				"address": {
+					"status": "accepted",
+					"value": "Vormstuguvegen 2, 2624 LILLEHAMMER",
+					"origin": "register",
+					"addressId": "100914237",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/956204860",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "956204860"
+					},
+					"fetchedAt": "2026-11-18T13:29:58Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.sinn.no/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.sinn.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] tilStudentsamskipnaden i [navn]"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:29:58Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"lowThreshold": {
+					"status": "review",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://www.sinn.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] våre [navn] kurs https://www.sinn.no/sinn/kurskalender/",
+							"[navn] arrangerer en rekke [navn] kurs for deg som student.",
+							"[navn] tjeneste for studenter."
+						]
+					},
+					"fetchedAt": "2026-11-18T13:29:58Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "no quote on referral"
+						}
+					],
+					"reason": "safety: no quote on referral"
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no known category",
+				"suggestedCategories": []
+			}
+		},
+		{
+			"unitId": "org:973660853",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "973660853"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.rodekors.no/lillehammer"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Lillehammer Røde Kors",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.rodekors.no/lillehammer",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Lillehammer Røde Kors"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:29:51Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"address": {
+					"status": "accepted",
+					"value": "Anne Mouruds veg 10G, 2615 LILLEHAMMER",
+					"origin": "register",
+					"addressId": "6276454370",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/underenheter/973660853",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "973660853"
+					},
+					"fetchedAt": "2026-11-18T13:29:51Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"email": {
+					"status": "dropped",
+					"sourceUrl": "https://www.rodekors.no/lillehammer",
+					"fetchedAt": "2026-11-18T13:29:51Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": false,
+							"onFail": "review",
+							"reason": "2 other source(s) disagree"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "drop",
+							"reason": "the email may be a person's own"
+						}
+					],
+					"reason": "safety: the email may be a person's own"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.rodekors.no/lillehammer",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.rodekors.no/lillehammer",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Lillehammer Røde Kors"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:29:51Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"lowThreshold": {
+					"status": "review",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://www.rodekors.no/lillehammer",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] er et lavterskeltilbud der mennesker med norsk som fremmedspråk får mulighet til å øve norsk og bli en del av et sosialt miljø."
+						]
+					},
+					"fetchedAt": "2026-11-18T13:29:51Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "the referral quotes disagree or the negation is unclear"
+						}
+					],
+					"reason": "safety: the referral quotes disagree or the negation is unclear"
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no known category",
+				"suggestedCategories": [],
+				"providerType": "frivillig"
+			}
+		},
+		{
+			"unitId": "org:980111369",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "980111369"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.revmatiker.no/"
+				}
+			],
+			"fields": {
+				"address": {
+					"status": "accepted",
+					"value": "Margrethe Grundtvigs veg 6, 2609 LILLEHAMMER",
+					"origin": "register",
+					"addressId": "100917180",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/980111369",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "980111369"
+					},
+					"fetchedAt": "2026-11-18T13:23:57Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.revmatiker.no/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.revmatiker.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] oss https://www.revmatiker.no/om-nrf/[navn]-oss/"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:23:57Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no known category",
+				"suggestedCategories": [],
+				"providerType": "frivillig"
+			}
+		},
+		{
+			"unitId": "org:980727106",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "980727106"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.dnt.no/lillehammer"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "DNT Lillehammer",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.dnt.no/lillehammer",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"DNT Lillehammer"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:11:38Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"address": {
+					"status": "accepted",
+					"value": "Kleivbakken 9, 2618 LILLEHAMMER",
+					"origin": "register",
+					"addressId": "100925246",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/980727106",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "980727106"
+					},
+					"fetchedAt": "2026-11-18T13:11:38Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.dnt.no/lillehammer",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.dnt.no/lillehammer",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"DNT Lillehammer"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:11:38Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no known category",
+				"suggestedCategories": [],
+				"providerType": "frivillig"
+			}
+		},
+		{
+			"unitId": "org:981884671",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "981884671"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.nbu.no/nbu-der-du-bor/oppland/"
+				}
+			],
+			"fields": {
+				"website": {
+					"status": "accepted",
+					"value": "https://www.nbu.no/nbu-der-du-bor/oppland/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.nbu.no/nbu-der-du-bor/oppland/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] har til mål å samle all ungdom som er interessert i bygdesamfunnet i den hensikt å ivareta og fremme bygdenes og ungdommens interesser. [navn] vil sikre og utvikle bygdenes næringsgrunnlag og bosetting."
+						]
+					},
+					"fetchedAt": "2026-11-18T13:18:56Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no known category",
+				"suggestedCategories": [],
+				"providerType": "frivillig"
+			}
+		},
+		{
+			"unitId": "org:982219728",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "982219728"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.nrh.no/distrikt/innlandet/"
+				}
+			],
+			"fields": {
+				"website": {
+					"status": "accepted",
+					"value": "https://www.nrh.no/distrikt/innlandet/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.nrh.no/distrikt/innlandet/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] +"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:29:49Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no known category",
+				"suggestedCategories": [],
+				"providerType": "frivillig"
+			}
+		},
+		{
+			"unitId": "org:982601657",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "982601657"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.afcea.org/"
+				}
+			],
+			"fields": {
+				"website": {
+					"status": "accepted",
+					"value": "https://www.afcea.org/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.afcea.org/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] is AFCEA?"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:29:14Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no known category",
+				"suggestedCategories": []
+			}
+		},
+		{
+			"unitId": "org:982726174",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "982726174"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.naf.no/her-finner-du-naf/lokalavdelinger/lokalavdeling-lillehammer-og-omegn"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "NAF avd. Lillehammer og Omegn",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.naf.no/her-finner-du-naf/lokalavdelinger/lokalavdeling-lillehammer-og-omegn",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"NAF avd. Lillehammer og Omegn"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:18:14Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"address": {
+					"status": "accepted",
+					"value": "Industrigata 42, 2619 LILLEHAMMER",
+					"origin": "register",
+					"addressId": "6373127393",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/982726174",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "982726174"
+					},
+					"fetchedAt": "2026-11-18T13:18:14Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"email": {
+					"status": "dropped",
+					"sourceUrl": "https://www.naf.no/her-finner-du-naf/lokalavdelinger/lokalavdeling-lillehammer-og-omegn",
+					"fetchedAt": "2026-11-18T13:18:14Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "drop",
+							"reason": "the email may be a person's own"
+						}
+					],
+					"reason": "safety: the email may be a person's own"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.naf.no/her-finner-du-naf/lokalavdelinger/lokalavdeling-lillehammer-og-omegn",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.naf.no/her-finner-du-naf/lokalavdelinger/lokalavdeling-lillehammer-og-omegn",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"NAF avd. Lillehammer og Omegn"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:18:14Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no known category",
+				"suggestedCategories": [],
+				"providerType": "frivillig"
+			}
+		},
+		{
+			"unitId": "org:983064396",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "983064396"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.njff.no/oppland/lillehammer"
+				}
+			],
+			"fields": {
+				"website": {
+					"status": "accepted",
+					"value": "https://www.njff.no/oppland/lillehammer",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.njff.no/oppland/lillehammer",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] til våre sider"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:19:36Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"lowThreshold": {
+					"status": "accepted",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://www.njff.no/oppland/lillehammer",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"650,- 15 kg [navn] kr 588,- 15 kg [navn] kr 583,- 15 kg [navn] & [navn] kr 558,- 15 kg [navn] kr 558,- Kontakt [navn] på 41 50 91 29 for avtale."
+						]
+					},
+					"fetchedAt": "2026-11-18T13:19:36Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true,
+							"reason": "the service itself costs money"
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no known category",
+				"suggestedCategories": [],
+				"providerType": "frivillig"
+			}
+		},
+		{
+			"unitId": "org:983138772",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "983138772"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.lhl.no/"
+				}
+			],
+			"fields": {
+				"address": {
+					"status": "accepted",
+					"value": "Leirvika 16B, 2608 LILLEHAMMER",
+					"origin": "register",
+					"addressId": "6272907953",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/983138772",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "983138772"
+					},
+					"fetchedAt": "2026-11-18T13:29:30Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.lhl.no/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.lhl.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"LHL - et bedre liv"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:29:30Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"lowThreshold": {
+					"status": "review",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://www.lhl.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] er [navn], og vi har taushetsplikt.",
+							"[navn]"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:29:30Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "no quote on referral"
+						}
+					],
+					"reason": "safety: no quote on referral"
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no known category",
+				"suggestedCategories": [],
+				"providerType": "frivillig"
+			}
+		},
+		{
+			"unitId": "org:984124201",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "984124201"
+				},
+				{
+					"kind": "page",
+					"ref": "https://westernkickers.net/"
+				}
+			],
+			"fields": {
+				"address": {
+					"status": "accepted",
+					"value": "Storgata 170, 2615 LILLEHAMMER",
+					"origin": "register",
+					"addressId": "100925801",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/984124201",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "984124201"
+					},
+					"fetchedAt": "2026-11-18T13:30:21Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://westernkickers.net/",
+					"origin": "unitPage",
+					"sourceUrl": "https://westernkickers.net/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] er en danseklubb for alle"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:30:21Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no known category",
+				"suggestedCategories": [],
+				"providerType": "frivillig"
+			}
+		},
+		{
+			"unitId": "org:984133863",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "984133863"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.naaf.no/"
+				}
+			],
+			"fields": {
+				"website": {
+					"status": "accepted",
+					"value": "https://www.naaf.no/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.naaf.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] dag https://www.naaf.no/arrangementer/[navn]-dag-2"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:06:49Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "two or more register units share the page",
+				"suggestedCategories": [],
+				"providerType": "frivillig"
+			}
+		},
+		{
+			"unitId": "org:987184817",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "987184817"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.ungaktiv.com/"
+				}
+			],
+			"fields": {
+				"phone": {
+					"status": "review",
+					"value": "958 78 169",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.ungaktiv.com/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"958 78 169"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:30:08Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "a mobile on the unit page needs its role label"
+						}
+					],
+					"reason": "safety: a mobile on the unit page needs its role label"
+				},
+				"address": {
+					"status": "accepted",
+					"value": "Holsjordet 41, 2613 Lillehammer",
+					"origin": "unitContact",
+					"addressId": "100924840",
+					"sourceUrl": "https://www.ungaktiv.com/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Holsjordet 41, 2613 Lillehammer, [navn]"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:30:08Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "2 sources agree"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"email": {
+					"status": "dropped",
+					"sourceUrl": "https://www.ungaktiv.com/",
+					"fetchedAt": "2026-11-18T13:30:08Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "drop",
+							"reason": "the email may be a person's own"
+						}
+					],
+					"reason": "safety: the email may be a person's own"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.ungaktiv.com/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.ungaktiv.com/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] for barn og unge"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:30:08Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "the page heading does not name the unit",
+				"suggestedCategories": [
+					"familie-og-barn"
+				]
+			}
+		},
+		{
+			"unitId": "org:987531886",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "987531886"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.ldbk.org/"
+				}
+			],
+			"fields": {
+				"website": {
+					"status": "accepted",
+					"value": "https://www.ldbk.org/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.ldbk.org/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] a domain name like this?"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:29:27Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no known category",
+				"suggestedCategories": [],
+				"providerType": "frivillig"
+			}
+		},
+		{
+			"unitId": "org:988098531",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "988098531"
+				},
+				{
+					"kind": "page",
+					"ref": "https://peace.no/"
+				}
+			],
+			"fields": {
+				"address": {
+					"status": "review",
+					"value": "Bjørnstjerne Bjørnsons gate 2",
+					"origin": "register",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/underenheter/988098531",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "988098531"
+					},
+					"fetchedAt": "2026-11-18T13:30:10Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": false,
+							"onFail": "review",
+							"reason": "Kartverket does not know the address"
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "validity: Kartverket does not know the address"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://peace.no/",
+					"origin": "unitPage",
+					"sourceUrl": "https://peace.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] bygger beredskap for fred gjennom dialog"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:30:10Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no known category",
+				"suggestedCategories": [],
+				"providerType": "frivillig"
+			}
+		},
+		{
+			"unitId": "org:990675414",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "990675414"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.lillehammerswingklubb.no/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Lillehammer Swingklubb",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.lillehammerswingklubb.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Lillehammer Swingklubb"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:29:38Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"address": {
+					"status": "accepted",
+					"value": "Saksumdalsvegen 40, 2608 LILLEHAMMER",
+					"origin": "register",
+					"addressId": "100919559",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/990675414",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "990675414"
+					},
+					"fetchedAt": "2026-11-18T13:29:38Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.lillehammerswingklubb.no/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.lillehammerswingklubb.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Lillehammer Swingklubb"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:29:38Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"openingHours": {
+					"status": "dropped",
+					"sourceUrl": "https://www.lillehammerswingklubb.no/",
+					"fetchedAt": "2026-11-18T13:29:38Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "the hours text may hold a person name"
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no known category",
+				"suggestedCategories": [],
+				"providerType": "frivillig"
+			}
+		},
+		{
+			"unitId": "org:993258091",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "993258091"
+				},
+				{
+					"kind": "nav",
+					"ref": "0501"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.nav.no/kontor/nav-lillehammer-gausdal"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Nav Lillehammer-Gausdal",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.nav.no/kontor/nav-lillehammer-gausdal",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Nav Lillehammer-Gausdal"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:28:54Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "accepted",
+					"value": "55 55 33 33",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.nav.no/kontor/nav-lillehammer-gausdal",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Telefonnummeret til Nav er",
+							"55 55 33 33"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:28:54Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phoneHours": {
+					"status": "accepted",
+					"value": "hverdager kl. 09:00–15:00",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.nav.no/kontor/nav-lillehammer-gausdal",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Telefontid hverdager kl. 9–15. [navn] kontaktsenter kan hjelpe deg, eller sette deg i kontakt med [navn] ditt."
+						]
+					},
+					"fetchedAt": "2026-11-18T13:28:54Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"address": {
+					"status": "accepted",
+					"value": "Elvegata 19, 2609 Lillehammer",
+					"origin": "register",
+					"addressId": "100913133",
+					"sourceUrl": "https://www.nav.no/kontor/nav-lillehammer-gausdal",
+					"evidence": {
+						"kind": "register",
+						"register": "nav",
+						"recordId": "0501"
+					},
+					"fetchedAt": "2026-11-18T13:28:54Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register nav (ownPage)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register nav"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "2 sources agree"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.nav.no/kontor/nav-lillehammer-gausdal",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.nav.no/kontor/nav-lillehammer-gausdal",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Nav Lillehammer-Gausdal"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:28:54Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"openingHours": {
+					"status": "accepted",
+					"value": "Mandag kl. 12:00–14:00, Tirsdag kl. 12:00–14:00, Onsdag kl. 12:00–14:00, Torsdag kl. 12:00–14:00, Fredag kl. 10:00–12:00",
+					"origin": "register",
+					"sourceUrl": "https://www.nav.no/kontor/nav-lillehammer-gausdal",
+					"evidence": {
+						"kind": "register",
+						"register": "nav",
+						"recordId": "0501"
+					},
+					"fetchedAt": "2026-11-18T13:28:54Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register nav (ownPage)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register nav"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"lowThreshold": {
+					"status": "accepted",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://www.nav.no/kontor/nav-lillehammer-gausdal",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] finner informasjon om [navn] under [navn] http://www.nav.no/sosialhjelp/innsyn/utbetaling eller i vedtaksbrevet."
+						]
+					},
+					"fetchedAt": "2026-11-18T13:28:54Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true,
+							"reason": "needs a vedtak or a referral"
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no known category",
+				"suggestedCategories": [],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "org:994786903",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "994786903"
+				},
+				{
+					"kind": "page",
+					"ref": "https://skihyttagrendehus.no/"
+				}
+			],
+			"fields": {
+				"address": {
+					"status": "accepted",
+					"value": "Nordsetervegen 460, 2618 LILLEHAMMER",
+					"origin": "register",
+					"addressId": "546687907",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/994786903",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "994786903"
+					},
+					"fetchedAt": "2026-11-18T13:30:19Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://skihyttagrendehus.no/",
+					"origin": "unitPage",
+					"sourceUrl": "https://skihyttagrendehus.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"300.000,- i støtte til [navn]! https://skihyttagrendehus.no/kjokkenspleis7. februar 2026"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:30:19Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"lowThreshold": {
+					"status": "accepted",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://skihyttagrendehus.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"300.000,- i støtte til [navn]!",
+							"[navn] årets vårdugnad fikk vi den beste gaven, 300.000,- fra [navn] 1 [navn]."
+						]
+					},
+					"fetchedAt": "2026-11-18T13:30:19Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true,
+							"reason": "the service itself costs money"
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no known category",
+				"suggestedCategories": [],
+				"providerType": "frivillig"
+			}
+		},
+		{
+			"unitId": "org:995520974",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "995520974"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.jussforeningen.com/"
+				}
+			],
+			"fields": {
+				"address": {
+					"status": "accepted",
+					"value": "Vormstuguvegen 2, 2624 LILLEHAMMER",
+					"origin": "register",
+					"addressId": "100914237",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/995520974",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "995520974"
+					},
+					"fetchedAt": "2026-11-18T13:29:28Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.jussforeningen.com/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.jussforeningen.com/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] til [navn]!"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:29:28Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no known category",
+				"suggestedCategories": [],
+				"providerType": "frivillig"
+			}
+		},
+		{
+			"unitId": "org:996434729",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "996434729"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.sykehuset-innlandet.no/"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.sykehuset-innlandet.no/behandlinger/fact-fleksibel-aktiv-oppsokende-behandling/"
+				}
+			],
+			"fields": {
+				"phone": {
+					"status": "review",
+					"value": "915 05 515",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.sykehuset-innlandet.no/behandlinger/fact-fleksibel-aktiv-oppsokende-behandling/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"915 05 515"
+						]
+					},
+					"fetchedAt": "2026-12-04T14:22:18Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "a mobile on the unit page needs its role label"
+						}
+					],
+					"reason": "safety: a mobile on the unit page needs its role label; a number next to a possible name, with no role word"
+				},
+				"address": {
+					"status": "review",
+					"value": "Siggeruds gate 6",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.sykehuset-innlandet.no/behandlinger/fact-fleksibel-aktiv-oppsokende-behandling/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Siggeruds gate 6",
+							"2819 Gjøvik"
+						]
+					},
+					"fetchedAt": "2026-12-04T14:22:18Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": false,
+							"onFail": "review",
+							"reason": "Kartverket does not know the address"
+						},
+						{
+							"gate": "agreement",
+							"pass": false,
+							"onFail": "review",
+							"reason": "1 other source(s) disagree"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "validity: Kartverket does not know the address; agreement: 1 other source(s) disagree"
+				},
+				"website": {
+					"status": "review",
+					"value": "https://www.sykehuset-innlandet.no/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.sykehuset-innlandet.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] til Sykehuset Innlandet"
+						]
+					},
+					"fetchedAt": "2026-12-04T14:22:12Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": false,
+							"onFail": "review",
+							"reason": "1 other source(s) disagree"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "agreement: 1 other source(s) disagree"
+				},
+				"lowThreshold": {
+					"status": "review",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://www.sykehuset-innlandet.no/behandlinger/fact-fleksibel-aktiv-oppsokende-behandling/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] og vurdering",
+							"[navn] å få behandling i spesialisthelsetjenesten trenger [navn] [navn].",
+							"[navn] er den som oftest henviser.",
+							"I noen tilfeller kan annet helsepersonell henvise deg, [navn] eksempel til bildeundersøkelser ([navn], [navn] eller røntgen).",
+							"[navn] vi har mottatt [navn], vil [navn] få svar på om [navn] har rett til utredning og behandling i spesialisthelsetjenesten.",
+							"[navn] kan ha ulike rutiner [navn] [navn] og vurdering av disse, men generelt gjelder:",
+							"[navn] å få behandling i [navn] kreves [navn] fra psykolog eller lege, som oftest [navn].",
+							"[navn] (helse- og omsorgstjenesten og sosialtjenesten) kan også henvise til [navn] hvis [navn] gjelder [navn] spesialisert [navn] ([navn]).",
+							"[navn] [navn] gjelder har rett til å medvirke i [navn].",
+							"I pakkeforløpene finnes [navn] råd og informasjon om hva en [navn] bør inneholde, både til psykisk helsevern og [navn]:",
+							"[navn] lidelser (voksne) – [navn] og start (helsedirektoratet.no) https://www.helsedirektoratet.no/nasjonale-forlop/[navn]-lidelser-voksne/[navn]-og-start-[navn]-lidelser-pakkeforlop-voksne#kartlegging-og-[navn]",
+							"[navn] ([navn]) – [navn] og start (helsedirektoratet.no) https://www.helsedirektoratet.no/nasjonale-forlop/[navn]-[navn]/[navn]-og-start-[navn]-[navn]-pakkeforlop#kartlegging-og-[navn]",
+							"[navn] vurderes blant annet ut fra [navn] prioriteringsveiledere:",
+							"[navn] og behandlere i spesialisthelsetjenesten kan henvise til inntak [navn], merket [navn].",
+							"[navn] vurderes i felles inntaksteam som består av representanter fra tildelingskontoret i den [navn] [navn] er bosatt i, inntakskoordinator på [navn], psykologspesialist på [navn] og teamkoordinator i [navn]/Toten/Land.",
+							"[navn] blir vurdert i inntaksmøte.",
+							"[navn] er i utgangspunktet ikke anledning til å henvise pasienter direkte til [navn] uten at dette først har blitt avklart med [navn].",
+							"[navn] inntak blir gjort i etterkant av avklaringsmøte ved henvising fra [navn]/psykolog i opptakskommunene eller overføringsnotat fra behandler i spesialisthelsetjenesten.",
+							"[navn] er et samtykkebasert tilbud, og dialog med pasienten er en forutsetning i forkant av [navn] til [navn].",
+							"[navn] er i utgangspunktet ikke anledning til å henvise pasienter direkte til [navn].",
+							"[navn] inntak blir gjort i etterkant av [navn] fra [navn]/kommunepsykolog, eller overføringsnotat fra behandler i spesialisthelsetjenesten.",
+							"[navn] sendes til inntaksteam [navn], og merkes med [navn].",
+							"[navn] rettighetsvurderes hver uke i [navn] sitt tverrfaglige behandlingsteam, og ved inntak blir pasienten kontaktet av [navn] [navn] oppstart.",
+							"[navn] er i utgangspunktet ikke anledning til å henvise pasienter direkte til [navn].",
+							"[navn] samhandlingspartene i prosjektet, [navn]- og psykisk helsetjeneste i kommunene, psykosepoliklinikk og [navn] i [navn], kan henvise til tjenesten.",
+							"[navn] som henvises må i utgangspunktet motta tjeneste fra, og ha vært forsøkt gitt adekvat tilbud over tid, i kommunal tjeneste eller i spesialisthelsetjenesten.",
+							"[navn] inntak blir gjort i etterkant av avklaringsmøte med [navn] fra [navn]/psykolog i opptakskommune eller overføringsnotat fra behandler i [navn].",
+							"[navn], behandlere i spesialisthelsetjenesten og kommunepsykolog kan henvise til [navn].",
+							"[navn] vurderes i felles inntaksmøte som består av representanter fra [navn], [navn] og [navn] [navn] er bosatt i.",
+							"[navn] får dekket deler av utgiftene dine [navn] [navn] får behandling hos lege, på poliklinikk eller ved andre behandlingsinstitusjoner, men [navn] må betale en egenandel.",
+							"[navn] [navn] har betalt egenandeler over et fastsatt beløp i løpet av ett år, får [navn] frikort [navn] helsetjenester.",
+							"[navn] betyr at [navn] slipper å betale egenandel resten av året.",
+							"[navn] mye [navn] må betale i egenandel, varierer etter hvilken type helsehjelp [navn] får.",
+							"I noen tilfeller er [navn] fritatt fra å betale egenandel [navn] poliklinisk behandling.",
+							"[navn] mer om egenandel og frikort https://www.sykehuset-innlandet.no/rettigheter/egenandel-og-frikort/",
+							"[navn] kan parkere gratis på egne reserverte plasser i forbindelse med blodgiving."
+						]
+					},
+					"fetchedAt": "2026-12-04T14:22:18Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "free and paid quotes together need my eye"
+						}
+					],
+					"reason": "safety: free and paid quotes together need my eye"
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "found only through a kommune link",
+				"suggestedCategories": [],
+				"providerType": "frivillig"
+			}
+		},
+		{
+			"unitId": "org:998580072",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "998580072"
+				},
+				{
+					"kind": "page",
+					"ref": "https://lillehammer.kommune.no/helse-og-velferd/helsetilbud/legetjenester/legevakt/"
+				},
+				{
+					"kind": "page",
+					"ref": "https://lillehammer.kommune.no/helse-og-velferd/helsetilbud/legetjenester/legevakt/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "review",
+					"value": "Lillehammer interkommunale legevakt",
+					"origin": "unitPage",
+					"sourceUrl": "https://lillehammer.kommune.no/helse-og-velferd/helsetilbud/legetjenester/legevakt/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Lillehammer interkommunale legevakt"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:33:25Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "the page is shared by 2 units"
+				},
+				"phone": {
+					"status": "review",
+					"value": "116 117",
+					"origin": "unitContact",
+					"sourceUrl": "https://lillehammer.kommune.no/helse-og-velferd/helsetilbud/legetjenester/legevakt/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Telefon",
+							"116 117"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:33:25Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": false,
+							"onFail": "review",
+							"reason": "1 other source(s) disagree"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "agreement: 1 other source(s) disagree; the page is shared by 2 units"
+				},
+				"address": {
+					"status": "dropped",
+					"sourceUrl": "https://lillehammer.kommune.no/helse-og-velferd/helsetilbud/legetjenester/legevakt/",
+					"fetchedAt": "2026-11-18T13:33:25Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": false,
+							"onFail": "drop",
+							"reason": "no quote holds the value"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "3 sources agree"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "grounding: no quote holds the value"
+				},
+				"email": {
+					"status": "review",
+					"value": "legevakt.postmottak@lillehammer.kommune.no",
+					"origin": "unitContact",
+					"sourceUrl": "https://lillehammer.kommune.no/helse-og-velferd/helsetilbud/legetjenester/legevakt/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"E-post: legevakt.postmottak@lillehammer.kommune.no mailto:mailto:mailto:legevakt.postmottak@lillehammer.kommune.no"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:33:25Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "the page is shared by 2 units"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://lillehammer.kommune.no/helse-og-velferd/helsetilbud/legetjenester/legevakt/",
+					"origin": "unitPage",
+					"sourceUrl": "https://lillehammer.kommune.no/helse-og-velferd/helsetilbud/legetjenester/legevakt/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Lillehammer interkommunale legevakt"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:33:25Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "the unit has two or more pages",
+				"suggestedCategories": [
+					"nodtjenester"
+				],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "org:998668328",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "998668328"
+				},
+				{
+					"kind": "page",
+					"ref": "https://maihaugen.no/om-maihaugen/venneforeningen"
+				}
+			],
+			"fields": {
+				"address": {
+					"status": "accepted",
+					"value": "Maihaugvegen 1, 2609 LILLEHAMMER",
+					"origin": "register",
+					"addressId": "100917105",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/998668328",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "998668328"
+					},
+					"fetchedAt": "2026-11-18T13:29:15Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://maihaugen.no/om-maihaugen/venneforeningen",
+					"origin": "unitPage",
+					"sourceUrl": "https://maihaugen.no/om-maihaugen/venneforeningen",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Venneforeningen"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:29:15Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no known category",
+				"suggestedCategories": [],
+				"providerType": "frivillig"
+			}
+		},
+		{
+			"unitId": "url:lillehammer.kommune.no/barnehage-og-skole/ung-og-trygg-i-lillehammer/for-deg-som-er-barn-eller-ungdom/barnevern-og-fosterhjem",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://lillehammer.kommune.no/barnehage-og-skole/ung-og-trygg-i-lillehammer/for-deg-som-er-barn-eller-ungdom/barnevern-og-fosterhjem/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Barnevern og fosterhjem",
+					"origin": "unitPage",
+					"sourceUrl": "https://lillehammer.kommune.no/barnehage-og-skole/ung-og-trygg-i-lillehammer/for-deg-som-er-barn-eller-ungdom/barnevern-og-fosterhjem/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Barnevern og fosterhjem"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:29:35Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "accepted",
+					"value": "61 05 05 00",
+					"role": "Sentralbord",
+					"origin": "register",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/945578564",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "945578564"
+					},
+					"fetchedAt": "2026-11-18T13:29:35Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://lillehammer.kommune.no/barnehage-og-skole/ung-og-trygg-i-lillehammer/for-deg-som-er-barn-eller-ungdom/barnevern-og-fosterhjem/",
+					"origin": "unitPage",
+					"sourceUrl": "https://lillehammer.kommune.no/barnehage-og-skole/ung-og-trygg-i-lillehammer/for-deg-som-er-barn-eller-ungdom/barnevern-og-fosterhjem/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Barnevern og fosterhjem"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:29:35Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [
+					"familie-og-barn"
+				],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "url:lillehammer.kommune.no/helse-og-velferd/barnevern",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://lillehammer.kommune.no/helse-og-velferd/barnevern/"
+				},
+				{
+					"kind": "page",
+					"ref": "https://lillehammer.kommune.no/helse-og-velferd/barnevern/"
+				},
+				{
+					"kind": "page",
+					"ref": "https://lillehammer.kommune.no/helse-og-velferd/barnevern/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "review",
+					"value": "Barnevern",
+					"origin": "unitPage",
+					"sourceUrl": "https://lillehammer.kommune.no/helse-og-velferd/barnevern/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Barnevern"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:29:14Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "the page is shared by 3 units"
+				},
+				"phone": {
+					"status": "accepted",
+					"value": "61 05 05 00",
+					"role": "Sentralbord",
+					"origin": "register",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/945578564",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "945578564"
+					},
+					"fetchedAt": "2026-11-18T13:29:14Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://lillehammer.kommune.no/helse-og-velferd/barnevern/",
+					"origin": "unitPage",
+					"sourceUrl": "https://lillehammer.kommune.no/helse-og-velferd/barnevern/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Barnevern"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:29:14Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [
+					"familie-og-barn"
+				],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "url:lillehammer.kommune.no/helse-og-velferd/barnevern/til-deg-som-er-barn-eller-ung",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://lillehammer.kommune.no/helse-og-velferd/barnevern/til-deg-som-er-barn-eller-ung/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Til deg som er barn eller ung",
+					"origin": "unitPage",
+					"sourceUrl": "https://lillehammer.kommune.no/helse-og-velferd/barnevern/til-deg-som-er-barn-eller-ung/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Til deg som er barn eller ung"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:31:56Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "review",
+					"value": "94 13 31 75",
+					"origin": "unitContact",
+					"sourceUrl": "https://lillehammer.kommune.no/helse-og-velferd/barnevern/til-deg-som-er-barn-eller-ung/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"94 13 31 75"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:31:56Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "a mobile on the unit page needs its role label"
+						}
+					],
+					"reason": "safety: a mobile on the unit page needs its role label; a number next to a possible name, with no role word"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://lillehammer.kommune.no/helse-og-velferd/barnevern/til-deg-som-er-barn-eller-ung/",
+					"origin": "unitPage",
+					"sourceUrl": "https://lillehammer.kommune.no/helse-og-velferd/barnevern/til-deg-som-er-barn-eller-ung/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Til deg som er barn eller ung"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:31:56Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "url:lillehammer.kommune.no/helse-og-velferd/helsetilbud/helsestasjonen/helsestasjon-0-5-ar",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://lillehammer.kommune.no/helse-og-velferd/helsetilbud/helsestasjonen/helsestasjon-0-5-ar/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Helsestasjon for barn 0-5 år",
+					"origin": "unitPage",
+					"sourceUrl": "https://lillehammer.kommune.no/helse-og-velferd/helsetilbud/helsestasjonen/helsestasjon-0-5-ar/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Helsestasjon for barn 0-5 år"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:32:32Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "review",
+					"value": "61 22 17 70",
+					"origin": "unitContact",
+					"sourceUrl": "https://lillehammer.kommune.no/helse-og-velferd/helsetilbud/helsestasjonen/helsestasjon-0-5-ar/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"61 22 17 70"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:32:32Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": false,
+							"onFail": "review",
+							"reason": "1 other source(s) disagree"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "agreement: 1 other source(s) disagree; a number next to a possible name, with no role word"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://lillehammer.kommune.no/helse-og-velferd/helsetilbud/helsestasjonen/helsestasjon-0-5-ar/",
+					"origin": "unitPage",
+					"sourceUrl": "https://lillehammer.kommune.no/helse-og-velferd/helsetilbud/helsestasjonen/helsestasjon-0-5-ar/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Helsestasjon for barn 0-5 år"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:32:32Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"openingHours": {
+					"status": "dropped",
+					"sourceUrl": "https://lillehammer.kommune.no/helse-og-velferd/helsetilbud/helsestasjonen/helsestasjon-0-5-ar/",
+					"fetchedAt": "2026-11-18T13:32:32Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "the hours text may hold a person name"
+				},
+				"lowThreshold": {
+					"status": "review",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://lillehammer.kommune.no/helse-og-velferd/helsetilbud/helsestasjonen/helsestasjon-0-5-ar/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] er et gratis tilbud for gravide, barn og foreldre.",
+							"[navn] er et gratis lavterskeltilbud for barn mellom 0-5 år og deres foreldre/foresatte."
+						]
+					},
+					"fetchedAt": "2026-11-18T13:32:32Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "the referral quotes disagree or the negation is unclear"
+						}
+					],
+					"reason": "safety: the referral quotes disagree or the negation is unclear"
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [
+					"familie-og-barn"
+				],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "url:lillehammer.kommune.no/helse-og-velferd/helsetilbud/helsestasjonen/helsestasjon-for-ungdom",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://lillehammer.kommune.no/helse-og-velferd/helsetilbud/helsestasjonen/helsestasjon-for-ungdom/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Helsestasjon for ungdom",
+					"origin": "unitPage",
+					"sourceUrl": "https://lillehammer.kommune.no/helse-og-velferd/helsetilbud/helsestasjonen/helsestasjon-for-ungdom/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Helsestasjon for ungdom"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:32:37Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "review",
+					"value": "61 22 17 70",
+					"origin": "unitContact",
+					"sourceUrl": "https://lillehammer.kommune.no/helse-og-velferd/helsetilbud/helsestasjonen/helsestasjon-for-ungdom/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"61 22 17 70"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:32:37Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": false,
+							"onFail": "review",
+							"reason": "1 other source(s) disagree"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "agreement: 1 other source(s) disagree; a number next to a possible name, with no role word"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://lillehammer.kommune.no/helse-og-velferd/helsetilbud/helsestasjonen/helsestasjon-for-ungdom/",
+					"origin": "unitPage",
+					"sourceUrl": "https://lillehammer.kommune.no/helse-og-velferd/helsetilbud/helsestasjonen/helsestasjon-for-ungdom/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Helsestasjon for ungdom"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:32:37Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"openingHours": {
+					"status": "accepted",
+					"value": "Mandager: kl. 16:00–20:00, Onsdager: kl. 12:00–15:30",
+					"origin": "unitPage",
+					"sourceUrl": "https://lillehammer.kommune.no/helse-og-velferd/helsetilbud/helsestasjonen/helsestasjon-for-ungdom/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Mandager: kl. 16.00 til 20.00",
+							"Onsdager: kl. 12.00 til 15.30"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:32:37Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"lowThreshold": {
+					"status": "review",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://lillehammer.kommune.no/helse-og-velferd/helsetilbud/helsestasjonen/helsestasjon-for-ungdom/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] holder til i [navn] hus, og [navn] åpent for [navn].",
+							"[navn] kondomer",
+							"[navn] du symptomer eller ønsker å teste deg for andre seksuelt overførbare sykdommer, kan du komme til oss for en prat på [navn].",
+							"[navn] for prevensjon",
+							"[navn] gjør [navn] på [navn].",
+							"[navn] om og resept på spiral gjør [navn] på [navn], for så å sette opp time til innsetting på et senere tidspunkt.",
+							"[navn] svarer på telefon ved anledning i [navn]-tiden."
+						]
+					},
+					"fetchedAt": "2026-11-18T13:32:37Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "the referral quotes disagree or the negation is unclear"
+						}
+					],
+					"reason": "safety: the referral quotes disagree or the negation is unclear"
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [
+					"familie-og-barn"
+				],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "url:lillehammer.kommune.no/helse-og-velferd/psykisk-helse-og-rus/arbeid-og-aktivitetstilbud/lavterskeltilbud-storgata-9b",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://lillehammer.kommune.no/helse-og-velferd/psykisk-helse-og-rus/arbeid-og-aktivitetstilbud/lavterskeltilbud-storgata-9b/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Lavterskeltilbud Storgata 9B",
+					"origin": "unitPage",
+					"sourceUrl": "https://lillehammer.kommune.no/helse-og-velferd/psykisk-helse-og-rus/arbeid-og-aktivitetstilbud/lavterskeltilbud-storgata-9b/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Lavterskeltilbud Storgata 9B"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:35:24Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "review",
+					"value": "949 74 618",
+					"origin": "unitContact",
+					"sourceUrl": "https://lillehammer.kommune.no/helse-og-velferd/psykisk-helse-og-rus/arbeid-og-aktivitetstilbud/lavterskeltilbud-storgata-9b/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"949 74 618"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:35:24Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "a mobile on the unit page needs its role label"
+						}
+					],
+					"reason": "safety: a mobile on the unit page needs its role label"
+				},
+				"email": {
+					"status": "dropped",
+					"sourceUrl": "https://lillehammer.kommune.no/helse-og-velferd/psykisk-helse-og-rus/arbeid-og-aktivitetstilbud/lavterskeltilbud-storgata-9b/",
+					"fetchedAt": "2026-11-18T13:35:24Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "drop",
+							"reason": "the email may be a person's own"
+						}
+					],
+					"reason": "safety: the email may be a person's own"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://lillehammer.kommune.no/helse-og-velferd/psykisk-helse-og-rus/arbeid-og-aktivitetstilbud/lavterskeltilbud-storgata-9b/",
+					"origin": "unitPage",
+					"sourceUrl": "https://lillehammer.kommune.no/helse-og-velferd/psykisk-helse-og-rus/arbeid-og-aktivitetstilbud/lavterskeltilbud-storgata-9b/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Lavterskeltilbud Storgata 9B"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:35:24Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"openingHours": {
+					"status": "dropped",
+					"sourceUrl": "https://lillehammer.kommune.no/helse-og-velferd/psykisk-helse-og-rus/arbeid-og-aktivitetstilbud/lavterskeltilbud-storgata-9b/",
+					"fetchedAt": "2026-11-18T13:35:24Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": false,
+							"onFail": "review",
+							"reason": "hours are longer than 200 characters"
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "the hours text may hold a person name"
+				},
+				"lowThreshold": {
+					"status": "review",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://lillehammer.kommune.no/helse-og-velferd/psykisk-helse-og-rus/arbeid-og-aktivitetstilbud/lavterskeltilbud-storgata-9b/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] [navn] 9B",
+							"[navn] i [navn] 9B er et inkluderende og frivillig tilbud for mennesker som har erfaring med psykiske helseutfordringer, og som ønsker å være en del av et fellesskap med struktur, aktivitet og mening.",
+							"https://lillehammer.kommune.no/helse-og-velferd/psykisk-helse-og-rus/[navn]-for-personer-med-rusutfordringer/",
+							"[navn] er for deg som ønsker å delta i et aktivt felleskap.",
+							"[navn] er ikke krav om henvisning fra lege eller andre, kom som du er.",
+							"[navn] holder til i [navn] 9B.",
+							"[navn] er gratis, og du trenger ikke melde deg på."
+						]
+					},
+					"fetchedAt": "2026-11-18T13:35:24Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "the referral quotes disagree or the negation is unclear"
+						}
+					],
+					"reason": "safety: the referral quotes disagree or the negation is unclear"
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "url:lillehammer.kommune.no/helse-og-velferd/psykisk-helse-og-rus/rask-psykisk-helsehjelp/informasjon-om-rask-psykisk-helsehjelp",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://lillehammer.kommune.no/helse-og-velferd/psykisk-helse-og-rus/rask-psykisk-helsehjelp/informasjon-om-rask-psykisk-helsehjelp/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Om Rask psykisk helsehjelp",
+					"origin": "unitPage",
+					"sourceUrl": "https://lillehammer.kommune.no/helse-og-velferd/psykisk-helse-og-rus/rask-psykisk-helsehjelp/informasjon-om-rask-psykisk-helsehjelp/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Om Rask psykisk helsehjelp"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:38:05Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "review",
+					"value": "91 71 33 38",
+					"origin": "unitContact",
+					"sourceUrl": "https://lillehammer.kommune.no/helse-og-velferd/psykisk-helse-og-rus/rask-psykisk-helsehjelp/informasjon-om-rask-psykisk-helsehjelp/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"91 71 33 38"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:38:05Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "a mobile on the unit page needs its role label"
+						}
+					],
+					"reason": "safety: a mobile on the unit page needs its role label"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://lillehammer.kommune.no/helse-og-velferd/psykisk-helse-og-rus/rask-psykisk-helsehjelp/informasjon-om-rask-psykisk-helsehjelp/",
+					"origin": "unitPage",
+					"sourceUrl": "https://lillehammer.kommune.no/helse-og-velferd/psykisk-helse-og-rus/rask-psykisk-helsehjelp/informasjon-om-rask-psykisk-helsehjelp/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Om Rask psykisk helsehjelp"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:38:05Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"lowThreshold": {
+					"status": "review",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://lillehammer.kommune.no/helse-og-velferd/psykisk-helse-og-rus/rask-psykisk-helsehjelp/informasjon-om-rask-psykisk-helsehjelp/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] pasienten om at tilbudet er lavterskel og ikke krever formell henvisning.",
+							"[navn] situasjonen ikke er nyoppstått, eller pasienten vurderes å ha behov for tjenester som ligger utenfor rammen av [navn] psykisk helsehjelp, skal henvisning sendes til [navn] i Lillehammer."
+						]
+					},
+					"fetchedAt": "2026-11-18T13:38:05Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "the referral quotes disagree or the negation is unclear"
+						}
+					],
+					"reason": "safety: the referral quotes disagree or the negation is unclear"
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "url:lillehammer.kommune.no/kultur-idrett-og-fritid/barn-og-ungdom/boxn",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://lillehammer.kommune.no/kultur-idrett-og-fritid/barn-og-ungdom/boxn/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Boxn ungdomshus",
+					"origin": "unitPage",
+					"sourceUrl": "https://lillehammer.kommune.no/kultur-idrett-og-fritid/barn-og-ungdom/boxn/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Boxn ungdomshus"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:38:36Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "accepted",
+					"value": "61 05 05 00",
+					"role": "Sentralbord",
+					"origin": "register",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/945578564",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "945578564"
+					},
+					"fetchedAt": "2026-11-18T13:38:36Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://lillehammer.kommune.no/kultur-idrett-og-fritid/barn-og-ungdom/boxn/",
+					"origin": "unitPage",
+					"sourceUrl": "https://lillehammer.kommune.no/kultur-idrett-og-fritid/barn-og-ungdom/boxn/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Boxn ungdomshus"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:38:36Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"openingHours": {
+					"status": "accepted",
+					"value": "Boxn er åpen mandag og onsdag fra kl. 15:00–20:30. I tillegg har vi åpent annenhver fredag for videregåendeelever fra kl. 15:00–20:30.",
+					"origin": "unitPage",
+					"sourceUrl": "https://lillehammer.kommune.no/kultur-idrett-og-fritid/barn-og-ungdom/boxn/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Boxn er åpen mandag og onsdag fra kl. 15.00 til 20.30. I tillegg har vi åpent annenhver fredag for videregåendeelever fra kl. 15.00 til 20.30."
+						]
+					},
+					"fetchedAt": "2026-11-18T13:38:36Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"lowThreshold": {
+					"status": "review",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://lillehammer.kommune.no/kultur-idrett-og-fritid/barn-og-ungdom/boxn/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] mer om tilbudet her: [navn]: [navn] aktiviteter for barn og unge - [navn] https://www.[navn].no/[navn]/",
+							"[navn] arrangerer er [navn] og det er [navn] å være her."
+						]
+					},
+					"fetchedAt": "2026-11-18T13:38:36Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "no quote on referral"
+						}
+					],
+					"reason": "safety: no quote on referral"
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "url:lillehammer.kommune.no/kultur-idrett-og-fritid/barn-og-ungdom/lilleboxn",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://lillehammer.kommune.no/kultur-idrett-og-fritid/barn-og-ungdom/lilleboxn/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "LilleBoxn",
+					"origin": "unitPage",
+					"sourceUrl": "https://lillehammer.kommune.no/kultur-idrett-og-fritid/barn-og-ungdom/lilleboxn/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"LilleBoxn"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:39:17Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "accepted",
+					"value": "61 05 05 00",
+					"role": "Sentralbord",
+					"origin": "register",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/945578564",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "945578564"
+					},
+					"fetchedAt": "2026-11-18T13:39:17Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://lillehammer.kommune.no/kultur-idrett-og-fritid/barn-og-ungdom/lilleboxn/",
+					"origin": "unitPage",
+					"sourceUrl": "https://lillehammer.kommune.no/kultur-idrett-og-fritid/barn-og-ungdom/lilleboxn/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"LilleBoxn"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:39:17Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"openingHours": {
+					"status": "dropped",
+					"sourceUrl": "https://lillehammer.kommune.no/kultur-idrett-og-fritid/barn-og-ungdom/lilleboxn/",
+					"fetchedAt": "2026-11-18T13:39:17Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": false,
+							"onFail": "review",
+							"reason": "hours are longer than 200 characters"
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "the hours text may hold a person name"
+				},
+				"lowThreshold": {
+					"status": "review",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://lillehammer.kommune.no/kultur-idrett-og-fritid/barn-og-ungdom/lilleboxn/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] mer om tilbudet her: [navn]: [navn] aktiviteter for barn og unge - [navn] https://www.[navn].no/[navn]/",
+							"[navn]",
+							"[navn] arrangerer er [navn], og det er alltid [navn] å være her."
+						]
+					},
+					"fetchedAt": "2026-11-18T13:39:17Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "no quote on referral"
+						}
+					],
+					"reason": "safety: no quote on referral"
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "url:lillehammer.kommune.no/kultur-idrett-og-fritid/idrett-og-friluftsliv/utlan-og-fritidsutstyr-bua",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://lillehammer.kommune.no/kultur-idrett-og-fritid/idrett-og-friluftsliv/utlan-og-fritidsutstyr-bua/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "BUA Lillehammer",
+					"origin": "unitPage",
+					"sourceUrl": "https://lillehammer.kommune.no/kultur-idrett-og-fritid/idrett-og-friluftsliv/utlan-og-fritidsutstyr-bua/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"BUA Lillehammer"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:38:47Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "accepted",
+					"value": "61 05 05 00",
+					"role": "Sentralbord",
+					"origin": "register",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/945578564",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "945578564"
+					},
+					"fetchedAt": "2026-11-18T13:38:47Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://lillehammer.kommune.no/kultur-idrett-og-fritid/idrett-og-friluftsliv/utlan-og-fritidsutstyr-bua/",
+					"origin": "unitPage",
+					"sourceUrl": "https://lillehammer.kommune.no/kultur-idrett-og-fritid/idrett-og-friluftsliv/utlan-og-fritidsutstyr-bua/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"BUA Lillehammer"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:38:47Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"openingHours": {
+					"status": "dropped",
+					"sourceUrl": "https://lillehammer.kommune.no/kultur-idrett-og-fritid/idrett-og-friluftsliv/utlan-og-fritidsutstyr-bua/",
+					"fetchedAt": "2026-11-18T13:38:47Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": false,
+							"onFail": "review",
+							"reason": "hours are longer than 200 characters"
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "the hours text may hold a person name"
+				},
+				"lowThreshold": {
+					"status": "review",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://lillehammer.kommune.no/kultur-idrett-og-fritid/idrett-og-friluftsliv/utlan-og-fritidsutstyr-bua/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"BUA Lillehammer https://www.bua.no/finn-bua/bua-lillehammer er en utlånssentral der alle kan låne utstyr til lek, tur, opplevelser og mye annen moro - helt [navn].",
+							"[navn]",
+							"[navn] er alltid [navn] å låne utstyr hos oss."
+						]
+					},
+					"fetchedAt": "2026-11-18T13:38:47Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "no quote on referral"
+						}
+					],
+					"reason": "safety: no quote on referral"
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [],
+				"providerType": "offentlig"
+			}
+		}
+	]
+}

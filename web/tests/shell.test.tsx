@@ -14,7 +14,7 @@ function stubResources() {
 	vi.spyOn(globalThis, "fetch").mockImplementation(() => new Promise(() => {}))
 }
 
-test("shell renders skip link, quick exit, acute strip and theme picker", () => {
+test("shell renders skip link, quick exit, acute strip and the footer theme pill", () => {
 	stubResources()
 	render(<App />)
 	expect(screen.getByRole("link", { name: "Hopp til innhold" })).toBeInTheDocument()
@@ -24,7 +24,7 @@ test("shell renders skip link, quick exit, acute strip and theme picker", () => 
 	)
 	expect(screen.getByRole("region", { name: "Nødnumre" })).toBeInTheDocument()
 	expect(
-		screen.getByText("Tema: System (lyst)", { selector: ".visually-hidden" })
+		within(screen.getByRole("contentinfo")).getByRole("group", { name: "Tema" })
 	).toBeInTheDocument()
 })
 
@@ -85,4 +85,16 @@ test("the landing route renders a heading and loads no data", () => {
 		within(main).getByRole("heading", { level: 1, name: /Finn riktig hjelp/ })
 	).toBeInTheDocument()
 	expect(fetchSpy).not.toHaveBeenCalled()
+})
+
+test("the history icons open the header row and the bar comes after the footer", () => {
+	stubResources()
+	render(<App />)
+	const [icons, bar] = screen.getAllByRole("navigation", { name: "Sidehistorikk" })
+	if (!icons || !bar) throw new Error("missing history nav")
+	expect(icons).toHaveClass("history-icons")
+	expect(icons.parentElement?.firstElementChild).toBe(icons)
+	expect(bar).toHaveClass("history-bar")
+	const footer = screen.getByRole("contentinfo")
+	expect(footer.compareDocumentPosition(bar) & Node.DOCUMENT_POSITION_FOLLOWING).toBeTruthy()
 })

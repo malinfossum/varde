@@ -1,0 +1,22 @@
+{
+	"kommune": "3401",
+	"name": "Kongsvinger",
+	"units": [
+		{
+			"unitId": "org:920585817",
+			"name": "Kongsvinger SV",
+			"include": true,
+			"sources": {
+				"orgNumber": "920585817",
+				"pages": [
+					"https://innlandet.sv.no/kontakt/lokallag/kongsvinger/"
+				]
+			},
+			"categories": [
+				"nodtjenester"
+			],
+			"providerType": "frivillig",
+			"decisions": []
+		}
+	]
+}

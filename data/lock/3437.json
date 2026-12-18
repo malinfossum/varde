@@ -1,0 +1,3033 @@
+{
+	"kommune": "3437",
+	"inputs": {
+		"extraction": "sha256:29d55c99ade9ec21e8770bd65b8a82b17126f612216a5436c1d400b6c3a424bd",
+		"discover": "sha256:3d4ff58cf43acdf1bae90acf2a0cd1b553598eea896f977c7c82f3f4f6407781",
+		"national": "sha256:2c385dff0ec7b633a034801ed9bb00ddbba916c4059673936380cf27311ca663",
+		"curated": "sha256:f2a5b40602955b92b529d7cde1cd91504581c0f3381610c66e72e82ad6ce3412",
+		"nklm": "2026-01-01",
+		"rules": 42
+	},
+	"units": [
+		{
+			"unitId": "org:817985572",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "817985572"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.blueeliteesports.com/"
+				}
+			],
+			"fields": {
+				"address": {
+					"status": "accepted",
+					"value": "Johan Nygårds gate 10, 2670 OTTA",
+					"origin": "register",
+					"addressId": "53319154",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/817985572",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "817985572"
+					},
+					"fetchedAt": "2026-11-18T13:43:35Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.blueeliteesports.com/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.blueeliteesports.com/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] til nettbutikken https://www.blueeliteesports.com/nettbutikk"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:43:35Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no known category",
+				"suggestedCategories": [],
+				"providerType": "frivillig"
+			}
+		},
+		{
+			"unitId": "org:913846699",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "913846699"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.cp.no/"
+				}
+			],
+			"fields": {
+				"website": {
+					"status": "accepted",
+					"value": "https://www.cp.no/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.cp.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] jobber for å bedre tilbudet og livsvilkårene for personer med cerebral parese og deres pårørende."
+						]
+					},
+					"fetchedAt": "2026-11-18T13:11:14Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no known category",
+				"suggestedCategories": [],
+				"providerType": "frivillig"
+			}
+		},
+		{
+			"unitId": "org:926658344",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "926658344"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.nyinorge.no/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "review",
+					"value": "Ny i Norge",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.nyinorge.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Ny i Norge"
+						]
+					},
+					"fetchedAt": "2026-12-04T14:23:21Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "the page is shared by 2 units"
+				},
+				"address": {
+					"status": "accepted",
+					"value": "Storgata 19, 2670 OTTA",
+					"origin": "register",
+					"addressId": "53320145",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/underenheter/926658344",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "926658344"
+					},
+					"fetchedAt": "2026-12-04T14:23:21Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.nyinorge.no/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.nyinorge.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] i [navn]"
+						]
+					},
+					"fetchedAt": "2026-12-04T14:23:21Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "found only through a kommune link",
+				"suggestedCategories": []
+			}
+		},
+		{
+			"unitId": "org:931446584",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "931446584"
+				},
+				{
+					"kind": "page",
+					"ref": "https://folkehjelp.no/lokallag/nord-gudbrandsdalen"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Norsk Folkehjelp Nord-Gudbrandsdalen",
+					"origin": "unitPage",
+					"sourceUrl": "https://folkehjelp.no/lokallag/nord-gudbrandsdalen",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Norsk Folkehjelp Nord-Gudbrandsdalen"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:14:48Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "review",
+					"value": "47139204",
+					"origin": "unitContact",
+					"sourceUrl": "https://folkehjelp.no/lokallag/nord-gudbrandsdalen",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"47139204"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:14:48Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "a mobile on the unit page needs its role label"
+						}
+					],
+					"reason": "safety: a mobile on the unit page needs its role label"
+				},
+				"email": {
+					"status": "dropped",
+					"sourceUrl": "https://folkehjelp.no/lokallag/nord-gudbrandsdalen",
+					"fetchedAt": "2026-11-18T13:14:48Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "drop",
+							"reason": "the email may be a person's own"
+						}
+					],
+					"reason": "safety: the email may be a person's own"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://folkehjelp.no/lokallag/nord-gudbrandsdalen",
+					"origin": "unitPage",
+					"sourceUrl": "https://folkehjelp.no/lokallag/nord-gudbrandsdalen",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Norsk Folkehjelp Nord-Gudbrandsdalen"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:14:48Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"lowThreshold": {
+					"status": "review",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://folkehjelp.no/lokallag/nord-gudbrandsdalen",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] oss får du den opplæringen du trenger gratis."
+						]
+					},
+					"fetchedAt": "2026-11-18T13:14:48Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "no quote on referral"
+						}
+					],
+					"reason": "safety: no quote on referral"
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no known category",
+				"suggestedCategories": [],
+				"providerType": "frivillig"
+			}
+		},
+		{
+			"unitId": "org:972173827",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "972173827"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.bufdir.no/"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.bufdir.no/familie/familievernkontorer/oversikt/otta/"
+				}
+			],
+			"fields": {
+				"address": {
+					"status": "review",
+					"value": "Storgata 21",
+					"origin": "register",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/underenheter/972173827",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "972173827"
+					},
+					"fetchedAt": "2026-12-04T14:20:31Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": false,
+							"onFail": "review",
+							"reason": "Kartverket does not know the address"
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "validity: Kartverket does not know the address"
+				},
+				"email": {
+					"status": "dropped",
+					"sourceUrl": "https://www.bufdir.no/familie/familievernkontorer/oversikt/otta/",
+					"fetchedAt": "2026-12-04T14:20:41Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "drop",
+							"reason": "the email may be a person's own"
+						}
+					],
+					"reason": "safety: the email may be a person's own"
+				},
+				"website": {
+					"status": "review",
+					"value": "https://www.bufdir.no/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.bufdir.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn]"
+						]
+					},
+					"fetchedAt": "2026-12-04T14:20:31Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": false,
+							"onFail": "review",
+							"reason": "1 other source(s) disagree"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "agreement: 1 other source(s) disagree"
+				},
+				"lowThreshold": {
+					"status": "review",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://www.bufdir.no/familie/familievernkontorer/oversikt/otta/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] trenger ikke henvisning for å komme til oss.",
+							"[navn] er gratis.",
+							"[navn] sint - gratis nettkurs i sinnemestring for foreldre (littsint.no)[navn] er et gratis nettkurs i sinnemestring for foreldre."
+						]
+					},
+					"fetchedAt": "2026-12-04T14:20:41Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "the referral quotes disagree or the negation is unclear"
+						}
+					],
+					"reason": "safety: the referral quotes disagree or the negation is unclear"
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "found only through a kommune link",
+				"suggestedCategories": [
+					"familie-og-barn"
+				]
+			}
+		},
+		{
+			"unitId": "org:981402820",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "981402820"
+				},
+				{
+					"kind": "page",
+					"ref": "https://losje.org/"
+				}
+			],
+			"fields": {
+				"website": {
+					"status": "accepted",
+					"value": "https://losje.org/",
+					"origin": "unitPage",
+					"sourceUrl": "https://losje.org/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn].[navn].[navn]."
+						]
+					},
+					"fetchedAt": "2026-11-18T13:07:49Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"lowThreshold": {
+					"status": "review",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://losje.org/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] koster ingenting å spørre."
+						]
+					},
+					"fetchedAt": "2026-11-18T13:07:49Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "no quote on referral"
+						}
+					],
+					"reason": "safety: no quote on referral"
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no known category",
+				"suggestedCategories": [],
+				"providerType": "frivillig"
+			}
+		},
+		{
+			"unitId": "org:989792377",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "989792377"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.njff.no/oppland/sel"
+				}
+			],
+			"fields": {
+				"website": {
+					"status": "accepted",
+					"value": "https://www.njff.no/oppland/sel",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.njff.no/oppland/sel",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn]"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:21:16Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no known category",
+				"suggestedCategories": [],
+				"providerType": "frivillig"
+			}
+		},
+		{
+			"unitId": "org:990229252",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "990229252"
+				},
+				{
+					"kind": "nav",
+					"ref": "0517"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.nav.no/kontor/nav-sel"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Nav Sel",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.nav.no/kontor/nav-sel",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Nav Sel"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:35:21Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "accepted",
+					"value": "55 55 33 33",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.nav.no/kontor/nav-sel",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Telefonnummeret til Nav er",
+							"55 55 33 33"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:35:21Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phoneHours": {
+					"status": "accepted",
+					"value": "hverdager kl. 09:00–15:00",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.nav.no/kontor/nav-sel",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Telefontid hverdager kl. 9–15. [navn] kontaktsenter kan hjelpe deg, eller sette deg i kontakt med [navn] ditt."
+						]
+					},
+					"fetchedAt": "2026-11-18T13:35:21Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"address": {
+					"status": "accepted",
+					"value": "Ola Dahls gate 3B, 2670 Otta",
+					"origin": "register",
+					"addressId": "53320743",
+					"sourceUrl": "https://www.nav.no/kontor/nav-sel",
+					"evidence": {
+						"kind": "register",
+						"register": "nav",
+						"recordId": "0517"
+					},
+					"fetchedAt": "2026-11-18T13:35:21Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register nav (ownPage)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register nav"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "2 sources agree"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.nav.no/kontor/nav-sel",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.nav.no/kontor/nav-sel",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Nav Sel"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:35:21Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"openingHours": {
+					"status": "accepted",
+					"value": "Torsdag kl. 09:00–11:00",
+					"origin": "register",
+					"sourceUrl": "https://www.nav.no/kontor/nav-sel",
+					"evidence": {
+						"kind": "register",
+						"register": "nav",
+						"recordId": "0517"
+					},
+					"fetchedAt": "2026-11-18T13:35:21Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register nav (ownPage)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register nav"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"lowThreshold": {
+					"status": "accepted",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://www.nav.no/kontor/nav-sel",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] finner informasjon om [navn] under [navn] http://www.nav.no/sosialhjelp/innsyn/utbetaling eller i vedtaksbrevet."
+						]
+					},
+					"fetchedAt": "2026-11-18T13:35:21Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true,
+							"reason": "needs a vedtak or a referral"
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no known category",
+				"suggestedCategories": [],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "org:991349588",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "991349588"
+				},
+				{
+					"kind": "page",
+					"ref": "https://ottabk.no/"
+				}
+			],
+			"fields": {
+				"address": {
+					"status": "review",
+					"value": "2672 SEL",
+					"origin": "register",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/991349588",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "991349588"
+					},
+					"fetchedAt": "2026-11-18T13:43:27Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": false,
+							"onFail": "review",
+							"reason": "Kartverket does not know the address"
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "validity: Kartverket does not know the address"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://ottabk.no/",
+					"origin": "unitPage",
+					"sourceUrl": "https://ottabk.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] til [navn]"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:43:27Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"lowThreshold": {
+					"status": "accepted",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://ottabk.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] avgiften er 160,- pr."
+						]
+					},
+					"fetchedAt": "2026-11-18T13:43:27Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true,
+							"reason": "the service itself costs money"
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no known category",
+				"suggestedCategories": [],
+				"providerType": "frivillig"
+			}
+		},
+		{
+			"unitId": "org:996445690",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "996445690"
+				},
+				{
+					"kind": "page",
+					"ref": "https://mysusetervel.no/"
+				}
+			],
+			"fields": {
+				"website": {
+					"status": "accepted",
+					"value": "https://mysusetervel.no/",
+					"origin": "unitPage",
+					"sourceUrl": "https://mysusetervel.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] medlemi [navn]"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:44:00Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no known category",
+				"suggestedCategories": [],
+				"providerType": "frivillig"
+			}
+		},
+		{
+			"unitId": "org:997737822",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "997737822"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.nyinorge.no/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "review",
+					"value": "Ny i Norge",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.nyinorge.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Ny i Norge"
+						]
+					},
+					"fetchedAt": "2026-12-04T14:23:21Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "the page is shared by 2 units"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.nyinorge.no/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.nyinorge.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] i [navn]"
+						]
+					},
+					"fetchedAt": "2026-12-04T14:23:21Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "found only through a kommune link",
+				"suggestedCategories": [],
+				"providerType": "frivillig"
+			}
+		},
+		{
+			"unitId": "org:998527457",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "998527457"
+				},
+				{
+					"kind": "page",
+					"ref": "https://neitileu.no/"
+				}
+			],
+			"fields": {
+				"email": {
+					"status": "dropped",
+					"sourceUrl": "https://neitileu.no/",
+					"fetchedAt": "2026-11-18T13:19:57Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "drop",
+							"reason": "the email may be a person's own"
+						}
+					],
+					"reason": "safety: the email may be a person's own"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://neitileu.no/",
+					"origin": "unitPage",
+					"sourceUrl": "https://neitileu.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] til [navn] landsmøte 6.–8. november 2026"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:19:57Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no known category",
+				"suggestedCategories": [],
+				"providerType": "frivillig"
+			}
+		},
+		{
+			"unitId": "org:999241131",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "999241131"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.glommen-mjosen.no/"
+				}
+			],
+			"fields": {
+				"website": {
+					"status": "accepted",
+					"value": "https://www.glommen-mjosen.no/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.glommen-mjosen.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] skaper verdier i skogen"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:43:33Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no known category",
+				"suggestedCategories": [],
+				"providerType": "frivillig"
+			}
+		},
+		{
+			"unitId": "url:sel.kommune.no/nglmsny/tjenester/legevakt",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.sel.kommune.no/nglmsny/tjenester/legevakt/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Legevakt",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.sel.kommune.no/nglmsny/tjenester/legevakt/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Legevakt"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:43:47Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.sel.kommune.no/nglmsny/tjenester/legevakt/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.sel.kommune.no/nglmsny/tjenester/legevakt/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Legevakt"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:43:47Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [
+					"nodtjenester"
+				],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "url:sel.kommune.no/selvbetjening/kontakt-nglms-legevakt-og-legekontor",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.sel.kommune.no/selvbetjening/kontakt-nglms-legevakt-og-legekontor/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Kontakt NGLMS, legevakt og legekontor",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.sel.kommune.no/selvbetjening/kontakt-nglms-legevakt-og-legekontor/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Kontakt NGLMS, legevakt og legekontor"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:44:03Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.sel.kommune.no/selvbetjening/kontakt-nglms-legevakt-og-legekontor/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.sel.kommune.no/selvbetjening/kontakt-nglms-legevakt-og-legekontor/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Kontakt NGLMS, legevakt og legekontor"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:44:03Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [
+					"nodtjenester"
+				],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "url:sel.kommune.no/tjenester/helse-og-mestring/barnevern",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.sel.kommune.no/tjenester/helse-og-mestring/barnevern/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Barnevern",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.sel.kommune.no/tjenester/helse-og-mestring/barnevern/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Barnevern"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:46:52Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "accepted",
+					"value": "61 70 07 00",
+					"role": "Sentralbord",
+					"origin": "register",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/939617671",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "939617671"
+					},
+					"fetchedAt": "2026-11-18T13:46:52Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.sel.kommune.no/tjenester/helse-og-mestring/barnevern/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.sel.kommune.no/tjenester/helse-og-mestring/barnevern/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Barnevern"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:46:52Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [
+					"familie-og-barn"
+				],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "url:sel.kommune.no/tjenester/helse-og-mestring/barnevern/bekymringsmelding/10-sporsmal-og-svar-om-a-melde-til-barnevernet",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.sel.kommune.no/tjenester/helse-og-mestring/barnevern/bekymringsmelding/10-sporsmal-og-svar-om-a-melde-til-barnevernet/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "10 spørsmål og svar om å melde til barnevernet",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.sel.kommune.no/tjenester/helse-og-mestring/barnevern/bekymringsmelding/10-sporsmal-og-svar-om-a-melde-til-barnevernet/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"10 spørsmål og svar om å melde til barnevernet"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:47:08Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "accepted",
+					"value": "61 70 07 00",
+					"role": "Sentralbord",
+					"origin": "register",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/939617671",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "939617671"
+					},
+					"fetchedAt": "2026-11-18T13:47:08Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.sel.kommune.no/tjenester/helse-og-mestring/barnevern/bekymringsmelding/10-sporsmal-og-svar-om-a-melde-til-barnevernet/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.sel.kommune.no/tjenester/helse-og-mestring/barnevern/bekymringsmelding/10-sporsmal-og-svar-om-a-melde-til-barnevernet/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"10 spørsmål og svar om å melde til barnevernet"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:47:08Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"lowThreshold": {
+					"status": "review",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://www.sel.kommune.no/tjenester/helse-og-mestring/barnevern/bekymringsmelding/10-sporsmal-og-svar-om-a-melde-til-barnevernet/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] kveldstid kan du kontakte barnevernsvakten der denne finnes – eller ringe gratis til den landsdekkende [navn] for barn og unge (tlf."
+						]
+					},
+					"fetchedAt": "2026-11-18T13:47:08Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "no quote on referral"
+						}
+					],
+					"reason": "safety: no quote on referral"
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [
+					"familie-og-barn"
+				],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "url:sel.kommune.no/tjenester/helse-og-mestring/gudbrandsdal-krisesenter",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.sel.kommune.no/tjenester/helse-og-mestring/gudbrandsdal-krisesenter/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Gudbrandsdal krisesenter",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.sel.kommune.no/tjenester/helse-og-mestring/gudbrandsdal-krisesenter/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Gudbrandsdal krisesenter"
+						]
+					},
+					"fetchedAt": "2026-11-18T20:05:16Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.sel.kommune.no/tjenester/helse-og-mestring/gudbrandsdal-krisesenter/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.sel.kommune.no/tjenester/helse-og-mestring/gudbrandsdal-krisesenter/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Gudbrandsdal krisesenter"
+						]
+					},
+					"fetchedAt": "2026-11-18T20:05:16Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [
+					"vold-og-overgrep",
+					"nodtjenester"
+				],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "url:sel.kommune.no/tjenester/helse-og-mestring/gudbrandsdal-krisesenter/krisesenteret-et-tilbud-til-deg",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.sel.kommune.no/tjenester/helse-og-mestring/gudbrandsdal-krisesenter/krisesenteret-et-tilbud-til-deg/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Krisesenteret - et tilbud til deg?",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.sel.kommune.no/tjenester/helse-og-mestring/gudbrandsdal-krisesenter/krisesenteret-et-tilbud-til-deg/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Krisesenteret - et tilbud til deg?"
+						]
+					},
+					"fetchedAt": "2026-11-18T20:05:32Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.sel.kommune.no/tjenester/helse-og-mestring/gudbrandsdal-krisesenter/krisesenteret-et-tilbud-til-deg/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.sel.kommune.no/tjenester/helse-og-mestring/gudbrandsdal-krisesenter/krisesenteret-et-tilbud-til-deg/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Krisesenteret - et tilbud til deg?"
+						]
+					},
+					"fetchedAt": "2026-11-18T20:05:32Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [
+					"vold-og-overgrep",
+					"nodtjenester"
+				],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "url:sel.kommune.no/tjenester/helse-og-mestring/lege-og-legevakt/legevakt",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.sel.kommune.no/tjenester/helse-og-mestring/lege-og-legevakt/legevakt/"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.sel.kommune.no/tjenester/helse-og-mestring/lege-og-legevakt/legevakt/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "review",
+					"value": "Nord-Gudbrandsdal legevakt og legevaktsentral",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.sel.kommune.no/tjenester/helse-og-mestring/lege-og-legevakt/legevakt/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Nord-Gudbrandsdal legevakt og legevaktsentral"
+						]
+					},
+					"fetchedAt": "2026-11-18T20:07:25Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "the page is shared by 2 units"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.sel.kommune.no/tjenester/helse-og-mestring/lege-og-legevakt/legevakt/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.sel.kommune.no/tjenester/helse-og-mestring/lege-og-legevakt/legevakt/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] legevakt og legevaktsentral"
+						]
+					},
+					"fetchedAt": "2026-11-18T20:07:25Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [
+					"nodtjenester"
+				],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "url:sel.kommune.no/tjenester/helse-og-mestring/lokalmedisinsk-senter-otta-nglms/legevakttjenesten",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.sel.kommune.no/tjenester/helse-og-mestring/lokalmedisinsk-senter-otta-nglms/legevakttjenesten/"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.sel.kommune.no/tjenester/helse-og-mestring/lokalmedisinsk-senter-otta-nglms/legevakttjenesten/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "review",
+					"value": "Nord-Gudbrandsdal legevakt og legevaktsentral",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.sel.kommune.no/tjenester/helse-og-mestring/lokalmedisinsk-senter-otta-nglms/legevakttjenesten/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Nord-Gudbrandsdal legevakt og legevaktsentral"
+						]
+					},
+					"fetchedAt": "2026-11-18T20:04:38Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "the page is shared by 2 units"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.sel.kommune.no/tjenester/helse-og-mestring/lokalmedisinsk-senter-otta-nglms/legevakttjenesten/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.sel.kommune.no/tjenester/helse-og-mestring/lokalmedisinsk-senter-otta-nglms/legevakttjenesten/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] legevakt og legevaktsentral"
+						]
+					},
+					"fetchedAt": "2026-11-18T20:04:38Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [
+					"nodtjenester"
+				],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "url:sel.kommune.no/tjenester/helse-og-mestring/okonomiske-ytelser-og-stotteordninger/okonomisk-radgivning/okonomisk-radgivning-og-gjeldsradgivning-nav",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.sel.kommune.no/tjenester/helse-og-mestring/okonomiske-ytelser-og-stotteordninger/okonomisk-radgivning/okonomisk-radgivning-og-gjeldsradgivning-nav/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Økonomisk rådgivning og gjeldsrådgivning (NAV)",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.sel.kommune.no/tjenester/helse-og-mestring/okonomiske-ytelser-og-stotteordninger/okonomisk-radgivning/okonomisk-radgivning-og-gjeldsradgivning-nav/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Økonomisk rådgivning og gjeldsrådgivning (NAV)"
+						]
+					},
+					"fetchedAt": "2026-11-18T20:08:36Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "accepted",
+					"value": "61 70 07 00",
+					"role": "Sentralbord",
+					"origin": "register",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/939617671",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "939617671"
+					},
+					"fetchedAt": "2026-11-18T20:08:36Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.sel.kommune.no/tjenester/helse-og-mestring/okonomiske-ytelser-og-stotteordninger/okonomisk-radgivning/okonomisk-radgivning-og-gjeldsradgivning-nav/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.sel.kommune.no/tjenester/helse-og-mestring/okonomiske-ytelser-og-stotteordninger/okonomisk-radgivning/okonomisk-radgivning-og-gjeldsradgivning-nav/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Økonomisk rådgivning og gjeldsrådgivning (NAV)"
+						]
+					},
+					"fetchedAt": "2026-11-18T20:08:36Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [
+					"okonomi"
+				],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "url:sel.kommune.no/tjenester/helse-og-mestring/rus-og-psykisk-helse",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.sel.kommune.no/tjenester/helse-og-mestring/rus-og-psykisk-helse/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Rus og Psykisk helse (ROP)",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.sel.kommune.no/tjenester/helse-og-mestring/rus-og-psykisk-helse/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Rus og Psykisk helse (ROP)"
+						]
+					},
+					"fetchedAt": "2026-11-18T20:09:29Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "accepted",
+					"value": "61 70 07 00",
+					"role": "Sentralbord",
+					"origin": "register",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/939617671",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "939617671"
+					},
+					"fetchedAt": "2026-11-18T20:09:29Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.sel.kommune.no/tjenester/helse-og-mestring/rus-og-psykisk-helse/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.sel.kommune.no/tjenester/helse-og-mestring/rus-og-psykisk-helse/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Rus og Psykisk helse ([navn])"
+						]
+					},
+					"fetchedAt": "2026-11-18T20:09:29Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"openingHours": {
+					"status": "dropped",
+					"sourceUrl": "https://www.sel.kommune.no/tjenester/helse-og-mestring/rus-og-psykisk-helse/",
+					"fetchedAt": "2026-11-18T20:09:29Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "the hours text may hold a person name"
+				},
+				"lowThreshold": {
+					"status": "review",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://www.sel.kommune.no/tjenester/helse-og-mestring/rus-og-psykisk-helse/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] kan ta direkte kontakt med oss ved behov [navn] samtale/oppfølging eller [navn] kan henvises via fastlege, [navn] eller andre hjelpeinstanser som NAV, helsestasjon mm.",
+							"[navn] er gratis.",
+							"[navn] å få boveiledning må man søke kommunen om helse og omsorgstjeneste og man må ha vedtak [navn] [navn] boveiledning varierer ut ifra inntekt.",
+							"[navn] dagtilbud"
+						]
+					},
+					"fetchedAt": "2026-11-18T20:09:29Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "the referral quotes disagree or the negation is unclear"
+						}
+					],
+					"reason": "safety: the referral quotes disagree or the negation is unclear"
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "url:sel.kommune.no/tjenester/helse-og-mestring/rus-og-psykisk-helse/kontakt-oss",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.sel.kommune.no/tjenester/helse-og-mestring/rus-og-psykisk-helse/kontakt-oss/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Kontakt oss",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.sel.kommune.no/tjenester/helse-og-mestring/rus-og-psykisk-helse/kontakt-oss/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Kontakt oss"
+						]
+					},
+					"fetchedAt": "2026-11-18T20:09:50Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "review",
+					"value": "41537282",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.sel.kommune.no/tjenester/helse-og-mestring/rus-og-psykisk-helse/kontakt-oss/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"41537282"
+						]
+					},
+					"fetchedAt": "2026-11-18T20:09:50Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": false,
+							"onFail": "review",
+							"reason": "6 other source(s) disagree"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "a mobile on the unit page needs its role label"
+						}
+					],
+					"reason": "agreement: 6 other source(s) disagree; safety: a mobile on the unit page needs its role label; a number next to a possible name, with no role word"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.sel.kommune.no/tjenester/helse-og-mestring/rus-og-psykisk-helse/kontakt-oss/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.sel.kommune.no/tjenester/helse-og-mestring/rus-og-psykisk-helse/kontakt-oss/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Kontakt oss"
+						]
+					},
+					"fetchedAt": "2026-11-18T20:09:50Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "url:sel.kommune.no/tjenester/politikk-og-demokrati/rad-utvalg-og-nemnder/representantskapet-for-gudbrandsdal-krisesenter",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.sel.kommune.no/tjenester/politikk-og-demokrati/rad-utvalg-og-nemnder/representantskapet-for-gudbrandsdal-krisesenter/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Representantskapet for Gudbrandsdal Krisesenter",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.sel.kommune.no/tjenester/politikk-og-demokrati/rad-utvalg-og-nemnder/representantskapet-for-gudbrandsdal-krisesenter/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Representantskapet for Gudbrandsdal Krisesenter"
+						]
+					},
+					"fetchedAt": "2026-11-18T20:11:26Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.sel.kommune.no/tjenester/politikk-og-demokrati/rad-utvalg-og-nemnder/representantskapet-for-gudbrandsdal-krisesenter/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.sel.kommune.no/tjenester/politikk-og-demokrati/rad-utvalg-og-nemnder/representantskapet-for-gudbrandsdal-krisesenter/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Representantskapet for Gudbrandsdal Krisesenter"
+						]
+					},
+					"fetchedAt": "2026-11-18T20:11:26Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [
+					"vold-og-overgrep",
+					"nodtjenester"
+				],
+				"providerType": "offentlig"
+			}
+		}
+	]
+}

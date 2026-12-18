@@ -1,5 +1,5 @@
 import { createHash } from "node:crypto"
-import { readFileSync } from "node:fs"
+import { readdirSync, readFileSync } from "node:fs"
 import { dirname, join } from "node:path"
 import { fileURLToPath } from "node:url"
 import { expect, test } from "vitest"
@@ -7,15 +7,15 @@ import { expect, test } from "vitest"
 const here = dirname(fileURLToPath(import.meta.url))
 const read = (rel: string) => readFileSync(join(here, rel), "utf8")
 
-// react-aria's usePress injects one <style id="react-aria-pressable-style"> at first press —
-// the only inline style anything on the site adds — so style-src carries its hash instead of
+// react-aria's usePress injects one <style id="react-aria-pressable-style"> at first press.
+// It is the only inline style anything on the site adds, so style-src carries its hash instead of
 // 'unsafe-inline'. Nonces are impossible on a static host.
 const PRESSABLE_STYLE_HASH = "'sha256-38RhXrc7EdReTKsOm23ZPOCUgniTUUcjky8QOOrQx6o='"
 
 // The theme/redirect init script is inline in index.html so first paint does not wait on a
 // second request; script-src carries its hash for the same reason style-src carries the one
 // above. Both hashes are rebuilt from source by the drift tests below.
-const THEME_INIT_HASH = "'sha256-YzBzTWuXMzOIkk/qQdaDv8mn8TPOsUq2jVt1Yw6kEWI='"
+const THEME_INIT_HASH = "'sha256-HOjMaEcrQazchR/e2yFZF94+mLX/RuqDGTPMhBPzKfk='"
 
 // favicon.svg switches to the dark accent with a <style> media query, and Cloudflare sends the
 // site CSP on the SVG too, so style-src carries that block's hash like the react-aria one.
@@ -33,7 +33,7 @@ test("_headers carries the spec's policy", () => {
 
 // Drift guard: rebuild the injected CSS from the installed react-aria source and hash it. A
 // react-aria upgrade that changes the snippet turns this red before the CSP silently blocks
-// the style in production (a blocked style-src reports nothing — there is no report-uri).
+// the style in production (a blocked style-src reports nothing, and there is no report-uri).
 test("the style-src hash matches what the installed react-aria injects", () => {
 	const source = read("../node_modules/react-aria/dist/private/interactions/usePress.mjs")
 	const attribute = source.match(/PRESSABLE_ATTRIBUTE = '([^']+)'/)?.[1]
@@ -69,4 +69,16 @@ test("the style-src hash matches favicon.svg's <style> block", () => {
 	const css = svg.slice(open + "<style>".length, close)
 	const hash = `'sha256-${createHash("sha256").update(css).digest("base64")}'`
 	expect(hash).toBe(FAVICON_STYLE_HASH)
+})
+
+test("the IndexNow plumbing files are never indexed", () => {
+	const text = read("../public/_headers")
+	const key = readdirSync(join(here, "../public")).find((f) => /^[a-f0-9]{32}\.txt$/.test(f))
+	expect(key).toBeDefined()
+	const lines = text.split(/\r?\n/)
+	for (const path of ["/page-hashes.json", `/${key}`]) {
+		const at = lines.indexOf(path)
+		expect(at, `${path} has a block in _headers`).toBeGreaterThan(-1)
+		expect(lines[at + 1]).toMatch(/^\s+X-Robots-Tag: noindex$/)
+	}
 })

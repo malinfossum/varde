@@ -1,0 +1,1707 @@
+{
+	"kommune": "3423",
+	"inputs": {
+		"extraction": "sha256:74e423dd5121b44155852ff4ca347f834a17803353253156ff136415a3513d5b",
+		"discover": "sha256:f8a5bd648d4b20c3fc82baba800ffc5fe15f2a13b6ca04678440c7c301ab6924",
+		"national": "sha256:2c385dff0ec7b633a034801ed9bb00ddbba916c4059673936380cf27311ca663",
+		"curated": "sha256:191c4a50a6d5134eb08daf138fd03f960e0c8464c2f17fd0bbbdd12f60bb8667",
+		"nklm": "2026-01-01",
+		"rules": 42
+	},
+	"units": [
+		{
+			"unitId": "adr:228500607:tildelerenheten",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.stor-elvdal.kommune.no/tjenester/helse-og-mestring/tildelerenheten/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Tildelerenheten",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.stor-elvdal.kommune.no/tjenester/helse-og-mestring/tildelerenheten/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Tildelerenheten"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:40:39Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "review",
+					"value": "474 75 955",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.stor-elvdal.kommune.no/tjenester/helse-og-mestring/tildelerenheten/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"474 75 955"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:40:39Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "a mobile on the unit page needs its role label"
+						}
+					],
+					"reason": "safety: a mobile on the unit page needs its role label"
+				},
+				"address": {
+					"status": "accepted",
+					"value": "Granheimveien 3, 2480 KOPPANG",
+					"origin": "unitContact",
+					"addressId": "228500607",
+					"sourceUrl": "https://www.stor-elvdal.kommune.no/tjenester/helse-og-mestring/tildelerenheten/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Besøksadresse: Granheimveien 3, 2480 KOPPANG"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:40:39Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"email": {
+					"status": "dropped",
+					"sourceUrl": "https://www.stor-elvdal.kommune.no/tjenester/helse-og-mestring/tildelerenheten/",
+					"fetchedAt": "2026-11-18T13:40:39Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "drop",
+							"reason": "the email may be a person's own"
+						}
+					],
+					"reason": "safety: the email may be a person's own"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.stor-elvdal.kommune.no/tjenester/helse-og-mestring/tildelerenheten/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.stor-elvdal.kommune.no/tjenester/helse-og-mestring/tildelerenheten/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Tildelerenheten"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:40:39Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"lowThreshold": {
+					"status": "accepted",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://www.stor-elvdal.kommune.no/tjenester/helse-og-mestring/tildelerenheten/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] henvendelser fra kommunens innbyggere, om nødvendig, søke å henvise til aktuell(e) instans(er)",
+							"[navn], vurdere, gi råd, saksbehandle og fatte vedtak"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:40:39Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true,
+							"reason": "needs a vedtak or a referral"
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "org:893969152",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "893969152"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.sollia.net/"
+				}
+			],
+			"fields": {
+				"address": {
+					"status": "accepted",
+					"value": "Solliaveien 413, 2477 SOLLIA",
+					"origin": "register",
+					"addressId": "333373009",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/893969152",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "893969152"
+					},
+					"fetchedAt": "2026-11-18T13:36:59Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.sollia.net/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.sollia.net/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] https://www.sollia.net/page/2"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:36:59Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no known category",
+				"suggestedCategories": [],
+				"providerType": "frivillig"
+			}
+		},
+		{
+			"unitId": "org:972340065",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "972340065"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.sr-produkter.no/"
+				}
+			],
+			"fields": {
+				"address": {
+					"status": "accepted",
+					"value": "Øverengsmoen 20, 2480 KOPPANG",
+					"origin": "register",
+					"addressId": "326563118",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/underenheter/972340065",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "972340065"
+					},
+					"fetchedAt": "2026-11-18T13:37:19Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.sr-produkter.no/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.sr-produkter.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] til SR Produkter AS"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:37:19Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no known category",
+				"suggestedCategories": []
+			}
+		},
+		{
+			"unitId": "org:990855560",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "990855560"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.ponniavl.no/"
+				}
+			],
+			"fields": {
+				"website": {
+					"status": "accepted",
+					"value": "https://www.ponniavl.no/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.ponniavl.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn]"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:37:04Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no known category",
+				"suggestedCategories": [],
+				"providerType": "frivillig"
+			}
+		},
+		{
+			"unitId": "org:992972866",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "992972866"
+				},
+				{
+					"kind": "nav",
+					"ref": "0430"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.nav.no/kontor/nav-stor-elvdal"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Nav Stor-Elvdal",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.nav.no/kontor/nav-stor-elvdal",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Nav Stor-Elvdal"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:37:08Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "accepted",
+					"value": "55 55 33 33",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.nav.no/kontor/nav-stor-elvdal",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Telefonnummeret til Nav er",
+							"55 55 33 33"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:37:08Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phoneHours": {
+					"status": "accepted",
+					"value": "hverdager kl. 09:00–15:00",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.nav.no/kontor/nav-stor-elvdal",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Telefontid hverdager kl. 9–15. [navn] kontaktsenter kan hjelpe deg, eller sette deg i kontakt med [navn] ditt."
+						]
+					},
+					"fetchedAt": "2026-11-18T13:37:08Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"address": {
+					"status": "accepted",
+					"value": "Storgata 120, 2480 Koppang",
+					"origin": "register",
+					"addressId": "228501142",
+					"sourceUrl": "https://www.nav.no/kontor/nav-stor-elvdal",
+					"evidence": {
+						"kind": "register",
+						"register": "nav",
+						"recordId": "0430"
+					},
+					"fetchedAt": "2026-11-18T13:37:08Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register nav (ownPage)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register nav"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "2 sources agree"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.nav.no/kontor/nav-stor-elvdal",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.nav.no/kontor/nav-stor-elvdal",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Nav Stor-Elvdal"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:37:08Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"lowThreshold": {
+					"status": "accepted",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://www.nav.no/kontor/nav-stor-elvdal",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] finner informasjon om [navn] under [navn] http://www.nav.no/sosialhjelp/innsyn/utbetaling eller i vedtaksbrevet."
+						]
+					},
+					"fetchedAt": "2026-11-18T13:37:08Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true,
+							"reason": "needs a vedtak or a referral"
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no known category",
+				"suggestedCategories": [],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "org:994760548",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "994760548"
+				},
+				{
+					"kind": "page",
+					"ref": "https://mentalhelse.no/"
+				}
+			],
+			"fields": {
+				"website": {
+					"status": "accepted",
+					"value": "https://mentalhelse.no/",
+					"origin": "unitPage",
+					"sourceUrl": "https://mentalhelse.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] som redder liv"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:06:16Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "found only through a kommune link",
+				"suggestedCategories": [],
+				"providerType": "frivillig"
+			}
+		},
+		{
+			"unitId": "org:995115026",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "995115026"
+				},
+				{
+					"kind": "page",
+					"ref": "https://vinjeveien.no/"
+				}
+			],
+			"fields": {
+				"website": {
+					"status": "accepted",
+					"value": "https://vinjeveien.no/",
+					"origin": "unitPage",
+					"sourceUrl": "https://vinjeveien.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn]"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:36:58Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no known category",
+				"suggestedCategories": [],
+				"providerType": "frivillig"
+			}
+		},
+		{
+			"unitId": "url:stor-elvdal.kommune.no/tjenester/helse-og-mestring/vold-og-overgrep/krisesenter",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.stor-elvdal.kommune.no/tjenester/helse-og-mestring/vold-og-overgrep/krisesenter/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Krisesenter",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.stor-elvdal.kommune.no/tjenester/helse-og-mestring/vold-og-overgrep/krisesenter/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Krisesenter"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:41:10Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.stor-elvdal.kommune.no/tjenester/helse-og-mestring/vold-og-overgrep/krisesenter/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.stor-elvdal.kommune.no/tjenester/helse-og-mestring/vold-og-overgrep/krisesenter/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Krisesenter"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:41:10Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"lowThreshold": {
+					"status": "review",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://www.stor-elvdal.kommune.no/tjenester/helse-og-mestring/vold-og-overgrep/krisesenter/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Døgnåpent – [navn] – [navn] dager"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:41:10Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "no quote on referral"
+						}
+					],
+					"reason": "safety: no quote on referral"
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [
+					"vold-og-overgrep",
+					"nodtjenester"
+				],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "url:stor-elvdal.kommune.no/tjenester/helse-og-mestring/vold-og-overgrep/nok-elverum",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.stor-elvdal.kommune.no/tjenester/helse-og-mestring/vold-og-overgrep/nok-elverum/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Nok. Elverum",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.stor-elvdal.kommune.no/tjenester/helse-og-mestring/vold-og-overgrep/nok-elverum/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Nok. Elverum"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:41:15Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "review",
+					"value": "97 15 98 10",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.stor-elvdal.kommune.no/tjenester/helse-og-mestring/vold-og-overgrep/nok-elverum/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"97 15 98 10"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:41:15Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "a mobile on the unit page needs its role label"
+						}
+					],
+					"reason": "safety: a mobile on the unit page needs its role label"
+				},
+				"email": {
+					"status": "accepted",
+					"value": "post@nokelverum.no",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.stor-elvdal.kommune.no/tjenester/helse-og-mestring/vold-og-overgrep/nok-elverum/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"E-post: post@nokelverum.no"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:41:15Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.stor-elvdal.kommune.no/tjenester/helse-og-mestring/vold-og-overgrep/nok-elverum/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.stor-elvdal.kommune.no/tjenester/helse-og-mestring/vold-og-overgrep/nok-elverum/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Nok. Elverum"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:41:15Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"lowThreshold": {
+					"status": "review",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://www.stor-elvdal.kommune.no/tjenester/helse-og-mestring/vold-og-overgrep/nok-elverum/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Man kan ta direkte kontakt med senteret på telefon, sms eller e-post, det trengs ikke henvisning eller anmeldelse for å få hjelp."
+						]
+					},
+					"fetchedAt": "2026-11-18T13:41:15Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "the referral quotes disagree or the negation is unclear"
+						}
+					],
+					"reason": "safety: the referral quotes disagree or the negation is unclear"
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "url:stor-elvdal.kommune.no/tjenester/oppvekst-og-utdanning/barnevern/hva-skjer-i-en-barnevernssak",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.stor-elvdal.kommune.no/tjenester/oppvekst-og-utdanning/barnevern/hva-skjer-i-en-barnevernssak/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Hva skjer i en barnevernssak?",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.stor-elvdal.kommune.no/tjenester/oppvekst-og-utdanning/barnevern/hva-skjer-i-en-barnevernssak/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Hva skjer i en barnevernssak?"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:42:12Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "accepted",
+					"value": "62 46 46 00",
+					"role": "Sentralbord",
+					"origin": "register",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/964948887",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "964948887"
+					},
+					"fetchedAt": "2026-11-18T13:42:12Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.stor-elvdal.kommune.no/tjenester/oppvekst-og-utdanning/barnevern/hva-skjer-i-en-barnevernssak/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.stor-elvdal.kommune.no/tjenester/oppvekst-og-utdanning/barnevern/hva-skjer-i-en-barnevernssak/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Hva skjer i en barnevernssak?"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:42:12Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"lowThreshold": {
+					"status": "review",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://www.stor-elvdal.kommune.no/tjenester/oppvekst-og-utdanning/barnevern/hva-skjer-i-en-barnevernssak/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] akuttvedtak betyr at barneverntjenesten mener at det er nødvendig å fatte [navn] vedtak raskt (samme dag) fordi [navn] barn er uten omsorg, eller fordi det kan være skadelig for barnet å forbli i hjemmet."
+						]
+					},
+					"fetchedAt": "2026-11-18T13:42:12Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "the referral quotes disagree or the negation is unclear"
+						}
+					],
+					"reason": "safety: the referral quotes disagree or the negation is unclear"
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [
+					"familie-og-barn"
+				],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "url:stor-elvdal.kommune.no/tjenester/oppvekst-og-utdanning/barnevern/kontakt-barnevernet",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.stor-elvdal.kommune.no/tjenester/oppvekst-og-utdanning/barnevern/kontakt-barnevernet/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Kontakt barnevernet",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.stor-elvdal.kommune.no/tjenester/oppvekst-og-utdanning/barnevern/kontakt-barnevernet/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Kontakt barnevernet"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:42:22Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "accepted",
+					"value": "62 46 46 00",
+					"role": "Sentralbord",
+					"origin": "register",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/964948887",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "964948887"
+					},
+					"fetchedAt": "2026-11-18T13:42:22Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.stor-elvdal.kommune.no/tjenester/oppvekst-og-utdanning/barnevern/kontakt-barnevernet/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.stor-elvdal.kommune.no/tjenester/oppvekst-og-utdanning/barnevern/kontakt-barnevernet/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Kontakt barnevernet"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:42:22Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [
+					"familie-og-barn"
+				],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "url:stor-elvdal.kommune.no/tjenester/oppvekst-og-utdanning/barnevern/om-barnevernet",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.stor-elvdal.kommune.no/tjenester/oppvekst-og-utdanning/barnevern/om-barnevernet/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Om barnevernet",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.stor-elvdal.kommune.no/tjenester/oppvekst-og-utdanning/barnevern/om-barnevernet/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Om barnevernet"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:42:27Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "accepted",
+					"value": "62 46 46 00",
+					"role": "Sentralbord",
+					"origin": "register",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/964948887",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "964948887"
+					},
+					"fetchedAt": "2026-11-18T13:42:27Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.stor-elvdal.kommune.no/tjenester/oppvekst-og-utdanning/barnevern/om-barnevernet/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.stor-elvdal.kommune.no/tjenester/oppvekst-og-utdanning/barnevern/om-barnevernet/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Om barnevernet"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:42:27Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"lowThreshold": {
+					"status": "review",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://www.stor-elvdal.kommune.no/tjenester/oppvekst-og-utdanning/barnevern/om-barnevernet/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] vi at barnevernstjenesten ikke kan hjelpe [navn], vil bekymringsmeldingen bli henlagt og foreldre kan bli henvist til å ta kontakt med andre hjelpeinstanser.",
+							"[navn] lages en plan for den hjelpen som skal gis, og [navn] har rett til å få [navn] planen og [navn] skriftlig.",
+							"[navn] har krav på en begrunnelse for vårt vedtak.",
+							"[navn] foreldre og barn over 15 år har mulighet for å klage på vedtak til [navn].",
+							"[navn] vedtak mot foreldrenes vilje",
+							"[navn] barnevernstjenesten [navn] at barnet lever i en alvorlig omsorgssviktsituasjon, kan barneverns- og helsenemnda [navn] vedtak mot foreldrenes vilje.",
+							"[navn] kan være at barnet skal bo i fosterhjem eller på institusjon."
+						]
+					},
+					"fetchedAt": "2026-11-18T13:42:27Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "the referral quotes disagree or the negation is unclear"
+						}
+					],
+					"reason": "safety: the referral quotes disagree or the negation is unclear"
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [
+					"familie-og-barn"
+				],
+				"providerType": "offentlig"
+			}
+		}
+	]
+}

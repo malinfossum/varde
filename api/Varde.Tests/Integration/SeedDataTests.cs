@@ -5,6 +5,7 @@ using Varde.Core;
 using Varde.Core.Dtos;
 using Varde.Core.Models;
 using Varde.Data;
+using Varde.Data.Seed;
 using Varde.Tests.Infrastructure;
 
 namespace Varde.Tests.Integration;
@@ -17,6 +18,7 @@ namespace Varde.Tests.Integration;
 /// 22 → 44 → 91 as each batch's migration lands. This file always asserts against the current
 /// cumulative total — batch 9c adds Oslo (rows 201-247), bringing the total to 91. Plan 4
 /// Task 4 adds rows 23-25 (the national emergency numbers 110, 112, 113), bringing it to 94.
+/// Sub-project C1 batch 1 adds the Innlandet Lavterskeltilbud rows (301 and up), bringing it to 138.
 /// </summary>
 public class SeedDataTests
 {
@@ -27,7 +29,7 @@ public class SeedDataTests
         using var scope = factory.NewScope();
         var db = scope.ServiceProvider.GetRequiredService<VardeDbContext>();
 
-        Assert.Equal(94, await db.Resources.CountAsync());
+        Assert.Equal(138, await db.Resources.CountAsync());
         Assert.Equal(8, await db.Municipalities.CountAsync());
     }
 
@@ -120,7 +122,7 @@ public class SeedDataTests
 
         var categories = await db.Categories.Include(c => c.Translations).ToListAsync();
 
-        Assert.Equal(9, categories.Count);
+        Assert.Equal(10, categories.Count);
         Assert.All(categories, c => Assert.Equal(2, c.Translations.Count));
     }
 
@@ -159,7 +161,7 @@ public class SeedDataTests
     }
 
     [DbFact]
-    public async Task Paging_through_every_page_reaches_all_94_seeded_resources()
+    public async Task Paging_through_every_page_reaches_all_138_seeded_resources()
     {
         using var factory = new VardeApiFactory { KeepSeedData = true };
         var client = factory.CreateClient();
@@ -169,7 +171,7 @@ public class SeedDataTests
             $"/api/resources?page=1&pageSize={pageSize}");
 
         Assert.NotNull(first);
-        Assert.Equal(94, first.TotalCount);
+        Assert.Equal(138, first.TotalCount);
 
         var totalPages = (int)Math.Ceiling(first.TotalCount / (double)pageSize);
         var seenIds = new HashSet<int>(first.Items.Select(r => r.Id));
@@ -186,7 +188,7 @@ public class SeedDataTests
             }
         }
 
-        Assert.Equal(94, seenIds.Count);
+        Assert.Equal(138, seenIds.Count);
     }
 
     [DbFact]
@@ -209,6 +211,185 @@ public class SeedDataTests
             .ToListAsync();
 
         Assert.Equal(recorded, flagged);          // flag ⇔ recorded verbatim hours, both directions
-        Assert.Equal(13, flagged.Count); // 10 + rows 23-25 (nødnumre), source-verified 2026-09-09
+        Assert.Equal(16, flagged.Count); // 13 + rows 16, 222 and 236 (acute re-check, 2026-11-04)
+    }
+
+    [DbFact]
+    public async Task Mental_Helse_sub_services_hang_off_row_1_one_level_deep()
+    {
+        using var factory = new VardeApiFactory { KeepSeedData = true };
+        using var scope = factory.NewScope();
+        var db = scope.ServiceProvider.GetRequiredService<VardeDbContext>();
+
+        var children = await db.Resources
+            .Where(r => r.ParentId != null)
+            .OrderBy(r => r.Id)
+            .Select(r => new { r.Id, r.ParentId })
+            .ToListAsync();
+
+        Assert.Equal([9, 122], children.Select(c => c.Id));
+        Assert.All(children, c => Assert.Equal(1, c.ParentId));
+
+        // One level only: a resource with a parent never has children of its own. The database
+        // cannot say this without a trigger, and the seed is the only writer, so this test does.
+        Assert.Empty(await db.Resources
+            .Where(r => r.ParentId != null && r.Children.Any())
+            .Select(r => r.Id)
+            .ToListAsync());
+    }
+
+    [DbFact]
+    public async Task Row_9_carries_its_menu_option_as_data_not_prose()
+    {
+        using var factory = new VardeApiFactory { KeepSeedData = true };
+        using var scope = factory.NewScope();
+        var db = scope.ServiceProvider.GetRequiredService<VardeDbContext>();
+
+        var row9 = await db.Resources.Include(r => r.Translations).SingleAsync(r => r.Id == 9);
+
+        Assert.Equal(3, row9.PhoneMenuOption);
+        Assert.Equal(2, row9.Translations.Count);
+        Assert.All(row9.Translations, t =>
+        {
+            Assert.DoesNotContain("tast 3", t.Description, StringComparison.OrdinalIgnoreCase);
+            Assert.DoesNotContain("option 3", t.Description, StringComparison.OrdinalIgnoreCase);
+        });
+    }
+
+    [DbFact]
+    public async Task Every_phone_menu_option_is_1_to_9_on_a_row_with_a_phone()
+    {
+        using var factory = new VardeApiFactory { KeepSeedData = true };
+        using var scope = factory.NewScope();
+        var db = scope.ServiceProvider.GetRequiredService<VardeDbContext>();
+
+        Assert.Empty(await db.Resources
+            .Where(r => r.PhoneMenuOption != null
+                && (r.PhoneMenuOption < 1 || r.PhoneMenuOption > 9 || r.Phone == null))
+            .Select(r => r.Id)
+            .ToListAsync());
+        Assert.Equal(
+            [9],
+            await db.Resources.Where(r => r.PhoneMenuOption != null).Select(r => r.Id).ToListAsync());
+    }
+
+    [DbFact]
+    public async Task Every_seeded_website_and_chat_link_is_absolute_https()
+    {
+        using var factory = new VardeApiFactory { KeepSeedData = true };
+        using var scope = factory.NewScope();
+        var db = scope.ServiceProvider.GetRequiredService<VardeDbContext>();
+
+        Assert.Empty(SeedGuards.LinkProblems(await db.Resources.ToListAsync()));
+    }
+
+    [DbFact]
+    public async Task Every_seeded_time_takes_a_colon_and_every_range_an_en_dash()
+    {
+        using var factory = new VardeApiFactory { KeepSeedData = true };
+        using var scope = factory.NewScope();
+        var db = scope.ServiceProvider.GetRequiredService<VardeDbContext>();
+        var resources = await db.Resources.Include(r => r.Translations).ToListAsync();
+
+        Assert.Empty(SeedGuards.TimeProblems(resources));
+    }
+
+    [DbFact]
+    public async Task Every_seeded_english_text_uses_US_spelling()
+    {
+        using var factory = new VardeApiFactory { KeepSeedData = true };
+        using var scope = factory.NewScope();
+        var db = scope.ServiceProvider.GetRequiredService<VardeDbContext>();
+        var resources = await db.Resources.Include(r => r.Translations).ToListAsync();
+
+        var categories = await db.Categories.Include(c => c.Translations).ToListAsync();
+
+        Assert.Empty(SeedGuards.SpellingProblems(resources, categories));
+    }
+
+    [DbFact]
+    public async Task Cost_and_cost_notes_agree_and_keep_their_numbers_across_languages()
+    {
+        using var factory = new VardeApiFactory { KeepSeedData = true };
+        using var scope = factory.NewScope();
+        var db = scope.ServiceProvider.GetRequiredService<VardeDbContext>();
+        var resources = await db.Resources.Include(r => r.Translations).ToListAsync();
+
+        Assert.Empty(SeedGuards.CostProblems(resources));
+        Assert.Empty(SeedGuards.NumberProblems(resources));
+    }
+
+    [DbFact]
+    public async Task Every_lavterskel_badge_has_a_referral_quote_in_its_seed_doc_and_back()
+    {
+        using var factory = new VardeApiFactory { KeepSeedData = true };
+        using var scope = factory.NewScope();
+        var db = scope.ServiceProvider.GetRequiredService<VardeDbContext>();
+
+        var root = SeedDocs.RepoRoot();
+        Dictionary<int, string> Read(string doc) => SeedDocs.ReferralQuotes(File.ReadAllText(Path.Combine(root, doc)));
+        // A renamed "Referral quote" header would parse the override doc to nothing and skip
+        // every override silently, so pin each override doc to the number of rows it settles.
+        Assert.Equal(48, Read(SeedDocs.Reconcile).Count);
+        Assert.Equal(4, Read(SeedDocs.Audit).Count);
+        var quotes = SeedDocs.MergeQuotes(
+            SeedDocs.WithReferralQuotes.Select(Read),
+            SeedDocs.Overrides.Select(Read));
+
+        var seeded = await db.Resources.Select(r => r.Id).ToListAsync();
+        var badged = (await db.Resources.Where(r => r.IsLowThreshold).Select(r => r.Id).ToListAsync()).ToHashSet();
+
+        Assert.Empty(SeedDocs.BadgeProblems(seeded, badged, quotes));
+    }
+
+    [DbFact]
+    public async Task Every_category_10_row_carries_the_topics_its_reconcile_doc_records()
+    {
+        // The /sok filter reaches category 10 rows only through their topic categories and the
+        // Lavterskel flag (filter spec, "Data contract"), so the topics are settled per row in
+        // docs/seed-data-lavterskel-reconcile.md and the seed must follow it exactly.
+        using var factory = new VardeApiFactory { KeepSeedData = true };
+        using var scope = factory.NewScope();
+        var db = scope.ServiceProvider.GetRequiredService<VardeDbContext>();
+
+        var slugById = Categories.All.ToDictionary(c => c.Id, c => c.Slug);
+        var category10 = (await db.Resources.Include(r => r.ResourceCategories).ToListAsync())
+            .Where(r => r.ResourceCategories.Any(rc => rc.CategoryId == Categories.Lavterskeltilbud))
+            .ToDictionary(
+                r => r.Id,
+                r => (IReadOnlySet<string>)r.ResourceCategories
+                    .Where(rc => rc.CategoryId != Categories.Lavterskeltilbud)
+                    .Select(rc => slugById[rc.CategoryId])
+                    .ToHashSet());
+        var cells = SeedDocs.Topics(File.ReadAllText(Path.Combine(SeedDocs.RepoRoot(), SeedDocs.Reconcile)));
+
+        Assert.Equal(48, category10.Count);
+        Assert.Empty(SeedDocs.TopicProblems(category10, cells));
+    }
+
+    [DbFact]
+    public async Task Category_10_is_lavterskeltilbud_with_both_names()
+    {
+        using var factory = new VardeApiFactory { KeepSeedData = true };
+        using var scope = factory.NewScope();
+        var db = scope.ServiceProvider.GetRequiredService<VardeDbContext>();
+
+        var category = await db.Categories.Include(c => c.Translations).SingleAsync(c => c.Id == 10);
+
+        Assert.Equal("lavterskeltilbud", category.Slug);
+        Assert.Equal("Lavterskeltilbud", category.Translations.Single(t => t.LanguageCode == "nb").Name);
+        Assert.Equal("Drop-in and activities", category.Translations.Single(t => t.LanguageCode == "en").Name);
+    }
+
+    [DbFact]
+    public async Task Category_10_rows_sit_in_a_kommune_and_are_never_national()
+    {
+        using var factory = new VardeApiFactory { KeepSeedData = true };
+        using var scope = factory.NewScope();
+        var db = scope.ServiceProvider.GetRequiredService<VardeDbContext>();
+        var resources = await db.Resources.Include(r => r.ResourceCategories).ToListAsync();
+
+        Assert.Contains(resources, r => r.ResourceCategories.Any(rc => rc.CategoryId == 10));
+        Assert.Empty(SeedGuards.Category10Problems(resources));
     }
 }

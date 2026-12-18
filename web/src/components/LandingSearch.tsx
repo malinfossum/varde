@@ -1,12 +1,16 @@
 import { useEffect, useMemo, useState } from "react"
 import { useLanguage, useTranslation } from "../i18n/LanguageProvider.tsx"
 import { useNavigate } from "../navigation.ts"
-import { type Catalog, loadIndex, prefetchIndex } from "../services/data.ts"
+import { type Catalog, catalogOf, loadIndex, prefetchIndex } from "../services/data.ts"
+import {
+	applyPatch,
+	buildSearch,
+	EMPTY_FILTERS,
+	type Filters,
+	suggestionPatch,
+} from "../services/filters.ts"
 import { type Suggestion, suggest } from "../services/match.ts"
-import { buildSearch, type Filters } from "../services/urlState.ts"
 import { Suggestions } from "./Suggestions.tsx"
-
-const empty: Filters = { search: "", categories: [], municipality: null, national: false, page: 1 }
 
 export function LandingSearch() {
 	const { lang } = useLanguage()
@@ -25,12 +29,7 @@ export function LandingSearch() {
 		let cancelled = false
 		loadIndex(lang)
 			.then((index) => {
-				if (!cancelled)
-					setCatalog({
-						municipalities: index.municipalities,
-						categories: index.categories,
-						kommuner: index.kommuner,
-					})
+				if (!cancelled) setCatalog(catalogOf(index))
 			})
 			.catch(() => {})
 		return () => {
@@ -43,20 +42,26 @@ export function LandingSearch() {
 		[catalog, value]
 	)
 
-	const go = (patch: Partial<Filters>) => navigate("/sok", buildSearch({ ...empty, ...patch }))
+	const go = (patch: Partial<Filters>) =>
+		navigate("/sok", buildSearch(applyPatch(EMPTY_FILTERS, patch)))
 	// A municipality with its own kommune page is a better landing than the filtered list —
 	// falls back to /sok?municipality= for the ones plan 5's regional data hasn't reached yet.
 	const onPick = (s: Suggestion) => {
-		if (s.kind !== "municipality") return go({ categories: [s.slug] })
-		const kommune = catalog?.kommuner.find((k) => k.id === s.id)
+		if (s.kind !== "municipality") return go(suggestionPatch(EMPTY_FILTERS, s))
+		const kommune = catalog?.kommuner.find((k) => k.number === s.number)
 		if (kommune) navigate(`/kommune/${kommune.slug}`, "")
-		else go({ municipality: s.id })
+		else go(suggestionPatch(EMPTY_FILTERS, s))
 	}
 
 	return (
 		<search className="mx-auto w-full max-w-xl">
+			{/* At 200 % text on a phone the button left the input 11 to 57 px. The input now grows
+			    999 times faster than the button, so on one row the button keeps its width; when 8rem
+			    will not fit beside it, the button wraps to a full-width row of its own. The left inset
+			    sits on the input, so a wrapped button has the same inset on both sides. items-stretch
+			    and a 44 px input floor give both controls one height on a row at any text size. */}
 			<form
-				className="flex items-center gap-2 rounded-xl border border-border bg-surface p-1.5 pl-4"
+				className="flex flex-wrap items-stretch gap-2 rounded-xl border border-border bg-surface p-1.5"
 				onSubmit={(event) => {
 					event.preventDefault()
 					go({ search: value.trim() })
@@ -74,9 +79,9 @@ export function LandingSearch() {
 					onPointerEnter={warm}
 					placeholder={t("landing.searchPlaceholder")}
 					autoComplete="off"
-					className="min-h-11 flex-1 bg-transparent text-fg outline-none"
+					className="min-h-[44px] min-w-0 flex-[999_1_8rem] bg-transparent pl-2.5 text-ellipsis text-fg outline-none"
 				/>
-				<button type="submit" className="btn-primary">
+				<button type="submit" className="btn-primary flex-[1_0_auto]">
 					{t("landing.searchButton")}
 				</button>
 			</form>

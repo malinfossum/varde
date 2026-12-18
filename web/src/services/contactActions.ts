@@ -12,7 +12,7 @@ export type ShareOutcome = "shared" | "copied" | "cancelled" | "failed"
 export type ShareEntry = { name: string; phone: string | null; url: string }
 
 export function shareText(name: string, phone: string | null): string {
-	return phone ? `${name} — ${phone}` : name
+	return phone ? `${name}: ${phone}` : name
 }
 
 export function shareCapability(nav: ShareTarget): ShareCapability {
@@ -32,7 +32,8 @@ export async function copyText(text: string, nav: ShareTarget): Promise<boolean>
 }
 
 // A dedicated forwarding alias for error reports, separate from the one tied to deploy
-// accounts, so I can switch it off if it attracts spam (spec: Om Varde, Meld feil).
+// accounts (spec: Om Varde, Meld feil). It also carries privacy requests and VardeBot opt-outs
+// (the pages «Personvern» and «Kilder og lisenser»), so it is replaced, never just switched off.
 export const REPORT_ADDRESS = "varde.purely709@passmail.com"
 
 export function reportHref(id: number, name: string): string {
@@ -53,7 +54,7 @@ export async function shareResource(entry: ShareEntry, nav: ShareTarget): Promis
 			})
 			return "shared"
 		} catch (error: unknown) {
-			// The user closed the sheet — nothing to announce and nothing to fall back to.
+			// The user closed the sheet, so there is nothing to announce and nothing to fall back to.
 			if (error instanceof DOMException && error.name === "AbortError") return "cancelled"
 			// Anything else (unsupported payload, sheet unavailable) degrades to copying the link.
 		}

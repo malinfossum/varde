@@ -1,0 +1,1743 @@
+{
+	"kommune": "3432",
+	"inputs": {
+		"extraction": "sha256:1f372183bc0c07a5b0e815dab493293a861168c4efb6d98becdb52911a8c402e",
+		"discover": "sha256:1649dee16db334b09c2155a332891812928cd112f338ea3007d1d0a46c5bc95e",
+		"national": "sha256:2c385dff0ec7b633a034801ed9bb00ddbba916c4059673936380cf27311ca663",
+		"curated": "sha256:77a3c69d8ec9c4fd1a655f6619982230ab0f9b2811489c33f3f44e7cffcbd401",
+		"nklm": "2026-01-01",
+		"rules": 42
+	},
+	"units": [
+		{
+			"unitId": "org:896835742",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "896835742"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.nyinorge.no/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "review",
+					"value": "Ny i Norge",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.nyinorge.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Ny i Norge"
+						]
+					},
+					"fetchedAt": "2026-12-04T14:23:21Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "the page is shared by 4 units"
+				},
+				"address": {
+					"status": "review",
+					"value": "Bjorli",
+					"origin": "register",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/896835742",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "896835742"
+					},
+					"fetchedAt": "2026-12-04T14:23:21Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": false,
+							"onFail": "review",
+							"reason": "Kartverket does not know the address"
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "validity: Kartverket does not know the address"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.nyinorge.no/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.nyinorge.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] i [navn]"
+						]
+					},
+					"fetchedAt": "2026-12-04T14:23:21Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "found only through a kommune link",
+				"suggestedCategories": [],
+				"providerType": "frivillig"
+			}
+		},
+		{
+			"unitId": "org:932514001",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "932514001"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.nyinorge.no/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "review",
+					"value": "Ny i Norge",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.nyinorge.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Ny i Norge"
+						]
+					},
+					"fetchedAt": "2026-12-04T14:23:21Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "the page is shared by 4 units"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.nyinorge.no/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.nyinorge.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] i [navn]"
+						]
+					},
+					"fetchedAt": "2026-12-04T14:23:21Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "found only through a kommune link",
+				"suggestedCategories": [],
+				"providerType": "frivillig"
+			}
+		},
+		{
+			"unitId": "org:937612265",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "937612265"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.nyinorge.no/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "review",
+					"value": "Ny i Norge",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.nyinorge.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Ny i Norge"
+						]
+					},
+					"fetchedAt": "2026-12-04T14:23:21Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "the page is shared by 4 units"
+				},
+				"address": {
+					"status": "accepted",
+					"value": "Avdemsvegen 52, 2665 LESJA",
+					"origin": "register",
+					"addressId": "51988204",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/937612265",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "937612265"
+					},
+					"fetchedAt": "2026-12-04T14:23:21Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.nyinorge.no/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.nyinorge.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] i [navn]"
+						]
+					},
+					"fetchedAt": "2026-12-04T14:23:21Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "found only through a kommune link",
+				"suggestedCategories": [],
+				"providerType": "frivillig"
+			}
+		},
+		{
+			"unitId": "org:983858465",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "983858465"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.bufdir.no/"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.bufdir.no/barnevern/melde-fra-offentlig-melder/"
+				}
+			],
+			"fields": {
+				"phone": {
+					"status": "accepted",
+					"value": "61 24 41 00",
+					"role": "Sentralbord",
+					"origin": "register",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/964949204",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "964949204"
+					},
+					"fetchedAt": "2026-12-04T14:19:25Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"address": {
+					"status": "accepted",
+					"value": "Jakup B. Klukstads veg 32, 2665 LESJA",
+					"origin": "register",
+					"addressId": "51985169",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/underenheter/983858465",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "983858465"
+					},
+					"fetchedAt": "2026-12-04T14:19:25Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "review",
+					"value": "https://www.bufdir.no/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.bufdir.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn]"
+						]
+					},
+					"fetchedAt": "2026-12-04T14:19:25Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": false,
+							"onFail": "review",
+							"reason": "1 other source(s) disagree"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "agreement: 1 other source(s) disagree"
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "found only through a kommune link",
+				"suggestedCategories": [
+					"familie-og-barn"
+				]
+			}
+		},
+		{
+			"unitId": "org:986160922",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "986160922"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.lions.no/"
+				}
+			],
+			"fields": {
+				"address": {
+					"status": "review",
+					"value": "2665 LESJA",
+					"origin": "register",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/986160922",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "986160922"
+					},
+					"fetchedAt": "2026-11-18T13:06:25Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": false,
+							"onFail": "review",
+							"reason": "Kartverket does not know the address"
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "validity: Kartverket does not know the address"
+				},
+				"email": {
+					"status": "accepted",
+					"value": "post@lions.no",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.lions.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"post@lions.no"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:06:25Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.lions.no/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.lions.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] klubb https://www.lions.no/bunnlenker/[navn]-klubb/"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:06:25Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"lowThreshold": {
+					"status": "accepted",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://www.lions.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] 100,00 kr"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:06:25Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true,
+							"reason": "the service itself costs money"
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no known category",
+				"suggestedCategories": [],
+				"providerType": "frivillig"
+			}
+		},
+		{
+			"unitId": "org:993738018",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "993738018"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.nyinorge.no/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "review",
+					"value": "Ny i Norge",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.nyinorge.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Ny i Norge"
+						]
+					},
+					"fetchedAt": "2026-12-04T14:23:21Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "the page is shared by 4 units"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.nyinorge.no/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.nyinorge.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] i [navn]"
+						]
+					},
+					"fetchedAt": "2026-12-04T14:23:21Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "found only through a kommune link",
+				"suggestedCategories": [],
+				"providerType": "frivillig"
+			}
+		},
+		{
+			"unitId": "url:lesja.kommune.no/tjenester/helse-og-mestring/barn-ungdom-og-familie/barneverntjenesten-i-lesja-og-dovre",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.lesja.kommune.no/tjenester/helse-og-mestring/barn-ungdom-og-familie/barneverntjenesten-i-lesja-og-dovre/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Barneverntjenesten i Lesja og Dovre",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.lesja.kommune.no/tjenester/helse-og-mestring/barn-ungdom-og-familie/barneverntjenesten-i-lesja-og-dovre/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Barneverntjenesten i Lesja og Dovre"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:42:26Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "accepted",
+					"value": "61 24 41 00",
+					"role": "Sentralbord",
+					"origin": "register",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/964949204",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "964949204"
+					},
+					"fetchedAt": "2026-11-18T13:42:26Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.lesja.kommune.no/tjenester/helse-og-mestring/barn-ungdom-og-familie/barneverntjenesten-i-lesja-og-dovre/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.lesja.kommune.no/tjenester/helse-og-mestring/barn-ungdom-og-familie/barneverntjenesten-i-lesja-og-dovre/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Barneverntjenesten i Lesja og Dovre"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:42:26Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [
+					"familie-og-barn"
+				],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "url:lesja.kommune.no/tjenester/helse-og-mestring/barn-ungdom-og-familie/barneverntjenesten-i-lesja-og-dovre/kontakt-barneverntjenesten",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.lesja.kommune.no/tjenester/helse-og-mestring/barn-ungdom-og-familie/barneverntjenesten-i-lesja-og-dovre/kontakt-barneverntjenesten/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Vi er barneverntjenesten",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.lesja.kommune.no/tjenester/helse-og-mestring/barn-ungdom-og-familie/barneverntjenesten-i-lesja-og-dovre/kontakt-barneverntjenesten/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Vi er barneverntjenesten"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:42:43Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "accepted",
+					"value": "61 24 41 00",
+					"role": "Sentralbord",
+					"origin": "register",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/964949204",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "964949204"
+					},
+					"fetchedAt": "2026-11-18T13:42:43Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"email": {
+					"status": "dropped",
+					"sourceUrl": "https://www.lesja.kommune.no/tjenester/helse-og-mestring/barn-ungdom-og-familie/barneverntjenesten-i-lesja-og-dovre/kontakt-barneverntjenesten/",
+					"fetchedAt": "2026-11-18T13:42:43Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": false,
+							"onFail": "review",
+							"reason": "4 other source(s) disagree"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "drop",
+							"reason": "the email may be a person's own"
+						}
+					],
+					"reason": "safety: the email may be a person's own"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.lesja.kommune.no/tjenester/helse-og-mestring/barn-ungdom-og-familie/barneverntjenesten-i-lesja-og-dovre/kontakt-barneverntjenesten/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.lesja.kommune.no/tjenester/helse-og-mestring/barn-ungdom-og-familie/barneverntjenesten-i-lesja-og-dovre/kontakt-barneverntjenesten/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] er barneverntjenesten"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:42:43Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [
+					"familie-og-barn"
+				],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "url:lesja.kommune.no/tjenester/helse-og-mestring/helsestasjon-og-vaksine/skolehelsetjeneste-6-20-ar",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.lesja.kommune.no/tjenester/helse-og-mestring/helsestasjon-og-vaksine/skolehelsetjeneste-6-20-ar/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Skolehelsetjenesten (6 - 20 år)",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.lesja.kommune.no/tjenester/helse-og-mestring/helsestasjon-og-vaksine/skolehelsetjeneste-6-20-ar/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Skolehelsetjenesten (6 - 20 år)"
+						]
+					},
+					"fetchedAt": "2026-11-18T20:05:52Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "accepted",
+					"value": "61 24 41 00",
+					"role": "Sentralbord",
+					"origin": "register",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/964949204",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "964949204"
+					},
+					"fetchedAt": "2026-11-18T20:05:52Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.lesja.kommune.no/tjenester/helse-og-mestring/helsestasjon-og-vaksine/skolehelsetjeneste-6-20-ar/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.lesja.kommune.no/tjenester/helse-og-mestring/helsestasjon-og-vaksine/skolehelsetjeneste-6-20-ar/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] (6 - 20 år)"
+						]
+					},
+					"fetchedAt": "2026-11-18T20:05:52Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"openingHours": {
+					"status": "dropped",
+					"sourceUrl": "https://www.lesja.kommune.no/tjenester/helse-og-mestring/helsestasjon-og-vaksine/skolehelsetjeneste-6-20-ar/",
+					"fetchedAt": "2026-11-18T20:05:52Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "the hours text may hold a person name"
+				},
+				"lowThreshold": {
+					"status": "review",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://www.lesja.kommune.no/tjenester/helse-og-mestring/helsestasjon-og-vaksine/skolehelsetjeneste-6-20-ar/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] er gratis."
+						]
+					},
+					"fetchedAt": "2026-11-18T20:05:52Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "no quote on referral"
+						}
+					],
+					"reason": "safety: no quote on referral"
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "url:lesja.kommune.no/tjenester/helse-og-mestring/legetjenester-og-akutt-helsehjelp/krisesenter",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.lesja.kommune.no/tjenester/helse-og-mestring/legetjenester-og-akutt-helsehjelp/krisesenter/"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.lesja.kommune.no/tjenester/helse-og-mestring/legetjenester-og-akutt-helsehjelp/krisesenter/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "review",
+					"value": "Gudbrandsdal krisesenter – trygghet og støtte når du trenger det",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.lesja.kommune.no/tjenester/helse-og-mestring/legetjenester-og-akutt-helsehjelp/krisesenter/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Gudbrandsdal krisesenter – trygghet og støtte når du trenger det"
+						]
+					},
+					"fetchedAt": "2026-11-18T20:06:18Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "the page is shared by 2 units"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.lesja.kommune.no/tjenester/helse-og-mestring/legetjenester-og-akutt-helsehjelp/krisesenter/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.lesja.kommune.no/tjenester/helse-og-mestring/legetjenester-og-akutt-helsehjelp/krisesenter/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] krisesenter – trygghet og støtte når du trenger det"
+						]
+					},
+					"fetchedAt": "2026-11-18T20:06:18Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"lowThreshold": {
+					"status": "review",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://www.lesja.kommune.no/tjenester/helse-og-mestring/legetjenester-og-akutt-helsehjelp/krisesenter/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] er gratis og tilgjengelig for alle som trenger et trygt opphold i kortere perioder – uavhengig av kjønn og alder.",
+							"Døgnåpent - gratis - aller dager"
+						]
+					},
+					"fetchedAt": "2026-11-18T20:06:18Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "no quote on referral"
+						}
+					],
+					"reason": "safety: no quote on referral"
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [
+					"vold-og-overgrep",
+					"nodtjenester"
+				],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "url:lesja.kommune.no/tjenester/helse-og-mestring/legetjenester-og-akutt-helsehjelp/legekontoret",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.lesja.kommune.no/tjenester/helse-og-mestring/legetjenester-og-akutt-helsehjelp/legekontoret/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Legetjenester",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.lesja.kommune.no/tjenester/helse-og-mestring/legetjenester-og-akutt-helsehjelp/legekontoret/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Legetjenester"
+						]
+					},
+					"fetchedAt": "2026-11-18T20:06:23Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "accepted",
+					"value": "61 24 41 00",
+					"role": "Sentralbord",
+					"origin": "register",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/964949204",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "964949204"
+					},
+					"fetchedAt": "2026-11-18T20:06:23Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.lesja.kommune.no/tjenester/helse-og-mestring/legetjenester-og-akutt-helsehjelp/legekontoret/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.lesja.kommune.no/tjenester/helse-og-mestring/legetjenester-og-akutt-helsehjelp/legekontoret/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Legetjenester"
+						]
+					},
+					"fetchedAt": "2026-11-18T20:06:23Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"openingHours": {
+					"status": "accepted",
+					"value": "Telefontid mandag - torsdag er kl. 08:30–11:30 + kl. 12:30–15:00, Telefontid fredag er kl. 09:00–11:30 + kl. 12:30–15:00, Legevakt utenom kontortid 116 117.",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.lesja.kommune.no/tjenester/helse-og-mestring/legetjenester-og-akutt-helsehjelp/legekontoret/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Telefontid mandag - torsdag er 08:30 - 11:30 + 12:30 - 15:00",
+							"Telefontid fredag er 09:00 - 11:30 + 12:30 - 15:00",
+							"Legevakt utenom kontortid 116 117."
+						]
+					},
+					"fetchedAt": "2026-11-18T20:06:23Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"lowThreshold": {
+					"status": "accepted",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://www.lesja.kommune.no/tjenester/helse-og-mestring/legetjenester-og-akutt-helsehjelp/legekontoret/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] koordinerer utredninger og henvisninger til spesialisthelsetjenesten (sykehus eller privatpraktiserende spesialist) ved behov."
+						]
+					},
+					"fetchedAt": "2026-11-18T20:06:23Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true,
+							"reason": "needs a vedtak or a referral"
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "url:lesja.kommune.no/tjenester/helse-og-mestring/legetjenester-og-akutt-helsehjelp/legevakt",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.lesja.kommune.no/tjenester/helse-og-mestring/legetjenester-og-akutt-helsehjelp/legevakt/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Legevakt",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.lesja.kommune.no/tjenester/helse-og-mestring/legetjenester-og-akutt-helsehjelp/legevakt/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Legevakt"
+						]
+					},
+					"fetchedAt": "2026-11-18T20:06:28Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.lesja.kommune.no/tjenester/helse-og-mestring/legetjenester-og-akutt-helsehjelp/legevakt/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.lesja.kommune.no/tjenester/helse-og-mestring/legetjenester-og-akutt-helsehjelp/legevakt/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Legevakt"
+						]
+					},
+					"fetchedAt": "2026-11-18T20:06:28Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [
+					"nodtjenester"
+				],
+				"providerType": "offentlig"
+			}
+		}
+	]
+}

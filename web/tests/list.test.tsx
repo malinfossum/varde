@@ -1,4 +1,4 @@
-import { act, fireEvent, render, renderHook, screen, waitFor } from "@testing-library/react"
+import { act, fireEvent, render, renderHook, screen, waitFor, within } from "@testing-library/react"
 import userEvent from "@testing-library/user-event"
 import { afterEach, expect, test, vi } from "vitest"
 import { App } from "../src/App.tsx"
@@ -8,8 +8,9 @@ import { Pagination } from "../src/components/Pagination.tsx"
 import { ResourceCard } from "../src/components/ResourceCard.tsx"
 import { useResources } from "../src/hooks/useResources.ts"
 import { LanguageProvider } from "../src/i18n/LanguageProvider.tsx"
-import type { Filters } from "../src/services/urlState.ts"
+import { EMPTY_FILTERS, type Filters } from "../src/services/filters.ts"
 import type { ResourceDto } from "../src/types/api.ts"
+import { desktopTools } from "./scope.ts"
 import { stubDataFiles } from "./stubData.ts"
 
 const resource: ResourceDto = {
@@ -20,6 +21,9 @@ const resource: ResourceDto = {
 	openingHours: "Døgnåpent",
 	isNational: false,
 	isAlwaysOpen: true,
+	isLowThreshold: false,
+	cost: null,
+	costNote: null,
 	municipalityId: 1,
 	municipalityName: "Hamar",
 	address: null,
@@ -30,6 +34,8 @@ const resource: ResourceDto = {
 	lastVerified: "2026-08-13",
 	categories: [{ id: 9, slug: "nodtjenester", name: "Nødtjenester", isFallbackTranslation: false }],
 	servedMunicipalityIds: [],
+	parentId: null,
+	phoneMenuOption: null,
 }
 
 function withLang(ui: React.ReactNode) {
@@ -114,8 +120,8 @@ test("empty state offers national fallbacks as tel links", () => {
 })
 
 const municipalities = [
-	{ id: 1, name: "Hamar", county: "Innlandet" },
-	{ id: 8, name: "Oslo", county: "Oslo" },
+	{ id: 1, name: "Hamar", county: "Innlandet", number: "3403", countyNumber: "34" },
+	{ id: 8, name: "Oslo", county: "Oslo", number: "0301", countyNumber: "03" },
 ]
 
 function stubCatalogAndResources() {
@@ -143,29 +149,39 @@ test("an unknown ?municipality= value doesn't crash the app and the list renders
 	window.history.pushState(null, "", "/sok?municipality=abc")
 	render(<App />)
 
-	// A non-numeric municipality id never survives URL parsing (parseFilters' positiveInt
-	// rejects it), so filters.municipality stays null and the list renders unfiltered rather
-	// than scoped to a municipality that doesn't exist.
+	// A value that is neither an old id nor a kommunenummer fails parseFilters' shape check, so
+	// no place is picked and the list renders unfiltered rather than scoped to a municipality
+	// that doesn't exist.
 	expect(await screen.findByText("Krisesenteret i Hamar")).toBeInTheDocument()
-	// No phantom selection in the combobox either — its input stays empty rather than showing
-	// some municipality's name.
-	expect(screen.getByRole("combobox", { name: "Kommune" })).toHaveValue("")
+	// No phantom pick either: no chip names some kommune that doesn't exist.
+	expect(screen.queryByRole("grid", { name: "Sted" })).not.toBeInTheDocument()
 })
 
-test("Tøm clears both municipality and national selection from the URL", async () => {
+test("Nullstill alt clears places and the national choice from the URL", async () => {
 	stubCatalogAndResources()
-	// "/" is the landing now — the list lives at /sok.
-	window.history.pushState(null, "", "/sok?municipality=1")
+	window.history.pushState(null, "", "/sok?municipality=1&national=exclude")
 	const user = userEvent.setup()
 	render(<App />)
-	await waitFor(() =>
-		expect(screen.getByRole("combobox", { name: "Kommune" })).toHaveValue("Hamar")
-	)
+	await screen.findByRole("grid", { name: "Valgte filtre" })
+	await user.click(screen.getByRole("button", { name: "Nullstill alt" }))
+	await waitFor(() => expect(window.location.search).toBe(""))
+})
 
-	await user.click(screen.getByRole("button", { name: "Tøm" }))
-
-	expect(window.location.search).not.toContain("municipality")
-	expect(window.location.search).not.toContain("national")
+test("a category suggestion adds to the ticked categories instead of replacing them", async () => {
+	stubDataFiles({
+		resources: [resource],
+		municipalities,
+		categories: [
+			{ id: 4, slug: "rus", name: "Rus", isFallbackTranslation: false },
+			{ id: 2, slug: "bolig", name: "Bolig", isFallbackTranslation: false },
+		],
+	})
+	window.history.pushState(null, "", "/sok?category=rus&search=bol")
+	const user = userEvent.setup()
+	render(<App />)
+	const lists = await screen.findAllByRole("list", { name: "Forslag" })
+	await user.click(within(lists[0] as HTMLElement).getByRole("button", { name: /Bolig/ }))
+	await waitFor(() => expect(window.location.search).toContain("category=bolig&category=rus"))
 })
 
 test("list page heading levels never skip: h1 results heading, h2 cards", async () => {
@@ -232,13 +248,7 @@ test("paging moves focus to the results heading; typing in search does not", asy
 	expect(search).toHaveFocus()
 })
 
-const baseFilters: Filters = {
-	search: "",
-	categories: [],
-	municipality: null,
-	national: false,
-	page: 1,
-}
+const baseFilters: Filters = EMPTY_FILTERS
 
 test("once the index is cached, filtering (e.g. two keystrokes in the search box) never re-enters loading", async () => {
 	const many = Array.from({ length: 5 }, (_, i) => ({ ...resource, id: i + 1, name: `Treff ${i}` }))
@@ -260,6 +270,18 @@ test("once the index is cached, filtering (e.g. two keystrokes in the search box
 	expect(result.current.state.kind).toBe("ready")
 })
 
+test("the ready state carries the facet counts and the kommuner that have rows", async () => {
+	stubDataFiles({ resources: [resource], municipalities, categories: [] })
+	const { result } = renderHook(() => useResources(EMPTY_FILTERS, "nb"))
+	await waitFor(() => expect(result.current.state.kind).toBe("ready"))
+	const state = result.current.state
+	if (state.kind !== "ready") throw new Error("not ready")
+	// The one row is a local Hamar Nødtjenester row.
+	expect(state.counts.categories.nodtjenester).toBe(1)
+	expect(state.counts.national).toEqual({ include: 1, exclude: 1, only: 0 })
+	expect([...state.withRows]).toEqual([1])
+})
+
 test("typing debounces the announced result count instead of announcing every keystroke", async () => {
 	const many = Array.from({ length: 3 }, (_, i) => ({
 		...resource,
@@ -270,7 +292,8 @@ test("typing debounces the announced result count instead of announcing every ke
 	window.history.pushState(null, "", "/sok")
 	render(<App />)
 	await screen.findByRole("heading", { level: 1, name: "3 treff" })
-	const region = document.querySelector("[aria-live]") as HTMLElement
+	// A chips grid carries aria-live too (react-aria's TagGroup), so find the status region itself.
+	const region = document.querySelector("[data-live-announcer]") as HTMLElement
 	const search = screen.getByLabelText("Søk etter tjeneste, kommune eller tema")
 
 	vi.useFakeTimers()
@@ -289,4 +312,231 @@ test("typing debounces the announced result count instead of announcing every ke
 	} finally {
 		vi.useRealTimers()
 	}
+})
+
+const BADGES = /^(Akutt|Nasjonal|Døgnåpent|Lavterskel|Gratis|Delvis gratis|Koster penger)$/
+
+test("card badges run Akutt, Nasjonal, Døgnåpent, Lavterskel, then the cost badge", () => {
+	withLang(
+		<ResourceCard
+			resource={{
+				...resource,
+				isNational: true,
+				isLowThreshold: true,
+				cost: "partly",
+				costNote: "Kaffe 20 kr",
+			}}
+		/>
+	)
+	const badges = screen.getAllByText(BADGES, { selector: ".badge" }).map((el) => el.textContent)
+	expect(badges).toEqual(["Akutt", "Nasjonal", "Døgnåpent", "Lavterskel", "Delvis gratis"])
+	// The price wording belongs to the detail page; the card shows only the badge.
+	expect(screen.queryByText("Kaffe 20 kr")).not.toBeInTheDocument()
+})
+
+test("each cost has its own badge in nb and en, and no cost shows no cost badge", () => {
+	for (const [cost, nb, en] of [
+		["free", "Gratis", "Free"],
+		["partly", "Delvis gratis", "Partly free"],
+		["paid", "Koster penger", "Costs money"],
+	] as const) {
+		const { unmount } = render(
+			<LanguageProvider lang="nb">
+				<ResourceCard resource={{ ...resource, cost }} />
+			</LanguageProvider>
+		)
+		expect(screen.getByText(nb, { selector: ".badge" })).toBeInTheDocument()
+		unmount()
+		const english = render(
+			<LanguageProvider lang="en">
+				<ResourceCard resource={{ ...resource, cost }} />
+			</LanguageProvider>
+		)
+		expect(screen.getByText(en, { selector: ".badge" })).toBeInTheDocument()
+		english.unmount()
+	}
+	withLang(<ResourceCard resource={{ ...resource, cost: null }} />)
+	expect(screen.queryByText(/^(Gratis|Delvis gratis|Koster penger)$/)).not.toBeInTheDocument()
+})
+
+test("the Lavterskel badge reads No referral in English", () => {
+	render(
+		<LanguageProvider lang="en">
+			<ResourceCard resource={{ ...resource, isLowThreshold: true }} />
+		</LanguageProvider>
+	)
+	expect(screen.getByText("No referral", { selector: ".badge" })).toBeInTheDocument()
+})
+
+test("data from before the new fields shows no new badge and no raw key", () => {
+	// Review Focus 1: a cached export from before the deploy has none of the three fields.
+	const { isLowThreshold: _badge, cost: _cost, costNote: _note, ...old } = resource
+	withLang(<ResourceCard resource={old as ResourceDto} />)
+	expect(
+		screen.queryByText(/^(Lavterskel|Gratis|Delvis gratis|Koster penger)$/)
+	).not.toBeInTheDocument()
+	expect(screen.queryByText(/badge\./)).not.toBeInTheDocument()
+})
+
+test("card badges are the items of a list, so a screen reader reads each one in order", () => {
+	withLang(
+		<ResourceCard
+			resource={{ ...resource, isLowThreshold: true, cost: "paid", costNote: "350 kr" }}
+		/>
+	)
+	// A <p> with display: flex loses its paragraph role in Chromium, and NVDA skipped the badges.
+	const badges = screen.getByRole("list")
+	expect(
+		within(badges)
+			.getAllByRole("listitem")
+			.map((el) => el.textContent)
+	).toEqual(["Akutt", "Døgnåpent", "Lavterskel", "Koster penger"])
+})
+
+test("an old link is rewritten to its canonical URL once the catalog loads, keeping the entry's state", async () => {
+	stubDataFiles({ resources: [resource], municipalities, categories: [] })
+	window.history.pushState(
+		{ idx: 4, scrollY: 120 },
+		"",
+		"/sok?category=lavterskeltilbud&municipality=1&national=yes"
+	)
+	const length = window.history.length
+	render(<App />)
+	await waitFor(() => expect(window.location.search).toBe("?municipality=3403&feature=lavterskel"))
+	expect(window.history.length).toBe(length)
+	expect(window.history.state).toMatchObject({ idx: 4, scrollY: 120 })
+	const chips = await screen.findByRole("grid", { name: "Valgte filtre" })
+	expect(within(chips).getByText("Hamar")).toBeInTheDocument()
+})
+
+test("search text the browser encoded differently is rewritten once, with no new entry", async () => {
+	stubDataFiles({ resources: [resource], municipalities, categories: [] })
+	window.history.pushState({ idx: 0 }, "", "/sok?search=krise%20hamar")
+	const length = window.history.length
+	render(<App />)
+	await waitFor(() => expect(window.location.search).toBe("?search=krise+hamar"))
+	expect(window.history.length).toBe(length)
+})
+
+test("an English old link stays English after the rewrite", async () => {
+	stubDataFiles({ resources: [resource], municipalities, categories: [] })
+	window.history.pushState({ idx: 0 }, "", "/en/sok?municipality=1")
+	render(<App />)
+	await waitFor(() =>
+		expect(window.location.pathname + window.location.search).toBe("/en/sok?municipality=3403")
+	)
+})
+
+test("a canonical URL is left alone", async () => {
+	stubDataFiles({ resources: [resource], municipalities, categories: [] })
+	window.history.pushState({ idx: 0 }, "", "/sok?municipality=3403")
+	const replace = vi.spyOn(window.history, "replaceState")
+	render(<App />)
+	expect(await screen.findByText("Krisesenteret i Hamar")).toBeInTheDocument()
+	// The router's own state merges pass no URL; the rewrite passes one.
+	expect(replace.mock.calls.filter((call) => call.length > 2)).toEqual([])
+})
+
+test("with the catalog down, an old link stays exactly as typed", async () => {
+	vi.stubGlobal(
+		"fetch",
+		vi.fn(async () => new Response("down", { status: 503 }))
+	)
+	window.history.pushState({ idx: 0 }, "", "/sok?municipality=1")
+	render(<App />)
+	expect(await screen.findByRole("heading", { name: "Noe gikk galt" })).toBeInTheDocument()
+	expect(window.location.search).toBe("?municipality=1")
+})
+
+// Review Focus 1: Back restores the chip and the tick, because both read the URL.
+test("Back after removing a chip brings the chip and its box back", async () => {
+	stubDataFiles({ resources: [resource], municipalities, categories: [] })
+	window.history.pushState(null, "", "/sok?municipality=3403&category=nodtjenester")
+	const user = userEvent.setup()
+	render(<App />)
+	const chips = await screen.findByRole("grid", { name: "Valgte filtre" })
+	await user.click(within(chips).getByRole("button", { name: "Fjern Nødtjenester" }))
+	await waitFor(() => expect(window.location.search).toBe("?municipality=3403"))
+	expect(screen.getByRole("checkbox", { name: /^Nødtjenester/ })).not.toBeChecked()
+	act(() => window.history.back())
+	await waitFor(() =>
+		expect(window.location.search).toBe("?municipality=3403&category=nodtjenester")
+	)
+	await waitFor(() => expect(screen.getByRole("checkbox", { name: /^Nødtjenester/ })).toBeChecked())
+	expect(
+		within(screen.getByRole("grid", { name: "Valgte filtre" })).getByText("Nødtjenester")
+	).toBeInTheDocument()
+})
+
+// Review Focus 2.
+test("removing the last chip on an empty list puts focus on the empty state's heading", async () => {
+	stubDataFiles({ resources: [resource], municipalities, categories: [] })
+	window.history.pushState(null, "", "/sok?search=zzz&category=nodtjenester")
+	const user = userEvent.setup()
+	render(<App />)
+	await screen.findByRole("heading", { level: 1, name: "Ingen treff" })
+	await user.click(screen.getByRole("button", { name: "Fjern Nødtjenester" }))
+	await waitFor(() =>
+		expect(screen.getByRole("heading", { level: 1, name: "Ingen treff" })).toHaveFocus()
+	)
+	expect(document.body).not.toHaveFocus()
+})
+
+// Review Focus 4.
+test("switching to English keeps the filters and shows English chips and options", async () => {
+	stubDataFiles({ resources: [resource], municipalities, categories: [] })
+	window.history.pushState(null, "", "/sok?category=nodtjenester&municipality=3403")
+	const user = userEvent.setup()
+	render(<App />)
+	await screen.findByRole("grid", { name: "Valgte filtre" })
+	await user.click(desktopTools().getByRole("link", { name: "English" }))
+	await waitFor(() =>
+		expect(window.location.pathname + window.location.search).toBe(
+			"/en/sok?municipality=3403&category=nodtjenester"
+		)
+	)
+	const chips = await screen.findByRole("grid", { name: "Selected filters" })
+	expect(within(chips).getByText("Emergency services")).toBeInTheDocument()
+	expect(within(chips).getByText("Hamar")).toBeInTheDocument()
+	expect(screen.getByRole("checkbox", { name: /^Emergency services/ })).toBeChecked()
+	expect(screen.getByRole("combobox", { name: "Place" })).toBeInTheDocument()
+})
+
+test("with the catalog down, only Søk and the error state show", async () => {
+	vi.stubGlobal(
+		"fetch",
+		vi.fn(async () => new Response("down", { status: 503 }))
+	)
+	window.history.pushState({ idx: 0 }, "", "/sok")
+	render(<App />)
+	expect(await screen.findByRole("heading", { name: "Noe gikk galt" })).toBeInTheDocument()
+	expect(
+		screen.getByRole("searchbox", { name: "Søk etter tjeneste, kommune eller tema" })
+	).toBeInTheDocument()
+	expect(screen.queryByRole("combobox", { name: "Sted" })).not.toBeInTheDocument()
+	expect(screen.queryAllByRole("radio")).toEqual([])
+	expect(screen.queryAllByRole("checkbox")).toEqual([])
+	expect(screen.queryByRole("button", { name: /^Flere filtre/ })).not.toBeInTheDocument()
+	expect(screen.queryByRole("complementary", { name: "Filtre" })).not.toBeInTheDocument()
+})
+
+// Final review F1: when a filter change turns "Ingen treff" into a list, the empty state's
+// heading unmounts. Focus must land on the new results heading, never on <body>.
+const rus = { id: 4, slug: "rus", name: "Rus", isFallbackTranslation: false }
+
+test.each([
+	["removing the last chip", /^Fjern Rus/],
+	["Nullstill alt", "Nullstill alt"],
+	["the empty state's Fjern alle filtre", "Fjern alle filtre"],
+])("%s on an empty list that then fills puts focus on the results heading", async (_, name) => {
+	stubDataFiles({ resources: [resource], municipalities, categories: [rus] })
+	window.history.pushState(null, "", "/sok?category=rus")
+	const user = userEvent.setup()
+	render(<App />)
+	await screen.findByRole("heading", { level: 1, name: "Ingen treff" })
+	await user.click(screen.getByRole("button", { name }))
+	await waitFor(() =>
+		expect(screen.getByRole("heading", { level: 1, name: "1 treff" })).toHaveFocus()
+	)
+	expect(document.body).not.toHaveFocus()
 })

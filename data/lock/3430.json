@@ -1,0 +1,1358 @@
+{
+	"kommune": "3430",
+	"inputs": {
+		"extraction": "sha256:0b25efe25aef5b007723051a3ec1b8313b9f56cbfc8763b0f45ba825c4b0bb84",
+		"discover": "sha256:5cfafd0c1df056944bb40976df9af1e7dff753fe8d7e272cbe4678ceaac4948c",
+		"national": "sha256:2c385dff0ec7b633a034801ed9bb00ddbba916c4059673936380cf27311ca663",
+		"curated": "sha256:268486c05153d4694c44c12a5159a4d9a95d783dd19837854e2c7af1e640cdf2",
+		"nklm": "2026-01-01",
+		"rules": 42
+	},
+	"units": [
+		{
+			"unitId": "adr:175713992:helsestasjon-for-barn-0-5-ar",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.os.kommune.no/tjenester/helse-og-omsorg/helsestasjon-og-skolehelsetjeneste/helsestasjon-0-5-ar/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Helsestasjon for barn 0-5 år",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.os.kommune.no/tjenester/helse-og-omsorg/helsestasjon-og-skolehelsetjeneste/helsestasjon-0-5-ar/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Helsestasjon for barn 0-5 år"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:42:58Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "review",
+					"value": "404 47 129",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.os.kommune.no/tjenester/helse-og-omsorg/helsestasjon-og-skolehelsetjeneste/helsestasjon-0-5-ar/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"404 47 129"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:42:58Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": false,
+							"onFail": "review",
+							"reason": "1 other source(s) disagree"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "a mobile on the unit page needs its role label"
+						}
+					],
+					"reason": "agreement: 1 other source(s) disagree; safety: a mobile on the unit page needs its role label"
+				},
+				"address": {
+					"status": "dropped",
+					"sourceUrl": "https://www.os.kommune.no/tjenester/helse-og-omsorg/helsestasjon-og-skolehelsetjeneste/helsestasjon-0-5-ar/",
+					"fetchedAt": "2026-11-18T13:42:58Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": false,
+							"onFail": "drop",
+							"reason": "no quote holds the value"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "grounding: no quote holds the value"
+				},
+				"email": {
+					"status": "dropped",
+					"sourceUrl": "https://www.os.kommune.no/tjenester/helse-og-omsorg/helsestasjon-og-skolehelsetjeneste/helsestasjon-0-5-ar/",
+					"fetchedAt": "2026-11-18T13:42:58Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": false,
+							"onFail": "review",
+							"reason": "1 other source(s) disagree"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "drop",
+							"reason": "the email may be a person's own"
+						}
+					],
+					"reason": "safety: the email may be a person's own"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.os.kommune.no/tjenester/helse-og-omsorg/helsestasjon-og-skolehelsetjeneste/helsestasjon-0-5-ar/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.os.kommune.no/tjenester/helse-og-omsorg/helsestasjon-og-skolehelsetjeneste/helsestasjon-0-5-ar/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Helsestasjon for barn 0-5 år"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:42:58Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"lowThreshold": {
+					"status": "review",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://www.os.kommune.no/tjenester/helse-og-omsorg/helsestasjon-og-skolehelsetjeneste/helsestasjon-0-5-ar/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] er et gratis tilbud for gravide, barn og foreldre."
+						]
+					},
+					"fetchedAt": "2026-11-18T13:42:58Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "no quote on referral"
+						}
+					],
+					"reason": "safety: no quote on referral"
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [
+					"familie-og-barn"
+				],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "adr:175713992:legekontor",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.os.kommune.no/tjenester/helse-og-omsorg/legekontor-og-legevakt/legekontor/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Legekontor",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.os.kommune.no/tjenester/helse-og-omsorg/legekontor-og-legevakt/legekontor/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Legekontor"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:44:11Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "accepted",
+					"value": "62 47 03 55",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.os.kommune.no/tjenester/helse-og-omsorg/legekontor-og-legevakt/legekontor/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Tlf: 62 47 03 55"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:44:11Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"address": {
+					"status": "dropped",
+					"sourceUrl": "https://www.os.kommune.no/tjenester/helse-og-omsorg/legekontor-og-legevakt/legekontor/",
+					"fetchedAt": "2026-11-18T13:44:11Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": false,
+							"onFail": "drop",
+							"reason": "no quote holds the value"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "grounding: no quote holds the value"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.os.kommune.no/tjenester/helse-og-omsorg/legekontor-og-legevakt/legekontor/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.os.kommune.no/tjenester/helse-og-omsorg/legekontor-og-legevakt/legekontor/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Legekontor"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:44:11Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"openingHours": {
+					"status": "review",
+					"value": "Mandag kl. 08:00–12:00, kl. 13:00–15:00, tirsdag kl. 08:00–12:00, kl. 13:00–15:00, onsdag kl. 08:00–12:00, kl. 13:00–15:00, torsdag kl. 09:00–12:00, kl. 13:00–15:00, fredag kl. 08:00–12:00, kl. 13:00–15:00",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.os.kommune.no/tjenester/helse-og-omsorg/legekontor-og-legevakt/legekontor/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Mandag 08:00 – 12:00, 13:00 – 15:00",
+							"tirsdag 08:00 – 12:00, 13:00 – 15:00",
+							"onsdag 08:00 – 12:00, 13:00 – 15:00",
+							"torsdag 09:00 – 12:00, 13:00 – 15:00",
+							"fredag 08:00 – 12:00, 13:00 – 15:00"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:44:11Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": false,
+							"onFail": "review",
+							"reason": "hours are longer than 200 characters"
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "validity: hours are longer than 200 characters; the hours are longer than 200 characters"
+				},
+				"lowThreshold": {
+					"status": "accepted",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://www.os.kommune.no/tjenester/helse-og-omsorg/legekontor-og-legevakt/legekontor/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] åpningstid henvises pasienter til interkommunal legevakt ( 116 117) som har lokaler i [navn] vei 25, [navn]."
+						]
+					},
+					"fetchedAt": "2026-11-18T13:44:11Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true,
+							"reason": "needs a vedtak or a referral"
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "adr:175713992:skolehelsetjenesten",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.os.kommune.no/tjenester/helse-og-omsorg/helsestasjon-og-skolehelsetjeneste/skolehelsetjenesten/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Skolehelsetjenesten",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.os.kommune.no/tjenester/helse-og-omsorg/helsestasjon-og-skolehelsetjeneste/skolehelsetjenesten/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Skolehelsetjenesten"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:43:49Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "review",
+					"value": "404 47 129",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.os.kommune.no/tjenester/helse-og-omsorg/helsestasjon-og-skolehelsetjeneste/skolehelsetjenesten/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"404 47 129"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:43:49Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": false,
+							"onFail": "review",
+							"reason": "1 other source(s) disagree"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "a mobile on the unit page needs its role label"
+						}
+					],
+					"reason": "agreement: 1 other source(s) disagree; safety: a mobile on the unit page needs its role label; a number next to a possible name, with no role word"
+				},
+				"address": {
+					"status": "dropped",
+					"sourceUrl": "https://www.os.kommune.no/tjenester/helse-og-omsorg/helsestasjon-og-skolehelsetjeneste/skolehelsetjenesten/",
+					"fetchedAt": "2026-11-18T13:43:49Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": false,
+							"onFail": "drop",
+							"reason": "no quote holds the value"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "grounding: no quote holds the value"
+				},
+				"email": {
+					"status": "dropped",
+					"sourceUrl": "https://www.os.kommune.no/tjenester/helse-og-omsorg/helsestasjon-og-skolehelsetjeneste/skolehelsetjenesten/",
+					"fetchedAt": "2026-11-18T13:43:49Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": false,
+							"onFail": "review",
+							"reason": "1 other source(s) disagree"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "drop",
+							"reason": "the email may be a person's own"
+						}
+					],
+					"reason": "safety: the email may be a person's own"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.os.kommune.no/tjenester/helse-og-omsorg/helsestasjon-og-skolehelsetjeneste/skolehelsetjenesten/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.os.kommune.no/tjenester/helse-og-omsorg/helsestasjon-og-skolehelsetjeneste/skolehelsetjenesten/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Skolehelsetjenesten"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:43:49Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "org:993803936",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "993803936"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.lhl.no/"
+				}
+			],
+			"fields": {
+				"website": {
+					"status": "accepted",
+					"value": "https://www.lhl.no/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.lhl.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"LHL - et bedre liv"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:29:30Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"lowThreshold": {
+					"status": "review",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://www.lhl.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] er [navn], og vi har taushetsplikt.",
+							"[navn]"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:29:30Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "no quote on referral"
+						}
+					],
+					"reason": "safety: no quote on referral"
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no known category",
+				"suggestedCategories": [],
+				"providerType": "frivillig"
+			}
+		},
+		{
+			"unitId": "url:os.kommune.no/tjenester/helse-og-omsorg/helsestasjon-og-skolehelsetjeneste/jordmortjenesten",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.os.kommune.no/tjenester/helse-og-omsorg/helsestasjon-og-skolehelsetjeneste/jordmortjenesten/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Jordmortjenesten",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.os.kommune.no/tjenester/helse-og-omsorg/helsestasjon-og-skolehelsetjeneste/jordmortjenesten/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Jordmortjenesten"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:43:27Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "review",
+					"value": "624 83 030",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.os.kommune.no/tjenester/helse-og-omsorg/helsestasjon-og-skolehelsetjeneste/jordmortjenesten/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Tynset fødestue, ammepoliklinikk tlf. 624 83 030 / 624 83 032"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:43:27Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": false,
+							"onFail": "review",
+							"reason": "1 other source(s) disagree"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "agreement: 1 other source(s) disagree"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.os.kommune.no/tjenester/helse-og-omsorg/helsestasjon-og-skolehelsetjeneste/jordmortjenesten/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.os.kommune.no/tjenester/helse-og-omsorg/helsestasjon-og-skolehelsetjeneste/jordmortjenesten/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Jordmortjenesten"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:43:27Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"lowThreshold": {
+					"status": "accepted",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://www.os.kommune.no/tjenester/helse-og-omsorg/helsestasjon-og-skolehelsetjeneste/jordmortjenesten/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] følger deg/dere gjennom hele svangerskapet og henviser til lege eller spesialisthelsetjenesten (sykehus) ved behov."
+						]
+					},
+					"fetchedAt": "2026-11-18T13:43:27Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true,
+							"reason": "needs a vedtak or a referral"
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "url:os.kommune.no/tjenester/helse-og-omsorg/legekontor-og-legevakt",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.os.kommune.no/tjenester/helse-og-omsorg/legekontor-og-legevakt/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Legekontor og legevakt",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.os.kommune.no/tjenester/helse-og-omsorg/legekontor-og-legevakt/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Legekontor og legevakt"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:44:05Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.os.kommune.no/tjenester/helse-og-omsorg/legekontor-og-legevakt/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.os.kommune.no/tjenester/helse-og-omsorg/legekontor-og-legevakt/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Legekontor og legevakt"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:44:05Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [
+					"nodtjenester"
+				],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "url:os.kommune.no/tjenester/helse-og-omsorg/legekontor-og-legevakt/legevakt",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.os.kommune.no/tjenester/helse-og-omsorg/legekontor-og-legevakt/legevakt/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Legevakt",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.os.kommune.no/tjenester/helse-og-omsorg/legekontor-og-legevakt/legevakt/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Legevakt"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:44:17Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.os.kommune.no/tjenester/helse-og-omsorg/legekontor-og-legevakt/legevakt/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.os.kommune.no/tjenester/helse-og-omsorg/legekontor-og-legevakt/legevakt/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Legevakt"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:44:17Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [
+					"nodtjenester"
+				],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "url:os.kommune.no/tjenester/helse-og-omsorg/psykisk-helse-og-rus/informasjon-om-psykisk-helse-og-rustjenesten",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.os.kommune.no/tjenester/helse-og-omsorg/psykisk-helse-og-rus/informasjon-om-psykisk-helse-og-rustjenesten/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Psykisk helse og rustjenesten",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.os.kommune.no/tjenester/helse-og-omsorg/psykisk-helse-og-rus/informasjon-om-psykisk-helse-og-rustjenesten/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Psykisk helse og rustjenesten"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:44:49Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "review",
+					"value": "952 66 514",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.os.kommune.no/tjenester/helse-og-omsorg/psykisk-helse-og-rus/informasjon-om-psykisk-helse-og-rustjenesten/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"952 66 514"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:44:49Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": false,
+							"onFail": "review",
+							"reason": "2 other source(s) disagree"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "a mobile on the unit page needs its role label"
+						}
+					],
+					"reason": "agreement: 2 other source(s) disagree; safety: a mobile on the unit page needs its role label"
+				},
+				"email": {
+					"status": "dropped",
+					"sourceUrl": "https://www.os.kommune.no/tjenester/helse-og-omsorg/psykisk-helse-og-rus/informasjon-om-psykisk-helse-og-rustjenesten/",
+					"fetchedAt": "2026-11-18T13:44:49Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": false,
+							"onFail": "review",
+							"reason": "3 other source(s) disagree"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "drop",
+							"reason": "the email may be a person's own"
+						}
+					],
+					"reason": "safety: the email may be a person's own"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.os.kommune.no/tjenester/helse-og-omsorg/psykisk-helse-og-rus/informasjon-om-psykisk-helse-og-rustjenesten/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.os.kommune.no/tjenester/helse-og-omsorg/psykisk-helse-og-rus/informasjon-om-psykisk-helse-og-rustjenesten/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Psykisk helse og rustjenesten"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:44:49Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"lowThreshold": {
+					"status": "review",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://www.os.kommune.no/tjenester/helse-og-omsorg/psykisk-helse-og-rus/informasjon-om-psykisk-helse-og-rustjenesten/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] kommunale psykisk helse-og rustjenesten er et lavterskeltilbud til kommunens innbyggere.",
+							"[navn] alvorlig problematikk henviser fastlegen videre til spesialisthelsetjenesten."
+						]
+					},
+					"fetchedAt": "2026-11-18T13:44:49Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "the referral quotes disagree or the negation is unclear"
+						}
+					],
+					"reason": "safety: the referral quotes disagree or the negation is unclear"
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [],
+				"providerType": "offentlig"
+			}
+		}
+	]
+}

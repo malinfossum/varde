@@ -17,11 +17,11 @@ Three stones, even in size but cut by hand: flat bases, ends chopped at angles w
 facets. Life is not a dance on roses, so the stones are not polished. Never round them, never
 add a fourth (four blur into a tree at small sizes), never make them symmetric.
 
-## Colour
+## Color
 
-One colour, the accent token: `#285f45` on light paper, `#7fc39e` on dark. On the web it
+One color, the accent token: `#285f45` on light paper, `#7fc39e` on dark. On the web it
 inherits `currentColor`. The banner adds two flat tints of the accent mixed into the paper (25 %
-and 50 %). No gradients, no second brand colour.
+and 50 %). No gradients, no second brand color.
 
 ## Clear space and size
 
@@ -30,12 +30,12 @@ and 50 %). No gradients, no second brand colour.
 
 ## Don't
 
-- Recolour it per service or per page.
+- Recolor it per service or per page.
 - Add gradients, shadows or outlines.
 - Put it on a busy photo.
 - Stretch, rotate or redraw it. Change `web/scripts/brand-geometry.mjs` and run `npm run brand`.
 
-## Name and licence
+## Name and license
 
 The code is MIT. The Varde name and mark are not: all rights reserved (see `LICENSE`). A
 service people trust in a crisis should not be easy to copy. The code that draws the mark is

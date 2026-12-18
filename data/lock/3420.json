@@ -1,0 +1,5465 @@
+{
+	"kommune": "3420",
+	"inputs": {
+		"extraction": "sha256:d447e1233a688edcf311a816dfcfedaf9486eb683c513e55cd3d50ff55da5394",
+		"discover": "sha256:4d8e7573ba6e28f6a683c54b2879594042c3eb34a5c646fb2d4f33dd37b5b41b",
+		"national": "sha256:2c385dff0ec7b633a034801ed9bb00ddbba916c4059673936380cf27311ca663",
+		"curated": "sha256:3de87bc1d6e516f02ed8d3794500da1ada7ac33a082f78ee98cf23cc4de0cda9",
+		"nklm": "2026-01-01",
+		"rules": 42
+	},
+	"units": [
+		{
+			"unitId": "org:892455872",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "892455872"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.lions.no/"
+				}
+			],
+			"fields": {
+				"address": {
+					"status": "accepted",
+					"value": "Helge Væringsaasens veg 7, 2408 ELVERUM",
+					"origin": "register",
+					"addressId": "225678687",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/892455872",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "892455872"
+					},
+					"fetchedAt": "2026-11-18T13:06:25Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"email": {
+					"status": "accepted",
+					"value": "post@lions.no",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.lions.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"post@lions.no"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:06:25Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.lions.no/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.lions.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] klubb https://www.lions.no/bunnlenker/[navn]-klubb/"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:06:25Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"lowThreshold": {
+					"status": "accepted",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://www.lions.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] 100,00 kr"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:06:25Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true,
+							"reason": "the service itself costs money"
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "found only through a kommune link",
+				"suggestedCategories": [],
+				"providerType": "frivillig"
+			}
+		},
+		{
+			"unitId": "org:912429261",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "912429261"
+				},
+				{
+					"kind": "page",
+					"ref": "https://lfn.no/"
+				}
+			],
+			"fields": {
+				"address": {
+					"status": "accepted",
+					"value": "Nordstadvegen 73, 2412 SØRSKOGBYGDA",
+					"origin": "register",
+					"addressId": "341328944",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/912429261",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "912429261"
+					},
+					"fetchedAt": "2026-11-18T13:16:47Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"email": {
+					"status": "dropped",
+					"sourceUrl": "https://lfn.no/",
+					"fetchedAt": "2026-11-18T13:16:47Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": false,
+							"onFail": "review",
+							"reason": "1 other source(s) disagree"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "drop",
+							"reason": "the email may be a person's own"
+						}
+					],
+					"reason": "safety: the email may be a person's own"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://lfn.no/",
+					"origin": "unitPage",
+					"sourceUrl": "https://lfn.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] til [navn] du nakkeskadd? [navn] kan hjelpe degVi har likepersoner du kan snakke med oglokalforeninger rundt om i [navn]."
+						]
+					},
+					"fetchedAt": "2026-11-18T13:16:47Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no known category",
+				"suggestedCategories": [],
+				"providerType": "frivillig"
+			}
+		},
+		{
+			"unitId": "org:912623076",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "912623076"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.strandbygda.no/"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.strandbygda.no/next/p/11371/nyheter"
+				}
+			],
+			"fields": {
+				"website": {
+					"status": "review",
+					"value": "https://www.strandbygda.no/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.strandbygda.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"https://www.strandbygda.no/next/blog/click?id=354454&url=%2fnext%2fblog%2fpost%2f289697%2frenn-sjusjoeen-12.-og-13.-des"
+						]
+					},
+					"fetchedAt": "2026-12-04T14:23:08Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": false,
+							"onFail": "review",
+							"reason": "1 other source(s) disagree"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "agreement: 1 other source(s) disagree"
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "found only through a kommune link",
+				"suggestedCategories": [],
+				"providerType": "frivillig"
+			}
+		},
+		{
+			"unitId": "org:914629985",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "914629985"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.momentum.nu/"
+				}
+			],
+			"fields": {
+				"website": {
+					"status": "accepted",
+					"value": "https://www.momentum.nu/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.momentum.nu/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] for amputerte, dysmelister og ortosebrukere"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:06:43Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"lowThreshold": {
+					"status": "accepted",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://www.momentum.nu/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] bowl [navn], [navn] 2a, 1671 [navn]: (19 nov) 17:00 – 20:00 [navn] inviterer til en hyggelig julebowling, pizza og godt selskap!"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:06:43Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true,
+							"reason": "the service itself costs money"
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no known category",
+				"suggestedCategories": [],
+				"providerType": "frivillig"
+			}
+		},
+		{
+			"unitId": "org:914772079",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "914772079"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.ulo.no/"
+				}
+			],
+			"fields": {
+				"website": {
+					"status": "accepted",
+					"value": "https://www.ulo.no/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.ulo.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"ulo.no"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:35:29Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no known category",
+				"suggestedCategories": [],
+				"providerType": "frivillig"
+			}
+		},
+		{
+			"unitId": "org:915888917",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "915888917"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.aldringoghelse.no/"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.aldringoghelse.no/demens/"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.lpp.no/"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.lpp.no/lokallag/"
+				},
+				{
+					"kind": "page",
+					"ref": "https://sexogsamfunn.no/"
+				}
+			],
+			"fields": {
+				"address": {
+					"status": "accepted",
+					"value": "Hamarvegen 112, 2406 ELVERUM",
+					"origin": "register",
+					"addressId": "267204139",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/915888917",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "915888917"
+					},
+					"fetchedAt": "2026-12-04T14:22:56Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "review",
+					"value": "https://www.aldringoghelse.no/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.aldringoghelse.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] en bedre aldring"
+						]
+					},
+					"fetchedAt": "2026-12-04T14:22:56Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": false,
+							"onFail": "review",
+							"reason": "4 other source(s) disagree"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "agreement: 4 other source(s) disagree"
+				},
+				"lowThreshold": {
+					"status": "review",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://sexogsamfunn.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Åpningstider i dagKlinikk: [navn] in 15.00-19.00Telefontid: 9.00-11.00 og 12.30-14.30Chat: 12.00-16.00Se alle våre åpningstider https://sexogsamfunn.no/kalender/"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:24:07Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "the referral quotes disagree or the negation is unclear"
+						}
+					],
+					"reason": "safety: the referral quotes disagree or the negation is unclear"
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "found only through a kommune link",
+				"suggestedCategories": [],
+				"providerType": "frivillig"
+			}
+		},
+		{
+			"unitId": "org:917056986",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "917056986"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.revmatiker.no/"
+				}
+			],
+			"fields": {
+				"address": {
+					"status": "accepted",
+					"value": "Grindalsvegen 14, 2406 ELVERUM",
+					"origin": "register",
+					"addressId": "225678149",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/underenheter/917056986",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "917056986"
+					},
+					"fetchedAt": "2026-11-18T13:23:06Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.revmatiker.no/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.revmatiker.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] oss https://www.revmatiker.no/om-nrf/[navn]-oss/"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:23:06Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no known category",
+				"suggestedCategories": [],
+				"providerType": "frivillig"
+			}
+		},
+		{
+			"unitId": "org:917160325",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "917160325"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.tradmunnspill.no/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Tradisjonsmunnspill",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.tradmunnspill.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Tradisjonsmunnspill"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:36:00Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.tradmunnspill.no/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.tradmunnspill.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn]"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:36:00Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no known category",
+				"suggestedCategories": [],
+				"providerType": "frivillig"
+			}
+		},
+		{
+			"unitId": "org:921898363",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "921898363"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.musikk.no/innlandet/elverum-musikkrad/om-oss"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Elverum musikkråd",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.musikk.no/innlandet/elverum-musikkrad/om-oss",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Elverum musikkråd"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:18:05Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.musikk.no/innlandet/elverum-musikkrad/om-oss",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.musikk.no/innlandet/elverum-musikkrad/om-oss",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Elverum musikkråd"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:18:05Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no known category",
+				"suggestedCategories": [],
+				"providerType": "frivillig"
+			}
+		},
+		{
+			"unitId": "org:930698385",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "930698385"
+				},
+				{
+					"kind": "page",
+					"ref": "https://unginnlandet.no/"
+				},
+				{
+					"kind": "page",
+					"ref": "https://unginnlandet.no/ungdomsordninger/unginn"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.aktivogung.no/"
+				}
+			],
+			"fields": {
+				"address": {
+					"status": "accepted",
+					"value": "Trysilvegen 99A, 2413 ELVERUM",
+					"origin": "register",
+					"addressId": "225682684",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/underenheter/930698385",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "930698385"
+					},
+					"fetchedAt": "2026-12-04T14:22:49Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "review",
+					"value": "https://unginnlandet.no/",
+					"origin": "unitPage",
+					"sourceUrl": "https://unginnlandet.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] i [navn]"
+						]
+					},
+					"fetchedAt": "2026-12-04T14:22:49Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": false,
+							"onFail": "review",
+							"reason": "2 other source(s) disagree"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "agreement: 2 other source(s) disagree"
+				},
+				"lowThreshold": {
+					"status": "accepted",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://unginnlandet.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] med 100 kroner i rabatt på inngang i mange svømmehaller og badeland i [navn] gjelder fortsatt."
+						]
+					},
+					"fetchedAt": "2026-12-04T14:22:49Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true,
+							"reason": "the service itself costs money"
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "the unit has two or more pages",
+				"suggestedCategories": []
+			}
+		},
+		{
+			"unitId": "org:935480485",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "935480485"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.strandbygda.no/"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.strandbygda.no/next/p/11371/nyheter"
+				}
+			],
+			"fields": {
+				"address": {
+					"status": "accepted",
+					"value": "Strandbygdvegen 866, 2411 ELVERUM",
+					"origin": "register",
+					"addressId": "383920927",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/935480485",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "935480485"
+					},
+					"fetchedAt": "2026-12-04T14:23:08Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "review",
+					"value": "https://www.strandbygda.no/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.strandbygda.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"https://www.strandbygda.no/next/blog/click?id=354454&url=%2fnext%2fblog%2fpost%2f289697%2frenn-sjusjoeen-12.-og-13.-des"
+						]
+					},
+					"fetchedAt": "2026-12-04T14:23:08Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": false,
+							"onFail": "review",
+							"reason": "1 other source(s) disagree"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "agreement: 1 other source(s) disagree"
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "found only through a kommune link",
+				"suggestedCategories": [],
+				"providerType": "frivillig"
+			}
+		},
+		{
+			"unitId": "org:936316042",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "936316042"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.cesilierobertsen.no/"
+				}
+			],
+			"fields": {
+				"address": {
+					"status": "accepted",
+					"value": "Elvarheimgata 10C, 2408 ELVERUM",
+					"origin": "register",
+					"addressId": "225677262",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/underenheter/936316042",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "936316042"
+					},
+					"fetchedAt": "2026-11-18T13:34:34Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.cesilierobertsen.no/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.cesilierobertsen.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] med [navn]/[navn] og hormoner som endrer seg"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:34:34Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"lowThreshold": {
+					"status": "review",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://www.cesilierobertsen.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] en gratis prat https://system.easypractice.net/book/cesilierobertsen#choose-time",
+							"350 kr",
+							"1150 kr",
+							"8000 kr",
+							"[navn] 590 kr / mnd"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:34:34Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "free and paid quotes together need my eye"
+						}
+					],
+					"reason": "safety: free and paid quotes together need my eye"
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no known category",
+				"suggestedCategories": []
+			}
+		},
+		{
+			"unitId": "org:937032870",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "937032870"
+				},
+				{
+					"kind": "page",
+					"ref": "https://skogmus.no/"
+				}
+			],
+			"fields": {
+				"address": {
+					"status": "accepted",
+					"value": "Solørvegen 151, 2407 ELVERUM",
+					"origin": "register",
+					"addressId": "225681656",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/937032870",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "937032870"
+					},
+					"fetchedAt": "2026-12-04T14:22:52Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://skogmus.no/",
+					"origin": "unitPage",
+					"sourceUrl": "https://skogmus.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] til [navn] skogmuseum"
+						]
+					},
+					"fetchedAt": "2026-12-04T14:22:52Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "found only through a kommune link",
+				"suggestedCategories": [],
+				"providerType": "frivillig"
+			}
+		},
+		{
+			"unitId": "org:972572772",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "972572772"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.namibiaforeningen.no/"
+				}
+			],
+			"fields": {
+				"address": {
+					"status": "accepted",
+					"value": "Sven Morens veg 7, 2408 ELVERUM",
+					"origin": "register",
+					"addressId": "225683698",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/underenheter/972572772",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "972572772"
+					},
+					"fetchedAt": "2026-11-18T13:34:48Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.namibiaforeningen.no/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.namibiaforeningen.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] til Namibiaforeningen"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:34:48Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no known category",
+				"suggestedCategories": [],
+				"providerType": "frivillig"
+			}
+		},
+		{
+			"unitId": "org:979580029",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "979580029"
+				},
+				{
+					"kind": "page",
+					"ref": "https://innlandetfylke.no/tjenester/veg-og-trafikk/tt-kort"
+				}
+			],
+			"fields": {
+				"phone": {
+					"status": "review",
+					"value": "51 90 90 01",
+					"origin": "unitContact",
+					"sourceUrl": "https://innlandetfylke.no/tjenester/veg-og-trafikk/tt-kort",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"51 90 90 01"
+						]
+					},
+					"fetchedAt": "2026-12-04T14:21:24Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": false,
+							"onFail": "review",
+							"reason": "1 other source(s) disagree"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "agreement: 1 other source(s) disagree; a number next to a possible name, with no role word"
+				},
+				"address": {
+					"status": "accepted",
+					"value": "Dagfinn Grønosets veg 38, 2414 ELVERUM",
+					"origin": "register",
+					"addressId": "225677110",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/979580029",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "979580029"
+					},
+					"fetchedAt": "2026-12-04T14:21:24Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"email": {
+					"status": "dropped",
+					"sourceUrl": "https://innlandetfylke.no/tjenester/veg-og-trafikk/tt-kort",
+					"fetchedAt": "2026-12-04T14:21:24Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "drop",
+							"reason": "the email may be a person's own"
+						}
+					],
+					"reason": "safety: the email may be a person's own"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://innlandetfylke.no/tjenester/veg-og-trafikk/tt-kort",
+					"origin": "unitPage",
+					"sourceUrl": "https://innlandetfylke.no/tjenester/veg-og-trafikk/tt-kort",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"TT-kort"
+						]
+					},
+					"fetchedAt": "2026-12-04T14:21:24Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"lowThreshold": {
+					"status": "accepted",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://innlandetfylke.no/tjenester/veg-og-trafikk/tt-kort",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] for et helt kalenderår er 4000 kroner.",
+							"4000 kroner",
+							"1000 kroner",
+							"2000 kroner",
+							"3000 kroner",
+							"5000 kroner"
+						]
+					},
+					"fetchedAt": "2026-12-04T14:21:24Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true,
+							"reason": "the service itself costs money"
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "found only through a kommune link",
+				"suggestedCategories": [],
+				"providerType": "frivillig"
+			}
+		},
+		{
+			"unitId": "org:984040490",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "984040490"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.naaf.no/"
+				}
+			],
+			"fields": {
+				"website": {
+					"status": "accepted",
+					"value": "https://www.naaf.no/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.naaf.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] dag https://www.naaf.no/arrangementer/[navn]-dag-2"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:06:49Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "two or more register units share the page",
+				"suggestedCategories": [],
+				"providerType": "frivillig"
+			}
+		},
+		{
+			"unitId": "org:984133863",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "984133863"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.naaf.no/"
+				}
+			],
+			"fields": {
+				"website": {
+					"status": "accepted",
+					"value": "https://www.naaf.no/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.naaf.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] dag https://www.naaf.no/arrangementer/[navn]-dag-2"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:06:49Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "two or more register units share the page",
+				"suggestedCategories": [],
+				"providerType": "frivillig"
+			}
+		},
+		{
+			"unitId": "org:988037486",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "988037486"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.birgittalosjen.no/"
+				}
+			],
+			"fields": {
+				"website": {
+					"status": "accepted",
+					"value": "https://www.birgittalosjen.no/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.birgittalosjen.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn]"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:34:27Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no known category",
+				"suggestedCategories": [],
+				"providerType": "frivillig"
+			}
+		},
+		{
+			"unitId": "org:991243623",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "991243623"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.rodekors.no/"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.rodekors.no/lokalforeninger/hedmark/elverum/"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.rodekors.no/lokalforeninger/hedmark/om/ffa-i-hedmark/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Elverum Røde Kors",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.rodekors.no/lokalforeninger/hedmark/elverum/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Elverum Røde Kors"
+						]
+					},
+					"fetchedAt": "2026-12-04T14:18:42Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"address": {
+					"status": "accepted",
+					"value": "Ankers veg 7, 2409 ELVERUM",
+					"origin": "register",
+					"addressId": "225687074",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/991243623",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "991243623"
+					},
+					"fetchedAt": "2026-11-18T13:30:01Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"email": {
+					"status": "dropped",
+					"sourceUrl": "https://www.rodekors.no/lokalforeninger/hedmark/elverum/",
+					"fetchedAt": "2026-12-04T14:18:42Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": false,
+							"onFail": "review",
+							"reason": "2 other source(s) disagree"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "drop",
+							"reason": "the email may be a person's own"
+						}
+					],
+					"reason": "safety: the email may be a person's own"
+				},
+				"website": {
+					"status": "review",
+					"value": "https://www.rodekors.no/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.rodekors.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Røde Kors startsiden"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:30:01Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": false,
+							"onFail": "review",
+							"reason": "2 other source(s) disagree"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "agreement: 2 other source(s) disagree"
+				},
+				"lowThreshold": {
+					"status": "review",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://www.rodekors.no/lokalforeninger/hedmark/om/ffa-i-hedmark/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] for alle er et gratis ferietilbud for familier som lever med sårbar økonomi."
+						]
+					},
+					"fetchedAt": "2026-12-04T14:18:47Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "no quote on referral"
+						}
+					],
+					"reason": "safety: no quote on referral"
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "found only through a kommune link",
+				"suggestedCategories": [],
+				"providerType": "frivillig"
+			}
+		},
+		{
+			"unitId": "org:993061719",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "993061719"
+				},
+				{
+					"kind": "page",
+					"ref": "https://glomdalsmuseet.no/"
+				},
+				{
+					"kind": "page",
+					"ref": "https://glomdalsmuseet.no/om"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Om Glomdalsmuseet",
+					"origin": "unitPage",
+					"sourceUrl": "https://glomdalsmuseet.no/om",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Om Glomdalsmuseet"
+						]
+					},
+					"fetchedAt": "2026-12-04T14:22:56Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"address": {
+					"status": "accepted",
+					"value": "Magnus Hamlanders veg 23, 2406 ELVERUM",
+					"origin": "register",
+					"addressId": "225680328",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/993061719",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "993061719"
+					},
+					"fetchedAt": "2026-12-04T14:22:51Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "review",
+					"value": "https://glomdalsmuseet.no/",
+					"origin": "unitPage",
+					"sourceUrl": "https://glomdalsmuseet.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] til Glomdalsmuseet"
+						]
+					},
+					"fetchedAt": "2026-12-04T14:22:51Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": false,
+							"onFail": "review",
+							"reason": "1 other source(s) disagree"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "agreement: 1 other source(s) disagree"
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "found only through a kommune link",
+				"suggestedCategories": [],
+				"providerType": "frivillig"
+			}
+		},
+		{
+			"unitId": "org:993500747",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "993500747"
+				},
+				{
+					"kind": "nav",
+					"ref": "0427"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.nav.no/kontor/nav-elverum"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.elverum.kommune.no/vare-tjenester/helse-omsorg-og-sosiale-tjenester/sosiale-tjenester/nav-elverum/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Nav Elverum",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.nav.no/kontor/nav-elverum",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Nav Elverum"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:21:49Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "2 sources agree"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "accepted",
+					"value": "55 55 33 33",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.nav.no/kontor/nav-elverum",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Telefonnummeret til Nav er",
+							"55 55 33 33"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:21:49Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "2 sources agree"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phoneHours": {
+					"status": "accepted",
+					"value": "hverdager kl. 09:00–15:00",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.nav.no/kontor/nav-elverum",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Telefontid hverdager kl. 9–15. [navn] kontaktsenter kan hjelpe deg, eller sette deg i kontakt med [navn] ditt."
+						]
+					},
+					"fetchedAt": "2026-11-18T13:21:49Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"address": {
+					"status": "accepted",
+					"value": "St. Olavs gate 4, 2414 ELVERUM",
+					"origin": "register",
+					"addressId": "225681721",
+					"sourceUrl": "https://www.nav.no/kontor/nav-elverum",
+					"evidence": {
+						"kind": "register",
+						"register": "nav",
+						"recordId": "0427"
+					},
+					"fetchedAt": "2026-11-18T13:21:49Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register nav (ownPage)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register nav"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "2 sources agree"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.nav.no/kontor/nav-elverum",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.nav.no/kontor/nav-elverum",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Nav Elverum"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:21:49Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"openingHours": {
+					"status": "review",
+					"value": "Mandag kl. 09:00–11:00, Tirsdag kl. 09:00–11:00, Torsdag kl. 09:00–11:00",
+					"origin": "register",
+					"sourceUrl": "https://www.nav.no/kontor/nav-elverum",
+					"evidence": {
+						"kind": "register",
+						"register": "nav",
+						"recordId": "0427"
+					},
+					"fetchedAt": "2026-11-18T13:21:49Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register nav (ownPage)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register nav"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "Nav lists appointment-only hours"
+				},
+				"lowThreshold": {
+					"status": "accepted",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://www.nav.no/kontor/nav-elverum",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] finner informasjon om [navn] under [navn] http://www.nav.no/sosialhjelp/innsyn/utbetaling eller i vedtaksbrevet."
+						]
+					},
+					"fetchedAt": "2026-11-18T13:21:49Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true,
+							"reason": "needs a vedtak or a referral"
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no known category",
+				"suggestedCategories": [],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "org:993782548",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "993782548"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.eurasierklubben.no/"
+				}
+			],
+			"fields": {
+				"address": {
+					"status": "accepted",
+					"value": "Prost Erichsens veg 10A, 2407 ELVERUM",
+					"origin": "register",
+					"addressId": "225686932",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/993782548",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "993782548"
+					},
+					"fetchedAt": "2026-11-18T13:34:45Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"email": {
+					"status": "dropped",
+					"sourceUrl": "https://www.eurasierklubben.no/",
+					"fetchedAt": "2026-11-18T13:34:45Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "drop",
+							"reason": "the email may be a person's own"
+						}
+					],
+					"reason": "safety: the email may be a person's own"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.eurasierklubben.no/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.eurasierklubben.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] til Norsk Eurasierklubb"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:34:45Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"lowThreshold": {
+					"status": "review",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://www.eurasierklubben.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] genetisk oppdagelse hos [navn] – hyperkolesterolemi, og mulighet for gratis testing",
+							"[navn] vil informere om [navn] [navn] oppdagelse hos [navn] – [navn] arvelig tilstand kalt hyperkolesterolemi – og om muligheten til å teste hunden din gratis.",
+							"([navn] vil presisere at selve testingen er gratis, ikke blodprøvetakingen og heller ikke forsendelsen!",
+							"[navn] slik test koster vanligvis mellom 700- 1500kr.",
+							"[navn] genetisk oppdagelse hos [navn] – hyperkolesterolemi, og mulighet for gratis testing https://www.eurasierklubben.no/post/[navn]-genetisk-oppdagelse-hos-[navn]-hyperkolesterolemi-og-mulighet-for-gratis-testing",
+							"[navn] alle sammen, [navn] vil informere om [navn] [navn] oppdagelse hos [navn] – [navn] arvelig tilstand kalt hyperkolesterolemi – og om muligheten til å teste hunden din gratis."
+						]
+					},
+					"fetchedAt": "2026-11-18T13:34:45Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "free and paid quotes together need my eye"
+						}
+					],
+					"reason": "safety: free and paid quotes together need my eye"
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no known category",
+				"suggestedCategories": [],
+				"providerType": "frivillig"
+			}
+		},
+		{
+			"unitId": "org:995470101",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "995470101"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.strandbygda.no/"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.strandbygda.no/next/p/11371/nyheter"
+				}
+			],
+			"fields": {
+				"website": {
+					"status": "review",
+					"value": "https://www.strandbygda.no/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.strandbygda.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"https://www.strandbygda.no/next/blog/click?id=354454&url=%2fnext%2fblog%2fpost%2f289697%2frenn-sjusjoeen-12.-og-13.-des"
+						]
+					},
+					"fetchedAt": "2026-12-04T14:23:08Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": false,
+							"onFail": "review",
+							"reason": "1 other source(s) disagree"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "agreement: 1 other source(s) disagree"
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "found only through a kommune link",
+				"suggestedCategories": [],
+				"providerType": "frivillig"
+			}
+		},
+		{
+			"unitId": "org:995828308",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "995828308"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.amcarelverum.no/"
+				}
+			],
+			"fields": {
+				"address": {
+					"status": "accepted",
+					"value": "Bjørkelivegen 7, 2409 ELVERUM",
+					"origin": "register",
+					"addressId": "225684396",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/995828308",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "995828308"
+					},
+					"fetchedAt": "2026-11-18T13:34:26Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"email": {
+					"status": "accepted",
+					"value": "post@amcarelverum.no",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.amcarelverum.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"post@amcarelverum.no"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:34:26Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.amcarelverum.no/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.amcarelverum.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn]"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:34:26Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no known category",
+				"suggestedCategories": [],
+				"providerType": "frivillig"
+			}
+		},
+		{
+			"unitId": "org:996745570",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "996745570"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.birdlife.no/organisasjonen/fylkesavdelinger/hedmark//"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "BirdLife Hedmark",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.birdlife.no/organisasjonen/fylkesavdelinger/hedmark//",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"BirdLife Hedmark"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:34:35Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.birdlife.no/organisasjonen/fylkesavdelinger/hedmark//",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.birdlife.no/organisasjonen/fylkesavdelinger/hedmark//",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"BirdLife Hedmark"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:34:35Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no known category",
+				"suggestedCategories": [],
+				"providerType": "frivillig"
+			}
+		},
+		{
+			"unitId": "org:996995313",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "996995313"
+				},
+				{
+					"kind": "page",
+					"ref": "https://kreftforeningen.no/"
+				},
+				{
+					"kind": "page",
+					"ref": "https://kreftforeningen.no/rad-og-rettigheter/barn-og-ungdom/barn-og-ungdom-som-parorende/"
+				},
+				{
+					"kind": "page",
+					"ref": "https://kreftforeningen.no/rad-og-rettigheter/til-parorende-og-etterlatte/"
+				},
+				{
+					"kind": "page",
+					"ref": "https://kreftforeningen.no/tilbud/kreftforeningens-radgivningstjeneste/"
+				},
+				{
+					"kind": "page",
+					"ref": "https://kreftforeningen.no/tilbud/treffpunkt-moteplass-for-barn-og-unge/"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.brystkreftforeningen.no/innlandet/elverum/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Brystkreftforeningen Elverum",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.brystkreftforeningen.no/innlandet/elverum/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Brystkreftforeningen Elverum"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:10:32Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"email": {
+					"status": "dropped",
+					"sourceUrl": "https://www.brystkreftforeningen.no/innlandet/elverum/",
+					"fetchedAt": "2026-11-18T13:10:32Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": false,
+							"onFail": "review",
+							"reason": "6 other source(s) disagree"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "drop",
+							"reason": "the email may be a person's own"
+						}
+					],
+					"reason": "safety: the email may be a person's own"
+				},
+				"website": {
+					"status": "review",
+					"value": "https://kreftforeningen.no/",
+					"origin": "unitPage",
+					"sourceUrl": "https://kreftforeningen.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Kreftforeningen"
+						]
+					},
+					"fetchedAt": "2026-12-04T14:21:43Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": false,
+							"onFail": "review",
+							"reason": "5 other source(s) disagree"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "agreement: 5 other source(s) disagree"
+				},
+				"openingHours": {
+					"status": "accepted",
+					"value": "Mandag: kl. 09:00–12:00, Tirsdag: kl. 09:00–15:00, Onsdag: kl. 09:00–15:00, Torsdag: kl. 09:00–17:00 (utvidet åpningstid), Fredag: kl. 09:00–15:00",
+					"origin": "unitPage",
+					"sourceUrl": "https://kreftforeningen.no/tilbud/kreftforeningens-radgivningstjeneste/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Mandag: 09.00-12.00",
+							"Tirsdag: 09.00-15.00",
+							"Onsdag: 09.00-15.00",
+							"Torsdag: 09.00-17.00 (utvidet åpningstid)",
+							"Fredag: 09.00-15.00"
+						]
+					},
+					"fetchedAt": "2026-12-04T14:23:45Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"lowThreshold": {
+					"status": "review",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://kreftforeningen.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] tilbudene er gratis.",
+							"[navn] hjelper deg med [navn] spørsmål om kreft, helt gratis.",
+							"[navn] rettshjelp [navn] rettshjelp er et gratis tilbud til deg som er kreftpasient eller pårørende som har juridiske spørsmål.",
+							"[navn] er en gratis møteplass på de største sykehusene i landet for [navn] som er rammet av kreft."
+						]
+					},
+					"fetchedAt": "2026-12-04T14:21:43Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "no quote on referral"
+						}
+					],
+					"reason": "safety: no quote on referral"
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "the unit has two or more pages",
+				"suggestedCategories": [],
+				"providerType": "frivillig"
+			}
+		},
+		{
+			"unitId": "org:997850564",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "997850564"
+				},
+				{
+					"kind": "page",
+					"ref": "https://naturvernforbundet.no/"
+				},
+				{
+					"kind": "page",
+					"ref": "https://naturvernforbundet.no/innlandet/lokallag/sor-osterdal/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Sør-Østerdal",
+					"origin": "unitPage",
+					"sourceUrl": "https://naturvernforbundet.no/innlandet/lokallag/sor-osterdal/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Sør-Østerdal"
+						]
+					},
+					"fetchedAt": "2026-12-04T14:18:46Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"address": {
+					"status": "accepted",
+					"value": "Solvegen 29, 2414 ELVERUM",
+					"origin": "register",
+					"addressId": "225681655",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/997850564",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "997850564"
+					},
+					"fetchedAt": "2026-11-18T13:07:24Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"email": {
+					"status": "dropped",
+					"sourceUrl": "https://naturvernforbundet.no/innlandet/lokallag/sor-osterdal/",
+					"fetchedAt": "2026-12-04T14:18:46Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "drop",
+							"reason": "the email may be a person's own"
+						}
+					],
+					"reason": "safety: the email may be a person's own"
+				},
+				"website": {
+					"status": "review",
+					"value": "https://naturvernforbundet.no/",
+					"origin": "unitPage",
+					"sourceUrl": "https://naturvernforbundet.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] for naturen"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:07:24Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": false,
+							"onFail": "review",
+							"reason": "1 other source(s) disagree"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "agreement: 1 other source(s) disagree"
+				},
+				"lowThreshold": {
+					"status": "accepted",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://naturvernforbundet.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] har også gjort vedtak om kampen mot etablering av nye datasentere."
+						]
+					},
+					"fetchedAt": "2026-11-18T13:07:24Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true,
+							"reason": "needs a vedtak or a referral"
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "found only through a kommune link",
+				"suggestedCategories": [],
+				"providerType": "frivillig"
+			}
+		},
+		{
+			"unitId": "url:elverum.kommune.no/vare-tjenester/barn-og-familie/helsetilbud-for-barn-og-unge/helsestasjon-for-ungdom",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.elverum.kommune.no/vare-tjenester/barn-og-familie/helsetilbud-for-barn-og-unge/helsestasjon-for-ungdom/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Helsestasjon for unge",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.elverum.kommune.no/vare-tjenester/barn-og-familie/helsetilbud-for-barn-og-unge/helsestasjon-for-ungdom/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Helsestasjon for unge"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:35:34Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "review",
+					"value": "62 43 60 60",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.elverum.kommune.no/vare-tjenester/barn-og-familie/helsetilbud-for-barn-og-unge/helsestasjon-for-ungdom/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"62 43 60 60"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:35:34Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "a number next to a possible name, with no role word"
+				},
+				"address": {
+					"status": "review",
+					"value": "4. etasje i helsestasjonens lokaler på Helsehuset i Kirkevegen 47",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.elverum.kommune.no/vare-tjenester/barn-og-familie/helsetilbud-for-barn-og-unge/helsestasjon-for-ungdom/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Besøksadresse:",
+							"4. etasje i helsestasjonens lokaler på Helsehuset i Kirkevegen 47, 2413 Elverum."
+						]
+					},
+					"fetchedAt": "2026-11-18T13:35:34Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": false,
+							"onFail": "review",
+							"reason": "Kartverket does not know the address"
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "validity: Kartverket does not know the address"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.elverum.kommune.no/vare-tjenester/barn-og-familie/helsetilbud-for-barn-og-unge/helsestasjon-for-ungdom/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.elverum.kommune.no/vare-tjenester/barn-og-familie/helsetilbud-for-barn-og-unge/helsestasjon-for-ungdom/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Helsestasjon for unge"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:35:34Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"openingHours": {
+					"status": "accepted",
+					"value": "Onsdager fra kl. 14:00–17:00 hele skoleåret., I skoleferier er det åpent onsdager fra kl. 09:00–15:00.",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.elverum.kommune.no/vare-tjenester/barn-og-familie/helsetilbud-for-barn-og-unge/helsestasjon-for-ungdom/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Onsdager fra kl. 14.00 - 17.00 hele skoleåret.",
+							"I skoleferier er det åpent onsdager fra kl. 09.00 - 15.00."
+						]
+					},
+					"fetchedAt": "2026-11-18T13:35:34Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [
+					"familie-og-barn"
+				],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "url:elverum.kommune.no/vare-tjenester/barn-og-familie/ungdommens-hus",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.elverum.kommune.no/vare-tjenester/barn-og-familie/ungdommens-hus/"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.elverum.kommune.no/vare-tjenester/barn-og-familie/ungdommens-hus/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "review",
+					"value": "Ungdommens hus",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.elverum.kommune.no/vare-tjenester/barn-og-familie/ungdommens-hus/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Ungdommens hus"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:39:20Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "the page is shared by 2 units"
+				},
+				"phone": {
+					"status": "review",
+					"value": "489 57 545",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.elverum.kommune.no/vare-tjenester/barn-og-familie/ungdommens-hus/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"489 57 545"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:39:20Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "a mobile on the unit page needs its role label"
+						}
+					],
+					"reason": "safety: a mobile on the unit page needs its role label; the page is shared by 2 units"
+				},
+				"email": {
+					"status": "dropped",
+					"sourceUrl": "https://www.elverum.kommune.no/vare-tjenester/barn-og-familie/ungdommens-hus/",
+					"fetchedAt": "2026-11-18T13:39:20Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "drop",
+							"reason": "the email may be a person's own"
+						}
+					],
+					"reason": "safety: the email may be a person's own"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.elverum.kommune.no/vare-tjenester/barn-og-familie/ungdommens-hus/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.elverum.kommune.no/vare-tjenester/barn-og-familie/ungdommens-hus/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Ungdommens hus"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:39:20Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"openingHours": {
+					"status": "dropped",
+					"sourceUrl": "https://www.elverum.kommune.no/vare-tjenester/barn-og-familie/ungdommens-hus/",
+					"fetchedAt": "2026-11-18T13:39:20Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "the hours text may hold a person name"
+				},
+				"lowThreshold": {
+					"status": "review",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://www.elverum.kommune.no/vare-tjenester/barn-og-familie/ungdommens-hus/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] kan du være med på mange aktiviteter, og det er gratis."
+						]
+					},
+					"fetchedAt": "2026-11-18T13:39:20Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "no quote on referral"
+						}
+					],
+					"reason": "safety: no quote on referral"
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "url:elverum.kommune.no/vare-tjenester/barnehage-og-skole/barnevern",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.elverum.kommune.no/vare-tjenester/barnehage-og-skole/barnevern/"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.elverum.kommune.no/vare-tjenester/barnehage-og-skole/barnevern/"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.elverum.kommune.no/vare-tjenester/barnehage-og-skole/barnevern/"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.elverum.kommune.no/vare-tjenester/barnehage-og-skole/barnevern/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "review",
+					"value": "Barnevern",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.elverum.kommune.no/vare-tjenester/barnehage-og-skole/barnevern/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Barnevern"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:34:52Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "the page is shared by 4 units"
+				},
+				"phone": {
+					"status": "accepted",
+					"value": "62 43 30 00",
+					"role": "Sentralbord",
+					"origin": "register",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/952857991",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "952857991"
+					},
+					"fetchedAt": "2026-11-18T13:34:52Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.elverum.kommune.no/vare-tjenester/barnehage-og-skole/barnevern/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.elverum.kommune.no/vare-tjenester/barnehage-og-skole/barnevern/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Barnevern"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:34:52Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [
+					"familie-og-barn"
+				],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "url:elverum.kommune.no/vare-tjenester/barnehage-og-skole/barnevern/kontakt-barnevernet",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.elverum.kommune.no/vare-tjenester/barnehage-og-skole/barnevern/kontakt-barnevernet/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Kontakt barnevernet",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.elverum.kommune.no/vare-tjenester/barnehage-og-skole/barnevern/kontakt-barnevernet/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Kontakt barnevernet"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:39:46Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "review",
+					"value": "94 01 77 70",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.elverum.kommune.no/vare-tjenester/barnehage-og-skole/barnevern/kontakt-barnevernet/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"94 01 77 70"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:39:46Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": false,
+							"onFail": "review",
+							"reason": "2 other source(s) disagree"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "a mobile on the unit page needs its role label"
+						}
+					],
+					"reason": "agreement: 2 other source(s) disagree; safety: a mobile on the unit page needs its role label; a number next to a possible name, with no role word"
+				},
+				"email": {
+					"status": "dropped",
+					"sourceUrl": "https://www.elverum.kommune.no/vare-tjenester/barnehage-og-skole/barnevern/kontakt-barnevernet/",
+					"fetchedAt": "2026-11-18T13:39:46Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "drop",
+							"reason": "the email may be a person's own"
+						}
+					],
+					"reason": "safety: the email may be a person's own"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.elverum.kommune.no/vare-tjenester/barnehage-og-skole/barnevern/kontakt-barnevernet/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.elverum.kommune.no/vare-tjenester/barnehage-og-skole/barnevern/kontakt-barnevernet/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Kontakt barnevernet"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:39:46Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [
+					"familie-og-barn"
+				],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "url:elverum.kommune.no/vare-tjenester/barnehage-og-skole/barnevern/om-barnevernet",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.elverum.kommune.no/vare-tjenester/barnehage-og-skole/barnevern/om-barnevernet/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Om barnevernet",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.elverum.kommune.no/vare-tjenester/barnehage-og-skole/barnevern/om-barnevernet/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Om barnevernet"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:39:52Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "accepted",
+					"value": "62 43 30 00",
+					"role": "Sentralbord",
+					"origin": "register",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/952857991",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "952857991"
+					},
+					"fetchedAt": "2026-11-18T13:39:52Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.elverum.kommune.no/vare-tjenester/barnehage-og-skole/barnevern/om-barnevernet/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.elverum.kommune.no/vare-tjenester/barnehage-og-skole/barnevern/om-barnevernet/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Om barnevernet"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:39:52Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [
+					"familie-og-barn"
+				],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "url:elverum.kommune.no/vare-tjenester/barnehage-og-skole/helsestasjon/helsestasjon-for-ungdom",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.elverum.kommune.no/vare-tjenester/barnehage-og-skole/helsestasjon/helsestasjon-for-ungdom/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Helsestasjon for unge",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.elverum.kommune.no/vare-tjenester/barnehage-og-skole/helsestasjon/helsestasjon-for-ungdom/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Helsestasjon for unge"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:40:50Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "review",
+					"value": "62 43 60 60",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.elverum.kommune.no/vare-tjenester/barnehage-og-skole/helsestasjon/helsestasjon-for-ungdom/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"62 43 60 60"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:40:50Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "a number next to a possible name, with no role word"
+				},
+				"address": {
+					"status": "review",
+					"value": "4. etasje i helsestasjonens lokaler på Helsehuset i Kirkevegen 47",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.elverum.kommune.no/vare-tjenester/barnehage-og-skole/helsestasjon/helsestasjon-for-ungdom/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Besøksadresse:",
+							"4. etasje i helsestasjonens lokaler på Helsehuset i Kirkevegen 47, 2413 Elverum."
+						]
+					},
+					"fetchedAt": "2026-11-18T13:40:50Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": false,
+							"onFail": "review",
+							"reason": "Kartverket does not know the address"
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "validity: Kartverket does not know the address"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.elverum.kommune.no/vare-tjenester/barnehage-og-skole/helsestasjon/helsestasjon-for-ungdom/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.elverum.kommune.no/vare-tjenester/barnehage-og-skole/helsestasjon/helsestasjon-for-ungdom/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Helsestasjon for unge"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:40:50Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"openingHours": {
+					"status": "accepted",
+					"value": "Onsdager fra kl. 14:00–17:00 hele skoleåret., I skoleferier er det åpent onsdager fra kl. 09:00–15:00.",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.elverum.kommune.no/vare-tjenester/barnehage-og-skole/helsestasjon/helsestasjon-for-ungdom/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Onsdager fra kl. 14.00 - 17.00 hele skoleåret.",
+							"I skoleferier er det åpent onsdager fra kl. 09.00 - 15.00."
+						]
+					},
+					"fetchedAt": "2026-11-18T13:40:50Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [
+					"familie-og-barn"
+				],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "url:elverum.kommune.no/vare-tjenester/helse-omsorg-og-sosiale-tjenester/eldreomsorg/dagsenter-for-mennesker-med-demens",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.elverum.kommune.no/vare-tjenester/helse-omsorg-og-sosiale-tjenester/eldreomsorg/dagsenter-for-mennesker-med-demens/"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.elverum.kommune.no/vare-tjenester/helse-omsorg-og-sosiale-tjenester/eldreomsorg/dagsenter-for-mennesker-med-demens/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "review",
+					"value": "Aktivitetstilbud for mennesker med demens",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.elverum.kommune.no/vare-tjenester/helse-omsorg-og-sosiale-tjenester/eldreomsorg/dagsenter-for-mennesker-med-demens/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Aktivitetstilbud for mennesker med demens"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:44:02Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "the page is shared by 2 units"
+				},
+				"phone": {
+					"status": "review",
+					"value": "62 43 30 00",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.elverum.kommune.no/vare-tjenester/helse-omsorg-og-sosiale-tjenester/eldreomsorg/dagsenter-for-mennesker-med-demens/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Telefon: 400 35 548 / 62 43 30 00"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:44:02Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "the page is shared by 2 units"
+				},
+				"email": {
+					"status": "dropped",
+					"sourceUrl": "https://www.elverum.kommune.no/vare-tjenester/helse-omsorg-og-sosiale-tjenester/eldreomsorg/dagsenter-for-mennesker-med-demens/",
+					"fetchedAt": "2026-11-18T13:44:02Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": false,
+							"onFail": "review",
+							"reason": "4 other source(s) disagree"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "drop",
+							"reason": "the email may be a person's own"
+						}
+					],
+					"reason": "safety: the email may be a person's own"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.elverum.kommune.no/vare-tjenester/helse-omsorg-og-sosiale-tjenester/eldreomsorg/dagsenter-for-mennesker-med-demens/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.elverum.kommune.no/vare-tjenester/helse-omsorg-og-sosiale-tjenester/eldreomsorg/dagsenter-for-mennesker-med-demens/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] for mennesker med demens"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:44:02Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"lowThreshold": {
+					"status": "accepted",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://www.elverum.kommune.no/vare-tjenester/helse-omsorg-og-sosiale-tjenester/eldreomsorg/dagsenter-for-mennesker-med-demens/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] betaler du for lunsj som er 67 kroner, samt for dag- eller nattopphold uten middag som er 115 kroner.",
+							"[navn] du skal betale er [navn] 728 kroner.",
+							"67 kroner",
+							"115 kroner"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:44:02Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true,
+							"reason": "the service itself costs money"
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "url:elverum.kommune.no/vare-tjenester/helse-omsorg-og-sosiale-tjenester/helsetjenester/helsestasjonen/helsestasjon-for-ungdom",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.elverum.kommune.no/vare-tjenester/helse-omsorg-og-sosiale-tjenester/helsetjenester/helsestasjonen/helsestasjon-for-ungdom/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Helsestasjon for unge",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.elverum.kommune.no/vare-tjenester/helse-omsorg-og-sosiale-tjenester/helsetjenester/helsestasjonen/helsestasjon-for-ungdom/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Helsestasjon for unge"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:48:27Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "review",
+					"value": "62 43 60 60",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.elverum.kommune.no/vare-tjenester/helse-omsorg-og-sosiale-tjenester/helsetjenester/helsestasjonen/helsestasjon-for-ungdom/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"62 43 60 60"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:48:27Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "a number next to a possible name, with no role word"
+				},
+				"address": {
+					"status": "review",
+					"value": "4. etasje i helsestasjonens lokaler på Helsehuset i Kirkevegen 47",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.elverum.kommune.no/vare-tjenester/helse-omsorg-og-sosiale-tjenester/helsetjenester/helsestasjonen/helsestasjon-for-ungdom/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Besøksadresse:",
+							"4. etasje i helsestasjonens lokaler på Helsehuset i Kirkevegen 47, 2413 Elverum."
+						]
+					},
+					"fetchedAt": "2026-11-18T13:48:27Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": false,
+							"onFail": "review",
+							"reason": "Kartverket does not know the address"
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "validity: Kartverket does not know the address"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.elverum.kommune.no/vare-tjenester/helse-omsorg-og-sosiale-tjenester/helsetjenester/helsestasjonen/helsestasjon-for-ungdom/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.elverum.kommune.no/vare-tjenester/helse-omsorg-og-sosiale-tjenester/helsetjenester/helsestasjonen/helsestasjon-for-ungdom/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Helsestasjon for unge"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:48:27Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"openingHours": {
+					"status": "accepted",
+					"value": "Onsdager fra kl. 14:00–17:00 hele skoleåret., I skoleferier er det åpent onsdager fra kl. 09:00–15:00.",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.elverum.kommune.no/vare-tjenester/helse-omsorg-og-sosiale-tjenester/helsetjenester/helsestasjonen/helsestasjon-for-ungdom/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Onsdager fra kl. 14.00 - 17.00 hele skoleåret.",
+							"I skoleferier er det åpent onsdager fra kl. 09.00 - 15.00."
+						]
+					},
+					"fetchedAt": "2026-11-18T13:48:27Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [
+					"familie-og-barn"
+				],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "url:elverum.kommune.no/vare-tjenester/helse-omsorg-og-sosiale-tjenester/helsetjenester/legetjenester/legevakta",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.elverum.kommune.no/vare-tjenester/helse-omsorg-og-sosiale-tjenester/helsetjenester/legetjenester/legevakta/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Legevakt",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.elverum.kommune.no/vare-tjenester/helse-omsorg-og-sosiale-tjenester/helsetjenester/legetjenester/legevakta/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Legevakt"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:50:21Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "review",
+					"value": "116 117",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.elverum.kommune.no/vare-tjenester/helse-omsorg-og-sosiale-tjenester/helsetjenester/legetjenester/legevakta/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Ring legevakta 116 117"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:50:21Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": false,
+							"onFail": "review",
+							"reason": "1 other source(s) disagree"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "agreement: 1 other source(s) disagree; a short number with only \"ring\" beside it"
+				},
+				"email": {
+					"status": "dropped",
+					"sourceUrl": "https://www.elverum.kommune.no/vare-tjenester/helse-omsorg-og-sosiale-tjenester/helsetjenester/legetjenester/legevakta/",
+					"fetchedAt": "2026-11-18T13:50:21Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": false,
+							"onFail": "review",
+							"reason": "1 other source(s) disagree"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "drop",
+							"reason": "the email may be a person's own"
+						}
+					],
+					"reason": "safety: the email may be a person's own"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.elverum.kommune.no/vare-tjenester/helse-omsorg-og-sosiale-tjenester/helsetjenester/legetjenester/legevakta/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.elverum.kommune.no/vare-tjenester/helse-omsorg-og-sosiale-tjenester/helsetjenester/legetjenester/legevakta/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Legevakt"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:50:21Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"openingHours": {
+					"status": "dropped",
+					"sourceUrl": "https://www.elverum.kommune.no/vare-tjenester/helse-omsorg-og-sosiale-tjenester/helsetjenester/legetjenester/legevakta/",
+					"fetchedAt": "2026-11-18T13:50:21Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": false,
+							"onFail": "review",
+							"reason": "hours are longer than 200 characters"
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "the hours text may hold a person name"
+				},
+				"lowThreshold": {
+					"status": "accepted",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://www.elverum.kommune.no/vare-tjenester/helse-omsorg-og-sosiale-tjenester/helsetjenester/legetjenester/legevakta/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] mindre alvorlig skade eller sykdom må [navn] regne med å bli henvist til din fastlege.",
+							"[navn] må betale en egenandel for konsultasjoner på legevakten, uansett når på døgnet.",
+							"[navn] er statlig regulert, og de finner [navn] her https://www.helsenorge.no/betaling-for-helsetjenester/betaling-hos-lege.",
+							"[navn] på telefon er gratis."
+						]
+					},
+					"fetchedAt": "2026-11-18T13:50:21Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true,
+							"reason": "needs a vedtak or a referral"
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [
+					"nodtjenester"
+				],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "url:elverum.kommune.no/vare-tjenester/helse-omsorg-og-sosiale-tjenester/vold-og-overgrep/krisesenter",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.elverum.kommune.no/vare-tjenester/helse-omsorg-og-sosiale-tjenester/vold-og-overgrep/krisesenter/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Hamar interkommunale krisesenter",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.elverum.kommune.no/vare-tjenester/helse-omsorg-og-sosiale-tjenester/vold-og-overgrep/krisesenter/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Hamar interkommunale krisesenter"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:57:17Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"email": {
+					"status": "dropped",
+					"sourceUrl": "https://www.elverum.kommune.no/vare-tjenester/helse-omsorg-og-sosiale-tjenester/vold-og-overgrep/krisesenter/",
+					"fetchedAt": "2026-11-18T13:57:17Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "drop",
+							"reason": "the email may be a person's own"
+						}
+					],
+					"reason": "safety: the email may be a person's own"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.elverum.kommune.no/vare-tjenester/helse-omsorg-og-sosiale-tjenester/vold-og-overgrep/krisesenter/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.elverum.kommune.no/vare-tjenester/helse-omsorg-og-sosiale-tjenester/vold-og-overgrep/krisesenter/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Hamar interkommunale krisesenter"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:57:17Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"lowThreshold": {
+					"status": "review",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://www.elverum.kommune.no/vare-tjenester/helse-omsorg-og-sosiale-tjenester/vold-og-overgrep/krisesenter/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] er gratis og døgnåpent.",
+							"[navn] er gratis å få hjelp og gratis å bo på krisesenteret.",
+							"[navn] trenger ingen henvisning eller timeavtale for å kontakte senteret."
+						]
+					},
+					"fetchedAt": "2026-11-18T13:57:17Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "the referral quotes disagree or the negation is unclear"
+						}
+					],
+					"reason": "safety: the referral quotes disagree or the negation is unclear"
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [
+					"vold-og-overgrep",
+					"nodtjenester"
+				],
+				"providerType": "offentlig"
+			}
+		}
+	]
+}

@@ -1,0 +1,2860 @@
+{
+	"kommune": "3440",
+	"inputs": {
+		"extraction": "sha256:b8ab9f92e6f68ca17d42a3be2c91667fe93fde1bade7d9e552842dab4c09aaa5",
+		"discover": "sha256:eb8afdce6efd61d55450e5474d2481d5a535b76df042aedba2500eb7ad3d8a75",
+		"national": "sha256:2c385dff0ec7b633a034801ed9bb00ddbba916c4059673936380cf27311ca663",
+		"curated": "sha256:06e7e9b446ea93869685d40990d7a9fa401d4c9cbd0622394a2bee85c0abfc81",
+		"nklm": "2026-01-01",
+		"rules": 42
+	},
+	"units": [
+		{
+			"unitId": "org:912786927",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "912786927"
+				},
+				{
+					"kind": "page",
+					"ref": "https://seniordans.no/"
+				},
+				{
+					"kind": "page",
+					"ref": "https://seniordans.no/dansegrupper/gofoten-oyer-seniordans/"
+				},
+				{
+					"kind": "page",
+					"ref": "https://seniordans.no/dansegrupper/tretten-seniordans/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Tretten Seniordans",
+					"origin": "unitPage",
+					"sourceUrl": "https://seniordans.no/dansegrupper/tretten-seniordans/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Tretten Seniordans"
+						]
+					},
+					"fetchedAt": "2026-12-04T14:23:14Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"address": {
+					"status": "accepted",
+					"value": "Tuterudvegen 47, 2635 TRETTEN",
+					"origin": "register",
+					"addressId": "101973856",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/912786927",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "912786927"
+					},
+					"fetchedAt": "2026-12-04T14:22:53Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"email": {
+					"status": "dropped",
+					"sourceUrl": "https://seniordans.no/dansegrupper/gofoten-oyer-seniordans/",
+					"fetchedAt": "2026-12-04T14:23:03Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": false,
+							"onFail": "review",
+							"reason": "5 other source(s) disagree"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "drop",
+							"reason": "the email may be a person's own"
+						}
+					],
+					"reason": "safety: the email may be a person's own"
+				},
+				"website": {
+					"status": "review",
+					"value": "https://seniordans.no/",
+					"origin": "unitPage",
+					"sourceUrl": "https://seniordans.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Seniordans, hva er det?"
+						]
+					},
+					"fetchedAt": "2026-12-04T14:22:53Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": false,
+							"onFail": "review",
+							"reason": "2 other source(s) disagree"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "agreement: 2 other source(s) disagree"
+				},
+				"lowThreshold": {
+					"status": "accepted",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://seniordans.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"medlem kr 400.-"
+						]
+					},
+					"fetchedAt": "2026-12-04T14:22:53Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true,
+							"reason": "the service itself costs money"
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "found only through a kommune link",
+				"suggestedCategories": [],
+				"providerType": "frivillig"
+			}
+		},
+		{
+			"unitId": "org:918800093",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "918800093"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.wildx.no/"
+				}
+			],
+			"fields": {
+				"website": {
+					"status": "accepted",
+					"value": "https://www.wildx.no/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.wildx.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] med på et vakkert eventyr"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:27:31Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no known category",
+				"suggestedCategories": [],
+				"providerType": "frivillig"
+			}
+		},
+		{
+			"unitId": "org:920305989",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "920305989"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.rodekors.no/"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.rodekors.no/lokalforeninger/oppland/oyer-tretten/"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.rodekors.no/merket"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.rodekors.no/tilbudene/ferie-for-alle/"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.rodekors.no/tilbudene/samtaletilbud/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Øyer Tretten Røde Kors",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.rodekors.no/lokalforeninger/oppland/oyer-tretten/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Øyer Tretten Røde Kors"
+						]
+					},
+					"fetchedAt": "2026-12-04T14:18:57Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"address": {
+					"status": "review",
+					"value": "2635 TRETTEN",
+					"origin": "register",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/underenheter/920305989",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "920305989"
+					},
+					"fetchedAt": "2026-11-18T13:30:01Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": false,
+							"onFail": "review",
+							"reason": "Kartverket does not know the address"
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "validity: Kartverket does not know the address"
+				},
+				"email": {
+					"status": "dropped",
+					"sourceUrl": "https://www.rodekors.no/lokalforeninger/oppland/oyer-tretten/",
+					"fetchedAt": "2026-12-04T14:18:57Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": false,
+							"onFail": "review",
+							"reason": "4 other source(s) disagree"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "drop",
+							"reason": "the email may be a person's own"
+						}
+					],
+					"reason": "safety: the email may be a person's own"
+				},
+				"website": {
+					"status": "review",
+					"value": "https://www.rodekors.no/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.rodekors.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Røde Kors startsiden"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:30:01Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": false,
+							"onFail": "review",
+							"reason": "4 other source(s) disagree"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "agreement: 4 other source(s) disagree"
+				},
+				"lowThreshold": {
+					"status": "review",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://www.rodekors.no/tilbudene/ferie-for-alle/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] for alle er et gratis ferietilbud for familier som lever i fattigdom."
+						]
+					},
+					"fetchedAt": "2026-12-04T14:19:07Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "no quote on referral"
+						}
+					],
+					"reason": "safety: no quote on referral"
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "found only through a kommune link",
+				"suggestedCategories": [],
+				"providerType": "frivillig"
+			}
+		},
+		{
+			"unitId": "org:925227927",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "925227927"
+				},
+				{
+					"kind": "page",
+					"ref": "https://husflid.no/lag/oppland-husflidslag/oyer-tretten-husflidslag/"
+				}
+			],
+			"fields": {
+				"address": {
+					"status": "accepted",
+					"value": "Kveinnvegen 10, 2635 TRETTEN",
+					"origin": "register",
+					"addressId": "101966827",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/925227927",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "925227927"
+					},
+					"fetchedAt": "2026-12-04T14:20:30Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"email": {
+					"status": "dropped",
+					"sourceUrl": "https://husflid.no/lag/oppland-husflidslag/oyer-tretten-husflidslag/",
+					"fetchedAt": "2026-12-04T14:20:30Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": false,
+							"onFail": "review",
+							"reason": "8 other source(s) disagree"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "drop",
+							"reason": "the email may be a person's own"
+						}
+					],
+					"reason": "safety: the email may be a person's own"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://husflid.no/lag/oppland-husflidslag/oyer-tretten-husflidslag/",
+					"origin": "unitPage",
+					"sourceUrl": "https://husflid.no/lag/oppland-husflidslag/oyer-tretten-husflidslag/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Øyer Tretten Husflidslag ble stiftet i mai 2020, midt under koronaen. [navn] har steget jevnt og trutt, og teller i desember 2025, 47 medlemmer."
+						]
+					},
+					"fetchedAt": "2026-12-04T14:20:30Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "found only through a kommune link",
+				"suggestedCategories": [],
+				"providerType": "frivillig"
+			}
+		},
+		{
+			"unitId": "org:994407260",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "994407260"
+				},
+				{
+					"kind": "page",
+					"ref": "https://oyer-tretten.lions.no/"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.lions.no/"
+				}
+			],
+			"fields": {
+				"email": {
+					"status": "accepted",
+					"value": "post@lions.no",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.lions.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"post@lions.no"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:06:25Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "review",
+					"value": "https://oyer-tretten.lions.no/",
+					"origin": "unitPage",
+					"sourceUrl": "https://oyer-tretten.lions.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Lions Club Øyer-Tretten"
+						]
+					},
+					"fetchedAt": "2026-12-04T14:18:42Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": false,
+							"onFail": "review",
+							"reason": "1 other source(s) disagree"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "agreement: 1 other source(s) disagree"
+				},
+				"lowThreshold": {
+					"status": "accepted",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://www.lions.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] 100,00 kr"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:06:25Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true,
+							"reason": "the service itself costs money"
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "the unit has two or more pages",
+				"suggestedCategories": [],
+				"providerType": "frivillig"
+			}
+		},
+		{
+			"unitId": "org:994672819",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "994672819"
+				},
+				{
+					"kind": "nav",
+					"ref": "0521"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.nav.no/kontor/nav-oyer"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Nav Øyer",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.nav.no/kontor/nav-oyer",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Nav Øyer"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:33:19Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "accepted",
+					"value": "55 55 33 33",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.nav.no/kontor/nav-oyer",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Telefonnummeret til Nav er",
+							"55 55 33 33"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:33:19Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phoneHours": {
+					"status": "accepted",
+					"value": "hverdager kl. 09:00–15:00",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.nav.no/kontor/nav-oyer",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Telefontid hverdager kl. 9–15. [navn] kontaktsenter kan hjelpe deg, eller sette deg i kontakt med [navn] ditt."
+						]
+					},
+					"fetchedAt": "2026-11-18T13:33:19Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"address": {
+					"status": "accepted",
+					"value": "Kongsvegen 1553, 2635 Tretten",
+					"origin": "register",
+					"addressId": "332193321",
+					"sourceUrl": "https://www.nav.no/kontor/nav-oyer",
+					"evidence": {
+						"kind": "register",
+						"register": "nav",
+						"recordId": "0521"
+					},
+					"fetchedAt": "2026-11-18T13:33:19Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register nav (ownPage)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register nav"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "2 sources agree"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.nav.no/kontor/nav-oyer",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.nav.no/kontor/nav-oyer",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Nav Øyer"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:33:19Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"openingHours": {
+					"status": "review",
+					"value": "Mandag kl. 12:00–14:00",
+					"origin": "register",
+					"sourceUrl": "https://www.nav.no/kontor/nav-oyer",
+					"evidence": {
+						"kind": "register",
+						"register": "nav",
+						"recordId": "0521"
+					},
+					"fetchedAt": "2026-11-18T13:33:19Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register nav (ownPage)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register nav"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "Nav lists a note on the hours"
+				},
+				"lowThreshold": {
+					"status": "accepted",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://www.nav.no/kontor/nav-oyer",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] finner informasjon om [navn] under [navn] http://www.nav.no/sosialhjelp/innsyn/utbetaling eller i vedtaksbrevet."
+						]
+					},
+					"fetchedAt": "2026-11-18T13:33:19Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true,
+							"reason": "needs a vedtak or a referral"
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no known category",
+				"suggestedCategories": [],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "org:994875760",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "994875760"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.vasjoen.no/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Våsjøen Hyttegrend",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.vasjoen.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Våsjøen Hyttegrend"
+						]
+					},
+					"fetchedAt": "2026-12-04T14:23:33Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.vasjoen.no/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.vasjoen.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Våsjøen Hyttegrend"
+						]
+					},
+					"fetchedAt": "2026-12-04T14:23:33Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "found only through a kommune link",
+				"suggestedCategories": [],
+				"providerType": "frivillig"
+			}
+		},
+		{
+			"unitId": "url:oyer.kommune.no/helse-og-velferd/barnevern",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://oyer.kommune.no/helse-og-velferd/barnevern/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Barnevern",
+					"origin": "unitPage",
+					"sourceUrl": "https://oyer.kommune.no/helse-og-velferd/barnevern/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Barnevern"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:45:10Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "accepted",
+					"value": "61 26 81 00",
+					"role": "Sentralbord",
+					"origin": "register",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/961381185",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "961381185"
+					},
+					"fetchedAt": "2026-11-18T13:45:10Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://oyer.kommune.no/helse-og-velferd/barnevern/",
+					"origin": "unitPage",
+					"sourceUrl": "https://oyer.kommune.no/helse-og-velferd/barnevern/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Barnevern"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:45:10Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [
+					"familie-og-barn"
+				],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "url:oyer.kommune.no/helse-og-velferd/helsetilbud/helsestasjonen/helsestasjon-for-ungdom",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://oyer.kommune.no/helse-og-velferd/helsetilbud/helsestasjonen/helsestasjon-for-ungdom/"
+				},
+				{
+					"kind": "page",
+					"ref": "https://oyer.kommune.no/helse-og-velferd/helsetilbud/helsestasjonen/helsestasjon-for-ungdom/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "review",
+					"value": "Helsestasjon for ungdom",
+					"origin": "unitPage",
+					"sourceUrl": "https://oyer.kommune.no/helse-og-velferd/helsetilbud/helsestasjonen/helsestasjon-for-ungdom/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Helsestasjon for ungdom"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:46:12Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "the page is shared by 2 units"
+				},
+				"phone": {
+					"status": "review",
+					"value": "41 42 53 68",
+					"origin": "unitContact",
+					"sourceUrl": "https://oyer.kommune.no/helse-og-velferd/helsetilbud/helsestasjonen/helsestasjon-for-ungdom/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"41 42 53 68"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:46:12Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "a mobile on the unit page needs its role label"
+						}
+					],
+					"reason": "safety: a mobile on the unit page needs its role label; the page is shared by 2 units"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://oyer.kommune.no/helse-og-velferd/helsetilbud/helsestasjonen/helsestasjon-for-ungdom/",
+					"origin": "unitPage",
+					"sourceUrl": "https://oyer.kommune.no/helse-og-velferd/helsetilbud/helsestasjonen/helsestasjon-for-ungdom/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Helsestasjon for ungdom"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:46:12Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"openingHours": {
+					"status": "dropped",
+					"sourceUrl": "https://oyer.kommune.no/helse-og-velferd/helsetilbud/helsestasjonen/helsestasjon-for-ungdom/",
+					"fetchedAt": "2026-11-18T13:46:12Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "the hours text may hold a person name"
+				},
+				"lowThreshold": {
+					"status": "review",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://oyer.kommune.no/helse-og-velferd/helsetilbud/helsestasjonen/helsestasjon-for-ungdom/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] holder til på Øyer legekontor hver onsdag og har åpent for drop-in.",
+							"[navn] trenger heller ikke henvisning eller timeavtale.",
+							"[navn] kondomer",
+							"[navn] må [navn] avtale en tid i forkant, fordi [navn] ikke gjør dette på drop-in de dagene lege ikke er til stede.",
+							"[navn] svarer på telefon ved anledning i drop-in tiden."
+						]
+					},
+					"fetchedAt": "2026-11-18T13:46:12Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "the referral quotes disagree or the negation is unclear"
+						}
+					],
+					"reason": "safety: the referral quotes disagree or the negation is unclear"
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [
+					"familie-og-barn"
+				],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "url:oyer.kommune.no/helse-og-velferd/helsetilbud/helsestasjonen/skolehelsetjenesten",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://oyer.kommune.no/helse-og-velferd/helsetilbud/helsestasjonen/skolehelsetjenesten/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Skolehelsetjenesten",
+					"origin": "unitPage",
+					"sourceUrl": "https://oyer.kommune.no/helse-og-velferd/helsetilbud/helsestasjonen/skolehelsetjenesten/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Skolehelsetjenesten"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:46:28Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "review",
+					"value": "46 90 51 74",
+					"origin": "unitContact",
+					"sourceUrl": "https://oyer.kommune.no/helse-og-velferd/helsetilbud/helsestasjonen/skolehelsetjenesten/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"46 90 51 74"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:46:28Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": false,
+							"onFail": "review",
+							"reason": "2 other source(s) disagree"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "a mobile on the unit page needs its role label"
+						}
+					],
+					"reason": "agreement: 2 other source(s) disagree; safety: a mobile on the unit page needs its role label"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://oyer.kommune.no/helse-og-velferd/helsetilbud/helsestasjonen/skolehelsetjenesten/",
+					"origin": "unitPage",
+					"sourceUrl": "https://oyer.kommune.no/helse-og-velferd/helsetilbud/helsestasjonen/skolehelsetjenesten/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Skolehelsetjenesten"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:46:28Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"lowThreshold": {
+					"status": "accepted",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://oyer.kommune.no/helse-og-velferd/helsetilbud/helsestasjonen/skolehelsetjenesten/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] har taushetsplikt og tilbudet er gratis for alle.",
+							"[navn] det er aktuelt kan [navn] henvise videre til andre samarbeidsinstanser.",
+							"[navn] av sykdom og skader henvises til fastlege eller legevakt."
+						]
+					},
+					"fetchedAt": "2026-11-18T13:46:28Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true,
+							"reason": "needs a vedtak or a referral"
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "url:oyer.kommune.no/helse-og-velferd/helsetilbud/legetjenester/legevakt",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://oyer.kommune.no/helse-og-velferd/helsetilbud/legetjenester/legevakt/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Lillehammer interkommunale legevakt",
+					"origin": "unitPage",
+					"sourceUrl": "https://oyer.kommune.no/helse-og-velferd/helsetilbud/legetjenester/legevakt/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Lillehammer interkommunale legevakt"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:46:59Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "review",
+					"value": "116 117",
+					"origin": "unitContact",
+					"sourceUrl": "https://oyer.kommune.no/helse-og-velferd/helsetilbud/legetjenester/legevakt/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Telefon",
+							"116 117"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:46:59Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": false,
+							"onFail": "review",
+							"reason": "1 other source(s) disagree"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "agreement: 1 other source(s) disagree"
+				},
+				"address": {
+					"status": "review",
+					"value": "Anders Sandvigs gate 17",
+					"origin": "unitContact",
+					"sourceUrl": "https://oyer.kommune.no/helse-og-velferd/helsetilbud/legetjenester/legevakt/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Besøksadresse",
+							"Anders Sandvigs gate 17",
+							"2609 Lillehammer."
+						]
+					},
+					"fetchedAt": "2026-11-18T13:46:59Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": false,
+							"onFail": "review",
+							"reason": "Kartverket does not know the address"
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "2 sources agree"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "validity: Kartverket does not know the address"
+				},
+				"email": {
+					"status": "accepted",
+					"value": "legevakt.postmottak@lillehammer.kommune.no",
+					"origin": "unitContact",
+					"sourceUrl": "https://oyer.kommune.no/helse-og-velferd/helsetilbud/legetjenester/legevakt/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"E-post: legevakt.postmottak@lillehammer.kommune.no mailto:mailto:mailto:legevakt.postmottak@lillehammer.kommune.no"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:46:59Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://oyer.kommune.no/helse-og-velferd/helsetilbud/legetjenester/legevakt/",
+					"origin": "unitPage",
+					"sourceUrl": "https://oyer.kommune.no/helse-og-velferd/helsetilbud/legetjenester/legevakt/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Lillehammer interkommunale legevakt"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:46:59Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [
+					"nodtjenester"
+				],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "url:oyer.kommune.no/helse-og-velferd/okonomi-bolig-og-sosiale-tjenester/nav-oyer/apningstider",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://oyer.kommune.no/helse-og-velferd/okonomi-bolig-og-sosiale-tjenester/nav-oyer/apningstider/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Åpningstider",
+					"origin": "unitPage",
+					"sourceUrl": "https://oyer.kommune.no/helse-og-velferd/okonomi-bolig-og-sosiale-tjenester/nav-oyer/apningstider/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Åpningstider"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:48:27Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "accepted",
+					"value": "61 26 81 00",
+					"role": "Sentralbord",
+					"origin": "register",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/961381185",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "961381185"
+					},
+					"fetchedAt": "2026-11-18T13:48:27Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://oyer.kommune.no/helse-og-velferd/okonomi-bolig-og-sosiale-tjenester/nav-oyer/apningstider/",
+					"origin": "unitPage",
+					"sourceUrl": "https://oyer.kommune.no/helse-og-velferd/okonomi-bolig-og-sosiale-tjenester/nav-oyer/apningstider/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Åpningstider"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:48:27Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"openingHours": {
+					"status": "dropped",
+					"sourceUrl": "https://oyer.kommune.no/helse-og-velferd/okonomi-bolig-og-sosiale-tjenester/nav-oyer/apningstider/",
+					"fetchedAt": "2026-11-18T13:48:27Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": false,
+							"onFail": "review",
+							"reason": "hours are longer than 200 characters"
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "the hours text may hold a person name"
+				},
+				"lowThreshold": {
+					"status": "review",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://oyer.kommune.no/helse-og-velferd/okonomi-bolig-og-sosiale-tjenester/nav-oyer/apningstider/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] fra klokken 12.00 - 14.00",
+							"[navn] fra klokken 12.00 - 14.00"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:48:27Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "the referral quotes disagree or the negation is unclear"
+						}
+					],
+					"reason": "safety: the referral quotes disagree or the negation is unclear"
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "url:oyer.kommune.no/helse-og-velferd/psykisk-helse-og-rus/fact-sor-gudbrandsdal",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://oyer.kommune.no/helse-og-velferd/psykisk-helse-og-rus/fact-sor-gudbrandsdal/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "FACT-team Sør-Gudbrandsdal",
+					"origin": "unitPage",
+					"sourceUrl": "https://oyer.kommune.no/helse-og-velferd/psykisk-helse-og-rus/fact-sor-gudbrandsdal/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"FACT-team Sør-Gudbrandsdal"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:49:23Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "accepted",
+					"value": "61 26 81 00",
+					"role": "Sentralbord",
+					"origin": "register",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/961381185",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "961381185"
+					},
+					"fetchedAt": "2026-11-18T13:49:23Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://oyer.kommune.no/helse-og-velferd/psykisk-helse-og-rus/fact-sor-gudbrandsdal/",
+					"origin": "unitPage",
+					"sourceUrl": "https://oyer.kommune.no/helse-og-velferd/psykisk-helse-og-rus/fact-sor-gudbrandsdal/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"FACT-team Sør-Gudbrandsdal"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:49:23Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"openingHours": {
+					"status": "accepted",
+					"value": "Mandag til fredag, klokken kl. 08:00–15:00",
+					"origin": "unitPage",
+					"sourceUrl": "https://oyer.kommune.no/helse-og-velferd/psykisk-helse-og-rus/fact-sor-gudbrandsdal/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Mandag til fredag, klokken 08.00 - 15.00"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:49:23Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"lowThreshold": {
+					"status": "accepted",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://oyer.kommune.no/helse-og-velferd/psykisk-helse-og-rus/fact-sor-gudbrandsdal/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn]",
+							"[navn] å motta oppfølging fra [navn] Sør-Gudbrandsdal trenger du [navn].",
+							"[navn] henvisningen ønsker vi å ha en samtale med personen [navn] å gi informasjon om tilbudet.",
+							"[navn] du over 18 år og bosatt i Øyer, kan du bli henvist til [navn] Sør-Gudbrandsdal.",
+							"[navn] henviser?",
+							"[navn] henviser til [navn], merket [navn]",
+							"[navn] henviser til [navn], merket [navn]",
+							"[navn] henviser internt"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:49:23Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true,
+							"reason": "needs a vedtak or a referral"
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "url:oyer.kommune.no/helse-og-velferd/psykisk-helse-og-rus/utlevering-av-brukerutstyr",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://oyer.kommune.no/helse-og-velferd/psykisk-helse-og-rus/utlevering-av-brukerutstyr/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Utlevering av brukerutstyr",
+					"origin": "unitPage",
+					"sourceUrl": "https://oyer.kommune.no/helse-og-velferd/psykisk-helse-og-rus/utlevering-av-brukerutstyr/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Utlevering av brukerutstyr"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:50:31Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "accepted",
+					"value": "61 26 81 00",
+					"role": "Sentralbord",
+					"origin": "register",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/961381185",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "961381185"
+					},
+					"fetchedAt": "2026-11-18T13:50:31Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://oyer.kommune.no/helse-og-velferd/psykisk-helse-og-rus/utlevering-av-brukerutstyr/",
+					"origin": "unitPage",
+					"sourceUrl": "https://oyer.kommune.no/helse-og-velferd/psykisk-helse-og-rus/utlevering-av-brukerutstyr/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Utlevering av brukerutstyr"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:50:31Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"openingHours": {
+					"status": "dropped",
+					"sourceUrl": "https://oyer.kommune.no/helse-og-velferd/psykisk-helse-og-rus/utlevering-av-brukerutstyr/",
+					"fetchedAt": "2026-11-18T13:50:31Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": false,
+							"onFail": "review",
+							"reason": "hours are longer than 200 characters"
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "the hours text may hold a person name"
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "url:oyer.kommune.no/kultur-idrett-og-fritid/barn-og-ungdom/opplevelseskortet",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://oyer.kommune.no/kultur-idrett-og-fritid/barn-og-ungdom/opplevelseskortet/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Opplevelseskortet",
+					"origin": "unitPage",
+					"sourceUrl": "https://oyer.kommune.no/kultur-idrett-og-fritid/barn-og-ungdom/opplevelseskortet/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Opplevelseskortet"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:51:44Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "review",
+					"value": "94 78 64 63",
+					"origin": "unitContact",
+					"sourceUrl": "https://oyer.kommune.no/kultur-idrett-og-fritid/barn-og-ungdom/opplevelseskortet/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"94 78 64 63"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:51:44Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": false,
+							"onFail": "review",
+							"reason": "3 other source(s) disagree"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "a mobile on the unit page needs its role label"
+						}
+					],
+					"reason": "agreement: 3 other source(s) disagree; safety: a mobile on the unit page needs its role label; a number next to a possible name, with no role word"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://oyer.kommune.no/kultur-idrett-og-fritid/barn-og-ungdom/opplevelseskortet/",
+					"origin": "unitPage",
+					"sourceUrl": "https://oyer.kommune.no/kultur-idrett-og-fritid/barn-og-ungdom/opplevelseskortet/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Opplevelseskortet"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:51:44Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"lowThreshold": {
+					"status": "review",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://oyer.kommune.no/kultur-idrett-og-fritid/barn-og-ungdom/opplevelseskortet/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] for barn og unge i Øyer kommune er et tilbud som gir gratis inngang på en rekke aktiviteter i Øyer og Lillehammer."
+						]
+					},
+					"fetchedAt": "2026-11-18T13:51:44Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "no quote on referral"
+						}
+					],
+					"reason": "safety: no quote on referral"
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "url:oyer.kommune.no/kultur-idrett-og-fritid/barn-og-ungdom/ungdomsklubb",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://oyer.kommune.no/kultur-idrett-og-fritid/barn-og-ungdom/ungdomsklubb/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Øyer ungdomsklubb",
+					"origin": "unitPage",
+					"sourceUrl": "https://oyer.kommune.no/kultur-idrett-og-fritid/barn-og-ungdom/ungdomsklubb/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Øyer ungdomsklubb"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:51:49Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "accepted",
+					"value": "61 26 81 00",
+					"role": "Sentralbord",
+					"origin": "register",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/961381185",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "961381185"
+					},
+					"fetchedAt": "2026-11-18T13:51:49Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://oyer.kommune.no/kultur-idrett-og-fritid/barn-og-ungdom/ungdomsklubb/",
+					"origin": "unitPage",
+					"sourceUrl": "https://oyer.kommune.no/kultur-idrett-og-fritid/barn-og-ungdom/ungdomsklubb/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Øyer ungdomsklubb"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:51:49Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"openingHours": {
+					"status": "dropped",
+					"sourceUrl": "https://oyer.kommune.no/kultur-idrett-og-fritid/barn-og-ungdom/ungdomsklubb/",
+					"fetchedAt": "2026-11-18T13:51:49Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "the hours text may hold a person name"
+				},
+				"lowThreshold": {
+					"status": "review",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://oyer.kommune.no/kultur-idrett-og-fritid/barn-og-ungdom/ungdomsklubb/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Øyer ungdomsklubb holder til på [navn] og er gratis for alle."
+						]
+					},
+					"fetchedAt": "2026-11-18T13:51:49Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "no quote on referral"
+						}
+					],
+					"reason": "safety: no quote on referral"
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [],
+				"providerType": "offentlig"
+			}
+		}
+	]
+}

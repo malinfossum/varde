@@ -1,0 +1,1606 @@
+{
+	"kommune": "3435",
+	"inputs": {
+		"extraction": "sha256:f19598f80c147377537169e623031f1fa133aff3a5b239dc6985c7891429c1e7",
+		"discover": "sha256:4623b0d2de74bef54b20f01826c33cc5aad67865055adfee882b229467c3e82e",
+		"national": "sha256:2c385dff0ec7b633a034801ed9bb00ddbba916c4059673936380cf27311ca663",
+		"curated": "sha256:c6333f8532855ba7be66e1755ad5fe921d4ec10cbdb568040b30ce943a5159d4",
+		"nklm": "2026-01-01",
+		"rules": 42
+	},
+	"units": [
+		{
+			"unitId": "org:875334832",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "875334832"
+				},
+				{
+					"kind": "page",
+					"ref": "https://norges-linforening.no/"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.nyinorge.no/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "review",
+					"value": "Ny i Norge",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.nyinorge.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Ny i Norge"
+						]
+					},
+					"fetchedAt": "2026-12-04T14:23:21Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "the page is shared by 3 units"
+				},
+				"website": {
+					"status": "review",
+					"value": "https://norges-linforening.no/",
+					"origin": "unitPage",
+					"sourceUrl": "https://norges-linforening.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] på [navn] på Hamar. KL18-21. 19.11.2026 https://norges-linforening.no/2026/[navn]-pa-[navn]-pa-hamar-kl18-21-19-11-2026/"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:43:21Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": false,
+							"onFail": "review",
+							"reason": "1 other source(s) disagree"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "agreement: 1 other source(s) disagree"
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "two or more register units share the page",
+				"suggestedCategories": [],
+				"providerType": "frivillig"
+			}
+		},
+		{
+			"unitId": "org:911749556",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "911749556"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.nyinorge.no/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "review",
+					"value": "Ny i Norge",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.nyinorge.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Ny i Norge"
+						]
+					},
+					"fetchedAt": "2026-12-04T14:23:21Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "the page is shared by 3 units"
+				},
+				"address": {
+					"status": "accepted",
+					"value": "Rustvegen 879, 2680 VÅGÅ",
+					"origin": "register",
+					"addressId": "366214936",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/911749556",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "911749556"
+					},
+					"fetchedAt": "2026-12-04T14:23:21Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.nyinorge.no/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.nyinorge.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] i [navn]"
+						]
+					},
+					"fetchedAt": "2026-12-04T14:23:21Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "found only through a kommune link",
+				"suggestedCategories": [],
+				"providerType": "frivillig"
+			}
+		},
+		{
+			"unitId": "org:913320654",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "913320654"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.traktorrock.no/"
+				}
+			],
+			"fields": {
+				"address": {
+					"status": "accepted",
+					"value": "Industrivegen 36, 2680 VÅGÅ",
+					"origin": "register",
+					"addressId": "52895602",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/913320654",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "913320654"
+					},
+					"fetchedAt": "2026-11-18T13:42:54Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.traktorrock.no/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.traktorrock.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] direktesending frå Traktorrock med"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:42:54Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no known category",
+				"suggestedCategories": [],
+				"providerType": "frivillig"
+			}
+		},
+		{
+			"unitId": "org:917890145",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "917890145"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.nyinorge.no/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "review",
+					"value": "Ny i Norge",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.nyinorge.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Ny i Norge"
+						]
+					},
+					"fetchedAt": "2026-12-04T14:23:21Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "the page is shared by 3 units"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.nyinorge.no/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.nyinorge.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] i [navn]"
+						]
+					},
+					"fetchedAt": "2026-12-04T14:23:21Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "found only through a kommune link",
+				"suggestedCategories": [],
+				"providerType": "frivillig"
+			}
+		},
+		{
+			"unitId": "org:968678086",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "968678086"
+				},
+				{
+					"kind": "page",
+					"ref": "https://kulturarv.no/"
+				}
+			],
+			"fields": {
+				"address": {
+					"status": "accepted",
+					"value": "Edvard Storms veg 26, 2680 VÅGÅ",
+					"origin": "register",
+					"addressId": "52893484",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/968678086",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "968678086"
+					},
+					"fetchedAt": "2026-11-18T13:43:03Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://kulturarv.no/",
+					"origin": "unitPage",
+					"sourceUrl": "https://kulturarv.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] kulturarv"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:43:03Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no known category",
+				"suggestedCategories": [],
+				"providerType": "frivillig"
+			}
+		},
+		{
+			"unitId": "org:990229244",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "990229244"
+				},
+				{
+					"kind": "nav",
+					"ref": "0515"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.nav.no/kontor/nav-vaga"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Nav Vågå",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.nav.no/kontor/nav-vaga",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Nav Vågå"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:39:00Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "accepted",
+					"value": "55 55 33 33",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.nav.no/kontor/nav-vaga",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Telefonnummeret til Nav er",
+							"55 55 33 33"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:39:00Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phoneHours": {
+					"status": "accepted",
+					"value": "kvardagar kl. 09:00–15:00",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.nav.no/kontor/nav-vaga",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Telefontid kvardagar kl 9–15. [navn] kontaktsenter kan hjelpe deg, eller sette deg i kontakt med [navn] ditt."
+						]
+					},
+					"fetchedAt": "2026-11-18T13:39:00Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"address": {
+					"status": "accepted",
+					"value": "Edvard Storms veg 2, 2680 Vågå",
+					"origin": "register",
+					"addressId": "52893470",
+					"sourceUrl": "https://www.nav.no/kontor/nav-vaga",
+					"evidence": {
+						"kind": "register",
+						"register": "nav",
+						"recordId": "0515"
+					},
+					"fetchedAt": "2026-11-18T13:39:00Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register nav (ownPage)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register nav"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "2 sources agree"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.nav.no/kontor/nav-vaga",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.nav.no/kontor/nav-vaga",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Nav Vågå"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:39:00Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"lowThreshold": {
+					"status": "accepted",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://www.nav.no/kontor/nav-vaga",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] finn informasjon om [navn] under [navn] http://www.nav.no/sosialhjelp/innsyn/utbetaling eller i vedtaksbrevet."
+						]
+					},
+					"fetchedAt": "2026-11-18T13:39:00Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true,
+							"reason": "needs a vedtak or a referral"
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no known category",
+				"suggestedCategories": [],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "org:993956031",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "993956031"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.njff.no/oppland/vaga"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Vågå JFF",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.njff.no/oppland/vaga",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Vågå JFF"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:21:10Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.njff.no/oppland/vaga",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.njff.no/oppland/vaga",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Vågå JFF"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:21:10Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no known category",
+				"suggestedCategories": [],
+				"providerType": "frivillig"
+			}
+		},
+		{
+			"unitId": "org:994869043",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "994869043"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.vtk.no/"
+				}
+			],
+			"fields": {
+				"website": {
+					"status": "accepted",
+					"value": "https://www.vtk.no/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.vtk.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] - [navn] lokale kraftleverandør!"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:43:14Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"lowThreshold": {
+					"status": "review",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://www.vtk.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] gratis [navn] og ein av dei rimlegaste kraftprisane i [navn] er vi eit godt alternativ for deg."
+						]
+					},
+					"fetchedAt": "2026-11-18T13:43:14Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "no quote on referral"
+						}
+					],
+					"reason": "safety: no quote on referral"
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no known category",
+				"suggestedCategories": [],
+				"providerType": "frivillig"
+			}
+		},
+		{
+			"unitId": "org:996350878",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "996350878"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.jfehk.no/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Jotunfjell-Fjordane Elghundklubb",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.jfehk.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Jotunfjell-Fjordane Elghundklubb"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:42:42Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.jfehk.no/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.jfehk.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Jotunfjell-Fjordane Elghundklubb"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:42:42Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no known category",
+				"suggestedCategories": [],
+				"providerType": "frivillig"
+			}
+		},
+		{
+			"unitId": "url:vaga.kommune.no/helse/legetenester-og-akutt-helsehjelp/legevakt",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.vaga.kommune.no/helse/legetenester-og-akutt-helsehjelp/legevakt/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Legevakt",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.vaga.kommune.no/helse/legetenester-og-akutt-helsehjelp/legevakt/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Legevakt"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:49:38Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.vaga.kommune.no/helse/legetenester-og-akutt-helsehjelp/legevakt/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.vaga.kommune.no/helse/legetenester-og-akutt-helsehjelp/legevakt/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Legevakt"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:49:38Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [
+					"nodtjenester"
+				],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "url:vaga.kommune.no/kommunen/alle-einingar/interkommunale-samarbeid/barneverntenesta-sel-lom-skjak-og-vaga",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.vaga.kommune.no/kommunen/alle-einingar/interkommunale-samarbeid/barneverntenesta-sel-lom-skjak-og-vaga/"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.vaga.kommune.no/kommunen/alle-einingar/interkommunale-samarbeid/barneverntenesta-sel-lom-skjak-og-vaga/"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.vaga.kommune.no/kommunen/alle-einingar/interkommunale-samarbeid/barneverntenesta-sel-lom-skjak-og-vaga/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "review",
+					"value": "Barneverntenesta Sel, Lom, Skjåk og Vågå",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.vaga.kommune.no/kommunen/alle-einingar/interkommunale-samarbeid/barneverntenesta-sel-lom-skjak-og-vaga/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Barneverntenesta Sel, Lom, Skjåk og Vågå"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:43:50Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "the page is shared by 3 units"
+				},
+				"phone": {
+					"status": "accepted",
+					"value": "61 29 36 00",
+					"role": "Sentralbord",
+					"origin": "register",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/939607706",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "939607706"
+					},
+					"fetchedAt": "2026-11-18T13:43:50Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.vaga.kommune.no/kommunen/alle-einingar/interkommunale-samarbeid/barneverntenesta-sel-lom-skjak-og-vaga/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.vaga.kommune.no/kommunen/alle-einingar/interkommunale-samarbeid/barneverntenesta-sel-lom-skjak-og-vaga/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Barneverntenesta Sel, Lom, Skjåk og Vågå"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:43:50Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [
+					"familie-og-barn"
+				],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "url:vaga.kommune.no/kommunen/alle-einingar/interkommunale-samarbeid/barneverntenesta-sel-lom-skjak-og-vaga/om-barneverntenesta",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.vaga.kommune.no/kommunen/alle-einingar/interkommunale-samarbeid/barneverntenesta-sel-lom-skjak-og-vaga/om-barneverntenesta/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Om barneverntenesta",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.vaga.kommune.no/kommunen/alle-einingar/interkommunale-samarbeid/barneverntenesta-sel-lom-skjak-og-vaga/om-barneverntenesta/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Om barneverntenesta"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:52:03Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "accepted",
+					"value": "61 29 36 00",
+					"role": "Sentralbord",
+					"origin": "register",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/939607706",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "939607706"
+					},
+					"fetchedAt": "2026-11-18T13:52:03Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.vaga.kommune.no/kommunen/alle-einingar/interkommunale-samarbeid/barneverntenesta-sel-lom-skjak-og-vaga/om-barneverntenesta/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.vaga.kommune.no/kommunen/alle-einingar/interkommunale-samarbeid/barneverntenesta-sel-lom-skjak-og-vaga/om-barneverntenesta/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Om barneverntenesta"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:52:03Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [
+					"familie-og-barn"
+				],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "url:vaga.kommune.no/kommunen/alle-einingar/interkommunale-samarbeid/gudbrandsdal-krisesenter",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.vaga.kommune.no/kommunen/alle-einingar/interkommunale-samarbeid/gudbrandsdal-krisesenter/"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.vaga.kommune.no/kommunen/alle-einingar/interkommunale-samarbeid/gudbrandsdal-krisesenter/"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.vaga.kommune.no/kommunen/alle-einingar/interkommunale-samarbeid/gudbrandsdal-krisesenter/"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.vaga.kommune.no/kommunen/alle-einingar/interkommunale-samarbeid/gudbrandsdal-krisesenter/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "review",
+					"value": "Gudbrandsdal krisesenter",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.vaga.kommune.no/kommunen/alle-einingar/interkommunale-samarbeid/gudbrandsdal-krisesenter/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Gudbrandsdal krisesenter"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:46:07Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "the page is shared by 4 units"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.vaga.kommune.no/kommunen/alle-einingar/interkommunale-samarbeid/gudbrandsdal-krisesenter/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.vaga.kommune.no/kommunen/alle-einingar/interkommunale-samarbeid/gudbrandsdal-krisesenter/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Gudbrandsdal krisesenter"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:46:07Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"lowThreshold": {
+					"status": "review",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://www.vaga.kommune.no/kommunen/alle-einingar/interkommunale-samarbeid/gudbrandsdal-krisesenter/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] er gratis og tilgjengeleg for alle som treng eit trygt opphald i kortare periodar, uavhengig av kjønn og alder.",
+							"[navn] - gratis - alle dagar"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:46:07Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "no quote on referral"
+						}
+					],
+					"reason": "safety: no quote on referral"
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [
+					"vold-og-overgrep",
+					"nodtjenester"
+				],
+				"providerType": "offentlig"
+			}
+		}
+	]
+}

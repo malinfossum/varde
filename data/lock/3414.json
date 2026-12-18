@@ -1,0 +1,7572 @@
+{
+	"kommune": "3414",
+	"inputs": {
+		"extraction": "sha256:e746af93f967ac2df9ec2f6f54f41f8e6519cfdb85d64387c5897c1d00d48643",
+		"discover": "sha256:411c088b1621e8ef8f89afc6e7378a77fc85f99a79e6b33d7c8879d07728e452",
+		"national": "sha256:2c385dff0ec7b633a034801ed9bb00ddbba916c4059673936380cf27311ca663",
+		"curated": "sha256:12db817d4c69182d3610ea7da248b9d96734480f3a77708778d22c2137552b35",
+		"nklm": "2026-01-01",
+		"rules": 42
+	},
+	"units": [
+		{
+			"unitId": "adr:111086765:frisklivssentralen-og-fysio-og-ergoterapitjenesten",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.nord-odal.kommune.no/helse-sosial-familie/friskliv-fysio-ergoterapi/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Frisklivssentralen og fysio- og ergoterapitjenesten",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.nord-odal.kommune.no/helse-sosial-familie/friskliv-fysio-ergoterapi/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Frisklivssentralen og fysio- og ergoterapitjenesten"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:35:06Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "review",
+					"value": "913 35 858",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.nord-odal.kommune.no/helse-sosial-familie/friskliv-fysio-ergoterapi/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"913 35 858"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:35:06Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": false,
+							"onFail": "review",
+							"reason": "5 other source(s) disagree"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "a mobile on the unit page needs its role label"
+						}
+					],
+					"reason": "agreement: 5 other source(s) disagree; safety: a mobile on the unit page needs its role label; a number next to a possible name, with no role word"
+				},
+				"address": {
+					"status": "dropped",
+					"sourceUrl": "https://www.nord-odal.kommune.no/helse-sosial-familie/friskliv-fysio-ergoterapi/",
+					"fetchedAt": "2026-11-18T13:35:06Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": false,
+							"onFail": "drop",
+							"reason": "no quote holds the value"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "grounding: no quote holds the value"
+				},
+				"email": {
+					"status": "dropped",
+					"sourceUrl": "https://www.nord-odal.kommune.no/helse-sosial-familie/friskliv-fysio-ergoterapi/",
+					"fetchedAt": "2026-11-18T13:35:06Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": false,
+							"onFail": "review",
+							"reason": "3 other source(s) disagree"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "drop",
+							"reason": "the email may be a person's own"
+						}
+					],
+					"reason": "safety: the email may be a person's own"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.nord-odal.kommune.no/helse-sosial-familie/friskliv-fysio-ergoterapi/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.nord-odal.kommune.no/helse-sosial-familie/friskliv-fysio-ergoterapi/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] og fysio- og ergoterapitjenesten"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:35:06Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"lowThreshold": {
+					"status": "accepted",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://www.nord-odal.kommune.no/helse-sosial-familie/friskliv-fysio-ergoterapi/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] til kommunale fysioterpeuter/ergoterapeut finner du under skjemar."
+						]
+					},
+					"fetchedAt": "2026-11-18T13:35:06Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true,
+							"reason": "needs a vedtak or a referral"
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "adr:111087030:barnekoordinator",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.nord-odal.kommune.no/helse-sosial-familie/barn-unge-familie/barnekoordinator/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Barnekoordinator",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.nord-odal.kommune.no/helse-sosial-familie/barn-unge-familie/barnekoordinator/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Barnekoordinator"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:32:51Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "review",
+					"value": "62978100",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.nord-odal.kommune.no/helse-sosial-familie/barn-unge-familie/barnekoordinator/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"62978100"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:32:51Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "a number next to a possible name, with no role word"
+				},
+				"address": {
+					"status": "dropped",
+					"sourceUrl": "https://www.nord-odal.kommune.no/helse-sosial-familie/barn-unge-familie/barnekoordinator/",
+					"fetchedAt": "2026-11-18T13:32:51Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": false,
+							"onFail": "drop",
+							"reason": "no quote holds the value"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "grounding: no quote holds the value"
+				},
+				"email": {
+					"status": "accepted",
+					"value": "postmottak@nord-odal.kommune.no",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.nord-odal.kommune.no/helse-sosial-familie/barn-unge-familie/barnekoordinator/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] e-post postmottak@nord-odal.kommune.no"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:32:51Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.nord-odal.kommune.no/helse-sosial-familie/barn-unge-familie/barnekoordinator/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.nord-odal.kommune.no/helse-sosial-familie/barn-unge-familie/barnekoordinator/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Barnekoordinator"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:32:51Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"lowThreshold": {
+					"status": "accepted",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://www.nord-odal.kommune.no/helse-sosial-familie/barn-unge-familie/barnekoordinator/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] for helse- og omsorgstjenester https://skjema.nord-odal.kommune.no/dialogue/NOK010/",
+							"[navn] om koordinator, barnekoordinator og individuell plan leveres digitalt https://skjema.nord-odal.kommune.no/dialogue/NOK010/"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:32:51Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true,
+							"reason": "the service itself costs money"
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "adr:111087030:beredskap-og-krise",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.nord-odal.kommune.no/politikk-organisasjon/beredskap-krise/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Beredskap og krise",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.nord-odal.kommune.no/politikk-organisasjon/beredskap-krise/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Beredskap og krise"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:42:17Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "review",
+					"value": "62978100",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.nord-odal.kommune.no/politikk-organisasjon/beredskap-krise/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"62978100"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:42:17Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": false,
+							"onFail": "review",
+							"reason": "2 other source(s) disagree"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "agreement: 2 other source(s) disagree; a number next to a possible name, with no role word"
+				},
+				"address": {
+					"status": "dropped",
+					"sourceUrl": "https://www.nord-odal.kommune.no/politikk-organisasjon/beredskap-krise/",
+					"fetchedAt": "2026-11-18T13:42:17Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": false,
+							"onFail": "drop",
+							"reason": "no quote holds the value"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "grounding: no quote holds the value"
+				},
+				"email": {
+					"status": "review",
+					"value": "postmottak@nord-odal.kommune.no",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.nord-odal.kommune.no/politikk-organisasjon/beredskap-krise/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] e-post postmottak@nord-odal.kommune.no"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:42:17Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": false,
+							"onFail": "review",
+							"reason": "3 other source(s) disagree"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "agreement: 3 other source(s) disagree"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.nord-odal.kommune.no/politikk-organisasjon/beredskap-krise/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.nord-odal.kommune.no/politikk-organisasjon/beredskap-krise/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Beredskap og krise"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:42:17Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "adr:111087030:flyktninger-og-innvandrere",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.nord-odal.kommune.no/barnehage-skole/voksenopplaring/flyktninger-innvandrere/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Flyktninger og innvandrere",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.nord-odal.kommune.no/barnehage-skole/voksenopplaring/flyktninger-innvandrere/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Flyktninger og innvandrere"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:32:24Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "review",
+					"value": "62978100",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.nord-odal.kommune.no/barnehage-skole/voksenopplaring/flyktninger-innvandrere/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"62978100"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:32:24Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "a number next to a possible name, with no role word"
+				},
+				"address": {
+					"status": "dropped",
+					"sourceUrl": "https://www.nord-odal.kommune.no/barnehage-skole/voksenopplaring/flyktninger-innvandrere/",
+					"fetchedAt": "2026-11-18T13:32:24Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": false,
+							"onFail": "drop",
+							"reason": "no quote holds the value"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "grounding: no quote holds the value"
+				},
+				"email": {
+					"status": "review",
+					"value": "postmottak@nord-odal.kommune.no",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.nord-odal.kommune.no/barnehage-skole/voksenopplaring/flyktninger-innvandrere/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] e-post postmottak@nord-odal.kommune.no"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:32:24Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": false,
+							"onFail": "review",
+							"reason": "2 other source(s) disagree"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "agreement: 2 other source(s) disagree"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.nord-odal.kommune.no/barnehage-skole/voksenopplaring/flyktninger-innvandrere/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.nord-odal.kommune.no/barnehage-skole/voksenopplaring/flyktninger-innvandrere/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Flyktninger og innvandrere"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:32:24Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "adr:111087030:individuell-plan",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.nord-odal.kommune.no/helse-sosial-familie/sok-om-tjenester-og-tilbud/koordinerende-enhet/individuell-plan/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Individuell plan",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.nord-odal.kommune.no/helse-sosial-familie/sok-om-tjenester-og-tilbud/koordinerende-enhet/individuell-plan/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Individuell plan"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:38:13Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "review",
+					"value": "62 97 81 00",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.nord-odal.kommune.no/helse-sosial-familie/sok-om-tjenester-og-tilbud/koordinerende-enhet/individuell-plan/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"62 97 81 00"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:38:13Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": false,
+							"onFail": "review",
+							"reason": "1 other source(s) disagree"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "agreement: 1 other source(s) disagree; a number next to a possible name, with no role word"
+				},
+				"address": {
+					"status": "dropped",
+					"sourceUrl": "https://www.nord-odal.kommune.no/helse-sosial-familie/sok-om-tjenester-og-tilbud/koordinerende-enhet/individuell-plan/",
+					"fetchedAt": "2026-11-18T13:38:13Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": false,
+							"onFail": "drop",
+							"reason": "no quote holds the value"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "grounding: no quote holds the value"
+				},
+				"email": {
+					"status": "review",
+					"value": "postmottak@nord-odal.kommune.no",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.nord-odal.kommune.no/helse-sosial-familie/sok-om-tjenester-og-tilbud/koordinerende-enhet/individuell-plan/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] e-post postmottak@nord-odal.kommune.no"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:38:13Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": false,
+							"onFail": "review",
+							"reason": "1 other source(s) disagree"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "agreement: 1 other source(s) disagree"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.nord-odal.kommune.no/helse-sosial-familie/sok-om-tjenester-og-tilbud/koordinerende-enhet/individuell-plan/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.nord-odal.kommune.no/helse-sosial-familie/sok-om-tjenester-og-tilbud/koordinerende-enhet/individuell-plan/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Individuell plan"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:38:13Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "adr:111087030:jan-martin-mollers-minnefond",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.nord-odal.kommune.no/helse-sosial-familie/tjenester-personer-nedsatt-funksjonsevne/jan-martin-mollers-minnefond/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Jan Martin Møllers minnefond",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.nord-odal.kommune.no/helse-sosial-familie/tjenester-personer-nedsatt-funksjonsevne/jan-martin-mollers-minnefond/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Jan Martin Møllers minnefond"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:39:38Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "review",
+					"value": "62978100",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.nord-odal.kommune.no/helse-sosial-familie/tjenester-personer-nedsatt-funksjonsevne/jan-martin-mollers-minnefond/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"62978100"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:39:38Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "a number next to a possible name, with no role word"
+				},
+				"address": {
+					"status": "dropped",
+					"sourceUrl": "https://www.nord-odal.kommune.no/helse-sosial-familie/tjenester-personer-nedsatt-funksjonsevne/jan-martin-mollers-minnefond/",
+					"fetchedAt": "2026-11-18T13:39:38Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": false,
+							"onFail": "drop",
+							"reason": "no quote holds the value"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "grounding: no quote holds the value"
+				},
+				"email": {
+					"status": "accepted",
+					"value": "postmottak@nord-odal.kommune.no",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.nord-odal.kommune.no/helse-sosial-familie/tjenester-personer-nedsatt-funksjonsevne/jan-martin-mollers-minnefond/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] e-post postmottak@nord-odal.kommune.no"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:39:38Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.nord-odal.kommune.no/helse-sosial-familie/tjenester-personer-nedsatt-funksjonsevne/jan-martin-mollers-minnefond/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.nord-odal.kommune.no/helse-sosial-familie/tjenester-personer-nedsatt-funksjonsevne/jan-martin-mollers-minnefond/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Jan Martin Møllers minnefond"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:39:38Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"lowThreshold": {
+					"status": "accepted",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://www.nord-odal.kommune.no/helse-sosial-familie/tjenester-personer-nedsatt-funksjonsevne/jan-martin-mollers-minnefond/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] søknadsskjema https://skjema.nord-odal.kommune.no/dialogue/NOK024/",
+							"1 110 335,-.",
+							"[navn] søknadsskjema http://skjema.nord-odal.kommune.no/dialogue/NOK024/"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:39:38Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true,
+							"reason": "the service itself costs money"
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "adr:111087030:kommunal-bolig",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.nord-odal.kommune.no/helse-sosial-familie/sosiale-tjenester-nav-odal/kommunal-bolig/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Kommunal bolig",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.nord-odal.kommune.no/helse-sosial-familie/sosiale-tjenester-nav-odal/kommunal-bolig/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Kommunal bolig"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:38:29Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "review",
+					"value": "62978100",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.nord-odal.kommune.no/helse-sosial-familie/sosiale-tjenester-nav-odal/kommunal-bolig/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"62978100"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:38:29Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": false,
+							"onFail": "review",
+							"reason": "2 other source(s) disagree"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "agreement: 2 other source(s) disagree; a number next to a possible name, with no role word"
+				},
+				"address": {
+					"status": "dropped",
+					"sourceUrl": "https://www.nord-odal.kommune.no/helse-sosial-familie/sosiale-tjenester-nav-odal/kommunal-bolig/",
+					"fetchedAt": "2026-11-18T13:38:29Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": false,
+							"onFail": "drop",
+							"reason": "no quote holds the value"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "grounding: no quote holds the value"
+				},
+				"email": {
+					"status": "review",
+					"value": "postmottak@nord-odal.kommune.no",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.nord-odal.kommune.no/helse-sosial-familie/sosiale-tjenester-nav-odal/kommunal-bolig/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] e-post postmottak@nord-odal.kommune.no"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:38:29Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": false,
+							"onFail": "review",
+							"reason": "2 other source(s) disagree"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "agreement: 2 other source(s) disagree"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.nord-odal.kommune.no/helse-sosial-familie/sosiale-tjenester-nav-odal/kommunal-bolig/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.nord-odal.kommune.no/helse-sosial-familie/sosiale-tjenester-nav-odal/kommunal-bolig/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Kommunal bolig"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:38:29Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "adr:111087030:koordinerende-enhet-for-habiliterings-og-rehabiliteringstjenesten-i-nord-odal-kommune",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.nord-odal.kommune.no/helse-sosial-familie/sok-om-tjenester-og-tilbud/koordinerende-enhet/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Koordinerende enhet for habiliterings- og rehabiliteringstjenesten i Nord-Odal kommune",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.nord-odal.kommune.no/helse-sosial-familie/sok-om-tjenester-og-tilbud/koordinerende-enhet/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Koordinerende enhet for habiliterings- og rehabiliteringstjenesten i Nord-Odal kommune"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:38:08Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "review",
+					"value": "62 97 81 00",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.nord-odal.kommune.no/helse-sosial-familie/sok-om-tjenester-og-tilbud/koordinerende-enhet/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"62 97 81 00"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:38:08Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": false,
+							"onFail": "review",
+							"reason": "1 other source(s) disagree"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "agreement: 1 other source(s) disagree; a number next to a possible name, with no role word"
+				},
+				"address": {
+					"status": "dropped",
+					"sourceUrl": "https://www.nord-odal.kommune.no/helse-sosial-familie/sok-om-tjenester-og-tilbud/koordinerende-enhet/",
+					"fetchedAt": "2026-11-18T13:38:08Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": false,
+							"onFail": "drop",
+							"reason": "no quote holds the value"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "grounding: no quote holds the value"
+				},
+				"email": {
+					"status": "review",
+					"value": "postmottak@nord-odal.kommune.no",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.nord-odal.kommune.no/helse-sosial-familie/sok-om-tjenester-og-tilbud/koordinerende-enhet/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] e-post postmottak@nord-odal.kommune.no"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:38:08Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": false,
+							"onFail": "review",
+							"reason": "1 other source(s) disagree"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "agreement: 1 other source(s) disagree"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.nord-odal.kommune.no/helse-sosial-familie/sok-om-tjenester-og-tilbud/koordinerende-enhet/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.nord-odal.kommune.no/helse-sosial-familie/sok-om-tjenester-og-tilbud/koordinerende-enhet/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Koordinerende enhet for habiliterings- og rehabiliteringstjenesten i Nord-Odal kommune"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:38:08Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "adr:111087030:parorende",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.nord-odal.kommune.no/helse-sosial-familie/parorende/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Pårørende",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.nord-odal.kommune.no/helse-sosial-familie/parorende/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Pårørende"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:37:04Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "review",
+					"value": "62 97 81 00",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.nord-odal.kommune.no/helse-sosial-familie/parorende/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"62 97 81 00"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:37:04Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "a number next to a possible name, with no role word"
+				},
+				"address": {
+					"status": "dropped",
+					"sourceUrl": "https://www.nord-odal.kommune.no/helse-sosial-familie/parorende/",
+					"fetchedAt": "2026-11-18T13:37:04Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": false,
+							"onFail": "drop",
+							"reason": "no quote holds the value"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "grounding: no quote holds the value"
+				},
+				"email": {
+					"status": "accepted",
+					"value": "postmottak@nord-odal.kommune.no",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.nord-odal.kommune.no/helse-sosial-familie/parorende/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] e-post postmottak@nord-odal.kommune.no"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:37:04Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.nord-odal.kommune.no/helse-sosial-familie/parorende/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.nord-odal.kommune.no/helse-sosial-familie/parorende/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Pårørende"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:37:04Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "adr:111087030:tildeling-av-helsetjenester",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.nord-odal.kommune.no/helse-sosial-familie/tildelingsteam/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Tildeling av helsetjenester",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.nord-odal.kommune.no/helse-sosial-familie/tildelingsteam/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Tildeling av helsetjenester"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:39:11Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "review",
+					"value": "62 97 81 00",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.nord-odal.kommune.no/helse-sosial-familie/tildelingsteam/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"62 97 81 00"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:39:11Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": false,
+							"onFail": "review",
+							"reason": "1 other source(s) disagree"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "agreement: 1 other source(s) disagree; a number next to a possible name, with no role word"
+				},
+				"address": {
+					"status": "dropped",
+					"sourceUrl": "https://www.nord-odal.kommune.no/helse-sosial-familie/tildelingsteam/",
+					"fetchedAt": "2026-11-18T13:39:11Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": false,
+							"onFail": "drop",
+							"reason": "no quote holds the value"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "grounding: no quote holds the value"
+				},
+				"email": {
+					"status": "dropped",
+					"sourceUrl": "https://www.nord-odal.kommune.no/helse-sosial-familie/tildelingsteam/",
+					"fetchedAt": "2026-11-18T13:39:11Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "drop",
+							"reason": "the email may be a person's own"
+						}
+					],
+					"reason": "safety: the email may be a person's own"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.nord-odal.kommune.no/helse-sosial-familie/tildelingsteam/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.nord-odal.kommune.no/helse-sosial-familie/tildelingsteam/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] av helsetjenester"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:39:11Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"lowThreshold": {
+					"status": "accepted",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://www.nord-odal.kommune.no/helse-sosial-familie/tildelingsteam/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] for helse- og omsorgstjenester https://skjema.nord-odal.kommune.no/dialogue/NOK010/",
+							"[navn] om helse- og omsorgstjenester digitalt https://skjema.nord-odal.kommune.no/dialogue/NOK010/"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:39:11Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true,
+							"reason": "the service itself costs money"
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "adr:111089612:solheim-sykehjem",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.nord-odal.kommune.no/helse-sosial-familie/sykehjemmene/solheim-sykehjem/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Solheim sykehjem",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.nord-odal.kommune.no/helse-sosial-familie/sykehjemmene/solheim-sykehjem/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Solheim sykehjem"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:38:55Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "review",
+					"value": "62 97 81 00",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.nord-odal.kommune.no/helse-sosial-familie/sykehjemmene/solheim-sykehjem/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"62 97 81 00"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:38:55Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": false,
+							"onFail": "review",
+							"reason": "1 other source(s) disagree"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "agreement: 1 other source(s) disagree; a number next to a possible name, with no role word"
+				},
+				"address": {
+					"status": "dropped",
+					"sourceUrl": "https://www.nord-odal.kommune.no/helse-sosial-familie/sykehjemmene/solheim-sykehjem/",
+					"fetchedAt": "2026-11-18T13:38:55Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": false,
+							"onFail": "drop",
+							"reason": "no quote holds the value"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "grounding: no quote holds the value"
+				},
+				"email": {
+					"status": "review",
+					"value": "postmottak@nord-odal.kommune.no",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.nord-odal.kommune.no/helse-sosial-familie/sykehjemmene/solheim-sykehjem/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] e-post postmottak@nord-odal.kommune.no"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:38:55Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": false,
+							"onFail": "review",
+							"reason": "1 other source(s) disagree"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "agreement: 1 other source(s) disagree"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.nord-odal.kommune.no/helse-sosial-familie/sykehjemmene/solheim-sykehjem/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.nord-odal.kommune.no/helse-sosial-familie/sykehjemmene/solheim-sykehjem/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Solheim sykehjem"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:38:55Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "adr:111090064:aktuelt",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.nord-odal.kommune.no/helse-sosial-familie/nord-odal-legesenter/aktuelt/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Aktuelt",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.nord-odal.kommune.no/helse-sosial-familie/nord-odal-legesenter/aktuelt/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Aktuelt"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:36:16Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "review",
+					"value": "62 97 82 00",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.nord-odal.kommune.no/helse-sosial-familie/nord-odal-legesenter/aktuelt/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"62 97 82 00"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:36:16Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "a number next to a possible name, with no role word"
+				},
+				"address": {
+					"status": "dropped",
+					"sourceUrl": "https://www.nord-odal.kommune.no/helse-sosial-familie/nord-odal-legesenter/aktuelt/",
+					"fetchedAt": "2026-11-18T13:36:16Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": false,
+							"onFail": "drop",
+							"reason": "no quote holds the value"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "grounding: no quote holds the value"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.nord-odal.kommune.no/helse-sosial-familie/nord-odal-legesenter/aktuelt/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.nord-odal.kommune.no/helse-sosial-familie/nord-odal-legesenter/aktuelt/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Aktuelt"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:36:16Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"openingHours": {
+					"status": "dropped",
+					"sourceUrl": "https://www.nord-odal.kommune.no/helse-sosial-familie/nord-odal-legesenter/aktuelt/",
+					"fetchedAt": "2026-11-18T13:36:16Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": false,
+							"onFail": "review",
+							"reason": "hours are longer than 200 characters"
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "the hours text may hold a person name"
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "adr:111090064:kontakt",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.nord-odal.kommune.no/helse-sosial-familie/nord-odal-legesenter/kontakt/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Kontakt",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.nord-odal.kommune.no/helse-sosial-familie/nord-odal-legesenter/kontakt/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Kontakt"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:36:26Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "review",
+					"value": "62 97 82 00",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.nord-odal.kommune.no/helse-sosial-familie/nord-odal-legesenter/kontakt/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"62 97 82 00"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:36:26Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "a number next to a possible name, with no role word"
+				},
+				"address": {
+					"status": "dropped",
+					"sourceUrl": "https://www.nord-odal.kommune.no/helse-sosial-familie/nord-odal-legesenter/kontakt/",
+					"fetchedAt": "2026-11-18T13:36:26Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": false,
+							"onFail": "drop",
+							"reason": "no quote holds the value"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "grounding: no quote holds the value"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.nord-odal.kommune.no/helse-sosial-familie/nord-odal-legesenter/kontakt/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.nord-odal.kommune.no/helse-sosial-familie/nord-odal-legesenter/kontakt/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Kontakt"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:36:26Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"openingHours": {
+					"status": "dropped",
+					"sourceUrl": "https://www.nord-odal.kommune.no/helse-sosial-familie/nord-odal-legesenter/kontakt/",
+					"fetchedAt": "2026-11-18T13:36:26Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": false,
+							"onFail": "review",
+							"reason": "hours are longer than 200 characters"
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "the hours text may hold a person name"
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "adr:111090064:legevakt",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.nord-odal.kommune.no/helse-sosial-familie/nord-odal-legesenter/legevakt/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Legevakt",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.nord-odal.kommune.no/helse-sosial-familie/nord-odal-legesenter/legevakt/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Legevakt"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:36:31Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "review",
+					"value": "62 97 82 00",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.nord-odal.kommune.no/helse-sosial-familie/nord-odal-legesenter/legevakt/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"62 97 82 00"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:36:31Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "a number next to a possible name, with no role word"
+				},
+				"address": {
+					"status": "dropped",
+					"sourceUrl": "https://www.nord-odal.kommune.no/helse-sosial-familie/nord-odal-legesenter/legevakt/",
+					"fetchedAt": "2026-11-18T13:36:31Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": false,
+							"onFail": "drop",
+							"reason": "no quote holds the value"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": false,
+							"onFail": "review",
+							"reason": "1 other source(s) disagree"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "grounding: no quote holds the value"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.nord-odal.kommune.no/helse-sosial-familie/nord-odal-legesenter/legevakt/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.nord-odal.kommune.no/helse-sosial-familie/nord-odal-legesenter/legevakt/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Legevakt"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:36:31Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [
+					"nodtjenester"
+				],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "adr:111090064:nord-odal-legesenter",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.nord-odal.kommune.no/helse-sosial-familie/nord-odal-legesenter/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Nord-Odal legesenter",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.nord-odal.kommune.no/helse-sosial-familie/nord-odal-legesenter/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Nord-Odal legesenter"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:36:05Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "review",
+					"value": "62 97 82 00",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.nord-odal.kommune.no/helse-sosial-familie/nord-odal-legesenter/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"62 97 82 00"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:36:05Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "a number next to a possible name, with no role word"
+				},
+				"address": {
+					"status": "dropped",
+					"sourceUrl": "https://www.nord-odal.kommune.no/helse-sosial-familie/nord-odal-legesenter/",
+					"fetchedAt": "2026-11-18T13:36:05Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": false,
+							"onFail": "drop",
+							"reason": "no quote holds the value"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "grounding: no quote holds the value"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.nord-odal.kommune.no/helse-sosial-familie/nord-odal-legesenter/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.nord-odal.kommune.no/helse-sosial-familie/nord-odal-legesenter/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Nord-Odal legesenter"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:36:05Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"openingHours": {
+					"status": "review",
+					"value": "Åpningstider resepsjon, Mandag: kl. 09:00–15:00 (stengt kl. 12:15–13:30), Tirsdag: kl. 09:00–15:00 (stengt kl. 12:15–13:30), Onsdag: kl. 09:00–15:00 (stengt kl. 12:15–13:30), Torsdag: kl. 09:30–15:00 (stengt kl. 12:15–13:30), Fredag: kl. 09:00–15:00 (stengt kl. 12:15–13:30), Åpningstider telefon, Mandag: kl. 08:30–14:30 (stengt kl. 11:30–13:00), Tirsdag: kl. 08:30–14:30 (stengt kl. 11:30–13:00), Onsdag: kl. 08:30–14:30 (stengt kl. 11:30–13:00), Torsdag: kl. 09:00–14:30 (stengt kl. 11:30–13:00), Fredag: kl. 08:30–14:30 (stengt kl. 11:30–13:00)",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.nord-odal.kommune.no/helse-sosial-familie/nord-odal-legesenter/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Åpningstider resepsjon",
+							"Mandag: 09.00-15.00 (stengt 12.15-13.30)",
+							"Tirsdag: 09.00-15.00 (stengt 12.15-13.30)",
+							"Onsdag: 09.00-15.00 (stengt 12.15-13.30)",
+							"Torsdag: 09.30-15.00 (stengt 12.15-13.30)",
+							"Fredag: 09.00-15.00 (stengt 12.15-13.30)",
+							"Åpningstider telefon",
+							"Mandag: 08.30–14.30 (stengt 11.30–13.00)",
+							"Tirsdag: 08.30–14.30 (stengt 11.30–13.00)",
+							"Onsdag: 08.30–14.30 (stengt 11.30–13.00)",
+							"Torsdag: 09.00–14.30 (stengt 11.30–13.00)",
+							"Fredag: 08.30–14.30 (stengt 11.30–13.00)"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:36:05Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": false,
+							"onFail": "review",
+							"reason": "hours are longer than 200 characters"
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "validity: hours are longer than 200 characters; the hours are longer than 200 characters"
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "adr:111090064:selvbetjening",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.nord-odal.kommune.no/helse-sosial-familie/nord-odal-legesenter/selvbetjening/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Selvbetjening",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.nord-odal.kommune.no/helse-sosial-familie/nord-odal-legesenter/selvbetjening/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Selvbetjening"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:36:47Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "review",
+					"value": "62 97 82 00",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.nord-odal.kommune.no/helse-sosial-familie/nord-odal-legesenter/selvbetjening/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"62 97 82 00"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:36:47Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "a number next to a possible name, with no role word"
+				},
+				"address": {
+					"status": "dropped",
+					"sourceUrl": "https://www.nord-odal.kommune.no/helse-sosial-familie/nord-odal-legesenter/selvbetjening/",
+					"fetchedAt": "2026-11-18T13:36:47Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": false,
+							"onFail": "drop",
+							"reason": "no quote holds the value"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "grounding: no quote holds the value"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.nord-odal.kommune.no/helse-sosial-familie/nord-odal-legesenter/selvbetjening/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.nord-odal.kommune.no/helse-sosial-familie/nord-odal-legesenter/selvbetjening/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Selvbetjening"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:36:47Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "adr:111090206:kjokken",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.nord-odal.kommune.no/helse-sosial-familie/sykehjemmene/kjokken/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Kjøkken",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.nord-odal.kommune.no/helse-sosial-familie/sykehjemmene/kjokken/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Kjøkken"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:38:39Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "review",
+					"value": "62 97 81 00",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.nord-odal.kommune.no/helse-sosial-familie/sykehjemmene/kjokken/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"62 97 81 00"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:38:39Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": false,
+							"onFail": "review",
+							"reason": "2 other source(s) disagree"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "agreement: 2 other source(s) disagree; a number next to a possible name, with no role word"
+				},
+				"address": {
+					"status": "dropped",
+					"sourceUrl": "https://www.nord-odal.kommune.no/helse-sosial-familie/sykehjemmene/kjokken/",
+					"fetchedAt": "2026-11-18T13:38:39Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": false,
+							"onFail": "drop",
+							"reason": "no quote holds the value"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "grounding: no quote holds the value"
+				},
+				"email": {
+					"status": "review",
+					"value": "postmottak@nord-odal.kommune.no",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.nord-odal.kommune.no/helse-sosial-familie/sykehjemmene/kjokken/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] e-post postmottak@nord-odal.kommune.no"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:38:39Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": false,
+							"onFail": "review",
+							"reason": "2 other source(s) disagree"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "agreement: 2 other source(s) disagree"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.nord-odal.kommune.no/helse-sosial-familie/sykehjemmene/kjokken/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.nord-odal.kommune.no/helse-sosial-familie/sykehjemmene/kjokken/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Kjøkken"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:38:39Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"lowThreshold": {
+					"status": "accepted",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://www.nord-odal.kommune.no/helse-sosial-familie/sykehjemmene/kjokken/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] [navn] helse- og omsorgstjenester https://skjema.nord-odal.kommune.no/dialogue/NOK010/",
+							"[navn] 125,- [navn] middag",
+							"[navn] 31,- [navn] dessert eller suppe",
+							"[navn] å bestille matombringing må man fylle ut [navn] [navn] kommunale helse- og omsorgstjenester https://skjema.nord-odal.kommune.no/dialogue/NOK010/, ved å logge inn med [navn]."
+						]
+					},
+					"fetchedAt": "2026-11-18T13:38:39Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true,
+							"reason": "the service itself costs money"
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "adr:111090206:nord-odal-sykehjem",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.nord-odal.kommune.no/helse-sosial-familie/sykehjemmene/nord-odal-sykehjem/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Nord-Odal sykehjem",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.nord-odal.kommune.no/helse-sosial-familie/sykehjemmene/nord-odal-sykehjem/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Nord-Odal sykehjem"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:38:44Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "review",
+					"value": "477 92 292",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.nord-odal.kommune.no/helse-sosial-familie/sykehjemmene/nord-odal-sykehjem/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"477 92 292"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:38:44Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": false,
+							"onFail": "review",
+							"reason": "2 other source(s) disagree"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "a mobile on the unit page needs its role label"
+						}
+					],
+					"reason": "agreement: 2 other source(s) disagree; safety: a mobile on the unit page needs its role label; a number next to a possible name, with no role word"
+				},
+				"address": {
+					"status": "dropped",
+					"sourceUrl": "https://www.nord-odal.kommune.no/helse-sosial-familie/sykehjemmene/nord-odal-sykehjem/",
+					"fetchedAt": "2026-11-18T13:38:44Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": false,
+							"onFail": "drop",
+							"reason": "no quote holds the value"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "grounding: no quote holds the value"
+				},
+				"email": {
+					"status": "dropped",
+					"sourceUrl": "https://www.nord-odal.kommune.no/helse-sosial-familie/sykehjemmene/nord-odal-sykehjem/",
+					"fetchedAt": "2026-11-18T13:38:44Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "drop",
+							"reason": "the email may be a person's own"
+						}
+					],
+					"reason": "safety: the email may be a person's own"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.nord-odal.kommune.no/helse-sosial-familie/sykehjemmene/nord-odal-sykehjem/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.nord-odal.kommune.no/helse-sosial-familie/sykehjemmene/nord-odal-sykehjem/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Nord-Odal sykehjem"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:38:44Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "adr:535446784:helsestasjon-for-sped-og-smabarn",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.nord-odal.kommune.no/helse-sosial-familie/barn-unge-familie/nord-odal-helsestasjon/helsestasjon-sped-smabarn/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Helsestasjon for sped- og småbarn",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.nord-odal.kommune.no/helse-sosial-familie/barn-unge-familie/nord-odal-helsestasjon/helsestasjon-sped-smabarn/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Helsestasjon for sped- og småbarn"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:33:57Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "review",
+					"value": "915 48 185",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.nord-odal.kommune.no/helse-sosial-familie/barn-unge-familie/nord-odal-helsestasjon/helsestasjon-sped-smabarn/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"915 48 185"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:33:57Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": false,
+							"onFail": "review",
+							"reason": "1 other source(s) disagree"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "a mobile on the unit page needs its role label"
+						}
+					],
+					"reason": "agreement: 1 other source(s) disagree; safety: a mobile on the unit page needs its role label; a number next to a possible name, with no role word"
+				},
+				"address": {
+					"status": "dropped",
+					"sourceUrl": "https://www.nord-odal.kommune.no/helse-sosial-familie/barn-unge-familie/nord-odal-helsestasjon/helsestasjon-sped-smabarn/",
+					"fetchedAt": "2026-11-18T13:33:57Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": false,
+							"onFail": "drop",
+							"reason": "no quote holds the value"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "grounding: no quote holds the value"
+				},
+				"email": {
+					"status": "accepted",
+					"value": "postmottak@nord-odal.kommune.no",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.nord-odal.kommune.no/helse-sosial-familie/barn-unge-familie/nord-odal-helsestasjon/helsestasjon-sped-smabarn/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] e-post postmottak@nord-odal.kommune.no"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:33:57Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.nord-odal.kommune.no/helse-sosial-familie/barn-unge-familie/nord-odal-helsestasjon/helsestasjon-sped-smabarn/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.nord-odal.kommune.no/helse-sosial-familie/barn-unge-familie/nord-odal-helsestasjon/helsestasjon-sped-smabarn/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Helsestasjon for sped- og småbarn"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:33:57Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [
+					"familie-og-barn"
+				],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "adr:535446784:helsestasjon-for-ungdom",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.nord-odal.kommune.no/helse-sosial-familie/barn-unge-familie/nord-odal-helsestasjon/helsestasjon-ungdom/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Helsestasjon for ungdom",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.nord-odal.kommune.no/helse-sosial-familie/barn-unge-familie/nord-odal-helsestasjon/helsestasjon-ungdom/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Helsestasjon for ungdom"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:34:08Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "review",
+					"value": "400 36 571",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.nord-odal.kommune.no/helse-sosial-familie/barn-unge-familie/nord-odal-helsestasjon/helsestasjon-ungdom/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"400 36 571"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:34:08Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": false,
+							"onFail": "review",
+							"reason": "1 other source(s) disagree"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "a mobile on the unit page needs its role label"
+						}
+					],
+					"reason": "agreement: 1 other source(s) disagree; safety: a mobile on the unit page needs its role label; a number next to a possible name, with no role word"
+				},
+				"address": {
+					"status": "dropped",
+					"sourceUrl": "https://www.nord-odal.kommune.no/helse-sosial-familie/barn-unge-familie/nord-odal-helsestasjon/helsestasjon-ungdom/",
+					"fetchedAt": "2026-11-18T13:34:08Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": false,
+							"onFail": "drop",
+							"reason": "no quote holds the value"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "grounding: no quote holds the value"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.nord-odal.kommune.no/helse-sosial-familie/barn-unge-familie/nord-odal-helsestasjon/helsestasjon-ungdom/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.nord-odal.kommune.no/helse-sosial-familie/barn-unge-familie/nord-odal-helsestasjon/helsestasjon-ungdom/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Helsestasjon for ungdom"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:34:08Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"openingHours": {
+					"status": "accepted",
+					"value": "Drop-in på helsestasjonen tirsdager fra kl. 14:30–17:00",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.nord-odal.kommune.no/helse-sosial-familie/barn-unge-familie/nord-odal-helsestasjon/helsestasjon-ungdom/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Drop-in på helsestasjonen tirsdager fra 14.30 - 17.00"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:34:08Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"lowThreshold": {
+					"status": "review",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://www.nord-odal.kommune.no/helse-sosial-familie/barn-unge-familie/nord-odal-helsestasjon/helsestasjon-ungdom/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] på helsestasjonen tirsdager fra 14.30 - 17.00",
+							"[navn] for ungdom er stengt for [navn] i skoleferier, men det kan avtales timer.",
+							"henviser deg videre ved behov til annet helsepersonell, som for eksempel lege, jordmor eller psykisk helsetjeneste"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:34:08Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "the referral quotes disagree or the negation is unclear"
+						}
+					],
+					"reason": "safety: the referral quotes disagree or the negation is unclear"
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [
+					"familie-og-barn"
+				],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "adr:535446784:nord-odal-helsestasjon",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.nord-odal.kommune.no/helse-sosial-familie/barn-unge-familie/nord-odal-helsestasjon/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Nord-Odal helsestasjon",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.nord-odal.kommune.no/helse-sosial-familie/barn-unge-familie/nord-odal-helsestasjon/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Nord-Odal helsestasjon"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:33:33Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "review",
+					"value": "62 97 81 00",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.nord-odal.kommune.no/helse-sosial-familie/barn-unge-familie/nord-odal-helsestasjon/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"62 97 81 00"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:33:33Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": false,
+							"onFail": "review",
+							"reason": "5 other source(s) disagree"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "agreement: 5 other source(s) disagree; a number next to a possible name, with no role word"
+				},
+				"address": {
+					"status": "dropped",
+					"sourceUrl": "https://www.nord-odal.kommune.no/helse-sosial-familie/barn-unge-familie/nord-odal-helsestasjon/",
+					"fetchedAt": "2026-11-18T13:33:33Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": false,
+							"onFail": "drop",
+							"reason": "no quote holds the value"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "grounding: no quote holds the value"
+				},
+				"email": {
+					"status": "accepted",
+					"value": "postmottak@nord-odal.kommune.no",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.nord-odal.kommune.no/helse-sosial-familie/barn-unge-familie/nord-odal-helsestasjon/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] e-post postmottak@nord-odal.kommune.no"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:33:33Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.nord-odal.kommune.no/helse-sosial-familie/barn-unge-familie/nord-odal-helsestasjon/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.nord-odal.kommune.no/helse-sosial-familie/barn-unge-familie/nord-odal-helsestasjon/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Nord-Odal helsestasjon"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:33:33Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"openingHours": {
+					"status": "accepted",
+					"value": "Mandag til fredag:, kl. 09:00–15:00",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.nord-odal.kommune.no/helse-sosial-familie/barn-unge-familie/nord-odal-helsestasjon/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Mandag til fredag:",
+							"09:00 - 15:00"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:33:33Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"lowThreshold": {
+					"status": "accepted",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://www.nord-odal.kommune.no/helse-sosial-familie/barn-unge-familie/nord-odal-helsestasjon/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"tjenesten er gratis og tilgjengelig hele året",
+							"[navn] er en som gir andre assistanse, støtte og oppfølging på fritiden, etter vedtak fra kommunen.",
+							"[navn] om helse- og omsorgstjenester https://skjema.nord-odal.kommune.no/dialogue/NOK010/"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:33:33Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true,
+							"reason": "needs a vedtak or a referral"
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [
+					"familie-og-barn"
+				],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "adr:535446784:svangerskapsomsorg",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.nord-odal.kommune.no/helse-sosial-familie/barn-unge-familie/nord-odal-helsestasjon/svangerskapsomsorg/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Svangerskapsomsorg",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.nord-odal.kommune.no/helse-sosial-familie/barn-unge-familie/nord-odal-helsestasjon/svangerskapsomsorg/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Svangerskapsomsorg"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:34:34Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "review",
+					"value": "474 83 840",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.nord-odal.kommune.no/helse-sosial-familie/barn-unge-familie/nord-odal-helsestasjon/svangerskapsomsorg/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"474 83 840"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:34:34Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": false,
+							"onFail": "review",
+							"reason": "1 other source(s) disagree"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "a mobile on the unit page needs its role label"
+						}
+					],
+					"reason": "agreement: 1 other source(s) disagree; safety: a mobile on the unit page needs its role label; a number next to a possible name, with no role word"
+				},
+				"address": {
+					"status": "dropped",
+					"sourceUrl": "https://www.nord-odal.kommune.no/helse-sosial-familie/barn-unge-familie/nord-odal-helsestasjon/svangerskapsomsorg/",
+					"fetchedAt": "2026-11-18T13:34:34Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": false,
+							"onFail": "drop",
+							"reason": "no quote holds the value"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "grounding: no quote holds the value"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.nord-odal.kommune.no/helse-sosial-familie/barn-unge-familie/nord-odal-helsestasjon/svangerskapsomsorg/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.nord-odal.kommune.no/helse-sosial-familie/barn-unge-familie/nord-odal-helsestasjon/svangerskapsomsorg/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Svangerskapsomsorg"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:34:34Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "adr:535446786:noao-og-krambua",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.nord-odal.kommune.no/helse-sosial-familie/tjenester-personer-nedsatt-funksjonsevne/nord-odal-arbeids-opplaringssenter/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "NOAO og Krambua",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.nord-odal.kommune.no/helse-sosial-familie/tjenester-personer-nedsatt-funksjonsevne/nord-odal-arbeids-opplaringssenter/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"NOAO og Krambua"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:39:43Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "review",
+					"value": "907 40 780",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.nord-odal.kommune.no/helse-sosial-familie/tjenester-personer-nedsatt-funksjonsevne/nord-odal-arbeids-opplaringssenter/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"907 40 780"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:39:43Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "a mobile on the unit page needs its role label"
+						}
+					],
+					"reason": "safety: a mobile on the unit page needs its role label; a number next to a possible name, with no role word"
+				},
+				"address": {
+					"status": "dropped",
+					"sourceUrl": "https://www.nord-odal.kommune.no/helse-sosial-familie/tjenester-personer-nedsatt-funksjonsevne/nord-odal-arbeids-opplaringssenter/",
+					"fetchedAt": "2026-11-18T13:39:43Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": false,
+							"onFail": "drop",
+							"reason": "no quote holds the value"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "grounding: no quote holds the value"
+				},
+				"email": {
+					"status": "dropped",
+					"sourceUrl": "https://www.nord-odal.kommune.no/helse-sosial-familie/tjenester-personer-nedsatt-funksjonsevne/nord-odal-arbeids-opplaringssenter/",
+					"fetchedAt": "2026-11-18T13:39:43Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "drop",
+							"reason": "the email may be a person's own"
+						}
+					],
+					"reason": "safety: the email may be a person's own"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.nord-odal.kommune.no/helse-sosial-familie/tjenester-personer-nedsatt-funksjonsevne/nord-odal-arbeids-opplaringssenter/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.nord-odal.kommune.no/helse-sosial-familie/tjenester-personer-nedsatt-funksjonsevne/nord-odal-arbeids-opplaringssenter/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] og [navn]"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:39:43Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"openingHours": {
+					"status": "dropped",
+					"sourceUrl": "https://www.nord-odal.kommune.no/helse-sosial-familie/tjenester-personer-nedsatt-funksjonsevne/nord-odal-arbeids-opplaringssenter/",
+					"fetchedAt": "2026-11-18T13:39:43Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": false,
+							"onFail": "review",
+							"reason": "hours are longer than 200 characters"
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "the hours text may hold a person name"
+				},
+				"lowThreshold": {
+					"status": "accepted",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://www.nord-odal.kommune.no/helse-sosial-familie/tjenester-personer-nedsatt-funksjonsevne/nord-odal-arbeids-opplaringssenter/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] er en som gir andre assistanse, støtte og oppfølging på fritiden, etter vedtak fra kommunen.",
+							"[navn] om helse- og omsorgstjenester https://skjema.nord-odal.kommune.no/dialogue/NOK010/"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:39:43Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true,
+							"reason": "needs a vedtak or a referral"
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "adr:535446787:tjenester-for-hjemmeboende",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.nord-odal.kommune.no/helse-sosial-familie/tjenester-hjemmeboende/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Tjenester for hjemmeboende",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.nord-odal.kommune.no/helse-sosial-familie/tjenester-hjemmeboende/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Tjenester for hjemmeboende"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:39:16Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "review",
+					"value": "474 67 100",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.nord-odal.kommune.no/helse-sosial-familie/tjenester-hjemmeboende/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"474 67 100"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:39:16Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": false,
+							"onFail": "review",
+							"reason": "2 other source(s) disagree"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "a mobile on the unit page needs its role label"
+						}
+					],
+					"reason": "agreement: 2 other source(s) disagree; safety: a mobile on the unit page needs its role label; a number next to a possible name, with no role word"
+				},
+				"address": {
+					"status": "dropped",
+					"sourceUrl": "https://www.nord-odal.kommune.no/helse-sosial-familie/tjenester-hjemmeboende/",
+					"fetchedAt": "2026-11-18T13:39:16Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": false,
+							"onFail": "drop",
+							"reason": "no quote holds the value"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "grounding: no quote holds the value"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.nord-odal.kommune.no/helse-sosial-familie/tjenester-hjemmeboende/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.nord-odal.kommune.no/helse-sosial-familie/tjenester-hjemmeboende/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Tjenester for hjemmeboende"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:39:16Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"lowThreshold": {
+					"status": "accepted",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://www.nord-odal.kommune.no/helse-sosial-familie/tjenester-hjemmeboende/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] er gratis og gis til alle aldersgrupper",
+							"[navn] gis etter [navn] og det fattes vedtak på tildeling av [navn]",
+							"[navn] er en som gir andre assistanse, støtte og oppfølging på fritiden, etter vedtak fra kommunen.",
+							"[navn] om helse- og omsorgstjenester https://skjema.nord-odal.kommune.no/dialogue/NOK010/"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:39:16Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true,
+							"reason": "needs a vedtak or a referral"
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "adr:535446789:tjeneste-for-psykisk-helse-og-avhengighet",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.nord-odal.kommune.no/helse-sosial-familie/psykisk-helse-avhengighet/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Tjeneste for psykisk helse og avhengighet",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.nord-odal.kommune.no/helse-sosial-familie/psykisk-helse-avhengighet/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Tjeneste for psykisk helse og avhengighet"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:37:09Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "review",
+					"value": "906 77 968",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.nord-odal.kommune.no/helse-sosial-familie/psykisk-helse-avhengighet/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"906 77 968"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:37:09Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": false,
+							"onFail": "review",
+							"reason": "1 other source(s) disagree"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "a mobile on the unit page needs its role label"
+						}
+					],
+					"reason": "agreement: 1 other source(s) disagree; safety: a mobile on the unit page needs its role label; a number next to a possible name, with no role word"
+				},
+				"address": {
+					"status": "dropped",
+					"sourceUrl": "https://www.nord-odal.kommune.no/helse-sosial-familie/psykisk-helse-avhengighet/",
+					"fetchedAt": "2026-11-18T13:37:09Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": false,
+							"onFail": "drop",
+							"reason": "no quote holds the value"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "grounding: no quote holds the value"
+				},
+				"email": {
+					"status": "review",
+					"value": "postmottak@nord-odal.kommune.no",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.nord-odal.kommune.no/helse-sosial-familie/psykisk-helse-avhengighet/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Postmottak postmottak@nord-odal.kommune.no"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:37:09Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": false,
+							"onFail": "review",
+							"reason": "1 other source(s) disagree"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "agreement: 1 other source(s) disagree"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.nord-odal.kommune.no/helse-sosial-familie/psykisk-helse-avhengighet/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.nord-odal.kommune.no/helse-sosial-familie/psykisk-helse-avhengighet/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] for psykisk helse og avhengighet"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:37:09Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"lowThreshold": {
+					"status": "accepted",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://www.nord-odal.kommune.no/helse-sosial-familie/psykisk-helse-avhengighet/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] kan også bli henvist fra lege eller andre [navn] er i kontakt med.",
+							"[navn] fra mottatt henvisning er inntil 3 uker.",
+							"[navn] er en som gir andre assistanse, støtte og oppfølging på fritiden, etter vedtak fra kommunen.",
+							"[navn] om helse- og omsorgstjenester https://skjema.nord-odal.kommune.no/dialogue/NOK010/",
+							"[navn]- og overgrepslinjenVO-linjen er døgnåpen hele året, gratis, anonym og bemannet av ressurspersoner https://www.nord-odal.kommune.no/helse-sosial-familie/psykisk-helse-avhengighet/[navn]-og-overgrepslinjen"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:37:09Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true,
+							"reason": "needs a vedtak or a referral"
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "org:922937699",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "922937699"
+				},
+				{
+					"kind": "page",
+					"ref": "https://rovdyr.org/"
+				}
+			],
+			"fields": {
+				"website": {
+					"status": "accepted",
+					"value": "https://rovdyr.org/",
+					"origin": "unitPage",
+					"sourceUrl": "https://rovdyr.org/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn]"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:32:35Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"lowThreshold": {
+					"status": "accepted",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://rovdyr.org/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] avslo først søknaden om skadefelling, men omgjorde vedtaket."
+						]
+					},
+					"fetchedAt": "2026-11-18T13:32:35Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true,
+							"reason": "needs a vedtak or a referral"
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no known category",
+				"suggestedCategories": [],
+				"providerType": "frivillig"
+			}
+		},
+		{
+			"unitId": "org:990994560",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "990994560"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.dnt.no/"
+				},
+				{
+					"kind": "page",
+					"ref": "https://www.dnt.no/odal/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "DNT Odal",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.dnt.no/odal/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"DNT Odal"
+						]
+					},
+					"fetchedAt": "2026-12-04T14:21:50Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"address": {
+					"status": "review",
+					"value": "Kari-Anne Tangen",
+					"origin": "register",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/990994560",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "990994560"
+					},
+					"fetchedAt": "2026-11-18T13:11:27Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": false,
+							"onFail": "review",
+							"reason": "Kartverket does not know the address"
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "validity: Kartverket does not know the address"
+				},
+				"website": {
+					"status": "review",
+					"value": "https://www.dnt.no/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.dnt.no/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] med DNT"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:11:27Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": false,
+							"onFail": "review",
+							"reason": "1 other source(s) disagree"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "agreement: 1 other source(s) disagree"
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "found only through a kommune link",
+				"suggestedCategories": [],
+				"providerType": "frivillig"
+			}
+		},
+		{
+			"unitId": "org:995239825",
+			"sources": [
+				{
+					"kind": "brreg",
+					"ref": "995239825"
+				},
+				{
+					"kind": "page",
+					"ref": "https://austvatn-vel.webnode.page/"
+				}
+			],
+			"fields": {
+				"address": {
+					"status": "accepted",
+					"value": "Storsjøvegen 1696, 2134 AUSTVATN",
+					"origin": "register",
+					"addressId": "111087698",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/995239825",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "995239825"
+					},
+					"fetchedAt": "2026-11-18T13:32:09Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://austvatn-vel.webnode.page/",
+					"origin": "unitPage",
+					"sourceUrl": "https://austvatn-vel.webnode.page/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Austvatn Vel Se egne sider for [navn] organisering https://austvatn-vel.webnode.page/austvatn-vel-organisering/ og [navn] vedtekter https://austvatn-vel.webnode.page/vedtekter/."
+						]
+					},
+					"fetchedAt": "2026-11-18T13:32:09Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no known category",
+				"suggestedCategories": [],
+				"providerType": "frivillig"
+			}
+		},
+		{
+			"unitId": "url:nord-odal.kommune.no/barnehage-skole/stottetjenester/barnevern",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.nord-odal.kommune.no/barnehage-skole/stottetjenester/barnevern/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Barnevern",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.nord-odal.kommune.no/barnehage-skole/stottetjenester/barnevern/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Barnevern"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:32:14Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "accepted",
+					"value": "62 96 80 92",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.nord-odal.kommune.no/barnehage-skole/stottetjenester/barnevern/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Telefon: 62 96 80 92"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:32:14Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"address": {
+					"status": "review",
+					"value": "Øgardsvegen 2",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.nord-odal.kommune.no/barnehage-skole/stottetjenester/barnevern/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Øgardsvegen 2",
+							"2100 [navn]"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:32:14Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": false,
+							"onFail": "review",
+							"reason": "Kartverket does not know the address"
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "validity: Kartverket does not know the address"
+				},
+				"email": {
+					"status": "dropped",
+					"sourceUrl": "https://www.nord-odal.kommune.no/barnehage-skole/stottetjenester/barnevern/",
+					"fetchedAt": "2026-11-18T13:32:14Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "drop",
+							"reason": "the email may be a person's own"
+						}
+					],
+					"reason": "safety: the email may be a person's own"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.nord-odal.kommune.no/barnehage-skole/stottetjenester/barnevern/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.nord-odal.kommune.no/barnehage-skole/stottetjenester/barnevern/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Barnevern"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:32:14Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [
+					"familie-og-barn"
+				],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "url:nord-odal.kommune.no/helse-sosial-familie/barn-unge-familie/barnevern",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.nord-odal.kommune.no/helse-sosial-familie/barn-unge-familie/barnevern/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Barnevern",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.nord-odal.kommune.no/helse-sosial-familie/barn-unge-familie/barnevern/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Barnevern"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:32:56Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "accepted",
+					"value": "62 96 80 92",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.nord-odal.kommune.no/helse-sosial-familie/barn-unge-familie/barnevern/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Telefon: 62 96 80 92"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:32:56Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"address": {
+					"status": "review",
+					"value": "Øgardsvegen 2",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.nord-odal.kommune.no/helse-sosial-familie/barn-unge-familie/barnevern/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Øgardsvegen 2",
+							"2100 [navn]"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:32:56Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": false,
+							"onFail": "review",
+							"reason": "Kartverket does not know the address"
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "validity: Kartverket does not know the address"
+				},
+				"email": {
+					"status": "dropped",
+					"sourceUrl": "https://www.nord-odal.kommune.no/helse-sosial-familie/barn-unge-familie/barnevern/",
+					"fetchedAt": "2026-11-18T13:32:56Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "drop",
+							"reason": "the email may be a person's own"
+						}
+					],
+					"reason": "safety: the email may be a person's own"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.nord-odal.kommune.no/helse-sosial-familie/barn-unge-familie/barnevern/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.nord-odal.kommune.no/helse-sosial-familie/barn-unge-familie/barnevern/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Barnevern"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:32:56Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [
+					"familie-og-barn"
+				],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "url:nord-odal.kommune.no/helse-sosial-familie/barn-unge-familie/familievernkontoret",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.nord-odal.kommune.no/helse-sosial-familie/barn-unge-familie/familievernkontoret/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Familievernkontoret",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.nord-odal.kommune.no/helse-sosial-familie/barn-unge-familie/familievernkontoret/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Familievernkontoret"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:33:17Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "accepted",
+					"value": "62 97 81 00",
+					"role": "Sentralbord",
+					"origin": "register",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/964950768",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "964950768"
+					},
+					"fetchedAt": "2026-11-18T13:33:17Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"email": {
+					"status": "dropped",
+					"sourceUrl": "https://www.nord-odal.kommune.no/helse-sosial-familie/barn-unge-familie/familievernkontoret/",
+					"fetchedAt": "2026-11-18T13:33:17Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "drop",
+							"reason": "the email may be a person's own"
+						}
+					],
+					"reason": "safety: the email may be a person's own"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.nord-odal.kommune.no/helse-sosial-familie/barn-unge-familie/familievernkontoret/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.nord-odal.kommune.no/helse-sosial-familie/barn-unge-familie/familievernkontoret/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Familievernkontoret"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:33:17Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"lowThreshold": {
+					"status": "review",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://www.nord-odal.kommune.no/helse-sosial-familie/barn-unge-familie/familievernkontoret/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] er gratis, og du kan selv ta direkte kontakt med ditt nærmeste familievernkontor."
+						]
+					},
+					"fetchedAt": "2026-11-18T13:33:17Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "no quote on referral"
+						}
+					],
+					"reason": "safety: no quote on referral"
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [
+					"familie-og-barn"
+				],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "url:nord-odal.kommune.no/helse-sosial-familie/barn-unge-familie/nord-odal-helsestasjon/familieveileder",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.nord-odal.kommune.no/helse-sosial-familie/barn-unge-familie/nord-odal-helsestasjon/familieveileder/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Familieveileder",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.nord-odal.kommune.no/helse-sosial-familie/barn-unge-familie/nord-odal-helsestasjon/familieveileder/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Familieveileder"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:33:52Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "review",
+					"value": "474 98 279",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.nord-odal.kommune.no/helse-sosial-familie/barn-unge-familie/nord-odal-helsestasjon/familieveileder/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"474 98 279"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:33:52Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "a mobile on the unit page needs its role label"
+						}
+					],
+					"reason": "safety: a mobile on the unit page needs its role label"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.nord-odal.kommune.no/helse-sosial-familie/barn-unge-familie/nord-odal-helsestasjon/familieveileder/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.nord-odal.kommune.no/helse-sosial-familie/barn-unge-familie/nord-odal-helsestasjon/familieveileder/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Familieveileder"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:33:52Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"lowThreshold": {
+					"status": "review",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://www.nord-odal.kommune.no/helse-sosial-familie/barn-unge-familie/nord-odal-helsestasjon/familieveileder/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] er et gratis lavterskeltilbud, og du trenger ikke henvisning for å ta kontakt."
+						]
+					},
+					"fetchedAt": "2026-11-18T13:33:52Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "the referral quotes disagree or the negation is unclear"
+						}
+					],
+					"reason": "safety: the referral quotes disagree or the negation is unclear"
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "url:nord-odal.kommune.no/helse-sosial-familie/barn-unge-familie/nord-odal-helsestasjon/skolehelsetjenesten",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.nord-odal.kommune.no/helse-sosial-familie/barn-unge-familie/nord-odal-helsestasjon/skolehelsetjenesten/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Skolehelsetjenesten",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.nord-odal.kommune.no/helse-sosial-familie/barn-unge-familie/nord-odal-helsestasjon/skolehelsetjenesten/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Skolehelsetjenesten"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:34:23Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "review",
+					"value": "482 43 847",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.nord-odal.kommune.no/helse-sosial-familie/barn-unge-familie/nord-odal-helsestasjon/skolehelsetjenesten/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"482 43 847"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:34:23Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": false,
+							"onFail": "review",
+							"reason": "1 other source(s) disagree"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "a mobile on the unit page needs its role label"
+						}
+					],
+					"reason": "agreement: 1 other source(s) disagree; safety: a mobile on the unit page needs its role label; a number next to a possible name, with no role word"
+				},
+				"email": {
+					"status": "dropped",
+					"sourceUrl": "https://www.nord-odal.kommune.no/helse-sosial-familie/barn-unge-familie/nord-odal-helsestasjon/skolehelsetjenesten/",
+					"fetchedAt": "2026-11-18T13:34:23Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": false,
+							"onFail": "review",
+							"reason": "1 other source(s) disagree"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "drop",
+							"reason": "the email may be a person's own"
+						}
+					],
+					"reason": "safety: the email may be a person's own"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.nord-odal.kommune.no/helse-sosial-familie/barn-unge-familie/nord-odal-helsestasjon/skolehelsetjenesten/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.nord-odal.kommune.no/helse-sosial-familie/barn-unge-familie/nord-odal-helsestasjon/skolehelsetjenesten/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Skolehelsetjenesten"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:34:23Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"lowThreshold": {
+					"status": "review",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://www.nord-odal.kommune.no/helse-sosial-familie/barn-unge-familie/nord-odal-helsestasjon/skolehelsetjenesten/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] er et lavterskeltilbud for alle skoleelever."
+						]
+					},
+					"fetchedAt": "2026-11-18T13:34:23Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "the referral quotes disagree or the negation is unclear"
+						}
+					],
+					"reason": "safety: the referral quotes disagree or the negation is unclear"
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "url:nord-odal.kommune.no/helse-sosial-familie/interkommunale-tjenester/glamdal-krisesenter",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.nord-odal.kommune.no/helse-sosial-familie/interkommunale-tjenester/glamdal-krisesenter/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Glåmdal krisesenter",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.nord-odal.kommune.no/helse-sosial-familie/interkommunale-tjenester/glamdal-krisesenter/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Glåmdal krisesenter"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:35:44Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "review",
+					"value": "917 62 107",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.nord-odal.kommune.no/helse-sosial-familie/interkommunale-tjenester/glamdal-krisesenter/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"917 62 107"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:35:44Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "a mobile on the unit page needs its role label"
+						}
+					],
+					"reason": "safety: a mobile on the unit page needs its role label"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.nord-odal.kommune.no/helse-sosial-familie/interkommunale-tjenester/glamdal-krisesenter/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.nord-odal.kommune.no/helse-sosial-familie/interkommunale-tjenester/glamdal-krisesenter/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Glåmdal krisesenter"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:35:44Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [
+					"vold-og-overgrep",
+					"nodtjenester"
+				],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "url:nord-odal.kommune.no/helse-sosial-familie/interkommunale-tjenester/samfunnsmedisinsk-senter",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.nord-odal.kommune.no/helse-sosial-familie/interkommunale-tjenester/samfunnsmedisinsk-senter/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Samfunnsmedisinsk senter",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.nord-odal.kommune.no/helse-sosial-familie/interkommunale-tjenester/samfunnsmedisinsk-senter/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Samfunnsmedisinsk senter"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:35:49Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "accepted",
+					"value": "62 97 81 00",
+					"role": "Sentralbord",
+					"origin": "register",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/964950768",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "964950768"
+					},
+					"fetchedAt": "2026-11-18T13:35:49Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"address": {
+					"status": "review",
+					"value": "Rådhusplassen 3",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.nord-odal.kommune.no/helse-sosial-familie/interkommunale-tjenester/samfunnsmedisinsk-senter/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Rådhusplassen 3",
+							"2212 Kongsvinger"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:35:49Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": false,
+							"onFail": "review",
+							"reason": "Kartverket does not know the address"
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "validity: Kartverket does not know the address"
+				},
+				"email": {
+					"status": "accepted",
+					"value": "postmottak@kongsvinger.kommune.no",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.nord-odal.kommune.no/helse-sosial-familie/interkommunale-tjenester/samfunnsmedisinsk-senter/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] e-post postmottak@kongsvinger.kommune.no"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:35:49Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.nord-odal.kommune.no/helse-sosial-familie/interkommunale-tjenester/samfunnsmedisinsk-senter/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.nord-odal.kommune.no/helse-sosial-familie/interkommunale-tjenester/samfunnsmedisinsk-senter/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Samfunnsmedisinsk senter"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:35:49Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "url:nord-odal.kommune.no/helse-sosial-familie/sosiale-tjenester-nav-odal/flyktning-og-integrering",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.nord-odal.kommune.no/helse-sosial-familie/sosiale-tjenester-nav-odal/flyktning-og-integrering/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Flyktningtjenesten",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.nord-odal.kommune.no/helse-sosial-familie/sosiale-tjenester-nav-odal/flyktning-og-integrering/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Flyktningtjenesten"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:38:23Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "review",
+					"value": "62 97 81 00",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.nord-odal.kommune.no/helse-sosial-familie/sosiale-tjenester-nav-odal/flyktning-og-integrering/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"62 97 81 00"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:38:23Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "a number next to a possible name, with no role word"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.nord-odal.kommune.no/helse-sosial-familie/sosiale-tjenester-nav-odal/flyktning-og-integrering/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.nord-odal.kommune.no/helse-sosial-familie/sosiale-tjenester-nav-odal/flyktning-og-integrering/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn]"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:38:23Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "url:nord-odal.kommune.no/helse-sosial-familie/tjenester-hjemmeboende/kreftkoordinator",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.nord-odal.kommune.no/helse-sosial-familie/tjenester-hjemmeboende/kreftkoordinator/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Kreftkoordinator/koordinator for alvorlig syke",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.nord-odal.kommune.no/helse-sosial-familie/tjenester-hjemmeboende/kreftkoordinator/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Kreftkoordinator/koordinator for alvorlig syke"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:39:22Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "review",
+					"value": "477 85 285",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.nord-odal.kommune.no/helse-sosial-familie/tjenester-hjemmeboende/kreftkoordinator/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"477 85 285"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:39:22Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "a mobile on the unit page needs its role label"
+						}
+					],
+					"reason": "safety: a mobile on the unit page needs its role label; a number next to a possible name, with no role word"
+				},
+				"address": {
+					"status": "review",
+					"value": "Tiurvegen 24",
+					"origin": "unitContact",
+					"sourceUrl": "https://www.nord-odal.kommune.no/helse-sosial-familie/tjenester-hjemmeboende/kreftkoordinator/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Besøksadresse:",
+							"Tiurvegen 24",
+							"2120 [navn]"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:39:22Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": false,
+							"onFail": "review",
+							"reason": "Kartverket does not know the address"
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					],
+					"reason": "validity: Kartverket does not know the address"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.nord-odal.kommune.no/helse-sosial-familie/tjenester-hjemmeboende/kreftkoordinator/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.nord-odal.kommune.no/helse-sosial-familie/tjenester-hjemmeboende/kreftkoordinator/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Kreftkoordinator/koordinator for alvorlig syke"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:39:22Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"lowThreshold": {
+					"status": "review",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://www.nord-odal.kommune.no/helse-sosial-familie/tjenester-hjemmeboende/kreftkoordinator/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] er gratis og det trengs ingen henvisning."
+						]
+					},
+					"fetchedAt": "2026-11-18T13:39:22Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "review",
+							"reason": "the referral quotes disagree or the negation is unclear"
+						}
+					],
+					"reason": "safety: the referral quotes disagree or the negation is unclear"
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [],
+				"providerType": "offentlig"
+			}
+		},
+		{
+			"unitId": "url:nord-odal.kommune.no/helse-sosial-familie/tjenester-personer-nedsatt-funksjonsevne/bokollektiv-tilrettelagte-boliger",
+			"sources": [
+				{
+					"kind": "page",
+					"ref": "https://www.nord-odal.kommune.no/helse-sosial-familie/tjenester-personer-nedsatt-funksjonsevne/bokollektiv-tilrettelagte-boliger/"
+				}
+			],
+			"fields": {
+				"name": {
+					"status": "accepted",
+					"value": "Bokollektiv og tilrettelagte boliger",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.nord-odal.kommune.no/helse-sosial-familie/tjenester-personer-nedsatt-funksjonsevne/bokollektiv-tilrettelagte-boliger/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Bokollektiv og tilrettelagte boliger"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:39:32Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"phone": {
+					"status": "accepted",
+					"value": "62 97 81 00",
+					"role": "Sentralbord",
+					"origin": "register",
+					"sourceUrl": "https://data.brreg.no/enhetsregisteret/api/enheter/964950768",
+					"evidence": {
+						"kind": "register",
+						"register": "brreg",
+						"recordId": "964950768"
+					},
+					"fetchedAt": "2026-11-18T13:39:32Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true,
+							"reason": "register brreg (nlod)"
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "register brreg"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"email": {
+					"status": "dropped",
+					"sourceUrl": "https://www.nord-odal.kommune.no/helse-sosial-familie/tjenester-personer-nedsatt-funksjonsevne/bokollektiv-tilrettelagte-boliger/",
+					"fetchedAt": "2026-11-18T13:39:32Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": false,
+							"onFail": "review",
+							"reason": "1 other source(s) disagree"
+						},
+						{
+							"gate": "safety",
+							"pass": false,
+							"onFail": "drop",
+							"reason": "the email may be a person's own"
+						}
+					],
+					"reason": "safety: the email may be a person's own"
+				},
+				"website": {
+					"status": "accepted",
+					"value": "https://www.nord-odal.kommune.no/helse-sosial-familie/tjenester-personer-nedsatt-funksjonsevne/bokollektiv-tilrettelagte-boliger/",
+					"origin": "unitPage",
+					"sourceUrl": "https://www.nord-odal.kommune.no/helse-sosial-familie/tjenester-personer-nedsatt-funksjonsevne/bokollektiv-tilrettelagte-boliger/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"Bokollektiv og tilrettelagte boliger"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:39:32Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true,
+							"reason": "the source page itself"
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true
+						}
+					]
+				},
+				"lowThreshold": {
+					"status": "accepted",
+					"value": false,
+					"origin": "unitPage",
+					"sourceUrl": "https://www.nord-odal.kommune.no/helse-sosial-familie/tjenester-personer-nedsatt-funksjonsevne/bokollektiv-tilrettelagte-boliger/",
+					"evidence": {
+						"kind": "quote",
+						"quotes": [
+							"[navn] er en som gir andre assistanse, støtte og oppfølging på fritiden, etter vedtak fra kommunen.",
+							"[navn] om helse- og omsorgstjenester https://skjema.nord-odal.kommune.no/dialogue/NOK010/"
+						]
+					},
+					"fetchedAt": "2026-11-18T13:39:32Z",
+					"verifiedAt": "2026-12-17T11:46:45Z",
+					"gates": [
+						{
+							"gate": "source",
+							"pass": true
+						},
+						{
+							"gate": "grounding",
+							"pass": true
+						},
+						{
+							"gate": "validity",
+							"pass": true
+						},
+						{
+							"gate": "agreement",
+							"pass": true,
+							"reason": "single source"
+						},
+						{
+							"gate": "safety",
+							"pass": true,
+							"reason": "needs a vedtak or a referral"
+						}
+					]
+				}
+			},
+			"inclusion": {
+				"status": "review",
+				"reason": "no register unit matches the page",
+				"suggestedCategories": [],
+				"providerType": "offentlig"
+			}
+		}
+	]
+}
