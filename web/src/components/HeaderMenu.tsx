@@ -40,8 +40,8 @@ export function HeaderMenu({ theme }: { theme: ThemeApi }) {
 				<div className="picker-list menu-list">
 					<div className="menu-group">
 						{/* Every link closes the Meny and returns focus to the trigger, never into a
-						    closed list. A route change then moves focus on to the new heading; a link
-						    to the route already shown, or a new tab, leaves it on the trigger. */}
+						    closed list. The arrival then moves focus on to the page's heading, a link
+						    to the page already shown included; a new tab leaves it on the trigger. */}
 						<HeaderLinks className="picker-row" onFollow={closeAndFocus} />
 					</div>
 					{/* biome-ignore lint/a11y/useSemanticElements: Workbench picker markup, as in Picker.tsx */}

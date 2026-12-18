@@ -2,7 +2,6 @@ import { useId } from "react"
 import { useDismissibleTips } from "../hooks/useDismissibleTips.ts"
 import { useLanguage, useTranslation } from "../i18n/LanguageProvider.tsx"
 import { emergencyLines, telHref } from "../services/emergency.ts"
-import { focusPageTop } from "../services/pageTop.ts"
 import { pathFor } from "../services/urlState.ts"
 import { GitHubIcon } from "./icons.tsx"
 import { Link } from "./Link.tsx"
@@ -76,7 +75,6 @@ export function Footer({ theme, atPrivacy }: { theme: ThemeApi; atPrivacy: boole
 						to="/personvern"
 						className="footer-note-link"
 						aria-current={atPrivacy ? "page" : undefined}
-						onNavigate={atPrivacy ? focusPageTop : undefined}
 					>
 						{t("footer.noTracking")} <br />
 						{t("footer.noCookies")}

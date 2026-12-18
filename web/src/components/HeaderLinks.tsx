@@ -23,7 +23,8 @@ export function HeaderLinks({
 	onFollow?: () => void
 }) {
 	const t = useTranslation()
-	// The current page's link says so (aria-current); a click on it still works.
+	// The current page's link says so (aria-current); a press on it shows the page from its top
+	// with focus on the heading, with no new history entry (the router's sameUrl rule).
 	const current = parseUrl(useCurrentUrl().pathname).route.kind
 	return (
 		<>

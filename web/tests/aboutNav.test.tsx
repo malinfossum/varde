@@ -5,16 +5,15 @@ import { LanguageProvider } from "../src/i18n/LanguageProvider.tsx"
 import { NavigationContext } from "../src/navigation.ts"
 
 function renderNav(lang: "nb" | "en", current: AboutPageId) {
-	const onCurrent = vi.fn((): false => false)
 	const navigate = vi.fn()
 	render(
 		<LanguageProvider lang={lang}>
 			<NavigationContext.Provider value={navigate}>
-				<AboutNav current={current} onCurrent={onCurrent} />
+				<AboutNav current={current} />
 			</NavigationContext.Provider>
 		</LanguageProvider>
 	)
-	return { onCurrent, navigate }
+	return { navigate }
 }
 
 const expected = {
@@ -49,17 +48,21 @@ test.each(["nb", "en"] as const)(
 	}
 )
 
-test("pressing the current page's link calls onCurrent and navigates nowhere", () => {
-	const { onCurrent, navigate } = renderNav("nb", "privacy")
+// The router turns this press into an arrival with no new entry (spec 2026-12-18), so the nav
+// only has to navigate.
+test("pressing the current page's link navigates to it like any other link", () => {
+	const { navigate } = renderNav("nb", "privacy")
 	fireEvent.click(screen.getByRole("link", { name: "Personvern" }))
-	expect(onCurrent).toHaveBeenCalledTimes(1)
-	expect(navigate).not.toHaveBeenCalled()
+	expect(navigate).toHaveBeenCalledWith("/personvern", "", {
+		lang: "nb",
+		href: "/personvern",
+		sameUrl: "arrive",
+	})
 })
 
 test("pressing another page's link navigates there", () => {
-	const { onCurrent, navigate } = renderNav("nb", "privacy")
+	const { navigate } = renderNav("nb", "privacy")
 	fireEvent.click(screen.getByRole("link", { name: "Kilder og lisenser" }))
-	expect(onCurrent).not.toHaveBeenCalled()
 	expect(navigate).toHaveBeenCalledWith("/kilder", "", {
 		lang: "nb",
 		href: "/kilder",

@@ -2,7 +2,6 @@ import type { ReactNode } from "react"
 import { useArrivalFocus } from "../hooks/useArrivalFocus.ts"
 import { fill } from "../i18n/fill.ts"
 import { useTranslation } from "../i18n/LanguageProvider.tsx"
-import { focusPageTop } from "../services/pageTop.ts"
 import { AboutNav, type AboutPageId } from "./AboutNav.tsx"
 import { PageHead } from "./PageHead.tsx"
 
@@ -41,7 +40,7 @@ export function AboutLayout({
 	return (
 		<div className="about-layout">
 			<PageHead title={title} description={description} path={path} />
-			<AboutNav current={current} onCurrent={focusPageTop} />
+			<AboutNav current={current} />
 			<article className="about about-article grid gap-12 wrap-anywhere">
 				<h1 ref={ref} tabIndex={-1} className="text-4xl">
 					{heading}

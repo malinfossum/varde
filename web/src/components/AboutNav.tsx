@@ -2,7 +2,8 @@ import { useId } from "react"
 import { useTranslation } from "../i18n/LanguageProvider.tsx"
 import { Link } from "./Link.tsx"
 
-// The footer redesign reuses footer.privacy and footer.sources for the same three links.
+// footer.privacy is a column label in the footer now; footer.about and footer.sources still name
+// these links there too.
 const pages = [
 	{ id: "about", to: "/om", key: "footer.about" },
 	{ id: "privacy", to: "/personvern", key: "footer.privacy" },
@@ -13,11 +14,11 @@ export type AboutPageId = (typeof pages)[number]["id"]
 
 // The side nav on /om, /personvern and /kilder (spec 2026-12-16, Layout). CSS shows it from
 // 1024 px only; below that it is display: none, so it is out of the accessibility tree too. Its
-// name differs from the footer nav's («Om nettstedet»): two landmarks may not share one.
-// Pressing the current page's link adds no history entry: onCurrent scrolls to the top and
-// focuses the h1, as an arrival does (a same-route push is no arrival in useUrlState), and
-// returns false so the Link navigates nowhere.
-export function AboutNav({ current, onCurrent }: { current: AboutPageId; onCurrent: () => false }) {
+// name differs from both footer navs («Om nettstedet» and «Personvern»): two landmarks may not
+// share one.
+// Pressing the current page's link is an arrival with no new history entry, as for any Link
+// (spec 2026-12-18, the router's sameUrl rule).
+export function AboutNav({ current }: { current: AboutPageId }) {
 	const t = useTranslation()
 	const labelId = useId()
 	return (
@@ -31,11 +32,7 @@ export function AboutNav({ current, onCurrent }: { current: AboutPageId; onCurre
 					const here = page.id === current
 					return (
 						<li key={page.id}>
-							<Link
-								to={page.to}
-								aria-current={here ? "page" : undefined}
-								onNavigate={here ? onCurrent : undefined}
-							>
+							<Link to={page.to} aria-current={here ? "page" : undefined}>
 								{t(page.key)}
 							</Link>
 						</li>
