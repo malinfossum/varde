@@ -69,13 +69,14 @@ export function HistoryGuide() {
 								<h3>{t("privacy.historyPriv")}</h3>
 								<p>{key("Priv")}</p>
 								<p>
+									<span className="text-muted">{t("privacy.historySource")}:</span>{" "}
 									<a
 										href={key("Href")}
 										target="_blank"
 										rel="noopener noreferrer"
-										className="inline-flex min-h-11 items-center"
+										className="inline-flex min-h-11 items-center underline"
 									>
-										{t("privacy.historySource")}: {key("Source")}
+										{key("Source")}
 										<span aria-hidden="true">&nbsp;↗</span>
 										<span className="visually-hidden">{t("privacy.historyNewTab")}</span>
 									</a>

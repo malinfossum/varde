@@ -54,6 +54,11 @@ test.each(["nb", "en"] as const)(
 				text(lang, "privacy.historyNewTab")
 			)
 			expect(link).toHaveTextContent(text(lang, `privacy.history${id}Source`))
+			// «Kilde:» is a muted label before the link, not part of its name (labels look like labels).
+			expect(link).not.toHaveTextContent(text(lang, "privacy.historySource"))
+			const label = link.previousElementSibling as HTMLElement
+			expect(label).toHaveTextContent(`${text(lang, "privacy.historySource")}:`)
+			expect(label).toHaveClass("text-muted")
 		}
 	}
 )

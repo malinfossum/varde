@@ -191,7 +191,7 @@
 	"privacy.historyHeading": "How to clear your history",
 	"privacy.historyIntro": "“Leave this page” takes you to Google and replaces the page you were on, so the Back button does not show it. The pages you saw before it, and everything in your browser’s history, are still there. No website can delete them for you, but you can do it yourself. Choose your browser below.",
 	"privacy.historyPrivate": "If you do not want to leave traces next time, use private browsing. Your browser then does not save which pages you visited. It does not hide you from whoever runs the network, such as your work, school or internet provider. Files you download stay on the device.",
-	"privacy.historyHelpPages": "The help pages we link to also end up in your history. Delete them the same way, and close the tab.",
+	"privacy.historyHelpPages": "The help pages below also end up in your history when you open them. Delete them the same way, and close the tab.",
 	"privacy.historyOne": "Delete only Varde",
 	"privacy.historyAll": "Delete everything",
 	"privacy.historyPriv": "Private browsing",

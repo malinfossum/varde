@@ -80,7 +80,7 @@ test("/personvern says when its text last changed", async () => {
 // Edit any privacy.* string or REPORT_ADDRESS and this fails: set PRIVACY_UPDATED in
 // PrivacyPage.tsx to today, then copy the new hash and that date here.
 const PRIVACY_TEXT_PIN = {
-	hash: "948cb1419421520ff2035d8c1de143ddc9bf0518b6fccd562d2400d05634c313",
+	hash: "285cc1b54a35376365ace7d696500f4d05b571f537cb5ccc46496aafa326d73b",
 	date: "2026-12-18",
 }
 
