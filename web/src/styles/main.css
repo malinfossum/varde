@@ -768,9 +768,13 @@
 		min-block-size: 44px;
 	}
 	/* The toolbar: flag and GitHub at the start, the pill at the end. -12 px lines the flag glyph up
-	   with the text edge; each 44 px target stays whole. */
+	   with the text edge; each 44 px target stays whole. At 200 % text on a 320 px phone the icons
+	   and the pill no longer fit side by side, so I let the pill wrap to its own line, 16 px down
+	   like the grid's row gap. */
 	.footer-bar {
 		display: flex;
+		flex-wrap: wrap;
+		gap: 16px 0;
 		align-items: center;
 		justify-content: space-between;
 		margin-inline-start: -12px;
