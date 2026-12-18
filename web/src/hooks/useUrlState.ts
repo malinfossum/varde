@@ -56,6 +56,14 @@ export function useUrlState() {
 
 	// One per app: the last same-route restore a page has seen (ArrivalContext).
 	const [handled] = useState(() => ({ restore: 0 }))
+	// One per app: the route the router last moved to and the last arrival number handed out.
+	// Each arrival takes its number when it happens, not when React applies it, so a same-page
+	// arrival still waiting in a transition when another page's arrival commits cannot add a
+	// second one: React replays the waiting update first and the newer number still wins.
+	const [arrivals] = useState(() => ({
+		route: read(initialUrl.pathname, initialUrl.search).route,
+		issued: 0,
+	}))
 
 	// One per app. The history buttons subscribe here, because pushState fires no event.
 	const [historyEvents] = useState(() => {
@@ -81,18 +89,21 @@ export function useUrlState() {
 	// was a push or Back/Forward, and `restore` counts Back/Forward that stayed on the same route
 	// (spec: Focus and scroll). A same-route change keeps `via`: a page still loading after a push
 	// reads it when it mounts, and must see that push, not the Back that followed it.
-	const sync = useCallback((via: ArrivalVia) => {
-		setState((prev) => {
+	const sync = useCallback(
+		(via: ArrivalVia) => {
 			const next = read(window.location.pathname, window.location.search)
-			const same = sameRoute(prev.route, next.route)
-			return {
+			const same = sameRoute(arrivals.route, next.route)
+			arrivals.route = next.route
+			const arrival = same ? undefined : ++arrivals.issued
+			setState((prev) => ({
 				...next,
 				via: same ? prev.via : via,
-				arrival: same ? prev.arrival : prev.arrival + 1,
+				arrival: arrival ?? prev.arrival,
 				restore: same && via === "traverse" ? prev.restore + 1 : prev.restore,
-			}
-		})
-	}, [])
+			}))
+		},
+		[arrivals]
+	)
 
 	useEffect(() => {
 		// useArrivalFocus restores the scroll when the page is ready; the browser's own restore
@@ -179,9 +190,11 @@ export function useUrlState() {
 				}
 				// A transition, so a press on a directly loaded page whose chunk is still on its way
 				// waits for hydration. An urgent update would hand the dehydrated boundary a new
-				// arrival, and React would swap the prerendered page for "Laster …".
+				// arrival, and React would swap the prerendered page for "Laster …". If the address
+				// moves to another page before it lands, that page's newer arrival number wins.
+				const arrival = ++arrivals.issued
 				startTransition(() => {
-					setState((prev) => ({ ...prev, arrival: prev.arrival + 1, via: "push" }))
+					setState((prev) => ({ ...prev, arrival, via: "push" }))
 				})
 				return
 			}
@@ -209,7 +222,7 @@ export function useUrlState() {
 			sync("push")
 			historyEvents.notify()
 		},
-		[sync, historyEvents]
+		[sync, historyEvents, arrivals]
 	)
 
 	return { ...state, handled, navigate, historyEvents }

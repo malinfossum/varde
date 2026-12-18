@@ -1,4 +1,5 @@
 import { act, renderHook } from "@testing-library/react"
+import { useEffect } from "react"
 import { afterEach, expect, test, vi } from "vitest"
 import { useUrlState } from "../src/hooks/useUrlState.ts"
 import { notePress, takeDisabledPress } from "../src/services/returnFocus.ts"
@@ -298,6 +299,27 @@ test("a same-URL press replaces a query the parser ignores with the link's URL",
 	expect(window.location.pathname + window.location.search).toBe("/sok")
 	expect(window.history.state).toEqual({ idx: 2 })
 	expect(result.current.arrival).toBe(1)
+})
+
+// The same-page arrival waits in a transition. A move to another page that commits first wins:
+// the page moved to sees one arrival, not a second one when the waiting arrival lands.
+test("a navigation before a pending same-page arrival lands gives the new page one arrival", () => {
+	window.history.replaceState(null, "", "/om")
+	const committed: string[] = []
+	const { result } = renderHook(() => {
+		const state = useUrlState()
+		useEffect(() => {
+			committed.push(`${state.route.kind}:${state.arrival}`)
+		})
+		return state
+	})
+	act(() => {
+		result.current.navigate("/om", "", { sameUrl: "arrive" })
+		result.current.navigate("/kommune", "")
+	})
+	const onKommune = new Set(committed.filter((c) => c.startsWith("kommuneIndex:")))
+	expect(onKommune.size).toBe(1)
+	expect(result.current.route).toEqual({ kind: "kommuneIndex" })
 })
 
 test("without sameUrl a navigate to the current URL is no arrival", () => {
