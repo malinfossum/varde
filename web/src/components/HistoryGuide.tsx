@@ -55,7 +55,7 @@ export function HistoryGuide() {
 				{BROWSERS.map(({ id, oneIsList, note }) => {
 					const key = (part: string) => t(`privacy.history${id}${part}`)
 					return (
-						<details key={id} className="history-browser border-t border-border">
+						<details key={id} className="border-t border-border">
 							<summary className="history-summary">
 								{key("Title")}
 								<Chevron />

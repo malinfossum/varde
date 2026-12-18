@@ -73,9 +73,10 @@
 		font-size: 0;
 		user-select: none;
 	}
-	/* Subheadings on Om Varde. No page uses an h3 yet. The rules are kept for the history guide
-	   (Part 2), and scoped to the page because Helplines and the kommune page's cards set their
-	   own h3. An h3 after body text gets 8 px more space above, so it reads as a new part. */
+	/* Subheadings on the Om Varde pages. Only the history guide on /personvern uses h3s, and it
+	   sets their size and color in .history-body. Scoped to the pages because Helplines and the
+	   kommune page's cards set their own h3. An h3 after body text gets 8 px more space above, so
+	   it reads as a new part. */
 	.about h3 {
 		@apply text-lg font-semibold;
 	}
@@ -177,9 +178,6 @@
 	.about .history-body h3 {
 		font-size: 1rem;
 		color: var(--muted);
-	}
-	.history-body h3:not(:first-child) {
-		margin-block-start: 0.5rem;
 	}
 	.history-body h3 + * {
 		margin-block-start: -0.25rem;
