@@ -182,8 +182,8 @@ for (const width of [320, 375, 1280]) {
 }
 
 // Decided 2026-10-15, revised 2026-12-18: the landing content ends on the first screen of a
-// maximised browser on a 1080p screen and the footer starts on it; the footer itself may run
-// below the fold. Only at 1920; at 1280 the centred layout scrolls, and that is fine.
+// maximized browser on a 1080p screen and the footer starts on it; the footer itself may run
+// below the fold. Only at 1920; at 1280 the centered layout scrolls, and that is fine.
 for (const theme of THEMES) {
 	for (const path of ["/", "/en/"]) {
 		test(`the landing content fits one 1920 x 950 screen and the footer starts on it (${path}, ${theme})`, async ({

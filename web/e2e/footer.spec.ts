@@ -117,7 +117,7 @@ for (const width of [1024, 1280, 1600, 1920]) {
 
 // The stacked heights, measured on the build (Task 4 Step 2), within 2 px.
 const STACKED = {
-	"/": { 320: 283, 375: 283, 768: 168 },
+	"/": { 320: 283, 375: 283, 768: 167 },
 	"/en/": { 320: 283, 375: 283, 768: 167 },
 } as const
 for (const path of paths) {
@@ -391,6 +391,8 @@ test("forced colors: the divider keeps a border, focus is Highlight, the pressed
 		probe.remove()
 		return color
 	})
+	// Chromium's emulated forced colors paint this color with or without the footer rule, so the
+	// assertion pins the result, not the rule.
 	expect(outline).toBe(highlight)
 	const pressed = page.locator('footer .theme-pill-btn[aria-pressed="true"]')
 	await expect(pressed).toHaveCount(1)
