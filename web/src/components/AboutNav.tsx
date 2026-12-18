@@ -12,6 +12,11 @@ const pages = [
 
 export type AboutPageId = (typeof pages)[number]["id"]
 
+// Whether a route kind is one of the pages above, so the footer marks the same pages current.
+export function isAboutPage(kind: string): kind is AboutPageId {
+	return pages.some((page) => page.id === kind)
+}
+
 // The side nav on /om, /personvern and /kilder (spec 2026-12-16, Layout). CSS shows it from
 // 1024 px only; below that it is display: none, so it is out of the accessibility tree too. Its
 // name differs from both footer navs («Om nettstedet» and «Personvern»): two landmarks may not

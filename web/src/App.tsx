@@ -10,6 +10,7 @@
    ====================================================================== */
 
 import { lazy, memo, Suspense, useMemo } from "react"
+import { isAboutPage } from "./components/AboutNav.tsx"
 import { AcuteStrip } from "./components/AcuteStrip.tsx"
 import { Footer } from "./components/Footer.tsx"
 import { Header } from "./components/Header.tsx"
@@ -93,14 +94,7 @@ function Shell({ route, filters, arrival }: { route: Route; filters: Filters; ar
 			>
 				<Page route={route} filters={filters} arrival={arrival} />
 			</main>
-			<Footer
-				theme={theme}
-				current={
-					route.kind === "about" || route.kind === "privacy" || route.kind === "sources"
-						? route.kind
-						: null
-				}
-			/>
+			<Footer theme={theme} current={isAboutPage(route.kind) ? route.kind : null} />
 			{/* After the footer, so Tab reaches the bar last, in the order it is seen. */}
 			<HistoryButtons layout="bar" atLanding={route.kind === "landing"} />
 		</div>
