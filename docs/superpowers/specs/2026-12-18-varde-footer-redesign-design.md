@@ -45,7 +45,7 @@ English paths follow `pathFor` (`/en/om`, `/en/kilder`, `/en/personvern`).
   links, not the small uppercase note style. The `.footer-note` and `.footer-note-link` classes
   go; the uppercase tracked word «INFORMASJONSKAPSLER.» would not fit a half column at 320 px.
 - **New key `footer.history`**: «Slik sletter du historikken» / "How to clear your history". It
-  must equal `privacy.historyHeading` in both languages (her ruling: the label is the heading),
+  must equal `privacy.historyHeading` in both languages (my ruling: the label is the heading),
   and a unit test pins that.
 - **The flag** gets its name from visually hidden text plus the footer tooltip, as the GitHub
   icon does today. Pressing it on `/om` is a same-page fragment jump, which the router's capture
@@ -90,11 +90,11 @@ at every width); the build re-measures them.
 - **Tooltips** keep today's model: above the control, inside the host, shown on hover with a
   fine pointer or on `:focus-visible`; Escape hides them until focus returns
   (`useDismissibleTips`). Alignment: the flag tip starts at the glyph edge
-  (`inset-inline-start: 12px`, one rule at every width); the GitHub tip starts at its glyph below 1024 px and is centered from 1024 px (her ruling
+  (12 px into its 44 px box, one rule at every width; the 12 px is the tip's transparent padding, so the hover area still covers the whole top of the box); the GitHub tip starts at its glyph below 1024 px and is centered from 1024 px (my ruling
   18.12: centered, it sat 9 px (nb) and 4 px (en) from the screen edge on phones); the last pill button's tip stays end-aligned; the System tip keeps saying what
   System resolves to. Measured: the tips stay 16 px from the frame edge at 320 px, level with the
   text edge.
-- **Known gap, accepted (her ruling 03.12 and 15.12: «Meld feil» as an icon):** touch has no
+- **Known gap, accepted (my ruling 03.12 and 15.12: «Meld feil» as an icon):** touch has no
   tooltip, so a sighted phone user sees the flag unnamed, and a speech-input user (Voice Access,
   Voice Control) can't see the name to say it; they reach it by "show numbers" or by its spoken
   name if they know it. Screen readers get the name, and the tap lands on `/om#meld-feil`, which
@@ -108,7 +108,7 @@ at every width); the build re-measures them.
 
 ## Pressing a link to the page you are on (router change)
 
-Her ruling 18.12: this PR folds in the router change, replacing the per-link handlers.
+My ruling 18.12: this PR folds in the router change, replacing the per-link handlers.
 
 Today a same-route push is no arrival (`useUrlState.ts`, `sync`), so a press on a link to the
 current page pushes a duplicate history entry and nothing visible happens. Two places work

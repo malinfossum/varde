@@ -112,7 +112,7 @@ test("on /en/kilder the English link is the current page", () => {
 	)
 })
 
-// Her ruling: the label is the guide's heading, in both languages.
+// My ruling: the label is the guide's heading, in both languages.
 test("footer.history equals privacy.historyHeading in both languages", () => {
 	expect(nb["footer.history"]).toBe(nb["privacy.historyHeading"])
 	expect(en["footer.history"]).toBe(en["privacy.historyHeading"])

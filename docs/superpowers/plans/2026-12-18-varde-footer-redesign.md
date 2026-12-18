@@ -718,7 +718,7 @@ test("on /en/kilder the English link is the current page", () => {
 	)
 })
 
-// Her ruling: the label is the guide's heading, in both languages.
+// My ruling: the label is the guide's heading, in both languages.
 test("footer.history equals privacy.historyHeading in both languages", () => {
 	expect(nb["footer.history"]).toBe(nb["privacy.historyHeading"])
 	expect(en["footer.history"]).toBe(en["privacy.historyHeading"])
@@ -1055,7 +1055,7 @@ below) to:
 	}
 ```
 
-Add the GitHub tip's rule right after it (her ruling 18.12, from the plan's stress test: a
+Add the GitHub tip's rule right after it (my ruling 18.12, from the plan's stress test: a
 centered tip landed 9 px (nb) and 4 px (en) from the screen edge below 1024 px):
 
 ```css
@@ -1647,14 +1647,14 @@ git commit -m "test(web): footer guards for the labeled columns, wide alignment 
 - No source changes expected. A defect found here goes back to the task that owns the code, as
   its own commit.
 
-- [ ] **Step 1: Screenshots for Malin**
+- [ ] **Step 1: Screenshots for my review**
 
 With the site built and served, take one batched round of screenshots of the footer on `/` at
 320, 375, 768, 1024, 1280, 1600 and 1920 px, dark and light, plus 1280 px with forced colors, and
 `/personvern` at 375 px with the Personvern line marked current. Check each against the spec's
 Layout section and the visual rules: controls on one row share one height and bottom edge; labels
 («OM NETTSTEDET», «PERSONVERN», «© VARDE») are set apart from links by size and case; nothing
-clipped or overflowing. Fix, then confirm in at most one more round. Show her the set (as a
+clipped or overflowing. Fix, then confirm in at most one more round. Show me the set (as a
 rendered page) with the measured heights beside each width, and flag the one choice the spec left
 open: the brand group uses the `BrandMark` ring at 24 px (spec), where the measured mockup drew
 the text wordmark «Varde»; the row height is the same 24 px either way.
@@ -1706,7 +1706,7 @@ Plan: docs/superpowers/plans/2026-12-18-varde-footer-redesign.md
 - Footer heights (nb): <fill from Task 4 Step 2>.
 ```
 
-Replace the heights line with the measured numbers before opening. Open the PR only after her go
+Replace the heights line with the measured numbers before opening. Open the PR only after my go
 on the screenshots.
 
 > Stress-tested 2026-12-18 (skill 963c211): 6 applied, 1 adapted, 1 decided by me.
