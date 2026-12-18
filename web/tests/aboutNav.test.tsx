@@ -60,5 +60,9 @@ test("pressing another page's link navigates there", () => {
 	const { onCurrent, navigate } = renderNav("nb", "privacy")
 	fireEvent.click(screen.getByRole("link", { name: "Kilder og lisenser" }))
 	expect(onCurrent).not.toHaveBeenCalled()
-	expect(navigate).toHaveBeenCalledWith("/kilder", "", { lang: "nb", href: "/kilder" })
+	expect(navigate).toHaveBeenCalledWith("/kilder", "", {
+		lang: "nb",
+		href: "/kilder",
+		sameUrl: "arrive",
+	})
 })

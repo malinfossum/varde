@@ -5,7 +5,7 @@ import {
 	type NavigateOptions,
 	useCurrentUrl,
 } from "../navigation.ts"
-import { type Filters, parseFilters } from "../services/filters.ts"
+import { buildSearch, type Filters, parseFilters } from "../services/filters.ts"
 import { createHistoryCounter } from "../services/historyCounter.ts"
 import { mergeEntry, readEntry } from "../services/historyEntry.ts"
 import { clearPress } from "../services/returnFocus.ts"
@@ -29,6 +29,20 @@ function sameRoute(a: Route, b: Route): boolean {
 
 function read(pathname: string, search: string): Omit<UrlState, "arrival" | "via" | "restore"> {
 	return { ...parseUrl(pathname), filters: parseFilters(new URLSearchParams(search)) }
+}
+
+// Whether a target URL shows the page already on screen: the same language, route and filters,
+// read by the router's own parser on both sides, so a query that differs only in encoding (%20
+// against +) or order still matches. The hash is ignored.
+function showsPage(target: string): boolean {
+	const url = new URL(target, window.location.origin)
+	const here = read(window.location.pathname, window.location.search)
+	const there = read(url.pathname, url.search)
+	return (
+		here.lang === there.lang &&
+		sameRoute(here.route, there.route) &&
+		buildSearch(here.filters) === buildSearch(there.filters)
+	)
 }
 
 export function useUrlState() {
@@ -61,12 +75,12 @@ export function useUrlState() {
 		return events
 	})
 
-	// `arrival` counts route changes (not filter changes on the same route). Pages use it to
-	// move focus to their heading; the first load stays 0 so the browser's own focus is kept.
-	// `via` says whether the route change was a push or Back/Forward, and `restore` counts
-	// Back/Forward that stayed on the same route (spec: Focus and scroll). A same-route change
-	// keeps `via`: a page still loading after a push reads it when it mounts, and must see that
-	// push, not the Back that followed it.
+	// `arrival` counts route changes (not filter changes on the same route) and presses on a link
+	// to the page already shown (navigate's sameUrl). Pages use it to move focus to their heading;
+	// the first load stays 0 so the browser's own focus is kept. `via` says whether the arrival
+	// was a push or Back/Forward, and `restore` counts Back/Forward that stayed on the same route
+	// (spec: Focus and scroll). A same-route change keeps `via`: a page still loading after a push
+	// reads it when it mounts, and must see that push, not the Back that followed it.
 	const sync = useCallback((via: ArrivalVia) => {
 		setState((prev) => {
 			const next = read(window.location.pathname, window.location.search)
@@ -152,6 +166,18 @@ export function useUrlState() {
 		(path: string, search: string, options?: NavigateOptions) => {
 			const { lang: current, route: currentRoute } = parseUrl(window.location.pathname)
 			const target = `${pathFor(options?.lang ?? current, path)}${search}`
+			// A press on a link to the page already shown (spec 2026-12-18): no new entry, nothing
+			// saved on this one, so Back's return to the followed link and the entries ahead stay as
+			// they were. It counts as an arrival by push, so the page shows from its top with focus on
+			// its heading. A hash left by a full load of /personvern#slett-historikk goes.
+			if (options?.sameUrl === "arrive" && showsPage(target)) {
+				clearPress()
+				if (window.location.hash !== "") {
+					window.history.replaceState(window.history.state, "", target)
+				}
+				setState((prev) => ({ ...prev, arrival: prev.arrival + 1, via: "push" }))
+				return
+			}
 			// The detail page's "back to results" needs to know it came from /sok: the site sends
 			// no referrer and pushState never sets one, so the fact travels in history state.
 			const leavingResults = currentRoute.kind === "list" && path !== "/sok"

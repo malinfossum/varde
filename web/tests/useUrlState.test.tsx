@@ -243,3 +243,73 @@ test("an entry with no state reached by popstate or hashchange (a fragment link)
 		canGoForward: false,
 	})
 })
+
+// Spec 2026-12-18 (Pressing a link to the page you are on). Each test starts from a traversal
+// so `via` is "traverse" and the flip to "push" can fail.
+test("a same-URL press with sameUrl arrive adds no entry and is an arrival by push", () => {
+	window.history.replaceState(null, "", "/")
+	const { result } = renderHook(() => useUrlState())
+	act(() => result.current.navigate("/om", ""))
+	popTo({ idx: 0 }, "/")
+	popTo({ idx: 1 }, "/om")
+	expect(result.current).toMatchObject({ via: "traverse" })
+	const arrival = result.current.arrival
+	const length = window.history.length
+	const state = structuredClone(window.history.state)
+	act(() => result.current.navigate("/om", "", { href: "/om", sameUrl: "arrive" }))
+	expect(window.history.length).toBe(length)
+	expect(window.history.state).toEqual(state)
+	expect(result.current.arrival).toBe(arrival + 1)
+	expect(result.current.via).toBe("push")
+	expect(window.location.pathname).toBe("/om")
+})
+
+test("a query in another encoding or order still counts as the page shown", () => {
+	window.history.replaceState(null, "", "/sok?search=a+b&category=rus&category=bolig")
+	const { result } = renderHook(() => useUrlState())
+	const length = window.history.length
+	act(() =>
+		result.current.navigate("/sok", "?category=bolig&category=rus&search=a%20b", {
+			sameUrl: "arrive",
+		})
+	)
+	expect(window.history.length).toBe(length)
+	expect(result.current.arrival).toBe(1)
+})
+
+test("a same-URL press drops a hash in the address and keeps the entry's state", () => {
+	window.history.replaceState({ idx: 4, scrollY: 300 }, "", "/personvern#slett-historikk")
+	const { result } = renderHook(() => useUrlState())
+	act(() => result.current.navigate("/personvern", "", { sameUrl: "arrive" }))
+	expect(window.location.hash).toBe("")
+	expect(window.location.pathname).toBe("/personvern")
+	expect(window.history.state).toEqual({ idx: 4, scrollY: 300 })
+	expect(result.current.arrival).toBe(1)
+})
+
+test("without sameUrl a navigate to the current URL is no arrival", () => {
+	window.history.replaceState(null, "", "/om")
+	const { result } = renderHook(() => useUrlState())
+	act(() => result.current.navigate("/om", ""))
+	expect(result.current.arrival).toBe(0)
+})
+
+test("with sameUrl a filter change on the same route still pushes without an arrival", () => {
+	window.history.replaceState(null, "", "/sok")
+	const { result } = renderHook(() => useUrlState())
+	const length = window.history.length
+	act(() => result.current.navigate("/sok", "?category=rus", { sameUrl: "arrive" }))
+	expect(window.history.length).toBe(length + 1)
+	expect(result.current.arrival).toBe(0)
+})
+
+// Review Focus 1: the same path in the other language is a language switch.
+test("with sameUrl another language is another page", () => {
+	window.history.replaceState(null, "", "/en/om")
+	const { result } = renderHook(() => useUrlState())
+	const length = window.history.length
+	act(() => result.current.navigate("/om", "", { lang: "nb", sameUrl: "arrive" }))
+	expect(window.history.length).toBe(length + 1)
+	expect(window.location.pathname).toBe("/om")
+	expect(result.current.lang).toBe("nb")
+})
