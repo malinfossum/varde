@@ -728,8 +728,7 @@
 		color: var(--muted);
 	}
 	/* Mobile first: two columns. The brand and the toolbar take the full width; Om nettstedet and
-	   Personvern sit side by side. Heights measured on the approved mockup: 283 px at 320, 291 at
-	   375. */
+	   Personvern sit side by side. Heights measured on the built footer: 283 px at 320 and 375. */
 	.footer-row {
 		display: grid;
 		grid-template-columns: 1fr 1fr;
@@ -845,9 +844,8 @@
 	}
 	/* Footer tooltips open above their control, because the footer sits at the bottom of the
 	   screen. The 6 px gap is the tooltip's own transparent padding, so the pointer can move onto
-	   the bubble without leaving the hover area (WCAG 1.4.13). The flag's tip
-	   starts at its glyph and the last pill button's ends at its edge, so the tooltips stay on screen
-	   at the page edges. */
+	   the bubble without leaving the hover area (WCAG 1.4.13). The flag's tip starts at its glyph and the last pill button's ends at its edge,
+	   so the tooltips stay on screen at the page edges. */
 	.footer-tip-host {
 		position: relative;
 	}

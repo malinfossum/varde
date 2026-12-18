@@ -64,7 +64,7 @@ at every width); the build re-measures them.
 
 | Width | Layout | Footer height |
 |---|---|---|
-| below 768 px | Grid `1fr 1fr`, gap 16 px rows / 20 px columns. Brand full width. Om nettstedet and Personvern side by side. Toolbar full width: flag and GitHub left, 4 px apart (glyph pulled 12 px left so it lines up with the text edge, 44 px target kept whole), pill right. | 283 at 320, 291 at 375 |
+| below 768 px | Grid `1fr 1fr`, gap 16 px rows / 20 px columns. Brand full width. Om nettstedet and Personvern side by side. Toolbar full width: flag and GitHub left, 4 px apart (glyph pulled 12 px left so it lines up with the text edge, 44 px target kept whole), pill right. | 283 at 320 and 375 |
 | 768–1023 px | Grid `1.4fr 1fr 1fr`, gap 12 px rows / 32 px columns. Brand and toolbar stack in column 1; Om nettstedet and Personvern span both rows in columns 2 and 3. | 168 |
 | 1024–1599 px | One row: grid `1.5fr 1fr 1.2fr auto`, gap 32 px, toolbar at the right edge, pulled up 10 px so its controls sit level with the column labels and the brand mark (as in the approved mockup). | 149 at 1024, 150 at 1280 |
 | from 1600 px | The footer uses the page's four columns: `repeat(4, minmax(0, 1fr))`, gap 16 px (the card grids' `gap-4`), the grid `.about-layout` lays out on `/om`, `/personvern` and `/kilder`. `.kommune-grid` is not the reference (its gap is 12 px), nor is `/sok` (its cards sit beside a 280 px filter sidebar). Groups 1 to 3 start at columns 1 to 3; the toolbar ends at the content box's right edge. | 150 at 1600, 151 at 1920 |

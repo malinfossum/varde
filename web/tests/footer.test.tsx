@@ -90,10 +90,10 @@ test.each(["nb", "en"] as const)("the footer (%s): four groups, every target", (
 })
 
 test.each([
-	["/om", "about", "Om Varde og ansvar"],
-	["/kilder", "sources", "Kilder og lisenser"],
-	["/personvern", "privacy", /^Ingen sporing/],
-] as const)("on %s the footer marks its link as the current page", (path, _id, name) => {
+	["/om", "Om Varde og ansvar"],
+	["/kilder", "Kilder og lisenser"],
+	["/personvern", /^Ingen sporing/],
+] as const)("on %s the footer marks its link as the current page", (path, name) => {
 	stubDataFiles()
 	window.history.replaceState(null, "", path)
 	render(<App />)

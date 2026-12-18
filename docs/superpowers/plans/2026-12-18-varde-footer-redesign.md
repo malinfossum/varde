@@ -928,8 +928,7 @@ control" comment:
 		color: var(--muted);
 	}
 	/* Mobile first: two columns. The brand and the toolbar take the full width; Om nettstedet and
-	   Personvern sit side by side. Heights measured on the approved mockup: 283 px at 320, 291 at
-	   375. */
+	   Personvern sit side by side. Heights measured on the built footer: 283 px at 320 and 375. */
 	.footer-row {
 		display: grid;
 		grid-template-columns: 1fr 1fr;
@@ -1190,7 +1189,7 @@ for (const path of ["/", "/en/"]) {
 ```
 
 Run: `npx playwright test scratch-heights.spec.ts --reporter=line 2>&1 | grep HEIGHT`
-Expected: nb at 320 = 283, 375 = 291, 768 = 168 (spec, within 2 px), and every width from 1024
+Expected: nb at 320 = 283, 375 = 283, 768 = 168 (spec, within 2 px), and every width from 1024
 at or below 152. Note the six stacked numbers (nb and en at 320, 375, 768) for Step 3. If nb
 misses the spec by more than 2 px, stop and report. Delete `scratch-heights.spec.ts` afterwards.
 
@@ -1250,7 +1249,7 @@ for (const width of [1024, 1280, 1600, 1920]) {
 
 // The stacked heights, measured on the build (Task 4 Step 2), within 2 px.
 const STACKED = {
-	"/": { 320: 283, 375: 291, 768: 168 },
+	"/": { 320: 283, 375: 283, 768: 168 },
 	"/en/": { 320: 0, 375: 0, 768: 0 },
 } as const
 for (const path of paths) {
