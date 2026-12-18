@@ -23,8 +23,10 @@ export function HeaderLinks({
 	onFollow?: () => void
 }) {
 	const t = useTranslation()
-	// The current page's link says so (aria-current); a press on it shows the page from its top
-	// with focus on the heading, with no new history entry (the router's sameUrl rule).
+	// The current page's link says so (aria-current). When the address shows that page with no
+	// filters, a press on it shows the page from its top with focus on the heading and adds no
+	// history entry (the router's sameUrl rule). On /sok with filters, «Alle tjenester» is a new
+	// search: it pushes /sok and clears them.
 	const current = parseUrl(useCurrentUrl().pathname).route.kind
 	return (
 		<>
