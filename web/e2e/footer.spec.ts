@@ -88,12 +88,12 @@ async function footerControls(page: Page): Promise<Box[]> {
 	)
 }
 
-// Spec 2026-12-18 (Guards, Height): one row of four groups from 1024 px, at most 152 px tall.
+// Spec 2026-12-18 (Guards, Height): one row of four groups from 1024 px, at most 156 px tall.
 // Review Focus 4: both themes.
 for (const width of [1024, 1280, 1600, 1920]) {
 	for (const theme of THEMES) {
 		for (const path of paths) {
-			test(`footer ${path} at ${width} px (${theme}): one row, 152 px at most`, async ({
+			test(`footer ${path} at ${width} px (${theme}): one row, 156 px at most`, async ({
 				page,
 			}) => {
 				await page.setViewportSize({ width, height: 950 })
@@ -105,13 +105,40 @@ for (const width of [1024, 1280, 1600, 1920]) {
 					tops: [...row.children].map((g) => Math.round(g.getBoundingClientRect().top)),
 					lefts: [...row.children].map((g) => g.getBoundingClientRect().left),
 				}))
-				expect(m.height).toBeLessThanOrEqual(152)
+				expect(m.height).toBeLessThanOrEqual(156)
 				// Four groups side by side: each starts right of the one before it, and none starts
 				// lower than the brand's top plus the toolbar's 10 px pull-up.
 				for (let i = 1; i < 4; i++) expect(m.lefts[i]).toBeGreaterThan(m.lefts[i - 1])
 				expect(Math.max(...m.tops) - Math.min(...m.tops)).toBeLessThanOrEqual(12)
 			})
 		}
+	}
+}
+
+// My ruling 18.12: from 768 px the brand mark and the two column labels share one center line,
+// and from 1024 px the toolbar's controls sit on it too.
+for (const width of [768, 1024, 1280, 1600, 1920]) {
+	for (const path of paths) {
+		test(`footer ${path} at ${width} px: the mark, the labels and the toolbar share a center line`, async ({
+			page,
+		}) => {
+			await page.setViewportSize({ width, height: 950 })
+			await page.goto(path)
+			await settle(page)
+			const centers = await page.evaluate((wide) => {
+				const selectors = [
+					".footer-mark",
+					".footer-col-about .footer-label",
+					".footer-col-privacy .footer-label",
+				]
+				if (wide) selectors.push(".footer-bar .footer-tip-host")
+				return selectors.map((s) => {
+					const r = (document.querySelector(`footer ${s}`) as Element).getBoundingClientRect()
+					return r.top + r.height / 2
+				})
+			}, width >= 1024)
+			expect(Math.max(...centers) - Math.min(...centers)).toBeLessThanOrEqual(1)
+		})
 	}
 }
 

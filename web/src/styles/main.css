@@ -791,12 +791,16 @@
 		border-inline-start: 1px solid var(--border);
 		margin-inline: 8px;
 	}
-	/* 768 px: the brand and the toolbar stack in column 1; the link columns span both rows. */
+	/* 768 px: the brand and the toolbar stack in column 1; the link columns span both rows. The
+	   column labels move 4 px down onto the 24 px brand mark's center line. */
 	@media (min-width: 768px) {
 		.footer-row {
 			grid-template-columns: 1.4fr 1fr 1fr;
 			gap: 12px 32px;
 			padding-block: 22px 20px;
+		}
+		.footer-col .footer-label {
+			margin-block-start: 4px;
 		}
 		.footer-brand {
 			grid-column: 1;
