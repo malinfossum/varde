@@ -864,20 +864,25 @@
 		z-index: 30;
 		padding-block-end: 6px;
 	}
-	/* The flag's tip starts at the glyph edge, 12 px into its 44 px box, at every width. */
+	/* The flag's bubble starts at the glyph edge, 12 px into its 44 px box, at every width. The
+	   12 px is the tip's transparent padding, so the hover area still covers the whole top of the
+	   box and a pointer moving straight up from its left edge keeps the tooltip. */
 	.footer-tip-start {
-		inset-inline-start: 12px;
+		inset-inline-start: 0;
+		padding-inline-start: 12px;
 		translate: none;
 	}
-	/* The GitHub tip starts at its glyph below 1024 px, as the flag's does, so it stays 15 px or
+	/* The GitHub bubble starts at its glyph below 1024 px, as the flag's does, so it stays 15 px or
 	   more from the screen edge; from 1024 px it is centered over the icon. */
 	.footer-tip-github {
-		inset-inline-start: 12px;
+		inset-inline-start: 0;
+		padding-inline-start: 12px;
 		translate: none;
 	}
 	@media (min-width: 1024px) {
 		.footer-tip-github {
 			inset-inline-start: 50%;
+			padding-inline-start: 0;
 			translate: -50% 0;
 		}
 	}

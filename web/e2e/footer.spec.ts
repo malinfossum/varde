@@ -198,6 +198,10 @@ for (const width of [320, 375, 768, 1024, 1920]) {
 					const t = (el.querySelector(".footer-tip") as Element).getBoundingClientRect()
 					return {
 						hostTop: h.top,
+						hostLeft: h.left,
+						hostRight: h.right,
+						tipLeft: t.left,
+						tipRight: t.right,
 						tipBottom: t.bottom,
 						left: b.left,
 						right: b.right,
@@ -208,6 +212,10 @@ for (const width of [320, 375, 768, 1024, 1920]) {
 					}
 				})
 				expect(m.tipBottom).toBeLessThanOrEqual(m.hostTop + 1)
+				// The hover area covers the whole top of the control, so straight up from any point
+				// of it reaches the tooltip (WCAG 1.4.13).
+				expect(m.tipLeft).toBeLessThanOrEqual(m.hostLeft + 1)
+				expect(m.tipRight).toBeGreaterThanOrEqual(m.hostRight - 1)
 				expect(m.left).toBeGreaterThanOrEqual(15)
 				expect(m.right).toBeLessThanOrEqual(m.vw - 15)
 				// Up from the control first, then along the bubble: the wide GitHub bubble sits right of
@@ -215,6 +223,13 @@ for (const width of [320, 375, 768, 1024, 1920]) {
 				await page.mouse.move(m.hostX, m.bubbleY, { steps: 5 })
 				await page.mouse.move(m.bubbleX, m.bubbleY, { steps: 5 })
 				await expect(tip).toBeVisible()
+				// Straight up from the left edge of the square flag and GitHub boxes, whose bubbles start
+				// 12 px in. The pill buttons are circles, so their corners are not part of the control.
+				if (i < 2) {
+					await host.hover({ position: { x: 2, y: 22 } })
+					await page.mouse.move(m.hostLeft + 2, m.bubbleY, { steps: 5 })
+					await expect(tip).toBeVisible()
+				}
 			}
 			await page.keyboard.press("Escape")
 			await expect(hosts.nth(4).locator(".footer-tip")).toBeHidden()
