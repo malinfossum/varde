@@ -287,6 +287,19 @@ test("a same-URL press drops a hash in the address and keeps the entry's state",
 	expect(result.current.arrival).toBe(1)
 })
 
+// A query the parser throws away (an unknown category, a tracking param) still shows the same
+// page, so the press is an arrival in place; the address takes the link's clean URL, as a push did.
+test("a same-URL press replaces a query the parser ignores with the link's URL", () => {
+	window.history.replaceState({ idx: 2 }, "", "/sok?category=bogus&utm_source=x")
+	const { result } = renderHook(() => useUrlState())
+	const length = window.history.length
+	act(() => result.current.navigate("/sok", "", { sameUrl: "arrive" }))
+	expect(window.history.length).toBe(length)
+	expect(window.location.pathname + window.location.search).toBe("/sok")
+	expect(window.history.state).toEqual({ idx: 2 })
+	expect(result.current.arrival).toBe(1)
+})
+
 test("without sameUrl a navigate to the current URL is no arrival", () => {
 	window.history.replaceState(null, "", "/om")
 	const { result } = renderHook(() => useUrlState())

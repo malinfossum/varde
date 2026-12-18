@@ -1,4 +1,4 @@
-import { useCallback, useEffect, useState } from "react"
+import { startTransition, useCallback, useEffect, useState } from "react"
 import {
 	type ArrivalVia,
 	type HistoryEvents,
@@ -169,13 +169,20 @@ export function useUrlState() {
 			// A press on a link to the page already shown (spec 2026-12-18): no new entry, nothing
 			// saved on this one, so Back's return to the followed link and the entries ahead stay as
 			// they were. It counts as an arrival by push, so the page shows from its top with focus on
-			// its heading. A hash left by a full load of /personvern#slett-historikk goes.
+			// its heading. The address takes the link's URL in place, so a hash left by a full load of
+			// /personvern#slett-historikk goes, and so does a query the parser ignores (?utm_source=x).
 			if (options?.sameUrl === "arrive" && showsPage(target)) {
 				clearPress()
-				if (window.location.hash !== "") {
+				const { pathname, search, hash } = window.location
+				if (`${pathname}${search}${hash}` !== target) {
 					window.history.replaceState(window.history.state, "", target)
 				}
-				setState((prev) => ({ ...prev, arrival: prev.arrival + 1, via: "push" }))
+				// A transition, so a press on a directly loaded page whose chunk is still on its way
+				// waits for hydration. An urgent update would hand the dehydrated boundary a new
+				// arrival, and React would swap the prerendered page for "Laster …".
+				startTransition(() => {
+					setState((prev) => ({ ...prev, arrival: prev.arrival + 1, via: "push" }))
+				})
 				return
 			}
 			// The detail page's "back to results" needs to know it came from /sok: the site sends
