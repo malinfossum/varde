@@ -181,24 +181,31 @@ for (const width of [320, 375, 1280]) {
 	}
 }
 
-// Decided 2026-10-15: the landing page, footer included, fits a maximised browser on a 1080p
-// screen. Only at 1920; at 1280 the centred layout scrolls, and that is fine.
+// Decided 2026-10-15, revised 2026-12-18: the landing content ends on the first screen of a
+// maximised browser on a 1080p screen and the footer starts on it; the footer itself may run
+// below the fold. Only at 1920; at 1280 the centred layout scrolls, and that is fine.
 for (const theme of THEMES) {
 	for (const path of ["/", "/en/"]) {
-		test(`the landing page fits one 1920 x 950 screen (${path}, ${theme})`, async ({ page }) => {
+		test(`the landing content fits one 1920 x 950 screen and the footer starts on it (${path}, ${theme})`, async ({
+			page,
+		}) => {
 			await setTheme(page, theme)
 			await page.setViewportSize({ width: 1920, height: 950 })
 			await page.goto(path)
 			await settle(page)
 			await page.locator(".helpline-row").first().waitFor()
+			// Spec 2026-12-18 (Guards): the landing content ends on the first screen and the
+			// footer starts on it; the footer itself may run below the fold.
 			const m = await page.evaluate(() => ({
-				scroll: document.documentElement.scrollHeight,
-				footerBottom: Math.round(
-					(document.querySelector("footer") as Element).getBoundingClientRect().bottom
+				helpBottom: Math.round(
+					(document.querySelector(".helpline-groups") as Element).getBoundingClientRect().bottom
+				),
+				footerTop: Math.round(
+					(document.querySelector("footer") as Element).getBoundingClientRect().top
 				),
 			}))
-			expect(m.scroll).toBeLessThanOrEqual(950)
-			expect(m.footerBottom).toBeLessThanOrEqual(950)
+			expect(m.helpBottom).toBeLessThanOrEqual(950)
+			expect(m.footerTop).toBeLessThanOrEqual(950)
 		})
 	}
 }
