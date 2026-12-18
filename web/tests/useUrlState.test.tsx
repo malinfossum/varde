@@ -322,6 +322,18 @@ test("a navigation before a pending same-page arrival lands gives the new page o
 	expect(result.current.route).toEqual({ kind: "kommuneIndex" })
 })
 
+// Filters only mean something on /sok. Elsewhere a filter-shaped query (a shared /om?search=x)
+// is ignored like any other, so the press is an arrival in place and the address is cleaned.
+test("a same-URL press off /sok ignores a filter-shaped query", () => {
+	window.history.replaceState({ idx: 1 }, "", "/om?search=rus&page=2")
+	const { result } = renderHook(() => useUrlState())
+	const length = window.history.length
+	act(() => result.current.navigate("/om", "", { sameUrl: "arrive" }))
+	expect(window.history.length).toBe(length)
+	expect(window.location.pathname + window.location.search).toBe("/om")
+	expect(result.current.arrival).toBe(1)
+})
+
 test("without sameUrl a navigate to the current URL is no arrival", () => {
 	window.history.replaceState(null, "", "/om")
 	const { result } = renderHook(() => useUrlState())

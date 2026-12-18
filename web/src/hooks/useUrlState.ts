@@ -31,9 +31,10 @@ function read(pathname: string, search: string): Omit<UrlState, "arrival" | "via
 	return { ...parseUrl(pathname), filters: parseFilters(new URLSearchParams(search)) }
 }
 
-// Whether a target URL shows the page already on screen: the same language, route and filters,
-// read by the router's own parser on both sides, so a query that differs only in encoding (%20
-// against +) or order still matches. The hash is ignored.
+// Whether a target URL shows the page already on screen: the same language and route, and on
+// /sok the same filters, read by the router's own parser on both sides, so a query that differs
+// only in encoding (%20 against +) or order still matches. Only /sok reads filters, so elsewhere
+// a filter-shaped query (/om?search=x) counts no more than any other. The hash is ignored.
 function showsPage(target: string): boolean {
 	const url = new URL(target, window.location.origin)
 	const here = read(window.location.pathname, window.location.search)
@@ -41,7 +42,7 @@ function showsPage(target: string): boolean {
 	return (
 		here.lang === there.lang &&
 		sameRoute(here.route, there.route) &&
-		buildSearch(here.filters) === buildSearch(there.filters)
+		(here.route.kind !== "list" || buildSearch(here.filters) === buildSearch(there.filters))
 	)
 }
 
