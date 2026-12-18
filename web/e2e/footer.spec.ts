@@ -3,7 +3,7 @@ import { hydrated, noHorizontalScroll, setTheme, settle, THEMES } from "./helper
 
 // 1920: the footer is one row there, so the 113 target must not reach the links.
 const widths = [375, 1280, 1920]
-const paths = ["/", "/en/"]
+const paths = ["/", "/en/"] as const
 
 for (const width of widths) {
 	for (const path of paths) {
@@ -60,12 +60,21 @@ for (const width of widths) {
 
 type Box = { label: string; top: number; bottom: number; height: number }
 
-// Every footer control except the 113 link (its 44 px target is an ::after box, checked above)
-// and the note link (two lines, checked below).
+function rowsOf(boxes: Box[]): Box[][] {
+	const rows: Box[][] = []
+	for (const box of [...boxes].sort((a, b) => a.top - b.top)) {
+		const row = rows.find((r) => Math.abs(r[0].top - box.top) < 4)
+		if (row) row.push(box)
+		else rows.push([box])
+	}
+	return rows
+}
+
+// Every footer control except the 113 link (its 44 px target is an ::after box, checked above).
 async function footerControls(page: Page): Promise<Box[]> {
 	return page.evaluate(() =>
 		[...document.querySelectorAll<HTMLElement>("footer a, footer button")]
-			.filter((el) => !el.closest(".footer-liability") && !el.closest(".footer-note"))
+			.filter((el) => !el.closest(".footer-liability"))
 			.map((el) => {
 				const r = el.getBoundingClientRect()
 				return {
@@ -79,43 +88,80 @@ async function footerControls(page: Page): Promise<Box[]> {
 	)
 }
 
-function rowsOf(boxes: Box[]): Box[][] {
-	const rows: Box[][] = []
-	for (const box of [...boxes].sort((a, b) => a.top - b.top)) {
-		const row = rows.find((r) => Math.abs(r[0].top - box.top) < 4)
-		if (row) row.push(box)
-		else rows.push([box])
-	}
-	return rows
-}
-
-// Spec: Width budget and Height. One row from 1280 px keeps the landing on one 1920 x 950 screen.
-for (const width of [1280, 1920]) {
+// Spec 2026-12-18 (Guards, Height): one row of four groups from 1024 px, at most 156 px tall.
+// Review Focus 4: both themes.
+for (const width of [1024, 1280, 1600, 1920]) {
 	for (const theme of THEMES) {
 		for (const path of paths) {
-			test(`footer ${path} at ${width} px (${theme}): one row, 69 px at most`, async ({ page }) => {
+			test(`footer ${path} at ${width} px (${theme}): one row, 156 px at most`, async ({
+				page,
+			}) => {
 				await page.setViewportSize({ width, height: 950 })
 				await setTheme(page, theme)
 				await page.goto(path)
 				await settle(page)
-				const height = await page
-					.locator("footer")
-					.evaluate((f) => f.getBoundingClientRect().height)
-				expect(height).toBeLessThanOrEqual(69.5)
-				const rows = rowsOf(await footerControls(page))
-				expect(
-					rows.length,
-					rows
-						.flat()
-						.map((b) => b.label)
-						.join(" | ")
-				).toBe(1)
+				const m = await page.locator(".footer-row").evaluate((row) => ({
+					height: (row.closest("footer") as Element).getBoundingClientRect().height,
+					tops: [...row.children].map((g) => Math.round(g.getBoundingClientRect().top)),
+					lefts: [...row.children].map((g) => g.getBoundingClientRect().left),
+				}))
+				expect(m.height).toBeLessThanOrEqual(156)
+				// Four groups side by side: each starts right of the one before it, and none starts
+				// lower than the brand's top plus the toolbar's 10 px pull-up.
+				for (let i = 1; i < 4; i++) expect(m.lefts[i]).toBeGreaterThan(m.lefts[i - 1])
+				expect(Math.max(...m.tops) - Math.min(...m.tops)).toBeLessThanOrEqual(12)
 			})
 		}
 	}
 }
 
-for (const width of [375, 1024, 1280, 1920]) {
+// My ruling 18.12: from 768 px the brand mark and the two column labels share one center line,
+// and from 1024 px the toolbar's controls sit on it too.
+for (const width of [768, 1024, 1280, 1600, 1920]) {
+	for (const path of paths) {
+		test(`footer ${path} at ${width} px: the mark, the labels and the toolbar share a center line`, async ({
+			page,
+		}) => {
+			await page.setViewportSize({ width, height: 950 })
+			await page.goto(path)
+			await settle(page)
+			const centers = await page.evaluate((wide) => {
+				const selectors = [
+					".footer-mark",
+					".footer-col-about .footer-label",
+					".footer-col-privacy .footer-label",
+				]
+				if (wide) selectors.push(".footer-bar .footer-tip-host")
+				return selectors.map((s) => {
+					const r = (document.querySelector(`footer ${s}`) as Element).getBoundingClientRect()
+					return r.top + r.height / 2
+				})
+			}, width >= 1024)
+			expect(Math.max(...centers) - Math.min(...centers)).toBeLessThanOrEqual(1)
+		})
+	}
+}
+
+// The stacked heights, measured on the build (Task 4 Step 2), within 2 px.
+const STACKED = {
+	"/": { 320: 283, 375: 283, 768: 167 },
+	"/en/": { 320: 283, 375: 283, 768: 167 },
+} as const
+for (const path of paths) {
+	for (const width of [320, 375, 768] as const) {
+		test(`the footer on ${path} is ${STACKED[path][width]} px tall at ${width} px`, async ({
+			page,
+		}) => {
+			await page.setViewportSize({ width, height: 900 })
+			await page.goto(path)
+			await settle(page)
+			const h = await page.locator("footer").evaluate((f) => f.getBoundingClientRect().height)
+			expect(Math.abs(h - STACKED[path][width])).toBeLessThanOrEqual(2)
+		})
+	}
+}
+
+for (const width of [320, 375, 768, 1024, 1280, 1920]) {
 	for (const path of paths) {
 		test(`footer ${path} at ${width} px: every control 44 px, one bottom edge per row`, async ({
 			page,
@@ -128,24 +174,177 @@ for (const width of [375, 1024, 1280, 1920]) {
 				const bottoms = row.map((b) => b.bottom)
 				expect(Math.max(...bottoms) - Math.min(...bottoms)).toBeLessThan(1)
 			}
+			// The two link columns' rows share their bottom edges.
+			const cols = await page.evaluate(() =>
+				[".footer-col-about", ".footer-col-privacy"].map((s) =>
+					[...document.querySelectorAll(`${s} .footer-link`)].map(
+						(a) => a.getBoundingClientRect().bottom
+					)
+				)
+			)
+			for (let i = 0; i < 2; i++) expect(Math.abs(cols[0][i] - cols[1][i])).toBeLessThan(1)
 		})
 	}
 }
 
-test("at 375 px the GitHub glyph lines up with the text edge", async ({ page }) => {
-	await page.setViewportSize({ width: 375, height: 812 })
+for (const width of [320, 375, 768]) {
+	test(`at ${width} px the flag glyph lines up with the text edge`, async ({ page }) => {
+		await page.setViewportSize({ width, height: 812 })
+		await page.goto("/")
+		await settle(page)
+		const m = await page.evaluate(() => ({
+			glyph: (document.querySelector("footer .footer-bar a svg") as Element).getBoundingClientRect()
+				.left,
+			text: (document.querySelector("footer .footer-liability") as Element).getBoundingClientRect()
+				.left,
+		}))
+		expect(Math.abs(m.glyph - m.text)).toBeLessThanOrEqual(1)
+	})
+}
+
+// Spec: Tooltips. Above the control, at least 15 px from both viewport edges, hoverable, and
+// Escape hides them. The centered English GitHub tip is the tight one.
+for (const width of [320, 375, 768, 1024, 1920]) {
+	for (const path of paths) {
+		test(`footer tooltips on ${path} at ${width} px sit above their control, on screen`, async ({
+			page,
+		}) => {
+			await page.setViewportSize({ width, height: 900 })
+			await page.goto(path)
+			await settle(page)
+			const hosts = page.locator("footer .footer-tip-host")
+			await expect(hosts).toHaveCount(5)
+			for (let i = 0; i < 5; i++) {
+				const host = hosts.nth(i)
+				await host.hover()
+				const tip = host.locator(".footer-tip")
+				await expect(tip).toBeVisible()
+				const m = await host.evaluate((el) => {
+					const h = el.getBoundingClientRect()
+					const b = (el.querySelector(".footer-tip-bubble") as Element).getBoundingClientRect()
+					const t = (el.querySelector(".footer-tip") as Element).getBoundingClientRect()
+					return {
+						hostTop: h.top,
+						hostLeft: h.left,
+						hostRight: h.right,
+						tipLeft: t.left,
+						tipRight: t.right,
+						tipBottom: t.bottom,
+						left: b.left,
+						right: b.right,
+						vw: document.documentElement.clientWidth,
+						hostX: h.left + h.width / 2,
+						bubbleX: b.left + b.width / 2,
+						bubbleY: b.top + b.height / 2,
+					}
+				})
+				expect(m.tipBottom).toBeLessThanOrEqual(m.hostTop + 1)
+				// The hover area covers the whole top of the control, so straight up from any point
+				// of it reaches the tooltip (WCAG 1.4.13).
+				expect(m.tipLeft).toBeLessThanOrEqual(m.hostLeft + 1)
+				expect(m.tipRight).toBeGreaterThanOrEqual(m.hostRight - 1)
+				expect(m.left).toBeGreaterThanOrEqual(15)
+				expect(m.right).toBeLessThanOrEqual(m.vw - 15)
+				// Up from the control first, then along the bubble: the wide GitHub bubble sits right of
+				// its 44 px host, so a straight diagonal would leave the host past its corner.
+				await page.mouse.move(m.hostX, m.bubbleY, { steps: 5 })
+				await page.mouse.move(m.bubbleX, m.bubbleY, { steps: 5 })
+				await expect(tip).toBeVisible()
+				// Straight up from the left edge of the square flag and GitHub boxes, whose bubbles start
+				// 12 px in. The pill buttons are circles, so their corners are not part of the control.
+				if (i < 2) {
+					await host.hover({ position: { x: 2, y: 22 } })
+					await page.mouse.move(m.hostLeft + 2, m.bubbleY, { steps: 5 })
+					await expect(tip).toBeVisible()
+				}
+			}
+			await page.keyboard.press("Escape")
+			await expect(hosts.nth(4).locator(".footer-tip")).toBeHidden()
+		})
+	}
+}
+
+// Keyboard users get the tooltip on :focus-visible. Shift+Tab from GitHub is a real keyboard move
+// onto the flag.
+test("the flag tooltip shows on keyboard focus", async ({ page }) => {
+	await page.setViewportSize({ width: 1920, height: 950 })
 	await page.goto("/")
 	await settle(page)
-	const m = await page.evaluate(() => ({
-		glyph: (document.querySelector("footer .footer-bar a svg") as Element).getBoundingClientRect()
-			.left,
-		text: (document.querySelector("footer .footer-liability") as Element).getBoundingClientRect()
-			.left,
-	}))
-	expect(Math.abs(m.glyph - m.text)).toBeLessThanOrEqual(1)
+	await page.getByRole("contentinfo").getByRole("link", { name: "Kildekode på GitHub" }).focus()
+	await page.keyboard.press("Shift+Tab")
+	const flag = page.getByRole("contentinfo").getByRole("link", { name: "Meld feil" })
+	await expect(flag).toBeFocused()
+	await expect(flag.locator(".footer-tip")).toBeVisible()
 })
 
-for (const width of [375, 1280]) {
+// A one-line column link's box is as wide as its text; a wrapped one never wider than its column.
+for (const width of [320, 1280]) {
+	test(`at ${width} px each column link hugs its text`, async ({ page }) => {
+		await page.setViewportSize({ width, height: 900 })
+		await page.goto("/")
+		await settle(page)
+		const links = await page.evaluate(() =>
+			[...document.querySelectorAll<HTMLElement>("footer .footer-link")].map((a) => {
+				const range = document.createRange()
+				range.selectNodeContents(a)
+				const lines = new Set([...range.getClientRects()].map((r) => Math.round(r.top))).size
+				return {
+					// biome-ignore lint/performance/useDomNodeTextContent: the rendered text names it
+					label: a.innerText,
+					lines,
+					box: a.getBoundingClientRect().width,
+					text: range.getBoundingClientRect().width,
+					col: (a.parentElement as Element).getBoundingClientRect().width,
+				}
+			})
+		)
+		for (const l of links) {
+			if (l.lines === 1) expect(Math.abs(l.box - l.text), l.label).toBeLessThanOrEqual(1)
+			else expect(l.box, l.label).toBeLessThanOrEqual(l.col + 0.5)
+		}
+	})
+}
+
+// From 1600 px the footer uses the page's four 16 px-gap columns, the grid /personvern lays out
+// (main.css, .about-layout): groups 1 to 3 start at columns 1 to 3, the toolbar ends at the
+// content box's right edge. /sok is not the reference: its cards sit beside a 280 px sidebar.
+for (const width of [1600, 1920]) {
+	test(`at ${width} px the footer groups line up with the page's four columns`, async ({
+		page,
+	}) => {
+		await page.setViewportSize({ width, height: 900 })
+		await page.goto("/personvern")
+		await settle(page)
+		const m = await page.evaluate(() => {
+			const main = document.querySelector("main") as HTMLElement
+			const cs = getComputedStyle(main)
+			const padL = Number.parseFloat(cs.paddingLeft)
+			const padR = Number.parseFloat(cs.paddingRight)
+			const left = main.getBoundingClientRect().left + padL
+			const col = (main.clientWidth - padL - padR - 3 * 16) / 4
+			const groups = [...(document.querySelector(".footer-row") as Element).children].map((g) =>
+				g.getBoundingClientRect()
+			)
+			const bar = (document.querySelector(".footer-bar") as Element).lastElementChild as Element
+			return {
+				columnLefts: [0, 1, 2].map((i) => left + i * (col + 16)),
+				groupLefts: groups.slice(0, 3).map((r) => r.left),
+				// The page's own grid agrees: the side nav in column 1, the text from column 2.
+				nav: (document.querySelector(".about-nav") as Element).getBoundingClientRect().left,
+				article: (document.querySelector(".about-article") as Element).getBoundingClientRect().left,
+				contentRight: left + 4 * col + 3 * 16,
+				barRight: bar.getBoundingClientRect().right,
+			}
+		})
+		for (let i = 0; i < 3; i++)
+			expect(Math.abs(m.groupLefts[i] - m.columnLefts[i])).toBeLessThanOrEqual(1)
+		expect(Math.abs(m.groupLefts[0] - m.nav)).toBeLessThanOrEqual(1)
+		expect(Math.abs(m.groupLefts[1] - m.article)).toBeLessThanOrEqual(1)
+		expect(Math.abs(m.barRight - m.contentRight)).toBeLessThanOrEqual(1)
+	})
+}
+
+for (const width of [320, 768, 1280]) {
 	for (const path of paths) {
 		test(`with text at 200 % the footer on ${path} at ${width} px never scrolls sideways`, async ({
 			page,
@@ -161,10 +360,82 @@ for (const width of [375, 1280]) {
 	}
 }
 
-test("forced colours keep the pressed pill button marked", async ({ page }) => {
+// A word spilling into the next column never moves the document's width, so the sideways check
+// above cannot see it. Red case: without overflow-wrap on .footer-col the 320 px, 200 % run fails.
+for (const width of [320, 375]) {
+	for (const path of paths) {
+		for (const scale of ["100%", "200%"]) {
+			test(`at ${width} px, ${scale} text, ${path}: no footer link overflows its column`, async ({
+				page,
+			}) => {
+				await page.setViewportSize({ width, height: 900 })
+				await page.goto(path)
+				await settle(page)
+				await page.evaluate((s) => {
+					document.documentElement.style.fontSize = s
+				}, scale)
+				// A 1fr track grows to a long word's min-content, so the link never overflows its
+				// own box; the defect shows as a link or column running past its container.
+				const m = await page.evaluate(() => {
+					const row = document.querySelector(".footer-row") as HTMLElement
+					const rcs = getComputedStyle(row)
+					const rowRight = row.getBoundingClientRect().right - Number.parseFloat(rcs.paddingRight)
+					const links = [...document.querySelectorAll<HTMLElement>("footer .footer-link")]
+					const [a, b] = [".footer-col-about", ".footer-col-privacy"].map((s) =>
+						(document.querySelector(s) as Element).getBoundingClientRect()
+					)
+					return {
+						overflowing: links
+							.filter(
+								(l) =>
+									l.scrollWidth > l.clientWidth ||
+									l.getBoundingClientRect().right >
+										(l.parentElement as Element).getBoundingClientRect().right + 0.5
+							)
+							// biome-ignore lint/performance/useDomNodeTextContent: the rendered text names it
+							.map((l) => l.innerText),
+						overlap: a.right > b.left + 0.5 && a.top < b.bottom && b.top < a.bottom,
+						pastRow: b.right > rowRight + 0.5,
+					}
+				})
+				expect(m.overflowing).toEqual([])
+				expect(m.overlap).toBe(false)
+				expect(m.pastRow).toBe(false)
+			})
+		}
+	}
+}
+
+test("forced colors: the divider keeps a border, focus is Highlight, the pressed pill stays marked", async ({
+	page,
+}) => {
+	await page.setViewportSize({ width: 1280, height: 900 })
 	await page.emulateMedia({ forcedColors: "active" })
 	await setTheme(page, "dark")
 	await page.goto("/")
+	await settle(page)
+	const divider = await page.locator("footer .footer-divider").evaluate((el) => {
+		const s = getComputedStyle(el)
+		return { style: s.borderInlineStartStyle, width: Number.parseFloat(s.borderInlineStartWidth) }
+	})
+	expect(divider.style).toBe("solid")
+	expect(divider.width).toBeGreaterThanOrEqual(1)
+	const flag = page.getByRole("contentinfo").getByRole("link", { name: "Meld feil" })
+	await page.getByRole("contentinfo").getByRole("link", { name: "Kildekode på GitHub" }).focus()
+	await page.keyboard.press("Shift+Tab")
+	await expect(flag).toBeFocused()
+	const outline = await flag.evaluate((el) => getComputedStyle(el).outlineColor)
+	const highlight = await page.evaluate(() => {
+		const probe = document.createElement("span")
+		probe.style.color = "Highlight"
+		document.body.append(probe)
+		const color = getComputedStyle(probe).color
+		probe.remove()
+		return color
+	})
+	// Chromium's emulated forced colors paint this color with or without the footer rule, so the
+	// assertion pins the result, not the rule.
+	expect(outline).toBe(highlight)
 	const pressed = page.locator('footer .theme-pill-btn[aria-pressed="true"]')
 	await expect(pressed).toHaveCount(1)
 	const border = await pressed.evaluate((el) => {
@@ -175,125 +446,77 @@ test("forced colours keep the pressed pill button marked", async ({ page }) => {
 	expect(border.width).toBeGreaterThanOrEqual(2)
 })
 
-// Spec: Tooltips. Above the control, inside the screen, hoverable, and Escape hides them.
-for (const width of [320, 375, 1920]) {
-	test(`footer tooltips at ${width} px sit above their control, on screen, and stay while hovered`, async ({
-		page,
-	}) => {
+// Each footer control's center hits that control, on the stacked layouts where the 113 box and
+// the columns sit closest.
+for (const width of [320, 375, 768]) {
+	test(`at ${width} px every footer control's center hits that control`, async ({ page }) => {
 		await page.setViewportSize({ width, height: 900 })
 		await page.goto("/")
 		await settle(page)
-		const hosts = page.locator("footer .footer-tip-host")
-		await expect(hosts).toHaveCount(4)
-		for (let i = 0; i < 4; i++) {
-			const host = hosts.nth(i)
-			await host.hover()
-			const tip = host.locator(".footer-tip")
-			await expect(tip).toBeVisible()
-			const m = await host.evaluate((el) => {
-				const h = el.getBoundingClientRect()
-				const b = (el.querySelector(".footer-tip-bubble") as Element).getBoundingClientRect()
-				const t = (el.querySelector(".footer-tip") as Element).getBoundingClientRect()
-				return {
-					hostTop: h.top,
-					tipBottom: t.bottom,
-					left: b.left,
-					right: b.right,
-					vw: document.documentElement.clientWidth,
-					bubbleX: b.left + b.width / 2,
-					bubbleY: b.top + b.height / 2,
-				}
-			})
-			expect(m.tipBottom).toBeLessThanOrEqual(m.hostTop + 1)
-			expect(m.left).toBeGreaterThanOrEqual(0)
-			expect(m.right).toBeLessThanOrEqual(m.vw)
-			await page.mouse.move(m.bubbleX, m.bubbleY, { steps: 5 })
-			await expect(tip).toBeVisible()
-		}
-		await page.keyboard.press("Escape")
-		await expect(hosts.nth(3).locator(".footer-tip")).toBeHidden()
+		await page.locator("footer").scrollIntoViewIfNeeded()
+		const missed = await page.evaluate(() =>
+			[...document.querySelectorAll<HTMLElement>("footer a, footer button")]
+				.filter((el) => !el.closest(".footer-liability"))
+				.filter((el) => {
+					el.scrollIntoView({ block: "center" })
+					const r = el.getBoundingClientRect()
+					const at = document.elementFromPoint(r.left + r.width / 2, r.top + r.height / 2)
+					return !(at && el.contains(at))
+				})
+				// biome-ignore lint/performance/useDomNodeTextContent: the rendered text names it
+				.map((el) => el.innerText || el.getAttribute("href"))
+		)
+		expect(missed).toEqual([])
 	})
 }
 
-// Keyboard users get the same tooltip on :focus-visible. Shift+Tab from the first pill button is
-// a real keyboard move onto the GitHub link, whatever links sit before it.
-test("the GitHub tooltip shows on keyboard focus", async ({ page }) => {
-	await page.setViewportSize({ width: 1920, height: 950 })
-	await page.goto("/")
-	await settle(page)
-	await page.locator("footer .theme-pill-btn").first().focus()
-	await page.keyboard.press("Shift+Tab")
-	const github = page.locator("footer .footer-bar a")
-	await expect(github).toBeFocused()
-	await expect(github.locator(".footer-tip")).toBeVisible()
-})
-
-// Spec 2026-12-16 (Interim footer): the note link must not change the footer's height.
-const heights = [
-	[320, 265],
-	[375, 265],
-	[768, 245],
-	[1024, 69],
-	[1280, 69],
-] as const
-for (const [width, height] of heights) {
-	test(`the footer is ${height} px tall at ${width} px`, async ({ page }) => {
-		await page.setViewportSize({ width, height: 900 })
-		await page.goto("/")
-		await settle(page)
-		const h = await page.locator("footer").evaluate((f) => f.getBoundingClientRect().height)
-		expect(Math.round(h)).toBe(height)
-	})
+// Spec 2026-12-18: a press on the footer link to the page shown adds no entry, shows the page
+// from its top and focuses the h1. Review Focus 2: Enter does the same as a click.
+for (const [path, name, heading] of [
+	["/om", "Om Varde og ansvar", /^Om Varde og ansvar$/],
+	["/kilder", "Kilder og lisenser", /^Kilder og lisenser$/],
+	["/personvern", /^Ingen sporing/, /^Personvern$/],
+] as const) {
+	for (const how of ["click", "Enter"] as const) {
+		test(`on ${path} the footer's own link (${how}) goes to the top without a new entry`, async ({
+			page,
+		}) => {
+			await page.setViewportSize({ width: 375, height: 812 })
+			await page.goto(path)
+			await settle(page)
+			await hydrated(page)
+			const before = await page.evaluate(() => history.length)
+			const link = page.getByRole("contentinfo").getByRole("link", { name })
+			if (how === "click") await link.click()
+			else {
+				await link.focus()
+				await page.keyboard.press("Enter")
+			}
+			await expect(page.getByRole("heading", { level: 1, name: heading })).toBeFocused()
+			expect(await page.evaluate(() => Math.round(window.scrollY))).toBe(0)
+			expect(await page.evaluate(() => history.length)).toBe(before)
+		})
+	}
 }
 
-// Each line of the note link is a 44 px target (its inline padding), at every width.
-for (const width of [320, 375, 768, 1024, 1280, 1920]) {
-	test(`the note link's lines are 44 px at ${width} px`, async ({ page }) => {
-		await page.setViewportSize({ width, height: 900 })
-		await page.goto("/")
-		await settle(page)
-		const lines = await page
-			.locator("footer .footer-note-link")
-			.evaluate((a) => [...a.getClientRects()].map((r) => r.height))
-		expect(lines.length).toBeGreaterThanOrEqual(2)
-		for (const h of lines) expect(h).toBeCloseTo(44, 0)
-	})
-}
-
-// On /personvern the note is the current page's link: a press adds no history entry.
-test("on /personvern the note link goes to the top without a new history entry", async ({
+// Review Focus 3: the history link on /personvern itself is a same-page fragment jump. It lands on
+// the guide heading, and Back returns to the footer.
+test("on /personvern «Slik sletter du historikken» jumps to the guide and Back returns", async ({
 	page,
 }) => {
 	await page.setViewportSize({ width: 375, height: 812 })
 	await page.goto("/personvern")
 	await settle(page)
 	await hydrated(page)
-	const before = await page.evaluate(() => history.length)
-	await page.locator("footer .footer-note-link").click()
-	await expect(page.getByRole("heading", { level: 1, name: "Personvern" })).toBeFocused()
-	expect(await page.evaluate(() => Math.round(window.scrollY))).toBe(0)
-	expect(await page.evaluate(() => history.length)).toBe(before)
+	const link = page
+		.getByRole("contentinfo")
+		.getByRole("link", { name: "Slik sletter du historikken" })
+	await link.scrollIntoViewIfNeeded()
+	const footerY = await page.evaluate(() => Math.round(window.scrollY))
+	await link.click()
+	await expect(page).toHaveURL(/\/personvern#slett-historikk$/)
+	await expect(page.locator("#slett-historikk")).toBeInViewport()
+	await page.goBack()
+	await expect(page).toHaveURL(/\/personvern$/)
+	await expect.poll(() => page.evaluate(() => Math.round(window.scrollY))).toBe(footerY)
 })
-
-// The padded box must not steal a tap from the controls around it on the stacked layouts.
-for (const width of [320, 375, 768]) {
-	test(`at ${width} px the note link steals no hits from Meld feil or the GitHub icon`, async ({
-		page,
-	}) => {
-		await page.setViewportSize({ width, height: 900 })
-		await page.goto("/")
-		await settle(page)
-		await page.locator("footer").scrollIntoViewIfNeeded()
-		const hits = await page.evaluate(() => {
-			const hitsItself = (el: Element) => {
-				const r = el.getBoundingClientRect()
-				const at = document.elementFromPoint(r.left + r.width / 2, r.top + r.height / 2)
-				return !!at && el.contains(at)
-			}
-			const report = document.querySelector("footer nav a[href$='#meld-feil']") as Element
-			const github = document.querySelector("footer .footer-bar a") as Element
-			return { report: hitsItself(report), github: hitsItself(github) }
-		})
-		expect(hits).toEqual({ report: true, github: true })
-	})
-}

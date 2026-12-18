@@ -362,10 +362,11 @@
 		white-space: nowrap;
 	}
 	/* From 1024 px the landing's vertical gaps grow with the window height (decided 2026-10-16).
-	   Below 900 px tall --air is 0 (English needs 892 px without it), so the page keeps its
-	   one-screen fit at 950; on a taller window the extra height opens the gaps instead of
-	   collecting as an empty band above the footer. The gaps take 12.5 shares of --air (four each
-	   under the header and above the help sections), so half a share stays as slack; 4rem caps it. */
+	   Below 900 px tall --air is 0 (English needs 892 px without it), so the landing content keeps
+	   its one-screen fit at 950 (the footer starts on that screen and may run below it); on a
+	   taller window the extra height opens the gaps instead of collecting as an empty band above
+	   the footer. The gaps take 12.5 shares of --air (four each under the header and above the
+	   help sections), so half a share stays as slack; 4rem caps it. */
 	@media (min-width: 1024px) {
 		.landing {
 			--air: clamp(0px, calc((100dvh - 900px) / 13), 4rem);
@@ -718,32 +719,143 @@
 		}
 	}
 
-	/* The footer (spec 2026-10-16 footer). The label and the note are small uppercase text, set
-	   apart from the links by size and case; one tracking for both, so they read as one voice. */
-	.footer-label,
-	.footer-note {
+	/* The footer (spec 2026-12-18 footer redesign). The column labels and «© Varde» are small
+	   uppercase text, set apart from the links by size and case. */
+	.footer-label {
 		font-size: 0.75rem;
 		line-height: 1rem;
 		text-transform: uppercase;
 		letter-spacing: 0.14em;
 		color: var(--muted);
 	}
-	/* overflow-wrap: anywhere on the note is what keeps the tracked Norwegian word
-	   "INFORMASJONSKAPSLER." inside a 375 px screen at 200 % text, where it is wider than the screen. */
-	.footer-note {
+	/* Mobile first: two columns. The brand and the toolbar take the full width; Om nettstedet and
+	   Personvern sit side by side. Heights measured on the built footer: 283 px at 320 and 375. */
+	.footer-row {
+		display: grid;
+		grid-template-columns: 1fr 1fr;
+		gap: 16px 20px;
+		align-items: start;
+		padding-block: 20px 12px;
+	}
+	.footer-brand,
+	.footer-bar {
+		grid-column: 1 / -1;
+	}
+	.footer-mark {
+		display: flex;
+		align-items: center;
+		gap: 10px;
+		margin-block-end: 4px;
+	}
+	.footer-liability {
+		max-inline-size: 21rem;
+	}
+	/* overflow-wrap: anywhere keeps a long word at 200 % text inside its half column instead of
+	   running into the other one. */
+	.footer-col {
+		display: grid;
+		align-content: start;
 		overflow-wrap: anywhere;
 	}
-	/* The interim link to /personvern. The padding makes each of its two lines a 44 px target
-	   without moving the line boxes, so the footer keeps its measured height. */
-	.footer-note-link {
-		padding-block: 15px;
-		color: var(--accent);
-		text-decoration: underline;
+	.footer-col .footer-label {
+		margin-block-end: 2px;
+	}
+	/* Every column link is a 44 px row, the two-line Personvern sentence included. inline-flex and
+	   justify-self: start make the hit area and the focus ring hug the text, not the column. */
+	.footer-link {
+		display: inline-flex;
+		align-items: center;
+		justify-self: start;
+		min-block-size: 44px;
+	}
+	/* The toolbar: flag and GitHub at the start, the pill at the end. -12 px lines the flag glyph up
+	   with the text edge; each 44 px target stays whole. At 200 % text on a 320 px phone the icons
+	   and the pill no longer fit side by side, so I let the pill wrap to its own line, 16 px down
+	   like the grid's row gap. */
+	.footer-bar {
+		display: flex;
+		flex-wrap: wrap;
+		gap: 16px 0;
+		align-items: center;
+		justify-content: space-between;
+		margin-inline-start: -12px;
+	}
+	.footer-icons {
+		display: flex;
+		gap: 4px;
+	}
+	/* A border, not a background, so forced colors keep it. */
+	.footer-divider {
+		display: none;
+		block-size: 24px;
+		border-inline-start: 1px solid var(--border);
+		margin-inline: 8px;
+	}
+	/* 768 px: the brand and the toolbar stack in column 1; the link columns span both rows. The
+	   column labels move 4 px down onto the 24 px brand mark's center line. */
+	@media (min-width: 768px) {
+		.footer-row {
+			grid-template-columns: 1.4fr 1fr 1fr;
+			gap: 12px 32px;
+			padding-block: 22px 20px;
+		}
+		.footer-col .footer-label {
+			margin-block-start: 4px;
+		}
+		.footer-brand {
+			grid-column: 1;
+			grid-row: 1;
+		}
+		.footer-col-about {
+			grid-column: 2;
+			grid-row: 1 / 3;
+		}
+		.footer-col-privacy {
+			grid-column: 3;
+			grid-row: 1 / 3;
+		}
+		.footer-bar {
+			grid-column: 1;
+			grid-row: 2;
+			justify-content: flex-start;
+			gap: 4px;
+		}
+		.footer-divider {
+			display: block;
+		}
+	}
+	/* 1024 px: one row, the toolbar at the right edge, pulled up 10 px so its controls sit level
+	   with the column labels and the brand mark (the approved mockup). */
+	@media (min-width: 1024px) {
+		.footer-row {
+			grid-template-columns: 1.5fr 1fr 1.2fr auto;
+		}
+		.footer-brand,
+		.footer-col-about,
+		.footer-col-privacy,
+		.footer-bar {
+			grid-column: auto;
+			grid-row: auto;
+		}
+		.footer-bar {
+			margin: -10px 0 0;
+			justify-content: flex-end;
+		}
+	}
+	/* 1600 px: the page's four columns with 16 px gaps (the card grids' gap-4, and the grid
+	   .about-layout uses), so groups 1 to 3 start at columns 1 to 3 and the toolbar ends at the
+	   content box's right edge. */
+	@media (min-width: 1600px) {
+		.footer-row {
+			grid-template-columns: repeat(4, minmax(0, 1fr));
+			gap: 12px 16px;
+		}
 	}
 	/* Footer tooltips open above their control, because the footer sits at the bottom of the
 	   screen. The 6 px gap is the tooltip's own transparent padding, so the pointer can move onto
-	   the bubble without leaving the hover area (WCAG 1.4.13). Start and end alignment keep the
-	   tooltips at the page edges on screen. */
+	   the bubble without leaving the hover area (WCAG 1.4.13). The flag's tip starts at its glyph
+	   and the last pill button's ends at its edge, so the tooltips stay on screen at the page
+	   edges. */
 	.footer-tip-host {
 		position: relative;
 	}
@@ -756,9 +868,23 @@
 		z-index: 30;
 		padding-block-end: 6px;
 	}
-	.footer-tip-start {
+	/* The flag's bubble starts at the glyph edge, 12 px into its 44 px box, at every width; the
+	   GitHub bubble does the same below 1024 px, so it stays 15 px or more from the screen edge, and
+	   is centered over the icon from 1024 px. The 12 px is the tip's transparent padding, so the
+	   hover area still covers the whole top of the box and a pointer moving straight up from its
+	   left edge keeps the tooltip. */
+	.footer-tip-start,
+	.footer-tip-github {
 		inset-inline-start: 0;
+		padding-inline-start: 12px;
 		translate: none;
+	}
+	@media (min-width: 1024px) {
+		.footer-tip-github {
+			inset-inline-start: 50%;
+			padding-inline-start: 0;
+			translate: -50% 0;
+		}
 	}
 	.footer-tip-end {
 		inset-inline-start: auto;
@@ -786,6 +912,16 @@
 		border-radius: 999px;
 		box-shadow: inset 0 0 0 1px var(--border);
 	}
+	/* In the footer bar, auto keeps a wrapped pill at the right edge, where it sits at 100 % text.
+	   The 768 px toolbar keeps it beside the icons. */
+	.footer-bar .theme-pill {
+		margin-inline-start: auto;
+	}
+	@media (min-width: 768px) {
+		.footer-bar .theme-pill {
+			margin-inline-start: 0;
+		}
+	}
 	.theme-pill-btn {
 		display: inline-flex;
 		align-items: center;
@@ -808,6 +944,12 @@
 	@media (forced-colors: active) {
 		.theme-pill {
 			outline: 1px solid CanvasText;
+		}
+		/* Forced colors paint the accent ring in a system color of their choosing; I set
+		   Highlight explicitly, as facet-input does. */
+		.footer-row a:focus-visible,
+		.footer-row button:focus-visible {
+			outline-color: Highlight;
 		}
 		.theme-pill-btn[aria-pressed="true"] {
 			border: 2px solid Highlight;

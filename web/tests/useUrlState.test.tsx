@@ -1,4 +1,5 @@
 import { act, renderHook } from "@testing-library/react"
+import { useEffect } from "react"
 import { afterEach, expect, test, vi } from "vitest"
 import { useUrlState } from "../src/hooks/useUrlState.ts"
 import { notePress, takeDisabledPress } from "../src/services/returnFocus.ts"
@@ -242,4 +243,120 @@ test("an entry with no state reached by popstate or hashchange (a fragment link)
 		canGoBack: true,
 		canGoForward: false,
 	})
+})
+
+// Spec 2026-12-18 (Pressing a link to the page you are on). Each test starts from a traversal
+// so `via` is "traverse" and the flip to "push" can fail.
+test("a same-URL press with sameUrl arrive adds no entry and is an arrival by push", () => {
+	window.history.replaceState(null, "", "/")
+	const { result } = renderHook(() => useUrlState())
+	act(() => result.current.navigate("/om", ""))
+	popTo({ idx: 0 }, "/")
+	popTo({ idx: 1 }, "/om")
+	expect(result.current).toMatchObject({ via: "traverse" })
+	const arrival = result.current.arrival
+	const length = window.history.length
+	const state = structuredClone(window.history.state)
+	act(() => result.current.navigate("/om", "", { href: "/om", sameUrl: "arrive" }))
+	expect(window.history.length).toBe(length)
+	expect(window.history.state).toEqual(state)
+	expect(result.current.arrival).toBe(arrival + 1)
+	expect(result.current.via).toBe("push")
+	expect(window.location.pathname).toBe("/om")
+})
+
+test("a query in another encoding or order still counts as the page shown", () => {
+	window.history.replaceState(null, "", "/sok?search=a+b&category=rus&category=bolig")
+	const { result } = renderHook(() => useUrlState())
+	const length = window.history.length
+	act(() =>
+		result.current.navigate("/sok", "?category=bolig&category=rus&search=a%20b", {
+			sameUrl: "arrive",
+		})
+	)
+	expect(window.history.length).toBe(length)
+	expect(result.current.arrival).toBe(1)
+})
+
+test("a same-URL press drops a hash in the address and keeps the entry's state", () => {
+	window.history.replaceState({ idx: 4, scrollY: 300 }, "", "/personvern#slett-historikk")
+	const { result } = renderHook(() => useUrlState())
+	act(() => result.current.navigate("/personvern", "", { sameUrl: "arrive" }))
+	expect(window.location.hash).toBe("")
+	expect(window.location.pathname).toBe("/personvern")
+	expect(window.history.state).toEqual({ idx: 4, scrollY: 300 })
+	expect(result.current.arrival).toBe(1)
+})
+
+// A query the parser throws away (an unknown category, a tracking param) still shows the same
+// page, so the press is an arrival in place; the address takes the link's clean URL, as a push did.
+test("a same-URL press replaces a query the parser ignores with the link's URL", () => {
+	window.history.replaceState({ idx: 2 }, "", "/sok?category=bogus&utm_source=x")
+	const { result } = renderHook(() => useUrlState())
+	const length = window.history.length
+	act(() => result.current.navigate("/sok", "", { sameUrl: "arrive" }))
+	expect(window.history.length).toBe(length)
+	expect(window.location.pathname + window.location.search).toBe("/sok")
+	expect(window.history.state).toEqual({ idx: 2 })
+	expect(result.current.arrival).toBe(1)
+})
+
+// The same-page arrival waits in a transition. A move to another page that commits first wins:
+// the page moved to sees one arrival, not a second one when the waiting arrival lands.
+test("a navigation before a pending same-page arrival lands gives the new page one arrival", () => {
+	window.history.replaceState(null, "", "/om")
+	const committed: string[] = []
+	const { result } = renderHook(() => {
+		const state = useUrlState()
+		useEffect(() => {
+			committed.push(`${state.route.kind}:${state.arrival}`)
+		})
+		return state
+	})
+	act(() => {
+		result.current.navigate("/om", "", { sameUrl: "arrive" })
+		result.current.navigate("/kommune", "")
+	})
+	const onKommune = new Set(committed.filter((c) => c.startsWith("kommuneIndex:")))
+	expect(onKommune.size).toBe(1)
+	expect(result.current.route).toEqual({ kind: "kommuneIndex" })
+})
+
+// Filters only mean something on /sok. Elsewhere a filter-shaped query (a shared /om?search=x)
+// is ignored like any other, so the press is an arrival in place and the address is cleaned.
+test("a same-URL press off /sok ignores a filter-shaped query", () => {
+	window.history.replaceState({ idx: 1 }, "", "/om?search=rus&page=2")
+	const { result } = renderHook(() => useUrlState())
+	const length = window.history.length
+	act(() => result.current.navigate("/om", "", { sameUrl: "arrive" }))
+	expect(window.history.length).toBe(length)
+	expect(window.location.pathname + window.location.search).toBe("/om")
+	expect(result.current.arrival).toBe(1)
+})
+
+test("without sameUrl a navigate to the current URL is no arrival", () => {
+	window.history.replaceState(null, "", "/om")
+	const { result } = renderHook(() => useUrlState())
+	act(() => result.current.navigate("/om", ""))
+	expect(result.current.arrival).toBe(0)
+})
+
+test("with sameUrl a filter change on the same route still pushes without an arrival", () => {
+	window.history.replaceState(null, "", "/sok")
+	const { result } = renderHook(() => useUrlState())
+	const length = window.history.length
+	act(() => result.current.navigate("/sok", "?category=rus", { sameUrl: "arrive" }))
+	expect(window.history.length).toBe(length + 1)
+	expect(result.current.arrival).toBe(0)
+})
+
+// Review Focus 1: the same path in the other language is a language switch.
+test("with sameUrl another language is another page", () => {
+	window.history.replaceState(null, "", "/en/om")
+	const { result } = renderHook(() => useUrlState())
+	const length = window.history.length
+	act(() => result.current.navigate("/om", "", { lang: "nb", sameUrl: "arrive" }))
+	expect(window.history.length).toBe(length + 1)
+	expect(window.location.pathname).toBe("/om")
+	expect(result.current.lang).toBe("nb")
 })

@@ -88,8 +88,8 @@ export function LanguageRows({ onDone }: { onDone: () => void }) {
 						aria-current={isChosen ? "page" : undefined}
 						onNavigate={() => {
 							store(language.code)
-							// The language you are already in: stay on the page (a navigation would push
-							// a duplicate history entry and drop page). The row stays a real link, so
+							// The language you are already in: stay on the page as it is, with page kept
+							// and no arrival (focus returns to the trigger). The row stays a real link, so
 							// without JavaScript it still reloads the page.
 							if (isCurrent) {
 								if (followsBrowser) announce(translate(lang, "status.langChanged"))

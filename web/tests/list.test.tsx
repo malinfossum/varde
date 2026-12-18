@@ -540,3 +540,28 @@ test.each([
 	)
 	expect(document.body).not.toHaveFocus()
 })
+
+// Spec 2026-12-18: only Link opts into the same-URL arrival. A filter control that rebuilds the
+// URL already shown must never pull focus to the heading or scroll the page.
+test("a filter control that rebuilds the URL already shown keeps focus off the heading", async () => {
+	stubCatalogAndResources()
+	window.history.pushState(null, "", "/sok?national=only")
+	const user = userEvent.setup()
+	render(<App />)
+	const heading = await screen.findByRole("heading", { level: 1, name: /treff$/ })
+	const scrollTo = vi.spyOn(window, "scrollTo").mockImplementation(() => {})
+	await user.type(screen.getByRole("combobox", { name: "Sted" }), "zzzz")
+	await user.click(
+		await screen.findByRole("button", { name: "Se nasjonale tjenester som gjelder hele landet" })
+	)
+	expect(window.location.search).toBe("?national=only")
+	// Focus stays with the control: the button, or the Sted input if the popover closed on the
+	// press (react-aria returns focus there).
+	const place = screen.getByRole("combobox", { name: "Sted" })
+	const button = screen.queryByRole("button", {
+		name: "Se nasjonale tjenester som gjelder hele landet",
+	})
+	expect(document.activeElement === place || document.activeElement === button).toBe(true)
+	expect(heading).not.toHaveFocus()
+	expect(scrollTo).not.toHaveBeenCalled()
+})
