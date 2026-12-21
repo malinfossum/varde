@@ -2028,6 +2028,7 @@ public static class SeedData
                 Id = 350,
                 Name = "FACT Sør-Gudbrandsdal",
                 MunicipalityId = Lillehammer,
+                ParentId = LillehammerPhr,
                 Address = "Anders Sandvigs gate 17, 2609 Lillehammer",
                 Phone = "476 59 305",
                 Website = "https://www.sykehuset-innlandet.no/avdelinger/dps-lillehammer/fact-sor-gudbrandsdal/",

@@ -229,10 +229,10 @@ public class SeedDataTests
             .ToListAsync();
 
         // Mental Helse's sub-services hang off row 1. Lillehammer's psykisk helse og rus avdelinger
-        // hang off row 347 (docs/seed-data-lillehammer-phr.md); FACT (350) is run with the
-        // hospital and is not one of them.
+        // hang off row 347 (docs/seed-data-lillehammer-phr.md). FACT (350) is run with DPS
+        // Lillehammer and works with the kommune's teams, so it sits there too.
         Assert.Equal(
-            [(9, 1), (15, 347), (17, 347), (18, 347), (122, 1), (315, 347), (316, 347), (348, 347), (349, 347)],
+            [(9, 1), (15, 347), (17, 347), (18, 347), (122, 1), (315, 347), (316, 347), (348, 347), (349, 347), (350, 347)],
             children.Select(c => (c.Id, c.ParentId!.Value)));
 
         // One level only: a resource with a parent never has children of its own. The database

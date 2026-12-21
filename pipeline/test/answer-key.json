@@ -3558,7 +3558,7 @@
 			"kommune": "3405",
 			"national": false,
 			"servedKommuner": [],
-			"parentId": null,
+			"parentId": 347,
 			"name": "FACT Sør-Gudbrandsdal",
 			"nameEn": "FACT Sør-Gudbrandsdal",
 			"categories": [

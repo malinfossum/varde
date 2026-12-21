@@ -2592,6 +2592,7 @@ namespace Varde.Data.Migrations
                             LastVerified = new DateOnly(2026, 12, 21),
                             MunicipalityId = 2,
                             Name = "FACT Sør-Gudbrandsdal",
+                            ParentId = 347,
                             Phone = "476 59 305",
                             UpdatedAt = new DateTime(2026, 12, 21, 0, 0, 0, 0, DateTimeKind.Utc),
                             Website = "https://www.sykehuset-innlandet.no/avdelinger/dps-lillehammer/fact-sor-gudbrandsdal/"
