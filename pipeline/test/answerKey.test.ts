@@ -10,9 +10,9 @@ const changes: { rows: number[] } = JSON.parse(
 )
 
 describe("answer key", () => {
-	it("holds the 138 hand-verified rows", () => {
-		expect(key.rows).toHaveLength(138)
-		expect(new Set(key.rows.map((r) => r.id)).size).toBe(138)
+	it("holds the 142 hand-verified rows", () => {
+		expect(key.rows).toHaveLength(142)
+		expect(new Set(key.rows.map((r) => r.id)).size).toBe(142)
 	})
 
 	it("files Oslo rows under 0301", () => {
