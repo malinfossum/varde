@@ -11,13 +11,19 @@ export function matchesMunicipality(r: ResourceDto, id: number): boolean {
 	return r.municipalityId === id || r.servedMunicipalityIds.includes(id)
 }
 
+// A trimmed, case-insensitive substring of the name, the description or the row's kommune, so
+// "Lillehammer" finds Lavterskeltilbud Gamlevegen 101. Bokmål writes both "vei" and "veg", so the
+// two spellings count as one: "Gamleveien" finds Gamlevegen. Nothing else is folded (å stays å).
 export function matchesSearch(r: ResourceDto, term: string): boolean {
-	const needle = term.trim().toLocaleLowerCase("nb")
+	const needle = searchable(term.trim())
 	if (!needle) return true
-	return (
-		r.name.toLocaleLowerCase("nb").includes(needle) ||
-		r.description.toLocaleLowerCase("nb").includes(needle)
+	return [r.name, r.description, r.municipalityName ?? ""].some((text) =>
+		searchable(text).includes(needle)
 	)
+}
+
+function searchable(text: string): string {
+	return text.toLocaleLowerCase("nb").replaceAll("vei", "veg")
 }
 
 export function compareResources(a: ResourceDto, b: ResourceDto): number {

@@ -43,10 +43,26 @@ describe("query matchers", () => {
 		)
 		expect(matchesMunicipality(row({ municipalityId: 9 }), 1)).toBe(false)
 	})
-	test("search is a trimmed case-insensitive substring on name or description, no folding", () => {
+	test("search is a trimmed case-insensitive substring, and å is not folded", () => {
 		expect(matchesSearch(row({}), "  hamar ")).toBe(true)
 		expect(matchesSearch(row({}), "RÅDGIVNING")).toBe(true)
 		expect(matchesSearch(row({}), "radgivning")).toBe(false)
+	})
+	test("search finds a row by its kommune, even when name and description don't say it", () => {
+		const gamlevegen = row({
+			name: "Lavterskeltilbud Gamlevegen 101",
+			description: "Drop-in-tilbud i Gamlevegen 101",
+			municipalityName: "Lillehammer",
+		})
+		expect(matchesSearch(gamlevegen, "lillehammer")).toBe(true)
+		expect(matchesSearch(row({ municipalityName: null }), "lillehammer")).toBe(false)
+	})
+	test("search treats the vei and veg spellings as one, so Gamleveien finds Gamlevegen", () => {
+		const gamlevegen = row({ name: "Lavterskeltilbud Gamlevegen 101" })
+		expect(matchesSearch(gamlevegen, "gamleveien")).toBe(true)
+		expect(matchesSearch(gamlevegen, "Gamlevei")).toBe(true)
+		expect(matchesSearch(row({ name: "Storgata 9B" }), "gamleveien")).toBe(false)
+		expect(matchesSearch(row({ description: "veiledning" }), "veiledning")).toBe(true)
 	})
 	test("order is local first, then name (nb collation), then id", () => {
 		const rows = [
