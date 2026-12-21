@@ -86,8 +86,9 @@ test("the acute strip on /sok?category=nodtjenester", async ({ page }) => {
 	)
 })
 
-// The press writes nothing on the entry, so the entries ahead survive. It is still an arrival:
-// the page shows from its top, the history keeps its length and the URL stays /om (#216).
+// The press writes nothing on the entry, so the entries ahead survive: Forward stays enabled,
+// which also catches a pushed entry (history.length cannot here, since a push would replace the
+// entry ahead). It is still an arrival: the page shows from its top and the URL stays /om (#216).
 test("on /om after a Back, Forward is still enabled after the press", async ({ page }) => {
 	await forceInstalled(page)
 	await open(page, "/om", 375, 800)
@@ -98,6 +99,9 @@ test("on /om after a Back, Forward is still enabled after the press", async ({ p
 	await expect(page).toHaveURL(/\/kommune$/)
 	await bar.getByRole("button", { name: "Tilbake" }).click()
 	await expect(page).toHaveURL(/\/om$/)
+	// Back's own arrival scrolls to the top and focuses the heading; wait for it, or it could undo
+	// the scroll below.
+	await expect(page.getByRole("heading", { level: 1, name: /^Om Varde og ansvar$/ })).toBeFocused()
 	await page.evaluate(() => window.scrollTo(0, 600))
 	await expectArrivalInPlace(
 		page,

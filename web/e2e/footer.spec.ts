@@ -247,11 +247,13 @@ for (const width of [320, 375, 768, 1024, 1920]) {
 				expect(m.left).toBeGreaterThanOrEqual(15)
 				expect(m.right).toBeLessThanOrEqual(m.vw - 15)
 				// The tooltip must stay open at every step of the path, not only at its end, so one that
-				// flickers closed on the way fails (#216). isVisible() reads the state now, no retry.
+				// flickers closed on the way fails (#216). isVisible() reads the state now, no retry. Steps
+				// are 2 px apart at most, so the path cannot jump the tooltip's 6 px hover bridge.
 				const along = async (x0: number, y0: number, x1: number, y1: number) => {
-					for (let s = 1; s <= 5; s++) {
-						await page.mouse.move(x0 + ((x1 - x0) * s) / 5, y0 + ((y1 - y0) * s) / 5)
-						expect(await tip.isVisible(), `step ${s} to (${x1}, ${y1})`).toBe(true)
+					const steps = Math.max(1, Math.ceil(Math.hypot(x1 - x0, y1 - y0) / 2))
+					for (let s = 1; s <= steps; s++) {
+						await page.mouse.move(x0 + ((x1 - x0) * s) / steps, y0 + ((y1 - y0) * s) / steps)
+						expect(await tip.isVisible(), `step ${s} of ${steps} to (${x1}, ${y1})`).toBe(true)
 					}
 				}
 				// Up from the control first, then along the bubble: the wide GitHub bubble sits right of
