@@ -67,6 +67,30 @@ test("a child phone that is already a button folds into it, so one number never 
 	])
 })
 
+test("a folded child still adds its always-open note and its chat", () => {
+	const parent = makeResource({ id: 1, name: "P", phone: "917 13 338" })
+	const child = makeResource({
+		id: 2,
+		name: "Kriseteam",
+		parentId: 1,
+		phone: "917 13 338",
+		isAlwaysOpen: true,
+		chatUrl: "https://example.no/chat",
+	})
+	expect(contactTiles(parent, [child])).toEqual([
+		{
+			kind: "phone",
+			key: "phone-1",
+			name: null,
+			phone: "917 13 338",
+			menuOption: null,
+			alwaysOpen: true,
+			href: "tel:91713338",
+		},
+		{ kind: "chat", key: "chat-2", name: "Kriseteam", href: "https://example.no/chat" },
+	])
+})
+
 test("the same number with a different menu option is its own button", () => {
 	const parent = makeResource({ id: 1, name: "P", phone: "116 123" })
 	const children = [
