@@ -211,7 +211,11 @@ export function useUrlState() {
 				// Where you were and the link you followed, saved on the entry you leave, so Back can
 				// bring you to the same spot (spec: Focus and scroll).
 				window.history.replaceState(
-					mergeEntry(window.history.state, { scrollY: window.scrollY, href: options?.href }),
+					mergeEntry(window.history.state, {
+						scrollY: window.scrollY,
+						href: options?.href,
+						occurrence: options?.occurrence,
+					}),
 					""
 				)
 				window.history.pushState(

@@ -4,6 +4,7 @@ import {
 	clearPress,
 	findVisibleLink,
 	notePress,
+	occurrenceOf,
 	restoreSameRoute,
 	returnToLink,
 	takeDisabledPress,
@@ -87,6 +88,69 @@ test("a match that is visible but outside the viewport falls back to the heading
 	placeAt(link, -400)
 	expect(returnToLink({ idx: 0, scrollY: 480, href: "/resources/12" })).toBe(false)
 	expect(link).not.toHaveFocus()
+})
+
+// Issue #211: /om links to /kilder from the side nav and the article. The occurrence counts every
+// link with the same href in document order, shown or not, so a link that is hidden at one width
+// keeps its place in the count at another.
+test("a link's occurrence is its place among every link with the same href", () => {
+	render(
+		<>
+			<div hidden>
+				<a href="/kilder">I menyen</a>
+			</div>
+			<a href="/personvern">Personvern</a>
+			<a href="/kilder">I sidemenyen</a>
+			<a href="/kilder">I teksten</a>
+		</>
+	)
+	expect(occurrenceOf(screen.getByRole("link", { name: "I sidemenyen" }))).toBe(1)
+	expect(occurrenceOf(screen.getByRole("link", { name: "I teksten" }))).toBe(2)
+	expect(occurrenceOf(screen.getByRole("link", { name: "Personvern" }))).toBe(0)
+})
+
+const twoLinks = () =>
+	render(
+		<>
+			<a href="/kilder">I sidemenyen</a>
+			<a href="/kilder">I teksten</a>
+		</>
+	)
+
+test("returnToLink focuses the occurrence that was followed, not the first visible match", () => {
+	scrollSpy()
+	twoLinks()
+	expect(returnToLink({ idx: 0, scrollY: 0, href: "/kilder", occurrence: 1 })).toBe(true)
+	expect(screen.getByRole("link", { name: "I teksten" })).toHaveFocus()
+})
+
+test("a followed occurrence that is off-screen now falls back to the first match on screen", () => {
+	scrollSpy()
+	twoLinks()
+	placeAt(screen.getByRole("link", { name: "I teksten" }), 5000)
+	expect(returnToLink({ idx: 0, scrollY: 0, href: "/kilder", occurrence: 1 })).toBe(true)
+	expect(screen.getByRole("link", { name: "I sidemenyen" })).toHaveFocus()
+})
+
+test("a followed occurrence that is hidden now falls back to the first match on screen", () => {
+	scrollSpy()
+	render(
+		<>
+			<a href="/kilder">I sidemenyen</a>
+			<div hidden>
+				<a href="/kilder">I teksten</a>
+			</div>
+		</>
+	)
+	expect(returnToLink({ idx: 0, scrollY: 0, href: "/kilder", occurrence: 1 })).toBe(true)
+	expect(screen.getByRole("link", { name: "I sidemenyen" })).toHaveFocus()
+})
+
+test("an occurrence past the last match falls back to the first match on screen", () => {
+	scrollSpy()
+	twoLinks()
+	expect(returnToLink({ idx: 0, scrollY: 0, href: "/kilder", occurrence: 5 })).toBe(true)
+	expect(screen.getByRole("link", { name: "I sidemenyen" })).toHaveFocus()
 })
 
 test("a same-route restore scrolls to the saved spot and leaves focus where it is", () => {

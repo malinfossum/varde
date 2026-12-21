@@ -144,7 +144,7 @@ When a traversal (popstate, from these buttons or from the browser's own) arrive
 
 | Case | What happens |
 |---|---|
-| Route changed, the saved `href` matches a visible link | Once the page is ready: scroll to the saved `scrollY`, then focus the first visible link whose `href` attribute equals that value, with `preventScroll` |
+| Route changed, the saved `href` matches a visible link | Once the page is ready: scroll to the saved `scrollY`, then focus the link that was followed, with `preventScroll`. The entry saves which occurrence of the `href` it was, counted in document order with hidden links included (issue #211, 21.12.2026). If that link is gone, hidden or outside the viewport now, the first visible match inside the viewport takes focus instead |
 | Route changed, no saved `href`, or no visible match | Today's arrival: scroll to the top, focus the heading |
 | Same route (a filter change on /sok) | Scroll to the saved `scrollY`; focus stays where it is, unless it was on a history button that is now disabled, in which case it moves to the heading without scrolling |
 

@@ -1,4 +1,4 @@
-import { expect, type Page, test } from "@playwright/test"
+import { expect, type Locator, type Page, test } from "@playwright/test"
 import { axeViolations, hydrated, noHorizontalScroll, setTheme, settle, THEMES } from "./helpers.ts"
 
 const PATHS = ["/om", "/en/om", "/personvern", "/en/personvern", "/kilder", "/en/kilder"]
@@ -106,20 +106,55 @@ for (const how of ["click", "Enter"] as const) {
 	})
 }
 
-// Review Focus 4: Back returns to the page left, with focus on a visible link to the page the
-// visitor came back from (the router's return-to-link rule), never on <body>.
-test("Back after a side-nav move returns to /om with focus on a link to /personvern", async ({
-	page,
-}) => {
-	await open(page, "/om", 1280)
-	await nav(page).getByRole("link", { name: "Personvern" }).click()
-	await expect(page).toHaveURL(/\/personvern$/)
-	await page.goBack()
-	await expect(page).toHaveURL(/\/om$/)
-	await expect
-		.poll(() => page.evaluate(() => document.activeElement?.getAttribute("href")))
-		.toBe("/personvern")
-})
+// Whether the link has a layout box and sits inside the viewport, read in the browser.
+const shownOnScreen = (link: Locator) =>
+	link.evaluate((a) => {
+		const box = a.getBoundingClientRect()
+		return (
+			a.checkVisibility() &&
+			box.bottom >= 0 &&
+			box.top <= window.innerHeight &&
+			box.right >= 0 &&
+			box.left <= window.innerWidth
+		)
+	})
+
+// Review Focus 4: Back returns to the page left, with focus on the link the visitor followed
+// (the router's return-to-link rule), never on <body>. /om links to /personvern and /kilder from
+// the side nav, the article and the footer; issue #211 was Back picking the first visible one.
+const followed = [
+	{
+		name: "a side-nav link",
+		width: 1280,
+		link: (page: Page) => nav(page).getByRole("link", { name: "Personvern" }),
+		to: /\/personvern$/,
+	},
+	{
+		name: "the article's sources link, below the side nav's",
+		width: 1280,
+		link: (page: Page) =>
+			page.locator(".about-article").getByRole("link", { name: "Se alle kilder og lisenser" }),
+		to: /\/kilder$/,
+	},
+	{
+		name: "the footer's privacy note, below the article's privacy line",
+		width: 375,
+		link: (page: Page) =>
+			page.getByRole("contentinfo").getByRole("link", { name: /Ingen sporing/ }),
+		to: /\/personvern$/,
+	},
+]
+for (const { name, width, link, to } of followed) {
+	test(`at ${width} px Back after ${name} focuses that same link on /om`, async ({ page }) => {
+		await open(page, "/om", width)
+		await link(page).click()
+		await expect(page).toHaveURL(to)
+		await page.goBack()
+		await expect(page).toHaveURL(/\/om$/)
+		await expect(link(page)).toBeFocused()
+		expect(await shownOnScreen(link(page))).toBe(true)
+	})
+}
 
 test("under forced colors only the current link keeps its bar", async ({ page }) => {
 	await page.emulateMedia({ forcedColors: "active" })
