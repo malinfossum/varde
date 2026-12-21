@@ -58,7 +58,7 @@ for (const width of widths) {
 	}
 }
 
-type Box = { label: string; top: number; bottom: number; height: number }
+type Box = { label: string; top: number; bottom: number; height: number; link: boolean }
 
 function rowsOf(boxes: Box[]): Box[][] {
 	const rows: Box[][] = []
@@ -83,17 +83,19 @@ async function footerControls(page: Page): Promise<Box[]> {
 					top: r.top,
 					bottom: r.bottom,
 					height: r.height,
+					link: el.classList.contains("footer-link"),
 				}
 			})
 	)
 }
 
-// Spec 2026-12-18 (Guards, Height): one row of four groups from 1024 px, at most 156 px tall.
+// Spec 2026-12-18 (Guards, Height), tightened for issue #215: one row of four groups from 1024 px,
+// at most 120 px tall with a mouse (111 px, 119 px where the Personvern sentence wraps).
 // Review Focus 4: both themes.
 for (const width of [1024, 1280, 1600, 1920]) {
 	for (const theme of THEMES) {
 		for (const path of paths) {
-			test(`footer ${path} at ${width} px (${theme}): one row, 156 px at most`, async ({
+			test(`footer ${path} at ${width} px (${theme}): one row, 120 px at most`, async ({
 				page,
 			}) => {
 				await page.setViewportSize({ width, height: 950 })
@@ -105,7 +107,7 @@ for (const width of [1024, 1280, 1600, 1920]) {
 					tops: [...row.children].map((g) => Math.round(g.getBoundingClientRect().top)),
 					lefts: [...row.children].map((g) => g.getBoundingClientRect().left),
 				}))
-				expect(m.height).toBeLessThanOrEqual(156)
+				expect(m.height).toBeLessThanOrEqual(120)
 				// Four groups side by side: each starts right of the one before it, and none starts
 				// lower than the brand's top plus the toolbar's 10 px pull-up.
 				for (let i = 1; i < 4; i++) expect(m.lefts[i]).toBeGreaterThan(m.lefts[i - 1])
@@ -144,8 +146,8 @@ for (const width of [768, 1024, 1280, 1600, 1920]) {
 
 // The stacked heights, measured on the build (Task 4 Step 2), within 2 px.
 const STACKED = {
-	"/": { 320: 283, 375: 283, 768: 167 },
-	"/en/": { 320: 283, 375: 283, 768: 167 },
+	"/": { 320: 283, 375: 283, 768: 149 },
+	"/en/": { 320: 283, 375: 283, 768: 149 },
 } as const
 for (const path of paths) {
 	for (const width of [320, 375, 768] as const) {
@@ -161,31 +163,66 @@ for (const path of paths) {
 	}
 }
 
-for (const width of [320, 375, 768, 1024, 1280, 1920]) {
+// Every toolbar control is 44 px at every width. The column links are 44 px rows too, except
+// with a mouse from 1024 px, where they are 32 px rows (issue #215); a link that wraps to two
+// lines grows, and the two columns' rows share their bottom edges either way.
+async function rowsAlign(page: Page, width: number, touch: boolean) {
+	const linkRow = !touch && width >= 1024 ? 32 : 44
+	const controls = (await footerControls(page)).filter((c) => !c.link)
+	const links = await page.evaluate(() =>
+		[...document.querySelectorAll("footer .footer-link")].map((a) => ({
+			label: a.textContent?.trim() ?? "",
+			height: a.getBoundingClientRect().height,
+		}))
+	)
+	for (const row of rowsOf(controls)) {
+		for (const box of row) expect(box.height, box.label).toBeCloseTo(44, 0)
+		const bottoms = row.map((b) => b.bottom)
+		expect(Math.max(...bottoms) - Math.min(...bottoms)).toBeLessThan(1)
+	}
+	for (const link of links) {
+		expect(link.height, link.label).toBeGreaterThanOrEqual(linkRow - 0.5)
+		// One line of text, or two where the Personvern sentence wraps (40 px of text).
+		expect(link.height, link.label).toBeLessThanOrEqual(Math.max(linkRow, 40) + 1.5)
+	}
+	const cols = await page.evaluate(() =>
+		[".footer-col-about", ".footer-col-privacy"].map((s) =>
+			[...document.querySelectorAll(`${s} .footer-link`)].map(
+				(a) => a.getBoundingClientRect().bottom
+			)
+		)
+	)
+	for (let i = 0; i < 2; i++) expect(Math.abs(cols[0][i] - cols[1][i])).toBeLessThan(1)
+}
+
+for (const width of [320, 375, 768, 1024, 1280, 1366, 1600, 1920]) {
 	for (const path of paths) {
-		test(`footer ${path} at ${width} px: every control 44 px, one bottom edge per row`, async ({
+		test(`footer ${path} at ${width} px: 44 px controls, link rows line up across columns`, async ({
 			page,
 		}) => {
 			await page.setViewportSize({ width, height: 900 })
 			await page.goto(path)
 			await settle(page)
-			for (const row of rowsOf(await footerControls(page))) {
-				for (const box of row) expect(box.height, box.label).toBeCloseTo(44, 0)
-				const bottoms = row.map((b) => b.bottom)
-				expect(Math.max(...bottoms) - Math.min(...bottoms)).toBeLessThan(1)
-			}
-			// The two link columns' rows share their bottom edges.
-			const cols = await page.evaluate(() =>
-				[".footer-col-about", ".footer-col-privacy"].map((s) =>
-					[...document.querySelectorAll(`${s} .footer-link`)].map(
-						(a) => a.getBoundingClientRect().bottom
-					)
-				)
-			)
-			for (let i = 0; i < 2; i++) expect(Math.abs(cols[0][i] - cols[1][i])).toBeLessThan(1)
+			await rowsAlign(page, width, false)
 		})
 	}
 }
+
+test.describe("touch", () => {
+	test.use({ hasTouch: true })
+	for (const width of [1024, 1920]) {
+		for (const path of paths) {
+			test(`on a touch screen the footer ${path} at ${width} px keeps 44 px link rows`, async ({
+				page,
+			}) => {
+				await page.setViewportSize({ width, height: 900 })
+				await page.goto(path)
+				await settle(page)
+				await rowsAlign(page, width, true)
+			})
+		}
+	}
+})
 
 for (const width of [320, 375, 768]) {
 	test(`at ${width} px the flag glyph lines up with the text edge`, async ({ page }) => {

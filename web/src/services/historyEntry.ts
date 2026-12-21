@@ -1,8 +1,15 @@
 // What the router keeps on each history entry (spec: Behaviour). `from` marks an entry left from
 // /sok (the detail page's "Tilbake til resultater" reads it), `idx` counts entries for browsers
 // without the Navigation API, and `scrollY` and `href` record where you were and which link you
-// followed when you left the entry with a push.
-export type EntryState = { from?: "sok"; idx?: number; scrollY?: number; href?: string }
+// followed when you left the entry with a push. `occurrence` says which of the links with that
+// href it was, counted in document order from 0 (issue #211).
+export type EntryState = {
+	from?: "sok"
+	idx?: number
+	scrollY?: number
+	href?: string
+	occurrence?: number
+}
 
 export type EntryPatch = { [K in keyof EntryState]?: EntryState[K] | undefined }
 
@@ -20,6 +27,13 @@ export function readEntry(state: unknown): EntryState {
 		entry.scrollY = fields.scrollY
 	}
 	if (typeof fields.href === "string") entry.href = fields.href
+	if (
+		typeof fields.occurrence === "number" &&
+		Number.isInteger(fields.occurrence) &&
+		fields.occurrence >= 0
+	) {
+		entry.occurrence = fields.occurrence
+	}
 	return entry
 }
 

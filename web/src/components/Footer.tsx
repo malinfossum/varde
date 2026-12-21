@@ -16,8 +16,9 @@ const ambulance = emergencyLines.find((line) => line.id === "ambulanse")
 // The footer (spec: docs/superpowers/specs/2026-12-18-varde-footer-redesign-design.md). Four
 // groups in one DOM order at every width: the brand with the liability line, Om nettstedet,
 // Personvern, then the toolbar. main.css lays them out: two columns on a phone, three from
-// 768 px, one row from 1024 px, and the card lists' four columns from 1600 px. Every link and
-// control is a 44 px row, so the rows of the two link columns line up everywhere.
+// 768 px, one row from 1024 px, and the card lists' four columns from 1600 px. Every control is
+// 44 px; the column links are 44 px rows too, 32 px with only a mouse from 1024 px (issue #215).
+// The two link columns line up: equal rows below 1024 px, a shared subgrid from 1024 px.
 export function Footer({ theme, current }: { theme: ThemeApi; current: AboutPageId | null }) {
 	const t = useTranslation()
 	const { lang } = useLanguage()

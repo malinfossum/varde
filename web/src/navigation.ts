@@ -6,13 +6,14 @@ import { createHistoryCounter, type HistoryCounter } from "./services/historyCou
 import type { Lang } from "./services/urlState.ts"
 
 // href: the link that was followed, saved on the entry being left so Back can focus it again
-// (spec: Focus and scroll). sameUrl "arrive": a press on a link to the page already shown is an
-// arrival, with no new entry (spec 2026-12-18, Pressing a link to the page you are on). Only Link
-// passes either.
+// (spec: Focus and scroll). occurrence: which of the links with that href it was (issue #211).
+// sameUrl "arrive": a press on a link to the page already shown is an arrival, with no new entry
+// (spec 2026-12-18, Pressing a link to the page you are on). Only Link passes them.
 export type NavigateOptions = {
 	replace?: boolean
 	lang?: Lang
 	href?: string
+	occurrence?: number
 	sameUrl?: "arrive"
 }
 
