@@ -24,8 +24,8 @@ export type ContactTile =
 // last, and only if it passes safeEmail; a child's email stays on the child's own page.
 // A child phone whose number and menu option an earlier tile already shows folds into that tile,
 // so avdelinger that share their parent's intake line fold into its button. The folded child
-// still counts as a child without a phone: its safe chat gets a tile, and if it is always open,
-// so is the line it shares.
+// still counts as a child without a phone: its safe chat gets a tile unless that chat already
+// has one, and if it is always open, so is the line it shares.
 export function contactTiles(
 	resource: ResourceDto,
 	children: readonly ResourceDto[]
@@ -39,6 +39,7 @@ export function contactTiles(
 	if (resource.phone) own.push(show(phoneTile(resource, resource.phone, null)))
 	const chat = safeChatUrl(resource.chatUrl)
 	if (chat) own.push({ kind: "chat", key: `chat-${resource.id}`, name: null, href: chat })
+	const chats = new Set(chat ? [chat] : [])
 	const childTiles = [...children]
 		.sort((a, b) => a.id - b.id)
 		.flatMap((child): ContactTile[] => {
@@ -49,9 +50,9 @@ export function contactTiles(
 				same.alwaysOpen ||= tile.alwaysOpen
 			}
 			const childChat = safeChatUrl(child.chatUrl)
-			return childChat
-				? [{ kind: "chat", key: `chat-${child.id}`, name: child.name, href: childChat }]
-				: []
+			if (!childChat || chats.has(childChat)) return []
+			chats.add(childChat)
+			return [{ kind: "chat", key: `chat-${child.id}`, name: child.name, href: childChat }]
 		})
 	const email = safeEmail(resource.email)
 	return [
@@ -73,7 +74,7 @@ export function contactTiles(
 
 type PhoneTile = Extract<ContactTile, { kind: "phone" }>
 
-// The tel: href holds only the digits, so "917 13 338" and "91 71 33 38" are one number.
+// telHref drops the spaces, so "917 13 338" and "91 71 33 38" are one number.
 function lineOf(tile: PhoneTile): string {
 	return `${tile.href} ${tile.menuOption}`
 }

@@ -91,6 +91,23 @@ test("a folded child still adds its always-open note and its chat", () => {
 	])
 })
 
+test("a folded child's chat that is already a tile doesn't get a second one", () => {
+	const parent = makeResource({
+		id: 1,
+		name: "P",
+		phone: "917 13 338",
+		chatUrl: "https://example.no/chat",
+	})
+	const child = makeResource({
+		id: 2,
+		name: "C",
+		parentId: 1,
+		phone: "917 13 338",
+		chatUrl: "https://example.no/chat",
+	})
+	expect(contactTiles(parent, [child]).map((t) => t.key)).toEqual(["phone-1", "chat-1"])
+})
+
 test("the same number with a different menu option is its own button", () => {
 	const parent = makeResource({ id: 1, name: "P", phone: "116 123" })
 	const children = [
