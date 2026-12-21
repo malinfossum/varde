@@ -206,7 +206,13 @@ export function useUrlState() {
 			// A press of Back or Forward belongs to the traversal it made, not to what comes next.
 			clearPress()
 			if (options?.replace) {
-				window.history.replaceState(mergeEntry(window.history.state, { from }), "", target)
+				// Typing in the /sok search box changes the results under a saved link, so which
+				// occurrence of its href it was no longer holds (issue #211).
+				window.history.replaceState(
+					mergeEntry(window.history.state, { from, occurrence: undefined }),
+					"",
+					target
+				)
 			} else {
 				// Where you were and the link you followed, saved on the entry you leave, so Back can
 				// bring you to the same spot (spec: Focus and scroll).

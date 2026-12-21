@@ -32,7 +32,6 @@ export function Link({
 		if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey || event.button !== 0)
 			return
 		event.preventDefault()
-		// Counted before onNavigate, which may close the Meny around this link.
 		const occurrence = occurrenceOf(event.currentTarget)
 		if (onNavigate?.() === false) return
 		const url = new URL(to, window.location.origin)

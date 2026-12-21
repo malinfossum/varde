@@ -128,6 +128,7 @@ const followed = [
 		width: 1280,
 		link: (page: Page) => nav(page).getByRole("link", { name: "Personvern" }),
 		to: /\/personvern$/,
+		earlier: undefined,
 	},
 	{
 		name: "the article's sources link, below the side nav's",
@@ -135,6 +136,7 @@ const followed = [
 		link: (page: Page) =>
 			page.locator(".about-article").getByRole("link", { name: "Se alle kilder og lisenser" }),
 		to: /\/kilder$/,
+		earlier: (page: Page) => nav(page).getByRole("link", { name: "Kilder og lisenser" }),
 	},
 	{
 		name: "the footer's privacy note, below the article's privacy line",
@@ -142,9 +144,13 @@ const followed = [
 		link: (page: Page) =>
 			page.getByRole("contentinfo").getByRole("link", { name: /Ingen sporing/ }),
 		to: /\/personvern$/,
+		earlier: (page: Page) =>
+			page.locator(".about-article").getByRole("link", { name: "Personvern", exact: true }),
 	},
 ]
-for (const { name, width, link, to } of followed) {
+// `earlier` is a link with the same href before the followed one in the DOM. It must be on screen
+// after Back too, or the old first-on-screen rule would pass the case without the fix.
+for (const { name, width, link, to, earlier } of followed) {
 	test(`at ${width} px Back after ${name} focuses that same link on /om`, async ({ page }) => {
 		await open(page, "/om", width)
 		await link(page).click()
@@ -153,6 +159,7 @@ for (const { name, width, link, to } of followed) {
 		await expect(page).toHaveURL(/\/om$/)
 		await expect(link(page)).toBeFocused()
 		expect(await shownOnScreen(link(page))).toBe(true)
+		if (earlier) expect(await shownOnScreen(earlier(page))).toBe(true)
 	})
 }
 

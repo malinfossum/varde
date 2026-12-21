@@ -140,6 +140,15 @@ test("a navigation without a link saves no href and clears one saved earlier", (
 	expect(replace).toHaveBeenCalledWith({ idx: 0, scrollY: 0 }, "")
 })
 
+// Typing in the /sok search box replaces the entry, so the results change under a saved link. Which
+// occurrence it was belongs to the old results; the href stays, as before #211.
+test("a replace clears the followed link's occurrence and keeps its href", () => {
+	window.history.replaceState({ idx: 1, href: "/kommune/oslo", occurrence: 2 }, "", "/sok?search=a")
+	const { result } = renderHook(() => useUrlState())
+	act(() => result.current.navigate("/sok", "?search=ab", { replace: true }))
+	expect(window.history.state).toEqual({ idx: 1, href: "/kommune/oslo" })
+})
+
 test("saving the focus values keeps from: sok and idx", () => {
 	window.history.replaceState({ from: "sok", idx: 4 }, "", "/resources/12")
 	const { result } = renderHook(() => useUrlState())
