@@ -1,7 +1,8 @@
 import type { ResourceDto } from "../types/api.ts"
 
-// Mental Helse's sub-services hang off it through parentId, one level deep. Children are never
-// exported as a list: every page already holds the whole index, so they are found here by id.
+// Sub-services hang off a parent row through parentId, one level deep: Mental Helse's lines,
+// Lillehammer's psykisk helse og rus avdelinger. Children are never exported as a list: every
+// page already holds the whole index, so they are found here by id.
 export type Family = { parent: { id: number; name: string } | null; children: ResourceDto[] }
 
 export const NO_FAMILY: Family = { parent: null, children: [] }

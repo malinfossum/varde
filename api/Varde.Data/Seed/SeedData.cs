@@ -76,6 +76,10 @@ namespace Varde.Data.Seed;
 /// docs/seed-data-audit-follow-ups.md, checked in docs/verification/seed-data-audit-follow-ups-check.md.
 /// It read only those fields, so LastVerified does not move.
 ///
+/// Lillehammer's psykisk helse og rus (21.12.2026) is one service area with its avdelinger under
+/// it: docs/seed-data-lillehammer-phr.md adds the parent row 347 and rows 348-350, and moves rows
+/// 15, 17, 18, 315 and 316 under 347. FACT Sør-Gudbrandsdal (350) sits under it too, by my ruling.
+///
 /// LastVerified moves only when a pass re-reads every seeded field of a row (04.11.2026). The C1
 /// re-read and the lavterskel reconcile read only some fields, so their rows keep the date of
 /// their last full read.
@@ -104,7 +108,7 @@ public static class SeedData
     private static readonly DateOnly VerifiedRow211 = new(2026, 11, 9);
 
     // Lillehammer's Psykisk helse og rus as one service area (docs/seed-data-lillehammer-phr.md,
-    // read 2026-12-21): the parent row 347 and the new rows 348-350.
+    // read 21.12.2026): the parent row 347 and the new rows 348-350.
     private static readonly DateTime SeededAtLillehammerPhr = new(2026, 12, 21, 0, 0, 0, DateTimeKind.Utc);
     private static readonly DateOnly VerifiedLillehammerPhr = new(2026, 12, 21);
 
