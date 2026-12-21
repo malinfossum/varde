@@ -1,5 +1,5 @@
 {
-	"frozenOn": "2026-12-15",
+	"frozenOn": "2026-12-21",
 	"source": "https://varde.pages.dev/data/resources.nb.json",
 	"rows": [
 		{
@@ -364,7 +364,7 @@
 			"kommune": "3405",
 			"national": false,
 			"servedKommuner": [],
-			"parentId": null,
+			"parentId": 347,
 			"name": "Rask psykisk helsehjelp, Lillehammer kommune",
 			"nameEn": "Rask psykisk helsehjelp, Lillehammer kommune",
 			"categories": [
@@ -414,7 +414,7 @@
 			"kommune": "3405",
 			"national": false,
 			"servedKommuner": [],
-			"parentId": null,
+			"parentId": 347,
 			"name": "Housing First, Lillehammer kommune",
 			"nameEn": "Housing First, Lillehammer kommune",
 			"categories": [
@@ -439,7 +439,7 @@
 			"kommune": "3405",
 			"national": false,
 			"servedKommuner": [],
-			"parentId": null,
+			"parentId": 347,
 			"name": "Oppfølgingsteamet, Lillehammer kommune",
 			"nameEn": "Oppfølgingsteamet, Lillehammer kommune",
 			"categories": [
@@ -2729,7 +2729,7 @@
 			"kommune": "3405",
 			"national": false,
 			"servedKommuner": [],
-			"parentId": null,
+			"parentId": 347,
 			"name": "Lavterskeltilbud Storgata 9B",
 			"nameEn": "Lavterskeltilbud Storgata 9B",
 			"categories": [
@@ -2754,7 +2754,7 @@
 			"kommune": "3405",
 			"national": false,
 			"servedKommuner": [],
-			"parentId": null,
+			"parentId": 347,
 			"name": "Lavterskeltilbud Gamlevegen 101",
 			"nameEn": "Lavterskeltilbud Gamlevegen 101",
 			"categories": [
@@ -3475,6 +3475,105 @@
 				"openingHours": "Mandag kl. 14:00–20:45; Tirsdag kl. 14:00–20:00 (Juniorklubben 5. - 7. trinn); Onsdag kl. 14:00–20:45; Torsdag kl. 14:00–20:45; Fredag kl. 14:00–20:45",
 				"cost": "free",
 				"costNote": "Her kan du være med på en hel haug med aktiviteter, og det er gratis.",
+				"alwaysOpen": false,
+				"lowThreshold": false
+			}
+		},
+		{
+			"id": 347,
+			"kommune": "3405",
+			"national": false,
+			"servedKommuner": [],
+			"parentId": null,
+			"name": "Psykisk helse og rus, Lillehammer kommune",
+			"nameEn": "Psykisk helse og rus, Lillehammer kommune",
+			"categories": [
+				"psykisk-helse",
+				"rus"
+			],
+			"fields": {
+				"phone": "917 13 338",
+				"address": "Industrigata 17, 3. etg., 2619 Lillehammer",
+				"email": null,
+				"website": "https://lillehammer.kommune.no/helse-og-velferd/psykisk-helse-og-rus/om-psykisk-helse-og-rus/kontaktinformasjon/",
+				"chatUrl": null,
+				"openingHours": "Mandag og onsdag 11:30–13:00",
+				"cost": "free",
+				"costNote": "Våre tjenester er gratis.",
+				"alwaysOpen": false,
+				"lowThreshold": false
+			}
+		},
+		{
+			"id": 348,
+			"kommune": "3405",
+			"national": false,
+			"servedKommuner": [],
+			"parentId": 347,
+			"name": "Psykisk helse- og rusteam, Lillehammer kommune",
+			"nameEn": "Psykisk helse- og rusteam, Lillehammer kommune",
+			"categories": [
+				"psykisk-helse",
+				"rus"
+			],
+			"fields": {
+				"phone": "917 13 338",
+				"address": "Industrigata 17, 3. etg., 2619 Lillehammer",
+				"email": null,
+				"website": "https://lillehammer.kommune.no/helse-og-velferd/psykisk-helse-og-rus/om-psykisk-helse-og-rus/kontaktinformasjon/",
+				"chatUrl": null,
+				"openingHours": "Mandag og onsdag 11:30–13:00",
+				"cost": "free",
+				"costNote": "Våre tjenester er gratis.",
+				"alwaysOpen": false,
+				"lowThreshold": false
+			}
+		},
+		{
+			"id": 349,
+			"kommune": "3405",
+			"national": false,
+			"servedKommuner": [],
+			"parentId": 347,
+			"name": "Psykososialt kriseteam, Lillehammer kommune",
+			"nameEn": "Psykososialt kriseteam, Lillehammer kommune",
+			"categories": [
+				"psykisk-helse"
+			],
+			"fields": {
+				"phone": "418 60 170",
+				"address": null,
+				"email": null,
+				"website": "https://lillehammer.kommune.no/helse-og-velferd/psykisk-helse-og-rus/om-psykisk-helse-og-rus/kontaktinformasjon/",
+				"chatUrl": null,
+				"openingHours": null,
+				"cost": null,
+				"costNote": null,
+				"alwaysOpen": false,
+				"lowThreshold": false
+			}
+		},
+		{
+			"id": 350,
+			"kommune": "3405",
+			"national": false,
+			"servedKommuner": [],
+			"parentId": null,
+			"name": "FACT Sør-Gudbrandsdal",
+			"nameEn": "FACT Sør-Gudbrandsdal",
+			"categories": [
+				"psykisk-helse",
+				"rus"
+			],
+			"fields": {
+				"phone": "476 59 305",
+				"address": "Anders Sandvigs gate 17, 2609 Lillehammer",
+				"email": null,
+				"website": "https://www.sykehuset-innlandet.no/avdelinger/dps-lillehammer/fact-sor-gudbrandsdal/",
+				"chatUrl": null,
+				"openingHours": "Mandag–fredag 08:00–15:30",
+				"cost": null,
+				"costNote": null,
 				"alwaysOpen": false,
 				"lowThreshold": false
 			}

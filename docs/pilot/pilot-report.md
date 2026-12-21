@@ -1,6 +1,6 @@
 # Pilot report
 
-I score the committed lock and curated files with `npm run score`, against the answer key frozen on 15.12.2026, `test/lavterskel-changes.json` and my checks in `test/pilot-checks.json`. The oldest cached page behind these locks was fetched on 17.11.2026. Nothing in this report is on the live site.
+I score the committed lock and curated files with `npm run score`, against the answer key frozen on 21.12.2026, `test/lavterskel-changes.json` and my checks in `test/pilot-checks.json`. The oldest cached page behind these locks was fetched on 17.11.2026. Nothing in this report is on the live site.
 
 ## 1. Pass mark
 
@@ -8,7 +8,7 @@ I score the committed lock and curated files with `npm run score`, against the a
 |---|---|---|---|
 | 1. Zero wrong values in the key kommuner | 4 wrong. Differ from the key: 44; ruled key stale or right by me: 40 | 0 | fail |
 | 2. At most 1 unit in 10 with a field in review, in all pilot kommuner | 5 of 6 units (83.3%). Waiting for their inclusion answer, not counted: 2544 | at most 1 in 10 | fail |
-| 3. At least 9 in 10 key rows found in the key kommuner | 36 of 121 (29.8%) | at least 109 of 121 | fail |
+| 3. At least 9 in 10 key rows found in the key kommuner | 36 of 125 (28.8%) | at least 113 of 125 | fail |
 | 4. Lavterskel badges match the key, apart from the rows I decide once | rows that differ: none | none | pass |
 | 5. Zero wrong values in the sample outside the key | 1 wrong. Fields checked by me: 5 of 5; units drawn: 2 of 20 | 0, with every sampled field checked by me | fail |
 
@@ -170,7 +170,7 @@ Done when every disagreement has my ruling and every sampled field my check: dis
 
 ## 5. Recall
 
-Found 36 of 121 key rows in the key kommuner. A row counts as found while its unit waits for my inclusion answer. Lost: 85.
+Found 36 of 125 key rows in the key kommuner. A row counts as found while its unit waits for my inclusion answer. Lost: 89.
 
 - Row 210 in 0301, Nav St. Hanshaugen. Lost at extract: no values extracted. Website: `https://www.nav.no`
 - Row 216 in 0301, Oslo Krisesenter. Lost at verify (no match): a unit was built from its page, but no lock unit matches it by name, or by address and phone. Website: `https://www.oslokrisesenter.no`
@@ -219,6 +219,10 @@ Found 36 of 121 key rows in the key kommuner. A row counts as found while its un
 - Row 19 in 3405, Mottak for seksuelle overgrep, Lillehammer. Lost at discover: in the sitemap, but the path words filtered it out. Website: `https://lillehammer.kommune.no/om-kommunen/kontakt-oss/nod-og-vakttelefoner/`
 - Row 316 in 3405, Lavterskeltilbud Gamlevegen 101. Lost at verify (no unit): fetched, no unit id. Website: `https://lillehammer.kommune.no/helse-og-velferd/psykisk-helse-og-rus/lavterskeltilbud-for-personer-med-rusutfordringer/`
 - Row 317 in 3405, Lillehammer Frivilligsentral. Lost at fetch: not fetched: its host was stopped. Website: `https://lillehammer.frivilligsentral.no/`
+- Row 347 in 3405, Psykisk helse og rus, Lillehammer kommune. Lost at verify (no unit): fetched, no unit id. Website: `https://lillehammer.kommune.no/helse-og-velferd/psykisk-helse-og-rus/om-psykisk-helse-og-rus/kontaktinformasjon/`
+- Row 348 in 3405, Psykisk helse- og rusteam, Lillehammer kommune. Lost at verify (no unit): fetched, no unit id. Website: `https://lillehammer.kommune.no/helse-og-velferd/psykisk-helse-og-rus/om-psykisk-helse-og-rus/kontaktinformasjon/`
+- Row 349 in 3405, Psykososialt kriseteam, Lillehammer kommune. Lost at verify (no unit): fetched, no unit id. Website: `https://lillehammer.kommune.no/helse-og-velferd/psykisk-helse-og-rus/om-psykisk-helse-og-rus/kontaktinformasjon/`
+- Row 350 in 3405, FACT Sør-Gudbrandsdal. Lost at discover: sykehuset-innlandet.no is known, but discover lists no page at this address. Website: `https://www.sykehuset-innlandet.no/avdelinger/dps-lillehammer/fact-sor-gudbrandsdal/`
 - Row 20 in 3407, Nav Gjøvik. Lost at discover: nav.no is known, but discover lists no page at this address. Website: `https://www.nav.no`
 - Row 21 in 3407, Gjøvik Krisesenter IKS. Lost at extract: no values extracted. Website: `https://www.krisesenteret-gjovik.no`
 - Row 22 in 3407, Jobbhus Gjøvik. Lost at discover: in the sitemap, but the path words filtered it out. Website: `https://www.gjovik.kommune.no/jobbhus/jeg-onsker-jobb/`
