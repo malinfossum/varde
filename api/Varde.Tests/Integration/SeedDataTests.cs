@@ -19,6 +19,7 @@ namespace Varde.Tests.Integration;
 /// cumulative total — batch 9c adds Oslo (rows 201-247), bringing the total to 91. Plan 4
 /// Task 4 adds rows 23-25 (the national emergency numbers 110, 112, 113), bringing it to 94.
 /// Sub-project C1 batch 1 adds the Innlandet Lavterskeltilbud rows (301 and up), bringing it to 138.
+/// Lillehammer's Psykisk helse og rus adds rows 347-350 (2026-12-21), bringing it to 142.
 /// </summary>
 public class SeedDataTests
 {
@@ -29,7 +30,7 @@ public class SeedDataTests
         using var scope = factory.NewScope();
         var db = scope.ServiceProvider.GetRequiredService<VardeDbContext>();
 
-        Assert.Equal(138, await db.Resources.CountAsync());
+        Assert.Equal(142, await db.Resources.CountAsync());
         Assert.Equal(8, await db.Municipalities.CountAsync());
     }
 
@@ -161,7 +162,7 @@ public class SeedDataTests
     }
 
     [DbFact]
-    public async Task Paging_through_every_page_reaches_all_138_seeded_resources()
+    public async Task Paging_through_every_page_reaches_all_142_seeded_resources()
     {
         using var factory = new VardeApiFactory { KeepSeedData = true };
         var client = factory.CreateClient();
@@ -171,7 +172,7 @@ public class SeedDataTests
             $"/api/resources?page=1&pageSize={pageSize}");
 
         Assert.NotNull(first);
-        Assert.Equal(138, first.TotalCount);
+        Assert.Equal(142, first.TotalCount);
 
         var totalPages = (int)Math.Ceiling(first.TotalCount / (double)pageSize);
         var seenIds = new HashSet<int>(first.Items.Select(r => r.Id));
@@ -188,7 +189,7 @@ public class SeedDataTests
             }
         }
 
-        Assert.Equal(138, seenIds.Count);
+        Assert.Equal(142, seenIds.Count);
     }
 
     [DbFact]
@@ -215,7 +216,7 @@ public class SeedDataTests
     }
 
     [DbFact]
-    public async Task Mental_Helse_sub_services_hang_off_row_1_one_level_deep()
+    public async Task Sub_services_hang_off_their_parent_one_level_deep()
     {
         using var factory = new VardeApiFactory { KeepSeedData = true };
         using var scope = factory.NewScope();
@@ -227,8 +228,12 @@ public class SeedDataTests
             .Select(r => new { r.Id, r.ParentId })
             .ToListAsync();
 
-        Assert.Equal([9, 122], children.Select(c => c.Id));
-        Assert.All(children, c => Assert.Equal(1, c.ParentId));
+        // Mental Helse's sub-services hang off row 1. Lillehammer's psykisk helse og rus avdelinger
+        // hang off row 347 (docs/seed-data-lillehammer-phr.md). FACT (350) is run with DPS
+        // Lillehammer and works with the kommune's teams, so it sits there too.
+        Assert.Equal(
+            [(9, 1), (15, 347), (17, 347), (18, 347), (122, 1), (315, 347), (316, 347), (348, 347), (349, 347), (350, 347)],
+            children.Select(c => (c.Id, c.ParentId!.Value)));
 
         // One level only: a resource with a parent never has children of its own. The database
         // cannot say this without a trigger, and the seed is the only writer, so this test does.

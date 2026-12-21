@@ -42,10 +42,10 @@ function accepted(unit: LockUnit, field: FieldName): string | boolean | undefine
 	return held(unit, field, false)
 }
 
-// A unit matches a key row by name, or (when it was renamed) by address and phone together. With
-// anyStatus the name, address and phone may still wait in review: a unit that finds the row
-// counts as found while I settle its fields (Decided 8). score finds rows this way too, and
-// compares accepted values only.
+// A unit matches a key row by name, or (when it was renamed) by an address and phone pair that
+// no other row shares. With anyStatus the name, address and phone may still wait in review: a
+// unit that finds the row counts as found while I settle its fields (Decided 8). score finds rows
+// this way too, and compares accepted values only.
 export function matchKeyRow(
 	unit: LockUnit,
 	rows: readonly KeyRow[],
@@ -60,13 +60,15 @@ export function matchKeyRow(
 	const address = held(unit, "address", anyStatus)
 	const phone = held(unit, "phone", anyStatus)
 	if (typeof address !== "string" || typeof phone !== "string") return undefined
-	return rows.find(
+	// Avdelinger that share one address and intake line can't be told apart by the pair.
+	const byPair = rows.filter(
 		(r) =>
 			r.fields.address !== null &&
 			r.fields.phone !== null &&
 			comparable("address", r.fields.address) === comparable("address", address) &&
 			comparable("phone", r.fields.phone) === comparable("phone", phone)
 	)
+	return byPair.length === 1 ? byPair[0] : undefined
 }
 
 // The spec's pass mark: no wrong value, at most 1 row in 10 in review, at least 9 in 10 key

@@ -28,7 +28,7 @@ The words Varde uses for its own parts. Use the term in the first column in UI t
 | **Seed row** | A service I researched and entered by hand, with its row number in `docs/seed-data.md`. The live site is built from these. | Row, "row 18" | `api/Varde.Data/Seed/SeedData.cs` |
 | **Curated file** | My file, one per kommune: which units are in, their categories and provider type, the Lavterskel decision, Varde's own descriptions and my review answers. | | `data/curated/<number>-<slug>.json`, `CuratedUnit` |
 | **Lock file** | The pipeline's file, one per kommune: every value with its source URL, its evidence, when it was fetched and verified, and the result of each gate. Never edited by hand. | Lock | `data/lock/<number>.json`, `LockFile` |
-| **Answer key** | The 138 services of the live site, frozen as the answers the pipeline is scored against. | Freeze (the act of making one) | `pipeline/test/answer-key.json`, `npm run key:freeze` |
+| **Answer key** | The services of the live site, frozen as the answers the pipeline is scored against. | Freeze (the act of making one) | `pipeline/test/answer-key.json`, `npm run key:freeze` |
 
 ## The pipeline
 

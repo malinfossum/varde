@@ -76,6 +76,10 @@ namespace Varde.Data.Seed;
 /// docs/seed-data-audit-follow-ups.md, checked in docs/verification/seed-data-audit-follow-ups-check.md.
 /// It read only those fields, so LastVerified does not move.
 ///
+/// Lillehammer's psykisk helse og rus (21.12.2026) is one service area with its avdelinger under
+/// it: docs/seed-data-lillehammer-phr.md adds the parent row 347 and rows 348-350, and moves rows
+/// 15, 17, 18, 315 and 316 under 347. FACT Sør-Gudbrandsdal (350) sits under it too, by my ruling.
+///
 /// LastVerified moves only when a pass re-reads every seeded field of a row (04.11.2026). The C1
 /// re-read and the lavterskel reconcile read only some fields, so their rows keep the date of
 /// their last full read.
@@ -102,6 +106,14 @@ public static class SeedData
     // timeavtale" notice ended (docs/seed-data-lavterskel-retag.md, Verify item 24). Every
     // seeded field still matched the office page.
     private static readonly DateOnly VerifiedRow211 = new(2026, 11, 9);
+
+    // Lillehammer's Psykisk helse og rus as one service area (docs/seed-data-lillehammer-phr.md,
+    // read 21.12.2026): the parent row 347 and the new rows 348-350.
+    private static readonly DateTime SeededAtLillehammerPhr = new(2026, 12, 21, 0, 0, 0, DateTimeKind.Utc);
+    private static readonly DateOnly VerifiedLillehammerPhr = new(2026, 12, 21);
+
+    // Row 347's id, the parent of Lillehammer's psykisk helse og rus avdelinger.
+    private const int LillehammerPhr = 347;
 
     // Municipality ids — county = Innlandet for 1-7, Oslo for 8.
     private const int Hamar = 1;
@@ -325,6 +337,7 @@ public static class SeedData
                 IsLowThreshold = true,
                 Cost = ResourceCost.Free,
                 MunicipalityId = Lillehammer,
+                ParentId = LillehammerPhr,
                 // Moved in December 2026 (docs/seed-data-audit-follow-ups.md, row 15).
                 Address = "Industrigata 17, 3. etg., 2619 Lillehammer",
                 Phone = "917 13 338",
@@ -353,6 +366,7 @@ public static class SeedData
                 Name = "Housing First, Lillehammer kommune",
                 Cost = ResourceCost.Free,
                 MunicipalityId = Lillehammer,
+                ParentId = LillehammerPhr,
                 Address = "Industrigata 17, 3. etg., 2619 Lillehammer",
                 Phone = "451 64 131",
                 Website = "https://lillehammer.kommune.no/helse-og-velferd/psykisk-helse-og-rus/housing-first/",
@@ -366,6 +380,7 @@ public static class SeedData
                 Name = "Oppfølgingsteamet, Lillehammer kommune",
                 Cost = ResourceCost.Free,
                 MunicipalityId = Lillehammer,
+                ParentId = LillehammerPhr,
                 Address = "Industrigata 17, 3. etg., 2619 Lillehammer",
                 Phone = "902 43 733",
                 Website = "https://lillehammer.kommune.no/helse-og-velferd/psykisk-helse-og-rus/om-psykisk-helse-og-rus/kontaktinformasjon/",
@@ -1584,6 +1599,7 @@ public static class SeedData
                 IsLowThreshold = true,
                 Cost = ResourceCost.Free,
                 MunicipalityId = Lillehammer,
+                ParentId = LillehammerPhr,
                 Address = "Storgata 9B",
                 Phone = "949 74 618",
                 Website = "https://lillehammer.kommune.no/helse-og-velferd/psykisk-helse-og-rus/arbeid-og-aktivitetstilbud/lavterskeltilbud-storgata-9b/",
@@ -1598,6 +1614,7 @@ public static class SeedData
                 IsLowThreshold = true,
                 Cost = ResourceCost.Free,
                 MunicipalityId = Lillehammer,
+                ParentId = LillehammerPhr,
                 Address = "Gamlevegen 101",
                 Phone = "902 43 733",
                 Website = "https://lillehammer.kommune.no/helse-og-velferd/psykisk-helse-og-rus/lavterskeltilbud-for-personer-med-rusutfordringer/",
@@ -1970,6 +1987,58 @@ public static class SeedData
                 LastVerified = VerifiedLavterskelInnlandet,
                 CreatedAt = SeededAtLavterskelInnlandet,
                 UpdatedAt = SeededAtLavterskelInnlandet,
+            },
+            new Resource
+            {
+                Id = 347,
+                Name = "Psykisk helse og rus, Lillehammer kommune",
+                Cost = ResourceCost.Free,
+                MunicipalityId = Lillehammer,
+                Address = "Industrigata 17, 3. etg., 2619 Lillehammer",
+                Phone = "917 13 338",
+                Website = "https://lillehammer.kommune.no/helse-og-velferd/psykisk-helse-og-rus/om-psykisk-helse-og-rus/kontaktinformasjon/",
+                LastVerified = VerifiedLillehammerPhr,
+                CreatedAt = SeededAtLillehammerPhr,
+                UpdatedAt = SeededAtLillehammerPhr,
+            },
+            new Resource
+            {
+                Id = 348,
+                Name = "Psykisk helse- og rusteam, Lillehammer kommune",
+                Cost = ResourceCost.Free,
+                MunicipalityId = Lillehammer,
+                ParentId = LillehammerPhr,
+                Address = "Industrigata 17, 3. etg., 2619 Lillehammer",
+                Phone = "917 13 338",
+                Website = "https://lillehammer.kommune.no/helse-og-velferd/psykisk-helse-og-rus/om-psykisk-helse-og-rus/kontaktinformasjon/",
+                LastVerified = VerifiedLillehammerPhr,
+                CreatedAt = SeededAtLillehammerPhr,
+                UpdatedAt = SeededAtLillehammerPhr,
+            },
+            new Resource
+            {
+                Id = 349,
+                Name = "Psykososialt kriseteam, Lillehammer kommune",
+                MunicipalityId = Lillehammer,
+                ParentId = LillehammerPhr,
+                Phone = "418 60 170",
+                Website = "https://lillehammer.kommune.no/helse-og-velferd/psykisk-helse-og-rus/om-psykisk-helse-og-rus/kontaktinformasjon/",
+                LastVerified = VerifiedLillehammerPhr,
+                CreatedAt = SeededAtLillehammerPhr,
+                UpdatedAt = SeededAtLillehammerPhr,
+            },
+            new Resource
+            {
+                Id = 350,
+                Name = "FACT Sør-Gudbrandsdal",
+                MunicipalityId = Lillehammer,
+                ParentId = LillehammerPhr,
+                Address = "Anders Sandvigs gate 17, 2609 Lillehammer",
+                Phone = "476 59 305",
+                Website = "https://www.sykehuset-innlandet.no/avdelinger/dps-lillehammer/fact-sor-gudbrandsdal/",
+                LastVerified = VerifiedLillehammerPhr,
+                CreatedAt = SeededAtLillehammerPhr,
+                UpdatedAt = SeededAtLillehammerPhr,
             });
 
         modelBuilder.Entity<ResourceTranslation>().HasData(
@@ -4227,6 +4296,72 @@ public static class SeedData
                 Description = "A free youth club in the town center for young people aged 10 to 18, with gaming, board games, music, dance, homework help and skating. On Tuesdays there is a junior club for grades 5 to 7.",
                 OpeningHours = "Monday 14:00–20:45; Tuesday 14:00–20:00 (junior club for grades 5 - 7); Wednesday 14:00–20:45; Thursday 14:00–20:45; Friday 14:00–20:45",
                 CostNote = "You can join a whole bunch of activities here, and it is free.",
+            },
+            new ResourceTranslation
+            {
+                Id = 277,
+                ResourceId = 347,
+                LanguageCode = "nb",
+                Description = "Kommunens tjenester for deg fra 16 år som har psykisk helse- og/eller rusutfordringer i hverdagen, og for pårørende. Du kan ta kontakt selv, uten henvisning fra fastlege, og ventetiden er kort. Ring eller bruk kontaktskjemaet på nettsiden, men send ikke SMS: den blir ikke lest. Et inntaksteam går gjennom henvendelsene hver tirsdag og fordeler dem til riktig avdeling.",
+                OpeningHours = "Mandag og onsdag 11:30–13:00",
+                CostNote = "Våre tjenester er gratis.",
+            },
+            new ResourceTranslation
+            {
+                Id = 278,
+                ResourceId = 347,
+                LanguageCode = "en",
+                Description = "The municipality's services for people aged 16 and over with mental health and/or substance use difficulties in everyday life, and for their relatives. You can get in touch yourself, without a referral from your doctor, and the waiting time is short. Call or use the contact form on the website, but do not send a text message: texts are not read. An intake team goes through the requests every Tuesday and passes each one to the right department.",
+                OpeningHours = "Monday and Wednesday 11:30–13:00",
+                CostNote = "Our services are free.",
+            },
+            new ResourceTranslation
+            {
+                Id = 279,
+                ResourceId = 348,
+                LanguageCode = "nb",
+                Description = "Avdeling i kommunens tjeneste for psykisk helse og rus, som har tilbud til deg fra 16 år med psykisk helse- og/eller rusutfordringer. Du kommer til teamet gjennom inntaksteamet, som du når på telefonnummeret til psykisk helse og rus.",
+                OpeningHours = "Mandag og onsdag 11:30–13:00",
+                CostNote = "Våre tjenester er gratis.",
+            },
+            new ResourceTranslation
+            {
+                Id = 280,
+                ResourceId = 348,
+                LanguageCode = "en",
+                Description = "A department of the municipality's mental health and substance use service, which offers help to people aged 16 and over with mental health and/or substance use difficulties. You reach the team through the intake team, on the mental health and substance use service's phone number.",
+                OpeningHours = "Monday and Wednesday 11:30–13:00",
+                CostNote = "Our services are free.",
+            },
+            new ResourceTranslation
+            {
+                Id = 281,
+                ResourceId = 349,
+                LanguageCode = "nb",
+                Description = "Tverrfaglig team som bistår det vanlige hjelpeapparatet etter ulykker, særskilte hendelser og brå død. De fleste i teamet jobber i Rask psykisk helsehjelp. Teamet har ikke vaktberedskap, men svarer så raskt det er mulig. Er det akutt, ring legevakten på 116 117.",
+            },
+            new ResourceTranslation
+            {
+                Id = 282,
+                ResourceId = 349,
+                LanguageCode = "en",
+                Description = "A multidisciplinary team that supports the regular support services after accidents, serious incidents and sudden deaths. Most of the team works at Rask psykisk helsehjelp. The team has no on-call duty, but answers as soon as it can. In an emergency, call the out-of-hours medical service (legevakt) on 116 117.",
+            },
+            new ResourceTranslation
+            {
+                Id = 283,
+                ResourceId = 350,
+                LanguageCode = "nb",
+                Description = "Oppsøkende behandlingsteam fra kommunene, Nav og DPS Lillehammer, for deg over 18 år som bor i Lillehammer, Gausdal, Øyer, Ringebu, Sør-Fron eller Nord-Fron, lever med alvorlige psykiske lidelser og/eller rusproblemer og har vansker med å bruke de vanlige tjenestene. Teamet møter deg for det meste utenfor kontoret. Du trenger henvisning fra fastlege eller psykolog, og saken drøftes først med kommunens rus- og psykiske helsetjeneste eller DPS.",
+                OpeningHours = "Mandag–fredag 08:00–15:30",
+            },
+            new ResourceTranslation
+            {
+                Id = 284,
+                ResourceId = 350,
+                LanguageCode = "en",
+                Description = "An outreach treatment team run by the municipalities, Nav and DPS Lillehammer, for people over 18 who live in Lillehammer, Gausdal, Øyer, Ringebu, Sør-Fron or Nord-Fron, live with severe mental illness and/or substance use problems, and find it hard to use the regular services. The team mostly meets you outside the office. You need a referral from a doctor or psychologist, and your case is first discussed with the municipal mental health and substance use service or the DPS.",
+                OpeningHours = "Monday–Friday 08:00–15:30",
             });
 
         modelBuilder.Entity<ResourceCategory>().HasData(
@@ -4513,7 +4648,14 @@ public static class SeedData
             new ResourceCategory { ResourceId = 345, CategoryId = Categories.Lavterskeltilbud },
             new ResourceCategory { ResourceId = 345, CategoryId = Categories.PsykiskHelse },
             new ResourceCategory { ResourceId = 346, CategoryId = Categories.Lavterskeltilbud },
-            new ResourceCategory { ResourceId = 346, CategoryId = Categories.FamilieOgBarn });
+            new ResourceCategory { ResourceId = 346, CategoryId = Categories.FamilieOgBarn },
+            new ResourceCategory { ResourceId = 347, CategoryId = Categories.PsykiskHelse },
+            new ResourceCategory { ResourceId = 347, CategoryId = Categories.Rus },
+            new ResourceCategory { ResourceId = 348, CategoryId = Categories.PsykiskHelse },
+            new ResourceCategory { ResourceId = 348, CategoryId = Categories.Rus },
+            new ResourceCategory { ResourceId = 349, CategoryId = Categories.PsykiskHelse },
+            new ResourceCategory { ResourceId = 350, CategoryId = Categories.PsykiskHelse },
+            new ResourceCategory { ResourceId = 350, CategoryId = Categories.Rus });
 
         // Coverage joins from docs/seed-data-innlandet-ring.md's "## Coverage map" section, for
         // non-national resources only. National resources (rows 1, 2, 3, 4, 5, 6, 8, 9, 119, 120,

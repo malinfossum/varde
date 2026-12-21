@@ -19,25 +19,40 @@ export type ContactTile =
 
 // Order: the service's own phone, its own chat, then children that are chats, then children
 // that are phones, each in id order, so a chat sits second the way it does on Mental Helse's own
-// site. A child with a phone is a phone tile; otherwise a safe chat makes it a chat tile; a child
-// with neither gets none. An unsafe chat URL never becomes a link. The service's own email comes
+// site. A child with a phone is a phone tile; otherwise a safe chat makes it a chat tile, unless
+// that chat already has one; a child with neither gets none. An unsafe chat URL never becomes a link. The service's own email comes
 // last, and only if it passes safeEmail; a child's email stays on the child's own page.
+// A child phone whose number and menu option an earlier tile already shows folds into that tile,
+// so avdelinger that share their parent's intake line fold into its button. The folded child
+// still counts as a child without a phone: its safe chat gets a tile unless that chat already
+// has one, and if it is always open, so is the line it shares.
 export function contactTiles(
 	resource: ResourceDto,
 	children: readonly ResourceDto[]
 ): ContactTile[] {
 	const own: ContactTile[] = []
-	if (resource.phone) own.push(phoneTile(resource, resource.phone, null))
+	const shown = new Map<string, PhoneTile>()
+	const show = (tile: PhoneTile) => {
+		shown.set(lineOf(tile), tile)
+		return tile
+	}
+	if (resource.phone) own.push(show(phoneTile(resource, resource.phone, null)))
 	const chat = safeChatUrl(resource.chatUrl)
 	if (chat) own.push({ kind: "chat", key: `chat-${resource.id}`, name: null, href: chat })
+	const chats = new Set(chat ? [chat] : [])
 	const childTiles = [...children]
 		.sort((a, b) => a.id - b.id)
 		.flatMap((child): ContactTile[] => {
-			if (child.phone) return [phoneTile(child, child.phone, child.name)]
+			if (child.phone) {
+				const tile = phoneTile(child, child.phone, child.name)
+				const same = shown.get(lineOf(tile))
+				if (same === undefined) return [show(tile)]
+				same.alwaysOpen ||= tile.alwaysOpen
+			}
 			const childChat = safeChatUrl(child.chatUrl)
-			return childChat
-				? [{ kind: "chat", key: `chat-${child.id}`, name: child.name, href: childChat }]
-				: []
+			if (!childChat || chats.has(childChat)) return []
+			chats.add(childChat)
+			return [{ kind: "chat", key: `chat-${child.id}`, name: child.name, href: childChat }]
 		})
 	const email = safeEmail(resource.email)
 	return [
@@ -57,8 +72,15 @@ export function contactTiles(
 	]
 }
 
+type PhoneTile = Extract<ContactTile, { kind: "phone" }>
+
+// telHref drops the spaces, so "917 13 338" and "91 71 33 38" are one number.
+function lineOf(tile: PhoneTile): string {
+	return `${tile.href} ${tile.menuOption}`
+}
+
 // `?? null`: data cached from before phoneMenuOption existed has no such key.
-function phoneTile(row: ResourceDto, phone: string, name: string | null): ContactTile {
+function phoneTile(row: ResourceDto, phone: string, name: string | null): PhoneTile {
 	return {
 		kind: "phone",
 		key: `phone-${row.id}`,

@@ -44,6 +44,85 @@ test("Kirkens SOS: phone then its own chat", () => {
 	])
 })
 
+test("a child phone that is already a button folds into it, so one number never shows twice", () => {
+	// Lillehammer's psykisk helse og rus: several avdelinger share the intake line, and
+	// Gamlevegen shares Oppfølgingsteamet's number.
+	const parent = makeResource({ id: 347, name: "Psykisk helse og rus", phone: "917 13 338" })
+	const children = [
+		makeResource({ id: 15, name: "Rask psykisk helsehjelp", parentId: 347, phone: "917 13 338" }),
+		makeResource({ id: 18, name: "Oppfølgingsteamet", parentId: 347, phone: "902 43 733" }),
+		makeResource({ id: 316, name: "Gamlevegen 101", parentId: 347, phone: "90 24 37 33" }),
+		makeResource({
+			id: 348,
+			name: "Psykisk helse- og rusteam",
+			parentId: 347,
+			phone: "917 13 338",
+		}),
+		makeResource({ id: 349, name: "Psykososialt kriseteam", parentId: 347, phone: "418 60 170" }),
+	]
+	expect(contactTiles(parent, children).map((t) => t.key)).toEqual([
+		"phone-347",
+		"phone-18",
+		"phone-349",
+	])
+})
+
+test("a folded child still adds its always-open note and its chat", () => {
+	const parent = makeResource({ id: 1, name: "P", phone: "917 13 338" })
+	const child = makeResource({
+		id: 2,
+		name: "Kriseteam",
+		parentId: 1,
+		phone: "917 13 338",
+		isAlwaysOpen: true,
+		chatUrl: "https://example.no/chat",
+	})
+	expect(contactTiles(parent, [child])).toEqual([
+		{
+			kind: "phone",
+			key: "phone-1",
+			name: null,
+			phone: "917 13 338",
+			menuOption: null,
+			alwaysOpen: true,
+			href: "tel:91713338",
+		},
+		{ kind: "chat", key: "chat-2", name: "Kriseteam", href: "https://example.no/chat" },
+	])
+})
+
+test("a folded child's chat that is already a tile doesn't get a second one", () => {
+	const parent = makeResource({
+		id: 1,
+		name: "P",
+		phone: "917 13 338",
+		chatUrl: "https://example.no/chat",
+	})
+	const child = makeResource({
+		id: 2,
+		name: "C",
+		parentId: 1,
+		phone: "917 13 338",
+		chatUrl: "https://example.no/chat",
+	})
+	expect(contactTiles(parent, [child]).map((t) => t.key)).toEqual(["phone-1", "chat-1"])
+})
+
+test("the same number with a different menu option is its own button", () => {
+	const parent = makeResource({ id: 1, name: "P", phone: "116 123" })
+	const children = [
+		makeResource({ id: 9, name: "Option 3", parentId: 1, phone: "116 123", phoneMenuOption: 3 }),
+		makeResource({
+			id: 10,
+			name: "Option 3 again",
+			parentId: 1,
+			phone: "116123",
+			phoneMenuOption: 3,
+		}),
+	]
+	expect(contactTiles(parent, children).map((t) => t.key)).toEqual(["phone-1", "phone-9"])
+})
+
 test("a child with neither phone nor safe chat gets no tile, and an unsafe chat never becomes one", () => {
 	const parent = makeResource({ id: 1, name: "P", chatUrl: "javascript:alert(1)" })
 	const children = [
