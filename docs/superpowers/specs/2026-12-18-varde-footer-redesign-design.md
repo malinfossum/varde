@@ -1,5 +1,7 @@
 # Varde: footer redesign with labeled columns
 
+> **Changed by #215 (21.12.2026):** the front page fits one 950 px tall screen again, footer included. With only a mouse from 1024 px the column links are 32 px rows (touch keeps 44 px), the row padding is 12/12 from 768 px, the link columns share the row's tracks as a subgrid, and `--air` starts at the page's measured height (`--landing-height`), not 900 px. The 44 px row, 900 px and 156 px lines below are kept as the record of #214.
+
 Supersedes `2026-10-16-varde-footer-design.md` (kept on this branch as the record of the footer
 that shipped). Design approved in five sections on 15.12.2026. The link targets come from the
 Om Varde split spec (`docs/om-varde-split-spec`, `2026-12-16-varde-om-varde-split-design.md`,

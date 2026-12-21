@@ -367,20 +367,21 @@
 	   on a taller one the extra height opens the gaps instead of collecting as an empty band
 	   under the footer, so the page fills the window. The gaps take 12.5 shares of --air (four
 	   each under the header and above the help sections), so half a share stays as slack; 4rem
-	   caps it. With a mouse the footer links are 32 px rows (the footer block below), so the page
-	   is shorter there; touch keeps 44 px rows. */
+	   caps it. With only a mouse the footer links are 32 px rows (the footer block below), so the
+	   page is shorter there; any touch screen keeps 44 px rows. These three queries match the
+	   footer's 32 px query exactly, so the link height and the landing height change together. */
 	@media (min-width: 1024px) {
 		.landing {
 			--landing-height: 942px;
 			--air: clamp(0px, calc((100dvh - var(--landing-height)) / 13), 4rem);
 		}
 	}
-	@media (min-width: 1024px) and (pointer: fine) {
+	@media (min-width: 1024px) and (pointer: fine) and (not (any-pointer: coarse)) {
 		.landing {
 			--landing-height: 925px;
 		}
 	}
-	@media (min-width: 1600px) and (pointer: fine) {
+	@media (min-width: 1600px) and (pointer: fine) and (not (any-pointer: coarse)) {
 		.landing {
 			--landing-height: 918px;
 		}
@@ -773,8 +774,9 @@
 	.footer-col .footer-label {
 		margin-block-end: 2px;
 	}
-	/* Every column link is a 44 px row, the two-line Personvern sentence included. inline-flex and
-	   justify-self: start make the hit area and the focus ring hug the text, not the column. */
+	/* Every column link is a 44 px row, the two-line Personvern sentence included (32 px with only a
+	   mouse from 1024 px, below). inline-flex and justify-self: start make the hit area and the
+	   focus ring hug the text, not the column. */
 	.footer-link {
 		display: inline-flex;
 		align-items: center;
@@ -863,10 +865,12 @@
 			justify-content: flex-end;
 		}
 	}
-	/* With a mouse, from 1024 px, the column links are 32 px rows, so the footer stays short enough
-	   for the front page to fit one 1920 x 950 screen (issue #215). Touch screens keep 44 px. 32 px
-	   is still above WCAG 2.5.8's 24 px minimum. */
-	@media (min-width: 1024px) and (pointer: fine) {
+	/* With only a mouse, from 1024 px, the column links are 32 px rows, so the footer stays short
+	   enough for the front page to fit one 950 px tall screen (issue #215). Any touch screen keeps
+	   44 px, a touchscreen laptop included (its touchpad is the primary pointer, so the any-pointer
+	   check catches it). 32 px is still above WCAG 2.5.8's 24 px minimum. This query feeds
+	   --landing-height in the landing block: change both together. */
+	@media (min-width: 1024px) and (pointer: fine) and (not (any-pointer: coarse)) {
 		.footer-link {
 			min-block-size: 32px;
 		}
