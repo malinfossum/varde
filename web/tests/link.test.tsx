@@ -22,8 +22,24 @@ test("a plain click navigates client-side", () => {
 	expect(onNavigate).toHaveBeenCalledWith("/resources/1", "", {
 		lang: "nb",
 		href: "/resources/1",
+		occurrence: 0,
 		sameUrl: "arrive",
 	})
+})
+
+// Issue #211: Back focuses the occurrence of the href that was followed.
+test("a click passes which occurrence of its href was followed", () => {
+	const onNavigate = vi.fn()
+	render(
+		<LanguageProvider lang="nb">
+			<NavigationContext.Provider value={onNavigate}>
+				<Link to="/kilder">I sidemenyen</Link>
+				<Link to="/kilder">I teksten</Link>
+			</NavigationContext.Provider>
+		</LanguageProvider>
+	)
+	fireEvent.click(screen.getByRole("link", { name: "I teksten" }))
+	expect(onNavigate).toHaveBeenCalledWith("/kilder", "", expect.objectContaining({ occurrence: 1 }))
 })
 
 test("ctrl/meta/shift clicks are left alone for the browser to open a new tab", () => {

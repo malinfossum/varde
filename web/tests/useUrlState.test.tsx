@@ -119,22 +119,34 @@ test("a same-page fragment link saves scrollY on the entry it leaves; other link
 	document.body.replaceChildren()
 })
 
-test("a push saves scrollY and the followed href on the entry it leaves, then writes idx", () => {
+test("a push saves scrollY and the followed link on the entry it leaves, then writes idx", () => {
 	window.history.replaceState(null, "", "/sok")
 	const { result } = renderHook(() => useUrlState())
 	setScrollY(640)
 	const replace = vi.spyOn(window.history, "replaceState")
-	act(() => result.current.navigate("/resources/12", "", { href: "/resources/12" }))
-	expect(replace).toHaveBeenCalledWith({ idx: 0, scrollY: 640, href: "/resources/12" }, "")
+	act(() => result.current.navigate("/resources/12", "", { href: "/resources/12", occurrence: 1 }))
+	expect(replace).toHaveBeenCalledWith(
+		{ idx: 0, scrollY: 640, href: "/resources/12", occurrence: 1 },
+		""
+	)
 	expect(window.history.state).toEqual({ from: "sok", idx: 1 })
 })
 
 test("a navigation without a link saves no href and clears one saved earlier", () => {
-	window.history.replaceState({ idx: 0, href: "/old" }, "", "/resources/12")
+	window.history.replaceState({ idx: 0, href: "/old", occurrence: 1 }, "", "/resources/12")
 	const { result } = renderHook(() => useUrlState())
 	const replace = vi.spyOn(window.history, "replaceState")
 	act(() => result.current.navigate("/", ""))
 	expect(replace).toHaveBeenCalledWith({ idx: 0, scrollY: 0 }, "")
+})
+
+// Typing in the /sok search box replaces the entry, so the results change under a saved link. Which
+// occurrence it was belongs to the old results; the href stays, as before #211.
+test("a replace clears the followed link's occurrence and keeps its href", () => {
+	window.history.replaceState({ idx: 1, href: "/kommune/oslo", occurrence: 2 }, "", "/sok?search=a")
+	const { result } = renderHook(() => useUrlState())
+	act(() => result.current.navigate("/sok", "?search=ab", { replace: true }))
+	expect(window.history.state).toEqual({ idx: 1, href: "/kommune/oslo" })
 })
 
 test("saving the focus values keeps from: sok and idx", () => {

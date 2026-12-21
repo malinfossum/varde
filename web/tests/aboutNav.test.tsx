@@ -56,6 +56,7 @@ test("pressing the current page's link navigates to it like any other link", () 
 	expect(navigate).toHaveBeenCalledWith("/personvern", "", {
 		lang: "nb",
 		href: "/personvern",
+		occurrence: 0,
 		sameUrl: "arrive",
 	})
 })
@@ -66,6 +67,7 @@ test("pressing another page's link navigates there", () => {
 	expect(navigate).toHaveBeenCalledWith("/kilder", "", {
 		lang: "nb",
 		href: "/kilder",
+		occurrence: 0,
 		sameUrl: "arrive",
 	})
 })

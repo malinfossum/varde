@@ -37,3 +37,17 @@ test("a saved href keeps quotes and brackets exactly", () => {
 	const href = '/sok?search=a"b]c'
 	expect(readEntry(mergeEntry(null, { href })).href).toBe(href)
 })
+
+test("the followed link's occurrence is read only as a whole number from 0", () => {
+	expect(readEntry({ href: "/kilder", occurrence: 1 })).toEqual({ href: "/kilder", occurrence: 1 })
+	for (const occurrence of [-1, 1.5, "1", Number.NaN]) expect(readEntry({ occurrence })).toEqual({})
+})
+
+test("a navigation without a link clears the saved occurrence with the href", () => {
+	expect(
+		mergeEntry(
+			{ idx: 1, href: "/kilder", occurrence: 1 },
+			{ href: undefined, occurrence: undefined }
+		)
+	).toEqual({ idx: 1 })
+})
