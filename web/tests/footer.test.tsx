@@ -102,6 +102,15 @@ test.each([
 	expect(within(footer()).getByRole("link", { name })).toHaveAttribute("aria-current", "page")
 })
 
+// Off the about pages no footer link is the current page (#216): a page with its own route, and
+// an unknown path.
+test.each(["/sok", "/nope"])("on %s no footer link is the current page", (path) => {
+	stubDataFiles()
+	window.history.replaceState(null, "", path)
+	render(<App />)
+	expect(footer().querySelector("[aria-current]")).toBeNull()
+})
+
 test("on /en/kilder the English link is the current page", () => {
 	stubDataFiles()
 	window.history.replaceState(null, "", "/en/kilder")

@@ -271,6 +271,7 @@ for (const width of [320, 375, 768, 1024, 1920]) {
 						right: b.right,
 						vw: document.documentElement.clientWidth,
 						hostX: h.left + h.width / 2,
+						hostY: h.top + h.height / 2,
 						bubbleX: b.left + b.width / 2,
 						bubbleY: b.top + b.height / 2,
 					}
@@ -282,17 +283,26 @@ for (const width of [320, 375, 768, 1024, 1920]) {
 				expect(m.tipRight).toBeGreaterThanOrEqual(m.hostRight - 1)
 				expect(m.left).toBeGreaterThanOrEqual(15)
 				expect(m.right).toBeLessThanOrEqual(m.vw - 15)
+				// The tooltip must stay open at every step of the path, not only at its end, so one that
+				// flickers closed on the way fails (#216). isVisible() reads the state now, no retry. Steps
+				// are 2 px apart at most, so the path cannot jump the tooltip's 6 px hover bridge.
+				const along = async (x0: number, y0: number, x1: number, y1: number) => {
+					const steps = Math.max(1, Math.ceil(Math.hypot(x1 - x0, y1 - y0) / 2))
+					for (let s = 1; s <= steps; s++) {
+						await page.mouse.move(x0 + ((x1 - x0) * s) / steps, y0 + ((y1 - y0) * s) / steps)
+						expect(await tip.isVisible(), `step ${s} of ${steps} to (${x1}, ${y1})`).toBe(true)
+					}
+				}
 				// Up from the control first, then along the bubble: the wide GitHub bubble sits right of
 				// its 44 px host, so a straight diagonal would leave the host past its corner.
-				await page.mouse.move(m.hostX, m.bubbleY, { steps: 5 })
-				await page.mouse.move(m.bubbleX, m.bubbleY, { steps: 5 })
-				await expect(tip).toBeVisible()
+				await along(m.hostX, m.hostY, m.hostX, m.bubbleY)
+				await along(m.hostX, m.bubbleY, m.bubbleX, m.bubbleY)
 				// Straight up from the left edge of the square flag and GitHub boxes, whose bubbles start
 				// 12 px in. The pill buttons are circles, so their corners are not part of the control.
 				if (i < 2) {
 					await host.hover({ position: { x: 2, y: 22 } })
-					await page.mouse.move(m.hostLeft + 2, m.bubbleY, { steps: 5 })
 					await expect(tip).toBeVisible()
+					await along(m.hostLeft + 2, m.hostTop + 22, m.hostLeft + 2, m.bubbleY)
 				}
 			}
 			await page.keyboard.press("Escape")
