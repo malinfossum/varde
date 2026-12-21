@@ -223,3 +223,11 @@ parent never has children of its own.
 |---|---|---|---|---|
 | 9 | Arbeidslivstelefonen (Mental Helse) | 1 | 3 | Row 9's own descriptions until 2026-10-16 ("Velg tast 3 i menyen"), from its source page in the table above. |
 | 122 | Sidetmedord (Mental Helse) | 1 |  | Mental Helse's own "få hjelp" page lists it as their chat and forum service (docs/seed-data-innlandet-ring.md row 122). |
+| 15 | Rask psykisk helsehjelp, Lillehammer kommune | 347 |  | Lillehammer's Kontaktinformasjon page lists it as an avdeling of psykisk helse og rus, read 2026-12-21 (docs/seed-data-lillehammer-phr.md). |
+| 17 | Housing First, Lillehammer kommune | 347 |  | Lillehammer's Kontaktinformasjon page lists it as an avdeling of psykisk helse og rus, read 2026-12-21 (docs/seed-data-lillehammer-phr.md). |
+| 18 | Oppfølgingsteamet, Lillehammer kommune | 347 |  | Lillehammer's Kontaktinformasjon page lists it as an avdeling of psykisk helse og rus, read 2026-12-21 (docs/seed-data-lillehammer-phr.md). |
+| 315 | Lavterskeltilbud Storgata 9B | 347 |  | Lillehammer's Kontaktinformasjon page lists it as an avdeling of psykisk helse og rus, read 2026-12-21 (docs/seed-data-lillehammer-phr.md). |
+| 316 | Lavterskeltilbud Gamlevegen 101 | 347 |  | Lillehammer's Kontaktinformasjon page lists it as an avdeling of psykisk helse og rus, read 2026-12-21 (docs/seed-data-lillehammer-phr.md). |
+| 348 | Psykisk helse- og rusteam, Lillehammer kommune | 347 |  | Lillehammer's Kontaktinformasjon page lists it as an avdeling of psykisk helse og rus, read 2026-12-21 (docs/seed-data-lillehammer-phr.md). |
+| 349 | Psykososialt kriseteam, Lillehammer kommune | 347 |  | Lillehammer's Kontaktinformasjon page lists it as an avdeling of psykisk helse og rus, read 2026-12-21 (docs/seed-data-lillehammer-phr.md). |
+| 350 | FACT Sør-Gudbrandsdal | 347 |  | Run by DPS Lillehammer with the six kommuner and Nav, and listed first among the avdelinger on Lillehammer's Kontaktinformasjon page; under 347 by my ruling, 2026-12-21 (docs/seed-data-lillehammer-phr.md). |
