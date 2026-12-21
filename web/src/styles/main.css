@@ -362,14 +362,27 @@
 		white-space: nowrap;
 	}
 	/* From 1024 px the landing's vertical gaps grow with the window height (decided 2026-10-16).
-	   Below 900 px tall --air is 0 (English needs 892 px without it), so the landing content keeps
-	   its one-screen fit at 950 (the footer starts on that screen and may run below it); on a
-	   taller window the extra height opens the gaps instead of collecting as an empty band above
-	   the footer. The gaps take 12.5 shares of --air (four each under the header and above the
-	   help sections), so half a share stays as slack; 4rem caps it. */
+	   --landing-height is the whole page's height with no air, footer included, the taller of
+	   nb and en (measured on the build, issue #215). A window that tall or shorter gets no air;
+	   on a taller one the extra height opens the gaps instead of collecting as an empty band
+	   under the footer, so the page fills the window. The gaps take 12.5 shares of --air (four
+	   each under the header and above the help sections), so half a share stays as slack; 4rem
+	   caps it. With a mouse the footer links are 32 px rows (the footer block below), so the page
+	   is shorter there; touch keeps 44 px rows. */
 	@media (min-width: 1024px) {
 		.landing {
-			--air: clamp(0px, calc((100dvh - 900px) / 13), 4rem);
+			--landing-height: 942px;
+			--air: clamp(0px, calc((100dvh - var(--landing-height)) / 13), 4rem);
+		}
+	}
+	@media (min-width: 1024px) and (pointer: fine) {
+		.landing {
+			--landing-height: 925px;
+		}
+	}
+	@media (min-width: 1600px) and (pointer: fine) {
+		.landing {
+			--landing-height: 918px;
 		}
 	}
 	.hero::before {
@@ -797,7 +810,7 @@
 		.footer-row {
 			grid-template-columns: 1.4fr 1fr 1fr;
 			gap: 12px 32px;
-			padding-block: 22px 20px;
+			padding-block: 12px;
 		}
 		.footer-col .footer-label {
 			margin-block-start: 4px;
@@ -825,21 +838,37 @@
 		}
 	}
 	/* 1024 px: one row, the toolbar at the right edge, pulled up 10 px so its controls sit level
-	   with the column labels and the brand mark (the approved mockup). */
+	   with the column labels and the brand mark (the approved mockup). The row has three tracks
+	   (label, first link, second link) and the two link columns take them as a subgrid, so their
+	   rows line up even when one link wraps to two lines (the Personvern sentence does from 1024
+	   to 1599 px). The brand and the toolbar span all three. */
 	@media (min-width: 1024px) {
 		.footer-row {
 			grid-template-columns: 1.5fr 1fr 1.2fr auto;
+			grid-template-rows: repeat(3, auto);
+			row-gap: 0;
 		}
 		.footer-brand,
 		.footer-col-about,
 		.footer-col-privacy,
 		.footer-bar {
 			grid-column: auto;
-			grid-row: auto;
+			grid-row: 1 / -1;
+		}
+		.footer-col {
+			grid-template-rows: subgrid;
 		}
 		.footer-bar {
 			margin: -10px 0 0;
 			justify-content: flex-end;
+		}
+	}
+	/* With a mouse, from 1024 px, the column links are 32 px rows, so the footer stays short enough
+	   for the front page to fit one 1920 x 950 screen (issue #215). Touch screens keep 44 px. 32 px
+	   is still above WCAG 2.5.8's 24 px minimum. */
+	@media (min-width: 1024px) and (pointer: fine) {
+		.footer-link {
+			min-block-size: 32px;
 		}
 	}
 	/* 1600 px: the page's four columns with 16 px gaps (the card grids' gap-4, and the grid
@@ -848,7 +877,7 @@
 	@media (min-width: 1600px) {
 		.footer-row {
 			grid-template-columns: repeat(4, minmax(0, 1fr));
-			gap: 12px 16px;
+			column-gap: 16px;
 		}
 	}
 	/* Footer tooltips open above their control, because the footer sits at the bottom of the

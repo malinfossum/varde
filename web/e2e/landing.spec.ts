@@ -1,4 +1,4 @@
-import { expect, test } from "@playwright/test"
+import { expect, type Page, test } from "@playwright/test"
 import { setTheme, settle, THEMES } from "./helpers.ts"
 
 for (const [width, columns] of [
@@ -181,34 +181,69 @@ for (const width of [320, 375, 1280]) {
 	}
 }
 
-// Decided 2026-10-15, revised 2026-12-18: the landing content ends on the first screen of a
-// maximized browser on a 1080p screen and the footer starts on it; the footer itself may run
-// below the fold. Only at 1920; at 1280 the centered layout scrolls, and that is fine.
+// Decided 2026-10-15, restored 2026-12-21 (issue #215): from 1024 px the whole front page,
+// footer included, fits one 950 px tall screen, the height of a maximized browser on a 1080p
+// screen. A taller window opens the landing's gaps (--air), so the page fills it exactly.
+const fits = async (page: Page, height: number) => {
+	const m = await page.evaluate(() => ({
+		scroll: document.documentElement.scrollHeight,
+		footerBottom: Math.round(
+			(document.querySelector("footer") as Element).getBoundingClientRect().bottom
+		),
+	}))
+	expect(m.scroll).toBeLessThanOrEqual(height)
+	expect(m.footerBottom).toBeLessThanOrEqual(height)
+}
 for (const theme of THEMES) {
 	for (const path of ["/", "/en/"]) {
-		test(`the landing content fits one 1920 x 950 screen and the footer starts on it (${path}, ${theme})`, async ({
+		for (const width of [1024, 1280, 1600, 1920, 2560, 3440]) {
+			test(`the front page fits one ${width} x 950 screen, footer included (${path}, ${theme})`, async ({
+				page,
+			}) => {
+				await setTheme(page, theme)
+				await page.setViewportSize({ width, height: 950 })
+				await page.goto(path)
+				await settle(page)
+				await page.locator(".helpline-row").first().waitFor()
+				await fits(page, 950)
+			})
+		}
+	}
+}
+for (const path of ["/", "/en/"]) {
+	for (const width of [1024, 1920]) {
+		test(`the front page fills windows 950 to 1440 px tall at ${width} px without scrolling (${path})`, async ({
 			page,
 		}) => {
-			await setTheme(page, theme)
-			await page.setViewportSize({ width: 1920, height: 950 })
+			await page.setViewportSize({ width, height: 950 })
 			await page.goto(path)
 			await settle(page)
 			await page.locator(".helpline-row").first().waitFor()
-			// Spec 2026-12-18 (Guards): the landing content ends on the first screen and the
-			// footer starts on it; the footer itself may run below the fold.
-			const m = await page.evaluate(() => ({
-				helpBottom: Math.round(
-					(document.querySelector(".helpline-groups") as Element).getBoundingClientRect().bottom
-				),
-				footerTop: Math.round(
-					(document.querySelector("footer") as Element).getBoundingClientRect().top
-				),
-			}))
-			expect(m.helpBottom).toBeLessThanOrEqual(950)
-			expect(m.footerTop).toBeLessThanOrEqual(950)
+			for (const height of [950, 1080, 1240, 1440]) {
+				await page.setViewportSize({ width, height })
+				await fits(page, height)
+			}
 		})
 	}
 }
+// Touch screens keep 44 px footer links, so the page is taller there (942 px); it still fits 950.
+test.describe("touch", () => {
+	test.use({ hasTouch: true })
+	for (const path of ["/", "/en/"]) {
+		for (const width of [1024, 1920]) {
+			test(`on a touch screen the front page fits one ${width} x 950 screen (${path})`, async ({
+				page,
+			}) => {
+				await page.setViewportSize({ width, height: 950 })
+				await page.goto(path)
+				await settle(page)
+				await page.locator(".helpline-row").first().waitFor()
+				expect(await page.evaluate(() => matchMedia("(pointer: coarse)").matches)).toBe(true)
+				await fits(page, 950)
+			})
+		}
+	}
+})
 
 // Decided 2026-10-16: on a window taller than 900 px the landing's gaps grow with the height
 // (--air in main.css), so the extra height does not collect as an empty band above the footer.
