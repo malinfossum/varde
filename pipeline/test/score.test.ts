@@ -162,6 +162,21 @@ describe("matchKeyRow", () => {
 		expect(matchKeyRow(u, rows, { anyStatus: true })?.id).toBe(1)
 	})
 
+	it("matches no row when the address and phone fit more than one", () => {
+		// Lillehammer: the tjenesteområde, Rask psykisk helsehjelp and the rusteam share one
+		// address and intake line, so the pair can't tell them apart.
+		const shared = { address: "Storgata 1, 2999 Eksempelby" }
+		const sharing = [keyRow(1, "Rusteamet", shared), keyRow(2, "Psykisk helse og rus", shared)]
+		const u = unit(0, "Annet navn", {
+			address: acceptedField({
+				value: "Storgata 1, 2999 Eksempelby",
+				evidence: { kind: "quote", quotes: ["Storgata 1, 2999 Eksempelby"] },
+			}),
+		})
+		expect(matchKeyRow(u, sharing)).toBeUndefined()
+		expect(matchKeyRow(unit(0, "Rusteamet"), sharing)?.id).toBe(1)
+	})
+
 	it("never reads a dropped field", () => {
 		const dropped = acceptedField({
 			status: "dropped",
