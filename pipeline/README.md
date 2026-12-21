@@ -30,7 +30,7 @@ npm run verify -- --data ../data --only pilot --nklm-fetch   # the five gates, l
 npm run review -- --data ../data                # my answers, one item at a time, in a terminal
 npm run score -- --only pilot                   # the pass mark and docs/pilot/pilot-report.md
 npm run sweep -- --only pilot                   # capitalised words left in the locks, for me to read
-npm run recall-report > ../.cache/recall-report.md  # discover's output against the 138-row answer key
+npm run recall-report > ../.cache/recall-report.md  # discover's output against the answer key
 npm run suspect-sites                           # Brreg websites and every link host's front page that may have changed hands (--all for weak signs); run it after the second fetch
 ```
 
