@@ -22,6 +22,8 @@ export type ContactTile =
 // site. A child with a phone is a phone tile; otherwise a safe chat makes it a chat tile; a child
 // with neither gets none. An unsafe chat URL never becomes a link. The service's own email comes
 // last, and only if it passes safeEmail; a child's email stays on the child's own page.
+// A phone tile whose number and menu option an earlier tile already shows is dropped, so avdelinger
+// that share their parent's intake line fold into its button.
 export function contactTiles(
 	resource: ResourceDto,
 	children: readonly ResourceDto[]
@@ -41,9 +43,11 @@ export function contactTiles(
 		})
 	const email = safeEmail(resource.email)
 	return [
-		...own,
-		...childTiles.filter((t) => t.kind === "chat"),
-		...childTiles.filter((t) => t.kind === "phone"),
+		...withoutRepeatedNumbers([
+			...own,
+			...childTiles.filter((t) => t.kind === "chat"),
+			...childTiles.filter((t) => t.kind === "phone"),
+		]),
 		...(email
 			? [
 					{
@@ -55,6 +59,18 @@ export function contactTiles(
 				]
 			: []),
 	]
+}
+
+// The tel: href holds only the digits, so "917 13 338" and "91 71 33 38" are one number.
+function withoutRepeatedNumbers(tiles: ContactTile[]): ContactTile[] {
+	const shown = new Set<string>()
+	return tiles.filter((tile) => {
+		if (tile.kind !== "phone") return true
+		const number = `${tile.href} ${tile.menuOption}`
+		if (shown.has(number)) return false
+		shown.add(number)
+		return true
+	})
 }
 
 // `?? null`: data cached from before phoneMenuOption existed has no such key.
