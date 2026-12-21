@@ -203,7 +203,8 @@ function notFetchedReason(website: string, crawl: CrawlReport | undefined): stri
 		: `not fetched: its host was stopped (${STOP_TEXT[stop]})`
 }
 
-const NO_MATCH = "no lock unit matches it by name, or by an address and phone no other key row shares"
+const NO_MATCH =
+	"no lock unit matches it by name, or by an address and phone no other key row shares"
 
 // The stage that lost a key row: a failed kommune first, then discover's own reason, then the
 // key's website traced through fetch, extract and verify.

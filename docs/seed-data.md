@@ -221,7 +221,7 @@ parent never has children of its own.
 
 | # | Name | ParentId | PhoneMenuOption | Source |
 |---|---|---|---|---|
-| 9 | Arbeidslivstelefonen (Mental Helse) | 1 | 3 | Row 9's own descriptions until 2026-10-16 ("Velg tast 3 i menyen"), from its source page in the table above. |
+| 9 | Arbeidslivstelefonen (Mental Helse) | 1 | 3 | Row 9's own descriptions until 16.10.2026 ("Velg tast 3 i menyen"), from its source page in the table above. |
 | 122 | Sidetmedord (Mental Helse) | 1 |  | Mental Helse's own "få hjelp" page lists it as their chat and forum service (docs/seed-data-innlandet-ring.md row 122). |
 | 15 | Rask psykisk helsehjelp, Lillehammer kommune | 347 |  | Lillehammer's Kontaktinformasjon page lists it as an avdeling of psykisk helse og rus, read 21.12.2026 (docs/seed-data-lillehammer-phr.md). |
 | 17 | Housing First, Lillehammer kommune | 347 |  | Lillehammer's Kontaktinformasjon page lists it as an avdeling of psykisk helse og rus, read 21.12.2026 (docs/seed-data-lillehammer-phr.md). |

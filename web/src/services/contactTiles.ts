@@ -19,8 +19,8 @@ export type ContactTile =
 
 // Order: the service's own phone, its own chat, then children that are chats, then children
 // that are phones, each in id order, so a chat sits second the way it does on Mental Helse's own
-// site. A child with a phone is a phone tile; otherwise a safe chat makes it a chat tile; a child
-// with neither gets none. An unsafe chat URL never becomes a link. The service's own email comes
+// site. A child with a phone is a phone tile; otherwise a safe chat makes it a chat tile, unless
+// that chat already has one; a child with neither gets none. An unsafe chat URL never becomes a link. The service's own email comes
 // last, and only if it passes safeEmail; a child's email stays on the child's own page.
 // A child phone whose number and menu option an earlier tile already shows folds into that tile,
 // so avdelinger that share their parent's intake line fold into its button. The folded child
