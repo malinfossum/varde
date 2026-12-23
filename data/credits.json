@@ -11,7 +11,7 @@
 			"hosts": ["api.kartverket.no"]
 		},
 		{
-			"line": "Kommunenumre og kommunenavn: Statistisk sentralbyrå (SSB), CC BY 4.0.",
+			"line": "Kommunenumre, kommunenavn og tettsteder: Statistisk sentralbyrå (SSB), CC BY 4.0.",
 			"link": "https://www.ssb.no/",
 			"hosts": ["data.ssb.no"]
 		},

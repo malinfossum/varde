@@ -1,4 +1,5 @@
 import kommuneNames from "../../data/kommune-names.json"
+import towns from "../../data/towns.json"
 import type { MunicipalityDto, ResourceDto } from "../types/api.ts"
 
 // The free-text search. A kommune name in the search is read as one unit: the row has to be there,
@@ -6,6 +7,12 @@ import type { MunicipalityDto, ResourceDto } from "../types/api.ts"
 // either one is enough, as in Sted. The names are all of Norway's kommuner, not only the ones Varde
 // covers, or an uncovered one would match in pieces. They are SSB's (KLASS 131, CC BY 4.0, read
 // 23.12.2026), in Norwegian and without the fylke that tells the two Herøy and the two Våler apart.
+//
+// A town (tettsted) counts as its kommune, so "dokka" finds what "nordre land" finds, and also a row
+// that names the town. The towns are SSB's too, written by scripts/towns.mjs.
+//
+// A national service names no kommune. It is found next to a place only when the other words stand in
+// its name: "legevakt hamar" finds Legevakt, and "hamar" alone finds no national service.
 //
 // Every other word has to be somewhere in the name, the description or a kommune, in any order. It is
 // a case-insensitive substring, because Norwegian joins words: "vakt" finds barnevernvakt. In a
@@ -36,15 +43,36 @@ function spaced(text: string): string {
 }
 
 // "time" is also Norwegian for appointment, so Time is searched as an ordinary word.
-const ORDINARY_WORDS = ["Time"]
+const ORDINARY_WORDS = new Set(["Time"].map(spaced))
+
+// Towns that are also everyday words. Such a name is the town only when it is the whole search, so
+// "gata" finds Stange but "hjelp på gata" doesn't.
+const EVERYDAY_TOWNS = new Set(
+	[
+		...["Bru", "Bud", "Drag", "Gata", "Herre", "Hylla", "Li", "Reine", "Roa", "Rød", "Tau", "Tomb"],
+		...["Torget", "Tretten", "Våge"],
+	].map(spaced)
+)
+
+// Each place a user can type, and the names a row can carry to be there: its own and its kommuner.
+const PLACES = new Map<string, string[]>([
+	...kommuneNames.map((name): [string, string[]] => [spaced(name), [spaced(name)]]),
+	...Object.entries(towns).map(([name, kommuner]): [string, string[]] => [
+		spaced(name),
+		[name, ...kommuner].map(spaced),
+	]),
+])
+const PLACE_NAMES = [...kommuneNames, ...Object.keys(towns)].filter(
+	(name) => !ORDINARY_WORDS.has(spaced(name)) && !EVERYDAY_TOWNS.has(spaced(name))
+)
 
 // The longest name first, so a name that holds another one wins. A hyphen may be typed as a space.
 // A name joined to more text by a period or a hyphen ("hamar.no") is part of that word instead. No
 // lookbehind: one that an older phone can't parse would take the whole site down.
-const KOMMUNE = new RegExp(
-	`(^|[^\\p{L}\\p{N}.'-])[.'-]*(${kommuneNames
-		.filter((name) => !ORDINARY_WORDS.includes(name))
-		.map((name) => searchable(name).replace(/[\s-]+/g, "[\\s-]+"))
+const PLACE = new RegExp(
+	`(^|[^\\p{L}\\p{N}.'-])[.'-]*(${PLACE_NAMES.map((name) =>
+		searchable(name).replace(/[\s-]+/g, "[\\s-]+")
+	)
 		.sort((a, b) => b.length - a.length)
 		.join("|")})(?=[.'-]*(?:[^\\p{L}\\p{N}.'-]|$))`,
 	"gu"
@@ -62,7 +90,7 @@ const SMALL_WORDS = new Set([
 	...["in", "on", "at", "and", "the", "of", "to", "from", "with", "near", "or", "by", "a", "an"],
 ])
 
-// After a kommune name these say nothing more: "hamar kommune" is everything in Hamar.
+// After a place name these say nothing more: "hamar kommune" is everything in Hamar.
 const KOMMUNE_WORDS = new Set(["kommune", "kommuner", "municipality", "municipalities"])
 
 const EVERY_ROW: TextSearch = { matches: () => true, named: () => false }
@@ -73,21 +101,22 @@ export function textSearch(term: string, municipalities: readonly MunicipalityDt
 	const typed = searchable(term)
 	if (!typed.trim()) return EVERY_ROW
 
-	const kommuner: string[] = []
-	const rest = typed.replace(KOMMUNE, (_, before: string, name: string) => {
-		kommuner.push(spaced(name))
+	const wanted: string[] = []
+	const rest = typed.replace(PLACE, (_, before: string, name: string) => {
+		wanted.push(...(PLACES.get(spaced(name)) ?? []))
 		return `${before} `
 	})
 	const others = rest.match(WORD) ?? []
 	const telling = others.filter(
-		(word) => !SMALL_WORDS.has(word) && !(kommuner.length > 0 && KOMMUNE_WORDS.has(word))
+		(word) => !SMALL_WORDS.has(word) && !(wanted.length > 0 && KOMMUNE_WORDS.has(word))
 	)
-	if (others.length === 0 && kommuner.length === 0) return NO_ROW
+	if (others.length === 0 && wanted.length === 0) return NO_ROW
 	// Only small words ("av og til"): one by one they are in almost any text, so they are one phrase.
-	const words = telling.length === 0 && kommuner.length === 0 ? [others.join(" ")] : telling
+	const words = telling.length === 0 && wanted.length === 0 ? [others.join(" ")] : telling
 
-	const names = new Map(municipalities.map((m) => [m.id, m.name]))
 	const phrase = spaced(term)
+	const everyday = EVERYDAY_TOWNS.has(phrase) ? (PLACES.get(phrase) ?? []) : []
+	const names = new Map(municipalities.map((m) => [m.id, m.name]))
 	const isPhrase = phrase.trim().includes(" ")
 	return {
 		matches: (r) => {
@@ -95,9 +124,18 @@ export function textSearch(term: string, municipalities: readonly MunicipalityDt
 			const places = [r.municipalityName, ...r.servedMunicipalityIds.map((id) => names.get(id))]
 				.filter((name) => name != null)
 				.map(spaced)
-			const inPlace =
-				kommuner.length === 0 ||
-				[...places, ...texts.map(spaced)].some((text) => kommuner.some((k) => text.includes(k)))
+			const spacedTexts = texts.map(spaced)
+			const isIn = (names: string[]) =>
+				names.some(
+					(name) =>
+						places.some((place) => place.includes(name)) ||
+						(!ORDINARY_WORDS.has(name) && spacedTexts.some((text) => text.includes(name)))
+				)
+			if (isIn(everyday)) return true
+
+			const nationalByName =
+				r.isNational && words.length > 0 && words.every((word) => searchable(r.name).includes(word))
+			const inPlace = wanted.length === 0 || isIn(wanted) || nationalByName
 			return (
 				inPlace &&
 				words.every(

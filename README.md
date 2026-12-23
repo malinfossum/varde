@@ -110,7 +110,7 @@ standard local development setup (`localhost`, `postgres`/`postgres`); override 
 `web/public/data/` so the dev server has something to search over; re-run it whenever the
 underlying data changes. When I add a kommune to the C# seed (`api/Varde.Data/Seed/SeedData.cs`),
 I add its row to `web/data/places.json` in the same PR, because `tests/places.test.ts` and the
-deploy's export fail otherwise. Run `npm run build:site` instead of `npm run dev` for the full prerender.
+deploy's export fail otherwise. Then `npm run towns` adds its towns to the Sted field. Run `npm run build:site` instead of `npm run dev` for the full prerender.
 It builds the client and server bundles and writes a static `web/dist/` with one page per
 URL, matching what the deploy workflow produces. `vite preview` over that `dist/` can't
 validate routing, though: it serves the file-form pages directly by path, but only Cloudflare

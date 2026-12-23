@@ -12,7 +12,7 @@ import type { Lang } from "../src/services/urlState.ts"
 import { f, catalog as fixture } from "./filterFixture.ts"
 
 // The shared fixture (Oslo, Hamar, Ringsaker) plus Løten for the diacritics, and one made-up
-// alias row (aliases.json ships empty).
+// alias row (the real ones are in aliases.json).
 const catalog: Catalog = {
 	...fixture,
 	municipalities: [

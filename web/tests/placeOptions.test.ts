@@ -35,7 +35,7 @@ const catalog: Pick<Catalog, "municipalities" | "counties" | "aliases"> = {
 		{ number: "31", name: "Østfold" },
 		{ number: "34", name: "Innlandet" },
 	],
-	// A made-up alias row for the test. aliases.json ships empty.
+	// A made-up alias row for the test. The real ones are in aliases.json.
 	aliases: [{ alias: "Brumunddal", number: "3411", source: "test fixture" }],
 }
 const all = new Set([1, 4, 6, 8, 98, 99])

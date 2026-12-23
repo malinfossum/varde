@@ -3,7 +3,7 @@ import { hydrated, noHorizontalScroll, setTheme, THEMES } from "./helpers.ts"
 
 // The /sok filter UI (filter spec, Testing, PR 2) against the fixture data: 9 kommuner in 2
 // fylker (Innlandet with eight; Oslo with one, so Oslo is listed once, as the kommune), 157 rows,
-// aliases.json empty.
+// 34 towns in aliases.json.
 
 const sted = (page: Page) => page.getByRole("combobox", { name: "Sted" })
 const stedChips = (page: Page) => page.getByRole("grid", { name: "Sted" })
@@ -324,6 +324,18 @@ test.describe("forced colours", () => {
 		expect(border.style).toBe("solid")
 		expect(border.width).toBeGreaterThan(0)
 	})
+})
+
+// Dokka is a town in Nordre Land, and no kommune is named in the search.
+test("a town works in the search and in Sted", async ({ page }) => {
+	await openSok(page, "/sok?search=krisesenter+dokka")
+	await expect(page.getByRole("link", { name: "Gjøvik Krisesenter IKS" })).toBeVisible()
+	await openSok(page, "/sok?search=legevakt+hamar")
+	await expect(page.getByRole("link", { name: "Legevakt", exact: true })).toBeVisible()
+	await openSok(page)
+	await sted(page).fill("dokka")
+	await page.getByRole("option", { name: "Nordre Land (Dokka)" }).click()
+	await expect(page).toHaveURL(/municipality=3448/)
 })
 
 test("a failed catalog shows Søk and the error state only", async ({ page }) => {
