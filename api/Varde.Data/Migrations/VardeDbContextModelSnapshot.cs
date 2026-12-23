@@ -4342,6 +4342,11 @@ namespace Varde.Data.Migrations
                         new
                         {
                             ResourceId = 358,
+                            CategoryId = 4
+                        },
+                        new
+                        {
+                            ResourceId = 358,
                             CategoryId = 7
                         },
                         new
@@ -4493,12 +4498,12 @@ namespace Varde.Data.Migrations
                         },
                         new
                         {
-                            ResourceId = 321,
+                            ResourceId = 21,
                             MunicipalityId = 9
                         },
                         new
                         {
-                            ResourceId = 21,
+                            ResourceId = 321,
                             MunicipalityId = 9
                         },
                         new
@@ -6921,7 +6926,7 @@ namespace Varde.Data.Migrations
                         new
                         {
                             Id = 289,
-                            Description = "Team som tar imot meldinger om vold, overgrep og omsorgssvikt mot voksne som i liten eller ingen grad kan beskytte seg selv. Alle kan ringe, også pårørende, venner, kolleger og ansatte i hjelpeapparatet som er bekymret. Teamet vurderer risikoen og setter i gang tiltak.",
+                            Description = "Team som tar imot meldinger om vold, overgrep og omsorgssvikt mot voksne som i liten eller ingen grad kan beskytte seg selv. Alle kan ringe, også pårørende, venner, kolleger og ansatte i hjelpeapparatet som er bekymret. Teamet vurderer risikoen og setter i gang tiltak. Er det akutt fare, ring politiet på 112.",
                             LanguageCode = "nb",
                             OpeningHours = "Telefontid tirsdag og torsdag 08:00–12:00",
                             ResourceId = 353
@@ -6929,7 +6934,7 @@ namespace Varde.Data.Migrations
                         new
                         {
                             Id = 290,
-                            Description = "A team that takes reports of violence, abuse and neglect against adults who have little or no ability to protect themselves. Anyone can call, including worried relatives, friends, colleagues and staff in the support services. The team assesses the risk and takes action.",
+                            Description = "A team that takes reports of violence, abuse and neglect against adults who have little or no ability to protect themselves. Anyone can call, including worried relatives, friends, colleagues and staff in the support services. The team assesses the risk and takes action. If there is immediate danger, call the police on 112.",
                             LanguageCode = "en",
                             OpeningHours = "Phone hours Tuesday and Thursday 08:00–12:00",
                             ResourceId = 353
@@ -7005,7 +7010,7 @@ namespace Varde.Data.Migrations
                         new
                         {
                             Id = 299,
-                            Description = "Brukerstyrt møtested i kantina på rådhuset på Dokka. Her kan du møte andre, delta i driften av kafeen, være med på mestringsaktiviteter og få sosial trening og arbeidstrening. Inngang via kinoen på baksiden eller gjennom biblioteket.",
+                            Description = "Brukerstyrt møtested i kantina på rådhuset på Dokka. Her kan du møte andre, delta i driften av kafeen, være med på mestringsaktiviteter og få sosial trening og arbeidstrening. Inngang via kinoen på baksiden eller gjennom biblioteket. Fra 6. januar 2027 møtes Kargruppa her onsdager kl. 14:00–16:00, for karer i alle aldre med psykiske utfordringer eller rusutfordringer.",
                             LanguageCode = "nb",
                             OpeningHours = "Mandag og onsdag kl. 11:00–15:00",
                             ResourceId = 358
@@ -7013,7 +7018,7 @@ namespace Varde.Data.Migrations
                         new
                         {
                             Id = 300,
-                            Description = "A user-run meeting place in the canteen at the town hall in Dokka. You can meet others, help run the café, join activities that build coping skills, and get social training and work training. Use the entrance by the cinema at the back or the library entrance.",
+                            Description = "A user-run meeting place in the canteen at the town hall in Dokka. You can meet others, help run the café, join activities that build coping skills, and get social training and work training. Use the entrance by the cinema at the back or the library entrance. From January 6, 2027, the men's group Kargruppa meets here on Wednesdays 14:00–16:00, for men of all ages with mental health or substance use challenges.",
                             LanguageCode = "en",
                             OpeningHours = "Monday and Wednesday 11:00–15:00",
                             ResourceId = 358
@@ -7039,7 +7044,7 @@ namespace Varde.Data.Migrations
                         new
                         {
                             Id = 303,
-                            Description = "Barnevernvakt for Gjøvik, Nordre Land og Søndre Land, for barn og familier i krise som trenger hjelp raskt. Ring hvis du selv, eller barn og unge du vet om, blir utsatt for vold, seksuelle overgrep eller omsorgssvikt. Du kan få råd og veiledning uten å melde en sak. På dagtid har barneverntjenesten telefontid kl. 10:00–11:30 og 12:00–14:00 på 61 18 95 60. Barn og unge kan ringe Alarmtelefonen for barn og unge på 116 111, gratis og hele døgnet.",
+                            Description = "Barnevernvakt for Gjøvik, Nordre Land og Søndre Land, for barn og familier i krise som trenger hjelp raskt. Ring hvis du selv, eller barn og unge du vet om, blir utsatt for vold, seksuelle overgrep eller omsorgssvikt. Du kan få råd og veiledning uten å melde en sak. På hverdager har barneverntjenesten telefontid kl. 10:00–11:30 og 12:00–14:00 på 61 18 95 60. Alarmtelefonen for barn og unge på 116 111 er gratis og døgnåpen, også for voksne som er bekymret for et barn.",
                             LanguageCode = "nb",
                             OpeningHours = "Hverdager etter kl. 15:00, helg og røde dager",
                             ResourceId = 360
@@ -7047,7 +7052,7 @@ namespace Varde.Data.Migrations
                         new
                         {
                             Id = 304,
-                            Description = "The out-of-hours child welfare service for Gjøvik, Nordre Land and Søndre Land, for children and families in crisis who need help quickly. Call if you, or children or young people you know of, are subjected to violence, sexual abuse or neglect. You can get advice and guidance without filing a report. During the day, the child welfare service answers 10:00–11:30 and 12:00–14:00 on 61 18 95 60. Children and young people can call the emergency line Alarmtelefonen on 116 111, free and around the clock.",
+                            Description = "The out-of-hours child welfare service for Gjøvik, Nordre Land and Søndre Land, for children and families in crisis who need help quickly. Call if you, or children or young people you know of, are subjected to violence, sexual abuse or neglect. You can get advice and guidance without filing a report. On weekdays, the child welfare service answers 10:00–11:30 and 12:00–14:00 on 61 18 95 60. Alarmtelefonen, the line for children and young people on 116 111, is free and open around the clock, also for adults who are worried about a child.",
                             LanguageCode = "en",
                             OpeningHours = "Weekdays after 15:00, weekends and public holidays",
                             ResourceId = 360
@@ -7055,24 +7060,24 @@ namespace Varde.Data.Migrations
                         new
                         {
                             Id = 305,
-                            Description = "Barneverntjenesten for Gjøvik, Nordre Land og Søndre Land. Ta kontakt hvis du er bekymret for et barn eller en ungdom. Send sensitive opplysninger via eDialog, ikke på e-post. Etter kl. 15:00 ringer du barnevernsvakta på 61 18 95 44.",
+                            Description = "Barneverntjenesten for Gjøvik, Nordre Land og Søndre Land. Ta kontakt hvis du er bekymret for om et barn, en ungdom eller en familie har det vanskelig og kanskje trenger hjelp. Send sensitive opplysninger via eDialog, ikke på e-post. Etter kl. 15:00 på hverdager, og i helger og på røde dager, ringer du barnevernsvakta på 61 18 95 44.",
                             LanguageCode = "nb",
-                            OpeningHours = "Telefontid 10:00–11:30 og 12:00–14:00",
+                            OpeningHours = "Telefontid hverdager 10:00–11:30 og 12:00–14:00",
                             ResourceId = 361
                         },
                         new
                         {
                             Id = 306,
-                            Description = "The child welfare service for Gjøvik, Nordre Land and Søndre Land. Get in touch if you are worried about a child or a young person. Send sensitive information through eDialog, not by email. After 15:00, call the out-of-hours child welfare service on 61 18 95 44.",
+                            Description = "The child welfare service for Gjøvik, Nordre Land and Søndre Land. Get in touch if you are worried that a child, a young person or a family is struggling and may need help. Send sensitive information through eDialog, not by email. After 15:00 on weekdays, and on weekends and public holidays, call the out-of-hours child welfare service on 61 18 95 44.",
                             LanguageCode = "en",
-                            OpeningHours = "Phone hours 10:00–11:30 and 12:00–14:00",
+                            OpeningHours = "Phone hours weekdays 10:00–11:30 and 12:00–14:00",
                             ResourceId = 361
                         },
                         new
                         {
                             Id = 307,
                             CostNote = "Tilbudet er gratis.",
-                            Description = "Terapi, råd og veiledning for par og familier som strever i relasjonene sine, og mekling ved samlivsbrudd. Du trenger ikke henvisning. Familier med hjemmeboende barn under 18 år blir prioritert, og kontoret kan ikke gi individuelle tilbud. Ikke send sensitive opplysninger på e-post.",
+                            Description = "Terapi, råd og veiledning for par og familier som strever i relasjonene sine, og mekling ved samlivsbrudd. Du trenger ikke henvisning. Familier med hjemmeboende barn under 18 år blir prioritert, og kontoret kan ikke gi individuelle tilbud. Ikke send personopplysninger eller sensitive opplysninger på e-post.",
                             LanguageCode = "nb",
                             OpeningHours = "Telefontid 08:30–15:00",
                             ResourceId = 362
@@ -7081,7 +7086,7 @@ namespace Varde.Data.Migrations
                         {
                             Id = 308,
                             CostNote = "The service is free.",
-                            Description = "Therapy, advice and guidance for couples and families who are struggling in their relationships, and mediation when parents separate. No referral is needed. Families with children under 18 living at home are given priority, and the office cannot offer individual services. Do not send sensitive information by email.",
+                            Description = "Therapy, advice and guidance for couples and families who are struggling in their relationships, and mediation when parents separate. No referral is needed. Families with children under 18 living at home are given priority, and the office cannot offer individual services. Do not send personal or sensitive information by email.",
                             LanguageCode = "en",
                             OpeningHours = "Phone hours 08:30–15:00",
                             ResourceId = 362

@@ -22,7 +22,7 @@ Several pages give only a named employee's number. Those names and numbers are n
 | KB | https://www.nordre-land.kommune.no/tjenester/velferdstjenester/kommunal-bolig |
 | PU | https://www.nordre-land.kommune.no/tjenester/kultur-og-frivillighet/parken-ungdomsklubb |
 | NV | https://www.nordre-land.kommune.no/vakttelefoner |
-| GB | https://www.gjovik.kommune.no/tjenester/barn-ungdom-og-familie/barnevern/ |
+| SB | https://www.gjovik.kommune.no/tjenester/barn-ungdom-og-familie/barnevern/send-en-bekymringsmelding/ |
 | BV | https://www.gjovik.kommune.no/tjenester/barn-ungdom-og-familie/barnevern/barnevernsvakta/ |
 | BK | https://www.gjovik.kommune.no/tjenester/barn-ungdom-og-familie/barnevern/kontakt-barnevernet/ |
 | GV | https://www.gjovik.kommune.no/kontakt/vakttelefoner/ |
@@ -49,10 +49,10 @@ Several pages give only a named employee's number. Those names and numbers are n
 | 355 | Helsestasjon for ungdom, Nordre Land | Nordre Land | | familie-og-barn, psykisk-helse | | | | Tirsdag kl. 14:00–17:00 | free | https://www.nordre-land.kommune.no/tjenester/barn-og-familie/helsestasjon |
 | 356 | Familieteam, Nordre Land kommune | Nordre Land | | familie-og-barn | | | Rådhuset, Storgata 28, 2870 Dokka | | free | https://www.nordre-land.kommune.no/tjenester/barn-og-familie/familieteam |
 | 357 | Kommunal bolig, Nordre Land kommune | Nordre Land | | bolig | 468 78 779 | helseogomsorg-tildelingskontoret@nordre-land.kommune.no | | Telefontid mandag–onsdag og fredag 10:00–14:00 | | https://www.nordre-land.kommune.no/tjenester/velferdstjenester/kommunal-bolig |
-| 358 | Brukerstyrt kafé, Nordre Land kommune | Nordre Land | | lavterskeltilbud, psykisk-helse, arbeid | | | Rådhuset, Storgata 28, 2870 Dokka | Mandag og onsdag kl. 11:00–15:00 | | https://www.nordre-land.kommune.no/tjenester/helse-og-omsorg/psykisk-helse--og-rustjenester |
+| 358 | Brukerstyrt kafé, Nordre Land kommune | Nordre Land | | lavterskeltilbud, psykisk-helse, rus, arbeid | | | Rådhuset, Storgata 28, 2870 Dokka | Mandag og onsdag kl. 11:00–15:00 | | https://www.nordre-land.kommune.no/tjenester/helse-og-omsorg/psykisk-helse--og-rustjenester |
 | 359 | Parken ungdomsklubb | Nordre Land | | lavterskeltilbud, familie-og-barn | | | Storgata 36, 2870 Dokka | Tirsdag 16:00–21:00; Fredag 18:00–23:00 | paid | https://www.nordre-land.kommune.no/tjenester/kultur-og-frivillighet/parken-ungdomsklubb |
 | 360 | Barnevernsvakta, Gjøvik og Land barneverntjeneste | Gjøvik | Nordre Land | familie-og-barn, vold-og-overgrep, nodtjenester | 61 18 95 44 | | | Hverdager etter kl. 15:00, helg og røde dager | | https://www.gjovik.kommune.no/tjenester/barn-ungdom-og-familie/barnevern/barnevernsvakta/ |
-| 361 | Gjøvik og Land barneverntjeneste | Gjøvik | Nordre Land | familie-og-barn | 61 18 95 60 | post.barnevern@gjovik.kommune.no | Øverbyvegen 91, 2819 Gjøvik | Telefontid 10:00–11:30 og 12:00–14:00 | | https://www.gjovik.kommune.no/tjenester/barn-ungdom-og-familie/barnevern/kontakt-barnevernet/ |
+| 361 | Gjøvik og Land barneverntjeneste | Gjøvik | Nordre Land | familie-og-barn | 61 18 95 60 | post.barnevern@gjovik.kommune.no | Øverbyvegen 91, 2819 Gjøvik | Telefontid hverdager 10:00–11:30 og 12:00–14:00 | | https://www.gjovik.kommune.no/tjenester/barn-ungdom-og-familie/barnevern/kontakt-barnevernet/ |
 | 362 | Familievernkontoret Innlandet Vest, avdeling Gjøvik | Gjøvik | Nordre Land | familie-og-barn | 466 17 150 | familievernkontoret.innlandet.vest@bufetat.no | Storgata 10, 2815 Gjøvik | Telefontid 08:30–15:00 | free | https://www.bufdir.no/familie/familievernkontorer/oversikt/innlandet-vest/ |
 | 363 | Nok. Gjøvik | Gjøvik | Lillehammer, Nordre Land | vold-og-overgrep | 61 17 14 00 | post@nokgjovik.no | Storgata 10, 2815 Gjøvik | Hverdager 08:00–15:30 | free | https://noknorge.no/gjovik |
 | 364 | Regionalt FACT Gjøvik | Gjøvik | Nordre Land | psykisk-helse, rus | 908 89 258 | | Siggeruds gate 6, 2821 Gjøvik | Mandag–fredag 08:00–15:30 | | https://www.sykehuset-innlandet.no/avdelinger/dps-gjovik/fact-gjoviktotenland/ |
@@ -82,7 +82,7 @@ The badge needs a sentence about the service itself. An empty cell means no badg
 
 | # | Topic | Why |
 |---|---|---|
-| 358 | psykisk-helse, arbeid | Run by psykisk helse- og rustjenesten; PHR names «arbeidstrening». |
+| 358 | psykisk-helse, rus, arbeid | Kargruppa, a standing group in the café from 06.01.2027, is for men with «psykiske utfordringer» and «rusutfordringer» (my ruling, 23.12.2026). PHR names «arbeidstrening» for the café. |
 | 359 | familie-og-barn | A youth club whose page names an age group under 18. |
 
 ## What each row rests on
@@ -114,6 +114,7 @@ The badge needs a sentence about the service itself. An empty cell means no badg
 - Who can call (TE): «Alle kan kontakte TryggEst på telefon 478 81 552 dersom de blir utsatt for vold, overgrep eller omsorgssvikt. Også pårørende, venner, kolleger eller ansatte i hjelpeapparatet kan ta kontakt»
 - What happens (TE): «Etter mottak av en bekymringsmelding vil TryggEst-teamet gjøre en risikovurdering og iverksette egnede tiltak for å bistå i saken.»
 - Hours (TE): «Telefontid: tirsdag og torsdag 08:00-12:00»
+- Emergency: «Er det akutt fare, ring politiet på 112» is my ruling (23.12.2026), not a quote: the line is open eight hours a week. GV lists «Politi 112».
 - Own team (TE): «egne team tilhørende respektiv kommune», so the row does not cover Søndre Land.
 
 ### 354. Helsesykepleiertjenesten
@@ -149,7 +150,7 @@ The badge needs a sentence about the service itself. An empty cell means no badg
 - Place and hours (PHR): «Vi holder til i kantina på rådhuset (Inngang via kinoen på baksiden eller bibliotekinngangen).», «Mandager kl. 11:00-15:00», «Onsdager kl. 11:00-15:00»
 - What (PHR): «Delta i drift av kafeen», «Være med på mestringsaktiviteter», «Få sosial trening og arbeidstrening», «Oppleve fellesskap og medvirkning»
 - Address: the page footer, «Storgata 28, 2870 Dokka».
-- PHR also announces Kargruppa, a men's group in the café on Wednesdays 14:00–16:00 from 06.01.2027. It is not on the card yet.
+- Kargruppa (PHR): «Kargruppa er for karer i alle aldre som kan kjenne på psykiske utfordringer, har psykiske lidelser eller rusutfordringer.», «Vi møtes onsdager kl. 14-16 på brukerstyrt kafé i rådhuset», «Oppstart 6. januar 2027.»
 
 ### 359. Parken ungdomsklubb
 
@@ -163,17 +164,17 @@ The badge needs a sentence about the service itself. An empty cell means no badg
 - Phone and hours (GV): «Barnevernsvakta», «61 18 95 44», «Tilgjengelig etter klokka 15:00 på hverdager, helg og røde dager.» BK and NV also say after 15:00.
 - Conflict: BV, last changed 09.05.2025, says «Vi er tilgjengelig hele døgnet på telefon 61 18 95 44.» BK was changed 04.08.2026 and NV 18.09.2026. The newer pages win (my ruling, 23.12.2026), so the row is not marked as always open.
 - What (BV): «Barnevernsvakta hjelper familier i krise som trenger hjelp raskt.», «Vi gir råd og veiledning, også uten å melde inn en sak.»
-- Daytime number in the description (BK): «Sentralbordet: 61 18 95 60 (åpningstid 10:00-11:30 og 12:00-14:00)», row 361. On weekdays no page puts anyone on either number before 10:00, from 11:30 to 12:00 or from 14:00 to 15:00, so the card prints the hours.
-- Alarmtelefonen in the description (BV): «Telefonnummeret er 116 111», «Det er gratis å ringe.» Its round-the-clock hours are row 4's.
+- Daytime number in the description (BK): «Sentralbordet: 61 18 95 60 (åpningstid 10:00-11:30 og 12:00-14:00)», row 361. By BK and GV, which the row follows, nobody answers either number on weekdays before 10:00, from 11:30 to 12:00 or from 14:00 to 15:00, so the card prints the hours. NV has wider hours for the daytime line, see row 361.
+- Alarmtelefonen in the description (BV): «Telefonnummeret er 116 111», «Det er gratis å ringe.» The round-the-clock hours and the line for worried adults are row 4's.
 - Serves (BK): «Barneverntjenesten er et samarbeid mellom Gjøvik, Nordre Land og Søndre Land.»
 
 ### 361. Gjøvik og Land barneverntjeneste
 
-- Phone and hours (BK): «Sentralbordet: 61 18 95 60 (åpningstid 10:00-11:30 og 12:00-14:00)». NV prints 08:30-11:00 and 12:00-15:00 for the same number. Gjøvik runs the service, so its page wins.
-- When to call (GB): «Er du bekymret for et barn eller en ungdom, skal du kontakte barnevernet.»
+- Phone and hours (BK): «Sentralbordet: 61 18 95 60 (åpningstid 10:00-11:30 og 12:00-14:00)». The weekdays are NV's: «På hverdager ring 61 18 95 60». NV prints 08:30-11:00 and 12:00-15:00 for the same number. Gjøvik runs the service, so its page wins.
+- When to get in touch (SB): «Er du bekymret for om et barn, ungdom eller en familie har det vanskelig og kanskje trenger hjelp?» No page I read says in so many words that a family can call about itself.
 - Sensitive information (BK): «Ønsker du å sende oss sensitive eller taushetsbelagte opplysninger? Send det via eDialog.»
 - Email and address (BK): «post.barnevern@gjovik.kommune.no», «Øverbyvegen 91, 2819 Gjøvik.»
-- After hours (BK): «Barnevernvakta: 61 18 95 44 (tilgjengelig etter klokka 15:00)»
+- After hours (BK): «Barnevernvakta: 61 18 95 44 (tilgjengelig etter klokka 15:00)». Weekends and public holidays are GV's, row 360.
 - Serves (BK): as row 360.
 
 ### 362. Familievernkontoret Innlandet Vest, avdeling Gjøvik

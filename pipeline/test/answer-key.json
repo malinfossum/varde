@@ -3764,7 +3764,8 @@
 			"categories": [
 				"arbeid",
 				"lavterskeltilbud",
-				"psykisk-helse"
+				"psykisk-helse",
+				"rus"
 			],
 			"fields": {
 				"phone": null,
@@ -3851,7 +3852,7 @@
 				"email": "post.barnevern@gjovik.kommune.no",
 				"website": "https://www.gjovik.kommune.no/tjenester/barn-ungdom-og-familie/barnevern/kontakt-barnevernet/",
 				"chatUrl": null,
-				"openingHours": "Telefontid 10:00–11:30 og 12:00–14:00",
+				"openingHours": "Telefontid hverdager 10:00–11:30 og 12:00–14:00",
 				"cost": null,
 				"costNote": null,
 				"alwaysOpen": false,
