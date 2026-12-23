@@ -1,5 +1,6 @@
 import type { MunicipalityDto, PagedResult, ResourceDto } from "../types/api.ts"
 import type { Feature, Filters, NationalMode } from "./filters.ts"
+import { type TextSearch, textSearch } from "./search.ts"
 
 // Search and filtering run in the browser only. The C# ResourceRepository.SearchAsync is frozen
 // as it is and gets none of these filters (filter spec, decision 7).
@@ -9,53 +10,6 @@ const collator = new Intl.Collator("nb")
 
 export function matchesMunicipality(r: ResourceDto, id: number): boolean {
 	return r.municipalityId === id || r.servedMunicipalityIds.includes(id)
-}
-
-export function municipalityNames(
-	municipalities: readonly MunicipalityDto[]
-): ReadonlyMap<number, string> {
-	return new Map(municipalities.map((m) => [m.id, m.name]))
-}
-
-// A word is letters and digits. A period, hyphen or apostrophe inside one belongs to it, so "ung.no"
-// and "drop-in" stay whole. Everything else only separates words.
-const WORD = /[\p{L}\p{N}]+(?:[.'-][\p{L}\p{N}]+)*/gu
-
-// Words that only join the others ("nav på hamar"). They say nothing about the service, and a row
-// often lacks them, so search skips them unless they are all there is.
-const SMALL_WORDS = new Set([
-	...["i", "på", "ved", "for", "og", "til", "fra", "med", "av", "om", "hos", "eller"],
-	...["nær", "å", "en", "et", "ei"],
-	...["in", "at", "and", "the", "of", "to", "from", "with", "near", "or", "a", "an"],
-])
-
-// Every word has to be somewhere in the name, the description, the row's kommune or a kommune it
-// serves, in any order, so "krisesenter nordre land" finds the krisesenter in Gjøvik that serves
-// Nordre Land. A word is a case-insensitive substring. Bokmål writes both "vei" and "veg", so the
-// two spellings count as one: "Gamleveien" finds Gamlevegen. Letters are never folded (å stays å).
-export function matchesSearch(
-	r: ResourceDto,
-	term: string,
-	names: ReadonlyMap<number, string>
-): boolean {
-	if (!term.trim()) return true
-	const typed = searchable(term).match(WORD) ?? []
-	const telling = typed.filter((word) => !SMALL_WORDS.has(word))
-	const words = telling.length > 0 ? telling : typed
-	const served = r.servedMunicipalityIds.map((id) => names.get(id) ?? "")
-	const texts = [r.name, r.description, r.municipalityName ?? "", ...served].map(searchable)
-	return words.length > 0 && words.every((word) => texts.some((text) => text.includes(word)))
-}
-
-// NFC joins a letter and a separate mark (a + ring) into one, so pasted text matches typed text.
-// Phone keyboards write a curly apostrophe and the data has en dashes, so both become the plain one.
-function searchable(text: string): string {
-	return text
-		.normalize("NFC")
-		.toLocaleLowerCase("nb")
-		.replaceAll("’", "'")
-		.replaceAll("–", "-")
-		.replaceAll("vei", "veg")
 }
 
 export function compareResources(a: ResourceDto, b: ResourceDto): number {
@@ -110,10 +64,10 @@ export function matchesFilters(
 	r: ResourceDto,
 	filters: Filters,
 	ids: ReadonlySet<number> | null,
-	names: ReadonlyMap<number, string>
+	search: TextSearch
 ): boolean {
 	return (
-		matchesSearch(r, filters.search, names) &&
+		search.matches(r) &&
 		matchesWhere(r, filters.national, ids) &&
 		(filters.categories.length === 0 ||
 			r.categories.some((c) => filters.categories.includes(c.slug))) &&
@@ -122,16 +76,17 @@ export function matchesFilters(
 	)
 }
 
+// A service whose name holds the whole search comes first, then the usual order.
 export function applyFilters(
 	resources: readonly ResourceDto[],
 	filters: Filters,
 	municipalities: readonly MunicipalityDto[]
 ): PagedResult<ResourceDto> {
 	const ids = pickedIds(filters, municipalities)
-	const names = municipalityNames(municipalities)
+	const search = textSearch(filters.search, municipalities)
 	const sorted = resources
-		.filter((r) => matchesFilters(r, filters, ids, names))
-		.sort(compareResources)
+		.filter((r) => matchesFilters(r, filters, ids, search))
+		.sort((a, b) => Number(search.named(b)) - Number(search.named(a)) || compareResources(a, b))
 	const start = (filters.page - 1) * PAGE_SIZE
 	return {
 		items: sorted.slice(start, start + PAGE_SIZE),
