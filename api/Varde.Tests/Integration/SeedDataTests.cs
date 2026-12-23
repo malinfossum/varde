@@ -21,6 +21,7 @@ namespace Varde.Tests.Integration;
 /// Sub-project C1 batch 1 adds the Innlandet Lavterskeltilbud rows (301 and up), bringing it to 138.
 /// Lillehammer's Psykisk helse og rus adds rows 347-350 (2026-12-21), bringing it to 142.
 /// Nordre Land, the ninth kommune, adds rows 351-364 (2026-12-23), bringing it to 156.
+/// Nav Lillehammer-regionen adds row 365 (2026-12-23), bringing it to 157.
 /// </summary>
 public class SeedDataTests
 {
@@ -31,7 +32,7 @@ public class SeedDataTests
         using var scope = factory.NewScope();
         var db = scope.ServiceProvider.GetRequiredService<VardeDbContext>();
 
-        Assert.Equal(156, await db.Resources.CountAsync());
+        Assert.Equal(157, await db.Resources.CountAsync());
         Assert.Equal(9, await db.Municipalities.CountAsync());
     }
 
@@ -163,7 +164,7 @@ public class SeedDataTests
     }
 
     [DbFact]
-    public async Task Paging_through_every_page_reaches_all_156_seeded_resources()
+    public async Task Paging_through_every_page_reaches_all_157_seeded_resources()
     {
         using var factory = new VardeApiFactory { KeepSeedData = true };
         var client = factory.CreateClient();
@@ -173,7 +174,7 @@ public class SeedDataTests
             $"/api/resources?page=1&pageSize={pageSize}");
 
         Assert.NotNull(first);
-        Assert.Equal(156, first.TotalCount);
+        Assert.Equal(157, first.TotalCount);
 
         var totalPages = (int)Math.Ceiling(first.TotalCount / (double)pageSize);
         var seenIds = new HashSet<int>(first.Items.Select(r => r.Id));
@@ -190,7 +191,7 @@ public class SeedDataTests
             }
         }
 
-        Assert.Equal(156, seenIds.Count);
+        Assert.Equal(157, seenIds.Count);
     }
 
     [DbFact]

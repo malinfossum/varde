@@ -484,6 +484,26 @@
 			"ruling": "pipelineWrong",
 			"note": "Checked by hand in my browser (Recall Fix 2 pilot, 10.12.2026): the key address is right and the pipeline address is wrong.",
 			"by": "me"
+		},
+		{
+			"kind": "disagreement",
+			"keyId": 365,
+			"unitId": "org:993258091",
+			"field": "openingHours",
+			"fingerprint": "sha256:470669a801ac52855e039873b78c7e77e5e1434819c7aa16c4a0f77d42540180",
+			"ruling": "right",
+			"note": "Live page 23.12.2026: the same drop-in hours, Monday to Thursday 12:00–14:00 and Friday 10:00–12:00. The key adds the phone hours of Nav's national line. Same hours written differently.",
+			"by": "me"
+		},
+		{
+			"kind": "disagreement",
+			"keyId": 365,
+			"unitId": "org:993258091",
+			"field": "website",
+			"fingerprint": "sha256:510a8b54e2e68086d1b60ac85244917c4092a5365948d87085b7a8209e6a5e42",
+			"ruling": "right",
+			"note": "Nav renamed the office from Nav Lillehammer-Gausdal. On 23.12.2026 the pipeline's older address redirects to the key's page, so both reach the office.",
+			"by": "me"
 		}
 	]
 }
