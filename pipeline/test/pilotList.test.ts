@@ -23,14 +23,14 @@ describe("the pilot list", () => {
 		expect([...PILOT]).toEqual(klass.map((k) => k.code).sort())
 	})
 
-	it("holds the 8 key kommuner and the 7 that block ClaudeBot, each a part of the pilot", () => {
+	it("holds the 9 key kommuner and the 7 that block ClaudeBot, each a part of the pilot", () => {
 		for (const list of [KEY_KOMMUNER, CLAUDEBOT_BLOCKED]) {
 			expect([...list]).toEqual(sortedUnique(list))
 			expect(list.every((k) => PILOT.includes(k))).toBe(true)
 		}
-		expect(KEY_KOMMUNER).toHaveLength(8)
+		expect(KEY_KOMMUNER).toHaveLength(9)
 		expect(CLAUDEBOT_BLOCKED).toHaveLength(7)
-		// The key's own table of kommune numbers is the source of the 8.
+		// The key's own table of kommune numbers is the source of the 9.
 		expect([...KEY_KOMMUNER]).toEqual(Object.values(KOMMUNE_NUMBERS).sort())
 		// Innlandet's Våler (3419). Østfold's Våler (3114) has no block and is not in the pilot.
 		expect(CLAUDEBOT_BLOCKED).toContain("3419")

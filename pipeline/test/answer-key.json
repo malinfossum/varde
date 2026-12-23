@@ -1,5 +1,5 @@
 {
-	"frozenOn": "2026-12-21",
+	"frozenOn": "2026-12-23",
 	"source": "https://varde.pages.dev/data/resources.nb.json",
 	"rows": [
 		{
@@ -514,7 +514,9 @@
 			"id": 21,
 			"kommune": "3407",
 			"national": false,
-			"servedKommuner": [],
+			"servedKommuner": [
+				"3448"
+			],
 			"parentId": null,
 			"name": "Gjøvik Krisesenter IKS",
 			"nameEn": "Gjøvik Krisesenter IKS",
@@ -2863,7 +2865,8 @@
 				"3411",
 				"3413",
 				"3412",
-				"3420"
+				"3420",
+				"3448"
 			],
 			"parentId": null,
 			"name": "Fontenehuset Gjøvik",
@@ -3570,6 +3573,363 @@
 				"address": "Anders Sandvigs gate 17, 2609 Lillehammer",
 				"email": null,
 				"website": "https://www.sykehuset-innlandet.no/avdelinger/dps-lillehammer/fact-sor-gudbrandsdal/",
+				"chatUrl": null,
+				"openingHours": "Mandag–fredag 08:00–15:30",
+				"cost": null,
+				"costNote": null,
+				"alwaysOpen": false,
+				"lowThreshold": false
+			}
+		},
+		{
+			"id": 351,
+			"kommune": "3448",
+			"national": false,
+			"servedKommuner": [],
+			"parentId": null,
+			"name": "Nav Land",
+			"nameEn": "Nav Land",
+			"categories": [
+				"arbeid",
+				"bolig",
+				"okonomi"
+			],
+			"fields": {
+				"phone": "55 55 33 33",
+				"address": "Storgata 28, 2870 Dokka",
+				"email": null,
+				"website": "https://www.nav.no/kontor/nav-land",
+				"chatUrl": null,
+				"openingHours": "Telefontid hverdager kl. 09:00–15:00. Uten timeavtale på Hov torsdag kl. 12:00–14:00",
+				"cost": null,
+				"costNote": null,
+				"alwaysOpen": false,
+				"lowThreshold": false
+			}
+		},
+		{
+			"id": 352,
+			"kommune": "3448",
+			"national": false,
+			"servedKommuner": [],
+			"parentId": null,
+			"name": "Psykisk helse- og rustjenesten, Nordre Land kommune",
+			"nameEn": "Psykisk helse- og rustjenesten, Nordre Land kommune",
+			"categories": [
+				"psykisk-helse",
+				"rus"
+			],
+			"fields": {
+				"phone": "468 78 779",
+				"address": null,
+				"email": "helseogomsorg-tildelingskontoret@nordre-land.kommune.no",
+				"website": "https://www.nordre-land.kommune.no/tjenester/helse-og-omsorg/psykisk-helse--og-rustjenester",
+				"chatUrl": null,
+				"openingHours": "Telefontid mandag–onsdag og fredag 10:00–14:00",
+				"cost": null,
+				"costNote": null,
+				"alwaysOpen": false,
+				"lowThreshold": false
+			}
+		},
+		{
+			"id": 353,
+			"kommune": "3448",
+			"national": false,
+			"servedKommuner": [],
+			"parentId": null,
+			"name": "TryggEst, Nordre Land kommune",
+			"nameEn": "TryggEst, Nordre Land kommune",
+			"categories": [
+				"vold-og-overgrep"
+			],
+			"fields": {
+				"phone": "478 81 552",
+				"address": null,
+				"email": null,
+				"website": "https://www.nordre-land.kommune.no/tjenester/helse-og-omsorg/tryggest",
+				"chatUrl": null,
+				"openingHours": "Telefontid tirsdag og torsdag 08:00–12:00",
+				"cost": null,
+				"costNote": null,
+				"alwaysOpen": false,
+				"lowThreshold": false
+			}
+		},
+		{
+			"id": 354,
+			"kommune": "3448",
+			"national": false,
+			"servedKommuner": [],
+			"parentId": null,
+			"name": "Helsesykepleiertjenesten (helsestasjon og skolehelsetjeneste), Nordre Land kommune",
+			"nameEn": "Helsesykepleiertjenesten (helsestasjon og skolehelsetjeneste), Nordre Land kommune",
+			"categories": [
+				"familie-og-barn"
+			],
+			"fields": {
+				"phone": "908 73 260",
+				"address": "Nedre Smebyveg 3, Blokk D, 2870 Dokka",
+				"email": null,
+				"website": "https://www.nordre-land.kommune.no/tjenester/barn-og-familie/helsestasjon",
+				"chatUrl": null,
+				"openingHours": "Mandag–fredag kl. 08:00–15:30",
+				"cost": "free",
+				"costNote": "Tjenesten er et lavterskeltilbud, og det er gratis.",
+				"alwaysOpen": false,
+				"lowThreshold": true
+			}
+		},
+		{
+			"id": 355,
+			"kommune": "3448",
+			"national": false,
+			"servedKommuner": [],
+			"parentId": null,
+			"name": "Helsestasjon for ungdom, Nordre Land",
+			"nameEn": "Helsestasjon for ungdom, Nordre Land",
+			"categories": [
+				"familie-og-barn",
+				"psykisk-helse"
+			],
+			"fields": {
+				"phone": null,
+				"address": null,
+				"email": null,
+				"website": "https://www.nordre-land.kommune.no/tjenester/barn-og-familie/helsestasjon",
+				"chatUrl": null,
+				"openingHours": "Tirsdag kl. 14:00–17:00",
+				"cost": "free",
+				"costNote": "Tilbudet er gratis for ungdom opp til 25 år.",
+				"alwaysOpen": false,
+				"lowThreshold": false
+			}
+		},
+		{
+			"id": 356,
+			"kommune": "3448",
+			"national": false,
+			"servedKommuner": [],
+			"parentId": null,
+			"name": "Familieteam, Nordre Land kommune",
+			"nameEn": "Familieteam, Nordre Land kommune",
+			"categories": [
+				"familie-og-barn"
+			],
+			"fields": {
+				"phone": null,
+				"address": "Rådhuset, Storgata 28, 2870 Dokka",
+				"email": null,
+				"website": "https://www.nordre-land.kommune.no/tjenester/barn-og-familie/familieteam",
+				"chatUrl": null,
+				"openingHours": null,
+				"cost": "free",
+				"costNote": "Tilbudet er gratis.",
+				"alwaysOpen": false,
+				"lowThreshold": true
+			}
+		},
+		{
+			"id": 357,
+			"kommune": "3448",
+			"national": false,
+			"servedKommuner": [],
+			"parentId": null,
+			"name": "Kommunal bolig, Nordre Land kommune",
+			"nameEn": "Kommunal bolig, Nordre Land kommune",
+			"categories": [
+				"bolig"
+			],
+			"fields": {
+				"phone": "468 78 779",
+				"address": null,
+				"email": "helseogomsorg-tildelingskontoret@nordre-land.kommune.no",
+				"website": "https://www.nordre-land.kommune.no/tjenester/velferdstjenester/kommunal-bolig",
+				"chatUrl": null,
+				"openingHours": "Telefontid mandag–onsdag og fredag 10:00–14:00",
+				"cost": null,
+				"costNote": null,
+				"alwaysOpen": false,
+				"lowThreshold": false
+			}
+		},
+		{
+			"id": 358,
+			"kommune": "3448",
+			"national": false,
+			"servedKommuner": [],
+			"parentId": null,
+			"name": "Brukerstyrt kafé, Nordre Land kommune",
+			"nameEn": "Brukerstyrt kafé, Nordre Land kommune",
+			"categories": [
+				"arbeid",
+				"lavterskeltilbud",
+				"psykisk-helse"
+			],
+			"fields": {
+				"phone": null,
+				"address": "Rådhuset, Storgata 28, 2870 Dokka",
+				"email": null,
+				"website": "https://www.nordre-land.kommune.no/tjenester/helse-og-omsorg/psykisk-helse--og-rustjenester",
+				"chatUrl": null,
+				"openingHours": "Mandag og onsdag kl. 11:00–15:00",
+				"cost": null,
+				"costNote": null,
+				"alwaysOpen": false,
+				"lowThreshold": false
+			}
+		},
+		{
+			"id": 359,
+			"kommune": "3448",
+			"national": false,
+			"servedKommuner": [],
+			"parentId": null,
+			"name": "Parken ungdomsklubb",
+			"nameEn": "Parken ungdomsklubb",
+			"categories": [
+				"familie-og-barn",
+				"lavterskeltilbud"
+			],
+			"fields": {
+				"phone": null,
+				"address": "Storgata 36, 2870 Dokka",
+				"email": null,
+				"website": "https://www.nordre-land.kommune.no/tjenester/kultur-og-frivillighet/parken-ungdomsklubb",
+				"chatUrl": null,
+				"openingHours": "Tirsdag 16:00–21:00; Fredag 18:00–23:00",
+				"cost": "paid",
+				"costNote": "Medlemskap: kr 50 for halvår. Medlemmer går gratis på tirsdager og onsdager, og betaler kr 10,- på fredager. Gjester betaler pr. gang: tirsdager 15 kr, fredager 25 kr.",
+				"alwaysOpen": false,
+				"lowThreshold": false
+			}
+		},
+		{
+			"id": 360,
+			"kommune": "3407",
+			"national": false,
+			"servedKommuner": [
+				"3448"
+			],
+			"parentId": null,
+			"name": "Barnevernsvakta, Gjøvik og Land barneverntjeneste",
+			"nameEn": "Barnevernsvakta, Gjøvik og Land barneverntjeneste",
+			"categories": [
+				"familie-og-barn",
+				"nodtjenester",
+				"vold-og-overgrep"
+			],
+			"fields": {
+				"phone": "61 18 95 44",
+				"address": null,
+				"email": null,
+				"website": "https://www.gjovik.kommune.no/tjenester/barn-ungdom-og-familie/barnevern/barnevernsvakta/",
+				"chatUrl": null,
+				"openingHours": "Hverdager etter kl. 15:00, helg og røde dager",
+				"cost": null,
+				"costNote": null,
+				"alwaysOpen": false,
+				"lowThreshold": false
+			}
+		},
+		{
+			"id": 361,
+			"kommune": "3407",
+			"national": false,
+			"servedKommuner": [
+				"3448"
+			],
+			"parentId": null,
+			"name": "Gjøvik og Land barneverntjeneste",
+			"nameEn": "Gjøvik og Land barneverntjeneste",
+			"categories": [
+				"familie-og-barn"
+			],
+			"fields": {
+				"phone": "61 18 95 60",
+				"address": "Øverbyvegen 91, 2819 Gjøvik",
+				"email": "post.barnevern@gjovik.kommune.no",
+				"website": "https://www.gjovik.kommune.no/tjenester/barn-ungdom-og-familie/barnevern/kontakt-barnevernet/",
+				"chatUrl": null,
+				"openingHours": "Telefontid 10:00–11:30 og 12:00–14:00",
+				"cost": null,
+				"costNote": null,
+				"alwaysOpen": false,
+				"lowThreshold": false
+			}
+		},
+		{
+			"id": 362,
+			"kommune": "3407",
+			"national": false,
+			"servedKommuner": [
+				"3448"
+			],
+			"parentId": null,
+			"name": "Familievernkontoret Innlandet Vest, avdeling Gjøvik",
+			"nameEn": "Familievernkontoret Innlandet Vest, avdeling Gjøvik",
+			"categories": [
+				"familie-og-barn"
+			],
+			"fields": {
+				"phone": "466 17 150",
+				"address": "Storgata 10, 2815 Gjøvik",
+				"email": "familievernkontoret.innlandet.vest@bufetat.no",
+				"website": "https://www.bufdir.no/familie/familievernkontorer/oversikt/innlandet-vest/",
+				"chatUrl": null,
+				"openingHours": "Telefontid 08:30–15:00",
+				"cost": "free",
+				"costNote": "Tilbudet er gratis.",
+				"alwaysOpen": false,
+				"lowThreshold": true
+			}
+		},
+		{
+			"id": 363,
+			"kommune": "3407",
+			"national": false,
+			"servedKommuner": [
+				"3405",
+				"3448"
+			],
+			"parentId": null,
+			"name": "Nok. Gjøvik",
+			"nameEn": "Nok. Gjøvik",
+			"categories": [
+				"vold-og-overgrep"
+			],
+			"fields": {
+				"phone": "61 17 14 00",
+				"address": "Storgata 10, 2815 Gjøvik",
+				"email": "post@nokgjovik.no",
+				"website": "https://noknorge.no/gjovik",
+				"chatUrl": null,
+				"openingHours": "Hverdager 08:00–15:30",
+				"cost": "free",
+				"costNote": "Nok. er et gratis hjelpetilbud til utsatte for seksuelle overgrep og for pårørende.",
+				"alwaysOpen": false,
+				"lowThreshold": true
+			}
+		},
+		{
+			"id": 364,
+			"kommune": "3407",
+			"national": false,
+			"servedKommuner": [
+				"3448"
+			],
+			"parentId": null,
+			"name": "Regionalt FACT Gjøvik",
+			"nameEn": "Regionalt FACT Gjøvik",
+			"categories": [
+				"psykisk-helse",
+				"rus"
+			],
+			"fields": {
+				"phone": "908 89 258",
+				"address": "Siggeruds gate 6, 2821 Gjøvik",
+				"email": null,
+				"website": "https://www.sykehuset-innlandet.no/avdelinger/dps-gjovik/fact-gjoviktotenland/",
 				"chatUrl": null,
 				"openingHours": "Mandag–fredag 08:00–15:30",
 				"cost": null,

@@ -51,8 +51,8 @@ export const PILOT: readonly string[] = Object.freeze([
 	"3454",
 ])
 
-// The 8 kommuner the answer key covers. Pass-mark rules 1, 3 and 4 are scored on these; rule 5
-// samples the other 39.
+// The 9 kommuner the answer key covers. Pass-mark rules 1, 3 and 4 are scored on these; rule 5
+// samples the other 38.
 export const KEY_KOMMUNER: readonly string[] = Object.freeze([
 	"0301",
 	"3403",
@@ -62,6 +62,7 @@ export const KEY_KOMMUNER: readonly string[] = Object.freeze([
 	"3412",
 	"3413",
 	"3420",
+	"3448",
 ])
 
 // The pilot kommuner whose robots.txt blocks ClaudeBot (checked 13.11.2026): Hamar, Løten, Stange,

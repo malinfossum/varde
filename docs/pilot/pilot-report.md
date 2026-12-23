@@ -1,6 +1,6 @@
 # Pilot report
 
-I score the committed lock and curated files with `npm run score`, against the answer key frozen on 21.12.2026, `test/lavterskel-changes.json` and my checks in `test/pilot-checks.json`. The oldest cached page behind these locks was fetched on 17.11.2026. Nothing in this report is on the live site.
+I score the committed lock and curated files with `npm run score`, against the answer key frozen on 23.12.2026, `test/lavterskel-changes.json` and my checks in `test/pilot-checks.json`. The oldest cached page behind these locks was fetched on 17.11.2026. Nothing in this report is on the live site.
 
 ## 1. Pass mark
 
@@ -8,7 +8,7 @@ I score the committed lock and curated files with `npm run score`, against the a
 |---|---|---|---|
 | 1. Zero wrong values in the key kommuner | 4 wrong. Differ from the key: 44; ruled key stale or right by me: 40 | 0 | fail |
 | 2. At most 1 unit in 10 with a field in review, in all pilot kommuner | 5 of 6 units (83.3%). Waiting for their inclusion answer, not counted: 2544 | at most 1 in 10 | fail |
-| 3. At least 9 in 10 key rows found in the key kommuner | 36 of 125 (28.8%) | at least 113 of 125 | fail |
+| 3. At least 9 in 10 key rows found in the key kommuner | 37 of 139 (26.6%) | at least 126 of 139 | fail |
 | 4. Lavterskel badges match the key, apart from the rows I decide once | rows that differ: none | none | pass |
 | 5. Zero wrong values in the sample outside the key | 1 wrong. Fields checked by me: 5 of 5; units drawn: 2 of 20 | 0, with every sampled field checked by me | fail |
 
@@ -170,7 +170,7 @@ Done when every disagreement has my ruling and every sampled field my check: dis
 
 ## 5. Recall
 
-Found 36 of 125 key rows in the key kommuner. A row counts as found while its unit waits for my inclusion answer. Lost: 89.
+Found 37 of 139 key rows in the key kommuner. A row counts as found while its unit waits for my inclusion answer. Lost: 102.
 
 - Row 210 in 0301, Nav St. Hanshaugen. Lost at extract: no values extracted. Website: `https://www.nav.no`
 - Row 216 in 0301, Oslo Krisesenter. Lost at verify (no match): a unit was built from its page, but no lock unit matches it by name, or by an address and phone no other key row shares. Website: `https://www.oslokrisesenter.no`
@@ -234,6 +234,11 @@ Found 36 of 125 key rows in the key kommuner. A row counts as found while its un
 - Row 326 in 3407, Ung i Gjøvik (Ungdommens hus). Lost at verify (no match): a unit was built from its page, but no lock unit matches it by name, or by an address and phone no other key row shares. Website: `https://www.gjovik.kommune.no/tjenester/barn-ungdom-og-familie/ung-i-gjovik/`
 - Row 327 in 3407, Hverdag - Mat & Mening. Lost at discover: ashverdag.no was not found by any register, sitemap or catalog. Website: `https://www.ashverdag.no/`
 - Row 328 in 3407, Norsktrening (Gjøvik Røde Kors). Lost at discover: rodekors.no is known, but discover lists no page at this address. Website: `https://www.rodekors.no/lokalforeninger/oppland/gjovik/`
+- Row 360 in 3407, Barnevernsvakta, Gjøvik og Land barneverntjeneste. Lost at verify (no match): a unit was built from its page, but no lock unit matches it by name, or by an address and phone no other key row shares. Website: `https://www.gjovik.kommune.no/tjenester/barn-ungdom-og-familie/barnevern/barnevernsvakta/`
+- Row 361 in 3407, Gjøvik og Land barneverntjeneste. Lost at verify (no match): a unit was built from its page, but no lock unit matches it by name, or by an address and phone no other key row shares. Website: `https://www.gjovik.kommune.no/tjenester/barn-ungdom-og-familie/barnevern/kontakt-barnevernet/`
+- Row 362 in 3407, Familievernkontoret Innlandet Vest, avdeling Gjøvik. Lost at fetch: not fetched. Website: `https://www.bufdir.no/familie/familievernkontorer/oversikt/innlandet-vest/`
+- Row 363 in 3407, Nok. Gjøvik. Lost at discover: noknorge.no is known, but discover lists no page at this address. Website: `https://noknorge.no/gjovik`
+- Row 364 in 3407, Regionalt FACT Gjøvik. Lost at discover: sykehuset-innlandet.no is known, but discover lists no page at this address. Website: `https://www.sykehuset-innlandet.no/avdelinger/dps-gjovik/fact-gjoviktotenland/`
 - Row 102 in 3411, Psykisk helse- og rustjenester, Ringsaker kommune. Lost at discover: ringsaker.kommune.no has no sitemap. Website: `https://www.ringsaker.kommune.no/tjenester/helse-og-omsorg/psykisk-helse-og-rustjenester`
 - Row 103 in 3411, Barneverntjenesten i Ringsaker. Lost at discover: ringsaker.kommune.no has no sitemap. Website: `https://www.ringsaker.kommune.no/tjenester/barn-oppvekst-og-laering/barnevern/melding-til-barneverntjenesten`
 - Row 329 in 3411, Solsia aktivitetshus. Lost at discover: ringsaker.kommune.no has no sitemap. Website: `https://www.ringsaker.kommune.no/tjenester/helse-og-omsorg/psykisk-helse-og-rustjenester/kortvarig-psykisk-helsehjelp`
@@ -261,6 +266,14 @@ Found 36 of 125 key rows in the key kommuner. A row counts as found while its un
 - Row 343 in 3420, Elverum frivilligsentral. Lost at fetch: not fetched: its host was stopped. Website: `https://elverum.frivilligsentral.no/`
 - Row 344 in 3420, Møteplassen Elverum. Lost at extract: no values extracted. Website: `https://moteplassen.elverum.no/`
 - Row 345 in 3420, Treffpunktet (Møteplassen Elverum). Lost at discover: moteplassen.elverum.no is known, but discover lists no page at this address. Website: `https://moteplassen.elverum.no/index.php/treffpunkt`
+- Row 352 in 3448, Psykisk helse- og rustjenesten, Nordre Land kommune. Lost at discover: nordre-land.kommune.no has no sitemap. Website: `https://www.nordre-land.kommune.no/tjenester/helse-og-omsorg/psykisk-helse--og-rustjenester`
+- Row 353 in 3448, TryggEst, Nordre Land kommune. Lost at discover: nordre-land.kommune.no has no sitemap. Website: `https://www.nordre-land.kommune.no/tjenester/helse-og-omsorg/tryggest`
+- Row 354 in 3448, Helsesykepleiertjenesten (helsestasjon og skolehelsetjeneste), Nordre Land kommune. Lost at fetch: not fetched. Website: `https://www.nordre-land.kommune.no/tjenester/barn-og-familie/helsestasjon`
+- Row 355 in 3448, Helsestasjon for ungdom, Nordre Land. Lost at discover: nordre-land.kommune.no has no sitemap. Website: `https://www.nordre-land.kommune.no/tjenester/barn-og-familie/helsestasjon`
+- Row 356 in 3448, Familieteam, Nordre Land kommune. Lost at discover: nordre-land.kommune.no has no sitemap. Website: `https://www.nordre-land.kommune.no/tjenester/barn-og-familie/familieteam`
+- Row 357 in 3448, Kommunal bolig, Nordre Land kommune. Lost at discover: nordre-land.kommune.no has no sitemap. Website: `https://www.nordre-land.kommune.no/tjenester/velferdstjenester/kommunal-bolig`
+- Row 358 in 3448, Brukerstyrt kafé, Nordre Land kommune. Lost at discover: nordre-land.kommune.no has no sitemap. Website: `https://www.nordre-land.kommune.no/tjenester/helse-og-omsorg/psykisk-helse--og-rustjenester`
+- Row 359 in 3448, Parken ungdomsklubb. Lost at discover: nordre-land.kommune.no has no sitemap. Website: `https://www.nordre-land.kommune.no/tjenester/kultur-og-frivillighet/parken-ungdomsklubb`
 
 ## 6. Disagreements
 
