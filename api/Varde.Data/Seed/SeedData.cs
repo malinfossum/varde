@@ -4553,7 +4553,7 @@ public static class SeedData
                 Id = 285,
                 ResourceId = 351,
                 LanguageCode = "nb",
-                Description = "Nav-kontoret for Nordre Land og Søndre Land, med lokaler på Dokka og på Hov. Her får du hjelp med blant annet økonomisk sosialhjelp, arbeid, økonomi- og gjeldsrådgivning, kommunal bolig og midlertidig botilbud. På Dokka må du ha timeavtale. Er du i en nødssituasjon og trenger rask kontakt med kontoret, kan du ringe vakttelefonen kl. 09:00–15:00: 412 97 189 på Dokka eller 413 56 243 på Hov.",
+                Description = "Nav-kontoret for Nordre Land og Søndre Land, med lokaler på Dokka og på Hov (Hovsbakken 1). Her får du hjelp med blant annet økonomisk sosialhjelp, arbeid, økonomi- og gjeldsrådgivning, kommunal bolig og midlertidig botilbud. På Dokka må du ha timeavtale. Er du i en nødssituasjon og trenger rask kontakt med kontoret, kan du ringe vakttelefonen kl. 09:00–15:00: 412 97 189 på Dokka eller 413 56 243 på Hov.",
                 OpeningHours = "Telefontid hverdager kl. 09:00–15:00. Uten timeavtale på Hov torsdag kl. 12:00–14:00",
             },
             new ResourceTranslation
@@ -4561,7 +4561,7 @@ public static class SeedData
                 Id = 286,
                 ResourceId = 351,
                 LanguageCode = "en",
-                Description = "The Nav office for Nordre Land and Søndre Land, with premises in Dokka and Hov. It can help with financial assistance, work, money and debt advice, municipal housing and temporary accommodation, among other things. In Dokka you need an appointment. If you are in an emergency and need to reach the office quickly, call its emergency line 09:00–15:00: 412 97 189 in Dokka or 413 56 243 in Hov.",
+                Description = "The Nav office for Nordre Land and Søndre Land, with premises in Dokka and in Hov (Hovsbakken 1). It can help with financial assistance, work, money and debt advice, municipal housing and temporary accommodation, among other things. In Dokka you need an appointment. If you are in an emergency and need to reach the office quickly, call its emergency line 09:00–15:00: 412 97 189 in Dokka or 413 56 243 in Hov.",
                 OpeningHours = "Phone hours weekdays 09:00–15:00. Without an appointment in Hov Thursday 12:00–14:00",
             },
             new ResourceTranslation
@@ -4569,7 +4569,7 @@ public static class SeedData
                 Id = 287,
                 ResourceId = 352,
                 LanguageCode = "nb",
-                Description = "Kommunens tjeneste for ungdom, voksne og familier med psykiske utfordringer eller rusrelaterte vansker, fra lette til alvorlige. Du må søke om individuell oppfølging, og telefonen går til Tildeling og koordinering, som svarer på spørsmål om søknaden. Trenger du brukerutstyr, får du det gratis på Apotek 1 i Landsbyporten på Dokka. Har du behov for akutt psykisk helsehjelp, ring fastlegen, legevakten på 116 117 eller 113.",
+                Description = "Kommunens tjeneste for ungdom, voksne og familier med psykiske utfordringer eller rusrelaterte vansker, fra lette til alvorlige. Du må søke om individuell oppfølging (fra 18 år) og rusoppfølging (over 16 år). Telefonen går til Tildeling og koordinering, som svarer på spørsmål om søknaden. Trenger du brukerutstyr, får du det gratis på Apotek 1 i Landsbyporten på Dokka. Har du behov for akutt psykisk helsehjelp, ring fastlegen, legevakten på 116 117 eller 113.",
                 OpeningHours = "Telefontid mandag–onsdag og fredag 10:00–14:00",
             },
             new ResourceTranslation
@@ -4577,7 +4577,7 @@ public static class SeedData
                 Id = 288,
                 ResourceId = 352,
                 LanguageCode = "en",
-                Description = "The municipality's service for young people, adults and families with mental health or substance use difficulties, from mild to severe. You have to apply for individual follow-up, and the phone number goes to the allocation office (Tildeling og koordinering), which answers questions about the application. If you need equipment for drug use (brukerutstyr), you get it for free at the Apotek 1 pharmacy in Landsbyporten in Dokka. If you need urgent mental health care, call your doctor, the out-of-hours medical service (legevakt) on 116 117, or 113.",
+                Description = "The municipality's service for young people, adults and families with mental health or substance use difficulties, from mild to severe. You have to apply for individual follow-up (from age 18) and for substance use follow-up (over 16). The phone number goes to the allocation office (Tildeling og koordinering), which answers questions about the application. If you need equipment for drug use (brukerutstyr), you get it for free at the Apotek 1 pharmacy in Landsbyporten in Dokka. If you need urgent mental health care, call your doctor, the out-of-hours medical service (legevakt) on 116 117, or 113.",
                 OpeningHours = "Phone hours Monday–Wednesday and Friday 10:00–14:00",
             },
             new ResourceTranslation
@@ -4687,7 +4687,7 @@ public static class SeedData
                 LanguageCode = "nb",
                 Description = "Kommunal ungdomsklubb på Dokka for deg fra 8. klasse til 19 år. Du kan også stikke innom for råd og tips, for eksempel hvis du er bekymret for en venn. Noen onsdager i året er det juniorklubb for 5. til 7. klasse.",
                 OpeningHours = "Tirsdag 16:00–21:00; Fredag 18:00–23:00",
-                CostNote = "Medlemskap: kr 50 for halvår. Medlemmer går gratis på tirsdager og onsdager, og betaler kr 10,- på fredager. Gjester betaler pr. gang: tirsdager 15 kr, fredager 25 kr.",
+                CostNote = "Medlemskap: kr 50 for halvår. Medlemmer går gratis på tirsdager og onsdager, og betaler kr 10,- på fredager. Videregående elever som er medlem går gratis også på fredager. Gjester betaler pr. gang: tirsdager 15 kr, fredager 25 kr.",
             },
             new ResourceTranslation
             {
@@ -4696,14 +4696,14 @@ public static class SeedData
                 LanguageCode = "en",
                 Description = "A municipal youth club in Dokka for young people from 8th grade up to the age of 19. You can also stop by for advice, for example if you are worried about a friend. On some Wednesdays during the year there is a junior club for grades 5 to 7.",
                 OpeningHours = "Tuesday 16:00–21:00; Friday 18:00–23:00",
-                CostNote = "Membership: kr 50 per half-year. Members get in free on Tuesdays and Wednesdays, and pay kr 10 on Fridays. Guests pay per visit: Tuesdays kr 15, Fridays kr 25.",
+                CostNote = "Membership: kr 50 per half-year. Members get in free on Tuesdays and Wednesdays, and pay kr 10 on Fridays. Members in upper secondary school get in free on Fridays too. Guests pay per visit: Tuesdays kr 15, Fridays kr 25.",
             },
             new ResourceTranslation
             {
                 Id = 303,
                 ResourceId = 360,
                 LanguageCode = "nb",
-                Description = "Barnevernvakt for Gjøvik, Nordre Land og Søndre Land, for barn og familier i krise som trenger hjelp raskt. Ring hvis du selv, eller barn og unge du vet om, blir utsatt for vold, seksuelle overgrep eller omsorgssvikt. Du kan få råd og veiledning uten å melde en sak. På dagtid ringer du barneverntjenesten på 61 18 95 60.",
+                Description = "Barnevernvakt for Gjøvik, Nordre Land og Søndre Land, for barn og familier i krise som trenger hjelp raskt. Ring hvis du selv, eller barn og unge du vet om, blir utsatt for vold, seksuelle overgrep eller omsorgssvikt. Du kan få råd og veiledning uten å melde en sak. På dagtid har barneverntjenesten telefontid kl. 10:00–11:30 og 12:00–14:00 på 61 18 95 60. Barn og unge kan ringe Alarmtelefonen for barn og unge på 116 111, gratis og hele døgnet.",
                 OpeningHours = "Hverdager etter kl. 15:00, helg og røde dager",
             },
             new ResourceTranslation
@@ -4711,7 +4711,7 @@ public static class SeedData
                 Id = 304,
                 ResourceId = 360,
                 LanguageCode = "en",
-                Description = "The out-of-hours child welfare service for Gjøvik, Nordre Land and Søndre Land, for children and families in crisis who need help quickly. Call if you, or children or young people you know of, are subjected to violence, sexual abuse or neglect. You can get advice and guidance without filing a report. During the day, call the child welfare service on 61 18 95 60.",
+                Description = "The out-of-hours child welfare service for Gjøvik, Nordre Land and Søndre Land, for children and families in crisis who need help quickly. Call if you, or children or young people you know of, are subjected to violence, sexual abuse or neglect. You can get advice and guidance without filing a report. During the day, the child welfare service answers 10:00–11:30 and 12:00–14:00 on 61 18 95 60. Children and young people can call the emergency line Alarmtelefonen on 116 111, free and around the clock.",
                 OpeningHours = "Weekdays after 15:00, weekends and public holidays",
             },
             new ResourceTranslation
@@ -4719,7 +4719,7 @@ public static class SeedData
                 Id = 305,
                 ResourceId = 361,
                 LanguageCode = "nb",
-                Description = "Barneverntjenesten for Gjøvik, Nordre Land og Søndre Land. Ring hvis du trenger hjelp eller er bekymret for et barn. Etter kl. 15:00 ringer du barnevernsvakta på 61 18 95 44.",
+                Description = "Barneverntjenesten for Gjøvik, Nordre Land og Søndre Land. Ta kontakt hvis du er bekymret for et barn eller en ungdom. Send sensitive opplysninger via eDialog, ikke på e-post. Etter kl. 15:00 ringer du barnevernsvakta på 61 18 95 44.",
                 OpeningHours = "Telefontid 10:00–11:30 og 12:00–14:00",
             },
             new ResourceTranslation
@@ -4727,7 +4727,7 @@ public static class SeedData
                 Id = 306,
                 ResourceId = 361,
                 LanguageCode = "en",
-                Description = "The child welfare service for Gjøvik, Nordre Land and Søndre Land. Call if you need help or are worried about a child. After 15:00, call the out-of-hours child welfare service on 61 18 95 44.",
+                Description = "The child welfare service for Gjøvik, Nordre Land and Søndre Land. Get in touch if you are worried about a child or a young person. Send sensitive information through eDialog, not by email. After 15:00, call the out-of-hours child welfare service on 61 18 95 44.",
                 OpeningHours = "Phone hours 10:00–11:30 and 12:00–14:00",
             },
             new ResourceTranslation
@@ -4735,7 +4735,7 @@ public static class SeedData
                 Id = 307,
                 ResourceId = 362,
                 LanguageCode = "nb",
-                Description = "Terapi, råd og veiledning for par og familier som strever i relasjonene sine, og mekling ved samlivsbrudd. Du trenger ikke henvisning. Familier med hjemmeboende barn under 18 år blir prioritert, og kontoret kan ikke gi individuelle tilbud.",
+                Description = "Terapi, råd og veiledning for par og familier som strever i relasjonene sine, og mekling ved samlivsbrudd. Du trenger ikke henvisning. Familier med hjemmeboende barn under 18 år blir prioritert, og kontoret kan ikke gi individuelle tilbud. Ikke send sensitive opplysninger på e-post.",
                 OpeningHours = "Telefontid 08:30–15:00",
                 CostNote = "Tilbudet er gratis.",
             },
@@ -4744,7 +4744,7 @@ public static class SeedData
                 Id = 308,
                 ResourceId = 362,
                 LanguageCode = "en",
-                Description = "Therapy, advice and guidance for couples and families who are struggling in their relationships, and mediation when parents separate. No referral is needed. Families with children under 18 living at home are given priority, and the office cannot offer individual therapy.",
+                Description = "Therapy, advice and guidance for couples and families who are struggling in their relationships, and mediation when parents separate. No referral is needed. Families with children under 18 living at home are given priority, and the office cannot offer individual services. Do not send sensitive information by email.",
                 OpeningHours = "Phone hours 08:30–15:00",
                 CostNote = "The service is free.",
             },

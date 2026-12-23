@@ -14,6 +14,7 @@ Several pages give only a named employee's number. Those names and numbers are n
 |---|---|
 | NAV | https://www.nav.no/kontor/nav-land |
 | KNAV | https://www.nordre-land.kommune.no/tjenester/velferdstjenester/nav |
+| NEWS | https://www.nordre-land.kommune.no/nyhetsarkiv/2024/q2/2024-06-10-nav-kontorene-i-sondre-og-nordre-land-er-blitt-nav-land |
 | PHR | https://www.nordre-land.kommune.no/tjenester/helse-og-omsorg/psykisk-helse--og-rustjenester |
 | TE | https://www.nordre-land.kommune.no/tjenester/helse-og-omsorg/tryggest |
 | HS | https://www.nordre-land.kommune.no/tjenester/barn-og-familie/helsestasjon |
@@ -21,12 +22,14 @@ Several pages give only a named employee's number. Those names and numbers are n
 | KB | https://www.nordre-land.kommune.no/tjenester/velferdstjenester/kommunal-bolig |
 | PU | https://www.nordre-land.kommune.no/tjenester/kultur-og-frivillighet/parken-ungdomsklubb |
 | NV | https://www.nordre-land.kommune.no/vakttelefoner |
+| GB | https://www.gjovik.kommune.no/tjenester/barn-ungdom-og-familie/barnevern/ |
 | BV | https://www.gjovik.kommune.no/tjenester/barn-ungdom-og-familie/barnevern/barnevernsvakta/ |
 | BK | https://www.gjovik.kommune.no/tjenester/barn-ungdom-og-familie/barnevern/kontakt-barnevernet/ |
 | GV | https://www.gjovik.kommune.no/kontakt/vakttelefoner/ |
 | BUF | https://www.bufdir.no/familie/familievernkontorer/oversikt/innlandet-vest/ |
 | NOK | https://noknorge.no/gjovik/kontakt |
 | BR | https://data.brreg.no/enhetsregisteret/api/enheter/990808767/roller |
+| BRE | https://data.brreg.no/enhetsregisteret/api/enheter/990808767 |
 | SI | https://www.sykehuset-innlandet.no/avdelinger/dps-gjovik/fact-gjoviktotenland/ |
 | SIB | https://www.sykehuset-innlandet.no/behandlinger/fact-fleksibel-aktiv-oppsokende-behandling/ |
 | GF | https://www.gjovik.kommune.no/tjenester/helse-og-omsorg/tjenester-i-helse-og-omsorg/psykisk-helse-og-rus/fact-gjovik/ |
@@ -92,12 +95,14 @@ The badge needs a sentence about the service itself. An empty cell means no badg
 - Appointments (NAV): «Kun timeavtale» every weekday in Dokka, and «Hvis du ikke har timeavtale kan du møte opp i våre lokaler i Hov på torsdager mellom kl. 12 og 14».
 - Emergency lines (NAV): «Hvis du er i en nødssituasjon og trenger rask kontakt med Nav-kontoret ditt kan du ringe vakttelefon mellom kl. 09 - 15.», with one number for Dokka and one for Hov. They are the office's lines, not a person's, so the description prints them.
 - Services (NAV): «Hjelp i nødssituasjoner, for eksempel midlertidig botilbud eller økonomisk sosialhjelp», «Økonomi- og gjeldsrådgivning», «Kommunal bolig».
-- The office also covers Søndre Land, which Varde does not hold yet.
+- Hov address in the description (KNAV): «Hovsbakken 1, 2860 HOV».
+- The office also covers Søndre Land, which Varde does not hold yet (NEWS): «NAV Land vil operere fra to lokasjoner, en i Hov og en i Dokka, og vil betjene både innbyggere og virksomheter i begge kommunene.»
 
 ### 352. Psykisk helse- og rustjenesten, Nordre Land kommune
 
 - Who (PHR): «Tjenesten følger opp ungdom, voksne og familier, med psykiske utfordringer og rusrelaterte vansker. Dette gjelder lette, moderate og alvorlige helseutfordringer»
 - Apply (PHR): «Alle som ønsker individuell oppfølging må søke om helse og omsorgstjenester.»
+- Age limits (PHR): «Alder: fra 18 år» for individuell oppfølging, and «Rusoppfølging gis etter søknad til tildelingskontoret til personer over 16 år».
 - Phone and hours (PHR): «For spørsmål om søkeprosess kontakt Tildeling og koordinering telefon: 468 78 779» and «(telefontid mandag-onsdag og fredag fra 10.00-14.00.)»
 - Email: the mail link under «Tildeling og koordinering» on KB.
 - User equipment (PHR): «Personer som har behov for brukerutstyr, kan få dette utdelt gratis på Apotek 1 i Landsbyporten på Dokka.»
@@ -116,7 +121,7 @@ The badge needs a sentence about the service itself. An empty cell means no badg
 - Address and hours (HS): «Besøksadresse: Nedre Smebyveg 3, Blokk D i tillegg til kontorer ved Torpa helsehus.» and «Åpningstid: Mandag-fredag kl. 08:00-15:30». HS prints no postcode for the visiting address; 2870 Dokka is from KV.
 - Phone (HS): «Helsestasjon Dokka og Torpa», «Tlf: 908 73 260». The page's markup splits the number into two links, and the first digit alone links to 61 11 63 16. The visible number and the second link agree.
 - Who (HS): «Vår målsetting er at alle barn fra 0-5 år», «Svangerskapsomsorg», «Skolehelsetjenesten har kontor på barneskolene, ungdomsskolene og videregående skole.»
-- Cost (HS): the referral quote's sentence. HS also lists prices for travel and flu vaccines, which are outside this row.
+- Cost (HS): the referral quote's sentence. It stands at the end of the part on the clinic for children up to 5, and HS has no price for the school health service. HS also lists prices for travel and flu vaccines, which are outside this row.
 
 ### 355. Helsestasjon for ungdom, Nordre Land
 
@@ -151,19 +156,22 @@ The badge needs a sentence about the service itself. An empty cell means no badg
 - Address and hours (PU): «Storgata 36 2870 Dokka», «tirsdager 16.00 – 21.00», «fredager 18.00 – 23.00»
 - Who (PU): «Klubben er åpen for de som går 8. klasse til 19 år.» and «Juniorklubben er åpen noen onsdager i året» for 5, 6 and 7 klasse.
 - Advice (PU): «Dersom du vil ha råd og tips, kanskje du er bekymret for en venn og lurer på hva du skal gjøre? Ring, send en e-post eller stikk innom.»
-- Cost (PU): «Prisen fastsettes av allmøte og er kr 50 for halvår.», «Medlemmer går gratis på tirsdager og onsdager, og betaler kr 10,- på fredager.» and, for guests, «tirsdager: 15 kr. fredager: 25 kr.» The cost note shortens the first and last of these to fit; every number is the page's.
+- Cost (PU): «Prisen fastsettes av allmøte og er kr 50 for halvår.», «Medlemmer går gratis på tirsdager og onsdager, og betaler kr 10,- på fredager.» and, for guests, «tirsdager: 15 kr. fredager: 25 kr.» «Videregående elever som er medlem har gratis inngang både på tirsdager, onsdager og fredager» is in the note as free on Fridays too. The cost note shortens the first and last of these; every number is the page's.
 
 ### 360. Barnevernsvakta, Gjøvik og Land barneverntjeneste
 
 - Phone and hours (GV): «Barnevernsvakta», «61 18 95 44», «Tilgjengelig etter klokka 15:00 på hverdager, helg og røde dager.» BK and NV also say after 15:00.
 - Conflict: BV, last changed 09.05.2025, says «Vi er tilgjengelig hele døgnet på telefon 61 18 95 44.» BK was changed 04.08.2026 and NV 18.09.2026. The newer pages win (my ruling, 23.12.2026), so the row is not marked as always open.
 - What (BV): «Barnevernsvakta hjelper familier i krise som trenger hjelp raskt.», «Vi gir råd og veiledning, også uten å melde inn en sak.»
-- Daytime number in the description (BK): «Sentralbordet: 61 18 95 60», row 361. No page says who answers between 14:00, when that line closes, and 15:00.
+- Daytime number in the description (BK): «Sentralbordet: 61 18 95 60 (åpningstid 10:00-11:30 og 12:00-14:00)», row 361. On weekdays no page puts anyone on either number before 10:00, from 11:30 to 12:00 or from 14:00 to 15:00, so the card prints the hours.
+- Alarmtelefonen in the description (BV): «Telefonnummeret er 116 111», «Det er gratis å ringe.» Its round-the-clock hours are row 4's.
 - Serves (BK): «Barneverntjenesten er et samarbeid mellom Gjøvik, Nordre Land og Søndre Land.»
 
 ### 361. Gjøvik og Land barneverntjeneste
 
 - Phone and hours (BK): «Sentralbordet: 61 18 95 60 (åpningstid 10:00-11:30 og 12:00-14:00)». NV prints 08:30-11:00 and 12:00-15:00 for the same number. Gjøvik runs the service, so its page wins.
+- When to call (GB): «Er du bekymret for et barn eller en ungdom, skal du kontakte barnevernet.»
+- Sensitive information (BK): «Ønsker du å sende oss sensitive eller taushetsbelagte opplysninger? Send det via eDialog.»
 - Email and address (BK): «post.barnevern@gjovik.kommune.no», «Øverbyvegen 91, 2819 Gjøvik.»
 - After hours (BK): «Barnevernvakta: 61 18 95 44 (tilgjengelig etter klokka 15:00)»
 - Serves (BK): as row 360.
@@ -171,6 +179,7 @@ The badge needs a sentence about the service itself. An empty cell means no badg
 ### 362. Familievernkontoret Innlandet Vest, avdeling Gjøvik
 
 - Phone, hours, email (BUF): «Bestill time: 466 17 150», «Telefontider: 08.30 - 15.00», «familievernkontoret.innlandet.vest@bufetat.no»
+- Sensitive information (BUF): «Vennligst ikke del personopplysninger og sensitiv informasjon hvis du kontakter oss på e-post.»
 - Address (BUF): «Gjøvik: Storgata 10, 2815 Gjøvik»
 - Priority (BUF): «På grunn av stor pågang må vi prioritere familier med hjemmeboende barn under 18 år. Vi kan ikke gi individuelle tilbud.»
 - Cost (BUF): «Tilbudet er gratis.»
@@ -179,6 +188,7 @@ The badge needs a sentence about the service itself. An empty cell means no badg
 ### 363. Nok. Gjøvik
 
 - Contact (NOK): «Storgata 10», «2815 Gjøvik», «61 17 14 00», «post@nokgjovik.no», «Hverdager 08:00 til 15:30»
+- Conflict: BRE has the business address «Glassverksgata 5», 2815 Gjøvik. The center's own contact page wins, so the row uses Storgata 10.
 - Other places (NOK): «Du kan også møte oss på Lillehammer, Gran og Fagernes.»
 - Who and cost (PHR): «Nok. er et gratis hjelpetilbud til utsatte for seksuelle overgrep og for pårørende.» PHR also says Nok. advises teachers, health staff and other professionals.
 - Serves (BR): Nordre Land kommune and Lillehammer kommune are both listed as «Deltaker med delt ansvar» in Nok. Gjøvik IKS.

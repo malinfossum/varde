@@ -3799,7 +3799,7 @@
 				"chatUrl": null,
 				"openingHours": "Tirsdag 16:00–21:00; Fredag 18:00–23:00",
 				"cost": "paid",
-				"costNote": "Medlemskap: kr 50 for halvår. Medlemmer går gratis på tirsdager og onsdager, og betaler kr 10,- på fredager. Gjester betaler pr. gang: tirsdager 15 kr, fredager 25 kr.",
+				"costNote": "Medlemskap: kr 50 for halvår. Medlemmer går gratis på tirsdager og onsdager, og betaler kr 10,- på fredager. Videregående elever som er medlem går gratis også på fredager. Gjester betaler pr. gang: tirsdager 15 kr, fredager 25 kr.",
 				"alwaysOpen": false,
 				"lowThreshold": false
 			}
