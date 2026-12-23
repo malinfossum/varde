@@ -90,18 +90,22 @@ export function KommunePage({ slug, arrival }: { slug: string; arrival: number }
 	const values = { name: entry.name, county: entry.county, n: local.length }
 	const title = fill(t("kommune.title"), values)
 	return (
-		<article>
+		<article className="grid gap-10 wrap-anywhere">
 			<PageHead
 				title={`${title} – Varde`}
 				description={fill(t("kommune.description"), values)}
 				path={`/kommune/${slug}`}
 			/>
-			<h1 ref={ref} tabIndex={-1}>
-				{title}
-			</h1>
-			<p>{fill(t("kommune.description"), values)}</p>
-			<section aria-labelledby="kommune-local">
-				<h2 id="kommune-local">{fill(t("kommune.local"), values)}</h2>
+			<div className="grid gap-3">
+				<h1 ref={ref} tabIndex={-1} className="text-3xl md:text-4xl">
+					{title}
+				</h1>
+				<p className="text-muted">{fill(t("kommune.description"), values)}</p>
+			</div>
+			<section aria-labelledby="kommune-local" className="grid gap-4">
+				<h2 id="kommune-local" className="text-2xl">
+					{fill(t("kommune.local"), values)}
+				</h2>
 				<ul
 					// biome-ignore lint/a11y/noRedundantRoles: VoiceOver drops it when list-style is none
 					role="list"
@@ -112,8 +116,10 @@ export function KommunePage({ slug, arrival }: { slug: string; arrival: number }
 					))}
 				</ul>
 			</section>
-			<section aria-labelledby="kommune-national">
-				<h2 id="kommune-national">{t("kommune.national")}</h2>
+			<section aria-labelledby="kommune-national" className="grid gap-4">
+				<h2 id="kommune-national" className="text-2xl">
+					{t("kommune.national")}
+				</h2>
 				<ul
 					// biome-ignore lint/a11y/noRedundantRoles: VoiceOver drops it when list-style is none
 					role="list"

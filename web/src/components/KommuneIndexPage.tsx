@@ -65,18 +65,20 @@ export function KommuneIndexPage({ arrival }: { arrival: number }) {
 	const count = (n: number) =>
 		n === 1 ? t("kommuneIndex.countOne") : fill(t("kommuneIndex.countOther"), { n })
 	return (
-		<article className="grid gap-6">
+		<article className="grid gap-10 wrap-anywhere">
 			<PageHead
 				title={t("kommuneIndex.pageTitle")}
 				description={t("kommuneIndex.description")}
 				path="/kommune"
 			/>
-			<h1 ref={ref} tabIndex={-1}>
+			<h1 ref={ref} tabIndex={-1} className="text-3xl md:text-4xl">
 				{t("kommuneIndex.title")}
 			</h1>
 			{groups.map((group, i) => (
-				<section key={group.county} aria-labelledby={`fylke-${i}`} className="grid gap-3">
-					<h2 id={`fylke-${i}`}>{group.county}</h2>
+				<section key={group.county} aria-labelledby={`fylke-${i}`} className="grid gap-4">
+					<h2 id={`fylke-${i}`} className="text-2xl">
+						{group.county}
+					</h2>
 					<ul
 						// biome-ignore lint/a11y/noRedundantRoles: VoiceOver drops it when list-style is none
 						role="list"

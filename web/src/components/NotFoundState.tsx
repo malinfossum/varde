@@ -16,7 +16,7 @@ export function NotFoundState({ arrival = 0 }: { arrival?: number }) {
 	return (
 		<section className="grid gap-3 py-10 text-center">
 			<PageHead title={titles[lang]} description={t("notFound.help")} path="/404" />
-			<h1 ref={ref} tabIndex={-1}>
+			<h1 ref={ref} tabIndex={-1} className="text-3xl md:text-4xl">
 				{t("notFound.heading")}
 			</h1>
 			<p>{t("notFound.help")}</p>
