@@ -4807,7 +4807,7 @@ public static class SeedData
                 Id = 313,
                 ResourceId = 365,
                 LanguageCode = "nb",
-                Description = "Nav-kontoret for Lillehammer og Øyer. Her får du hjelp med blant annet økonomisk sosialhjelp, arbeid og økonomi- og gjeldsrådgivning. Har du ikke et sted å sove det neste døgnet, hjelper Nav deg med å finne et midlertidig sted å bo. Du kan komme uten avtale i drop-in-tiden, eller ringe og avtale time. Kontoret har også et mottak på Tretten i Øyer (Kongsvegen 1553).",
+                Description = "Nav-kontoret for Lillehammer og Øyer. Her får du hjelp med blant annet økonomisk sosialhjelp, arbeid og økonomi- og gjeldsrådgivning. Har du ikke et sted å sove det neste døgnet, hjelper Nav deg med å finne et midlertidig sted å bo. Du kan komme uten avtale i drop-in-tiden, eller ringe og avtale time. Drop-in-tidene gjelder Elvegata 19 i Lillehammer. Kontoret har også et mottak på Tretten i Øyer (Kongsvegen 1553). Ring og avtal time før du drar dit.",
                 OpeningHours = "Drop-in mandag–torsdag 12:00–14:00 og fredag 10:00–12:00. Telefontid hverdager 09:00–15:00",
             },
             new ResourceTranslation
@@ -4815,7 +4815,7 @@ public static class SeedData
                 Id = 314,
                 ResourceId = 365,
                 LanguageCode = "en",
-                Description = "The Nav office for Lillehammer and Øyer. It can help with financial assistance, work, and money and debt advice, among other things. If you have nowhere to sleep for the next 24 hours, Nav helps you find a temporary place to stay. You can come without an appointment during drop-in hours, or call to book a time. The office also has a reception in Tretten in Øyer (Kongsvegen 1553).",
+                Description = "The Nav office for Lillehammer and Øyer. It can help with financial assistance, work, and money and debt advice, among other things. If you have nowhere to sleep for the next 24 hours, Nav helps you find a temporary place to stay. You can come without an appointment during drop-in hours, or call to book a time. The drop-in hours are for Elvegata 19 in Lillehammer. The office also has a reception in Tretten in Øyer (Kongsvegen 1553). Call and book a time before you go there.",
                 OpeningHours = "Drop-in Monday–Thursday 12:00–14:00 and Friday 10:00–12:00. Phone hours weekdays 09:00–15:00",
             });
 
