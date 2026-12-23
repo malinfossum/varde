@@ -86,12 +86,15 @@ describe("query matchers", () => {
 		expect(matchesSearch(row({}), "nav hamar", names)).toBe(true)
 		expect(matchesSearch(row({}), "nav lillehammer", names)).toBe(false)
 	})
-	test.each(["nav på hamar", "nav til hamar", "NAV near the Hamar"])(
-		"search skips the small words in %j",
-		(term) => {
-			expect(matchesSearch(row({}), term, names)).toBe(true)
-		}
-	)
+	test.each([
+		"nav på hamar",
+		"nav til hamar",
+		"et nav nær hamar",
+		"NAV near the Hamar",
+		"an nav hamar",
+	])("search skips the small words in %j", (term) => {
+		expect(matchesSearch(row({}), term, names)).toBe(true)
+	})
 	test("search still looks for a small word when it is all there is", () => {
 		expect(matchesSearch(row({}), "på", names)).toBe(false)
 		expect(matchesSearch(row({ description: "Hjelp på dagtid" }), "på", names)).toBe(true)
@@ -111,6 +114,14 @@ describe("query matchers", () => {
 		expect(matchesSearch(row({ description: "Ungdom og noen til" }), "ung.no", names)).toBe(false)
 		expect(matchesSearch(row({ description: "Chat på ung.no" }), "ung.no", names)).toBe(true)
 		expect(matchesSearch(row({ description: "Drop-in" }), "drop-in", names)).toBe(true)
+	})
+	test("search reads a letter and its split-up form as the same letter", () => {
+		expect(matchesSearch(row({}), "rådgivning".normalize("NFD"), names)).toBe(true)
+		expect(matchesSearch(row({ name: "Pakke" }), "på".normalize("NFD"), names)).toBe(false)
+	})
+	test("search reads curly apostrophes and en dashes as the plain ones", () => {
+		expect(matchesSearch(row({ description: "A men's group" }), "men’s", names)).toBe(true)
+		expect(matchesSearch(row({ description: "Åpent 08:00–15:00" }), "00-15", names)).toBe(true)
 	})
 	test("a blank search finds every row, and one with only punctuation finds none", () => {
 		expect(matchesSearch(row({}), "  ", names)).toBe(true)
