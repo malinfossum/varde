@@ -10,6 +10,7 @@ export const KOMMUNE_NUMBERS: Readonly<Record<string, string>> = {
 	Løten: "3412",
 	Stange: "3413",
 	Elverum: "3420",
+	"Nordre Land": "3448",
 	Oslo: "0301",
 }
 

@@ -1,8 +1,8 @@
 import { expect, type Locator, type Page, test } from "@playwright/test"
 import { hydrated, noHorizontalScroll, setTheme, THEMES } from "./helpers.ts"
 
-// The /sok filter UI (filter spec, Testing, PR 2) against the fixture data: 8 kommuner in 2
-// fylker (Innlandet with seven; Oslo with one, so Oslo is listed once, as the kommune), 142 rows,
+// The /sok filter UI (filter spec, Testing, PR 2) against the fixture data: 9 kommuner in 2
+// fylker (Innlandet with eight; Oslo with one, so Oslo is listed once, as the kommune), 156 rows,
 // aliases.json empty.
 
 const sted = (page: Page) => page.getByRole("combobox", { name: "Sted" })

@@ -80,6 +80,10 @@ namespace Varde.Data.Seed;
 /// it: docs/seed-data-lillehammer-phr.md adds the parent row 347 and rows 348-350, and moves rows
 /// 15, 17, 18, 315 and 316 under 347. FACT Sør-Gudbrandsdal (350) sits under it too, by my ruling.
 ///
+/// Nordre Land (23.12.2026) is the ninth kommune: docs/seed-data-nordre-land.md adds rows 351-359 in
+/// Nordre Land and rows 360-364, the Gjøvik services that also cover it, plus coverage joins for
+/// rows 21 and 321.
+///
 /// LastVerified moves only when a pass re-reads every seeded field of a row (04.11.2026). The C1
 /// re-read and the lavterskel reconcile read only some fields, so their rows keep the date of
 /// their last full read.
@@ -115,7 +119,11 @@ public static class SeedData
     // Row 347's id, the parent of Lillehammer's psykisk helse og rus avdelinger.
     private const int LillehammerPhr = 347;
 
-    // Municipality ids — county = Innlandet for 1-7, Oslo for 8.
+    // Nordre Land, the ninth kommune (docs/seed-data-nordre-land.md, read 23.12.2026): rows 351-364.
+    private static readonly DateTime SeededAtNordreLand = new(2026, 12, 23, 0, 0, 0, DateTimeKind.Utc);
+    private static readonly DateOnly VerifiedNordreLand = new(2026, 12, 23);
+
+    // Municipality ids: county = Innlandet for 1-7 and 9, Oslo for 8.
     private const int Hamar = 1;
     private const int Lillehammer = 2;
     private const int Gjovik = 3;
@@ -124,6 +132,7 @@ public static class SeedData
     private const int Loten = 6;
     private const int Elverum = 7;
     private const int Oslo = 8;
+    private const int NordreLand = 9;
 
     public static void Apply(ModelBuilder modelBuilder)
     {
@@ -135,7 +144,8 @@ public static class SeedData
             new Municipality { Id = Stange, Name = "Stange", County = "Innlandet" },
             new Municipality { Id = Loten, Name = "Løten", County = "Innlandet" },
             new Municipality { Id = Elverum, Name = "Elverum", County = "Innlandet" },
-            new Municipality { Id = Oslo, Name = "Oslo", County = "Oslo" });
+            new Municipality { Id = Oslo, Name = "Oslo", County = "Oslo" },
+            new Municipality { Id = NordreLand, Name = "Nordre Land", County = "Innlandet" });
 
         modelBuilder.Entity<Category>().HasData(Categories.All);
         modelBuilder.Entity<CategoryTranslation>().HasData(Categories.Translations);
@@ -2039,6 +2049,181 @@ public static class SeedData
                 LastVerified = VerifiedLillehammerPhr,
                 CreatedAt = SeededAtLillehammerPhr,
                 UpdatedAt = SeededAtLillehammerPhr,
+            },
+            // Rows 351-364: docs/seed-data-nordre-land.md.
+            new Resource
+            {
+                Id = 351,
+                Name = "Nav Land",
+                MunicipalityId = NordreLand,
+                Address = "Storgata 28, 2870 Dokka",
+                Phone = "55 55 33 33",
+                Website = "https://www.nav.no/kontor/nav-land",
+                LastVerified = VerifiedNordreLand,
+                CreatedAt = SeededAtNordreLand,
+                UpdatedAt = SeededAtNordreLand,
+            },
+            new Resource
+            {
+                Id = 352,
+                Name = "Psykisk helse- og rustjenesten, Nordre Land kommune",
+                MunicipalityId = NordreLand,
+                Phone = "468 78 779",
+                Email = "helseogomsorg-tildelingskontoret@nordre-land.kommune.no",
+                Website = "https://www.nordre-land.kommune.no/tjenester/helse-og-omsorg/psykisk-helse--og-rustjenester",
+                LastVerified = VerifiedNordreLand,
+                CreatedAt = SeededAtNordreLand,
+                UpdatedAt = SeededAtNordreLand,
+            },
+            new Resource
+            {
+                Id = 353,
+                Name = "TryggEst, Nordre Land kommune",
+                MunicipalityId = NordreLand,
+                Phone = "478 81 552",
+                Website = "https://www.nordre-land.kommune.no/tjenester/helse-og-omsorg/tryggest",
+                LastVerified = VerifiedNordreLand,
+                CreatedAt = SeededAtNordreLand,
+                UpdatedAt = SeededAtNordreLand,
+            },
+            new Resource
+            {
+                Id = 354,
+                Name = "Helsesykepleiertjenesten (helsestasjon og skolehelsetjeneste), Nordre Land kommune",
+                IsLowThreshold = true,
+                Cost = ResourceCost.Free,
+                MunicipalityId = NordreLand,
+                Address = "Nedre Smebyveg 3, Blokk D, 2870 Dokka",
+                Phone = "908 73 260",
+                Website = "https://www.nordre-land.kommune.no/tjenester/barn-og-familie/helsestasjon",
+                LastVerified = VerifiedNordreLand,
+                CreatedAt = SeededAtNordreLand,
+                UpdatedAt = SeededAtNordreLand,
+            },
+            new Resource
+            {
+                Id = 355,
+                Name = "Helsestasjon for ungdom, Nordre Land",
+                Cost = ResourceCost.Free,
+                MunicipalityId = NordreLand,
+                Website = "https://www.nordre-land.kommune.no/tjenester/barn-og-familie/helsestasjon",
+                LastVerified = VerifiedNordreLand,
+                CreatedAt = SeededAtNordreLand,
+                UpdatedAt = SeededAtNordreLand,
+            },
+            new Resource
+            {
+                Id = 356,
+                Name = "Familieteam, Nordre Land kommune",
+                IsLowThreshold = true,
+                Cost = ResourceCost.Free,
+                MunicipalityId = NordreLand,
+                Address = "Rådhuset, Storgata 28, 2870 Dokka",
+                Website = "https://www.nordre-land.kommune.no/tjenester/barn-og-familie/familieteam",
+                LastVerified = VerifiedNordreLand,
+                CreatedAt = SeededAtNordreLand,
+                UpdatedAt = SeededAtNordreLand,
+            },
+            new Resource
+            {
+                Id = 357,
+                Name = "Kommunal bolig, Nordre Land kommune",
+                MunicipalityId = NordreLand,
+                Phone = "468 78 779",
+                Email = "helseogomsorg-tildelingskontoret@nordre-land.kommune.no",
+                Website = "https://www.nordre-land.kommune.no/tjenester/velferdstjenester/kommunal-bolig",
+                LastVerified = VerifiedNordreLand,
+                CreatedAt = SeededAtNordreLand,
+                UpdatedAt = SeededAtNordreLand,
+            },
+            new Resource
+            {
+                Id = 358,
+                Name = "Brukerstyrt kafé, Nordre Land kommune",
+                MunicipalityId = NordreLand,
+                Address = "Rådhuset, Storgata 28, 2870 Dokka",
+                Website = "https://www.nordre-land.kommune.no/tjenester/helse-og-omsorg/psykisk-helse--og-rustjenester",
+                LastVerified = VerifiedNordreLand,
+                CreatedAt = SeededAtNordreLand,
+                UpdatedAt = SeededAtNordreLand,
+            },
+            new Resource
+            {
+                Id = 359,
+                Name = "Parken ungdomsklubb",
+                Cost = ResourceCost.Paid,
+                MunicipalityId = NordreLand,
+                Address = "Storgata 36, 2870 Dokka",
+                Website = "https://www.nordre-land.kommune.no/tjenester/kultur-og-frivillighet/parken-ungdomsklubb",
+                LastVerified = VerifiedNordreLand,
+                CreatedAt = SeededAtNordreLand,
+                UpdatedAt = SeededAtNordreLand,
+            },
+            new Resource
+            {
+                Id = 360,
+                Name = "Barnevernsvakta, Gjøvik og Land barneverntjeneste",
+                MunicipalityId = Gjovik,
+                Phone = "61 18 95 44",
+                Website = "https://www.gjovik.kommune.no/tjenester/barn-ungdom-og-familie/barnevern/barnevernsvakta/",
+                LastVerified = VerifiedNordreLand,
+                CreatedAt = SeededAtNordreLand,
+                UpdatedAt = SeededAtNordreLand,
+            },
+            new Resource
+            {
+                Id = 361,
+                Name = "Gjøvik og Land barneverntjeneste",
+                MunicipalityId = Gjovik,
+                Address = "Øverbyvegen 91, 2819 Gjøvik",
+                Phone = "61 18 95 60",
+                Email = "post.barnevern@gjovik.kommune.no",
+                Website = "https://www.gjovik.kommune.no/tjenester/barn-ungdom-og-familie/barnevern/kontakt-barnevernet/",
+                LastVerified = VerifiedNordreLand,
+                CreatedAt = SeededAtNordreLand,
+                UpdatedAt = SeededAtNordreLand,
+            },
+            new Resource
+            {
+                Id = 362,
+                Name = "Familievernkontoret Innlandet Vest, avdeling Gjøvik",
+                IsLowThreshold = true,
+                Cost = ResourceCost.Free,
+                MunicipalityId = Gjovik,
+                Address = "Storgata 10, 2815 Gjøvik",
+                Phone = "466 17 150",
+                Email = "familievernkontoret.innlandet.vest@bufetat.no",
+                Website = "https://www.bufdir.no/familie/familievernkontorer/oversikt/innlandet-vest/",
+                LastVerified = VerifiedNordreLand,
+                CreatedAt = SeededAtNordreLand,
+                UpdatedAt = SeededAtNordreLand,
+            },
+            new Resource
+            {
+                Id = 363,
+                Name = "Nok. Gjøvik",
+                IsLowThreshold = true,
+                Cost = ResourceCost.Free,
+                MunicipalityId = Gjovik,
+                Address = "Storgata 10, 2815 Gjøvik",
+                Phone = "61 17 14 00",
+                Email = "post@nokgjovik.no",
+                Website = "https://noknorge.no/gjovik",
+                LastVerified = VerifiedNordreLand,
+                CreatedAt = SeededAtNordreLand,
+                UpdatedAt = SeededAtNordreLand,
+            },
+            new Resource
+            {
+                Id = 364,
+                Name = "Regionalt FACT Gjøvik",
+                MunicipalityId = Gjovik,
+                Address = "Siggeruds gate 6, 2821 Gjøvik",
+                Phone = "908 89 258",
+                Website = "https://www.sykehuset-innlandet.no/avdelinger/dps-gjovik/fact-gjoviktotenland/",
+                LastVerified = VerifiedNordreLand,
+                CreatedAt = SeededAtNordreLand,
+                UpdatedAt = SeededAtNordreLand,
             });
 
         modelBuilder.Entity<ResourceTranslation>().HasData(
@@ -4362,6 +4547,240 @@ public static class SeedData
                 LanguageCode = "en",
                 Description = "An outreach treatment team run by the municipalities, Nav and DPS Lillehammer, for people over 18 who live in Lillehammer, Gausdal, Øyer, Ringebu, Sør-Fron or Nord-Fron, live with severe mental illness and/or substance use problems, and find it hard to use the regular services. The team mostly meets you outside the office. You need a referral from a doctor or psychologist, and your case is first discussed with the municipal mental health and substance use service or the DPS.",
                 OpeningHours = "Monday–Friday 08:00–15:30",
+            },
+            new ResourceTranslation
+            {
+                Id = 285,
+                ResourceId = 351,
+                LanguageCode = "nb",
+                Description = "Nav-kontoret for Nordre Land og Søndre Land, med lokaler på Dokka og på Hov (Hovsbakken 1). Her får du hjelp med blant annet økonomisk sosialhjelp, arbeid, økonomi- og gjeldsrådgivning, kommunal bolig og midlertidig botilbud. På Dokka må du ha timeavtale. Er du i en nødssituasjon og trenger rask kontakt med kontoret, kan du ringe vakttelefonen kl. 09:00–15:00: 412 97 189 på Dokka eller 413 56 243 på Hov.",
+                OpeningHours = "Telefontid hverdager kl. 09:00–15:00. Uten timeavtale på Hov torsdag kl. 12:00–14:00",
+            },
+            new ResourceTranslation
+            {
+                Id = 286,
+                ResourceId = 351,
+                LanguageCode = "en",
+                Description = "The Nav office for Nordre Land and Søndre Land, with premises in Dokka and in Hov (Hovsbakken 1). It can help with financial assistance, work, money and debt advice, municipal housing and temporary accommodation, among other things. In Dokka you need an appointment. If you are in an emergency and need to reach the office quickly, call its emergency line 09:00–15:00: 412 97 189 in Dokka or 413 56 243 in Hov.",
+                OpeningHours = "Phone hours weekdays 09:00–15:00. Without an appointment in Hov Thursday 12:00–14:00",
+            },
+            new ResourceTranslation
+            {
+                Id = 287,
+                ResourceId = 352,
+                LanguageCode = "nb",
+                Description = "Kommunens tjeneste for ungdom, voksne og familier med psykiske utfordringer eller rusrelaterte vansker, fra lette til alvorlige. Du må søke om individuell oppfølging (fra 18 år) og rusoppfølging (over 16 år). Telefonen går til Tildeling og koordinering, som svarer på spørsmål om søknaden. Trenger du brukerutstyr, får du det gratis på Apotek 1 i Landsbyporten på Dokka. Har du behov for akutt psykisk helsehjelp, ring fastlegen, legevakten på 116 117 eller 113.",
+                OpeningHours = "Telefontid mandag–onsdag og fredag 10:00–14:00",
+            },
+            new ResourceTranslation
+            {
+                Id = 288,
+                ResourceId = 352,
+                LanguageCode = "en",
+                Description = "The municipality's service for young people, adults and families with mental health or substance use difficulties, from mild to severe. You have to apply for individual follow-up (from age 18) and for substance use follow-up (over 16). The phone number goes to the allocation office (Tildeling og koordinering), which answers questions about the application. If you need equipment for drug use (brukerutstyr), you get it for free at the Apotek 1 pharmacy in Landsbyporten in Dokka. If you need urgent mental health care, call your doctor, the out-of-hours medical service (legevakt) on 116 117, or 113.",
+                OpeningHours = "Phone hours Monday–Wednesday and Friday 10:00–14:00",
+            },
+            new ResourceTranslation
+            {
+                Id = 289,
+                ResourceId = 353,
+                LanguageCode = "nb",
+                Description = "Team som tar imot meldinger om vold, overgrep og omsorgssvikt mot voksne som i liten eller ingen grad kan beskytte seg selv. Alle kan ringe, også pårørende, venner, kolleger og ansatte i hjelpeapparatet som er bekymret. Teamet vurderer risikoen og setter i gang tiltak. Er det akutt fare, ring politiet på 112.",
+                OpeningHours = "Telefontid tirsdag og torsdag 08:00–12:00",
+            },
+            new ResourceTranslation
+            {
+                Id = 290,
+                ResourceId = 353,
+                LanguageCode = "en",
+                Description = "A team that takes reports of violence, abuse and neglect against adults who have little or no ability to protect themselves. Anyone can call, including worried relatives, friends, colleagues and staff in the support services. The team assesses the risk and takes action. If there is immediate danger, call the police on 112.",
+                OpeningHours = "Phone hours Tuesday and Thursday 08:00–12:00",
+            },
+            new ResourceTranslation
+            {
+                Id = 291,
+                ResourceId = 354,
+                LanguageCode = "nb",
+                Description = "Helsestasjon for gravide og barn fra 0 til 5 år, og skolehelsetjeneste med helsesykepleier på barneskolene, ungdomsskolene og den videregående skolen. Tjenesten har også kontorer ved Torpa helsehus.",
+                OpeningHours = "Mandag–fredag kl. 08:00–15:30",
+                CostNote = "Tjenesten er et lavterskeltilbud, og det er gratis.",
+            },
+            new ResourceTranslation
+            {
+                Id = 292,
+                ResourceId = 354,
+                LanguageCode = "en",
+                Description = "A health clinic for pregnant women and children aged 0 to 5, and a school health service with public health nurses at the primary, lower secondary and upper secondary schools. The service also has offices at Torpa helsehus.",
+                OpeningHours = "Monday–Friday 08:00–15:30",
+                CostNote = "The service is low-threshold, and it is free.",
+            },
+            new ResourceTranslation
+            {
+                Id = 293,
+                ResourceId = 355,
+                LanguageCode = "nb",
+                Description = "Drop-in for ungdom opp til 25 år i D-blokka på Dokka videregående. Du kan snakke med helsesykepleier om blant annet kropp, prevensjon, seksualitet, psykiske vansker, rus eller vonde opplevelser. Helsepersonell har taushetsplikt.",
+                OpeningHours = "Tirsdag kl. 14:00–17:00",
+                CostNote = "Tilbudet er gratis for ungdom opp til 25 år.",
+            },
+            new ResourceTranslation
+            {
+                Id = 294,
+                ResourceId = 355,
+                LanguageCode = "en",
+                Description = "Drop-in for young people up to the age of 25, in block D at Dokka upper secondary school. You can talk to a public health nurse about your body, contraception, sexuality, mental health, substance use or painful experiences, among other things. Health staff have a duty of confidentiality.",
+                OpeningHours = "Tuesday 14:00–17:00",
+                CostNote = "The service is free for young people up to the age of 25.",
+            },
+            new ResourceTranslation
+            {
+                Id = 295,
+                ResourceId = 356,
+                LanguageCode = "nb",
+                Description = "Forebyggende hjelp til gravide, barn, unge og familier i Nordre Land, for eksempel med samspill, grensesetting, adferd og endringer i livssituasjonen. Du kan ta kontakt selv, og finner telefon og e-post til familieveilederne på nettsiden. De har taushetsplikt.",
+                CostNote = "Tilbudet er gratis.",
+            },
+            new ResourceTranslation
+            {
+                Id = 296,
+                ResourceId = 356,
+                LanguageCode = "en",
+                Description = "Preventive help for pregnant women, children, young people and families in Nordre Land, for example with interaction, setting boundaries, behavior and changes in your life. You can get in touch yourself, and the family counselors' phone numbers and email addresses are on the website. They have a duty of confidentiality.",
+                CostNote = "The service is free.",
+            },
+            new ResourceTranslation
+            {
+                Id = 297,
+                ResourceId = 357,
+                LanguageCode = "nb",
+                Description = "Kommunale utleieboliger i Dokka sentrum og omegn for deg som er vanskeligstilt på boligmarkedet. Du søker digitalt, eller på papirskjema hvis du ikke har BankID. Telefonen går til Tildeling og koordinering.",
+                OpeningHours = "Telefontid mandag–onsdag og fredag 10:00–14:00",
+            },
+            new ResourceTranslation
+            {
+                Id = 298,
+                ResourceId = 357,
+                LanguageCode = "en",
+                Description = "Municipal rental housing in and around the center of Dokka for people who are disadvantaged in the housing market. You apply online, or on a paper form if you do not have BankID. The phone number goes to the allocation office (Tildeling og koordinering).",
+                OpeningHours = "Phone hours Monday–Wednesday and Friday 10:00–14:00",
+            },
+            new ResourceTranslation
+            {
+                Id = 299,
+                ResourceId = 358,
+                LanguageCode = "nb",
+                Description = "Brukerstyrt møtested i kantina på rådhuset på Dokka. Her kan du møte andre, delta i driften av kafeen, være med på mestringsaktiviteter og få sosial trening og arbeidstrening. Inngang via kinoen på baksiden eller gjennom biblioteket. Fra 6. januar 2027 møtes Kargruppa her onsdager kl. 14:00–16:00, for karer i alle aldre med psykiske utfordringer eller rusutfordringer.",
+                OpeningHours = "Mandag og onsdag kl. 11:00–15:00",
+            },
+            new ResourceTranslation
+            {
+                Id = 300,
+                ResourceId = 358,
+                LanguageCode = "en",
+                Description = "A user-run meeting place in the canteen at the town hall in Dokka. You can meet others, help run the café, join activities that build coping skills, and get social training and work training. Use the entrance by the cinema at the back or the library entrance. From 6 January 2027, the men's group Kargruppa meets here on Wednesdays 14:00–16:00, for men of all ages with mental health or substance use challenges.",
+                OpeningHours = "Monday and Wednesday 11:00–15:00",
+            },
+            new ResourceTranslation
+            {
+                Id = 301,
+                ResourceId = 359,
+                LanguageCode = "nb",
+                Description = "Kommunal ungdomsklubb på Dokka for deg fra 8. klasse til 19 år. Du kan også stikke innom for råd og tips, for eksempel hvis du er bekymret for en venn. Noen onsdager i året er det juniorklubb for 5. til 7. klasse.",
+                OpeningHours = "Tirsdag 16:00–21:00; Fredag 18:00–23:00",
+                CostNote = "Medlemskap: kr 50 for halvår. Medlemmer går gratis på tirsdager og onsdager, og betaler kr 10,- på fredager. Videregående elever som er medlem går gratis også på fredager. Gjester betaler pr. gang: tirsdager 15 kr, fredager 25 kr.",
+            },
+            new ResourceTranslation
+            {
+                Id = 302,
+                ResourceId = 359,
+                LanguageCode = "en",
+                Description = "A municipal youth club in Dokka for young people from 8th grade up to the age of 19. You can also stop by for advice, for example if you are worried about a friend. On some Wednesdays during the year there is a junior club for grades 5 to 7.",
+                OpeningHours = "Tuesday 16:00–21:00; Friday 18:00–23:00",
+                CostNote = "Membership: kr 50 per half-year. Members get in free on Tuesdays and Wednesdays, and pay kr 10 on Fridays. Members in upper secondary school get in free on Fridays too. Guests pay per visit: Tuesdays kr 15, Fridays kr 25.",
+            },
+            new ResourceTranslation
+            {
+                Id = 303,
+                ResourceId = 360,
+                LanguageCode = "nb",
+                Description = "Barnevernvakt for Gjøvik, Nordre Land og Søndre Land, for barn og familier i krise som trenger hjelp raskt. Ring hvis du selv, eller barn og unge du vet om, blir utsatt for vold, seksuelle overgrep eller omsorgssvikt. Du kan få råd og veiledning uten å melde en sak. På hverdager har barneverntjenesten telefontid kl. 10:00–11:30 og 12:00–14:00 på 61 18 95 60. Alarmtelefonen for barn og unge på 116 111 er gratis og døgnåpen, også for voksne som er bekymret for et barn.",
+                OpeningHours = "Hverdager etter kl. 15:00, helg og røde dager",
+            },
+            new ResourceTranslation
+            {
+                Id = 304,
+                ResourceId = 360,
+                LanguageCode = "en",
+                Description = "The out-of-hours child welfare service for Gjøvik, Nordre Land and Søndre Land, for children and families in crisis who need help quickly. Call if you, or children or young people you know of, are subjected to violence, sexual abuse or neglect. You can get advice and guidance without filing a report. On weekdays, the child welfare service answers 10:00–11:30 and 12:00–14:00 on 61 18 95 60. Alarmtelefonen, the line for children and young people on 116 111, is free and open around the clock, also for adults who are worried about a child.",
+                OpeningHours = "Weekdays after 15:00, weekends and public holidays",
+            },
+            new ResourceTranslation
+            {
+                Id = 305,
+                ResourceId = 361,
+                LanguageCode = "nb",
+                Description = "Barneverntjenesten for Gjøvik, Nordre Land og Søndre Land. Ta kontakt hvis du er bekymret for om et barn, en ungdom eller en familie har det vanskelig og kanskje trenger hjelp. Send sensitive opplysninger via eDialog, ikke på e-post. Etter kl. 15:00 på hverdager, og i helger og på røde dager, ringer du barnevernsvakta på 61 18 95 44. Alarmtelefonen for barn og unge på 116 111 er gratis og døgnåpen, også for voksne som er bekymret for et barn.",
+                OpeningHours = "Telefontid hverdager 10:00–11:30 og 12:00–14:00",
+            },
+            new ResourceTranslation
+            {
+                Id = 306,
+                ResourceId = 361,
+                LanguageCode = "en",
+                Description = "The child welfare service for Gjøvik, Nordre Land and Søndre Land. Get in touch if you are worried that a child, a young person or a family is struggling and may need help. Send sensitive information through eDialog, not by email. After 15:00 on weekdays, and on weekends and public holidays, call the out-of-hours child welfare service on 61 18 95 44. Alarmtelefonen, the line for children and young people on 116 111, is free and open around the clock, also for adults who are worried about a child.",
+                OpeningHours = "Phone hours weekdays 10:00–11:30 and 12:00–14:00",
+            },
+            new ResourceTranslation
+            {
+                Id = 307,
+                ResourceId = 362,
+                LanguageCode = "nb",
+                Description = "Terapi, råd og veiledning for par og familier som strever i relasjonene sine, og mekling ved samlivsbrudd. Du trenger ikke henvisning. Familier med hjemmeboende barn under 18 år blir prioritert, og kontoret kan ikke gi individuelle tilbud. Ikke send personopplysninger eller sensitive opplysninger på e-post.",
+                OpeningHours = "Telefontid 08:30–15:00",
+                CostNote = "Tilbudet er gratis.",
+            },
+            new ResourceTranslation
+            {
+                Id = 308,
+                ResourceId = 362,
+                LanguageCode = "en",
+                Description = "Therapy, advice and guidance for couples and families who are struggling in their relationships, and mediation when parents separate. No referral is needed. Families with children under 18 living at home are given priority, and the office cannot offer individual services. Do not send personal or sensitive information by email.",
+                OpeningHours = "Phone hours 08:30–15:00",
+                CostNote = "The service is free.",
+            },
+            new ResourceTranslation
+            {
+                Id = 309,
+                ResourceId = 363,
+                LanguageCode = "nb",
+                Description = "Hjelpetilbud for deg som er utsatt for seksuelle overgrep, og for pårørende. Senteret veileder også fagfolk. Du kan også møte dem på Lillehammer, Gran og Fagernes.",
+                OpeningHours = "Hverdager 08:00–15:30",
+                CostNote = "Nok. er et gratis hjelpetilbud til utsatte for seksuelle overgrep og for pårørende.",
+            },
+            new ResourceTranslation
+            {
+                Id = 310,
+                ResourceId = 363,
+                LanguageCode = "en",
+                Description = "A support service for people who have been subjected to sexual abuse, and for their relatives. The center also advises professionals. You can also meet them in Lillehammer, Gran and Fagernes.",
+                OpeningHours = "Weekdays 08:00–15:30",
+                CostNote = "Nok. is a free support service for people subjected to sexual abuse and for their relatives.",
+            },
+            new ResourceTranslation
+            {
+                Id = 311,
+                ResourceId = 364,
+                LanguageCode = "nb",
+                Description = "Oppsøkende behandlingsteam fra kommunene Gjøvik, Østre Toten, Vestre Toten og Nordre Land, Nav og DPS Gjøvik. Tilbudet er for deg over 18 år som lever med alvorlige psykiske lidelser og/eller rusproblemer og har vansker med å bruke de vanlige tjenestene. Teamet møter deg for det meste utenfor kontoret. Du trenger henvisning fra fastlegen eller en behandler i spesialisthelsetjenesten.",
+                OpeningHours = "Mandag–fredag 08:00–15:30",
+            },
+            new ResourceTranslation
+            {
+                Id = 312,
+                ResourceId = 364,
+                LanguageCode = "en",
+                Description = "An outreach treatment team run by the municipalities of Gjøvik, Østre Toten, Vestre Toten and Nordre Land, Nav and DPS Gjøvik. It is for people over 18 who live with severe mental illness and/or substance use problems and find it hard to use the regular services. The team mostly meets you outside the office. You need a referral from your doctor or a therapist in the specialist health service.",
+                OpeningHours = "Monday–Friday 08:00–15:30",
             });
 
         modelBuilder.Entity<ResourceCategory>().HasData(
@@ -4655,7 +5074,32 @@ public static class SeedData
             new ResourceCategory { ResourceId = 348, CategoryId = Categories.Rus },
             new ResourceCategory { ResourceId = 349, CategoryId = Categories.PsykiskHelse },
             new ResourceCategory { ResourceId = 350, CategoryId = Categories.PsykiskHelse },
-            new ResourceCategory { ResourceId = 350, CategoryId = Categories.Rus });
+            new ResourceCategory { ResourceId = 350, CategoryId = Categories.Rus },
+            new ResourceCategory { ResourceId = 351, CategoryId = Categories.Okonomi },
+            new ResourceCategory { ResourceId = 351, CategoryId = Categories.Arbeid },
+            new ResourceCategory { ResourceId = 351, CategoryId = Categories.Bolig },
+            new ResourceCategory { ResourceId = 352, CategoryId = Categories.PsykiskHelse },
+            new ResourceCategory { ResourceId = 352, CategoryId = Categories.Rus },
+            new ResourceCategory { ResourceId = 353, CategoryId = Categories.VoldOgOvergrep },
+            new ResourceCategory { ResourceId = 354, CategoryId = Categories.FamilieOgBarn },
+            new ResourceCategory { ResourceId = 355, CategoryId = Categories.FamilieOgBarn },
+            new ResourceCategory { ResourceId = 355, CategoryId = Categories.PsykiskHelse },
+            new ResourceCategory { ResourceId = 356, CategoryId = Categories.FamilieOgBarn },
+            new ResourceCategory { ResourceId = 357, CategoryId = Categories.Bolig },
+            new ResourceCategory { ResourceId = 358, CategoryId = Categories.Lavterskeltilbud },
+            new ResourceCategory { ResourceId = 358, CategoryId = Categories.PsykiskHelse },
+            new ResourceCategory { ResourceId = 358, CategoryId = Categories.Rus },
+            new ResourceCategory { ResourceId = 358, CategoryId = Categories.Arbeid },
+            new ResourceCategory { ResourceId = 359, CategoryId = Categories.Lavterskeltilbud },
+            new ResourceCategory { ResourceId = 359, CategoryId = Categories.FamilieOgBarn },
+            new ResourceCategory { ResourceId = 360, CategoryId = Categories.FamilieOgBarn },
+            new ResourceCategory { ResourceId = 360, CategoryId = Categories.VoldOgOvergrep },
+            new ResourceCategory { ResourceId = 360, CategoryId = Categories.Nodtjenester },
+            new ResourceCategory { ResourceId = 361, CategoryId = Categories.FamilieOgBarn },
+            new ResourceCategory { ResourceId = 362, CategoryId = Categories.FamilieOgBarn },
+            new ResourceCategory { ResourceId = 363, CategoryId = Categories.VoldOgOvergrep },
+            new ResourceCategory { ResourceId = 364, CategoryId = Categories.PsykiskHelse },
+            new ResourceCategory { ResourceId = 364, CategoryId = Categories.Rus });
 
         // Coverage joins from docs/seed-data-innlandet-ring.md's "## Coverage map" section, for
         // non-national resources only. National resources (rows 1, 2, 3, 4, 5, 6, 8, 9, 119, 120,
@@ -4685,6 +5129,16 @@ public static class SeedData
             new ResourceMunicipality { ResourceId = 321, MunicipalityId = Ringsaker },
             new ResourceMunicipality { ResourceId = 321, MunicipalityId = Stange },
             new ResourceMunicipality { ResourceId = 321, MunicipalityId = Loten },
-            new ResourceMunicipality { ResourceId = 321, MunicipalityId = Elverum });
+            new ResourceMunicipality { ResourceId = 321, MunicipalityId = Elverum },
+            // Rows 21 and 321: "Coverage joins on existing rows" in docs/seed-data-nordre-land.md.
+            new ResourceMunicipality { ResourceId = 21, MunicipalityId = NordreLand },
+            new ResourceMunicipality { ResourceId = 321, MunicipalityId = NordreLand },
+            // Rows 360-364: the Serves column in docs/seed-data-nordre-land.md.
+            new ResourceMunicipality { ResourceId = 360, MunicipalityId = NordreLand },
+            new ResourceMunicipality { ResourceId = 361, MunicipalityId = NordreLand },
+            new ResourceMunicipality { ResourceId = 362, MunicipalityId = NordreLand },
+            new ResourceMunicipality { ResourceId = 363, MunicipalityId = Lillehammer },
+            new ResourceMunicipality { ResourceId = 363, MunicipalityId = NordreLand },
+            new ResourceMunicipality { ResourceId = 364, MunicipalityId = NordreLand });
     }
 }

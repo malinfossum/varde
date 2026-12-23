@@ -19,7 +19,7 @@ for (const [path, h1, prefix] of [
 				count: Number.parseInt(a.querySelector(".kommune-count")?.textContent ?? "", 10),
 			}))
 		)
-		expect(rows).toHaveLength(8)
+		expect(rows).toHaveLength(9)
 		for (const { href, count } of rows) {
 			expect(href.startsWith(`${prefix}/kommune/`)).toBe(true)
 			await page.goto(href)

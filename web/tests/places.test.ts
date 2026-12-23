@@ -20,7 +20,7 @@ describe("the committed place files", () => {
 		expect(checkPlaces(places, counties, aliases)).toEqual([])
 	})
 
-	test("hold today's eight kommuner with the KLASS numbers from the spec, in number order", () => {
+	test("hold today's nine kommuner with the KLASS numbers from the spec, in number order", () => {
 		const { places, counties, aliases } = readPlaceFiles(dataDir)
 		expect(places.map((p) => `${p.id} ${p.name} ${p.number} ${p.countyNumber}`)).toEqual([
 			"8 Oslo 0301 03",
@@ -31,6 +31,7 @@ describe("the committed place files", () => {
 			"6 Løten 3412 34",
 			"5 Stange 3413 34",
 			"7 Elverum 3420 34",
+			"9 Nordre Land 3448 34",
 		])
 		expect(counties).toEqual([oslo, innlandet])
 		expect(aliases).toEqual([])
