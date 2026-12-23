@@ -120,7 +120,14 @@ describe("kommune names", () => {
 	})
 	test("a kommune Varde does not cover never matches on parts of its name", () => {
 		const nordreLand = { name: "Helsestasjon, Nordre Land", description: "We offer follow-up" }
-		expect(finds("nordre follo", nordreLand)).toBe(false)
+		for (const term of [
+			"nordre follo",
+			"'nordre follo'",
+			"-nordre follo",
+			"nordre follo kommune",
+		]) {
+			expect(finds(term, nordreLand)).toBe(false)
+		}
 		expect(finds("nordre follo", { description: "For brukere i Nordre Follo" })).toBe(true)
 	})
 	test("a short kommune name matches whole words only", () => {
@@ -132,6 +139,11 @@ describe("kommune names", () => {
 		expect(finds("nav sør odal", { servedMunicipalityIds: [3] })).toBe(true)
 		expect(finds("sør-odal", { servedMunicipalityIds: [3] })).toBe(true)
 		expect(finds("elverum-hamar", { name: "DPS Elverum-Hamar" })).toBe(true)
+	})
+	test("the word kommune after a name adds nothing to it", () => {
+		expect(finds("hamar kommune")).toBe(true)
+		expect(finds("nav hamar municipality")).toBe(true)
+		expect(finds("kommune", { description: "Rådgivning" })).toBe(false)
 	})
 	test("two kommuner find the services in either one, as in Sted", () => {
 		expect(finds("nav hamar og gjøvik")).toBe(true)

@@ -41,7 +41,7 @@ const ORDINARY_WORDS = ["Time"]
 // A name joined to more text by a period or a hyphen ("hamar.no") is part of that word instead. No
 // lookbehind: one that an older phone can't parse would take the whole site down.
 const KOMMUNE = new RegExp(
-	`(^|[^\\p{L}\\p{N}.'-])(${kommuneNames
+	`(^|[^\\p{L}\\p{N}.'-])[.'-]*(${kommuneNames
 		.filter((name) => !ORDINARY_WORDS.includes(name))
 		.map((name) => searchable(name).replace(/[\s-]+/g, "[\\s-]+"))
 		.sort((a, b) => b.length - a.length)
@@ -61,6 +61,9 @@ const SMALL_WORDS = new Set([
 	...["in", "on", "at", "and", "the", "of", "to", "from", "with", "near", "or", "by", "a", "an"],
 ])
 
+// After a kommune name these say nothing more: "hamar kommune" is everything in Hamar.
+const KOMMUNE_WORDS = new Set(["kommune", "municipality"])
+
 const EVERY_ROW: TextSearch = { matches: () => true, named: () => false }
 const NO_ROW: TextSearch = { matches: () => false, named: () => false }
 
@@ -75,7 +78,9 @@ export function textSearch(term: string, municipalities: readonly MunicipalityDt
 		return `${before} `
 	})
 	const others = rest.match(WORD) ?? []
-	const telling = others.filter((word) => !SMALL_WORDS.has(word))
+	const telling = others.filter(
+		(word) => !SMALL_WORDS.has(word) && !(kommuner.length > 0 && KOMMUNE_WORDS.has(word))
+	)
 	if (others.length === 0 && kommuner.length === 0) return NO_ROW
 	// Only small words ("av og til"): one by one they are in almost any text, so they are one phrase.
 	const words = telling.length === 0 && kommuner.length === 0 ? [others.join(" ")] : telling
