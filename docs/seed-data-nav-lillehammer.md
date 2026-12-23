@@ -51,3 +51,4 @@ The badge needs a sentence about the service itself. An empty cell means no badg
 - NAV lists the office as closed 24, 25 and 31 December 2026 and 1 January 2027. Those are single days, and the row links to the page that lists them.
 - Paying for a temporary place to stay (AB): «Dersom du har midler, skal du betale selv.» The card does not say it is free. I left the condition off so it does not stop anyone from asking.
 - I found no emergency phone line for the office on NAV, on AB or on NOD.
+- No page I read says who to contact for a place to stay when Nav is closed. The card shows the hours and makes no promise outside them.
