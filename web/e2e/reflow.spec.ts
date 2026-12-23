@@ -51,6 +51,7 @@ for (const path of [
 	"/kommune",
 	"/en/kommune",
 	"/kommune/hamar",
+	"/en/kommune/hamar",
 ]) {
 	test(`${path} reflows at 320 px and 200 % text`, async ({ page }) => {
 		await page.goto(path)
