@@ -65,7 +65,7 @@ export function KommuneIndexPage({ arrival }: { arrival: number }) {
 	const count = (n: number) =>
 		n === 1 ? t("kommuneIndex.countOne") : fill(t("kommuneIndex.countOther"), { n })
 	return (
-		<article className="grid gap-6">
+		<article className="grid gap-10 wrap-anywhere">
 			<PageHead
 				title={t("kommuneIndex.pageTitle")}
 				description={t("kommuneIndex.description")}
@@ -75,7 +75,7 @@ export function KommuneIndexPage({ arrival }: { arrival: number }) {
 				{t("kommuneIndex.title")}
 			</h1>
 			{groups.map((group, i) => (
-				<section key={group.county} aria-labelledby={`fylke-${i}`} className="grid gap-3">
+				<section key={group.county} aria-labelledby={`fylke-${i}`} className="grid gap-4">
 					<h2 id={`fylke-${i}`} className="text-2xl">
 						{group.county}
 					</h2>

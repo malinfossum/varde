@@ -40,3 +40,25 @@ for (const width of [320, 768, 1024, 1280, 1600, 1920]) {
 		expect(await noHorizontalScroll(page)).toBe(true)
 	})
 }
+
+test("the kommune index has the same heading sizes and gaps", async ({ page }) => {
+	await page.setViewportSize({ width: 1280, height: 900 })
+	await page.goto("/kommune")
+	await expect(page.locator("#fylke-0")).toBeVisible()
+	const m = await page.evaluate(() => {
+		const get = (selector: string) => document.querySelector(selector) as Element
+		const size = (selector: string) => Number.parseFloat(getComputedStyle(get(selector)).fontSize)
+		const box = (selector: string) => get(selector).getBoundingClientRect()
+		return {
+			titleToSection: box("#fylke-0").top - box("article h1").bottom,
+			headingToList: box("section[aria-labelledby='fylke-0'] ul").top - box("#fylke-0").bottom,
+			h1: size("article h1"),
+			h2: size("#fylke-0"),
+			row: size(".kommune-name"),
+		}
+	})
+	expect(m.titleToSection).toBeGreaterThanOrEqual(32)
+	expect(m.headingToList).toBeGreaterThanOrEqual(16)
+	expect(m.h1).toBeGreaterThan(m.h2)
+	expect(m.h2).toBeGreaterThan(m.row)
+})
