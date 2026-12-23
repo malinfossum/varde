@@ -1,7 +1,7 @@
 import { strToU8, zipSync } from "fflate"
 
 const esc = (text: string) =>
-	text.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;")
+	text.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;")
 const column = (i: number) => String.fromCharCode(65 + i)
 const ns = 'xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main"'
 const rns = 'xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships"'
