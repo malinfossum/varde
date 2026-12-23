@@ -27,7 +27,7 @@
 			"field": "openingHours",
 			"fingerprint": "sha256:577be5ddf84d822899d39d26f17cc93cc43472cc52a222e590c6f8fdad279d59",
 			"ruling": "pipelineWrong",
-			"note": "Live Nav Ringsaker page (org number matches) now shows Monday 12:00–13:00, Wednesday 12:00–13:00, Friday 10:00–11:00, Tue/Thu appointment only. Pipeline and key both hold the older 12:00–14:00 and 10:00–12:00 hours: outdated.",
+			"note": "Live Nav Ringsaker page (org number matches) shows Monday and Wednesday 12:00–13:00, Friday 10:00–11:00, Tue/Thu appointment only. The key has these hours since 23.12.2026. The pipeline still holds the older 12:00–14:00 and 10:00–12:00 hours: outdated.",
 			"by": "me"
 		},
 		{

@@ -1,4 +1,4 @@
-// Scores discover's output against the 138-row answer key and prints the report as markdown
+// Scores discover's output against the answer key and prints the report as markdown
 // for the PR body. A low number does not fail: each miss becomes a discover fix before PR 4.
 //   node src/cli/recall-report.ts [--cache <dir>] > recall.md
 import { readFileSync } from "node:fs"

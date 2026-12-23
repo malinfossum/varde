@@ -867,7 +867,7 @@ Nav Lillehammer-Gausdal
 - Pipeline value: `Mandag kl. 12:00–14:00, Onsdag kl. 12:00–14:00, Fredag kl. 10:00–12:00`
 - Source: `https://www.nav.no/kontor/nav-ringsaker`
 - Proposed ruling: none
-- My ruling: pipeline wrong. Live Nav Ringsaker page (org number matches) now shows Monday 12:00–13:00, Wednesday 12:00–13:00, Friday 10:00–11:00, Tue/Thu appointment only. Pipeline and key both hold the older 12:00–14:00 and 10:00–12:00 hours: outdated.
+- My ruling: pipeline wrong. Live Nav Ringsaker page (org number matches) shows Monday and Wednesday 12:00–13:00, Friday 10:00–11:00, Tue/Thu appointment only. The key has these hours since 23.12.2026. The pipeline still holds the older 12:00–14:00 and 10:00–12:00 hours: outdated.
 
 No quote: the value comes from a register.
 
