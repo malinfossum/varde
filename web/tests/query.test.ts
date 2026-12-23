@@ -86,19 +86,35 @@ describe("query matchers", () => {
 		expect(matchesSearch(row({}), "nav hamar", names)).toBe(true)
 		expect(matchesSearch(row({}), "nav lillehammer", names)).toBe(false)
 	})
-	test("search skips small words between the ones that count", () => {
-		expect(matchesSearch(row({}), "nav på hamar", names)).toBe(true)
-		expect(matchesSearch(row({}), "NAV at Hamar", names)).toBe(true)
-		expect(matchesSearch(row({}), "på lillehammer", names)).toBe(false)
-	})
+	test.each(["nav på hamar", "nav til hamar", "NAV near the Hamar"])(
+		"search skips the small words in %j",
+		(term) => {
+			expect(matchesSearch(row({}), term, names)).toBe(true)
+		}
+	)
 	test("search still looks for a small word when it is all there is", () => {
 		expect(matchesSearch(row({}), "på", names)).toBe(false)
 		expect(matchesSearch(row({ description: "Hjelp på dagtid" }), "på", names)).toBe(true)
 	})
-	test("search reads punctuation as spaces", () => {
-		expect(matchesSearch(row({}), "nav, hamar?", names)).toBe(true)
-		expect(matchesSearch(row({}), "nav hamar.", names)).toBe(true)
-		expect(matchesSearch(row({}), "nav,lillehammer", names)).toBe(false)
+	test.each([
+		"nav, hamar?",
+		"nav (hamar).",
+		"nav/hamar",
+		"nav - hamar",
+		"nav & hamar",
+		"«nav» hamar",
+	])("search ignores the punctuation in %j", (term) => {
+		expect(matchesSearch(row({}), term, names)).toBe(true)
+		expect(matchesSearch(row({ name: "Krisesenter" }), term, names)).toBe(false)
+	})
+	test("search keeps a web address or a hyphenated name as one word", () => {
+		expect(matchesSearch(row({ description: "Ungdom og noen til" }), "ung.no", names)).toBe(false)
+		expect(matchesSearch(row({ description: "Chat på ung.no" }), "ung.no", names)).toBe(true)
+		expect(matchesSearch(row({ description: "Drop-in" }), "drop-in", names)).toBe(true)
+	})
+	test("a blank search finds every row, and one with only punctuation finds none", () => {
+		expect(matchesSearch(row({}), "  ", names)).toBe(true)
+		expect(matchesSearch(row({}), "?", names)).toBe(false)
 	})
 	test("search treats the vei and veg spellings as one, so Gamleveien finds Gamlevegen", () => {
 		const gamlevegen = row({ name: "Lavterskeltilbud Gamlevegen 101" })

@@ -17,9 +17,16 @@ export function municipalityNames(
 	return new Map(municipalities.map((m) => [m.id, m.name]))
 }
 
+// A word is letters and digits. A period, hyphen or apostrophe inside one belongs to it, so "ung.no"
+// and "drop-in" stay whole. Everything else only separates words.
+const WORD = /[\p{L}\p{N}]+(?:[.'’-][\p{L}\p{N}]+)*/gu
+
 // Words that only join the others ("nav på hamar"). They say nothing about the service, and a row
 // often lacks them, so search skips them unless they are all there is.
-const SMALL_WORDS = new Set(["i", "på", "ved", "for", "og", "in", "at", "and"])
+const SMALL_WORDS = new Set([
+	...["i", "på", "ved", "for", "og", "til", "fra", "med", "av", "om", "hos", "eller"],
+	...["in", "at", "and", "the", "of", "to", "from", "with", "near", "or"],
+])
 
 // Every word has to be somewhere in the name, the description, the row's kommune or a kommune it
 // serves, in any order, so "krisesenter nordre land" finds the krisesenter in Gjøvik that serves
@@ -30,14 +37,13 @@ export function matchesSearch(
 	term: string,
 	names: ReadonlyMap<number, string>
 ): boolean {
-	const typed = searchable(term)
-		.split(/[\s.,;?!]+/)
-		.filter(Boolean)
+	if (!term.trim()) return true
+	const typed = searchable(term).match(WORD) ?? []
 	const telling = typed.filter((word) => !SMALL_WORDS.has(word))
 	const words = telling.length > 0 ? telling : typed
 	const served = r.servedMunicipalityIds.map((id) => names.get(id) ?? "")
 	const texts = [r.name, r.description, r.municipalityName ?? "", ...served].map(searchable)
-	return words.every((word) => texts.some((text) => text.includes(word)))
+	return words.length > 0 && words.every((word) => texts.some((text) => text.includes(word)))
 }
 
 function searchable(text: string): string {
