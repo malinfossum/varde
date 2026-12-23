@@ -10,6 +10,7 @@ import { metaDescription } from "../services/site.ts"
 import { serviceTitle } from "../services/titles.ts"
 import type { ResourceDto } from "../types/api.ts"
 import { ContactTiles } from "./ContactTiles.tsx"
+import { CoveredKommuner } from "./CoveredKommuner.tsx"
 import { DetailActions } from "./DetailActions.tsx"
 import { ErrorState } from "./ErrorState.tsx"
 import { ArrowLeftIcon } from "./icons.tsx"
@@ -157,9 +158,12 @@ export function ResourceDetail({ id, arrival = 0 }: { id: number; arrival?: numb
 							{resource.name}
 						</h1>
 						<ResourceBadges resource={resource} />
-						<p className="text-muted">
-							{resource.isNational ? t("detail.nationalService") : resource.municipalityName}
-						</p>
+						<div>
+							<p className="text-muted">
+								{resource.isNational ? t("detail.nationalService") : resource.municipalityName}
+							</p>
+							<CoveredKommuner resource={resource} />
+						</div>
 						{family.parent && (
 							<p className="text-sm text-muted">
 								{partOfBefore}

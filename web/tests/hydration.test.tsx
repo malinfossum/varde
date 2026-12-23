@@ -31,7 +31,7 @@ const resource = {
 	chatUrl: null,
 	lastVerified: "2026-08-17",
 	categories: [],
-	servedMunicipalityIds: [],
+	servedMunicipalityIds: [2, 3],
 	parentId: null,
 	phoneMenuOption: null,
 }

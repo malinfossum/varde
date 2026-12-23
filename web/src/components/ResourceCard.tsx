@@ -1,6 +1,7 @@
 import { useTranslation } from "../i18n/LanguageProvider.tsx"
 import { telHref } from "../services/emergency.ts"
 import type { ResourceDto } from "../types/api.ts"
+import { CoveredKommuner } from "./CoveredKommuner.tsx"
 import { Link } from "./Link.tsx"
 import { ResourceBadges } from "./ResourceBadges.tsx"
 
@@ -25,14 +26,18 @@ export function ResourceCard({
 				</Link>
 			</Heading>
 			<ResourceBadges resource={resource} />
-			{resource.municipalityName &&
-				(kommuneSlug ? (
+			{resource.municipalityName && (
+				<div>
 					<p className="text-sm text-muted">
-						<Link to={`/kommune/${kommuneSlug}`}>{resource.municipalityName}</Link>
+						{kommuneSlug ? (
+							<Link to={`/kommune/${kommuneSlug}`}>{resource.municipalityName}</Link>
+						) : (
+							resource.municipalityName
+						)}
 					</p>
-				) : (
-					<p className="text-sm text-muted">{resource.municipalityName}</p>
-				))}
+					<CoveredKommuner resource={resource} />
+				</div>
+			)}
 			{resource.isFallbackTranslation && <p className="text-sm text-muted">{t("card.fallback")}</p>}
 			{/* Full description, never clamped: closure notices and safety lines live here. */}
 			<p>{resource.description}</p>
