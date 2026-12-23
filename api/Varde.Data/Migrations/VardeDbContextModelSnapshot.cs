@@ -7039,7 +7039,7 @@ namespace Varde.Data.Migrations
                         new
                         {
                             Id = 303,
-                            Description = "Barnevernvakt for Gjøvik, Nordre Land og Søndre Land, for barn og familier i krise som trenger hjelp raskt. Ring hvis du selv, eller barn og unge du vet om, blir utsatt for vold, seksuelle overgrep eller omsorgssvikt. Du kan få råd og veiledning uten å melde en sak.",
+                            Description = "Barnevernvakt for Gjøvik, Nordre Land og Søndre Land, for barn og familier i krise som trenger hjelp raskt. Ring hvis du selv, eller barn og unge du vet om, blir utsatt for vold, seksuelle overgrep eller omsorgssvikt. Du kan få råd og veiledning uten å melde en sak. På dagtid ringer du barneverntjenesten på 61 18 95 60.",
                             LanguageCode = "nb",
                             OpeningHours = "Hverdager etter kl. 15:00, helg og røde dager",
                             ResourceId = 360
@@ -7047,7 +7047,7 @@ namespace Varde.Data.Migrations
                         new
                         {
                             Id = 304,
-                            Description = "The out-of-hours child welfare service for Gjøvik, Nordre Land and Søndre Land, for children and families in crisis who need help quickly. Call if you, or children or young people you know of, are subjected to violence, sexual abuse or neglect. You can get advice and guidance without filing a report.",
+                            Description = "The out-of-hours child welfare service for Gjøvik, Nordre Land and Søndre Land, for children and families in crisis who need help quickly. Call if you, or children or young people you know of, are subjected to violence, sexual abuse or neglect. You can get advice and guidance without filing a report. During the day, call the child welfare service on 61 18 95 60.",
                             LanguageCode = "en",
                             OpeningHours = "Weekdays after 15:00, weekends and public holidays",
                             ResourceId = 360

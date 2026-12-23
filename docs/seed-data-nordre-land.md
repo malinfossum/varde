@@ -144,7 +144,7 @@ The badge needs a sentence about the service itself. An empty cell means no badg
 - Place and hours (PHR): «Vi holder til i kantina på rådhuset (Inngang via kinoen på baksiden eller bibliotekinngangen).», «Mandager kl. 11:00-15:00», «Onsdager kl. 11:00-15:00»
 - What (PHR): «Delta i drift av kafeen», «Være med på mestringsaktiviteter», «Få sosial trening og arbeidstrening», «Oppleve fellesskap og medvirkning»
 - Address: the page footer, «Storgata 28, 2870 Dokka».
-- PHR also announces Kargruppa, a men's group in the café on Wednesdays 14:00–16:00 from 6 January 2027. It is not on the card yet.
+- PHR also announces Kargruppa, a men's group in the café on Wednesdays 14:00–16:00 from 06.01.2027. It is not on the card yet.
 
 ### 359. Parken ungdomsklubb
 
@@ -158,6 +158,7 @@ The badge needs a sentence about the service itself. An empty cell means no badg
 - Phone and hours (GV): «Barnevernsvakta», «61 18 95 44», «Tilgjengelig etter klokka 15:00 på hverdager, helg og røde dager.» BK and NV also say after 15:00.
 - Conflict: BV, last changed 09.05.2025, says «Vi er tilgjengelig hele døgnet på telefon 61 18 95 44.» BK was changed 04.08.2026 and NV 18.09.2026. The newer pages win (my ruling, 23.12.2026), so the row is not marked as always open.
 - What (BV): «Barnevernsvakta hjelper familier i krise som trenger hjelp raskt.», «Vi gir råd og veiledning, også uten å melde inn en sak.»
+- Daytime number in the description (BK): «Sentralbordet: 61 18 95 60», row 361. No page says who answers between 14:00, when that line closes, and 15:00.
 - Serves (BK): «Barneverntjenesten er et samarbeid mellom Gjøvik, Nordre Land og Søndre Land.»
 
 ### 361. Gjøvik og Land barneverntjeneste

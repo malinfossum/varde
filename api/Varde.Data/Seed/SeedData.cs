@@ -123,7 +123,7 @@ public static class SeedData
     private static readonly DateTime SeededAtNordreLand = new(2026, 12, 23, 0, 0, 0, DateTimeKind.Utc);
     private static readonly DateOnly VerifiedNordreLand = new(2026, 12, 23);
 
-    // Municipality ids — county = Innlandet for 1-7 and 9, Oslo for 8.
+    // Municipality ids: county = Innlandet for 1-7 and 9, Oslo for 8.
     private const int Hamar = 1;
     private const int Lillehammer = 2;
     private const int Gjovik = 3;
@@ -4703,7 +4703,7 @@ public static class SeedData
                 Id = 303,
                 ResourceId = 360,
                 LanguageCode = "nb",
-                Description = "Barnevernvakt for Gjøvik, Nordre Land og Søndre Land, for barn og familier i krise som trenger hjelp raskt. Ring hvis du selv, eller barn og unge du vet om, blir utsatt for vold, seksuelle overgrep eller omsorgssvikt. Du kan få råd og veiledning uten å melde en sak.",
+                Description = "Barnevernvakt for Gjøvik, Nordre Land og Søndre Land, for barn og familier i krise som trenger hjelp raskt. Ring hvis du selv, eller barn og unge du vet om, blir utsatt for vold, seksuelle overgrep eller omsorgssvikt. Du kan få råd og veiledning uten å melde en sak. På dagtid ringer du barneverntjenesten på 61 18 95 60.",
                 OpeningHours = "Hverdager etter kl. 15:00, helg og røde dager",
             },
             new ResourceTranslation
@@ -4711,7 +4711,7 @@ public static class SeedData
                 Id = 304,
                 ResourceId = 360,
                 LanguageCode = "en",
-                Description = "The out-of-hours child welfare service for Gjøvik, Nordre Land and Søndre Land, for children and families in crisis who need help quickly. Call if you, or children or young people you know of, are subjected to violence, sexual abuse or neglect. You can get advice and guidance without filing a report.",
+                Description = "The out-of-hours child welfare service for Gjøvik, Nordre Land and Søndre Land, for children and families in crisis who need help quickly. Call if you, or children or young people you know of, are subjected to violence, sexual abuse or neglect. You can get advice and guidance without filing a report. During the day, call the child welfare service on 61 18 95 60.",
                 OpeningHours = "Weekdays after 15:00, weekends and public holidays",
             },
             new ResourceTranslation
@@ -5129,9 +5129,10 @@ public static class SeedData
             new ResourceMunicipality { ResourceId = 321, MunicipalityId = Stange },
             new ResourceMunicipality { ResourceId = 321, MunicipalityId = Loten },
             new ResourceMunicipality { ResourceId = 321, MunicipalityId = Elverum },
-            new ResourceMunicipality { ResourceId = 321, MunicipalityId = NordreLand },
-            // Nordre Land batch: the Serves column in docs/seed-data-nordre-land.md.
+            // Rows 21 and 321: "Coverage joins on existing rows" in docs/seed-data-nordre-land.md.
             new ResourceMunicipality { ResourceId = 21, MunicipalityId = NordreLand },
+            new ResourceMunicipality { ResourceId = 321, MunicipalityId = NordreLand },
+            // Rows 360-364: the Serves column in docs/seed-data-nordre-land.md.
             new ResourceMunicipality { ResourceId = 360, MunicipalityId = NordreLand },
             new ResourceMunicipality { ResourceId = 361, MunicipalityId = NordreLand },
             new ResourceMunicipality { ResourceId = 362, MunicipalityId = NordreLand },
