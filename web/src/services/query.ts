@@ -11,13 +11,25 @@ export function matchesMunicipality(r: ResourceDto, id: number): boolean {
 	return r.municipalityId === id || r.servedMunicipalityIds.includes(id)
 }
 
-// A trimmed, case-insensitive substring of the name, the description or the row's kommune, so
-// "Lillehammer" finds Lavterskeltilbud Gamlevegen 101. Bokmål writes both "vei" and "veg", so the
+export function municipalityNames(
+	municipalities: readonly MunicipalityDto[]
+): ReadonlyMap<number, string> {
+	return new Map(municipalities.map((m) => [m.id, m.name]))
+}
+
+// A trimmed, case-insensitive substring of the name, the description, the row's kommune or a
+// kommune it serves, so "Lillehammer" finds Lavterskeltilbud Gamlevegen 101 and every kommune a
+// shared krisesenter covers finds the krisesenter. Bokmål writes both "vei" and "veg", so the
 // two spellings count as one: "Gamleveien" finds Gamlevegen. Nothing else is folded (å stays å).
-export function matchesSearch(r: ResourceDto, term: string): boolean {
+export function matchesSearch(
+	r: ResourceDto,
+	term: string,
+	names: ReadonlyMap<number, string>
+): boolean {
 	const needle = searchable(term.trim())
 	if (!needle) return true
-	return [r.name, r.description, r.municipalityName ?? ""].some((text) =>
+	const served = r.servedMunicipalityIds.map((id) => names.get(id) ?? "")
+	return [r.name, r.description, r.municipalityName ?? "", ...served].some((text) =>
 		searchable(text).includes(needle)
 	)
 }
@@ -77,10 +89,11 @@ export function hasFeature(r: ResourceDto, feature: Feature): boolean {
 export function matchesFilters(
 	r: ResourceDto,
 	filters: Filters,
-	ids: ReadonlySet<number> | null
+	ids: ReadonlySet<number> | null,
+	names: ReadonlyMap<number, string>
 ): boolean {
 	return (
-		matchesSearch(r, filters.search) &&
+		matchesSearch(r, filters.search, names) &&
 		matchesWhere(r, filters.national, ids) &&
 		(filters.categories.length === 0 ||
 			r.categories.some((c) => filters.categories.includes(c.slug))) &&
@@ -95,7 +108,10 @@ export function applyFilters(
 	municipalities: readonly MunicipalityDto[]
 ): PagedResult<ResourceDto> {
 	const ids = pickedIds(filters, municipalities)
-	const sorted = resources.filter((r) => matchesFilters(r, filters, ids)).sort(compareResources)
+	const names = municipalityNames(municipalities)
+	const sorted = resources
+		.filter((r) => matchesFilters(r, filters, ids, names))
+		.sort(compareResources)
 	const start = (filters.page - 1) * PAGE_SIZE
 	return {
 		items: sorted.slice(start, start + PAGE_SIZE),

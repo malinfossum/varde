@@ -8,7 +8,7 @@ import {
 	NATIONAL_MODES,
 	type NationalMode,
 } from "./filters.ts"
-import { hasFeature, matchesSearch, matchesWhere, pickedIds } from "./query.ts"
+import { hasFeature, matchesSearch, matchesWhere, municipalityNames, pickedIds } from "./query.ts"
 
 export type FacetCounts = {
 	national: Record<NationalMode, number>
@@ -32,8 +32,9 @@ export function facetCounts(
 		costs: { free: 0, partly: 0, paid: 0 },
 	}
 	const ids = pickedIds(filters, municipalities)
+	const names = municipalityNames(municipalities)
 	for (const r of rows) {
-		if (!matchesSearch(r, filters.search)) continue
+		if (!matchesSearch(r, filters.search, names)) continue
 		const where = matchesWhere(r, filters.national, ids)
 		// "any" is true when the row has one of the group's ticked values. With nothing ticked it
 		// is false, so an option then counts only the rows that have it.
