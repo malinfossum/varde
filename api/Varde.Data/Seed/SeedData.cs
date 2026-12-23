@@ -4677,7 +4677,7 @@ public static class SeedData
                 Id = 300,
                 ResourceId = 358,
                 LanguageCode = "en",
-                Description = "A user-run meeting place in the canteen at the town hall in Dokka. You can meet others, help run the café, join activities that build coping skills, and get social training and work training. Use the entrance by the cinema at the back or the library entrance. From January 6, 2027, the men's group Kargruppa meets here on Wednesdays 14:00–16:00, for men of all ages with mental health or substance use challenges.",
+                Description = "A user-run meeting place in the canteen at the town hall in Dokka. You can meet others, help run the café, join activities that build coping skills, and get social training and work training. Use the entrance by the cinema at the back or the library entrance. From 6 January 2027, the men's group Kargruppa meets here on Wednesdays 14:00–16:00, for men of all ages with mental health or substance use challenges.",
                 OpeningHours = "Monday and Wednesday 11:00–15:00",
             },
             new ResourceTranslation
@@ -4719,7 +4719,7 @@ public static class SeedData
                 Id = 305,
                 ResourceId = 361,
                 LanguageCode = "nb",
-                Description = "Barneverntjenesten for Gjøvik, Nordre Land og Søndre Land. Ta kontakt hvis du er bekymret for om et barn, en ungdom eller en familie har det vanskelig og kanskje trenger hjelp. Send sensitive opplysninger via eDialog, ikke på e-post. Etter kl. 15:00 på hverdager, og i helger og på røde dager, ringer du barnevernsvakta på 61 18 95 44.",
+                Description = "Barneverntjenesten for Gjøvik, Nordre Land og Søndre Land. Ta kontakt hvis du er bekymret for om et barn, en ungdom eller en familie har det vanskelig og kanskje trenger hjelp. Send sensitive opplysninger via eDialog, ikke på e-post. Etter kl. 15:00 på hverdager, og i helger og på røde dager, ringer du barnevernsvakta på 61 18 95 44. Alarmtelefonen for barn og unge på 116 111 er gratis og døgnåpen, også for voksne som er bekymret for et barn.",
                 OpeningHours = "Telefontid hverdager 10:00–11:30 og 12:00–14:00",
             },
             new ResourceTranslation
@@ -4727,7 +4727,7 @@ public static class SeedData
                 Id = 306,
                 ResourceId = 361,
                 LanguageCode = "en",
-                Description = "The child welfare service for Gjøvik, Nordre Land and Søndre Land. Get in touch if you are worried that a child, a young person or a family is struggling and may need help. Send sensitive information through eDialog, not by email. After 15:00 on weekdays, and on weekends and public holidays, call the out-of-hours child welfare service on 61 18 95 44.",
+                Description = "The child welfare service for Gjøvik, Nordre Land and Søndre Land. Get in touch if you are worried that a child, a young person or a family is struggling and may need help. Send sensitive information through eDialog, not by email. After 15:00 on weekdays, and on weekends and public holidays, call the out-of-hours child welfare service on 61 18 95 44. Alarmtelefonen, the line for children and young people on 116 111, is free and open around the clock, also for adults who are worried about a child.",
                 OpeningHours = "Phone hours weekdays 10:00–11:30 and 12:00–14:00",
             },
             new ResourceTranslation

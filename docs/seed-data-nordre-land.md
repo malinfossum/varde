@@ -174,7 +174,7 @@ The badge needs a sentence about the service itself. An empty cell means no badg
 - When to get in touch (SB): «Er du bekymret for om et barn, ungdom eller en familie har det vanskelig og kanskje trenger hjelp?» No page I read says in so many words that a family can call about itself.
 - Sensitive information (BK): «Ønsker du å sende oss sensitive eller taushetsbelagte opplysninger? Send det via eDialog.»
 - Email and address (BK): «post.barnevern@gjovik.kommune.no», «Øverbyvegen 91, 2819 Gjøvik.»
-- After hours (BK): «Barnevernvakta: 61 18 95 44 (tilgjengelig etter klokka 15:00)». Weekends and public holidays are GV's, row 360.
+- After hours (BK): «Barnevernvakta: 61 18 95 44 (tilgjengelig etter klokka 15:00)». Weekends and public holidays are GV's, row 360. The 116 111 sentence is row 360's too.
 - Serves (BK): as row 360.
 
 ### 362. Familievernkontoret Innlandet Vest, avdeling Gjøvik

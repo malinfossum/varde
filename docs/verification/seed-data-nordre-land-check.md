@@ -3,7 +3,7 @@
 **Status: CHECK DONE, 23.12.2026 (Wednesday).** Independent check of the new rows 351 to 364, the
 coverage joins on rows 21 and 321, and the "Considered, not seeded" list in
 `docs/seed-data-nordre-land.md`. It feeds my verification gate; no seed or code reads it. The claim
-sections below describe the texts as I checked them. A later fix is marked in the table.
+sections below describe the texts as I checked them. A later fix is marked in the table and the notes.
 
 I fetched every cited page except NOK with curl (`-sL -A "Mozilla/5.0"`) and stripped tags locally
 with Python (script and style tags removed, HTML unescaped, whitespace collapsed). All 19 pages, the
@@ -139,7 +139,7 @@ The en text (308) says the same except "individual therapy", see the verdict tab
 
 ## Notes outside the checks
 
-- **Row 360, safety.** The card's Website is BV, the one page that still says "hele døgnet", so a person who follows the link reads something else than the card says. BV also prints Alarmtelefonen for barn og unge, 116 111, for ages 7 to 18 and free to call. Row 4 has it as Døgnåpent. A sentence with the daytime line's hours and 116 111 would close the gap on weekdays before 10:00.
+- **Row 360, safety.** The card's Website is BV, the one page that still says "hele døgnet", so a person who follows the link reads something else than the card says. BV also prints Alarmtelefonen for barn og unge, 116 111, for ages 7 to 18 and free to call. Row 4 has it as Døgnåpent. A sentence with the daytime line's hours and 116 111 would close the gap on weekdays before 10:00. **Fixed 23.12.2026:** rows 360 and 361 both have it. The Website stays BV, as it is the only page that says what barnevernsvakta helps with.
 - **Row 353.** The line is open eight hours a week, and neither TE nor the card says what to do in an emergency. Row 349 got a labeled sentence for the same reason. **Fixed 23.12.2026:** the card ends with 112 (my ruling).
 - **Rows 361 and 362, email.** BK asks people to use eDialog for "sensitive eller taushetsbelagte opplysninger". BUF says "Vennligst ikke del personopplysninger og sensitiv informasjon hvis du kontakter oss på e-post." Both cards show the email address without that. **Fixed 23.12.2026:** both cards say it now.
 - **Row 358.** PHR still has a notice that the café was closed in weeks 30 to 33 and opened again on Monday 17. august. It is past, but the doc does not mention it, and it is a likely pattern for next summer.
