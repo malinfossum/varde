@@ -20,6 +20,7 @@ public static partial class SeedDocs
         "docs/seed-data-lavterskel-retag.md",
         "docs/seed-data-lavterskel-innlandet.md",
         NordreLand,
+        "docs/seed-data-nav-lillehammer.md",
     ];
 
     /// <summary>The Nordre Land seed doc: rows 351-364, with a Referral quote per row and a Topic for its category 10 rows.</summary>

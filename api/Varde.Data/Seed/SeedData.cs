@@ -84,6 +84,9 @@ namespace Varde.Data.Seed;
 /// Nordre Land and rows 360-364, the Gjøvik services that also cover it, plus coverage joins for
 /// rows 21 and 321.
 ///
+/// Nav Lillehammer-regionen (23.12.2026): docs/seed-data-nav-lillehammer.md adds row 365. Lillehammer
+/// was the only kommune in Varde without a Nav office.
+///
 /// LastVerified moves only when a pass re-reads every seeded field of a row (04.11.2026). The C1
 /// re-read and the lavterskel reconcile read only some fields, so their rows keep the date of
 /// their last full read.
@@ -122,6 +125,10 @@ public static class SeedData
     // Nordre Land, the ninth kommune (docs/seed-data-nordre-land.md, read 23.12.2026): rows 351-364.
     private static readonly DateTime SeededAtNordreLand = new(2026, 12, 23, 0, 0, 0, DateTimeKind.Utc);
     private static readonly DateOnly VerifiedNordreLand = new(2026, 12, 23);
+
+    // Nav Lillehammer-regionen (docs/seed-data-nav-lillehammer.md, read 23.12.2026): row 365.
+    private static readonly DateTime SeededAtNavLillehammer = new(2026, 12, 23, 0, 0, 0, DateTimeKind.Utc);
+    private static readonly DateOnly VerifiedNavLillehammer = new(2026, 12, 23);
 
     // Municipality ids: county = Innlandet for 1-7 and 9, Oslo for 8.
     private const int Hamar = 1;
@@ -2224,6 +2231,19 @@ public static class SeedData
                 LastVerified = VerifiedNordreLand,
                 CreatedAt = SeededAtNordreLand,
                 UpdatedAt = SeededAtNordreLand,
+            },
+            // Row 365: docs/seed-data-nav-lillehammer.md.
+            new Resource
+            {
+                Id = 365,
+                Name = "Nav Lillehammer-regionen",
+                MunicipalityId = Lillehammer,
+                Address = "Elvegata 19, 2609 Lillehammer",
+                Phone = "55 55 33 33",
+                Website = "https://www.nav.no/kontor/nav-lillehammer-regionen",
+                LastVerified = VerifiedNavLillehammer,
+                CreatedAt = SeededAtNavLillehammer,
+                UpdatedAt = SeededAtNavLillehammer,
             });
 
         modelBuilder.Entity<ResourceTranslation>().HasData(
@@ -4781,6 +4801,22 @@ public static class SeedData
                 LanguageCode = "en",
                 Description = "An outreach treatment team run by the municipalities of Gjøvik, Østre Toten, Vestre Toten and Nordre Land, Nav and DPS Gjøvik. It is for people over 18 who live with severe mental illness and/or substance use problems and find it hard to use the regular services. The team mostly meets you outside the office. You need a referral from your doctor or a therapist in the specialist health service.",
                 OpeningHours = "Monday–Friday 08:00–15:30",
+            },
+            new ResourceTranslation
+            {
+                Id = 313,
+                ResourceId = 365,
+                LanguageCode = "nb",
+                Description = "Nav-kontoret for Lillehammer og Øyer. Her får du hjelp med blant annet økonomisk sosialhjelp, arbeid og økonomi- og gjeldsrådgivning. Har du ikke et sted å sove det neste døgnet, hjelper Nav deg med å finne et midlertidig sted å bo. Du kan komme uten avtale i drop-in-tiden, eller ringe og avtale time. Kontoret har også et mottak på Tretten i Øyer (Kongsvegen 1553).",
+                OpeningHours = "Drop-in mandag–torsdag 12:00–14:00 og fredag 10:00–12:00. Telefontid hverdager 09:00–15:00",
+            },
+            new ResourceTranslation
+            {
+                Id = 314,
+                ResourceId = 365,
+                LanguageCode = "en",
+                Description = "The Nav office for Lillehammer and Øyer. It can help with financial assistance, work, and money and debt advice, among other things. If you have nowhere to sleep for the next 24 hours, Nav helps you find a temporary place to stay. You can come without an appointment during drop-in hours, or call to book a time. The office also has a reception in Tretten in Øyer (Kongsvegen 1553).",
+                OpeningHours = "Drop-in Monday–Thursday 12:00–14:00 and Friday 10:00–12:00. Phone hours weekdays 09:00–15:00",
             });
 
         modelBuilder.Entity<ResourceCategory>().HasData(
@@ -5099,7 +5135,10 @@ public static class SeedData
             new ResourceCategory { ResourceId = 362, CategoryId = Categories.FamilieOgBarn },
             new ResourceCategory { ResourceId = 363, CategoryId = Categories.VoldOgOvergrep },
             new ResourceCategory { ResourceId = 364, CategoryId = Categories.PsykiskHelse },
-            new ResourceCategory { ResourceId = 364, CategoryId = Categories.Rus });
+            new ResourceCategory { ResourceId = 364, CategoryId = Categories.Rus },
+            new ResourceCategory { ResourceId = 365, CategoryId = Categories.Okonomi },
+            new ResourceCategory { ResourceId = 365, CategoryId = Categories.Arbeid },
+            new ResourceCategory { ResourceId = 365, CategoryId = Categories.Bolig });
 
         // Coverage joins from docs/seed-data-innlandet-ring.md's "## Coverage map" section, for
         // non-national resources only. National resources (rows 1, 2, 3, 4, 5, 6, 8, 9, 119, 120,

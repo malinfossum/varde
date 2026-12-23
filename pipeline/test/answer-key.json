@@ -3938,6 +3938,32 @@
 				"alwaysOpen": false,
 				"lowThreshold": false
 			}
+		},
+		{
+			"id": 365,
+			"kommune": "3405",
+			"national": false,
+			"servedKommuner": [],
+			"parentId": null,
+			"name": "Nav Lillehammer-regionen",
+			"nameEn": "Nav Lillehammer-regionen",
+			"categories": [
+				"arbeid",
+				"bolig",
+				"okonomi"
+			],
+			"fields": {
+				"phone": "55 55 33 33",
+				"address": "Elvegata 19, 2609 Lillehammer",
+				"email": null,
+				"website": "https://www.nav.no/kontor/nav-lillehammer-regionen",
+				"chatUrl": null,
+				"openingHours": "Drop-in mandag–torsdag 12:00–14:00 og fredag 10:00–12:00. Telefontid hverdager 09:00–15:00",
+				"cost": null,
+				"costNote": null,
+				"alwaysOpen": false,
+				"lowThreshold": false
+			}
 		}
 	]
 }

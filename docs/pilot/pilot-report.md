@@ -6,15 +6,15 @@ I score the committed lock and curated files with `npm run score`, against the a
 
 | Rule | Measured | Target | Result |
 |---|---|---|---|
-| 1. Zero wrong values in the key kommuner | 4 wrong. Differ from the key: 44; ruled key stale or right by me: 40 | 0 | fail |
+| 1. Zero wrong values in the key kommuner | 6 wrong. Differ from the key: 46; ruled key stale or right by me: 40 | 0 | fail |
 | 2. At most 1 unit in 10 with a field in review, in all pilot kommuner | 5 of 6 units (83.3%). Waiting for their inclusion answer, not counted: 2544 | at most 1 in 10 | fail |
-| 3. At least 9 in 10 key rows found in the key kommuner | 37 of 139 (26.6%) | at least 126 of 139 | fail |
+| 3. At least 9 in 10 key rows found in the key kommuner | 38 of 140 (27.1%) | at least 126 of 140 | fail |
 | 4. Lavterskel badges match the key, apart from the rows I decide once | rows that differ: none | none | pass |
 | 5. Zero wrong values in the sample outside the key | 1 wrong. Fields checked by me: 5 of 5; units drawn: 2 of 20 | 0, with every sampled field checked by me | fail |
 
 Overall: **not passed yet**.
 
-Done when every disagreement has my ruling and every sampled field my check: disagreements ruled by me 44 of 44; sampled fields checked by me 5 of 5. Left to check by hand in the kommuner that block ClaudeBot: 0.
+Done when every disagreement has my ruling and every sampled field my check: disagreements ruled by me 44 of 46; sampled fields checked by me 5 of 5. Left to check by hand in the kommuner that block ClaudeBot: 0.
 
 ## 2. Per kommune
 
@@ -170,7 +170,7 @@ Done when every disagreement has my ruling and every sampled field my check: dis
 
 ## 5. Recall
 
-Found 37 of 139 key rows in the key kommuner. A row counts as found while its unit waits for my inclusion answer. Lost: 102.
+Found 38 of 140 key rows in the key kommuner. A row counts as found while its unit waits for my inclusion answer. Lost: 102.
 
 - Row 210 in 0301, Nav St. Hanshaugen. Lost at extract: no values extracted. Website: `https://www.nav.no`
 - Row 216 in 0301, Oslo Krisesenter. Lost at verify (no match): a unit was built from its page, but no lock unit matches it by name, or by an address and phone no other key row shares. Website: `https://www.oslokrisesenter.no`
@@ -277,7 +277,7 @@ Found 37 of 139 key rows in the key kommuner. A row counts as found while its un
 
 ## 6. Disagreements
 
-44 accepted values differ from the key. 44 have my ruling, and 0 wait for a check by hand.
+46 accepted values differ from the key. 44 have my ruling, and 0 wait for a check by hand.
 
 ### Row 241, website, in 0301
 
@@ -832,6 +832,32 @@ Quotes:
 
 ```text
 Lillehammer Røde Kors
+```
+
+### Row 365, openingHours, in 3405
+
+- Unit: `org:993258091`
+- Key value: `Drop-in mandag–torsdag 12:00–14:00 og fredag 10:00–12:00. Telefontid hverdager 09:00–15:00`
+- Pipeline value: `Mandag kl. 12:00–14:00, Tirsdag kl. 12:00–14:00, Onsdag kl. 12:00–14:00, Torsdag kl. 12:00–14:00, Fredag kl. 10:00–12:00`
+- Source: `https://www.nav.no/kontor/nav-lillehammer-gausdal`
+- Proposed ruling: none
+- My ruling: none yet
+
+No quote: the value comes from a register.
+
+### Row 365, website, in 3405
+
+- Unit: `org:993258091`
+- Key value: `https://www.nav.no/kontor/nav-lillehammer-regionen`
+- Pipeline value: `https://www.nav.no/kontor/nav-lillehammer-gausdal`
+- Source: `https://www.nav.no/kontor/nav-lillehammer-gausdal`
+- Proposed ruling: none
+- My ruling: none yet
+
+Quotes:
+
+```text
+Nav Lillehammer-Gausdal
 ```
 
 ### Row 101, openingHours, in 3411
