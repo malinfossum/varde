@@ -37,9 +37,10 @@ describe("facetCounts: the list each option would give if ticked, every other ti
 	})
 
 	test("search narrows every count", () => {
+		// "e" is in the name of row 5 and in Ringsaker, which the shared krisesenter serves.
 		expect(facetCounts(rows, f({ search: "e" }), places).national).toEqual({
-			include: 1,
-			exclude: 0,
+			include: 2,
+			exclude: 1,
 			only: 1,
 		})
 	})

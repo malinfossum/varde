@@ -35,6 +35,11 @@ const row = (over: Partial<ResourceDto>): ResourceDto => ({
 	...over,
 })
 
+const names = new Map([
+	[1, "Hamar"],
+	[2, "Nordre Land"],
+])
+
 describe("query matchers", () => {
 	test("municipality matches own or served", () => {
 		expect(matchesMunicipality(row({ municipalityId: 1 }), 1)).toBe(true)
@@ -44,9 +49,9 @@ describe("query matchers", () => {
 		expect(matchesMunicipality(row({ municipalityId: 9 }), 1)).toBe(false)
 	})
 	test("search is a trimmed case-insensitive substring, and å is not folded", () => {
-		expect(matchesSearch(row({}), "  hamar ")).toBe(true)
-		expect(matchesSearch(row({}), "RÅDGIVNING")).toBe(true)
-		expect(matchesSearch(row({}), "radgivning")).toBe(false)
+		expect(matchesSearch(row({}), "  hamar ", names)).toBe(true)
+		expect(matchesSearch(row({}), "RÅDGIVNING", names)).toBe(true)
+		expect(matchesSearch(row({}), "radgivning", names)).toBe(false)
 	})
 	test("search finds a row by its kommune, even when name and description don't say it", () => {
 		const gamlevegen = row({
@@ -54,15 +59,26 @@ describe("query matchers", () => {
 			description: "Drop-in-tilbud i Gamlevegen 101",
 			municipalityName: "Lillehammer",
 		})
-		expect(matchesSearch(gamlevegen, "lillehammer")).toBe(true)
-		expect(matchesSearch(row({ municipalityName: null }), "lillehammer")).toBe(false)
+		expect(matchesSearch(gamlevegen, "lillehammer", names)).toBe(true)
+		expect(matchesSearch(row({ municipalityName: null }), "lillehammer", names)).toBe(false)
+	})
+	test("search finds a shared service by a kommune it serves, not only by its home", () => {
+		const krisesenter = row({
+			name: "Gjøvik Krisesenter",
+			municipalityName: "Gjøvik",
+			servedMunicipalityIds: [2],
+		})
+		expect(matchesSearch(krisesenter, "nordre land", names)).toBe(true)
+		expect(matchesSearch(krisesenter, "gjøvik", names)).toBe(true)
+		expect(matchesSearch(krisesenter, "lillehammer", names)).toBe(false)
+		expect(matchesSearch(row({ servedMunicipalityIds: [99] }), "nordre land", names)).toBe(false)
 	})
 	test("search treats the vei and veg spellings as one, so Gamleveien finds Gamlevegen", () => {
 		const gamlevegen = row({ name: "Lavterskeltilbud Gamlevegen 101" })
-		expect(matchesSearch(gamlevegen, "gamleveien")).toBe(true)
-		expect(matchesSearch(gamlevegen, "Gamlevei")).toBe(true)
-		expect(matchesSearch(row({ name: "Storgata 9B" }), "gamleveien")).toBe(false)
-		expect(matchesSearch(row({ description: "veiledning" }), "veiledning")).toBe(true)
+		expect(matchesSearch(gamlevegen, "gamleveien", names)).toBe(true)
+		expect(matchesSearch(gamlevegen, "Gamlevei", names)).toBe(true)
+		expect(matchesSearch(row({ name: "Storgata 9B" }), "gamleveien", names)).toBe(false)
+		expect(matchesSearch(row({ description: "veiledning" }), "veiledning", names)).toBe(true)
 	})
 	test("order is local first, then name (nb collation), then id", () => {
 		const rows = [
@@ -92,6 +108,7 @@ describe("applyFilters", () => {
 		["Egenskaper are all-of", { features: ["lavterskel", "dognapent"] }, []],
 		["Pris drops rows with no stated cost", { costs: ["free"] }, [5]],
 		["search narrows", { search: "c" }, [3]],
+		["search reaches a kommune the row only serves", { search: "ringsaker" }, [4]],
 		[
 			"groups AND together",
 			{ municipalities: ["0301"], categories: ["rus"], features: ["lavterskel"] },
