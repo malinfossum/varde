@@ -270,5 +270,6 @@ A Dependabot bump of `zod` can change the exported schemas. The snapshot test th
 purpose: run `npm run schema` in that PR and commit the result.
 
 The `overrides` in `package.json` give cheerio 1.2.0 the patched parse5 and css-what, since it
-still asks for older majors. They apply to that version only. Delete the block when cheerio moves
-past 1.2.0.
+still asks for older majors. They stop applying when cheerio is bumped, so run
+`npm ls parse5 css-what` in that PR. Both at 8.1.1 and 8.1.0 or later: delete the block. If not:
+move the key to the new cheerio version.
