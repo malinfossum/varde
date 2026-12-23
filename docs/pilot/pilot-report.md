@@ -223,7 +223,7 @@ Found 38 of 140 key rows in the key kommuner. A row counts as found while its un
 - Row 348 in 3405, Psykisk helse- og rusteam, Lillehammer kommune. Lost at verify (no unit): fetched, no unit id. Website: `https://lillehammer.kommune.no/helse-og-velferd/psykisk-helse-og-rus/om-psykisk-helse-og-rus/kontaktinformasjon/`
 - Row 349 in 3405, Psykososialt kriseteam, Lillehammer kommune. Lost at verify (no unit): fetched, no unit id. Website: `https://lillehammer.kommune.no/helse-og-velferd/psykisk-helse-og-rus/om-psykisk-helse-og-rus/kontaktinformasjon/`
 - Row 350 in 3405, FACT Sør-Gudbrandsdal. Lost at discover: sykehuset-innlandet.no is known, but discover lists no page at this address. Website: `https://www.sykehuset-innlandet.no/avdelinger/dps-lillehammer/fact-sor-gudbrandsdal/`
-- Row 20 in 3407, Nav Gjøvik. Lost at discover: nav.no is known, but discover lists no page at this address. Website: `https://www.nav.no`
+- Row 20 in 3407, Nav Gjøvik. Lost at verify (no unit): fetched, no unit id. Website: `https://www.nav.no/kontor/nav-gjovik`
 - Row 21 in 3407, Gjøvik Krisesenter IKS. Lost at extract: no values extracted. Website: `https://www.krisesenteret-gjovik.no`
 - Row 22 in 3407, Jobbhus Gjøvik. Lost at discover: in the sitemap, but the path words filtered it out. Website: `https://www.gjovik.kommune.no/jobbhus/jeg-onsker-jobb/`
 - Row 320 in 3407, Blå Kors gatenært Gjøvik (Kafe Kampen). Lost at fetch: not fetched: the server answered with an error (HTTP 403). Website: `https://www.blakors.no/gatenaert/kampen/`
@@ -863,7 +863,7 @@ Nav Lillehammer-Gausdal
 ### Row 101, openingHours, in 3411
 
 - Unit: `org:994011073`
-- Key value: `Mandag 12:00–14:00, onsdag 12:00–14:00, fredag 10:00–12:00`
+- Key value: `Drop-in mandag og onsdag 12:00–13:00, fredag 10:00–11:00. Telefontid hverdager 09:00–15:00`
 - Pipeline value: `Mandag kl. 12:00–14:00, Onsdag kl. 12:00–14:00, Fredag kl. 10:00–12:00`
 - Source: `https://www.nav.no/kontor/nav-ringsaker`
 - Proposed ruling: none
