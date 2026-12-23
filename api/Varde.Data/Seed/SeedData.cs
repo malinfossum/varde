@@ -114,6 +114,10 @@ public static class SeedData
     // seeded field still matched the office page.
     private static readonly DateOnly VerifiedRow211 = new(2026, 11, 9);
 
+    // Rows 20 (Nav Gjøvik) and 101 (Nav Ringsaker) got a full re-read on 23.12.2026, after both
+    // offices changed their drop-in hours (docs/seed-data-nav-hours.md).
+    private static readonly DateOnly VerifiedNavHours = new(2026, 12, 23);
+
     // Lillehammer's Psykisk helse og rus as one service area (docs/seed-data-lillehammer-phr.md,
     // read 21.12.2026): the parent row 347 and the new rows 348-350.
     private static readonly DateTime SeededAtLillehammerPhr = new(2026, 12, 21, 0, 0, 0, DateTimeKind.Utc);
@@ -421,10 +425,12 @@ public static class SeedData
                 Id = 20,
                 Name = "Nav Gjøvik",
                 MunicipalityId = Gjovik,
-                Address = "Parkgata 10 A, 2815 Gjøvik",
+                // The kommune page prints postcode 2815, nav.no prints 2821. nav.no wins (see row
+                // 101), and Kartverket's address register has 2821 too.
+                Address = "Parkgata 10 A, 2821 Gjøvik",
                 Phone = "55 55 33 33",
-                Website = "https://www.nav.no",
-                LastVerified = Verified,
+                Website = "https://www.nav.no/kontor/nav-gjovik",
+                LastVerified = VerifiedNavHours,
                 CreatedAt = SeededAt,
                 UpdatedAt = SeededAt,
             },
@@ -510,7 +516,7 @@ public static class SeedData
                 Address = "Nordåsvegen 4, 2382 Brumunddal",
                 Phone = "55 55 33 33",
                 Website = "https://www.nav.no/kontor/nav-ringsaker",
-                LastVerified = Verified,
+                LastVerified = VerifiedNavHours,
                 CreatedAt = SeededAt,
                 UpdatedAt = SeededAt,
             },
@@ -2579,15 +2585,15 @@ public static class SeedData
                 ResourceId = 20,
                 LanguageCode = "nb",
                 Description = "Nav-kontoret for innbyggere i Gjøvik, med oppfølging innen økonomi, arbeid, bolig og sosiale tjenester. Du kan komme innom i drop-in-tiden eller avtale time.",
-                OpeningHours = "Hverdager 09:00–15:00",
+                OpeningHours = "Drop-in mandag, onsdag og fredag 09:00–11:00. Telefontid hverdager 09:00–15:00",
             },
             new ResourceTranslation
             {
                 Id = 40,
                 ResourceId = 20,
                 LanguageCode = "en",
-                Description = "The Nav office for people living in Gjøvik, offering support with money, work, housing and social services. You can drop in during open hours or book an appointment.",
-                OpeningHours = "Weekdays 09:00–15:00",
+                Description = "The Nav office for people living in Gjøvik, offering support with money, work, housing and social services. You can come without an appointment during drop-in hours, or book a time in advance.",
+                OpeningHours = "Drop-in Monday, Wednesday and Friday 09:00–11:00. Phone hours weekdays 09:00–15:00",
             },
             new ResourceTranslation
             {
@@ -2627,7 +2633,7 @@ public static class SeedData
                 ResourceId = 101,
                 LanguageCode = "nb",
                 Description = "Nav-kontoret for innbyggere i Ringsaker, med hjelp til økonomisk sosialhjelp, arbeid, bolig og andre sosiale tjenester. Du kan møte opp uten avtale i drop-in-tiden, eller avtale time på forhånd.",
-                OpeningHours = "Mandag 12:00–14:00, onsdag 12:00–14:00, fredag 10:00–12:00",
+                OpeningHours = "Drop-in mandag og onsdag 12:00–13:00, fredag 10:00–11:00. Telefontid hverdager 09:00–15:00",
             },
             new ResourceTranslation
             {
@@ -2635,7 +2641,7 @@ public static class SeedData
                 ResourceId = 101,
                 LanguageCode = "en",
                 Description = "The Nav office for people living in Ringsaker, offering help with financial assistance, work, housing and other social services. You can come without an appointment during drop-in hours, or book a time in advance.",
-                OpeningHours = "Monday 12:00–14:00, Wednesday 12:00–14:00, Friday 10:00–12:00",
+                OpeningHours = "Drop-in Monday and Wednesday 12:00–13:00, Friday 10:00–11:00. Phone hours weekdays 09:00–15:00",
             },
             new ResourceTranslation
             {

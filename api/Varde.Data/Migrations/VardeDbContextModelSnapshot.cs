@@ -716,17 +716,17 @@ namespace Varde.Data.Migrations
                         new
                         {
                             Id = 20,
-                            Address = "Parkgata 10 A, 2815 Gjøvik",
+                            Address = "Parkgata 10 A, 2821 Gjøvik",
                             CreatedAt = new DateTime(2026, 8, 17, 0, 0, 0, 0, DateTimeKind.Utc),
                             IsAlwaysOpen = false,
                             IsLowThreshold = false,
                             IsNational = false,
-                            LastVerified = new DateOnly(2026, 8, 13),
+                            LastVerified = new DateOnly(2026, 12, 23),
                             MunicipalityId = 3,
                             Name = "Nav Gjøvik",
                             Phone = "55 55 33 33",
                             UpdatedAt = new DateTime(2026, 8, 17, 0, 0, 0, 0, DateTimeKind.Utc),
-                            Website = "https://www.nav.no"
+                            Website = "https://www.nav.no/kontor/nav-gjovik"
                         },
                         new
                         {
@@ -803,7 +803,7 @@ namespace Varde.Data.Migrations
                             IsAlwaysOpen = false,
                             IsLowThreshold = false,
                             IsNational = false,
-                            LastVerified = new DateOnly(2026, 8, 13),
+                            LastVerified = new DateOnly(2026, 12, 23),
                             MunicipalityId = 4,
                             Name = "Nav Ringsaker",
                             Phone = "55 55 33 33",
@@ -4936,15 +4936,15 @@ namespace Varde.Data.Migrations
                             Id = 39,
                             Description = "Nav-kontoret for innbyggere i Gjøvik, med oppfølging innen økonomi, arbeid, bolig og sosiale tjenester. Du kan komme innom i drop-in-tiden eller avtale time.",
                             LanguageCode = "nb",
-                            OpeningHours = "Hverdager 09:00–15:00",
+                            OpeningHours = "Drop-in mandag, onsdag og fredag 09:00–11:00. Telefontid hverdager 09:00–15:00",
                             ResourceId = 20
                         },
                         new
                         {
                             Id = 40,
-                            Description = "The Nav office for people living in Gjøvik, offering support with money, work, housing and social services. You can drop in during open hours or book an appointment.",
+                            Description = "The Nav office for people living in Gjøvik, offering support with money, work, housing and social services. You can come without an appointment during drop-in hours, or book a time in advance.",
                             LanguageCode = "en",
-                            OpeningHours = "Weekdays 09:00–15:00",
+                            OpeningHours = "Drop-in Monday, Wednesday and Friday 09:00–11:00. Phone hours weekdays 09:00–15:00",
                             ResourceId = 20
                         },
                         new
@@ -4984,7 +4984,7 @@ namespace Varde.Data.Migrations
                             Id = 45,
                             Description = "Nav-kontoret for innbyggere i Ringsaker, med hjelp til økonomisk sosialhjelp, arbeid, bolig og andre sosiale tjenester. Du kan møte opp uten avtale i drop-in-tiden, eller avtale time på forhånd.",
                             LanguageCode = "nb",
-                            OpeningHours = "Mandag 12:00–14:00, onsdag 12:00–14:00, fredag 10:00–12:00",
+                            OpeningHours = "Drop-in mandag og onsdag 12:00–13:00, fredag 10:00–11:00. Telefontid hverdager 09:00–15:00",
                             ResourceId = 101
                         },
                         new
@@ -4992,7 +4992,7 @@ namespace Varde.Data.Migrations
                             Id = 46,
                             Description = "The Nav office for people living in Ringsaker, offering help with financial assistance, work, housing and other social services. You can come without an appointment during drop-in hours, or book a time in advance.",
                             LanguageCode = "en",
-                            OpeningHours = "Monday 12:00–14:00, Wednesday 12:00–14:00, Friday 10:00–12:00",
+                            OpeningHours = "Drop-in Monday and Wednesday 12:00–13:00, Friday 10:00–11:00. Phone hours weekdays 09:00–15:00",
                             ResourceId = 101
                         },
                         new
