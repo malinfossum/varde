@@ -30,11 +30,11 @@ describe("the other kommuner a service covers", () => {
 	test("stand under its own kommune, in alphabetical order", () => {
 		show(krisesenter())
 		expect(screen.getByText("Gjøvik")).toBeInTheDocument()
-		expect(screen.getByText("Dekker blant annet Hamar og Lillehammer")).toBeInTheDocument()
+		expect(screen.getByText("Dekker også Hamar og Lillehammer")).toBeInTheDocument()
 	})
 	test("are written in English on the English site", () => {
 		show(krisesenter(), "en")
-		expect(screen.getByText("Covers Hamar and Lillehammer, among others")).toBeInTheDocument()
+		expect(screen.getByText("Also covers Hamar and Lillehammer")).toBeInTheDocument()
 	})
 	test("leave out its own kommune, and the line goes when nothing is left", () => {
 		show(krisesenter({ servedMunicipalityIds: [3] }))
@@ -42,7 +42,7 @@ describe("the other kommuner a service covers", () => {
 	})
 	test("an id that is not in the place file is skipped", () => {
 		show(krisesenter({ servedMunicipalityIds: [1, 9999] }))
-		expect(screen.getByText("Dekker blant annet Hamar")).toBeInTheDocument()
+		expect(screen.getByText("Dekker også Hamar")).toBeInTheDocument()
 	})
 	test("never stand on a national service, which covers them all", () => {
 		render(
@@ -64,6 +64,6 @@ describe("the other kommuner a service covers", () => {
 				</PageDataContext.Provider>
 			</LanguageProvider>
 		)
-		expect(screen.getByText("Dekker blant annet Hamar og Lillehammer")).toBeInTheDocument()
+		expect(screen.getByText("Dekker også Hamar og Lillehammer")).toBeInTheDocument()
 	})
 })
