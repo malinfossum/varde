@@ -9,8 +9,8 @@ import { safeChatUrl } from "../services/helplines.ts"
 import { metaDescription } from "../services/site.ts"
 import { serviceTitle } from "../services/titles.ts"
 import type { ResourceDto } from "../types/api.ts"
-import { AlsoCovers } from "./AlsoCovers.tsx"
 import { ContactTiles } from "./ContactTiles.tsx"
+import { CoveredKommuner } from "./CoveredKommuner.tsx"
 import { DetailActions } from "./DetailActions.tsx"
 import { ErrorState } from "./ErrorState.tsx"
 import { ArrowLeftIcon } from "./icons.tsx"
@@ -162,7 +162,7 @@ export function ResourceDetail({ id, arrival = 0 }: { id: number; arrival?: numb
 							<p className="text-muted">
 								{resource.isNational ? t("detail.nationalService") : resource.municipalityName}
 							</p>
-							<AlsoCovers resource={resource} />
+							<CoveredKommuner resource={resource} />
 						</div>
 						{family.parent && (
 							<p className="text-sm text-muted">

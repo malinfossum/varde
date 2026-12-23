@@ -65,7 +65,7 @@
 	"badge.cost.paid": "Koster penger",
 	"card.hours": "Åpningstider",
 	"card.lastVerified": "Sist bekreftet",
-	"card.alsoCovers": "Dekker også {names}",
+	"card.covers": "Dekker blant annet {names}",
 	"card.fallback": "Vises på norsk – engelsk oversettelse mangler",
 	"card.call": "Ring",
 	"card.details": "Detaljer",

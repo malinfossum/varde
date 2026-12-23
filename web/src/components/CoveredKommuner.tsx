@@ -9,8 +9,9 @@ const NAMES = new Map(places.map((place) => [place.id, place.name]))
 const collator = new Intl.Collator("nb")
 
 // The other kommuner a shared service covers. Without it, a search for Nordre Land shows a
-// krisesenter in Gjøvik and doesn't say why.
-export function AlsoCovers({ resource }: { resource: ResourceDto }) {
+// krisesenter in Gjøvik and doesn't say why. It says "among others", because the data only names the
+// kommuner Varde has, and many of these services cover more.
+export function CoveredKommuner({ resource }: { resource: ResourceDto }) {
 	const t = useTranslation()
 	const { lang } = useLanguage()
 	const names = resource.servedMunicipalityIds
@@ -18,7 +19,7 @@ export function AlsoCovers({ resource }: { resource: ResourceDto }) {
 		.map((id) => NAMES.get(id))
 		.filter((name) => name !== undefined)
 		.sort(collator.compare)
-	if (names.length === 0) return null
+	if (resource.isNational || names.length === 0) return null
 	const list = new Intl.ListFormat(lang).format(names)
-	return <p className="text-sm text-muted">{fill(t("card.alsoCovers"), { names: list })}</p>
+	return <p className="text-sm text-muted">{fill(t("card.covers"), { names: list })}</p>
 }

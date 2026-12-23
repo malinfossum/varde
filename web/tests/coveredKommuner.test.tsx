@@ -26,23 +26,35 @@ const show = (resource: ResourceDto, lang: Lang = "nb") =>
 		</LanguageProvider>
 	)
 
-describe("the kommuner a service also covers", () => {
+describe("the other kommuner a service covers", () => {
 	test("stand under its own kommune, in alphabetical order", () => {
 		show(krisesenter())
 		expect(screen.getByText("Gjøvik")).toBeInTheDocument()
-		expect(screen.getByText("Dekker også Hamar og Lillehammer")).toBeInTheDocument()
+		expect(screen.getByText("Dekker blant annet Hamar og Lillehammer")).toBeInTheDocument()
 	})
 	test("are written in English on the English site", () => {
 		show(krisesenter(), "en")
-		expect(screen.getByText("Also covers Hamar and Lillehammer")).toBeInTheDocument()
+		expect(screen.getByText("Covers Hamar and Lillehammer, among others")).toBeInTheDocument()
 	})
 	test("leave out its own kommune, and the line goes when nothing is left", () => {
 		show(krisesenter({ servedMunicipalityIds: [3] }))
-		expect(screen.queryByText(/Dekker også/)).toBeNull()
+		expect(screen.queryByText(/Dekker/)).toBeNull()
 	})
 	test("an id that is not in the place file is skipped", () => {
 		show(krisesenter({ servedMunicipalityIds: [1, 9999] }))
-		expect(screen.getByText("Dekker også Hamar")).toBeInTheDocument()
+		expect(screen.getByText("Dekker blant annet Hamar")).toBeInTheDocument()
+	})
+	test("never stand on a national service, which covers them all", () => {
+		render(
+			<LanguageProvider lang="nb">
+				<PageDataContext.Provider
+					value={{ lang: "nb", resource: krisesenter({ isNational: true }) }}
+				>
+					<ResourceDetail id={21} />
+				</PageDataContext.Provider>
+			</LanguageProvider>
+		)
+		expect(screen.queryByText(/Dekker/)).toBeNull()
 	})
 	test("stand on the service's own page too", () => {
 		render(
@@ -52,6 +64,6 @@ describe("the kommuner a service also covers", () => {
 				</PageDataContext.Provider>
 			</LanguageProvider>
 		)
-		expect(screen.getByText("Dekker også Hamar og Lillehammer")).toBeInTheDocument()
+		expect(screen.getByText("Dekker blant annet Hamar og Lillehammer")).toBeInTheDocument()
 	})
 })

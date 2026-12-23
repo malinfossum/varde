@@ -1,7 +1,7 @@
 import { useTranslation } from "../i18n/LanguageProvider.tsx"
 import { telHref } from "../services/emergency.ts"
 import type { ResourceDto } from "../types/api.ts"
-import { AlsoCovers } from "./AlsoCovers.tsx"
+import { CoveredKommuner } from "./CoveredKommuner.tsx"
 import { Link } from "./Link.tsx"
 import { ResourceBadges } from "./ResourceBadges.tsx"
 
@@ -35,7 +35,7 @@ export function ResourceCard({
 							resource.municipalityName
 						)}
 					</p>
-					<AlsoCovers resource={resource} />
+					<CoveredKommuner resource={resource} />
 				</div>
 			)}
 			{resource.isFallbackTranslation && <p className="text-sm text-muted">{t("card.fallback")}</p>}
