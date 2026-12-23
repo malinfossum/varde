@@ -1,6 +1,6 @@
 # Seed data: new drop-in hours at Nav Ringsaker and Nav Gjøvik
 
-**Read 23.12.2026** with curl and a local tag strip. Both offices have changed their drop-in hours since I seeded them, so the cards sent people to a closed door. Times inside « » are quoted the way the source printed them. The seed writes them with a colon and an en dash.
+**Read 23.12.2026** with curl and a local tag strip. Both cards sent people to a closed door. Nav Ringsaker changed its drop-in hours on 23.11.2026. Nav Gjøvik's card showed the phone hours as opening hours from the start, and the office has also changed its drop-in hours since October. The independent check is in docs/verification/seed-data-nav-hours-check.md. Times inside « » are quoted the way the source printed them. The seed writes them with a colon and an en dash.
 
 ## Sources
 
@@ -30,7 +30,7 @@
 ## Row 20, Nav Gjøvik
 
 - Hours (GK): «Mandag, onsdag og fredag klokka 9:00–11:00». NAV-G has the same, and «Kun timeavtale» on Tuesday and Thursday.
-- The old value, weekdays 09:00–15:00, was the phone hours. The description talks about drop-in, so the card read as if the door was open all day.
+- The old value, weekdays 09:00–15:00, was the phone hours. The description talks about drop-in, so the card read as if the door was open all day. In October both pages had drop-in Monday and Wednesday 12:00–14:00 and Friday 10:00–12:00, so those hours have changed too.
 - Phone hours (GK): «55 55 33 33 (åpningstid hverdager 9:00 -15:00)».
 - Postcode: GK prints 2815, NAV-G and KV have 2821. nav.no is the office's own page, so it wins, as it did for rows 101 and 113.
 - Website: the office has its own page, so the card links there and not to the front page of nav.no.

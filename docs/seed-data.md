@@ -180,6 +180,7 @@ Rows whose Notes flag a genuine conflict between two official sources, or an amb
 - **en:** Medical care, examination and forensic evidence collection for people who have experienced rape or sexual assault. You can get in touch without having reported it to the police.
 
 ### 20. Nav Gjøvik
+*SUPERSEDED 23.12.2026: the hours and the English description now come from docs/seed-data-nav-hours.md. The lines below are the original text.*
 - **nb:** Nav-kontoret for innbyggere i Gjøvik, med oppfølging innen økonomi, arbeid, bolig og sosiale tjenester. Du kan komme innom i drop-in-tiden eller avtale time.
 - **en:** The Nav office for people living in Gjøvik, offering support with money, work, housing and social services. You can drop in during open hours or book an appointment.
 - **hours-nb:** Hverdager 09:00–15:00

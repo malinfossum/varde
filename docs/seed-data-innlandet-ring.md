@@ -49,6 +49,7 @@ Services that already exist in `seed-data.md` and simply also cover one of the f
 ## Descriptions
 
 ### 101. Nav Ringsaker
+*SUPERSEDED 23.12.2026: the hours now come from docs/seed-data-nav-hours.md. The lines below are the original text.*
 - **nb:** Nav-kontoret for innbyggere i Ringsaker, med hjelp til økonomisk sosialhjelp, arbeid, bolig og andre sosiale tjenester. Du kan møte opp uten avtale i drop-in-tiden, eller avtale time på forhånd.
 - **en:** The Nav office for people living in Ringsaker, offering help with financial assistance, work, housing and other social services. You can come without an appointment during drop-in hours, or book a time in advance.
 - **hours-nb:** Mandag 12.00-14.00, onsdag 12.00-14.00, fredag 10.00-12.00

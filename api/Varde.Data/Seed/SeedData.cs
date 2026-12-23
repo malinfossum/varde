@@ -87,6 +87,10 @@ namespace Varde.Data.Seed;
 /// Nav Lillehammer-regionen (23.12.2026): docs/seed-data-nav-lillehammer.md adds row 365. Lillehammer
 /// was the only kommune in Varde without a Nav office.
 ///
+/// New hours at Nav Ringsaker and Nav Gjøvik (23.12.2026): docs/seed-data-nav-hours.md, checked in
+/// docs/verification/seed-data-nav-hours-check.md, overrides the opening hours of rows 20 and 101, and
+/// row 20's address, website and English description.
+///
 /// LastVerified moves only when a pass re-reads every seeded field of a row (04.11.2026). The C1
 /// re-read and the lavterskel reconcile read only some fields, so their rows keep the date of
 /// their last full read.
@@ -114,8 +118,8 @@ public static class SeedData
     // seeded field still matched the office page.
     private static readonly DateOnly VerifiedRow211 = new(2026, 11, 9);
 
-    // Rows 20 (Nav Gjøvik) and 101 (Nav Ringsaker) got a full re-read on 23.12.2026, after both
-    // offices changed their drop-in hours (docs/seed-data-nav-hours.md).
+    // Rows 20 (Nav Gjøvik) and 101 (Nav Ringsaker) got a full re-read on 23.12.2026: Ringsaker had
+    // changed its drop-in hours, and Gjøvik's card showed its phone hours (docs/seed-data-nav-hours.md).
     private static readonly DateOnly VerifiedNavHours = new(2026, 12, 23);
 
     // Lillehammer's Psykisk helse og rus as one service area (docs/seed-data-lillehammer-phr.md,
