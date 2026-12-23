@@ -73,6 +73,33 @@ describe("query matchers", () => {
 		expect(matchesSearch(krisesenter, "lillehammer", names)).toBe(false)
 		expect(matchesSearch(row({ servedMunicipalityIds: [99] }), "nordre land", names)).toBe(false)
 	})
+	test("search matches each word on its own, so a service and a served kommune can be combined", () => {
+		const krisesenter = row({
+			name: "Gjøvik Krisesenter",
+			municipalityName: "Gjøvik",
+			servedMunicipalityIds: [2],
+		})
+		expect(matchesSearch(krisesenter, "krisesenter nordre land", names)).toBe(true)
+		expect(matchesSearch(krisesenter, "nordre  land krisesenter", names)).toBe(true)
+	})
+	test("search drops a row when one of the words is nowhere in it", () => {
+		expect(matchesSearch(row({}), "nav hamar", names)).toBe(true)
+		expect(matchesSearch(row({}), "nav lillehammer", names)).toBe(false)
+	})
+	test("search skips small words between the ones that count", () => {
+		expect(matchesSearch(row({}), "nav på hamar", names)).toBe(true)
+		expect(matchesSearch(row({}), "NAV at Hamar", names)).toBe(true)
+		expect(matchesSearch(row({}), "på lillehammer", names)).toBe(false)
+	})
+	test("search still looks for a small word when it is all there is", () => {
+		expect(matchesSearch(row({}), "på", names)).toBe(false)
+		expect(matchesSearch(row({ description: "Hjelp på dagtid" }), "på", names)).toBe(true)
+	})
+	test("search reads punctuation as spaces", () => {
+		expect(matchesSearch(row({}), "nav, hamar?", names)).toBe(true)
+		expect(matchesSearch(row({}), "nav hamar.", names)).toBe(true)
+		expect(matchesSearch(row({}), "nav,lillehammer", names)).toBe(false)
+	})
 	test("search treats the vei and veg spellings as one, so Gamleveien finds Gamlevegen", () => {
 		const gamlevegen = row({ name: "Lavterskeltilbud Gamlevegen 101" })
 		expect(matchesSearch(gamlevegen, "gamleveien", names)).toBe(true)

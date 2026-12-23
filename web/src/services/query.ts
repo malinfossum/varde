@@ -17,21 +17,27 @@ export function municipalityNames(
 	return new Map(municipalities.map((m) => [m.id, m.name]))
 }
 
-// A trimmed, case-insensitive substring of the name, the description, the row's kommune or a
-// kommune it serves, so "Lillehammer" finds Lavterskeltilbud Gamlevegen 101 and every kommune a
-// shared krisesenter covers finds the krisesenter. Bokmål writes both "vei" and "veg", so the
+// Words that only join the others ("nav på hamar"). They say nothing about the service, and a row
+// often lacks them, so search skips them unless they are all there is.
+const SMALL_WORDS = new Set(["i", "på", "ved", "for", "og", "in", "at", "and"])
+
+// Every word has to be somewhere in the name, the description, the row's kommune or a kommune it
+// serves, in any order, so "krisesenter nordre land" finds the krisesenter in Gjøvik that serves
+// Nordre Land. A word is a case-insensitive substring. Bokmål writes both "vei" and "veg", so the
 // two spellings count as one: "Gamleveien" finds Gamlevegen. Nothing else is folded (å stays å).
 export function matchesSearch(
 	r: ResourceDto,
 	term: string,
 	names: ReadonlyMap<number, string>
 ): boolean {
-	const needle = searchable(term.trim())
-	if (!needle) return true
+	const typed = searchable(term)
+		.split(/[\s.,;?!]+/)
+		.filter(Boolean)
+	const telling = typed.filter((word) => !SMALL_WORDS.has(word))
+	const words = telling.length > 0 ? telling : typed
 	const served = r.servedMunicipalityIds.map((id) => names.get(id) ?? "")
-	return [r.name, r.description, r.municipalityName ?? "", ...served].some((text) =>
-		searchable(text).includes(needle)
-	)
+	const texts = [r.name, r.description, r.municipalityName ?? "", ...served].map(searchable)
+	return words.every((word) => texts.some((text) => text.includes(word)))
 }
 
 function searchable(text: string): string {
