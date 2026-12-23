@@ -70,7 +70,7 @@ describe("words", () => {
 		expect(finds("på")).toBe(false)
 		expect(finds("på", { description: "Hjelp på dagtid" })).toBe(true)
 		expect(finds("av og til", { description: "Avtale og tilbud" })).toBe(false)
-		expect(finds("av og  til", { description: "Åpent av og til" })).toBe(true)
+		expect(finds("av og  til?", { description: "Åpent av og til" })).toBe(true)
 	})
 	test.each([
 		"nav, hamar?",
@@ -102,6 +102,7 @@ describe("words", () => {
 	test("a blank search finds every row, and one with only punctuation finds none", () => {
 		expect(finds("  ")).toBe(true)
 		expect(finds("?")).toBe(false)
+		expect(finds(".", { description: "Ring oss." })).toBe(false)
 	})
 })
 
@@ -120,7 +121,7 @@ describe("kommune names", () => {
 	test("a kommune Varde does not cover never matches on parts of its name", () => {
 		const nordreLand = { name: "Helsestasjon, Nordre Land", description: "We offer follow-up" }
 		expect(finds("nordre follo", nordreLand)).toBe(false)
-		expect(finds("nordre follo", { description: "For innbyggere i Nordre Follo" })).toBe(true)
+		expect(finds("nordre follo", { description: "For brukere i Nordre Follo" })).toBe(true)
 	})
 	test("a short kommune name matches whole words only", () => {
 		expect(finds("nav gran", { description: "Kvalifiseringsprogrammet" })).toBe(false)
@@ -131,7 +132,20 @@ describe("kommune names", () => {
 		expect(finds("nav sør odal", { servedMunicipalityIds: [3] })).toBe(true)
 		expect(finds("sør-odal", { servedMunicipalityIds: [3] })).toBe(true)
 		expect(finds("elverum-hamar", { name: "DPS Elverum-Hamar" })).toBe(true)
-		expect(finds("elverum hamar", { name: "NAV Hamar" })).toBe(false)
+	})
+	test("two kommuner find the services in either one, as in Sted", () => {
+		expect(finds("nav hamar og gjøvik")).toBe(true)
+		expect(finds("nav gjøvik eller hamar")).toBe(true)
+		expect(finds("nav gjøvik og lillehammer")).toBe(false)
+	})
+	test("a web address or a hyphenated word that holds a kommune name stays one word", () => {
+		expect(finds("hamar.no", { description: "Noen å snakke med" })).toBe(false)
+		expect(finds("hamar.kommune.no", { description: "Se hamar.kommune.no" })).toBe(true)
+		expect(finds("nav i hamar.")).toBe(true)
+	})
+	test("time is read as an ordinary word, since it means appointment", () => {
+		expect(finds("bestille time", { description: "Bestille timeavtale" })).toBe(true)
+		expect(finds("part-time", { description: "Take part, book a time" })).toBe(false)
 	})
 	test("the list holds every kommune Varde covers", () => {
 		for (const place of places) expect(kommuneNames).toContain(place.name)
@@ -145,6 +159,10 @@ describe("named: the whole search stands in the service's name", () => {
 		expect(named("familievernkontoret oslo nord", "Familievernkontoret Nordstrand, Oslo")).toBe(
 			false
 		)
+	})
+	test("a hyphen may be typed as a space, and a half word does not count", () => {
+		expect(named("nav sør odal", "NAV Sør-Odal")).toBe(true)
+		expect(named("senter nord", "Senter Nordstrand")).toBe(false)
 	})
 	test("one word gives no row a head start, so the usual order stays", () => {
 		expect(named("nav", "NAV Hamar")).toBe(false)
