@@ -6,7 +6,7 @@ I score the committed lock and curated files with `npm run score`, against the a
 
 | Rule | Measured | Target | Result |
 |---|---|---|---|
-| 1. Zero wrong values in the key kommuner | 6 wrong. Differ from the key: 46; ruled key stale or right by me: 40 | 0 | fail |
+| 1. Zero wrong values in the key kommuner | 4 wrong. Differ from the key: 46; ruled key stale or right by me: 42 | 0 | fail |
 | 2. At most 1 unit in 10 with a field in review, in all pilot kommuner | 5 of 6 units (83.3%). Waiting for their inclusion answer, not counted: 2544 | at most 1 in 10 | fail |
 | 3. At least 9 in 10 key rows found in the key kommuner | 38 of 140 (27.1%) | at least 126 of 140 | fail |
 | 4. Lavterskel badges match the key, apart from the rows I decide once | rows that differ: none | none | pass |
@@ -14,7 +14,7 @@ I score the committed lock and curated files with `npm run score`, against the a
 
 Overall: **not passed yet**.
 
-Done when every disagreement has my ruling and every sampled field my check: disagreements ruled by me 44 of 46; sampled fields checked by me 5 of 5. Left to check by hand in the kommuner that block ClaudeBot: 0.
+Done when every disagreement has my ruling and every sampled field my check: disagreements ruled by me 46 of 46; sampled fields checked by me 5 of 5. Left to check by hand in the kommuner that block ClaudeBot: 0.
 
 ## 2. Per kommune
 
@@ -277,7 +277,7 @@ Found 38 of 140 key rows in the key kommuner. A row counts as found while its un
 
 ## 6. Disagreements
 
-46 accepted values differ from the key. 44 have my ruling, and 0 wait for a check by hand.
+46 accepted values differ from the key. 46 have my ruling, and 0 wait for a check by hand.
 
 ### Row 241, website, in 0301
 
@@ -841,7 +841,7 @@ Lillehammer Røde Kors
 - Pipeline value: `Mandag kl. 12:00–14:00, Tirsdag kl. 12:00–14:00, Onsdag kl. 12:00–14:00, Torsdag kl. 12:00–14:00, Fredag kl. 10:00–12:00`
 - Source: `https://www.nav.no/kontor/nav-lillehammer-gausdal`
 - Proposed ruling: none
-- My ruling: none yet
+- My ruling: right. Live page 23.12.2026: the same drop-in hours, Monday to Thursday 12:00–14:00 and Friday 10:00–12:00. The key adds the phone hours of Nav's national line. Same hours written differently.
 
 No quote: the value comes from a register.
 
@@ -852,7 +852,7 @@ No quote: the value comes from a register.
 - Pipeline value: `https://www.nav.no/kontor/nav-lillehammer-gausdal`
 - Source: `https://www.nav.no/kontor/nav-lillehammer-gausdal`
 - Proposed ruling: none
-- My ruling: none yet
+- My ruling: right. Nav renamed the office from Nav Lillehammer-Gausdal. On 23.12.2026 the pipeline's older address redirects to the key's page, so both reach the office.
 
 Quotes:
 
