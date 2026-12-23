@@ -37,12 +37,11 @@ describe("facetCounts: the list each option would give if ticked, every other ti
 	})
 
 	test("search narrows every count", () => {
-		// "e" is in the name of row 5 and in Ringsaker, which the shared krisesenter serves.
-		expect(facetCounts(rows, f({ search: "e" }), places).national).toEqual({
-			include: 2,
-			exclude: 1,
-			only: 1,
-		})
+		// Row 5, a national one, is named E. "ringsak" starts Ringsaker, which the shared krisesenter
+		// serves.
+		const national = (search: string) => facetCounts(rows, f({ search }), places).national
+		expect(national("e")).toEqual({ include: 1, exclude: 0, only: 1 })
+		expect(national("ringsak")).toEqual({ include: 1, exclude: 1, only: 0 })
 	})
 
 	test("Lavterskeltilbud has no category count", () => {

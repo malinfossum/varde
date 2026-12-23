@@ -140,9 +140,20 @@ describe("kommune names", () => {
 		expect(finds("sør-odal", { servedMunicipalityIds: [3] })).toBe(true)
 		expect(finds("elverum-hamar", { name: "DPS Elverum-Hamar" })).toBe(true)
 	})
+	test("a loose word matches a kommune name only from the start of a word in it", () => {
+		const shared = {
+			name: "Fontenehuset",
+			municipalityName: "Ringsaker",
+			servedMunicipalityIds: [2],
+		}
+		expect(finds("nordre aker", shared)).toBe(false)
+		expect(finds("ringsak", shared)).toBe(true)
+		expect(finds("fontenehuset land", shared)).toBe(true)
+	})
 	test("the word kommune after a name adds nothing to it", () => {
 		expect(finds("hamar kommune")).toBe(true)
 		expect(finds("nav hamar municipality")).toBe(true)
+		expect(finds("hamar og gjøvik kommuner")).toBe(true)
 		expect(finds("kommune", { description: "Rådgivning" })).toBe(false)
 	})
 	test("two kommuner find the services in either one, as in Sted", () => {

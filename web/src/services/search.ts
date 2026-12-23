@@ -8,7 +8,8 @@ import type { MunicipalityDto, ResourceDto } from "../types/api.ts"
 // 23.12.2026), in Norwegian and without the fylke that tells the two Herøy and the two Våler apart.
 //
 // Every other word has to be somewhere in the name, the description or a kommune, in any order. It is
-// a case-insensitive substring, because Norwegian joins words: "vakt" finds barnevernvakt.
+// a case-insensitive substring, because Norwegian joins words: "vakt" finds barnevernvakt. In a
+// kommune it has to start a word, so "ringsak" finds Ringsaker, but "aker" in "nordre aker" doesn't.
 
 export type TextSearch = {
 	matches: (r: ResourceDto) => boolean
@@ -62,7 +63,7 @@ const SMALL_WORDS = new Set([
 ])
 
 // After a kommune name these say nothing more: "hamar kommune" is everything in Hamar.
-const KOMMUNE_WORDS = new Set(["kommune", "municipality"])
+const KOMMUNE_WORDS = new Set(["kommune", "kommuner", "municipality", "municipalities"])
 
 const EVERY_ROW: TextSearch = { matches: () => true, named: () => false }
 const NO_ROW: TextSearch = { matches: () => false, named: () => false }
@@ -90,12 +91,20 @@ export function textSearch(term: string, municipalities: readonly MunicipalityDt
 	const isPhrase = phrase.trim().includes(" ")
 	return {
 		matches: (r) => {
-			const served = r.servedMunicipalityIds.map((id) => names.get(id) ?? "")
-			const texts = [r.name, r.description, r.municipalityName ?? "", ...served]
+			const texts = [r.name, r.description]
+			const places = [r.municipalityName, ...r.servedMunicipalityIds.map((id) => names.get(id))]
+				.filter((name) => name != null)
+				.map(spaced)
+			const inPlace =
+				kommuner.length === 0 ||
+				[...places, ...texts.map(spaced)].some((text) => kommuner.some((k) => text.includes(k)))
 			return (
-				(kommuner.length === 0 ||
-					texts.map(spaced).some((text) => kommuner.some((kommune) => text.includes(kommune)))) &&
-				words.every((word) => texts.some((text) => searchable(text).includes(word)))
+				inPlace &&
+				words.every(
+					(word) =>
+						texts.some((text) => searchable(text).includes(word)) ||
+						places.some((place) => place.includes(spaced(word).trimEnd()))
+				)
 			)
 		},
 		named: (r) => isPhrase && spaced(r.name).includes(phrase),
