@@ -22,12 +22,17 @@ test.each([
 const known = ["Bø", "Hamar", "Kautokeino", "Midt-Telemark", "Nordre Land", "Stange", "Våler"]
 
 test("a town gets its kommuner, and a covered one goes to Sted with its number", () => {
-	const { towns, aliases } = townFiles([map("1691", "Dokka", "3448", "Nordre Land")], known, [
-		{ number: "3448" },
-	])
+	const { towns, aliases } = townFiles(
+		[map("1691", "Dokka", "3448", "Nordre Land")],
+		known,
+		[{ number: "3448" }],
+		"SSB"
+	)
 	expect(towns).toEqual({ Dokka: ["Nordre Land"] })
-	expect(aliases.map((a) => `${a.number} ${a.alias}`)).toEqual(["3448 Dokka"])
-	expect(townFiles([map("1691", "Dokka", "3448", "Nordre Land")], known, []).aliases).toEqual([])
+	expect(aliases).toEqual([{ alias: "Dokka", number: "3448", source: "SSB" }])
+	expect(
+		townFiles([map("1691", "Dokka", "3448", "Nordre Land")], known, [], "SSB").aliases
+	).toEqual([])
 })
 
 test("a town named like its own kommune is left out, one named like another kommune stays", () => {
@@ -39,7 +44,8 @@ test("a town named like its own kommune is left out, one named like another komm
 			map("2", "Bø", "1867", "Bø"),
 		],
 		known,
-		[]
+		[],
+		"SSB"
 	)
 	expect(towns).toEqual({ Bø: ["Midt-Telemark"] })
 })
@@ -51,8 +57,9 @@ test("two towns with one name are joined, and a kommune loses its fylke and othe
 			map("2", "Rød", "5612", "Guovdageaidnu - Kautokeino"),
 		],
 		known,
-		[]
+		[],
+		"SSB"
 	)
 	expect(towns).toEqual({ Rød: ["Kautokeino", "Våler"] })
-	expect(() => townFiles([map("1", "X", "9999", "Ukjent")], known, [])).toThrow("Ukjent")
+	expect(() => townFiles([map("1", "X", "9999", "Ukjent")], known, [], "SSB")).toThrow("Ukjent")
 })

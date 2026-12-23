@@ -45,12 +45,14 @@ function spaced(text: string): string {
 // "time" is also Norwegian for appointment, so Time is searched as an ordinary word.
 const ORDINARY_WORDS = new Set(["Time"].map(spaced))
 
-// Towns that are also everyday words. Such a name is the town only when it is the whole search, so
-// "gata" finds Stange but "hjelp på gata" doesn't.
-const EVERYDAY_TOWNS = new Set(
+// Towns whose name mostly means something else: an everyday word, or a part of a bigger city that SSB
+// doesn't list ("nordstrand" is Oslo to most, the town is in Giske). Such a name is the town only when
+// it is the whole search, so "gata" finds Stange but "hjelp på gata" doesn't.
+const UNSURE_TOWNS = new Set(
 	[
-		...["Bru", "Bud", "Drag", "Gata", "Herre", "Hylla", "Li", "Reine", "Roa", "Rød", "Tau", "Tomb"],
-		...["Torget", "Tretten", "Våge"],
+		...["Drag", "Fjell", "Gata", "Herre", "Rød", "Ski", "Torget", "Våge", "Øye"],
+		...["Bekkelaget", "Ekeberg", "Frogner", "Hasle", "Hellerud", "Hovin", "Lindeberg"],
+		...["Nordstrand", "Rustad", "Sandvika", "Smestad", "Sofienberg"],
 	].map(spaced)
 )
 
@@ -63,7 +65,7 @@ const PLACES = new Map<string, string[]>([
 	]),
 ])
 const PLACE_NAMES = [...kommuneNames, ...Object.keys(towns)].filter(
-	(name) => !ORDINARY_WORDS.has(spaced(name)) && !EVERYDAY_TOWNS.has(spaced(name))
+	(name) => !ORDINARY_WORDS.has(spaced(name)) && !UNSURE_TOWNS.has(spaced(name))
 )
 
 // The longest name first, so a name that holds another one wins. A hyphen may be typed as a space.
@@ -93,6 +95,19 @@ const SMALL_WORDS = new Set([
 // After a place name these say nothing more: "hamar kommune" is everything in Hamar.
 const KOMMUNE_WORDS = new Set(["kommune", "kommuner", "municipality", "municipalities"])
 
+// "legevakten" names Legevakt too: a word may carry a Norwegian ending on a word in the name.
+const ENDING = /^(?:e|en|et|a|er|ene|r|n|ne|s)$/
+function inName(word: string, name: string): boolean {
+	return (
+		searchable(name).includes(word) ||
+		spaced(name)
+			.split(" ")
+			.some(
+				(part) => part.length > 3 && word.startsWith(part) && ENDING.test(word.slice(part.length))
+			)
+	)
+}
+
 const EVERY_ROW: TextSearch = { matches: () => true, named: () => false }
 const NO_ROW: TextSearch = { matches: () => false, named: () => false }
 
@@ -115,7 +130,11 @@ export function textSearch(term: string, municipalities: readonly MunicipalityDt
 	const words = telling.length === 0 && wanted.length === 0 ? [others.join(" ")] : telling
 
 	const phrase = spaced(term)
-	const everyday = EVERYDAY_TOWNS.has(phrase) ? (PLACES.get(phrase) ?? []) : []
+	const unsure = UNSURE_TOWNS.has(phrase) ? (PLACES.get(phrase) ?? []) : []
+	// What a national service's name has to hold. Next to an unsure town ("legevakt ski") that is the
+	// other words, since the service can't name the town.
+	const service = words.filter((word) => wanted.length > 0 || !UNSURE_TOWNS.has(spaced(word)))
+	const byName = wanted.length > 0 || service.length < words.length ? service : []
 	const names = new Map(municipalities.map((m) => [m.id, m.name]))
 	const isPhrase = phrase.trim().includes(" ")
 	return {
@@ -131,11 +150,12 @@ export function textSearch(term: string, municipalities: readonly MunicipalityDt
 						places.some((place) => place.includes(name)) ||
 						(!ORDINARY_WORDS.has(name) && spacedTexts.some((text) => text.includes(name)))
 				)
-			if (isIn(everyday)) return true
+			if (isIn(unsure)) return true
 
-			const nationalByName =
-				r.isNational && words.length > 0 && words.every((word) => searchable(r.name).includes(word))
-			const inPlace = wanted.length === 0 || isIn(wanted) || nationalByName
+			if (r.isNational && byName.length > 0 && byName.every((word) => inName(word, r.name)))
+				return true
+
+			const inPlace = wanted.length === 0 || isIn(wanted)
 			return (
 				inPlace &&
 				words.every(

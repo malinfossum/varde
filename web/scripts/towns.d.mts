@@ -10,5 +10,6 @@ export function townNames(name: string): string[]
 export function townFiles(
 	maps: readonly TownMap[],
 	kommuneNames: readonly string[],
-	places: readonly { number: string }[]
+	places: readonly { number: string }[],
+	source: string
 ): { towns: Record<string, string[]>; aliases: Alias[] }

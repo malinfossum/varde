@@ -38,7 +38,7 @@ describe("the committed place files", () => {
 		expect(aliases).toContainEqual({
 			alias: "Dokka",
 			number: "3448",
-			source: "SSB, KLASS 2945 (tettsteder 2026)",
+			source: expect.stringMatching(/^SSB, KLASS \d+ \(Tettstedsinndeling \d{4}\)$/),
 		})
 	})
 

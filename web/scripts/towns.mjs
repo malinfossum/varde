@@ -8,8 +8,8 @@ import { join } from "node:path"
 import { fileURLToPath, pathToFileURL } from "node:url"
 
 // "Tettstedsinndeling 2026 - Kommuneinndeling 2026".
-const TABLE = "https://data.ssb.no/api/klass/v1/correspondencetables/2945"
-const SOURCE = "SSB, KLASS 2945 (tettsteder 2026)"
+const TABLE_ID = 2945
+const TABLE = `https://data.ssb.no/api/klass/v1/correspondencetables/${TABLE_ID}`
 
 // SSB writes two towns that have grown together as one ("Åmot/Geithus", "Fetsund-Østersund"), and
 // adds a place in parentheses to tell two of the same name apart. A user types one plain name.
@@ -28,7 +28,7 @@ function kommuneName(target, known) {
 	return name
 }
 
-export function townFiles(maps, kommuneNames, places) {
+export function townFiles(maps, kommuneNames, places, source) {
 	const known = new Set(kommuneNames)
 	const covered = new Set(places.map((p) => p.number))
 	const byCode = Map.groupBy(maps, (m) => m.sourceCode)
@@ -43,7 +43,7 @@ export function townFiles(maps, kommuneNames, places) {
 			towns.set(name, [...new Set([...(towns.get(name) ?? []), ...kommuner])].sort())
 			for (const { targetCode: number } of rows) {
 				if (covered.has(number)) {
-					aliases.set(`${number} ${name}`, { alias: name, number, source: SOURCE })
+					aliases.set(`${number} ${name}`, { alias: name, number, source })
 				}
 			}
 		}
@@ -66,11 +66,12 @@ if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) 
 	const read = (name) => JSON.parse(readFileSync(join(dir, name), "utf8"))
 	const response = await fetch(TABLE, { headers: { accept: "application/json" } })
 	if (!response.ok) throw new Error(`${response.status} for ${TABLE}`)
-	const { correspondenceMaps } = await response.json()
+	const { correspondenceMaps, source } = await response.json()
 	const { towns, aliases } = townFiles(
 		correspondenceMaps,
 		read("kommune-names.json"),
-		read("places.json")
+		read("places.json"),
+		`SSB, KLASS ${TABLE_ID} (${source})`
 	)
 	const townLines = Object.entries(towns).map(([n, k]) => `${JSON.stringify(n)}: ${spacedJson(k)}`)
 	writeFileSync(join(dir, "towns.json"), lines("{", townLines, "}"))

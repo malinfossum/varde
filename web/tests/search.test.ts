@@ -205,12 +205,16 @@ describe("town names", () => {
 		expect(finds("bø", { municipalityName: "Bø" })).toBe(true)
 		expect(finds("bø", { municipalityName: "Midt-Telemark" })).toBe(true)
 	})
-	test("a town whose name is an everyday word is a place only when it is the whole search", () => {
+	test("a town whose name mostly means something else is a place only when it is the whole search", () => {
 		const stange = { name: "NAV", description: "Hjelp", municipalityName: "Stange" }
 		expect(finds("Gata ", stange)).toBe(true)
 		expect(finds("hjelp på gata", stange)).toBe(false)
 		expect(finds("rød kors", { name: "Røde Kors Hamar" })).toBe(true)
 		expect(finds("gata", { description: "Et hus i Storgata" })).toBe(true)
+		expect(finds("ski løten", { name: "Frisklivssentral", municipalityName: "Løten" })).toBe(false)
+		const nav = { name: "Nav Grorud", municipalityName: "Oslo" }
+		expect(finds("nav nordstrand oslo", nav)).toBe(false)
+		expect(finds("nav nordstrand oslo", { ...nav, name: "Nav Nordstrand" })).toBe(true)
 	})
 	test("ålgård is partly in Time, but the word time in a text is not that kommune", () => {
 		expect(finds("ålgård", { description: "Book a time" })).toBe(false)
@@ -234,11 +238,16 @@ describe("national services", () => {
 	test("one is found next to a place when the other words stand in its name", () => {
 		expect(finds("legevakt hamar", legevakt)).toBe(true)
 		expect(finds("legevakt i dokka", legevakt)).toBe(true)
+		expect(finds("legevakten i hamar", legevakt)).toBe(true)
+		expect(finds("legevakt tretten", legevakt)).toBe(true)
+		expect(finds("legevakt ski", legevakt)).toBe(true)
 	})
 	test("a place alone never finds one, and a word in its description is not enough", () => {
 		expect(finds("hamar", legevakt)).toBe(false)
 		expect(finds("i hamar kommune", legevakt)).toBe(false)
 		expect(finds("nav hamar", legevakt)).toBe(false)
+		expect(finds("ski", legevakt)).toBe(false)
+		expect(finds("legevaktsjef hamar", legevakt)).toBe(false)
 	})
 	test("a local service next to another place is not found", () => {
 		expect(finds("legevakt hamar", { name: "Legevakten i Oslo", municipalityName: "Oslo" })).toBe(
