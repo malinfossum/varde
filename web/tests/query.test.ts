@@ -3,7 +3,6 @@ import {
 	applyFilters,
 	compareResources,
 	matchesMunicipality,
-	matchesSearch,
 	pickedIds,
 } from "../src/services/query.ts"
 import type { ResourceDto } from "../src/types/api.ts"
@@ -35,11 +34,6 @@ const row = (over: Partial<ResourceDto>): ResourceDto => ({
 	...over,
 })
 
-const names = new Map([
-	[1, "Hamar"],
-	[2, "Nordre Land"],
-])
-
 describe("query matchers", () => {
 	test("municipality matches own or served", () => {
 		expect(matchesMunicipality(row({ municipalityId: 1 }), 1)).toBe(true)
@@ -47,38 +41,6 @@ describe("query matchers", () => {
 			true
 		)
 		expect(matchesMunicipality(row({ municipalityId: 9 }), 1)).toBe(false)
-	})
-	test("search is a trimmed case-insensitive substring, and å is not folded", () => {
-		expect(matchesSearch(row({}), "  hamar ", names)).toBe(true)
-		expect(matchesSearch(row({}), "RÅDGIVNING", names)).toBe(true)
-		expect(matchesSearch(row({}), "radgivning", names)).toBe(false)
-	})
-	test("search finds a row by its kommune, even when name and description don't say it", () => {
-		const gamlevegen = row({
-			name: "Lavterskeltilbud Gamlevegen 101",
-			description: "Drop-in-tilbud i Gamlevegen 101",
-			municipalityName: "Lillehammer",
-		})
-		expect(matchesSearch(gamlevegen, "lillehammer", names)).toBe(true)
-		expect(matchesSearch(row({ municipalityName: null }), "lillehammer", names)).toBe(false)
-	})
-	test("search finds a shared service by a kommune it serves, not only by its home", () => {
-		const krisesenter = row({
-			name: "Gjøvik Krisesenter",
-			municipalityName: "Gjøvik",
-			servedMunicipalityIds: [2],
-		})
-		expect(matchesSearch(krisesenter, "nordre land", names)).toBe(true)
-		expect(matchesSearch(krisesenter, "gjøvik", names)).toBe(true)
-		expect(matchesSearch(krisesenter, "lillehammer", names)).toBe(false)
-		expect(matchesSearch(row({ servedMunicipalityIds: [99] }), "nordre land", names)).toBe(false)
-	})
-	test("search treats the vei and veg spellings as one, so Gamleveien finds Gamlevegen", () => {
-		const gamlevegen = row({ name: "Lavterskeltilbud Gamlevegen 101" })
-		expect(matchesSearch(gamlevegen, "gamleveien", names)).toBe(true)
-		expect(matchesSearch(gamlevegen, "Gamlevei", names)).toBe(true)
-		expect(matchesSearch(row({ name: "Storgata 9B" }), "gamleveien", names)).toBe(false)
-		expect(matchesSearch(row({ description: "veiledning" }), "veiledning", names)).toBe(true)
 	})
 	test("order is local first, then name (nb collation), then id", () => {
 		const rows = [
@@ -129,6 +91,13 @@ describe("applyFilters", () => {
 		expect(applyFilters([orphan], f(), places).totalCount).toBe(1)
 		expect(applyFilters([orphan], f({ counties: ["34"] }), places).totalCount).toBe(0)
 		expect(applyFilters([orphan], f({ municipalities: ["3403"] }), places).totalCount).toBe(0)
+	})
+
+	test("a service named by the whole search comes before the others", () => {
+		const named = { ...hamarRus, id: 7, name: "Senter Nord" }
+		const other = { ...hamarRus, id: 8, name: "Annet", description: "Et senter på Nordstrand" }
+		const found = applyFilters([other, named], f({ search: "senter nord" }), places)
+		expect(found.items.map((r) => r.id)).toEqual([7, 8])
 	})
 
 	test("pages through the sorted rows", () => {

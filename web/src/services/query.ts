@@ -1,5 +1,6 @@
 import type { MunicipalityDto, PagedResult, ResourceDto } from "../types/api.ts"
 import type { Feature, Filters, NationalMode } from "./filters.ts"
+import { type TextSearch, textSearch } from "./search.ts"
 
 // Search and filtering run in the browser only. The C# ResourceRepository.SearchAsync is frozen
 // as it is and gets none of these filters (filter spec, decision 7).
@@ -9,33 +10,6 @@ const collator = new Intl.Collator("nb")
 
 export function matchesMunicipality(r: ResourceDto, id: number): boolean {
 	return r.municipalityId === id || r.servedMunicipalityIds.includes(id)
-}
-
-export function municipalityNames(
-	municipalities: readonly MunicipalityDto[]
-): ReadonlyMap<number, string> {
-	return new Map(municipalities.map((m) => [m.id, m.name]))
-}
-
-// A trimmed, case-insensitive substring of the name, the description, the row's kommune or a
-// kommune it serves, so "Lillehammer" finds Lavterskeltilbud Gamlevegen 101 and every kommune a
-// shared krisesenter covers finds the krisesenter. Bokmål writes both "vei" and "veg", so the
-// two spellings count as one: "Gamleveien" finds Gamlevegen. Nothing else is folded (å stays å).
-export function matchesSearch(
-	r: ResourceDto,
-	term: string,
-	names: ReadonlyMap<number, string>
-): boolean {
-	const needle = searchable(term.trim())
-	if (!needle) return true
-	const served = r.servedMunicipalityIds.map((id) => names.get(id) ?? "")
-	return [r.name, r.description, r.municipalityName ?? "", ...served].some((text) =>
-		searchable(text).includes(needle)
-	)
-}
-
-function searchable(text: string): string {
-	return text.toLocaleLowerCase("nb").replaceAll("vei", "veg")
 }
 
 export function compareResources(a: ResourceDto, b: ResourceDto): number {
@@ -90,10 +64,10 @@ export function matchesFilters(
 	r: ResourceDto,
 	filters: Filters,
 	ids: ReadonlySet<number> | null,
-	names: ReadonlyMap<number, string>
+	search: TextSearch
 ): boolean {
 	return (
-		matchesSearch(r, filters.search, names) &&
+		search.matches(r) &&
 		matchesWhere(r, filters.national, ids) &&
 		(filters.categories.length === 0 ||
 			r.categories.some((c) => filters.categories.includes(c.slug))) &&
@@ -102,16 +76,17 @@ export function matchesFilters(
 	)
 }
 
+// A service whose name holds the whole search comes first, then the usual order.
 export function applyFilters(
 	resources: readonly ResourceDto[],
 	filters: Filters,
 	municipalities: readonly MunicipalityDto[]
 ): PagedResult<ResourceDto> {
 	const ids = pickedIds(filters, municipalities)
-	const names = municipalityNames(municipalities)
+	const search = textSearch(filters.search, municipalities)
 	const sorted = resources
-		.filter((r) => matchesFilters(r, filters, ids, names))
-		.sort(compareResources)
+		.filter((r) => matchesFilters(r, filters, ids, search))
+		.sort((a, b) => Number(search.named(b)) - Number(search.named(a)) || compareResources(a, b))
 	const start = (filters.page - 1) * PAGE_SIZE
 	return {
 		items: sorted.slice(start, start + PAGE_SIZE),
