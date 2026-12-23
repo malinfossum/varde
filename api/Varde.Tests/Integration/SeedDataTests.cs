@@ -20,6 +20,7 @@ namespace Varde.Tests.Integration;
 /// Task 4 adds rows 23-25 (the national emergency numbers 110, 112, 113), bringing it to 94.
 /// Sub-project C1 batch 1 adds the Innlandet Lavterskeltilbud rows (301 and up), bringing it to 138.
 /// Lillehammer's Psykisk helse og rus adds rows 347-350 (2026-12-21), bringing it to 142.
+/// Nordre Land, the ninth kommune, adds rows 351-364 (2026-12-23), bringing it to 156.
 /// </summary>
 public class SeedDataTests
 {
@@ -30,8 +31,8 @@ public class SeedDataTests
         using var scope = factory.NewScope();
         var db = scope.ServiceProvider.GetRequiredService<VardeDbContext>();
 
-        Assert.Equal(142, await db.Resources.CountAsync());
-        Assert.Equal(8, await db.Municipalities.CountAsync());
+        Assert.Equal(156, await db.Resources.CountAsync());
+        Assert.Equal(9, await db.Municipalities.CountAsync());
     }
 
     [DbFact]
@@ -162,7 +163,7 @@ public class SeedDataTests
     }
 
     [DbFact]
-    public async Task Paging_through_every_page_reaches_all_142_seeded_resources()
+    public async Task Paging_through_every_page_reaches_all_156_seeded_resources()
     {
         using var factory = new VardeApiFactory { KeepSeedData = true };
         var client = factory.CreateClient();
@@ -172,7 +173,7 @@ public class SeedDataTests
             $"/api/resources?page=1&pageSize={pageSize}");
 
         Assert.NotNull(first);
-        Assert.Equal(142, first.TotalCount);
+        Assert.Equal(156, first.TotalCount);
 
         var totalPages = (int)Math.Ceiling(first.TotalCount / (double)pageSize);
         var seenIds = new HashSet<int>(first.Items.Select(r => r.Id));
@@ -189,7 +190,7 @@ public class SeedDataTests
             }
         }
 
-        Assert.Equal(142, seenIds.Count);
+        Assert.Equal(156, seenIds.Count);
     }
 
     [DbFact]
@@ -352,7 +353,8 @@ public class SeedDataTests
     {
         // The /sok filter reaches category 10 rows only through their topic categories and the
         // Lavterskel flag (filter spec, "Data contract"), so the topics are settled per row in
-        // docs/seed-data-lavterskel-reconcile.md and the seed must follow it exactly.
+        // docs/seed-data-lavterskel-reconcile.md (rows 358 and 359 in docs/seed-data-nordre-land.md)
+        // and the seed must follow it exactly.
         using var factory = new VardeApiFactory { KeepSeedData = true };
         using var scope = factory.NewScope();
         var db = scope.ServiceProvider.GetRequiredService<VardeDbContext>();
@@ -366,9 +368,12 @@ public class SeedDataTests
                     .Where(rc => rc.CategoryId != Categories.Lavterskeltilbud)
                     .Select(rc => slugById[rc.CategoryId])
                     .ToHashSet());
-        var cells = SeedDocs.Topics(File.ReadAllText(Path.Combine(SeedDocs.RepoRoot(), SeedDocs.Reconcile)));
+        Dictionary<int, string> Read(string doc) => SeedDocs.Topics(File.ReadAllText(Path.Combine(SeedDocs.RepoRoot(), doc)));
+        // Rows added after the reconcile settle their topics in their own seed doc. The merge throws
+        // on a row two docs settle.
+        var cells = SeedDocs.MergeQuotes([Read(SeedDocs.Reconcile), Read(SeedDocs.NordreLand)], []);
 
-        Assert.Equal(48, category10.Count);
+        Assert.Equal(50, category10.Count);
         Assert.Empty(SeedDocs.TopicProblems(category10, cells));
     }
 

@@ -19,7 +19,11 @@ public static partial class SeedDocs
     [
         "docs/seed-data-lavterskel-retag.md",
         "docs/seed-data-lavterskel-innlandet.md",
+        NordreLand,
     ];
+
+    /// <summary>The Nordre Land seed doc: rows 351-364, with a Referral quote per row and a Topic for its category 10 rows.</summary>
+    public const string NordreLand = "docs/seed-data-nordre-land.md";
 
     /// <summary>The lavterskel reconcile doc: one row per category 10 row, with its Topic and Referral quote.</summary>
     public const string Reconcile = "docs/seed-data-lavterskel-reconcile.md";

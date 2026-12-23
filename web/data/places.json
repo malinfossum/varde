@@ -6,5 +6,6 @@
 	{ "id": 4, "number": "3411", "countyNumber": "34", "name": "Ringsaker" },
 	{ "id": 6, "number": "3412", "countyNumber": "34", "name": "Løten" },
 	{ "id": 5, "number": "3413", "countyNumber": "34", "name": "Stange" },
-	{ "id": 7, "number": "3420", "countyNumber": "34", "name": "Elverum" }
+	{ "id": 7, "number": "3420", "countyNumber": "34", "name": "Elverum" },
+	{ "id": 9, "number": "3448", "countyNumber": "34", "name": "Nordre Land" }
 ]
