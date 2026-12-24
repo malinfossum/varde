@@ -269,7 +269,10 @@ source) and `--national`, which adds Nav offices and catalog findings.
 A Dependabot bump of `zod` can change the exported schemas. The snapshot test then fails on
 purpose: run `npm run schema` in that PR and commit the result.
 
-The `overrides` in `package.json` give cheerio 1.2.0 the patched parse5 and css-what, since it
-still asks for older majors. They stop applying when cheerio is bumped, so run
-`npm ls parse5 css-what` in that PR. Both at 8.1.1 and 8.1.0 or later: delete the block. If not:
-move the key to the new cheerio version.
+The `overrides` in `package.json` give cheerio 1.2.0 the patched parse5, css-what and domutils, since
+it still asks for older majors. domutils 4 dropped `isTag`, which css-select and cheerio-select call,
+so `shims/domutils` is the patched domutils with `isTag` put back. The overrides stop applying when
+cheerio is bumped, so run `npm ls parse5 css-what domutils` in that PR. Move the key to the new cheerio
+version unless every package gets parse5 8.1.1, css-what 8.1.0 and domutils 4.1 or later without it.
+Then delete the block, and with it the `domutils` dependency and `shims/domutils`. Dependabot may not
+see the domutils version inside the shim: `npm update` in `pipeline/` moves it within 4.x.
