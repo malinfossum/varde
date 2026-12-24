@@ -11,7 +11,7 @@ export type KommuneEntry = {
 }
 export type County = { number: string; name: string }
 // A town name that picks its kommune in Sted ("Brumunddal" picks Ringsaker), from SSB's list of
-// tettsteder. scripts/towns.mjs writes the file (filter spec, Data contract).
+// tettsteder and web/data/extra-towns.json. scripts/towns.mjs writes the file (filter spec, Data contract).
 export type Alias = { alias: string; number: string; source: string }
 export type Index = {
 	resources: ResourceDto[]

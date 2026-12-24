@@ -3,7 +3,7 @@
 // towns.json, Norway's towns and their kommuner, for the free-text search, and aliases.json,
 // the towns in the kommuner Varde covers, for the Sted field. SSB leaves out small places and counts
 // one that has grown into a city as the city (Ottestad is in Hamar's tettsted but in Stange kommune),
-// so extra-towns.json adds the best-known ones, checked in Kartverket's stedsnavn on 24.12.2026. Run `npm run towns` when a kommune is
+// so extra-towns.json adds the best-known ones, each checked in Kartverket's stedsnavn. Run `npm run towns` when a kommune is
 // added to places.json, and once a year with the id of SSB's new table. It is not part of the build.
 import { execFileSync } from "node:child_process"
 import { readFileSync, writeFileSync } from "node:fs"
@@ -39,7 +39,9 @@ export function townFiles(maps, kommuneNames, places, source) {
 	const aliases = new Map()
 	for (const rows of byCode.values()) {
 		const kommuner = rows.map((m) => kommuneName(m.targetName, known))
-		for (const name of townNames(rows[0].sourceName)) {
+		// A hand-kept name is already the one a user types ("Nord-Torpa").
+		const first = rows[0]
+		for (const name of first.source ? [first.sourceName] : townNames(first.sourceName)) {
 			// The town of Hamar reaches into Ringsaker and Stange, but "hamar" means Hamar. A town
 			// named like a kommune somewhere else (Bø in Midt-Telemark) stays: it is another place.
 			if (kommuner.includes(name)) continue
@@ -59,13 +61,13 @@ export function townFiles(maps, kommuneNames, places, source) {
 }
 
 // A hand-kept place as a row of SSB's table, so townFiles reads both the same way.
-export function extraMap({ name, number, kommune }) {
+export function extraMap({ name, number, kommune, checked }) {
 	return {
 		sourceCode: `extra ${name}`,
 		sourceName: name,
 		targetCode: number,
 		targetName: kommune,
-		source: "Kartverket, stedsnavn (24.12.2026)",
+		source: `Kartverket, stedsnavn (${checked})`,
 	}
 }
 

@@ -157,6 +157,10 @@ describe("kommune names", () => {
 		expect(finds("hamar og gjøvik kommuner")).toBe(true)
 		expect(finds("kommune", { description: "Rådgivning" })).toBe(false)
 	})
+	test("a word may carry an ending that the service's name lacks", () => {
+		expect(finds("krisesenteret nordre land", krisesenter)).toBe(true)
+		expect(finds("krisesenterleder nordre land", krisesenter)).toBe(false)
+	})
 	test("two kommuner find the services in either one, as in Sted", () => {
 		expect(finds("nav hamar og gjøvik")).toBe(true)
 		expect(finds("nav gjøvik eller hamar")).toBe(true)
@@ -216,6 +220,7 @@ describe("town names", () => {
 		expect(finds("ski løten", { name: "Frisklivssentral", municipalityName: "Løten" })).toBe(false)
 		const nav = { name: "Nav Grorud", municipalityName: "Oslo" }
 		expect(finds("nav nordstrand oslo", nav)).toBe(false)
+		expect(finds("hjelp med strømmen stange", stange)).toBe(false)
 		expect(finds("nav nordstrand oslo", { ...nav, name: "Nav Nordstrand" })).toBe(true)
 	})
 	test("ålgård is partly in Time, but the word time in a text is not that kommune", () => {

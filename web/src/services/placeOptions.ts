@@ -69,14 +69,12 @@ export function placeOptions(
 		.filter((m) => matches(m.name))
 		.map((m) => ({ key: `municipality:${m.number}`, label: municipalityLabel(m, catalog) }))
 	// Aliases wait for two letters, so an empty field never lists every tettsted (filter spec). The
-	// text has to be a part of the name or start with it: "storgata" is a street, not the town Gata.
+	// town has to stand as a word of its own ("2870 Dokka"): "storgata" is a street, not the town Gata.
 	if (fold(typed).length >= 2) {
+		const typedWords = ` ${fold(typed).replace(/[^\p{L}\p{N}-]+/gu, " ")} `
 		for (const a of catalog.aliases) {
 			const m = listed.find((x) => x.number === a.number)
-			if (
-				m &&
-				(fold(a.alias).includes(fold(typed)) || fold(typed).startsWith(`${fold(a.alias)} `))
-			) {
+			if (m && (fold(a.alias).includes(fold(typed)) || typedWords.includes(` ${fold(a.alias)} `))) {
 				municipalities.push({
 					key: `alias:${a.number}:${a.alias}`,
 					label: `${municipalityLabel(m, catalog)} (${a.alias})`,

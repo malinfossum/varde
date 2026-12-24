@@ -48,7 +48,21 @@ function spaced(text: string): string {
 // kommune, and also the word for appointment.
 const UNSURE_TOWNS = new Set(
 	[
-		...["Drag", "Fjell", "Gata", "Herre", "Rød", "Ski", "Time", "Torget", "Våge", "Øye"],
+		...[
+			"Drag",
+			"Fjell",
+			"Gata",
+			"Grov",
+			"Herre",
+			"Strømmen",
+			"Tretten",
+			"Rød",
+			"Ski",
+			"Time",
+			"Torget",
+			"Våge",
+			"Øye",
+		],
 		...["Bekkelaget", "Ekeberg", "Frogner", "Hasle", "Hellerud", "Hovin", "Lindeberg"],
 		...["Nordstrand", "Rustad", "Sandvika", "Smestad", "Sofienberg"],
 	].map(spaced)
@@ -96,7 +110,7 @@ const SMALL_WORDS = new Set([
 // After a place name these say nothing more: "hamar kommune" is everything in Hamar.
 const KOMMUNE_WORDS = new Set(["kommune", "kommuner", "municipality", "municipalities"])
 
-// "legevakten" names Legevakt too: a word may carry a Norwegian ending on a word in the name.
+// "krisesenteret" names a krisesenter too: a word may carry a Norwegian ending on a word in the name.
 const ENDING = /^(?:e|en|et|a|er|ene|r|n|ne|s)$/
 function inName(word: string, name: string): boolean {
 	return (
@@ -164,7 +178,8 @@ export function textSearch(term: string, municipalities: readonly MunicipalityDt
 				inPlace &&
 				words.every(
 					(word) =>
-						texts.some((text) => searchable(text).includes(word)) ||
+						inName(word, r.name) ||
+						searchable(r.description).includes(word) ||
 						places.some((place) => place.includes(spaced(word).trimEnd()))
 				)
 			)

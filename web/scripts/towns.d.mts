@@ -7,7 +7,12 @@ export type TownMap = {
 	targetName: string
 	source?: string
 }
-export function extraMap(place: { name: string; number: string; kommune: string }): TownMap
+export function extraMap(place: {
+	name: string
+	number: string
+	kommune: string
+	checked: string
+}): TownMap
 export function townNames(name: string): string[]
 export function townFiles(
 	maps: readonly TownMap[],

@@ -65,8 +65,13 @@ test("two towns with one name are joined, and a kommune loses its fylke and othe
 })
 
 test("a hand-kept place joins the list with its own source", () => {
-	const ottestad = extraMap({ name: "Ottestad", number: "3413", kommune: "Stange" })
+	const ottestad = extraMap({
+		name: "Aust-Ottestad",
+		number: "3413",
+		kommune: "Stange",
+		checked: "2026-12-24",
+	})
 	const { towns, aliases } = townFiles([ottestad], known, [{ number: "3413" }], "SSB")
-	expect(towns).toEqual({ Ottestad: ["Stange"] })
-	expect(aliases[0]?.source).toMatch(/^Kartverket/)
+	expect(towns).toEqual({ "Aust-Ottestad": ["Stange"] })
+	expect(aliases[0]?.source).toBe("Kartverket, stedsnavn (2026-12-24)")
 })
