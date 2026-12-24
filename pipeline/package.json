@@ -28,6 +28,7 @@
 	},
 	"dependencies": {
 		"cheerio": "1.2.0",
+		"domutils": "file:./shims/domutils",
 		"fflate": "0.8.4",
 		"tldts": "7.6.10",
 		"zod": "4.6.7"
@@ -41,6 +42,7 @@
 	"overrides": {
 		"cheerio@1.2.0": {
 			"css-what": "^8.1.0",
+			"domutils": "$domutils",
 			"parse5": "^8.1.1"
 		}
 	}
