@@ -1,6 +1,7 @@
 import { describe, expect, test } from "vitest"
 import kommuneNames from "../data/kommune-names.json"
 import places from "../data/places.json"
+import towns from "../data/towns.json"
 import { textSearch } from "../src/services/search.ts"
 import type { MunicipalityDto, ResourceDto } from "../src/types/api.ts"
 import { makeResource } from "./stubData.ts"
@@ -156,6 +157,10 @@ describe("kommune names", () => {
 		expect(finds("hamar og gjøvik kommuner")).toBe(true)
 		expect(finds("kommune", { description: "Rådgivning" })).toBe(false)
 	})
+	test("a word may carry an ending that the service's name lacks", () => {
+		expect(finds("krisesenteret nordre land", krisesenter)).toBe(true)
+		expect(finds("krisesenterleder nordre land", krisesenter)).toBe(false)
+	})
 	test("two kommuner find the services in either one, as in Sted", () => {
 		expect(finds("nav hamar og gjøvik")).toBe(true)
 		expect(finds("nav gjøvik eller hamar")).toBe(true)
@@ -172,6 +177,94 @@ describe("kommune names", () => {
 	})
 	test("the list holds every kommune Varde covers", () => {
 		for (const place of places) expect(kommuneNames).toContain(place.name)
+	})
+})
+
+describe("town names", () => {
+	const nordreLand = {
+		name: "Helsestasjon",
+		description: "For barn",
+		municipalityName: "Nordre Land",
+	}
+	test("a town finds what its kommune finds: services in it and services that cover it", () => {
+		expect(finds("dokka", nordreLand)).toBe(true)
+		expect(finds("Dokka", krisesenter)).toBe(true)
+		expect(finds("krisesenter i dokka", krisesenter)).toBe(true)
+		expect(finds("dokka", { description: "For brukere i Nordre Land" })).toBe(true)
+		expect(finds("dokka")).toBe(false)
+		expect(finds("nav dokka", nordreLand)).toBe(false)
+	})
+	test("a row that names the town is found, wherever it is", () => {
+		expect(finds("brumunddal", { description: "Vi møter deg i Brumunddal" })).toBe(true)
+		expect(finds("hov", { description: "Etter behov" })).toBe(false)
+	})
+	test("hamar is the kommune, not the town that reaches into Stange", () => {
+		expect(finds("hamar", { name: "NAV", municipalityName: "Stange" })).toBe(false)
+	})
+	test("a town in several kommuner finds the services in each of them", () => {
+		expect(finds("ådalsbruk", { municipalityName: "Løten" })).toBe(true)
+		expect(finds("ådalsbruk", { municipalityName: "Stange" })).toBe(true)
+	})
+	test("a town that shares its name with a kommune finds both places", () => {
+		expect(finds("bø", { municipalityName: "Bø" })).toBe(true)
+		expect(finds("bø", { municipalityName: "Midt-Telemark" })).toBe(true)
+	})
+	test("a town whose name mostly means something else is a place only when it is the whole search", () => {
+		const stange = { name: "NAV", description: "Hjelp", municipalityName: "Stange" }
+		expect(finds("Gata ", stange)).toBe(true)
+		expect(finds("i bekkelaget", stange)).toBe(true)
+		expect(finds("på gata", stange)).toBe(false)
+		expect(finds("hjelp på gata", stange)).toBe(false)
+		expect(finds("rød kors", { name: "Røde Kors Hamar" })).toBe(true)
+		expect(finds("gata", { description: "Et hus i Storgata" })).toBe(true)
+		expect(finds("ski løten", { name: "Frisklivssentral", municipalityName: "Løten" })).toBe(false)
+		const nav = { name: "Nav Grorud", municipalityName: "Oslo" }
+		expect(finds("nav nordstrand oslo", nav)).toBe(false)
+		expect(finds("hjelp med strømmen stange", stange)).toBe(false)
+		expect(finds("nav nordstrand oslo", { ...nav, name: "Nav Nordstrand" })).toBe(true)
+	})
+	test("ålgård is partly in Time, but the word time in a text is not that kommune", () => {
+		expect(finds("ålgård", { description: "Book a time" })).toBe(false)
+		expect(finds("ålgård", { municipalityName: "Time" })).toBe(true)
+	})
+	test("every town points to kommuner the search knows", () => {
+		for (const kommuner of Object.values(towns)) {
+			for (const name of kommuner) expect(kommuneNames).toContain(name)
+		}
+	})
+})
+
+describe("national services", () => {
+	const legevakt = {
+		name: "Legevakt",
+		description: "Nasjonalt nummer, også for hjelp med navn",
+		isNational: true,
+		municipalityId: null,
+		municipalityName: null,
+	}
+	test("one is found next to a place when the other words stand in its name", () => {
+		expect(finds("legevakt hamar", legevakt)).toBe(true)
+		expect(finds("legevakt i dokka", legevakt)).toBe(true)
+		expect(finds("legevakten i hamar", legevakt)).toBe(true)
+		expect(finds("legevakt tretten", legevakt)).toBe(true)
+		expect(finds("legevakt ski", legevakt)).toBe(true)
+		expect(finds("legevakt i ski kommune", legevakt)).toBe(true)
+		expect(finds("legevakt sandvika bærum", legevakt)).toBe(true)
+		expect(finds("legevakt ottestad", legevakt)).toBe(true)
+		expect(finds("legevakt time", legevakt)).toBe(true)
+		expect(finds("legevakten", legevakt)).toBe(true)
+	})
+	test("a place alone never finds one, and a word in its description is not enough", () => {
+		expect(finds("hamar", legevakt)).toBe(false)
+		expect(finds("i hamar kommune", legevakt)).toBe(false)
+		expect(finds("nav hamar", legevakt)).toBe(false)
+		expect(finds("ski", legevakt)).toBe(false)
+		expect(finds("legevaktsjef hamar", legevakt)).toBe(false)
+	})
+	test("a local service next to another place is not found", () => {
+		expect(finds("legevakt hamar", { name: "Legevakten i Oslo", municipalityName: "Oslo" })).toBe(
+			false
+		)
 	})
 })
 

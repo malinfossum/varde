@@ -15,6 +15,7 @@
 		"brand": "node scripts/brand.mjs",
 		"data": "node scripts/export-data.mjs",
 		"fixtures": "node scripts/export-data.mjs http://localhost:5005 e2e/fixtures/data",
+		"towns": "node scripts/towns.mjs",
 		"test": "vitest run",
 		"e2e": "npm run build:site && playwright test",
 		"typecheck": "tsc --noEmit",

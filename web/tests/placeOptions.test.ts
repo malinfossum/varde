@@ -35,7 +35,7 @@ const catalog: Pick<Catalog, "municipalities" | "counties" | "aliases"> = {
 		{ number: "31", name: "Østfold" },
 		{ number: "34", name: "Innlandet" },
 	],
-	// A made-up alias row for the test. aliases.json ships empty.
+	// A made-up alias row for the test. The real ones are in aliases.json.
 	aliases: [{ alias: "Brumunddal", number: "3411", source: "test fixture" }],
 }
 const all = new Set([1, 4, 6, 8, 98, 99])
@@ -100,6 +100,15 @@ describe("placeOptions", () => {
 		const options = placeOptions(catalog, withRows, input)
 		expect(labels(options.counties)).toEqual(counties)
 		expect(labels(options.municipalities)).toEqual(municipalities)
+	})
+
+	test("a street name that holds a town name does not offer the town", () => {
+		const gata = { ...catalog, aliases: [{ alias: "Gata", number: "3411", source: "test" }] }
+		expect(placeOptions(gata, null, "Storgata").municipalities).toEqual([])
+		for (const typed of ["gata 5", "2338 Gata", "i gata", "Gata, Stange"]) {
+			const labels = placeOptions(gata, null, typed).municipalities.map((o) => o.label)
+			expect(labels).toContain("Ringsaker (Gata)")
+		}
 	})
 
 	test("keys carry the kind and the number, and an alias key carries its kommune", () => {

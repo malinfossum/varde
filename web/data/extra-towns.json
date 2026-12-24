@@ -1,0 +1,260 @@
+[
+	{
+		"name": "Aust-Torpa",
+		"number": "3448",
+		"kommune": "Nordre Land",
+		"checked": "2026-12-24"
+	},
+	{
+		"name": "Bekkestua",
+		"number": "3201",
+		"kommune": "Bærum",
+		"checked": "2026-12-24"
+	},
+	{
+		"name": "Brevik",
+		"number": "4001",
+		"kommune": "Porsgrunn",
+		"checked": "2026-12-24"
+	},
+	{
+		"name": "Brøttum",
+		"number": "3411",
+		"kommune": "Ringsaker",
+		"checked": "2026-12-24"
+	},
+	{
+		"name": "Fornebu",
+		"number": "3201",
+		"kommune": "Bærum",
+		"checked": "2026-12-24"
+	},
+	{
+		"name": "Fyllingsdalen",
+		"number": "4601",
+		"kommune": "Bergen",
+		"checked": "2026-12-24"
+	},
+	{
+		"name": "Heimdal",
+		"number": "5001",
+		"kommune": "Trondheim",
+		"checked": "2026-12-24"
+	},
+	{
+		"name": "Hernes",
+		"number": "3420",
+		"kommune": "Elverum",
+		"checked": "2026-12-24"
+	},
+	{
+		"name": "Hokksund",
+		"number": "3314",
+		"kommune": "Øvre Eiker",
+		"checked": "2026-12-24"
+	},
+	{
+		"name": "Hunndalen",
+		"number": "3407",
+		"kommune": "Gjøvik",
+		"checked": "2026-12-24"
+	},
+	{
+		"name": "Jømna",
+		"number": "3420",
+		"kommune": "Elverum",
+		"checked": "2026-12-24"
+	},
+	{
+		"name": "Kolbotn",
+		"number": "3207",
+		"kommune": "Nordre Follo",
+		"checked": "2026-12-24"
+	},
+	{
+		"name": "Kolsås",
+		"number": "3201",
+		"kommune": "Bærum",
+		"checked": "2026-12-24"
+	},
+	{
+		"name": "Krokstadelva",
+		"number": "3301",
+		"kommune": "Drammen",
+		"checked": "2026-12-24"
+	},
+	{
+		"name": "Langesund",
+		"number": "4012",
+		"kommune": "Bamble",
+		"checked": "2026-12-24"
+	},
+	{
+		"name": "Mjøndalen",
+		"number": "3301",
+		"kommune": "Drammen",
+		"checked": "2026-12-24"
+	},
+	{
+		"name": "Nesttun",
+		"number": "4601",
+		"kommune": "Bergen",
+		"checked": "2026-12-24"
+	},
+	{
+		"name": "Nord-Torpa",
+		"number": "3448",
+		"kommune": "Nordre Land",
+		"checked": "2026-12-24"
+	},
+	{
+		"name": "Nordseter",
+		"number": "3405",
+		"kommune": "Lillehammer",
+		"checked": "2026-12-24"
+	},
+	{
+		"name": "Nordskogbygda",
+		"number": "3420",
+		"kommune": "Elverum",
+		"checked": "2026-12-24"
+	},
+	{
+		"name": "Næroset",
+		"number": "3411",
+		"kommune": "Ringsaker",
+		"checked": "2026-12-24"
+	},
+	{
+		"name": "Oppegård",
+		"number": "3207",
+		"kommune": "Nordre Follo",
+		"checked": "2026-12-24"
+	},
+	{
+		"name": "Ottestad",
+		"number": "3413",
+		"kommune": "Stange",
+		"checked": "2026-12-24"
+	},
+	{
+		"name": "Raufoss",
+		"number": "3443",
+		"kommune": "Vestre Toten",
+		"checked": "2026-12-24"
+	},
+	{
+		"name": "Redalen",
+		"number": "3407",
+		"kommune": "Gjøvik",
+		"checked": "2026-12-24"
+	},
+	{
+		"name": "Ridabu",
+		"number": "3403",
+		"kommune": "Hamar",
+		"checked": "2026-12-24"
+	},
+	{
+		"name": "Rudshøgda",
+		"number": "3411",
+		"kommune": "Ringsaker",
+		"checked": "2026-12-24"
+	},
+	{
+		"name": "Sandvika",
+		"number": "3201",
+		"kommune": "Bærum",
+		"checked": "2026-12-24"
+	},
+	{
+		"name": "Sjusjøen",
+		"number": "3411",
+		"kommune": "Ringsaker",
+		"checked": "2026-12-24"
+	},
+	{
+		"name": "Skedsmokorset",
+		"number": "3205",
+		"kommune": "Lillestrøm",
+		"checked": "2026-12-24"
+	},
+	{
+		"name": "Slependen",
+		"number": "3201",
+		"kommune": "Bærum",
+		"checked": "2026-12-24"
+	},
+	{
+		"name": "Snertingdal",
+		"number": "3407",
+		"kommune": "Gjøvik",
+		"checked": "2026-12-24"
+	},
+	{
+		"name": "Solbergelva",
+		"number": "3301",
+		"kommune": "Drammen",
+		"checked": "2026-12-24"
+	},
+	{
+		"name": "Stathelle",
+		"number": "4012",
+		"kommune": "Bamble",
+		"checked": "2026-12-24"
+	},
+	{
+		"name": "Strandbygda",
+		"number": "3420",
+		"kommune": "Elverum",
+		"checked": "2026-12-24"
+	},
+	{
+		"name": "Strømmen",
+		"number": "3205",
+		"kommune": "Lillestrøm",
+		"checked": "2026-12-24"
+	},
+	{
+		"name": "Sørskogbygda",
+		"number": "3420",
+		"kommune": "Elverum",
+		"checked": "2026-12-24"
+	},
+	{
+		"name": "Tananger",
+		"number": "1124",
+		"kommune": "Sola",
+		"checked": "2026-12-24"
+	},
+	{
+		"name": "Torpa",
+		"number": "3448",
+		"kommune": "Nordre Land",
+		"checked": "2026-12-24"
+	},
+	{
+		"name": "Vallset",
+		"number": "3413",
+		"kommune": "Stange",
+		"checked": "2026-12-24"
+	},
+	{
+		"name": "Åsane",
+		"number": "4601",
+		"kommune": "Bergen",
+		"checked": "2026-12-24"
+	},
+	{
+		"name": "Åsbygda",
+		"number": "3413",
+		"kommune": "Stange",
+		"checked": "2026-12-24"
+	},
+	{
+		"name": "Åsmarka",
+		"number": "3411",
+		"kommune": "Ringsaker",
+		"checked": "2026-12-24"
+	}
+]

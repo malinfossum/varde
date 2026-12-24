@@ -2,6 +2,7 @@ import { readFileSync } from "node:fs"
 import { dirname, join } from "node:path"
 import { fileURLToPath } from "node:url"
 import { describe, expect, test } from "vitest"
+import towns from "../data/towns.json"
 import { attachNumbers, checkPlaces, readPlaceFiles } from "../scripts/places.mjs"
 
 // jsdom replaces the global URL constructor and mis-resolves a relative file:// URL on Windows,
@@ -34,7 +35,20 @@ describe("the committed place files", () => {
 			"9 Nordre Land 3448 34",
 		])
 		expect(counties).toEqual([oslo, innlandet])
-		expect(aliases).toEqual([])
+		expect(aliases).toContainEqual({
+			alias: "Dokka",
+			number: "3448",
+			source: expect.stringMatching(/^SSB, KLASS \d+ \(Tettstedsinndeling \d{4}\)$/),
+		})
+	})
+
+	// A new kommune in places.json brings its towns to Sted only after `npm run towns`.
+	test("hold every town in a covered kommune, and no other", () => {
+		const { places, aliases } = readPlaceFiles(dataDir)
+		const covered = Object.entries(towns).flatMap(([alias, kommuner]) =>
+			places.filter((p) => kommuner.includes(p.name)).map((p) => `${p.number} ${alias}`)
+		)
+		expect(aliases.map((a) => `${a.number} ${a.alias}`).sort()).toEqual(covered.sort())
 	})
 
 	// The export fails on a kommune the place files lack. This catches it in the PR that adds the
