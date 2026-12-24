@@ -102,6 +102,12 @@ describe("placeOptions", () => {
 		expect(labels(options.municipalities)).toEqual(municipalities)
 	})
 
+	test("a street name that holds a town name does not offer the town", () => {
+		const gata = { ...catalog, aliases: [{ alias: "Gata", number: "3411", source: "test" }] }
+		expect(placeOptions(gata, null, "Storgata").municipalities).toEqual([])
+		expect(placeOptions(gata, null, "gata 5").municipalities).toHaveLength(1)
+	})
+
 	test("keys carry the kind and the number, and an alias key carries its kommune", () => {
 		expect(placeOptions(catalog, all, "brum").municipalities.map((o) => o.key)).toEqual([
 			"alias:3411:Brumunddal",

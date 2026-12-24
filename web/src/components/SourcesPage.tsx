@@ -8,7 +8,7 @@ import { VardeBotSection } from "./VardeBotSection.tsx"
 // sources.* strings (in both languages), to a credit's line or link in data/credits.json, or to
 // REPORT_ADDRESS. tests/sources.test.tsx pins a hash of all three and fails until the date and
 // the hash are updated together.
-export const SOURCES_UPDATED = "2026-12-23"
+export const SOURCES_UPDATED = "2026-12-24"
 
 export function SourcesPage({ arrival }: { arrival: number }) {
 	const t = useTranslation()

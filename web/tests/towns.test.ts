@@ -1,5 +1,5 @@
 import { expect, test } from "vitest"
-import { type TownMap, townFiles, townNames } from "../scripts/towns.mjs"
+import { extraMap, type TownMap, townFiles, townNames } from "../scripts/towns.mjs"
 
 const map = (
 	sourceCode: string,
@@ -62,4 +62,11 @@ test("two towns with one name are joined, and a kommune loses its fylke and othe
 	)
 	expect(towns).toEqual({ Rød: ["Kautokeino", "Våler"] })
 	expect(() => townFiles([map("1", "X", "9999", "Ukjent")], known, [], "SSB")).toThrow("Ukjent")
+})
+
+test("a hand-kept place joins the list with its own source", () => {
+	const ottestad = extraMap({ name: "Ottestad", number: "3413", kommune: "Stange" })
+	const { towns, aliases } = townFiles([ottestad], known, [{ number: "3413" }], "SSB")
+	expect(towns).toEqual({ Ottestad: ["Stange"] })
+	expect(aliases[0]?.source).toMatch(/^Kartverket/)
 })

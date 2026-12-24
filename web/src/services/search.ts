@@ -9,7 +9,7 @@ import type { MunicipalityDto, ResourceDto } from "../types/api.ts"
 // 23.12.2026), in Norwegian and without the fylke that tells the two Herøy and the two Våler apart.
 //
 // A town (tettsted) counts as its kommune, so "dokka" finds what "nordre land" finds, and also a row
-// that names the town. The towns are SSB's too, written by scripts/towns.mjs.
+// that names the town. Most towns are SSB's too, written by scripts/towns.mjs.
 //
 // A national service names no kommune. It is found next to a place only when the other words stand in
 // its name: "legevakt hamar" finds Legevakt, and "hamar" alone finds no national service.
@@ -42,19 +42,20 @@ function spaced(text: string): string {
 	return ` ${(searchable(text).match(/[\p{L}\p{N}]+/gu) ?? []).join(" ")} `
 }
 
-// "time" is also Norwegian for appointment, so Time is searched as an ordinary word.
-const ORDINARY_WORDS = new Set(["Time"].map(spaced))
-
 // Towns whose name mostly means something else: an everyday word, or a part of a bigger city that SSB
 // doesn't list ("nordstrand" is Oslo to most, the town is in Giske). Such a name is the town only when
-// it is the whole search, so "gata" finds Stange but "hjelp på gata" doesn't.
+// it is the whole search, so "gata" finds Stange but "hjelp på gata" doesn't. Time is a
+// kommune, and also the word for appointment.
 const UNSURE_TOWNS = new Set(
 	[
-		...["Drag", "Fjell", "Gata", "Herre", "Rød", "Ski", "Torget", "Våge", "Øye"],
+		...["Drag", "Fjell", "Gata", "Herre", "Rød", "Ski", "Time", "Torget", "Våge", "Øye"],
 		...["Bekkelaget", "Ekeberg", "Frogner", "Hasle", "Hellerud", "Hovin", "Lindeberg"],
 		...["Nordstrand", "Rustad", "Sandvika", "Smestad", "Sofienberg"],
 	].map(spaced)
 )
+
+// Ålgård is partly in Time, but a text that says "time" is not about that kommune.
+const TIME = spaced("Time")
 
 // Each place a user can type, and the names a row can carry to be there: its own and its kommuner.
 const PLACES = new Map<string, string[]>([
@@ -65,7 +66,7 @@ const PLACES = new Map<string, string[]>([
 	]),
 ])
 const PLACE_NAMES = [...kommuneNames, ...Object.keys(towns)].filter(
-	(name) => !ORDINARY_WORDS.has(spaced(name)) && !UNSURE_TOWNS.has(spaced(name))
+	(name) => !UNSURE_TOWNS.has(spaced(name))
 )
 
 // The longest name first, so a name that holds another one wins. A hyphen may be typed as a space.
@@ -130,11 +131,14 @@ export function textSearch(term: string, municipalities: readonly MunicipalityDt
 	const words = telling.length === 0 && wanted.length === 0 ? [others.join(" ")] : telling
 
 	const phrase = spaced(term)
-	const unsure = UNSURE_TOWNS.has(phrase) ? (PLACES.get(phrase) ?? []) : []
-	// What a national service's name has to hold. Next to an unsure town ("legevakt ski") that is the
-	// other words, since the service can't name the town.
-	const service = words.filter((word) => wanted.length > 0 || !UNSURE_TOWNS.has(spaced(word)))
-	const byName = wanted.length > 0 || service.length < words.length ? service : []
+	// "i bekkelaget" and "ski kommune" are the whole search too. "på gata" is not: it means the street.
+	const alone = phrase.replace(/^ (?:i|in) /, " ").replace(/ (?:kommune|municipality) $/, " ")
+	const unsure = UNSURE_TOWNS.has(alone) ? (PLACES.get(alone) ?? []) : []
+	// What a national service's name has to hold: every word but the places, since it can't name them.
+	const unsureTyped = words.some((word) => UNSURE_TOWNS.has(spaced(word)))
+	const service = words.filter(
+		(word) => !UNSURE_TOWNS.has(spaced(word)) && !(unsureTyped && KOMMUNE_WORDS.has(word))
+	)
 	const names = new Map(municipalities.map((m) => [m.id, m.name]))
 	const isPhrase = phrase.trim().includes(" ")
 	return {
@@ -148,11 +152,11 @@ export function textSearch(term: string, municipalities: readonly MunicipalityDt
 				names.some(
 					(name) =>
 						places.some((place) => place.includes(name)) ||
-						(!ORDINARY_WORDS.has(name) && spacedTexts.some((text) => text.includes(name)))
+						(name !== TIME && spacedTexts.some((text) => text.includes(name)))
 				)
 			if (isIn(unsure)) return true
 
-			if (r.isNational && byName.length > 0 && byName.every((word) => inName(word, r.name)))
+			if (r.isNational && service.length > 0 && service.every((word) => inName(word, r.name)))
 				return true
 
 			const inPlace = wanted.length === 0 || isIn(wanted)

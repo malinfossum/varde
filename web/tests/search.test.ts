@@ -208,6 +208,8 @@ describe("town names", () => {
 	test("a town whose name mostly means something else is a place only when it is the whole search", () => {
 		const stange = { name: "NAV", description: "Hjelp", municipalityName: "Stange" }
 		expect(finds("Gata ", stange)).toBe(true)
+		expect(finds("i bekkelaget", stange)).toBe(true)
+		expect(finds("på gata", stange)).toBe(false)
 		expect(finds("hjelp på gata", stange)).toBe(false)
 		expect(finds("rød kors", { name: "Røde Kors Hamar" })).toBe(true)
 		expect(finds("gata", { description: "Et hus i Storgata" })).toBe(true)
@@ -241,6 +243,11 @@ describe("national services", () => {
 		expect(finds("legevakten i hamar", legevakt)).toBe(true)
 		expect(finds("legevakt tretten", legevakt)).toBe(true)
 		expect(finds("legevakt ski", legevakt)).toBe(true)
+		expect(finds("legevakt i ski kommune", legevakt)).toBe(true)
+		expect(finds("legevakt sandvika bærum", legevakt)).toBe(true)
+		expect(finds("legevakt ottestad", legevakt)).toBe(true)
+		expect(finds("legevakt time", legevakt)).toBe(true)
+		expect(finds("legevakten", legevakt)).toBe(true)
 	})
 	test("a place alone never finds one, and a word in its description is not enough", () => {
 		expect(finds("hamar", legevakt)).toBe(false)

@@ -119,8 +119,8 @@ function sourcesTextHash(credits: readonly Credit[]): string {
 // this fails: set SOURCES_UPDATED in SourcesPage.tsx to today, then copy the new hash and that
 // date here.
 const SOURCES_TEXT_PIN = {
-	hash: "a407c0d979da214ed16afc16f63b8ad6038d42f1beff2a347abaf27c000d7c24",
-	date: "2026-12-23",
+	hash: "f9a2fb1c3cf59f555d9990031c2f02d3158bb0beaa0c5bf28017438ed70b5dc5",
+	date: "2026-12-24",
 }
 
 test("the /kilder date was bumped with the last change to its text", () => {

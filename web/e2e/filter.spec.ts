@@ -3,7 +3,7 @@ import { hydrated, noHorizontalScroll, setTheme, THEMES } from "./helpers.ts"
 
 // The /sok filter UI (filter spec, Testing, PR 2) against the fixture data: 9 kommuner in 2
 // fylker (Innlandet with eight; Oslo with one, so Oslo is listed once, as the kommune), 157 rows,
-// 34 towns in aliases.json.
+// the towns in aliases.json.
 
 const sted = (page: Page) => page.getByRole("combobox", { name: "Sted" })
 const stedChips = (page: Page) => page.getByRole("grid", { name: "Sted" })

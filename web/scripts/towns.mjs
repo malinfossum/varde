@@ -1,8 +1,11 @@
 #!/usr/bin/env node
 // Writes the two town files in web/data/ from SSB's list of tettsteder (KLASS, CC BY 4.0):
-// towns.json, every town in Norway and its kommuner, for the free-text search, and aliases.json,
-// the towns in the kommuner Varde covers, for the Sted field. Run `npm run towns` when a kommune is
+// towns.json, Norway's towns and their kommuner, for the free-text search, and aliases.json,
+// the towns in the kommuner Varde covers, for the Sted field. SSB leaves out small places and counts
+// one that has grown into a city as the city (Ottestad is in Hamar's tettsted but in Stange kommune),
+// so extra-towns.json adds the best-known ones, checked in Kartverket's stedsnavn on 24.12.2026. Run `npm run towns` when a kommune is
 // added to places.json, and once a year with the id of SSB's new table. It is not part of the build.
+import { execFileSync } from "node:child_process"
 import { readFileSync, writeFileSync } from "node:fs"
 import { join } from "node:path"
 import { fileURLToPath, pathToFileURL } from "node:url"
@@ -41,9 +44,9 @@ export function townFiles(maps, kommuneNames, places, source) {
 			// named like a kommune somewhere else (Bø in Midt-Telemark) stays: it is another place.
 			if (kommuner.includes(name)) continue
 			towns.set(name, [...new Set([...(towns.get(name) ?? []), ...kommuner])].sort())
-			for (const { targetCode: number } of rows) {
+			for (const { targetCode: number, source: own } of rows) {
 				if (covered.has(number)) {
-					aliases.set(`${number} ${name}`, { alias: name, number, source })
+					aliases.set(`${number} ${name}`, { alias: name, number, source: own ?? source })
 				}
 			}
 		}
@@ -55,11 +58,16 @@ export function townFiles(maps, kommuneNames, places, source) {
 	}
 }
 
-// One entry on each line, so next year's diff shows which towns changed.
-const lines = (open, entries, close) =>
-	`${open}\n${entries.map((entry) => `\t${entry}`).join(",\n")}\n${close}\n`
-const spacedJson = (value) =>
-	JSON.stringify(value, null, 1).replace(/\n\s*/g, " ").replace(/\[ /g, "[").replace(/ \]/g, "]")
+// A hand-kept place as a row of SSB's table, so townFiles reads both the same way.
+export function extraMap({ name, number, kommune }) {
+	return {
+		sourceCode: `extra ${name}`,
+		sourceName: name,
+		targetCode: number,
+		targetName: kommune,
+		source: "Kartverket, stedsnavn (24.12.2026)",
+	}
+}
 
 if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
 	const dir = fileURLToPath(new URL("../data/", import.meta.url))
@@ -68,13 +76,18 @@ if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) 
 	if (!response.ok) throw new Error(`${response.status} for ${TABLE}`)
 	const { correspondenceMaps, source } = await response.json()
 	const { towns, aliases } = townFiles(
-		correspondenceMaps,
+		[...correspondenceMaps, ...read("extra-towns.json").map(extraMap)],
 		read("kommune-names.json"),
 		read("places.json"),
 		`SSB, KLASS ${TABLE_ID} (${source})`
 	)
-	const townLines = Object.entries(towns).map(([n, k]) => `${JSON.stringify(n)}: ${spacedJson(k)}`)
-	writeFileSync(join(dir, "towns.json"), lines("{", townLines, "}"))
-	writeFileSync(join(dir, "aliases.json"), lines("[", aliases.map(spacedJson), "]"))
-	console.log(`${townLines.length} towns, ${aliases.length} of them in Sted`)
+	const files = { "towns.json": towns, "aliases.json": aliases }
+	for (const [name, data] of Object.entries(files)) {
+		writeFileSync(join(dir, name), JSON.stringify(data, null, "\t"))
+	}
+	// Biome's format, so CI accepts the files as they are written.
+	const biome = fileURLToPath(new URL("../node_modules/@biomejs/biome/bin/biome", import.meta.url))
+	const paths = Object.keys(files).map((name) => join(dir, name))
+	execFileSync(process.execPath, [biome, "format", "--write", ...paths], { stdio: "inherit" })
+	console.log(`${Object.keys(towns).length} towns, ${aliases.length} of them in Sted`)
 }
