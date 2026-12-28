@@ -23,7 +23,8 @@ The API needs a connection string. Set it once. It is stored outside the repo:
 
 ```bash
 cd api
-dotnet user-secrets set "ConnectionStrings:VardeDb" "Host=localhost;Database=varde;Username=postgres;Password=postgres" --project Varde.Api
+dotnet user-secrets set "ConnectionStrings:VardeDb" \
+  "Host=localhost;Database=varde;Username=postgres;Password=postgres" --project Varde.Api
 dotnet run --project Varde.Api
 ```
 

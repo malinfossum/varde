@@ -30,7 +30,8 @@ dials it. Varde treats contact data as safety-critical.
 ```bash
 cd web
 npm install
-mkdir -p public/data && cp e2e/fixtures/data/*.json public/data/
+mkdir -p public/data
+cp e2e/fixtures/data/*.json public/data/
 npm run dev
 ```
 
