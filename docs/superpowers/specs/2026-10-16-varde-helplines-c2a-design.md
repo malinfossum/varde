@@ -24,7 +24,7 @@ does it.
    Hjelpetelefoner page plus the 11 services not yet in the seed, each verified at source), then
    the Lavterskel PRs.
 2. **Two landing groups.** "For voksne og generelle livskriser": Mental Helse (id 1) and Kirkens
-   SOS (id 2). "For barn og unge (under 18 år)": Alarmtelefonen for barn og unge (id 4) and Kors på
+   SOS (id 2). "For barn og unge": Alarmtelefonen for barn og unge (id 4) and Kors på
    halsen (id 121). Rows 9 and 122 leave the landing, and the "tast 3" note goes with them.
 3. **No stopgap links.** "Se mer informasjon →" under each group and the Spesialtjenester object
    wait for C2b, where the page they point to exists.
@@ -116,12 +116,14 @@ export const HELPLINE_GROUPS = [
 - The `h2` "Noen å snakke med" and the line "Du kan være anonym." stay.
 - **The age wording is verified, not assumed.** Before the copy ships, the age range for rows 4
   and 121 is read from each service's own site and recorded with its URL in the seed docs. If
-  either serves a different range than "under 18", the group label changes to match.
+  either serves a different range than "under 18", the group label changes to match. Checked
+  2026-10-16: Alarmtelefonen states 7-12 and 13-18 and Kors på halsen states under 18, so the
+  label carries no age.
 - Each group is a `section` with an `h3` label and its own `ul`. Labels are small, uppercase and
   muted, set apart from the bold names by size, weight and colour.
 - A row is a `li`. The name is a link to `/resources/{id}`. Then comes the phone button, then the
   chat button.
-- Names are bold with no underline at rest. They get an underline on hover and on focus, so
+- Names are bold with no underline at rest. They get an underline on hover and on keyboard focus (`:focus-visible`), so
   they still show that they are links when it matters.
 
 ### Desktop (1024 px and up)
@@ -236,7 +238,7 @@ Mental Helse (id 1) shows three tiles: "Ring · døgnåpen / 116 123", "Sidetmed
 | Key | nb | en |
 |---|---|---|
 | `landing.helplineGroup.adults` | For voksne og generelle livskriser | For adults and general life crises |
-| `landing.helplineGroup.young` | For barn og unge (under 18 år) | For children and young people (under 18) |
+| `landing.helplineGroup.young` | For barn og unge | For children and young people |
 | `detail.contactHeading` | Kontakt | Contact |
 | `detail.tile.alwaysOpen` | døgnåpen | open 24/7 |
 | `detail.tile.openChat` | Åpne chatten | Open the chat |
@@ -276,7 +278,7 @@ is removed from both files.
   already holds every row.
 - **Underlines on the landing names at rest.** WCAG 1.4.1 asks for links inside running text to
   stand out without colour. These names sit alone in rows, bold, beside buttons, and get an
-  underline on hover and focus.
+  underline on hover and keyboard focus.
 - **`lang="nb"` on Norwegian service names in English.** Proper names are exempt from WCAG 3.1.2,
   and marking only these four would make them behave differently from every other name on Varde.
 - **Enforcing the one-level rule in the database.** It needs a trigger. The seed is the only
